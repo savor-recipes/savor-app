@@ -3926,7 +3926,7 @@
       "High Protein",
       "Everyday Food"
     ],
-    "photo": "photo-1532550907401-a500c9a57435",
+    "photo": null,
     "desc": "Šťavnaté citrónovo-oregánové kuracie, domáce tzatziki a svieža zelenina.",
     "ingredients": [
       [
@@ -3976,7 +3976,7 @@
     "yieldUnit": "veľkej porcie",
     "portionGrams": 465,
     "batchWeight": 465,
-    "img": "https://images.unsplash.com/photo-1529042410759-bfeb1204b468?auto=format&fit=crop&w=900&q=85",
+    "img": "https://img.hellofresh.com/f_auto%2Cfl_lossy%2Ch_640%2Cq_auto%2Cw_1200/hellofresh_s3/image/HF_Y24_R18_W52_DE_R26264-1_Main_low-d55f8964.jpg",
     "source": "SAVOR Original",
     "sourceUrl": "",
     "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť."
@@ -3995,7 +3995,7 @@
       "High Protein",
       "Creative Meals"
     ],
-    "photo": "photo-1490645935967-10de6ba17061",
+    "photo": null,
     "desc": "Krevety, sladké mango, kapusta a limetkový jogurtový dressing s chilli.",
     "ingredients": [
       [
@@ -4041,7 +4041,7 @@
     "yieldUnit": "veľkej misky",
     "portionGrams": 490,
     "batchWeight": 490,
-    "img": "https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=900&q=85",
+    "img": "https://d1yfn1dfres2va.cloudfront.net/013/10/d5/10d5baee495321546d79c3e185a6eba0_640m.jpg",
     "source": "SAVOR Original",
     "sourceUrl": "",
     "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť."
@@ -4060,7 +4060,7 @@
       "High Protein",
       "Everyday Food"
     ],
-    "photo": "photo-1540189549336-e6e99c3679fe",
+    "photo": null,
     "desc": "Vrstvy cukety, jemného cottage krému, paradajkovej omáčky a mozzarelly.",
     "ingredients": [
       [
@@ -4102,7 +4102,7 @@
     "yieldUnit": "zapekacej porcie",
     "portionGrams": 590,
     "batchWeight": 590,
-    "img": "https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=900&q=85",
+    "img": "https://cdn.stoneline.de/media/a1/fd/74/1772179785/zucchini-lasagne.jpg?ts=1772179785",
     "source": "SAVOR Original",
     "sourceUrl": "",
     "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť."
@@ -4122,7 +4122,7 @@
       "Vegetarian",
       "Creative Meals"
     ],
-    "photo": "photo-1512058564366-18510be2db19",
+    "photo": null,
     "desc": "Umami miso glazúra, opečené tofu a veľká porcia zeleniny so sezamom.",
     "ingredients": [
       [
@@ -4165,7 +4165,7 @@
     "yieldUnit": "misky",
     "portionGrams": 510,
     "batchWeight": 510,
-    "img": "https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=900&q=85",
+    "img": "https://www.edeka.de/uploads/rezepte/rez_edeka-sticky-tofu-rezept-q-t-1-1.jpg",
     "source": "SAVOR Original",
     "sourceUrl": "",
     "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť."
@@ -4185,7 +4185,7 @@
       "Vegetarian",
       "Creative Meals"
     ],
-    "photo": "photo-1498837167922-ddd27525d352",
+    "photo": null,
     "desc": "Vajíčka v paprikovo-paradajkovej omáčke, slaná feta a svieži jogurt s bylinkami.",
     "ingredients": [
       [
@@ -4231,7 +4231,7 @@
     "yieldUnit": "panvičky",
     "portionGrams": 430,
     "batchWeight": 430,
-    "img": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85",
+    "img": "https://tomatobliss.com/cdn/shop/articles/Heirloom_Tom_Shakshouka_2560x2560%402x.jpg?v=1710791798",
     "source": "SAVOR Original",
     "sourceUrl": "",
     "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť."
@@ -4250,7 +4250,7 @@
       "Vegetarian",
       "Everyday Food"
     ],
-    "photo": "photo-1505576399274-565b52d4ac71",
+    "photo": null,
     "desc": "Taliansky ladená polievka s bielou fazuľou, paradajkami, cesnakom a parmezánom.",
     "ingredients": [
       [
@@ -4300,7 +4300,7 @@
     "yieldUnit": "veľkej misky",
     "portionGrams": 650,
     "batchWeight": 650,
-    "img": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=85",
+    "img": "https://itsonly.recipes/images/recipeimages/tomato-and-white-bean-soup.webp",
     "source": "SAVOR Original",
     "sourceUrl": "",
     "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť."
@@ -4319,7 +4319,7 @@
       "High Protein",
       "Single Serve"
     ],
-    "photo": "photo-1563805042-7684c019e1cb",
+    "photo": null,
     "desc": "Hustý čokoládový krém z cottage syra s malinami a čokoládovou posýpkou.",
     "ingredients": [
       [
@@ -4357,7 +4357,7 @@
     "yieldUnit": "pohára",
     "portionGrams": 353,
     "batchWeight": 353,
-    "img": "https://images.unsplash.com/photo-1506084868230-bb9d95c24759?auto=format&fit=crop&w=900&q=85",
+    "img": "https://s.yimg.com/os/en/woman_s_world_418/266e2a34c6a70099ae31c412dfaae978",
     "source": "SAVOR Original",
     "sourceUrl": "",
     "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť."
@@ -4377,7 +4377,7 @@
       "High Protein",
       "Single Serve"
     ],
-    "photo": "photo-1506084868230-bb9d95c24759",
+    "photo": null,
     "desc": "Vláčne ovsené cesto s malinami, citrónovou kôrou a vanilkovým jogurtovým krémom.",
     "ingredients": [
       [
@@ -4419,7 +4419,7 @@
     "yieldUnit": "zapekacej misky",
     "portionGrams": 350,
     "batchWeight": 350,
-    "img": "https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&w=900&q=85",
+    "img": "https://kuchynalidla.sk/storage/app/uploads/public/66c/45d/d7b/66c45dd7b1c56760347036.jpg",
     "source": "SAVOR Original",
     "sourceUrl": "",
     "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť."
@@ -4439,7 +4439,7 @@
       "Vegetarian",
       "Everyday Food"
     ],
-    "photo": "photo-1476224203421-9ac39bcb3327",
+    "photo": null,
     "desc": "Zelené fazuľky s cesnakom, parmezánom a chrumkavou citrónovou strúhankou.",
     "ingredients": [
       [
@@ -4473,7 +4473,7 @@
     "yieldUnit": "porcie",
     "portionGrams": 226,
     "batchWeight": 226,
-    "img": "https://images.unsplash.com/photo-1505576399274-565b52d4ac71?auto=format&fit=crop&w=900&q=85",
+    "img": "https://www.airfryer.club/sites/airfryer.club/files/styles/landscape_864x554/public/assets/image/2026-02/gruene-bohnen-in-parmesan.jpg?h=1e17604f&itok=csO-0y1D",
     "source": "SAVOR Original",
     "sourceUrl": "",
     "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť."
@@ -4493,7 +4493,7 @@
       "Sweet & Savory",
       "Everyday Food"
     ],
-    "photo": "photo-1505253716362-afaea1d3d1af",
+    "photo": null,
     "desc": "Sladké jahody, krémový cottage, uhorka, bazalka a balzamikový dressing s pistáciami.",
     "ingredients": [
       [
@@ -4535,7 +4535,7 @@
     "yieldUnit": "veľkej misky",
     "portionGrams": 446,
     "batchWeight": 446,
-    "img": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=900&q=85",
+    "img": "https://www.przyslijprzepis.pl/media/cache/big/uploads/media/recipe/0007/75/wiosenna-salatka-szpinak-truskawki-i-serek-wiejski.jpeg",
     "source": "SAVOR Original",
     "sourceUrl": "",
     "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť."
