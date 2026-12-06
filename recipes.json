@@ -12252,5 +12252,349 @@
     "batchWeight": 238,
     "nutritionStatus": "Orientačný odhad z generických hodnôt. Skutočné kcal a bielkoviny závisia najmä od konkrétneho gréckeho jogurtu, cream cheese a proteínu; pôvodné tvrdenie 290 kcal / 30 g proteínu nie je overené.",
     "photo": "Talabat · mini Lotus protein cheesecake"
+  },
+  {
+    "id": "savor-birthday-cake-cookie-dough",
+    "name": "Birthday cake protein cookie dough",
+    "kcal": 315,
+    "p": 32,
+    "c": 34,
+    "f": 6,
+    "time": 5,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Single Serve",
+      "High Protein"
+    ],
+    "img": "",
+    "desc": "Nepečené vanilkovo-proteínové cookie dough s bielou čokoládou a farebnou posýpkou. Sladké, krémové a hravé ako narodeninová torta.",
+    "ingredients": [
+      [
+        "Instantné ovsené vločky",
+        "25 g"
+      ],
+      [
+        "Sójový proteín, vanilkový",
+        "25 g"
+      ],
+      [
+        "Arašidový prášok",
+        "10 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "Nesladené mandľové mlieko",
+        "15–25 ml"
+      ],
+      [
+        "Biela čokoláda, nasekaná",
+        "8 g"
+      ],
+      [
+        "Farebná posýpka",
+        "5 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ],
+      [
+        "Štipka soli",
+        "1 štipka"
+      ]
+    ],
+    "steps": [
+      "Ovsené vločky rozmixuj na jemnejšiu múku, ak chceš hladšie cookie dough.",
+      "Primiešaj sójový proteín, arašidový prášok, vanilku a soľ.",
+      "Pridaj grécky jogurt a najprv 15 ml mandľového mlieka. Miešaj a podľa potreby pridávaj po lyžičkách, kým vznikne husté jedlé cesto.",
+      "Vmiešaj kúsky bielej čokolády a väčšinu posýpky. Navrch daj zvyšnú posýpku.",
+      "Jedz hneď alebo nechaj 15–20 minút vychladiť, aby cesto zhustlo."
+    ],
+    "source": "SAVOR adaptácia podľa receptu dodaného používateľkou",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 128,
+    "batchWeight": 128,
+    "nutritionStatus": "Orientačný odhad; závisí od značky sójového proteínu, arašidového prášku, jogurtu a čokolády. Pôvodné makrá 275 kcal / 30 g proteínu sa bez presných značiek nedajú potvrdiť.",
+    "photo": ""
+  },
+  {
+    "id": "savor-white-chocolate-jam-oats",
+    "name": "White chocolate & berry jam protein oats",
+    "kcal": 355,
+    "p": 38,
+    "c": 39,
+    "f": 5,
+    "time": 8,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "High Protein"
+    ],
+    "img": "",
+    "desc": "Krémové ovsené raňajky s bielou čokoládou, vanilkovým proteínom a sladko-kyslým ovocným džemom.",
+    "ingredients": [
+      [
+        "Instantné ovsené vločky",
+        "35 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "25 g"
+      ],
+      [
+        "Biely skyr alebo grécky jogurt",
+        "100 g"
+      ],
+      [
+        "Voda alebo mlieko 1,5 %",
+        "100 ml"
+      ],
+      [
+        "Bieločokoládový proteínový puding alebo custard prášok",
+        "10 g"
+      ],
+      [
+        "Ovocný džem",
+        "20 g"
+      ],
+      [
+        "Biela čokoláda",
+        "5 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Vločky zmiešaj s vodou alebo mliekom a krátko povar 3–4 minúty, prípadne priprav v mikrovlnke.",
+      "Odstav a nechaj minútu schladiť, potom vmiešaj vanilkový proteín a bieločokoládový pudingový prášok. Ak je zmes príliš hustá, pridaj trochu tekutiny.",
+      "Jemne vmiešaj skyr, aby vznikla krémová konzistencia.",
+      "Navrch daj ovocný džem a nasekanú bielu čokoládu. Podávaj teplé alebo po vychladení."
+    ],
+    "source": "SAVOR adaptácia podľa receptu dodaného používateľkou",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 295,
+    "batchWeight": 295,
+    "nutritionStatus": "Orientačný odhad. Upravené množstvo skyru a custard prášku, preto sa makrá líšia od pôvodného príspevku; over podľa konkrétneho proteínu a džemu.",
+    "photo": ""
+  },
+  {
+    "id": "savor-cookie-dough-bake",
+    "name": "Warm chocolate chip cookie dough bake",
+    "kcal": 330,
+    "p": 31,
+    "c": 32,
+    "f": 9,
+    "time": 20,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Single Serve",
+      "High Protein"
+    ],
+    "img": "",
+    "desc": "Teplý proteínový cookie dough koláčik s mäkkým stredom a roztopenými kúskami čokolády.",
+    "ingredients": [
+      [
+        "Vanilkový proteín",
+        "30 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "75 g"
+      ],
+      [
+        "Ovsená múka",
+        "15 g"
+      ],
+      [
+        "Čokoládové kúsky",
+        "18 g"
+      ],
+      [
+        "Vanilkový pudingový prášok",
+        "8 g"
+      ],
+      [
+        "Nesladené mandľové mlieko",
+        "20 ml"
+      ],
+      [
+        "Vanilkový extrakt",
+        "2 ml"
+      ],
+      [
+        "Sóda bikarbóna",
+        "1 g"
+      ],
+      [
+        "Soľ",
+        "1 štipka"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C a malú zapekaciu nádobku jemne vytri alebo vylož papierom.",
+      "Proteín, ovsenú múku, pudingový prášok, sódu a soľ premiešaj.",
+      "Pridaj jogurt, vanilku a mandľové mlieko. Vymiešaj husté cesto; ak je príliš tuhé, pridaj ešte 1–2 lyžičky mlieka.",
+      "Vmiešaj väčšinu čokoládových kúskov a zvyšok rozlož navrch.",
+      "Peč 12–16 minút. Vyber, keď okraje držia tvar, ale stred je ešte mäkký. Nechaj 5 minút postáť."
+    ],
+    "source": "SAVOR adaptácia podľa receptu dodaného používateľkou",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "zapekacej misky",
+    "portionGrams": 169,
+    "batchWeight": 169,
+    "nutritionStatus": "Orientačný odhad; pôvodný recept neuvádzal presnú hmotnosť proteínovej odmerky ani múku, preto bola receptúra doplnená a makrá prepočítané orientačne.",
+    "photo": ""
+  },
+  {
+    "id": "savor-pea-gnocchi-lemon-cottage",
+    "name": "Hráškové gnocchi s citrónovým cottage krémom",
+    "kcal": 425,
+    "p": 27,
+    "c": 62,
+    "f": 7,
+    "time": 30,
+    "tag": "Creative",
+    "cats": [
+      "Creative Meals",
+      "Everyday Food",
+      "Vegetarian",
+      "High Protein"
+    ],
+    "img": "",
+    "desc": "Jemné domáce gnocchi z hrášku a múky s ľahkým citrónovo-bylinkovým cottage krémom. Hrášok tvorí základ cesta aj chuť celého jedla.",
+    "ingredients": [
+      [
+        "Hrášok, varený a scedený",
+        "150 g"
+      ],
+      [
+        "Hladká múka",
+        "65 g"
+      ],
+      [
+        "Cottage cheese",
+        "100 g"
+      ],
+      [
+        "Parmezán",
+        "8 g"
+      ],
+      [
+        "Citrónová šťava a kôra",
+        "podľa chuti"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Baby špenát",
+        "40 g"
+      ],
+      [
+        "Čierne korenie a soľ",
+        "podľa chuti"
+      ],
+      [
+        "Voda z varenia gnocchi",
+        "2–4 PL"
+      ]
+    ],
+    "steps": [
+      "Hrášok rozmixuj na husté pyré. Ak je veľmi vodnatý, nechaj ho chvíľu odkvapkať.",
+      "Pridaj múku a štipku soli. Premiešaj na mäkké, mierne lepivé cesto; nepridávaj zbytočne veľa múky, aby gnocchi neboli tvrdé.",
+      "Na pomúčenej doske vytvaruj tenké valčeky a nakrájaj ich na malé kúsky.",
+      "Gnocchi var po dávkach v mierne vriacej osolenej vode. Keď vyplávajú na povrch, povar ich ešte približne 1 minútu a vyber.",
+      "Cottage rozmixuj s citrónovou šťavou, kôrou, cesnakom, korením a trochou horúcej vody z varenia na hladký krém.",
+      "Na panvici krátko zvädni špenát, pridaj cottage krém a gnocchi. Jemne premiešaj, podľa potreby zrieď vodou z varenia a dokonči parmezánom."
+    ],
+    "source": "SAVOR adaptácia podľa hráškového cesta dodaného používateľkou",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 368,
+    "batchWeight": 368,
+    "nutritionStatus": "Orientačný odhad pre jednu porciu. Pôvodný nápad uvádzal 2 šálky hrášku a 1 šálku múky bez omáčky; SAVOR verzia je zmenšená na jednu porciu a doplnená o cottage krém.",
+    "photo": ""
+  },
+  {
+    "id": "savor-egg-sandwich",
+    "name": "Vajíčkový breakfast sandwich so syrom a šunkou",
+    "kcal": 420,
+    "p": 31,
+    "c": 27,
+    "f": 19,
+    "time": 12,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "Everyday Food",
+      "High Protein"
+    ],
+    "img": "",
+    "desc": "Teplý slaný sendvič s rýchlym domácim vajíčkovým pečivom, roztopeným syrom, šunkou a čerstvou zeleninou.",
+    "ingredients": [
+      [
+        "Vajcia",
+        "2 ks"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "30 g"
+      ],
+      [
+        "Hladká múka",
+        "15 g"
+      ],
+      [
+        "Kypriaci prášok",
+        "3 g"
+      ],
+      [
+        "Eidam 30 %",
+        "30 g"
+      ],
+      [
+        "Šunka",
+        "30 g"
+      ],
+      [
+        "Zelenina a šalát",
+        "150 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Jedno vajce rozšľahaj s jogurtom, múkou, kypriacim práškom, soľou a korením.",
+      "Zmes nalej do malej nádoby vhodnej do mikrovlnky a zohrievaj približne 90–120 sekúnd, kým sa stred upečie. Čas uprav podľa výkonu.",
+      "Vajíčkové pečivo opatrne vyber, rozkroj na dve polovice a krátko opeč na suchej panvici.",
+      "Na panvici priprav druhé vajce ako volské oko. Na spodnú polovicu pečiva daj polovicu syra, nechaj roztopiť, pridaj šunku, volské oko a zvyšok syra.",
+      "Doplň šalátom a nakrájanou zeleninou, prikry druhou polovicou a podávaj."
+    ],
+    "source": "SAVOR adaptácia podľa receptu dodaného používateľkou",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "sendviča",
+    "portionGrams": 310,
+    "batchWeight": 310,
+    "nutritionStatus": "Orientačný odhad; použité 2 vajcia celkovo, 30 g eidamu a 30 g šunky. Kcal sa zmenia podľa druhu šunky, syra a veľkosti vajec.",
+    "photo": ""
   }
 ]
