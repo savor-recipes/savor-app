@@ -3,7 +3,7 @@
     "id": "mugcake",
     "name": "Chocolate protein mug cake",
     "kcal": 292,
-    "p": 27.0,
+    "p": 27,
     "c": 31.6,
     "f": 8.9,
     "time": 7,
@@ -66,7 +66,7 @@
     "kcal": 250,
     "p": 22.3,
     "c": 32.7,
-    "f": 4.0,
+    "f": 4,
     "time": 5,
     "tag": "Low Calorie",
     "cats": [
@@ -244,7 +244,7 @@
       "Sweet Treats",
       "Single Serve"
     ],
-    "img": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=900&q=85",
+    "img": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=900&q=85",
     "desc": "Malé intenzívne čokoládové kúsky s vláčnym stredom.",
     "ingredients": [
       [
@@ -290,7 +290,7 @@
     "id": "salad",
     "name": "Crispy chickpea & feta salad",
     "kcal": 341,
-    "p": 16.0,
+    "p": 16,
     "c": 37.5,
     "f": 15.5,
     "time": 18,
@@ -736,7 +736,7 @@
     "name": "Pečený mliečny puding",
     "kcal": 154,
     "p": 7.4,
-    "c": 14.0,
+    "c": 14,
     "f": 7.1,
     "time": 35,
     "tag": "Low Calorie",
@@ -745,7 +745,7 @@
       "Single Serve",
       "Low Calorie"
     ],
-    "img": "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=900&q=85",
+    "img": "https://images.unsplash.com/photo-1506084868230-bb9d95c24759?auto=format&fit=crop&w=900&q=85",
     "desc": "Jemný mliečny dezert s vanilkou a tenkou zlatistou kôrkou.",
     "ingredients": [
       [
@@ -795,7 +795,7 @@
     "kcal": 137,
     "p": 4.9,
     "c": 24.5,
-    "f": 2.0,
+    "f": 2,
     "time": 32,
     "tag": "Lightened Classic",
     "cats": [
@@ -872,7 +872,7 @@
       "Everyday Food",
       "High Protein"
     ],
-    "img": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=900&q=85",
+    "img": "https://images.unsplash.com/photo-1529042410759-befb1204b468?auto=format&fit=crop&w=900&q=85",
     "desc": "Umami ryža s hubami, edamame a jemným miso dressingom.",
     "ingredients": [
       [
@@ -940,7 +940,7 @@
       "Everyday Food",
       "High Protein"
     ],
-    "img": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=900&q=85",
+    "img": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=900&q=85",
     "desc": "Pikantné tofu v lesklej omáčke s ryžou a chrumkavou uhorkou.",
     "ingredients": [
       [
@@ -997,7 +997,7 @@
     "kcal": 226,
     "p": 35.8,
     "c": 10.1,
-    "f": 4.0,
+    "f": 4,
     "time": 25,
     "tag": "High Protein",
     "cats": [
@@ -1069,7 +1069,7 @@
       "Creative Meals",
       "Everyday Food"
     ],
-    "img": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=900&q=85",
+    "img": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=900&q=85",
     "desc": "Mäkký pečený baklažán v paradajkovej omáčke s fetou a mätou.",
     "ingredients": [
       [
@@ -1265,7 +1265,7 @@
       "Everyday Food",
       "Vegetarian"
     ],
-    "img": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=900&q=85",
+    "img": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=900&q=85",
     "desc": "Zlatisté kúsky baklažánu s parmezánovou strúhankou a jogurtovým dipom.",
     "ingredients": [
       [
@@ -1398,7 +1398,7 @@
       "Breakfast",
       "Sweet Treats"
     ],
-    "img": "https://images.unsplash.com/photo-1528207776546-365bb710ee93?w=900&q=85",
+    "img": "https://images.unsplash.com/photo-1495214783159-3503fd1b572d?auto=format&fit=crop&w=900&q=85",
     "desc": "Nadýchané lievance s ricottou a sviežou citrónovou kôrou.",
     "ingredients": [
       [
@@ -1650,8 +1650,8 @@
     "id": "korean-beef-bowl",
     "name": "Kórejská hovädzia miska s brokolicou",
     "kcal": 362,
-    "p": 28.0,
-    "c": 34.0,
+    "p": 28,
+    "c": 34,
     "f": 12.7,
     "time": 25,
     "tag": "High Protein",
@@ -1660,7 +1660,7 @@
       "Everyday Food",
       "High Protein"
     ],
-    "img": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=900&q=85",
+    "img": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=900&q=85",
     "desc": "Sladko-slané hovädzie s cesnakom, sójou, brokolicou a ryžou.",
     "ingredients": [
       [
@@ -1787,7 +1787,7 @@
     "cats": [
       "Sweet Treats"
     ],
-    "img": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=900&q=85",
+    "img": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85",
     "desc": "Vláčne blondies z banánu a bielej fazule s jemnou arašidovou chuťou.",
     "ingredients": [
       [
@@ -1842,7 +1842,7 @@
     "id": "choc-cherry-cookies",
     "name": "Čokoládovo-čerešňové mäkké cookies",
     "kcal": 86,
-    "p": 3.0,
+    "p": 3,
     "c": 14.3,
     "f": 2.2,
     "time": 25,
@@ -1920,7 +1920,7 @@
       "High Protein",
       "Single Serve"
     ],
-    "img": "https://images.unsplash.com/photo-1517673132405-a56a62b18caf?w=900&q=85",
+    "img": "https://images.unsplash.com/photo-1506084868230-bb9d95c24759?auto=format&fit=crop&w=900&q=85",
     "desc": "Teplé ovsené raňajky s jablkom, škoricou a vanilkovým proteínom.",
     "ingredients": [
       [
@@ -1985,7 +1985,7 @@
       "Everyday Food",
       "High Protein"
     ],
-    "img": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=900&q=85",
+    "img": "https://images.unsplash.com/photo-1541519227354-08fa5d50c44d?auto=format&fit=crop&w=900&q=85",
     "desc": "Teplý wrap s vajíčkom, špenátom, fetou a jogurtovým dressingom.",
     "ingredients": [
       [
@@ -2045,7 +2045,7 @@
       "Single Serve",
       "Vegetarian"
     ],
-    "img": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=900&q=85",
+    "img": "https://images.unsplash.com/photo-1505576399274-565b52d4ac71?auto=format&fit=crop&w=900&q=85",
     "desc": "Chrumkavý cícer s údenou paprikou a cesnakom do misky alebo šalátu.",
     "ingredients": [
       [
@@ -2098,7 +2098,7 @@
     "cats": [
       "Sweet Treats"
     ],
-    "img": "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=900&q=85",
+    "img": "https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=900&q=85",
     "desc": "Malé kakaové košíčky s malinovým krémom a čokoládovou bodkou.",
     "ingredients": [
       [
@@ -2298,7 +2298,7 @@
       "Creative Meals",
       "High Protein"
     ],
-    "img": "https://images.unsplash.com/photo-1532550907401-a500c9a57435?w=900&q=85",
+    "img": "https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=900&q=85",
     "desc": "Kuracie kúsky v jemnej jogurtovo-horčicovej omáčke s ryžou.",
     "ingredients": [
       [
@@ -2353,7 +2353,7 @@
     "id": "raspberry-protein-cheesecake",
     "name": "Malinový mini protein cheesecake",
     "kcal": 328,
-    "p": 35.0,
+    "p": 35,
     "c": 28.5,
     "f": 7.4,
     "time": 55,
@@ -2363,7 +2363,7 @@
       "High Protein",
       "Single Serve"
     ],
-    "img": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=900&q=85",
+    "img": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=900&q=85",
     "desc": "Malý pečený cheesecake s tvarohom, jogurtom a malinami.",
     "ingredients": [
       [
@@ -2485,7 +2485,7 @@
     "kcal": 87,
     "p": 6.9,
     "c": 10.3,
-    "f": 2.0,
+    "f": 2,
     "time": 30,
     "tag": "High Protein",
     "cats": [
@@ -2493,7 +2493,7 @@
       "Breakfast",
       "High Protein"
     ],
-    "img": "https://images.unsplash.com/photo-1607958996333-41aef7caefaa?w=900&q=85",
+    "img": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=900&q=85",
     "desc": "Mäkké jogurtové muffiny s čučoriedkami a vanilkovým proteínom.",
     "ingredients": [
       [
@@ -2632,7 +2632,7 @@
       "Creative Meals",
       "Low Calorie"
     ],
-    "img": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=900&q=85",
+    "img": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=900&q=85",
     "desc": "Ľahké zeleninové placky s chrumkavými okrajmi. Dôležité je poriadne vyžmýkať cuketu.",
     "ingredients": [
       [
@@ -2754,7 +2754,7 @@
       "Everyday Food",
       "High Protein"
     ],
-    "img": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=900&q=85",
+    "img": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=900&q=85",
     "desc": "Voňavé kuracie placky s citrónovou trávou, limetkou a krémovým arašidovým dipom.",
     "ingredients": [
       [
@@ -2817,7 +2817,7 @@
     "name": "Karamelizovaná mrkva s arašidmi a kokosovým jogurtom",
     "kcal": 184,
     "p": 9.8,
-    "c": 23.0,
+    "c": 23,
     "f": 7.2,
     "time": 25,
     "tag": "Creative",
@@ -2826,7 +2826,7 @@
       "Everyday Food",
       "Vegetarian"
     ],
-    "img": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=900&q=85",
+    "img": "https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?auto=format&fit=crop&w=900&q=85",
     "desc": "Sladko-slaná mrkva s korením, chrumkavými arašidmi a sviežim jogurtovým základom.",
     "ingredients": [
       [
@@ -2895,7 +2895,7 @@
       "Everyday Food",
       "Vegetarian"
     ],
-    "img": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=900&q=85",
+    "img": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=900&q=85",
     "desc": "Chrumkavé tofu, pikantné kimchi, ryža a svieže avokádovo-sezamové toppingy.",
     "ingredients": [
       [
@@ -2954,7 +2954,7 @@
     "name": "Chipotle chicken enchiladas s limetkovým jogurtom",
     "kcal": 431,
     "p": 40.4,
-    "c": 37.0,
+    "c": 37,
     "f": 12.8,
     "time": 35,
     "tag": "High Protein",
@@ -3090,7 +3090,7 @@
     "id": "lemongrass-tomato-chicken",
     "name": "Thai tomato-lime chicken s kokosovou ryžou",
     "kcal": 321,
-    "p": 31.0,
+    "p": 31,
     "c": 31.2,
     "f": 7.4,
     "time": 30,
@@ -3172,7 +3172,7 @@
       "Sweet Treats",
       "Muffins & Bakes"
     ],
-    "img": "https://images.unsplash.com/photo-1607958996333-41aef7caefaa?w=900&q=85",
+    "img": "https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&w=900&q=85",
     "desc": "Extra mäkké muffiny s čučoriedkami a kúskami bielej čokolády.",
     "ingredients": [
       [
@@ -3298,7 +3298,7 @@
       "Cookies & Brownies",
       "High Protein"
     ],
-    "img": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=900&q=85",
+    "img": "https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=900&q=85",
     "desc": "Mäkké a vláčne blondies s banánom, cottage syrom, arašidovým maslom a čokoládou.",
     "ingredients": [
       [
@@ -3403,8 +3403,8 @@
     "name": "Opečená hruška, cream cheese & blue cheese toast",
     "kcal": 320,
     "p": 10.2,
-    "c": 37.0,
-    "f": 14.0,
+    "c": 37,
+    "f": 14,
     "time": 12,
     "tag": "Sweet & Savory",
     "cats": [
@@ -3463,8 +3463,8 @@
     "name": "Whipped feta toast s pečeným hroznom",
     "kcal": 335,
     "p": 12.5,
-    "c": 42.0,
-    "f": 12.0,
+    "c": 42,
+    "f": 12,
     "time": 20,
     "tag": "Sweet & Savory",
     "cats": [
@@ -3526,9 +3526,9 @@
     "id": "hot-honey-halloumi-peach",
     "name": "Hot honey halloumi & peach salad",
     "kcal": 428,
-    "p": 22.0,
-    "c": 34.0,
-    "f": 22.0,
+    "p": 22,
+    "c": 34,
+    "f": 22,
     "time": 18,
     "tag": "Sweet & Savory",
     "cats": [
@@ -3536,7 +3536,7 @@
       "Creative Meals",
       "Everyday Food"
     ],
-    "img": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=900&q=85",
+    "img": "https://images.unsplash.com/photo-1505253716362-afaea1d3d1af?auto=format&fit=crop&w=900&q=85",
     "desc": "Slaný opečený halloumi, šťavnatá broskyňa, rukola a pikantný medovo-citrónový dressing.",
     "ingredients": [
       [
@@ -3594,9 +3594,9 @@
     "id": "miso-mushroom-egg-toast",
     "name": "Miso-mushroom toast s jammy egg",
     "kcal": 365,
-    "p": 19.0,
-    "c": 39.0,
-    "f": 14.0,
+    "p": 19,
+    "c": 39,
+    "f": 14,
     "time": 15,
     "tag": "Sweet & Savory",
     "cats": [
@@ -3662,9 +3662,9 @@
     "id": "apricot-pistachio-chicken",
     "name": "Marhuľové kuracie kúsky s pistáciovým kuskusom",
     "kcal": 512,
-    "p": 43.0,
-    "c": 53.0,
-    "f": 14.0,
+    "p": 43,
+    "c": 53,
+    "f": 14,
     "time": 25,
     "tag": "Sweet & Savory",
     "cats": [
@@ -3731,9 +3731,9 @@
     "id": "strawberry-balsamic-burrata",
     "name": "Jahody, balsamico & burrata salad",
     "kcal": 395,
-    "p": 17.0,
-    "c": 31.0,
-    "f": 23.0,
+    "p": 17,
+    "c": 31,
+    "f": 23,
     "time": 12,
     "tag": "Sweet & Savory",
     "cats": [
@@ -3741,7 +3741,7 @@
       "Creative Meals",
       "Everyday Food"
     ],
-    "img": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=900&q=85",
+    "img": "https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=900&q=85",
     "desc": "Letný šalát s jahodami, krémovou burratou, bazalkou, balsamicom a chrumkavými mandľami.",
     "ingredients": [
       [
@@ -3795,9 +3795,9 @@
     "id": "miso-caramel-apple-oats",
     "name": "Miso-caramel apple baked oats",
     "kcal": 348,
-    "p": 23.0,
-    "c": 48.0,
-    "f": 8.0,
+    "p": 23,
+    "c": 48,
+    "f": 8,
     "time": 25,
     "tag": "Sweet & Savory",
     "cats": [
@@ -3806,7 +3806,7 @@
       "High Protein",
       "Single Serve"
     ],
-    "img": "https://images.unsplash.com/photo-1517673132405-a56a62b18caf?w=900&q=85",
+    "img": "https://images.unsplash.com/photo-1495214783159-3503fd1b572d?auto=format&fit=crop&w=900&q=85",
     "desc": "Jablkové pečené ovsené vločky s jemným slaným miso-karamelovým toppingom a proteínovým jogurtom.",
     "ingredients": [
       [
@@ -3865,8 +3865,8 @@
     "name": "Chocolate tahini stuffed dates",
     "kcal": 186,
     "p": 3.5,
-    "c": 25.0,
-    "f": 9.0,
+    "c": 25,
+    "f": 9,
     "time": 10,
     "tag": "Sweet & Savory",
     "cats": [
@@ -3911,5 +3911,633 @@
     "batchWeight": 70,
     "sourceUrl": "",
     "nutritionStatus": "orientačný výpočet podľa generických potravín"
+  },
+  {
+    "id": "lemon-chicken-tzatziki",
+    "name": "Citrónové kuracie s tzatziki a kuskusom",
+    "kcal": 365,
+    "p": 42,
+    "c": 28,
+    "f": 9,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Light & Fresh",
+      "High Protein",
+      "Everyday Food"
+    ],
+    "photo": "photo-1532550907401-a500c9a57435",
+    "desc": "Šťavnaté citrónovo-oregánové kuracie, domáce tzatziki a svieža zelenina.",
+    "ingredients": [
+      [
+        "Kuracie prsia",
+        "130 g"
+      ],
+      [
+        "Kuskus, suchý",
+        "35 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "80 g"
+      ],
+      [
+        "Uhorka",
+        "100 g"
+      ],
+      [
+        "Cherry paradajky",
+        "100 g"
+      ],
+      [
+        "Citrónová šťava",
+        "15 ml"
+      ],
+      [
+        "Olivový olej",
+        "3 ml"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Oregano",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Kuskus zalej vriacou vodou podľa návodu a nechaj napučať.",
+      "Kuracie nakrájaj, osoľ, okoreň, pridaj oregano a citrón a opeč do úplného prepečenia.",
+      "Jogurt zmiešaj s nastrúhanou uhorkou, cesnakom a citrónom.",
+      "Podávaj s kuskusom, paradajkami a tzatziki."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "veľkej porcie",
+    "portionGrams": 465,
+    "batchWeight": 465,
+    "img": "https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=900&q=85",
+    "source": "SAVOR Original",
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť."
+  },
+  {
+    "id": "mango-shrimp-slaw",
+    "name": "Mango-limetkové krevety s chrumkavým šalátom",
+    "kcal": 330,
+    "p": 31,
+    "c": 34,
+    "f": 8,
+    "time": 18,
+    "tag": "Light & Fresh",
+    "cats": [
+      "Light & Fresh",
+      "High Protein",
+      "Creative Meals"
+    ],
+    "photo": "photo-1490645935967-10de6ba17061",
+    "desc": "Krevety, sladké mango, kapusta a limetkový jogurtový dressing s chilli.",
+    "ingredients": [
+      [
+        "Krevety, očistené",
+        "130 g"
+      ],
+      [
+        "Mango",
+        "80 g"
+      ],
+      [
+        "Červená kapusta",
+        "100 g"
+      ],
+      [
+        "Uhorka",
+        "80 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "60 g"
+      ],
+      [
+        "Avokádo",
+        "25 g"
+      ],
+      [
+        "Limetková šťava",
+        "15 ml"
+      ],
+      [
+        "Koriander",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "Kapustu nakrájaj na tenké prúžky a uhorku na stužky.",
+      "Krevety osoľ, pridaj chilli a opeč, kým sú ružové a nepriehľadné.",
+      "Jogurt premiešaj s limetkovou šťavou a koriandrom.",
+      "Do misky daj zeleninu, mango a avokádo, navrch krevety a dressing."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "veľkej misky",
+    "portionGrams": 490,
+    "batchWeight": 490,
+    "img": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=900&q=85",
+    "source": "SAVOR Original",
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť."
+  },
+  {
+    "id": "zucchini-cottage-lasagna",
+    "name": "Cuketové lasagne s cottage a paradajkovou omáčkou",
+    "kcal": 345,
+    "p": 32,
+    "c": 25,
+    "f": 13,
+    "time": 35,
+    "tag": "High Protein",
+    "cats": [
+      "Light & Fresh",
+      "High Protein",
+      "Everyday Food"
+    ],
+    "photo": "photo-1540189549336-e6e99c3679fe",
+    "desc": "Vrstvy cukety, jemného cottage krému, paradajkovej omáčky a mozzarelly.",
+    "ingredients": [
+      [
+        "Cuketa",
+        "250 g"
+      ],
+      [
+        "Cottage cheese",
+        "150 g"
+      ],
+      [
+        "Passata",
+        "130 g"
+      ],
+      [
+        "Mozzarella light",
+        "45 g"
+      ],
+      [
+        "Parmezán",
+        "8 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Bazalka",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 190 °C. Cuketu nakrájaj pozdĺžne na tenké plátky a osušíš.",
+      "Cottage rozmixuj s cesnakom, soľou a korením.",
+      "V zapekacej nádobe vrstvite passatu, cuketu a cottage krém.",
+      "Navrch daj mozzarellu a parmezán. Peč 25–30 minút a nechaj 5 minút postáť."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "zapekacej porcie",
+    "portionGrams": 590,
+    "batchWeight": 590,
+    "img": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=900&q=85",
+    "source": "SAVOR Original",
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť."
+  },
+  {
+    "id": "miso-mushroom-tofu",
+    "name": "Miso tofu so šampiňónmi a cuketovými rezancami",
+    "kcal": 315,
+    "p": 24,
+    "c": 22,
+    "f": 15,
+    "time": 20,
+    "tag": "Light & Fresh",
+    "cats": [
+      "Light & Fresh",
+      "High Protein",
+      "Vegetarian",
+      "Creative Meals"
+    ],
+    "photo": "photo-1512058564366-18510be2db19",
+    "desc": "Umami miso glazúra, opečené tofu a veľká porcia zeleniny so sezamom.",
+    "ingredients": [
+      [
+        "Tofu natural",
+        "130 g"
+      ],
+      [
+        "Šampiňóny",
+        "120 g"
+      ],
+      [
+        "Cuketa",
+        "220 g"
+      ],
+      [
+        "Biele miso",
+        "10 g"
+      ],
+      [
+        "Sójová omáčka",
+        "8 ml"
+      ],
+      [
+        "Sezam",
+        "4 g"
+      ],
+      [
+        "Jarná cibuľka",
+        "10 g"
+      ]
+    ],
+    "steps": [
+      "Cuketu nakrájaj na dlhé rezance.",
+      "Tofu osušíš, nakrájaj a opeč dozlatista.",
+      "Pridaj šampiňóny a opekaj, kým zmäknú.",
+      "Miso rozmiešaj so sójovou omáčkou a trochou vody, vlej na panvicu, pridaj cuketu a krátko premiešaj.",
+      "Posyp sezamom a jarnou cibuľkou."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 510,
+    "batchWeight": 510,
+    "img": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=900&q=85",
+    "source": "SAVOR Original",
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť."
+  },
+  {
+    "id": "shakshuka-feta",
+    "name": "Shakshuka s fetou a bylinkovým jogurtom",
+    "kcal": 355,
+    "p": 22,
+    "c": 28,
+    "f": 17,
+    "time": 25,
+    "tag": "Everyday",
+    "cats": [
+      "Light & Fresh",
+      "Breakfast",
+      "Vegetarian",
+      "Creative Meals"
+    ],
+    "photo": "photo-1498837167922-ddd27525d352",
+    "desc": "Vajíčka v paprikovo-paradajkovej omáčke, slaná feta a svieži jogurt s bylinkami.",
+    "ingredients": [
+      [
+        "Vajcia",
+        "2 ks"
+      ],
+      [
+        "Passata",
+        "180 g"
+      ],
+      [
+        "Červená paprika",
+        "100 g"
+      ],
+      [
+        "Cibuľa",
+        "40 g"
+      ],
+      [
+        "Feta",
+        "25 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "40 g"
+      ],
+      [
+        "Olivový olej",
+        "3 ml"
+      ],
+      [
+        "Petržlenová vňať",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "Na panvici zmäkni cibuľu a papriku na oleji s trochou vody.",
+      "Pridaj passatu, údenú papriku, soľ a korenie. Varte 6–8 minút.",
+      "V omáčke vytvor dve jamky, vlož vajcia, prikry a var, kým bielky stuhnú.",
+      "Posyp fetou a petržlenom. Podávaj s jogurtom."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "panvičky",
+    "portionGrams": 430,
+    "batchWeight": 430,
+    "img": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=900&q=85",
+    "source": "SAVOR Original",
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť."
+  },
+  {
+    "id": "tomato-white-bean-soup",
+    "name": "Paradajkovo-fazuľová polievka s parmezánom",
+    "kcal": 320,
+    "p": 18,
+    "c": 43,
+    "f": 8,
+    "time": 25,
+    "tag": "Light & Fresh",
+    "cats": [
+      "Light & Fresh",
+      "Vegetarian",
+      "Everyday Food"
+    ],
+    "photo": "photo-1505576399274-565b52d4ac71",
+    "desc": "Taliansky ladená polievka s bielou fazuľou, paradajkami, cesnakom a parmezánom.",
+    "ingredients": [
+      [
+        "Biela fazuľa, scedená",
+        "130 g"
+      ],
+      [
+        "Passata",
+        "180 g"
+      ],
+      [
+        "Zeleninový vývar",
+        "200 ml"
+      ],
+      [
+        "Mrkva",
+        "50 g"
+      ],
+      [
+        "Zeler",
+        "40 g"
+      ],
+      [
+        "Cesnak",
+        "4 g"
+      ],
+      [
+        "Olivový olej",
+        "3 ml"
+      ],
+      [
+        "Parmezán",
+        "8 g"
+      ],
+      [
+        "Špenát",
+        "30 g"
+      ]
+    ],
+    "steps": [
+      "Mrkvu a zeler nakrájaj nadrobno a krátko opeč na oleji s trochou vody.",
+      "Pridaj cesnak, passatu a vývar. Varte 10 minút.",
+      "Pridaj fazuľu a špenát a var ďalších 5 minút.",
+      "Dochuť a podávaj s parmezánom."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "veľkej misky",
+    "portionGrams": 650,
+    "batchWeight": 650,
+    "img": "https://images.unsplash.com/photo-1505576399274-565b52d4ac71?auto=format&fit=crop&w=900&q=85",
+    "source": "SAVOR Original",
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť."
+  },
+  {
+    "id": "chocolate-cottage-mousse",
+    "name": "Čokoládová cottage mousse s malinami",
+    "kcal": 285,
+    "p": 27,
+    "c": 28,
+    "f": 8,
+    "time": 8,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "High Protein",
+      "Single Serve"
+    ],
+    "photo": "photo-1563805042-7684c019e1cb",
+    "desc": "Hustý čokoládový krém z cottage syra s malinami a čokoládovou posýpkou.",
+    "ingredients": [
+      [
+        "Cottage cheese",
+        "180 g"
+      ],
+      [
+        "Kakao",
+        "8 g"
+      ],
+      [
+        "Banán",
+        "60 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "40 g"
+      ],
+      [
+        "Horká čokoláda",
+        "5 g"
+      ],
+      [
+        "Maliny",
+        "60 g"
+      ]
+    ],
+    "steps": [
+      "Cottage, kakao, banán a jogurt rozmixuj úplne dohladka.",
+      "Ochutnaj a podľa potreby doslaď.",
+      "Prelož do pohára a nechaj vychladiť.",
+      "Navrch daj maliny a nasekanú čokoládu."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "pohára",
+    "portionGrams": 353,
+    "batchWeight": 353,
+    "img": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=900&q=85",
+    "source": "SAVOR Original",
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť."
+  },
+  {
+    "id": "raspberry-lemon-baked-oats",
+    "name": "Malinovo-citrónové baked oats s vanilkovým krémom",
+    "kcal": 360,
+    "p": 23,
+    "c": 49,
+    "f": 8,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Breakfast",
+      "High Protein",
+      "Single Serve"
+    ],
+    "photo": "photo-1506084868230-bb9d95c24759",
+    "desc": "Vláčne ovsené cesto s malinami, citrónovou kôrou a vanilkovým jogurtovým krémom.",
+    "ingredients": [
+      [
+        "Ovsené vločky",
+        "35 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Mlieko",
+        "60 ml"
+      ],
+      [
+        "Vanilkový proteín",
+        "15 g"
+      ],
+      [
+        "Maliny",
+        "80 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "60 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C. Vločky, vajce, mlieko, proteín a prášok do pečiva premiešaj.",
+      "Vmiešaj maliny a citrónovú kôru.",
+      "Prelej do malej zapekacej misky a peč 18–22 minút.",
+      "Jogurt premiešaj s vanilkou a podávaj navrch."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "zapekacej misky",
+    "portionGrams": 350,
+    "batchWeight": 350,
+    "img": "https://images.unsplash.com/photo-1506084868230-bb9d95c24759?auto=format&fit=crop&w=900&q=85",
+    "source": "SAVOR Original",
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť."
+  },
+  {
+    "id": "parmesan-green-beans",
+    "name": "Chrumkavé zelené fazuľky s parmezánom z air fryera",
+    "kcal": 190,
+    "p": 10,
+    "c": 18,
+    "f": 9,
+    "time": 15,
+    "tag": "Air Fryer",
+    "cats": [
+      "Air Fryer",
+      "Light & Fresh",
+      "Vegetarian",
+      "Everyday Food"
+    ],
+    "photo": "photo-1476224203421-9ac39bcb3327",
+    "desc": "Zelené fazuľky s cesnakom, parmezánom a chrumkavou citrónovou strúhankou.",
+    "ingredients": [
+      [
+        "Zelené fazuľky",
+        "200 g"
+      ],
+      [
+        "Parmezán",
+        "12 g"
+      ],
+      [
+        "Panko strúhanka",
+        "10 g"
+      ],
+      [
+        "Olivový olej",
+        "3 ml"
+      ],
+      [
+        "Cesnakový prášok",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Fazuľky osušíš a premiešaj s olejom, cesnakom a korením.",
+      "Vlož do air fryera pri 190 °C na 8–10 minút a v polovici pretrep.",
+      "Posyp parmezánom a panko strúhankou a dopekaj ešte 2–3 minúty.",
+      "Dokonči citrónovou kôrou."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 226,
+    "batchWeight": 226,
+    "img": "https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=900&q=85",
+    "source": "SAVOR Original",
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť."
+  },
+  {
+    "id": "strawberry-basil-cottage",
+    "name": "Jahodový šalát s cottage, bazalkou a balsamicom",
+    "kcal": 275,
+    "p": 23,
+    "c": 27,
+    "f": 9,
+    "time": 10,
+    "tag": "Light & Fresh",
+    "cats": [
+      "Light & Fresh",
+      "High Protein",
+      "Sweet & Savory",
+      "Everyday Food"
+    ],
+    "photo": "photo-1505253716362-afaea1d3d1af",
+    "desc": "Sladké jahody, krémový cottage, uhorka, bazalka a balzamikový dressing s pistáciami.",
+    "ingredients": [
+      [
+        "Cottage cheese",
+        "150 g"
+      ],
+      [
+        "Jahody",
+        "150 g"
+      ],
+      [
+        "Uhorka",
+        "100 g"
+      ],
+      [
+        "Rukola",
+        "25 g"
+      ],
+      [
+        "Pistácie",
+        "8 g"
+      ],
+      [
+        "Balzamikový ocot",
+        "8 ml"
+      ],
+      [
+        "Bazalka",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "Jahody nakrájaj na štvrtiny a uhorku na tenké plátky.",
+      "Na tanier rozlož rukolu, uhorku a jahody.",
+      "Pridaj cottage, bazalku a pistácie.",
+      "Pokvapkaj balsamicom a dochuť čiernym korením."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "veľkej misky",
+    "portionGrams": 446,
+    "batchWeight": 446,
+    "img": "https://images.unsplash.com/photo-1505253716362-afaea1d3d1af?auto=format&fit=crop&w=900&q=85",
+    "source": "SAVOR Original",
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť."
   }
 ]
