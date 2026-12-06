@@ -12172,5 +12172,85 @@
     "batchWeight": 173,
     "nutritionStatus": "Orientačný prepočet z uvedených gramáží a generických nutričných hodnôt.",
     "photo": "Eating Bird Food · banana bread baked oatmeal"
+  },
+  {
+    "id": "savor-lotus-biscoff-protein-mini-cheesecake",
+    "name": "Lotus Biscoff protein mini cheesecake",
+    "kcal": 305,
+    "p": 35,
+    "c": 29.5,
+    "f": 5.8,
+    "time": 35,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Single Serve",
+      "High Protein",
+      "Cheesecake"
+    ],
+    "img": "https://images.deliveryhero.io/image/talabat/MenuItems/Protein_cheese_cake_lotus639058201646596551.jpg",
+    "desc": "Celý mini pečený cheesecake s Lotus Biscoff korpusom, jemnou vanilkovo-proteínovou náplňou a tenkou vrstvou roztopenej Biscoff nátierky. Krémový stred, karamelová chuť škoricových sušienok a chrumkavý topping.",
+    "ingredients": [
+      [
+        "Lotus Biscoff sušienka",
+        "1 ks (8 g)"
+      ],
+      [
+        "Jablkové pyré, nesladené",
+        "15 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "150 g"
+      ],
+      [
+        "Cream cheese bez tuku",
+        "100 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "15 g"
+      ],
+      [
+        "Sladidlo v prášku",
+        "8 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "2 ml"
+      ],
+      [
+        "Vaječný bielok",
+        "30 g"
+      ],
+      [
+        "Kukuričný škrob",
+        "1,5 g"
+      ],
+      [
+        "Lotus Biscoff nátierka",
+        "5 g"
+      ],
+      [
+        "Lotus Biscoff sušienka, rozdrvená",
+        "½ ks (4 g)"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 165 °C. Malú okrúhlu formu s priemerom približne 10–12 cm vylož papierom na pečenie.",
+      "Jednu Biscoff sušienku rozdrv najemno, premiešaj s jablkovým pyré a natlač na dno formy. Ak je zmes príliš suchá, pridaj pár kvapiek vody.",
+      "V miske metličkou alebo mixérom krátko spoj grécky jogurt, cream cheese, vanilkový proteín, sladidlo, vanilku, bielok a kukuričný škrob. Nemiešaj zbytočne dlho.",
+      "Náplň nalej na sušienkový základ a peč približne 20–25 minút. Okraje majú byť pevné, stred sa môže ešte jemne triasť.",
+      "Nechaj cheesecake úplne vychladnúť a potom ho daj aspoň na 3 hodiny do chladničky, aby stuhol.",
+      "Biscoff nátierku krátko zohrej, rozotri alebo pokvapkaj ňou vrch a posyp polovicou rozdrvenej sušienky."
+    ],
+    "source": "Recept dodaný používateľkou · SAVOR prepočet a úprava gramáží",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "mini cheesecake",
+    "portionGrams": 238,
+    "batchWeight": 238,
+    "nutritionStatus": "Orientačný odhad z generických hodnôt. Skutočné kcal a bielkoviny závisia najmä od konkrétneho gréckeho jogurtu, cream cheese a proteínu; pôvodné tvrdenie 290 kcal / 30 g proteínu nie je overené.",
+    "photo": "Talabat · mini Lotus protein cheesecake"
   }
 ]
