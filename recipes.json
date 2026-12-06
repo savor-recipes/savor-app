@@ -9451,5 +9451,434 @@
     "portionGrams": 430,
     "batchWeight": 1720,
     "nutritionStatus": "Oficiálne hodnoty BBC Good Food na porciu: 342 kcal, 16 g bielkovín, 25 g sacharidov a 17 g tuku. Chlieb na podávanie nie je zahrnutý."
+  },
+  {
+    "id": "fitrecepty-vegan-bean-chili",
+    "name": "Rýchle fazuľové chilli s limetkou a ryžou",
+    "kcal": 400,
+    "p": 25.1,
+    "c": 66,
+    "f": 3.3,
+    "time": 20,
+    "tag": "High Protein",
+    "cats": [
+      "Creative Meals",
+      "Everyday Food",
+      "High Protein"
+    ],
+    "img": "https://www.fitrecepty.sk/static/r/1205/5bqap_thumb.jpg",
+    "desc": "Husté pikantné chilli z čiernej fazule a červenej šošovice. S ryžou a chladivým skyr krémom tvorí kompletné jedlo.",
+    "ingredients": [
+      [
+        "Červená cibuľa",
+        "50 g"
+      ],
+      [
+        "Cesnak",
+        "9 g"
+      ],
+      [
+        "Olivový olej",
+        "7 g"
+      ],
+      [
+        "Chilli korenie",
+        "3 g"
+      ],
+      [
+        "Mletá rímska rasca",
+        "2 g"
+      ],
+      [
+        "Cukor",
+        "1 g"
+      ],
+      [
+        "Krájané paradajky",
+        "200 g"
+      ],
+      [
+        "Čierna fazuľa, scedená",
+        "400 g"
+      ],
+      [
+        "Červená šošovica, suchá",
+        "100 g"
+      ],
+      [
+        "Paradajková passata",
+        "400 g"
+      ],
+      [
+        "Zeleninový vývar",
+        "300 ml"
+      ],
+      [
+        "Limeta, šťava",
+        "15 g"
+      ],
+      [
+        "Ryža, varená",
+        "150 g"
+      ],
+      [
+        "Skyr natural",
+        "240 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Na oleji zmäkni nadrobno nakrájanú cibuľu. Pridaj cesnak, chilli, rímsku rascu a cukor a krátko rozvoňaj.",
+      "Vmiešaj paradajky, prepláchnutú fazuľu, suchú červenú šošovicu a passatu.",
+      "Prilej vývar, prikry a var približne 12–15 minút, kým šošovica zmäkne. Podľa potreby dolej trochu vody.",
+      "Dochuť limetkovou šťavou, soľou a korením. Podávaj s ryžou a skyr krémom, ktorý môžeš ochutiť limetkou a štipkou soli."
+    ],
+    "source": "Fitrecepty.sk · SAVOR úprava",
+    "sourceUrl": "https://www.fitrecepty.sk/recept/rychle-fazulove-chilli-veganske",
+    "yieldCount": 3,
+    "yieldUnit": "porcie",
+    "portionGrams": 626,
+    "batchWeight": 1877,
+    "nutritionStatus": "Orientačný prepočet z hodnôt zdroja; ryža a skyr sú SAVOR doplnenie"
+  },
+  {
+    "id": "fitrecepty-red-lentil-dahl",
+    "name": "Krémový dahl z červenej šošovice s ryžou a skyr",
+    "kcal": 441,
+    "p": 30.3,
+    "c": 42,
+    "f": 14.5,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Creative Meals",
+      "Everyday Food",
+      "High Protein"
+    ],
+    "img": "https://www.fitrecepty.sk/static/r/1180/Jqsdf_thumb.jpg",
+    "desc": "Indický dahl s kurkumou, garam masalou a kokosovým mliekom. Ryža a chladivý skyr z neho spravia sýtejšie kompletné jedlo.",
+    "ingredients": [
+      [
+        "Červená šošovica, suchá",
+        "250 g"
+      ],
+      [
+        "Kokosové mlieko z konzervy",
+        "250 ml"
+      ],
+      [
+        "Cesnak",
+        "6 g"
+      ],
+      [
+        "Kurkuma",
+        "2 g"
+      ],
+      [
+        "Garam masala",
+        "3 g"
+      ],
+      [
+        "Mletá rímska rasca",
+        "1 g"
+      ],
+      [
+        "Voda",
+        "300 ml"
+      ],
+      [
+        "Ryža, varená",
+        "200 g"
+      ],
+      [
+        "Skyr natural",
+        "200 g"
+      ],
+      [
+        "Čerstvý koriander",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Šošovicu dôkladne prepláchni a daj do hrnca s kokosovým mliekom a vodou.",
+      "Pridaj pretlačený cesnak, kurkumu, garam masalu, rímsku rascu a soľ.",
+      "Var na miernom ohni približne 15–18 minút, občas premiešaj a podľa potreby dolej vodu, aby vznikol krémový dahl.",
+      "Podávaj s uvarenou ryžou, kopčekom skyru a koriandrom."
+    ],
+    "source": "Fitrecepty.sk · SAVOR úprava",
+    "sourceUrl": "https://www.fitrecepty.sk/recept/jednoduchy-dahl-z-cervenej-sosovice",
+    "yieldCount": 4,
+    "yieldUnit": "porcie",
+    "portionGrams": 300,
+    "batchWeight": 1200,
+    "nutritionStatus": "Orientačný prepočet z hodnôt zdroja; ryža a skyr sú SAVOR doplnenie"
+  },
+  {
+    "id": "fitrecepty-ginger-tofu-green-beans",
+    "name": "Zázvorové tofu so zelenými fazuľkami a zemiakmi",
+    "kcal": 434,
+    "p": 34.6,
+    "c": 31,
+    "f": 18.1,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Creative Meals",
+      "Everyday Food",
+      "High Protein"
+    ],
+    "img": "https://www.fitrecepty.sk/static/r/1127/5jskG_thumb.jpg",
+    "desc": "Chrumkavé tofu s cesnakom, zázvorom a sójovou omáčkou, doplnené zelenými fazuľkami a varenými zemiakmi.",
+    "ingredients": [
+      [
+        "Tofu, marinované alebo natural",
+        "360 g"
+      ],
+      [
+        "Zelené fazuľky",
+        "300 g"
+      ],
+      [
+        "Cesnak",
+        "9 g"
+      ],
+      [
+        "Sójová omáčka",
+        "30 ml"
+      ],
+      [
+        "Čerstvý zázvor",
+        "10 g"
+      ],
+      [
+        "Zemiaky, varené",
+        "160 g"
+      ],
+      [
+        "Sezam",
+        "5 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Tofu osušíš, nakrájaj na kocky a upeč v air fryeri pri 180 °C približne 10–12 minút, kým bude na povrchu zlatisté.",
+      "Fazuľky daj na panvicu s trochou vody. Pridaj cesnak, nastrúhaný zázvor a sójovú omáčku a restuj, kým zmäknú, ale zostanú pevné.",
+      "Vmiešaj upečené tofu a krátko spolu prehrej.",
+      "Podávaj s varenými zemiakmi a posyp sezamom."
+    ],
+    "source": "Fitrecepty.sk · SAVOR úprava",
+    "sourceUrl": "https://www.fitrecepty.sk/recept/tofu-na-fazulkach-a-zazvore",
+    "yieldCount": 2,
+    "yieldUnit": "porcie",
+    "portionGrams": 435,
+    "batchWeight": 870,
+    "nutritionStatus": "Orientačný prepočet z hodnôt zdroja; zemiaky sú SAVOR doplnenie"
+  },
+  {
+    "id": "fitrecepty-chili-lime-tofu-rice",
+    "name": "Chilli-limetkové tofu s jazmínovou ryžou",
+    "kcal": 415,
+    "p": 33,
+    "c": 31,
+    "f": 18.2,
+    "time": 20,
+    "tag": "High Protein",
+    "cats": [
+      "Creative Meals",
+      "Everyday Food",
+      "High Protein"
+    ],
+    "img": "https://www.fitrecepty.sk/static/r/1144/ezZpB_thumb.jpg",
+    "desc": "Šťavnaté tofu v ostrej limetkovej marináde s cesnakom a srirachou, podávané s jazmínovou ryžou.",
+    "ingredients": [
+      [
+        "Tofu, marinované alebo chilli",
+        "360 g"
+      ],
+      [
+        "Limeta, šťava a kôra",
+        "25 g"
+      ],
+      [
+        "Cesnak",
+        "6 g"
+      ],
+      [
+        "Sójová omáčka",
+        "40 ml"
+      ],
+      [
+        "Sriracha",
+        "15 g"
+      ],
+      [
+        "Jazmínová ryža, varená",
+        "140 g"
+      ],
+      [
+        "Jarná cibuľka",
+        "10 g"
+      ]
+    ],
+    "steps": [
+      "V miske zmiešaj limetkovú šťavu a kôru, pretlačený cesnak, sójovú omáčku a srirachu.",
+      "Tofu nakrájaj na kocky, obaľ v marináde a nechaj pár minút postáť.",
+      "Opekaj na nepriľnavej panvici bez ďalšieho oleja približne 4–6 minút, kým bude tofu zlatisté a omáčka sa naň prichytí.",
+      "Podávaj s jazmínovou ryžou a nasekanou jarnou cibuľkou."
+    ],
+    "source": "Fitrecepty.sk · SAVOR úprava",
+    "sourceUrl": "https://www.fitrecepty.sk/recept/tofu-na-limetke-a-cili-z-5-surovin",
+    "yieldCount": 2,
+    "yieldUnit": "porcie",
+    "portionGrams": 293,
+    "batchWeight": 586,
+    "nutritionStatus": "Orientačný prepočet z hodnôt zdroja; ryža je SAVOR doplnenie"
+  },
+  {
+    "id": "fitrecepty-mushroom-tofu-pita",
+    "name": "Hubové tofu so špenátom a celozrnnou pitou",
+    "kcal": 424,
+    "p": 32.5,
+    "c": 29,
+    "f": 18.5,
+    "time": 15,
+    "tag": "High Protein",
+    "cats": [
+      "Everyday Food",
+      "High Protein",
+      "Creative Meals"
+    ],
+    "img": "https://www.fitrecepty.sk/static/r/1156/ozCz1_thumb.jpg",
+    "desc": "Rýchla panvička z tofu, šampiňónov a baby špenátu s cesnakovo-sójovým dochutením. K tomu celozrnná pita.",
+    "ingredients": [
+      [
+        "Tofu, marinované alebo ázijské",
+        "360 g"
+      ],
+      [
+        "Šampiňóny",
+        "250 g"
+      ],
+      [
+        "Baby špenát",
+        "50 g"
+      ],
+      [
+        "Olivový olej",
+        "5 ml"
+      ],
+      [
+        "Sójová omáčka",
+        "15 ml"
+      ],
+      [
+        "Celozrnná pita",
+        "100 g"
+      ],
+      [
+        "Cesnak",
+        "5 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Tofu rozdrob vidličkou na menšie kúsky.",
+      "Na panvici rozohrej olej, pridaj tofu a približne 2 minúty ho opekaj.",
+      "Pridaj nakrájané šampiňóny a cesnak. Opekaj ďalších 5–7 minút, kým huby pustia vodu a tá sa odparí.",
+      "Vmiešaj špenát a sójovú omáčku, nechaj ho zvädnúť a dochuť korením.",
+      "Podávaj s rozohriatou celozrnnou pitou."
+    ],
+    "source": "Fitrecepty.sk · SAVOR úprava",
+    "sourceUrl": "https://www.fitrecepty.sk/recept/hubove-tofu-zo-4-surovin",
+    "yieldCount": 2,
+    "yieldUnit": "porcie",
+    "portionGrams": 390,
+    "batchWeight": 780,
+    "nutritionStatus": "Orientačný prepočet z hodnôt zdroja; pita je SAVOR doplnenie"
+  },
+  {
+    "id": "fitrecepty-tofu-tzatziki-wrap",
+    "name": "Tofu wrap s domácim tzatziki",
+    "kcal": 334,
+    "p": 25,
+    "c": 26,
+    "f": 13,
+    "time": 15,
+    "tag": "High Protein",
+    "cats": [
+      "Everyday Food",
+      "High Protein",
+      "Creative Meals"
+    ],
+    "img": "https://www.fitrecepty.sk/static/r/1048/lb39t_thumb.jpg",
+    "desc": "Celozrnný wrap s opečeným tofu, chrumkavým šalátom a sviežim domácim tzatziki s kôprom.",
+    "ingredients": [
+      [
+        "Celozrnná tortilla",
+        "45 g"
+      ],
+      [
+        "Tofu, marinované",
+        "100 g"
+      ],
+      [
+        "Červená cibuľa",
+        "20 g"
+      ],
+      [
+        "Olivový olej",
+        "2.5 ml"
+      ],
+      [
+        "Šalátové listy",
+        "15 g"
+      ],
+      [
+        "Grécky jogurt",
+        "50 g"
+      ],
+      [
+        "Šalátová uhorka",
+        "30 g"
+      ],
+      [
+        "Čerstvý kôpor",
+        "2 g"
+      ],
+      [
+        "Cesnakové korenie",
+        "podľa chuti"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Na tzatziki premiešaj grécky jogurt s najemno nastrúhanou uhorkou, kôprom, cesnakovým korením, soľou a čiernym korením.",
+      "Na panvici rozohrej olej a krátko opeč nadrobno nakrájanú červenú cibuľu.",
+      "Tofu popuč vidličkou na kúsky pripomínajúce mleté mäso, pridaj na panvicu a opekaj približne 3 minúty.",
+      "Tortillu potri tzatziki, pridaj šalátové listy a tofu. Zroluj a prekroj na polovicu."
+    ],
+    "source": "Fitrecepty.sk",
+    "sourceUrl": "https://www.fitrecepty.sk/recept/wrap-s-tofu-a-tzatziki",
+    "yieldCount": 1,
+    "yieldUnit": "wrapu",
+    "portionGrams": 267,
+    "batchWeight": 267,
+    "nutritionStatus": "Hodnoty prevzaté z receptu Fitrecepty.sk"
   }
 ]
