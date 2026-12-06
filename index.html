@@ -7327,6 +7327,132 @@ let recipes=[
     "batchWeight": 155,
     "nutritionStatus": "Výživové hodnoty podľa receptovej karty Hayl’s Kitchen; pôvodný výpočet používa konkrétny whey-kazeín proteín a čokoládu. Čas v mikrovlnke závisí od jej výkonu.",
     "photo": "Hayl’s Kitchen · Protein Microwave Lava Cake"
+  },
+  {
+    "id": "savor-lowcal-oreo-cheesecake-bowl",
+    "name": "Low-calorie Oreo cheesecake bowl",
+    "kcal": 231,
+    "p": 27.7,
+    "c": 16.5,
+    "f": 6.3,
+    "time": 5,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Single Serve",
+      "High Protein",
+      "Low Calorie"
+    ],
+    "img": "https://hips.hearstapps.com/hmg-prod/images/cookies-and-cream-cheesecake-bowl-lead-web-307-del099925-6979265feb884.jpg?crop=1xw%3A0.9996419620479771xh%3Bcenter%2Ctop",
+    "desc": "Hustá cheesecake miska s vanilkovým krémom, kúskami Oreo a jemne kyslastým skyr základom.",
+    "ingredients": [
+      [
+        "Skyr natural",
+        "150 g"
+      ],
+      [
+        "Light cream cheese",
+        "30 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "10 g"
+      ],
+      [
+        "Oreo sušienka",
+        "1 ks (11 g)"
+      ],
+      [
+        "Vanilkový extrakt",
+        "¼ ČL"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Skyr premiešaj s light cream cheese, vanilkovým proteínom, vanilkou a sladidlom do hladkého hustého krému.",
+      "Oreo sušienku rozdrv. Väčšiu časť jemne vmiešaj do krému a trochu si nechaj na vrch.",
+      "Krém prelož do misky, posyp zvyškom Oreo a nechaj aspoň 10–15 minút vychladiť, aby zhustol."
+    ],
+    "source": "SAVOR adaptácia inšpirovaná High-Protein Cookies & Cream Cheesecake Bowl · Delish",
+    "sourceUrl": "https://www.delish.com/cooking/recipe-ideas/a70157445/high-protein-cookies-and-cream-cheesecake-bowl-recipe/",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 201,
+    "batchWeight": 201,
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží a bežných nutričných hodnôt; výsledok závisí od značky skyru, light cream cheese a proteínu."
+  },
+  {
+    "id": "savor-lowcal-kinder-overnight-oats",
+    "name": "Low-calorie Kinder Bueno overnight oats",
+    "kcal": 291,
+    "p": 24,
+    "c": 28.8,
+    "f": 7,
+    "time": 5,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "High Protein",
+      "Low Calorie"
+    ],
+    "img": "https://images.aktin.cz/recipe-cover/cover-desktop-retina/kinder-bueno-overnight-oats-3.jpeg?v=1672994355",
+    "desc": "Krémové kakaovo-orieškové overnight oats s vanilkovým skyr krémom a tenkou čokoládovou vrstvou v štýle Kinder Bueno.",
+    "ingredients": [
+      [
+        "Ovsené vločky",
+        "25 g"
+      ],
+      [
+        "Skyr natural",
+        "100 g"
+      ],
+      [
+        "Nesladený mandľový nápoj",
+        "50 ml"
+      ],
+      [
+        "Vanilkový proteín",
+        "10 g"
+      ],
+      [
+        "Kakao",
+        "3 g"
+      ],
+      [
+        "Lieskovoorieškové maslo",
+        "5 g"
+      ],
+      [
+        "Mliečna čokoláda",
+        "5 g"
+      ],
+      [
+        "Lieskové orechy, nasekané",
+        "3 g"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Vločky zmiešaj s kakaom, proteínom, mandľovým nápojom a polovicou skyru. Podľa chuti pridaj sladidlo.",
+      "Zvyšný skyr premiešaj s lieskovoorieškovým maslom a rozotri na ovsenú vrstvu.",
+      "Čokoládu rozpusti v krátkych intervaloch v mikrovlnke a rozotri navrch. Posyp nasekanými lieskovcami.",
+      "Zakry a nechaj v chladničke aspoň 4 hodiny, ideálne cez noc. Ráno nechaj pár minút povoliť a vychutnaj."
+    ],
+    "source": "SAVOR odľahčená adaptácia · inšpirácia Kinder Bueno Overnight Oats · Aktin",
+    "sourceUrl": "https://aktin.cz/kinder-bueno-overnight-oats",
+    "yieldCount": 1,
+    "yieldUnit": "pohára",
+    "portionGrams": 206,
+    "batchWeight": 206,
+    "nutritionStatus": "Orientačný prepočet z gramáží; použité sú generické hodnoty. Makrá sa menia podľa značky proteínu, skyru, lieskovoorieškového masla a čokolády."
   }
 ];let favorites=JSON.parse(localStorage.getItem('savor-favorites')||'[]'),want=JSON.parse(localStorage.getItem('savor-want')||'[]'),shopping=JSON.parse(localStorage.getItem('savor-shopping')||'[]'),viewHistory=JSON.parse(localStorage.getItem('savor-history')||'[]'),savedMode='favorites',currentFilter='All';
 const $=s=>document.querySelector(s);const $$=s=>document.querySelectorAll(s);function persist(){localStorage.setItem('savor-favorites',JSON.stringify(favorites));localStorage.setItem('savor-want',JSON.stringify(want));localStorage.setItem('savor-shopping',JSON.stringify(shopping));localStorage.setItem('savor-history',JSON.stringify(viewHistory))}function toast(t){let el=$('#toast');el.textContent=t;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),1900)}function byId(id){return recipes.find(r=>r.id===id)}function portionLabel(r){const u=(r.yieldUnit||'').toLowerCase();if(/kúskov|štvorčekov|cookies|muffinov|plackov|slimákov|tartaletiek/.test(u))return '1 kus';if(/lievance/.test(u))return '1 porcia';return '1 porcia'}function card(r){let is=favorites.includes(r.id);return `<article class="recipe" onclick="openRecipe('${r.id}')"><div class="photo"><img src="${r.img}" alt="${r.name}" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('image-missing')"><button class="save ${is?'saved':''}" onclick="event.stopPropagation();toggleFavorite('${r.id}')">${is?'♥':'♡'}</button></div><h3>${r.name}</h3><div class="meta"><span>◷ ${r.time} min</span><span>${r.kcal} kcal / ${portionLabel(r)}</span><span>↗ ${r.p} g protein</span><span>· ${r.yieldCount} ${r.yieldUnit}</span></div><span class="tag">${r.tag}</span></article>`}function renderHome(){let list=recipes.filter(r=>currentFilter==='All'||r.cats.includes(currentFilter)||r.tag===currentFilter||(currentFilter==='Low Calorie'&&r.kcal<=300));$('#homeGrid').innerHTML=list.map(card).join('');$('#sweetGrid').innerHTML=recipes.filter(r=>r.cats.includes('Sweet Treats')).slice(0,4).map(card).join('')}function showPage(p){$$('.page').forEach(x=>x.classList.toggle('active',x.id===p));$$('.navbtn').forEach(x=>x.classList.toggle('active',x.dataset.page===p));if(p==='saved')renderSaved();if(p==='explore')renderExplore();if(p==='kitchen')showKitchen('shopping');window.scrollTo({top:0,behavior:'smooth'})}$$('.navbtn').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));function toggleFavorite(id){favorites=favorites.includes(id)?favorites.filter(x=>x!==id):[...favorites,id];persist();renderHome();renderSaved();toast(favorites.includes(id)?'Added to Favorites':'Removed from Favorites')}function openRecipe(id){let r=byId(id);if(!r)return;viewHistory=[id,...viewHistory.filter(x=>x!==id)].slice(0,20);persist();$('#recipeDetail').innerHTML=`<img class="detailphoto" src="${r.img}" alt="${r.name}"><div class="eyebrow">${r.tag} · ${r.time} MIN</div><h1 class="detailtitle">${r.name}</h1><p class="muted">${r.desc}</p><div class="stats"><div class="stat"><strong>${r.kcal}</strong><span>kcal / ${portionLabel(r)}</span></div><div class="stat"><strong>${r.p} g</strong><span>bielkoviny</span></div><div class="stat"><strong>${r.time} min</strong><span>celkový čas</span></div></div><div class="portion-note"><strong>Výťažnosť receptu:</strong> ${r.yieldCount} ${r.yieldUnit}. <strong>1 porcia (${portionLabel(r)}):</strong> približne ${r.portionGrams} g.</div><div class="rowactions"><button class="action" onclick="toggleFavorite('${id}')">${favorites.includes(id)?'♥ Saved':'♡ Add to Favorites'}</button><button class="action secondary" onclick="toggleWant('${id}')">＋ Want to Try</button><button class="action secondary" onclick="addIngredients('${id}')">＋ Shopping List</button></div><div class="detail"><h3>Ingredients</h3><ul class="ingredients">${r.ingredients.map((x,i)=>`<li><input type="checkbox" id="ing${i}"><label for="ing${i}">${x[0]} <span class="muted">— ${x[1]}</span></label></li>`).join('')}</ul><h3>Instructions</h3><ol class="steps">${r.steps.map(s=>`<li style="margin-bottom:10px">${s}</li>`).join('')}</ol><h3>Výživové hodnoty</h3><p class="muted">Výživové hodnoty sú prepočítané z uvedených gramáží a všeobecných nutričných hodnôt surovín. Sú orientačné; konkrétne značky, scedenie, tepelné úpravy a skutočná hmotnosť po upečení ich môžu zmeniť. Pri koláčoch a pečive je jedna porcia jeden rovnaký kus z uvedeného počtu.</p><div class="stats"><div class="stat"><strong>${r.kcal}</strong><span>kcal / ${portionLabel(r)}</span></div><div class="stat"><strong>${r.p} g</strong><span>bielkoviny / porcia</span></div><div class="stat"><strong>${r.c} g</strong><span>sacharidy / porcia</span></div></div><div class="nutrition-grid"><div><b>Na 100 g</b><span>${Math.round(r.kcal/r.portionGrams*100)} kcal</span><span>${(r.p/r.portionGrams*100).toFixed(1)} g bielkovín</span><span>${(r.c/r.portionGrams*100).toFixed(1)} g sacharidov</span><span>${(r.f/r.portionGrams*100).toFixed(1)} g tukov</span></div><div><b>Celý recept (${r.yieldCount} porcií)</b><span>${r.kcal*r.yieldCount} kcal</span><span>${(r.p*r.yieldCount).toFixed(1)} g bielkovín</span><span>${(r.c*r.yieldCount).toFixed(1)} g sacharidov</span><span>${(r.f*r.yieldCount).toFixed(1)} g tukov</span></div></div><p class="muted">Zdroj / inšpirácia: <a href="${r.sourceUrl||'#'}" target="_blank" rel="noopener">${r.source}</a>. Recept je SAVOR adaptácia alebo vlastný recept; nejde o doslovný prepis tvorcu. Výživové hodnoty sú orientačné a môžu sa líšiť podľa značiek surovín.</p></div>`;$('#recipeModal').classList.add('open');document.body.style.overflow='hidden'}function closeRecipe(){$('#recipeModal').classList.remove('open');document.body.style.overflow=''}$('#recipeModal').addEventListener('click',e=>{if(e.target.id==='recipeModal')closeRecipe()});function toggleWant(id){want=want.includes(id)?want.filter(x=>x!==id):[...want,id];persist();renderSaved();toast(want.includes(id)?'Added to Want to Try':'Removed from Want to Try')}function renderSaved(){let ids=savedMode==='favorites'?favorites:want;$('#savedGrid').innerHTML=ids.map(byId).filter(Boolean).map(card).join('');$('#savedEmpty').hidden=ids.length>0}$$('[data-saved]').forEach(b=>b.addEventListener('click',()=>{savedMode=b.dataset.saved;$$('[data-saved]').forEach(x=>x.classList.toggle('active',x===b));renderSaved()}));function addIngredients(id){let r=byId(id);r.ingredients.forEach(x=>{let label=x[0]+' — '+x[1];if(!shopping.some(s=>s.label===label))shopping.push({label,done:false})});persist();toast('Ingredients added to Shopping List');closeRecipe()}function renderExplore(){let cal=$('#calFilter').value,prot=$('#proteinFilter').value,time=$('#timeFilter').value;let list=recipes.filter(r=>(cal==='all'||r.kcal<=+cal)&&(prot==='all'||r.p>=+prot)&&(time==='all'||r.time<=+time));$('#exploreGrid').innerHTML=list.map(card).join('');$('#resultCount').textContent=list.length+' recipes'}['calFilter','proteinFilter','timeFilter'].forEach(id=>$('#'+id).addEventListener('change',renderExplore));function renderSearch(){let q=$('#searchInput').value.toLowerCase().trim();let list=recipes.filter(r=>(r.name+' '+r.desc+' '+r.cats.join(' ')+' '+r.ingredients.map(x=>x[0]).join(' ')).toLowerCase().includes(q));$('#searchGrid').innerHTML=list.map(card).join('');$('#searchCount').textContent=list.length+' recipes'}$('#searchInput').addEventListener('input',renderSearch);$('#homeSearch').addEventListener('keydown',e=>{if(e.key==='Enter'){showPage('search');$('#searchInput').value=e.target.value;renderSearch()}});function filterTo(f){showPage('home');currentFilter=f;$$('#homeChips .chip').forEach(x=>x.classList.toggle('active',x.dataset.filter===f));renderHome()}$$('#homeChips .chip').forEach(b=>b.addEventListener('click',()=>{currentFilter=b.dataset.filter;$$('#homeChips .chip').forEach(x=>x.classList.toggle('active',x===b));renderHome()}));const cats=[['High Protein','↗'],['Light & Fresh','✿'],['Sweet Treats','♡'],['Sweet & Savory','✧'],['Creative Meals','✳'],['Single Serve','◌'],['Air Fryer','♨'],['Everyday Food','⌂'],['Breakfast','☼']];$('#categoryList').innerHTML=cats.map(c=>`<button class="category" onclick="filterTo('${c[0]}')"><b>${c[0]}</b><span>Explore recipes ${c[1]}</span></button>`).join('');function showKitchen(which){let el=$('#kitchenContent');if(which==='shopping'){el.innerHTML=`<div class="sectionhead"><h2>Shopping List</h2><button onclick="shopping=[];persist();showKitchen('shopping')">Clear all</button></div><form class="smallform" onsubmit="addCustom(event)"><input id="customItem" placeholder="Add an item…"><button class="action">Add</button></form><div style="margin-top:15px">${shopping.length?shopping.map((x,i)=>`<label class="listitem"><input type="checkbox" ${x.done?'checked':''} onchange="shopping[${i}].done=this.checked;persist()"><span style="${x.done?'text-decoration:line-through;color:var(--muted)':''}">${x.label}</span><button style="margin-left:auto;border:0;background:none;color:var(--muted)" onclick="shopping.splice(${i},1);persist();showKitchen('shopping')">×</button></label>`).join(''):'<div class="empty">Tvoj nákupný zoznam je zatiaľ prázdny.</div>'}</div>`}else if(which==='history'){el.innerHTML='<div class="sectionhead"><h2>Recently Viewed</h2><button onclick="viewHistory=[];persist();showKitchen(\'history\')">Clear</button></div><div class="grid">'+viewHistory.map(byId).filter(Boolean).map(card).join('')+'</div>'}else if(which==='collections'){el.innerHTML='<h2 class="serif">My Collections</h2><p class="muted">Tvoje vlastné kolekcie doplníme v ďalšej verzii. Zatiaľ môžeš používať Favorites a Want to Try.</p>'}else{el.innerHTML='<h2 class="serif">About SAVOR</h2><p class="muted">SAVOR je tvoja osobná kuchárska inšpirácia. Prototyp v1.5 obsahuje 100 receptov a orientačne prepočítané výživové hodnoty.</p><p class="muted">Recepty sú originálne alebo adaptované. Výživové hodnoty sú orientačné a pred označením ako overené ich treba ešte skontrolovať podľa konkrétnych značiek surovín.</p>'}}function runRecipeHelper(e){e.preventDefault();const raw=$('#helperInput').value.trim().toLocaleLowerCase('sk');const box=$('#helperResults');if(!raw){box.innerHTML='<p class="muted">Najprv napíš aspoň jednu surovinu.</p>';return}const terms=raw.split(/[,;]+/).map(x=>x.trim()).filter(Boolean);const ranked=recipes.map(r=>{const hay=(r.name+' '+r.desc+' '+r.ingredients.map(x=>x[0]).join(' ')).toLocaleLowerCase('sk');const score=terms.reduce((n,t)=>n+(hay.includes(t)?1:0),0);return {r,score}}).filter(x=>x.score>0).sort((a,b)=>b.score-a.score).slice(0,6);box.innerHTML=ranked.length?ranked.map(x=>card(x.r)).join(''):'<p class="muted">Nenašla som presnú zhodu. Skús inú surovinu alebo všeobecnejší výraz.</p>'}$('#helperForm').addEventListener('submit',runRecipeHelper);function addCustom(e){e.preventDefault();let v=$('#customItem').value.trim();if(v){shopping.push({label:v,done:false});persist();showKitchen('shopping')}}$('#themeBtn').addEventListener('click',()=>{document.body.classList.toggle('dark');localStorage.setItem('savor-theme',document.body.classList.contains('dark')?'dark':'light');$('#themeBtn').textContent=document.body.classList.contains('dark')?'☀':'☾'});if(localStorage.getItem('savor-theme')==='dark'){document.body.classList.add('dark');$('#themeBtn').textContent='☀'}$('#profileBtn').addEventListener('click',()=>toast('Profil a synchronizáciu doplníme neskôr.'));renderHome();renderExplore();renderSearch();
