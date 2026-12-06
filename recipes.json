@@ -12256,10 +12256,10 @@
   {
     "id": "savor-birthday-cake-cookie-dough",
     "name": "Birthday cake protein cookie dough",
-    "kcal": 315,
-    "p": 32,
-    "c": 34,
-    "f": 6,
+    "kcal": 285,
+    "p": 30,
+    "c": 29,
+    "f": 5,
     "time": 5,
     "tag": "High Protein",
     "cats": [
@@ -12272,7 +12272,7 @@
     "ingredients": [
       [
         "Instantné ovsené vločky",
-        "25 g"
+        "20 g"
       ],
       [
         "Sójový proteín, vanilkový",
@@ -12280,11 +12280,11 @@
       ],
       [
         "Arašidový prášok",
-        "10 g"
+        "8 g"
       ],
       [
         "Grécky jogurt 0 %",
-        "35 g"
+        "40 g"
       ],
       [
         "Nesladené mandľové mlieko",
@@ -12292,11 +12292,11 @@
       ],
       [
         "Biela čokoláda, nasekaná",
-        "8 g"
+        "5 g"
       ],
       [
         "Farebná posýpka",
-        "5 g"
+        "3 g"
       ],
       [
         "Vanilka",
@@ -12318,18 +12318,18 @@
     "sourceUrl": "",
     "yieldCount": 1,
     "yieldUnit": "misky",
-    "portionGrams": 128,
-    "batchWeight": 128,
-    "nutritionStatus": "Orientačný odhad; závisí od značky sójového proteínu, arašidového prášku, jogurtu a čokolády. Pôvodné makrá 275 kcal / 30 g proteínu sa bez presných značiek nedajú potvrdiť.",
+    "portionGrams": 116,
+    "batchWeight": 116,
+    "nutritionStatus": "Upravený orientačný odhad po miernom znížení niektorých gramáží; skontrolovať podľa konkrétnych značiek a surovín.",
     "photo": ""
   },
   {
     "id": "savor-white-chocolate-jam-oats",
     "name": "White chocolate & berry jam protein oats",
-    "kcal": 355,
-    "p": 38,
-    "c": 39,
-    "f": 5,
+    "kcal": 320,
+    "p": 36,
+    "c": 35,
+    "f": 4,
     "time": 8,
     "tag": "High Protein",
     "cats": [
@@ -12343,11 +12343,11 @@
     "ingredients": [
       [
         "Instantné ovsené vločky",
-        "35 g"
+        "30 g"
       ],
       [
         "Vanilkový proteín",
-        "25 g"
+        "22 g"
       ],
       [
         "Biely skyr alebo grécky jogurt",
@@ -12359,15 +12359,15 @@
       ],
       [
         "Bieločokoládový proteínový puding alebo custard prášok",
-        "10 g"
+        "5 g"
       ],
       [
         "Ovocný džem",
-        "20 g"
+        "15 g"
       ],
       [
         "Biela čokoláda",
-        "5 g"
+        "3 g"
       ],
       [
         "Vanilka",
@@ -12384,18 +12384,18 @@
     "sourceUrl": "",
     "yieldCount": 1,
     "yieldUnit": "misky",
-    "portionGrams": 295,
-    "batchWeight": 295,
-    "nutritionStatus": "Orientačný odhad. Upravené množstvo skyru a custard prášku, preto sa makrá líšia od pôvodného príspevku; over podľa konkrétneho proteínu a džemu.",
+    "portionGrams": 275,
+    "batchWeight": 275,
+    "nutritionStatus": "Upravený orientačný odhad po miernom znížení niektorých gramáží; skontrolovať podľa konkrétnych značiek a surovín.",
     "photo": ""
   },
   {
     "id": "savor-cookie-dough-bake",
     "name": "Warm chocolate chip cookie dough bake",
-    "kcal": 330,
-    "p": 31,
-    "c": 32,
-    "f": 9,
+    "kcal": 300,
+    "p": 30,
+    "c": 28,
+    "f": 7,
     "time": 20,
     "tag": "High Protein",
     "cats": [
@@ -12408,7 +12408,7 @@
     "ingredients": [
       [
         "Vanilkový proteín",
-        "30 g"
+        "28 g"
       ],
       [
         "Grécky jogurt 0 %",
@@ -12416,15 +12416,15 @@
       ],
       [
         "Ovsená múka",
-        "15 g"
+        "12 g"
       ],
       [
         "Čokoládové kúsky",
-        "18 g"
+        "12 g"
       ],
       [
         "Vanilkový pudingový prášok",
-        "8 g"
+        "6 g"
       ],
       [
         "Nesladené mandľové mlieko",
@@ -12454,18 +12454,18 @@
     "sourceUrl": "",
     "yieldCount": 1,
     "yieldUnit": "zapekacej misky",
-    "portionGrams": 169,
-    "batchWeight": 169,
-    "nutritionStatus": "Orientačný odhad; pôvodný recept neuvádzal presnú hmotnosť proteínovej odmerky ani múku, preto bola receptúra doplnená a makrá prepočítané orientačne.",
+    "portionGrams": 156,
+    "batchWeight": 156,
+    "nutritionStatus": "Upravený orientačný odhad po miernom znížení niektorých gramáží; skontrolovať podľa konkrétnych značiek a surovín.",
     "photo": ""
   },
   {
     "id": "savor-pea-gnocchi-lemon-cottage",
     "name": "Hráškové gnocchi s citrónovým cottage krémom",
-    "kcal": 425,
-    "p": 27,
-    "c": 62,
-    "f": 7,
+    "kcal": 390,
+    "p": 26,
+    "c": 55,
+    "f": 6,
     "time": 30,
     "tag": "Creative",
     "cats": [
@@ -12479,11 +12479,11 @@
     "ingredients": [
       [
         "Hrášok, varený a scedený",
-        "150 g"
+        "130 g"
       ],
       [
         "Hladká múka",
-        "65 g"
+        "55 g"
       ],
       [
         "Cottage cheese",
@@ -12491,7 +12491,7 @@
       ],
       [
         "Parmezán",
-        "8 g"
+        "5 g"
       ],
       [
         "Citrónová šťava a kôra",
@@ -12526,18 +12526,18 @@
     "sourceUrl": "",
     "yieldCount": 1,
     "yieldUnit": "porcie",
-    "portionGrams": 368,
-    "batchWeight": 368,
-    "nutritionStatus": "Orientačný odhad pre jednu porciu. Pôvodný nápad uvádzal 2 šálky hrášku a 1 šálku múky bez omáčky; SAVOR verzia je zmenšená na jednu porciu a doplnená o cottage krém.",
+    "portionGrams": 330,
+    "batchWeight": 330,
+    "nutritionStatus": "Upravený orientačný odhad po miernom znížení niektorých gramáží; skontrolovať podľa konkrétnych značiek a surovín.",
     "photo": ""
   },
   {
     "id": "savor-egg-sandwich",
     "name": "Vajíčkový breakfast sandwich so syrom a šunkou",
-    "kcal": 420,
-    "p": 31,
-    "c": 27,
-    "f": 19,
+    "kcal": 385,
+    "p": 30,
+    "c": 24,
+    "f": 16,
     "time": 12,
     "tag": "High Protein",
     "cats": [
@@ -12558,7 +12558,7 @@
       ],
       [
         "Hladká múka",
-        "15 g"
+        "12 g"
       ],
       [
         "Kypriaci prášok",
@@ -12566,15 +12566,15 @@
       ],
       [
         "Eidam 30 %",
-        "30 g"
+        "25 g"
       ],
       [
         "Šunka",
-        "30 g"
+        "25 g"
       ],
       [
         "Zelenina a šalát",
-        "150 g"
+        "180 g"
       ],
       [
         "Soľ a čierne korenie",
@@ -12592,9 +12592,9 @@
     "sourceUrl": "",
     "yieldCount": 1,
     "yieldUnit": "sendviča",
-    "portionGrams": 310,
-    "batchWeight": 310,
-    "nutritionStatus": "Orientačný odhad; použité 2 vajcia celkovo, 30 g eidamu a 30 g šunky. Kcal sa zmenia podľa druhu šunky, syra a veľkosti vajec.",
+    "portionGrams": 300,
+    "batchWeight": 300,
+    "nutritionStatus": "Upravený orientačný odhad po miernom znížení niektorých gramáží; skontrolovať podľa konkrétnych značiek a surovín.",
     "photo": ""
   }
 ]
