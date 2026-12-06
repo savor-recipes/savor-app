@@ -13,7 +13,7 @@
       "Single Serve",
       "High Protein"
     ],
-    "img": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=900&q=85",
+    "img": "https://res.cloudinary.com/solin-fitness/image/upload/c_scale%2Cw_500%2Cq_auto%2Cf_auto/single-meal-images/i09lgmzvbvilwafh3vqn",
     "desc": "Teplý čokoládový koláčik s mäkkým, vláčnym stredom. Hotový za pár minút.",
     "ingredients": [
       [
@@ -52,12 +52,12 @@
       "Vlož do mikrovlnky približne na 60–90 sekúnd. Čas uprav podľa výkonu, aby koláčik nevyschol.",
       "Nechaj krátko postáť a podávaj ešte teplý."
     ],
-    "source": "SAVOR Original",
+    "source": "SAVOR photo source · Solin",
     "yieldCount": 1,
     "yieldUnit": "hrnčeka",
     "portionGrams": 175,
     "batchWeight": 175,
-    "sourceUrl": "",
+    "sourceUrl": "https://www.solin.stream/recipes/244364/healthy-fluffy-chocolate-protein-mug-cake",
     "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín"
   },
   {
@@ -74,7 +74,7 @@
       "High Protein",
       "Single Serve"
     ],
-    "img": "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=900&q=85",
+    "img": "https://res.cloudinary.com/solin-fitness/image/upload/c_scale%2Cw_800%2Cq_auto%2Cf_auto/single-meal-images/phmqc3crfga6qlqzwb6s",
     "desc": "Krémová jogurtová miska s ovocím a cheesecake náladou.",
     "ingredients": [
       [
@@ -107,12 +107,12 @@
       "Ovocie nakrájaj a poukladaj na jogurt.",
       "Posyp rozdrvenými sušienkami a ihneď podávaj."
     ],
-    "source": "SAVOR Original",
+    "source": "SAVOR photo source · Solin",
     "yieldCount": 1,
     "yieldUnit": "misky",
     "portionGrams": 340,
     "batchWeight": 340,
-    "sourceUrl": "",
+    "sourceUrl": "https://www.solin.stream/recipes/134536/mixed-berry-greek-yogurt-with-fresh-strawberries-and-crunchy-granola",
     "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín"
   },
   {
@@ -129,7 +129,7 @@
       "Everyday Food",
       "High Protein"
     ],
-    "img": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=900&q=85",
+    "img": "https://images.ctfassets.net/6ilzexksnph5/3Gcqv3GuQJiyi3vTwQFrOU/312226cbe316512b68cf563ab0b4928d/Sticky_Tofu_Bowl.jpg?fit=fill&w=1280",
     "desc": "Chrumkavé tofu v sladko-slanom sezamovom glaze so sviežou zeleninou.",
     "ingredients": [
       [
@@ -167,12 +167,12 @@
       "Zmiešaj sójovú omáčku s medom a trochou vody, pridaj k tofu a nechaj obaliť.",
       "Podávaj s ryžou, uhorkou, sezamom a jarnou cibuľkou."
     ],
-    "source": "SAVOR Original",
+    "source": "SAVOR photo source · Cauldron",
     "yieldCount": 1,
     "yieldUnit": "misky",
     "portionGrams": 344,
     "batchWeight": 344,
-    "sourceUrl": "",
+    "sourceUrl": "https://www.cauldronfoods.co.uk/recipes/sticky-tofu-bowl",
     "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín"
   },
   {
@@ -244,7 +244,7 @@
       "Sweet Treats",
       "Single Serve"
     ],
-    "img": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=900&q=85",
+    "img": "https://belappetit.com/assets/images/1741299454612-rnvm4yrq.webp",
     "desc": "Malé intenzívne čokoládové kúsky s vláčnym stredom.",
     "ingredients": [
       [
@@ -278,12 +278,12 @@
       "Rozdeľ do malých formičiek.",
       "Peč približne 10–13 minút; stred nechaj mierne vláčny."
     ],
-    "source": "SAVOR Original",
+    "source": "SAVOR photo source · Belappetit",
     "yieldCount": 1,
     "yieldUnit": "porcie (4 malé kúsky)",
     "portionGrams": 132,
     "batchWeight": 132,
-    "sourceUrl": "",
+    "sourceUrl": "https://belappetit.com/recipes/bouchees-chocolat-moelleuses",
     "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín"
   },
   {
@@ -299,7 +299,7 @@
       "Everyday Food",
       "Creative Meals"
     ],
-    "img": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=900&q=85",
+    "img": "https://www.healthyfreshmeals.com/cdn/shop/files/GreekSalad_2.jpg?v=1750437776",
     "desc": "Chrumkavý cícer, svieža zelenina a slaný feta syr.",
     "ingredients": [
       [
@@ -337,12 +337,12 @@
       "Pridaj cícer a rozdrobenú fetu.",
       "Dochuti citrónom, olejom, soľou a korením."
     ],
-    "source": "SAVOR Original",
+    "source": "SAVOR photo source · Healthy Fresh Meals",
     "yieldCount": 1,
     "yieldUnit": "veľkej misky",
     "portionGrams": 370,
     "batchWeight": 370,
-    "sourceUrl": "",
+    "sourceUrl": "https://www.healthyfreshmeals.com/products/greek-salad",
     "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín"
   },
   {
@@ -358,7 +358,7 @@
       "Breakfast",
       "High Protein"
     ],
-    "img": "https://images.unsplash.com/photo-1517673132405-a56a62b18caf?w=900&q=85",
+    "img": "https://slimmingviolet.com/wp-content/uploads/2024/09/festive-cinnamon-roll-overnight-oats.png",
     "desc": "Raňajky pripravené večer vopred s chuťou škoricového slimáka.",
     "ingredients": [
       [
@@ -391,12 +391,12 @@
       "Odlož do chladničky aspoň na 4 hodiny, ideálne cez noc.",
       "Ráno premiešaj a podľa potreby pridaj trochu mlieka."
     ],
-    "source": "SAVOR Original",
+    "source": "SAVOR photo source · Slimming Violet",
     "yieldCount": 1,
     "yieldUnit": "pohára",
     "portionGrams": 242,
     "batchWeight": 242,
-    "sourceUrl": "",
+    "sourceUrl": "https://slimmingviolet.com/christmas-overnight-oats-recipes/",
     "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín"
   },
   {
@@ -412,7 +412,7 @@
       "Creative Meals",
       "Everyday Food"
     ],
-    "img": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=900&q=85",
+    "img": "https://jolitayri.com/assets/images/1770964463103-cv09v79q.webp",
     "desc": "Pikantný wrap s chrumkavým karfiolom a sviežim jogurtovým dipom.",
     "ingredients": [
       [
@@ -446,12 +446,12 @@
       "Peč v air fryeri pri 190 °C približne 12–15 minút.",
       "Jogurt dochuť a natri na tortillu. Pridaj šalát a karfiol, zabaľ."
     ],
-    "source": "SAVOR Original",
+    "source": "SAVOR photo source · Jolita Yri",
     "yieldCount": 1,
     "yieldUnit": "wrapu",
     "portionGrams": 310,
     "batchWeight": 310,
-    "sourceUrl": "",
+    "sourceUrl": "https://jolitayri.com/recipes/vegan-buffalo-cauliflower-wraps",
     "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín"
   },
   {
@@ -684,7 +684,7 @@
       "High Protein",
       "Single Serve"
     ],
-    "img": "https://images.unsplash.com/photo-1511715112108-9accf4f3f6b4?w=900&q=85",
+    "img": "https://assets.bonappetit.com/photos/6a0b85bcfe4549180e948f10/1%3A1/w_2560%2Cc_limit/2-ingredient-chocolate-mousse_RECIPE_V2_050626_4651_VOG_final.jpg",
     "desc": "Hustý čokoládový krém z tofu, kakaa a trochy čokolády.",
     "ingredients": [
       [
@@ -723,8 +723,8 @@
       "Čokoládu rozpusti, nechaj minútu vychladnúť a vmixuj do krému.",
       "Rozdeľ do dvoch pohárov a nechaj aspoň 30 minút chladiť."
     ],
-    "source": "SAVOR Adapted · inšpirácia @sofiyuzu",
-    "sourceUrl": "https://www.instagram.com/sofiyuzu/",
+    "source": "SAVOR photo source · Bon Appétit",
+    "sourceUrl": "https://www.bonappetit.com/recipe/2-ingredient-chocolate-mousse",
     "yieldCount": 2,
     "yieldUnit": "pohárov",
     "portionGrams": 126,
@@ -745,7 +745,7 @@
       "Single Serve",
       "Low Calorie"
     ],
-    "img": "https://images.unsplash.com/photo-1506084868230-bb9d95c24759?auto=format&fit=crop&w=900&q=85",
+    "img": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/recipe_pics_v2/medium/easy_baked_custard.jpg",
     "desc": "Jemný mliečny dezert s vanilkou a tenkou zlatistou kôrkou.",
     "ingredients": [
       [
@@ -781,8 +781,8 @@
       "Rozdeľ do 4 zapekacích misiek. Povrch môžeš krátko opáliť horákom alebo zapiecť pod grilom.",
       "Nechaj vychladnúť. Jedna miska je jedna porcia."
     ],
-    "source": "SAVOR Adapted · inšpirácia @sofiyuzu",
-    "sourceUrl": "https://www.instagram.com/sofiyuzu/",
+    "source": "SAVOR photo source · SnapCalorie",
+    "sourceUrl": "https://www.snapcalorie.com/recipes/easy_baked_custard.html",
     "yieldCount": 4,
     "yieldUnit": "misiek",
     "portionGrams": 141,
@@ -802,7 +802,7 @@
       "Sweet Treats",
       "Breakfast"
     ],
-    "img": "https://images.unsplash.com/photo-1607958996333-41aef7caefaa?w=900&q=85",
+    "img": "https://forkedfoodlab.com/_next/image?q=65&url=%2Fimages%2Frecipes%2Ftriple-berry-muffins-1774661657828.webp&w=3840",
     "desc": "Mäkké muffiny s jogurtovým cestom, lesným ovocím a kúskami bielej čokolády.",
     "ingredients": [
       [
@@ -850,8 +850,8 @@
       "Rozdeľ cesto do 8 košíčkov a peč 18–22 minút.",
       "Nechaj vychladnúť. Recept dá 8 muffinov, jeden muffin je jedna porcia."
     ],
-    "source": "SAVOR Adapted · inšpirácia @melies_kitchen",
-    "sourceUrl": "https://www.melieskitchen.com/recipes",
+    "source": "SAVOR photo source · Forked Food Lab",
+    "sourceUrl": "https://forkedfoodlab.com/recipes/triple-berry-muffins",
     "yieldCount": 8,
     "yieldUnit": "muffinov",
     "portionGrams": 71,
@@ -872,7 +872,7 @@
       "Everyday Food",
       "High Protein"
     ],
-    "img": "https://images.unsplash.com/photo-1529042410759-befb1204b468?auto=format&fit=crop&w=900&q=85",
+    "img": "https://media.riverford.co.uk/images/photo-1500x1500-59852c6678fcf7c20eb53f610709bb7f.jpg",
     "desc": "Umami ryža s hubami, edamame a jemným miso dressingom.",
     "ingredients": [
       [
@@ -915,8 +915,8 @@
       "Pridaj ryžu, miso zmes a sezamový olej. Premiešaj a ohrievaj 2–3 minúty.",
       "Rozdeľ na dve rovnaké misky a posyp jarnou cibuľkou a sezamom."
     ],
-    "source": "SAVOR Adapted · inšpirácia @melies_kitchen",
-    "sourceUrl": "https://www.melieskitchen.com/recipes",
+    "source": "SAVOR photo source · Riverford",
+    "sourceUrl": "https://www.riverford.co.uk/recipes/miso-mushroom-edamame-rice",
     "yieldCount": 2,
     "yieldUnit": "porcií",
     "portionGrams": 284,
@@ -940,7 +940,7 @@
       "Everyday Food",
       "High Protein"
     ],
-    "img": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=900&q=85",
+    "img": "https://www.feastingathome.com/wp-content/uploads/2024/02/Korean-Tofu-Bowl-9.jpg",
     "desc": "Pikantné tofu v lesklej omáčke s ryžou a chrumkavou uhorkou.",
     "ingredients": [
       [
@@ -983,8 +983,8 @@
       "Uhorku nakrájaj na tenké plátky a premiešaj s ryžovým octom.",
       "Podávaj s ryžou a uhorkou, posyp sezamom."
     ],
-    "source": "SAVOR Adapted · inšpirácia @melies_kitchen",
-    "sourceUrl": "https://www.melieskitchen.com/recipes",
+    "source": "SAVOR photo source · Feasting at Home",
+    "sourceUrl": "https://www.feastingathome.com/korean-tofu-rice-bowl/",
     "yieldCount": 2,
     "yieldUnit": "porcií",
     "portionGrams": 276,
@@ -1005,7 +1005,7 @@
       "Everyday Food",
       "High Protein"
     ],
-    "img": "https://images.unsplash.com/photo-1532550907401-a500c9a57435?w=900&q=85",
+    "img": "https://www.koolinar.ru/all_image/article/2/2082/article-ac23a277-4fa4-4bba-9e20-3aa5b1225dfb_large.webp",
     "desc": "Šťavnaté kuracie placky s cuketou a sviežim jogurtovo-limetkovým dipom.",
     "ingredients": [
       [
@@ -1048,8 +1048,8 @@
       "Jogurt premiešaj s limetkovou šťavou a koriandrom.",
       "Podávaj 3 placky na porciu s polovicou dipu."
     ],
-    "source": "SAVOR Adapted · inšpirácia @melies_kitchen",
-    "sourceUrl": "https://www.melieskitchen.com/recipes",
+    "source": "SAVOR photo source · Koolinar",
+    "sourceUrl": "https://www.koolinar.ru/article/show/2082/deti-gotovyat-prostye-retsepty-dlya-unyh-povarov-v-kompanii-roditelei",
     "yieldCount": 2,
     "yieldUnit": "porcií (6 placiek)",
     "portionGrams": 257,
@@ -1069,7 +1069,7 @@
       "Creative Meals",
       "Everyday Food"
     ],
-    "img": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=900&q=85",
+    "img": "https://media.lrytas.lt/images/2022/08/24/061224657-d2c4d2db-5ff4-432e-ab94-78d8a0703675.jpg",
     "desc": "Mäkký pečený baklažán v paradajkovej omáčke s fetou a mätou.",
     "ingredients": [
       [
@@ -1112,8 +1112,8 @@
       "Rozdrob fetu na vrch a vráť do rúry na 3 minúty.",
       "Rozdeľ na dve porcie, posyp mätou a podávaj s pitou."
     ],
-    "source": "SAVOR Adapted · inšpirácia @melies_kitchen",
-    "sourceUrl": "https://www.melieskitchen.com/recipes",
+    "source": "SAVOR photo source · Lrytas",
+    "sourceUrl": "https://www.lrytas.lt/skonis/mitybos-abc/2022/08/25/news/gydytoja-patare-kaip-kepti-baklazanus-kad-jie-sugertu-kuo-maziau-riebalu-24338747",
     "yieldCount": 2,
     "yieldUnit": "porcií",
     "portionGrams": 340,
@@ -1201,7 +1201,7 @@
       "Everyday Food",
       "High Protein"
     ],
-    "img": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=900&q=85",
+    "img": "https://media.everyplate.com/w_3840%2Cq_auto%2Cf_auto%2Cc_fill%2Cfl_lossy/hellofresh_s3/image/68d0925e4e46d3e38d0bf778-194f0310.jpeg",
     "desc": "Losos s medovo-sójovou glazúrou, ryžou a sviežou uhorkou.",
     "ingredients": [
       [
@@ -1243,8 +1243,8 @@
       "Uhorku nakrájaj a premiešaj s ryžovým octom.",
       "Ryžu rozdeľ do misiek, pridaj lososa a uhorku. Posyp sezamom a cibuľkou."
     ],
-    "source": "SAVOR Adapted · inšpirácia @melies_kitchen",
-    "sourceUrl": "https://www.melieskitchen.com/recipes",
+    "source": "SAVOR photo source · EveryPlate",
+    "sourceUrl": "https://www.everyplate.com/recipes/seafood-recipes/salmon",
     "yieldCount": 2,
     "yieldUnit": "porcií",
     "portionGrams": 294,
@@ -1461,7 +1461,7 @@
       "Sweet Treats",
       "High Protein"
     ],
-    "img": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=900&q=85",
+    "img": "https://evo-vital.de/cdn/shop/articles/schoko-proteinkuchen_29aa4279-0794-4f6c-a8d6-ca5ffedd60df.png?v=1771441253&width=1100",
     "desc": "Mäkký kakaový koláč s jogurtom, ktorý sa nepresuší pri správnom dopečení.",
     "ingredients": [
       [
@@ -1509,8 +1509,8 @@
       "Peč 22–26 minút. Stred má zostať mierne vláčny; neprepekaj ho.",
       "Po vychladnutí rozdeľ na 8 rovnakých kúskov."
     ],
-    "source": "SAVOR Adapted · inšpirácia @sofiyuzu",
-    "sourceUrl": "https://www.instagram.com/sofiyuzu/",
+    "source": "SAVOR photo source · evoVital",
+    "sourceUrl": "https://evo-vital.de/blogs/news/saftiger-schoko-proteinkuchen",
     "yieldCount": 8,
     "yieldUnit": "kúskov",
     "portionGrams": 59,
@@ -1531,7 +1531,7 @@
       "High Protein",
       "Vegetarian"
     ],
-    "img": "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=900&q=85",
+    "img": "https://images.news.ru/2026/09/07/Ie69T4wzlgsY2SYyDNdlo9f7hxBUhteixfNp0BbS_1200.png",
     "desc": "Chrumkavé placky z cukety a cottage syra s bylinkovým dipom.",
     "ingredients": [
       [
@@ -1569,8 +1569,8 @@
       "Na nepriľnavej panvici opeč 6 menších placiek z oboch strán dozlatista.",
       "Jogurt premiešaj s kôprom a podávaj ako dip. Celá dávka predstavuje dve porcie."
     ],
-    "source": "SAVOR Original · inšpirácia fitness receptami @julikurkova",
-    "sourceUrl": "https://www.instagram.com/julikurkova/",
+    "source": "SAVOR photo source · News.ru",
+    "sourceUrl": "https://news.ru/society/osennij-zavtrak-iz-kabachkov-tvoroga-i-chesnoka-nezhnee-syrnikov-bystree-omleta",
     "yieldCount": 2,
     "yieldUnit": "porcií (6 placiek)",
     "portionGrams": 240,
@@ -1591,7 +1591,7 @@
       "Everyday Food",
       "High Protein"
     ],
-    "img": "https://images.unsplash.com/photo-1547592180-85f173990554?w=900&q=85",
+    "img": "https://tastychuck.com/cdn-cgi/image/fit%3Dcontain%2Cwidth%3D768%2Cquality%3D80%2Cformat%3Dauto/assets/images/1770090585125-vv74sn99.webp",
     "desc": "Grécky korenené kuracie mäso, ryža, zelenina a svieže tzatziki.",
     "ingredients": [
       [
@@ -1638,8 +1638,8 @@
       "Ryžu rozdeľ do dvoch misiek, pridaj kuracie mäso a nakrájanú paradajku.",
       "Doplň tzatziki a podávaj."
     ],
-    "source": "SAVOR Original · inšpirácia @melies_kitchen",
-    "sourceUrl": "https://www.melieskitchen.com/recipes",
+    "source": "SAVOR photo source · TastyChuck",
+    "sourceUrl": "https://tastychuck.com/recipes/greek-chicken-bowl",
     "yieldCount": 2,
     "yieldUnit": "porcií",
     "portionGrams": 360,
@@ -1660,7 +1660,7 @@
       "Everyday Food",
       "High Protein"
     ],
-    "img": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85",
+    "img": "https://cdn11.bigcommerce.com/s-odebi8ye4k/images/stencil/1280x1280/products/162/8924/Beef_and_Broccoli_Bowl_1080__17774.1765472974.png?c=1%3Fimbypass%3Don",
     "desc": "Sladko-slané hovädzie s cesnakom, sójou, brokolicou a ryžou.",
     "ingredients": [
       [
@@ -1702,8 +1702,8 @@
       "Pridaj cesnak, zázvor, sójovú omáčku, med a 2 lyžice vody. Krátko zredukuj.",
       "Podávaj s ryžou a brokolicou, posyp sezamom. Rozdeľ na dve porcie."
     ],
-    "source": "SAVOR Original · inšpirácia svetovými food tvorcami",
-    "sourceUrl": "https://www.instagram.com/melies_kitchen/",
+    "source": "SAVOR photo source · Send a Meal",
+    "sourceUrl": "https://sendameal.com/beef-and-broccoli-bowl/",
     "yieldCount": 2,
     "yieldUnit": "porcií",
     "portionGrams": 300,
@@ -1724,7 +1724,7 @@
       "Low Calorie",
       "Vegetarian"
     ],
-    "img": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=85",
+    "img": "https://chefkochen.com/assets/images/1747505714047-tauthlrh.webp",
     "desc": "Jemná sladkastá mrkvová polievka so zázvorom a jogurtom.",
     "ingredients": [
       [
@@ -1767,8 +1767,8 @@
       "Rozmixuj dohladka, dochuť citrónom a podľa potreby soľou.",
       "Rozdeľ do troch misiek a do každej pridaj lyžicu jogurtu."
     ],
-    "source": "SAVOR Original",
-    "sourceUrl": "https://www.instagram.com/sofiyuzu/",
+    "source": "SAVOR photo source · Chef Kochen",
+    "sourceUrl": "https://chefkochen.com/recipes/moehren-ingwer-suppe-klassisch",
     "yieldCount": 3,
     "yieldUnit": "misiek",
     "portionGrams": 346,
@@ -1787,7 +1787,7 @@
     "cats": [
       "Sweet Treats"
     ],
-    "img": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85",
+    "img": "https://iswari.s3.eu-west-3.amazonaws.com/blog/lhvve2-banana-bread-blondies.jpg",
     "desc": "Vláčne blondies z banánu a bielej fazule s jemnou arašidovou chuťou.",
     "ingredients": [
       [
@@ -1830,8 +1830,8 @@
       "Cesto rozotri do formy a posyp nasekanou čokoládou.",
       "Peč 20–24 minút, nechaj úplne vychladnúť a nakrájaj na 9 rovnakých kúskov."
     ],
-    "source": "SAVOR Adapted · inšpirácia @sofiyuzu",
-    "sourceUrl": "https://www.instagram.com/sofiyuzu/",
+    "source": "SAVOR photo source · Iswari",
+    "sourceUrl": "https://www.iswari.com/es/receta/banana-bread-blondies",
     "yieldCount": 9,
     "yieldUnit": "štvorčekov",
     "portionGrams": 48,
@@ -1985,7 +1985,7 @@
       "Everyday Food",
       "High Protein"
     ],
-    "img": "https://images.unsplash.com/photo-1541519227354-08fa5d50c44d?auto=format&fit=crop&w=900&q=85",
+    "img": "https://yummygusto.com/assets/images/1741295792191-1l31stxl.webp",
     "desc": "Teplý wrap s vajíčkom, špenátom, fetou a jogurtovým dressingom.",
     "ingredients": [
       [
@@ -2023,8 +2023,8 @@
       "Tortillu potri jogurtom, pridaj špenátovú praženicu, fetu a nakrájané sušené paradajky.",
       "Zabaľ a krátko opeč nasucho z oboch strán. Celý wrap je jedna porcia."
     ],
-    "source": "SAVOR Original · inšpirácia @julikurkova",
-    "sourceUrl": "https://www.instagram.com/julikurkova/",
+    "source": "SAVOR photo source · Yummy Gusto",
+    "sourceUrl": "https://yummygusto.com/recipes/spinach-feta-tortilla",
     "yieldCount": 1,
     "yieldUnit": "wrapu",
     "portionGrams": 275,
@@ -2045,7 +2045,7 @@
       "Single Serve",
       "Vegetarian"
     ],
-    "img": "https://images.unsplash.com/photo-1505576399274-565b52d4ac71?auto=format&fit=crop&w=900&q=85",
+    "img": "https://itsonly.recipes/images/recipeimages/crispy-spiced-roasted-chickpeas.webp",
     "desc": "Chrumkavý cícer s údenou paprikou a cesnakom do misky alebo šalátu.",
     "ingredients": [
       [
@@ -2075,8 +2075,8 @@
       "V air fryeri peč pri 190 °C 14–18 minút, každých 5 minút pretrep.",
       "Nechaj 5 minút vychladnúť, vtedy ešte viac schrumkavie. Celé množstvo je rozdelené na dve porcie."
     ],
-    "source": "SAVOR Original",
-    "sourceUrl": "https://www.instagram.com/sofiyuzu/",
+    "source": "SAVOR photo source · ItsOnly Recipes",
+    "sourceUrl": "https://itsonly.recipes/view/crispy-spiced-roasted-chickpeas",
     "yieldCount": 2,
     "yieldUnit": "porcií",
     "portionGrams": 84,
@@ -2098,7 +2098,7 @@
     "cats": [
       "Sweet Treats"
     ],
-    "img": "https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=900&q=85",
+    "img": "https://www.guydemarle.com/rails/active_storage/representations/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNUM2QWc9PSIsImV4cCI6bnVsbCwicHVyIjoibG9ibCJ9fQ==--52111acd241891c16ce36704c57e0291522245c2/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCam9VWTI5dFltbHVaVjl2Y0hScGIyNXpld2c2QzNKbGMybDZaVWtpRFRZd01IZzJNREJlQmpvR1JWUTZER2R5WVhacGRIbEpJZ3REWlc1MFpYSUdPd2RVT2dsamNtOXdTU0lRTmpBd2VEWXdNQ3N3S3pBR093ZFUiLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--929a1958a8630156464b089800ca739f1b4570de/IMG_0408.jpeg",
     "desc": "Malé kakaové košíčky s malinovým krémom a čokoládovou bodkou.",
     "ingredients": [
       [
@@ -2142,8 +2142,8 @@
       "Jogurt rozdeľ do košíčkov, pridaj malinovú vrstvu a tenkú čiarku rozpustenej čokolády.",
       "Odlož na 30 minút do chladničky. Jedna tartaletka je jedna porcia."
     ],
-    "source": "SAVOR Adapted · inšpirácia @melies_kitchen",
-    "sourceUrl": "https://www.melieskitchen.com/recipes",
+    "source": "SAVOR photo source · Guy Demarle",
+    "sourceUrl": "https://www.guydemarle.com/recettes/minis-tartelettes-chocolat-framboise-31701",
     "yieldCount": 6,
     "yieldUnit": "tartaletiek",
     "portionGrams": 62,
@@ -2164,7 +2164,7 @@
       "Everyday Food",
       "High Protein"
     ],
-    "img": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=900&q=85",
+    "img": "https://recipe-images-cdn.mfb.nz/Medium/1abb2480-6e44-4685-a2db-b806190e52c4.jpg",
     "desc": "Rýchle rezance s lososom, miso, limetkou a jarnou cibuľkou.",
     "ingredients": [
       [
@@ -2207,8 +2207,8 @@
       "Pridaj špenát, rezance a omáčku, krátko premiešaj.",
       "Rozdeľ do dvoch misiek a navrch pridaj lososa a jarnú cibuľku."
     ],
-    "source": "SAVOR Adapted · inšpirácia @melies_kitchen",
-    "sourceUrl": "https://www.melieskitchen.com/recipes",
+    "source": "SAVOR photo source · My Food Bag",
+    "sourceUrl": "https://www.myfoodbag.co.nz/recipes/details/3869-Crispy-Skinned-Salmon-with-Miso-Ginger-Noodle-Broth",
     "yieldCount": 2,
     "yieldUnit": "porcií",
     "portionGrams": 195,
@@ -2298,7 +2298,7 @@
       "Creative Meals",
       "High Protein"
     ],
-    "img": "https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=900&q=85",
+    "img": "https://items.waiterio.com/6c5c5cce4d2df3ffa8ba9ff5.jpg",
     "desc": "Kuracie kúsky v jemnej jogurtovo-horčicovej omáčke s ryžou.",
     "ingredients": [
       [
@@ -2341,8 +2341,8 @@
       "Panvicu odstav z prudkého ohňa a vmiešaj jogurt, aby sa nezrazil.",
       "Pridaj kôpor a podávaj s ryžou. Rozdeľ na dve rovnaké porcie."
     ],
-    "source": "SAVOR Adapted · inšpirácia @melies_kitchen",
-    "sourceUrl": "https://www.melieskitchen.com/recipes",
+    "source": "SAVOR photo source · Waiterio",
+    "sourceUrl": "https://serafinos.waiterio.com/ko/order",
     "yieldCount": 2,
     "yieldUnit": "porcií",
     "portionGrams": 301,
@@ -2363,7 +2363,7 @@
       "High Protein",
       "Single Serve"
     ],
-    "img": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=900&q=85",
+    "img": "https://media.self.com/photos/68279793dfb873721c2156ec/1%3A1/w_1365%2Ch_1365%2Cc_limit/Raspberry-protein-cheesecake-cups.jpg",
     "desc": "Malý pečený cheesecake s tvarohom, jogurtom a malinami.",
     "ingredients": [
       [
@@ -2407,8 +2407,8 @@
       "Peč 30–35 minút, stred sa môže mierne triasť. Nechaj vychladnúť a odlož do chladničky.",
       "Celý mini cheesecake je jedna porcia."
     ],
-    "source": "SAVOR Adapted · inšpirácia @sofiyuzu",
-    "sourceUrl": "https://www.instagram.com/sofiyuzu/",
+    "source": "SAVOR photo source · SELF",
+    "sourceUrl": "https://www.self.com/recipe/raspberry-protein-cheesecake-cups",
     "yieldCount": 1,
     "yieldUnit": "mini cheesecaku",
     "portionGrams": 364,
@@ -2429,7 +2429,7 @@
       "High Protein",
       "Single Serve"
     ],
-    "img": "https://images.unsplash.com/photo-1576506295286-5cda18df43e7?w=900&q=85",
+    "img": "https://art.whisk.com/image/upload/fl_progressive%2Ch_600%2Cw_800%2Cc_fill/v1761709797931/recipe/31b524f5e0e033fbe4e1b93605179e06.jpg",
     "desc": "Svieži kôprový dip s kyslými uhorkami, cesnakom a cottage syrom.",
     "ingredients": [
       [
@@ -2468,8 +2468,8 @@
       "Nechaj 10 minút odležať v chladničke.",
       "Rozdeľ do dvoch menších misiek. Podávaj so zeleninou alebo pečenými zemiakmi."
     ],
-    "source": "SAVOR Adapted · inšpirácia @bree.ina (pickle dip)",
-    "sourceUrl": "https://www.instagram.com/bree.ina/",
+    "source": "SAVOR photo source · Samsung Food",
+    "sourceUrl": "https://app.samsungfood.com/recipes/101bbcc9e092e635eba661405627ca37bd02931c4b1",
     "yieldCount": 2,
     "yieldUnit": "porcií",
     "portionGrams": 127,
@@ -2563,7 +2563,7 @@
       "Creative Meals",
       "High Protein"
     ],
-    "img": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85",
+    "img": "https://mindfulchef.imgix.net/recipes/3795/dd083f4b735947b07b6258abb45d2ea7?auto=format&crop=focalpoint&fit=crop&h=1200&q=50&w=1200",
     "desc": "Šťavnaté korenené kuracie kúsky s ryžou, kukuricou a sviežim limetkovým dipom.",
     "ingredients": [
       [
@@ -2610,8 +2610,8 @@
       "Ryžu rozdeľ do dvoch misiek, pridaj kuracie mäso, kukuricu a nadrobno nakrájanú cibuľu.",
       "Navrch daj limetkový jogurt. Každá miska je jedna porcia."
     ],
-    "source": "SAVOR Original · inšpirácia fitness receptami @pzolifts",
-    "sourceUrl": "https://www.instagram.com/pzolifts/",
+    "source": "SAVOR photo source · Mindful Chef",
+    "sourceUrl": "https://www.mindfulchef.com/healthy-recipes/chicken-tinga",
     "yieldCount": 2,
     "yieldUnit": "porcií",
     "portionGrams": 295,
@@ -2632,7 +2632,7 @@
       "Creative Meals",
       "Low Calorie"
     ],
-    "img": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=900&q=85",
+    "img": "https://cdn.aniagotuje.com/pictures/articles/2025/08/84919489-v-1500x1500.jpg",
     "desc": "Ľahké zeleninové placky s chrumkavými okrajmi. Dôležité je poriadne vyžmýkať cuketu.",
     "ingredients": [
       [
@@ -2667,8 +2667,8 @@
       "Dochuť korením a tvor malé placky.",
       "Opekaj na kvalitnej nepriľnavej panvici približne 2–3 minúty z každej strany. Ak treba, použi trochu oleja navyše a započítaj ho."
     ],
-    "source": "SAVOR Adapted · Sofia Yuzu",
-    "sourceUrl": "https://sofiayuzu.com/recipes/low-calorie/zucchini-fritters/",
+    "source": "SAVOR photo source · AniaGotuje",
+    "sourceUrl": "https://aniagotuje.pl/przepis/placki-z-cukinii-i-marchewki",
     "yieldCount": 10,
     "yieldUnit": "plackov",
     "portionGrams": 55,
@@ -3412,7 +3412,7 @@
       "Breakfast",
       "Creative Meals"
     ],
-    "img": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=85",
+    "img": "https://slimmingviolet.com/wp-content/uploads/2024/07/pear-and-blue-cheese-toast.png",
     "desc": "Chrumkavý kváskový toast s jemným cream cheese, karamelizovanou hruškou, výrazným blue cheese a kvapkou medu.",
     "ingredients": [
       [
@@ -3450,12 +3450,12 @@
       "Natri ho cream cheese, poukladaj teplú hrušku a rozdrob blue cheese.",
       "Pridaj med, nasekané orechy a tymián. Podávaj ihneď."
     ],
-    "source": "SAVOR Original",
+    "source": "SAVOR photo source · Slimming Violet",
     "yieldCount": 1,
     "yieldUnit": "toastu",
     "portionGrams": 190,
     "batchWeight": 190,
-    "sourceUrl": "",
+    "sourceUrl": "https://slimmingviolet.com/fall-toast-ideas/",
     "nutritionStatus": "orientačný výpočet podľa generických potravín; značky syrov a chleba menia hodnoty"
   },
   {
@@ -3536,7 +3536,7 @@
       "Creative Meals",
       "Everyday Food"
     ],
-    "img": "https://images.unsplash.com/photo-1505253716362-afaea1d3d1af?auto=format&fit=crop&w=900&q=85",
+    "img": "https://cdn.buchderrezepte.de/images/2236eb61-4b45-4234-934b-3309a2351382_e4a849c7.webp",
     "desc": "Slaný opečený halloumi, šťavnatá broskyňa, rukola a pikantný medovo-citrónový dressing.",
     "ingredients": [
       [
@@ -3582,12 +3582,12 @@
       "Zmiešaj med, citrónovú šťavu a chilli. Jogurt dochuť soľou a citrónom.",
       "Na tanier daj rukolu a uhorku, pridaj broskyňu a halloumi. Pokvapkaj hot honey, pridaj jogurtový dressing a semienka."
     ],
-    "source": "SAVOR Original",
+    "source": "SAVOR photo source · Buch der Rezepte",
     "yieldCount": 1,
     "yieldUnit": "veľkej šalátovej porcie",
     "portionGrams": 351,
     "batchWeight": 351,
-    "sourceUrl": "",
+    "sourceUrl": "https://buchderrezepte.de/grilled-halloumi-peach-salad-kostlicher-genuss/",
     "nutritionStatus": "orientačný výpočet podľa generických potravín; halloumi sa líši podľa značky"
   },
   {
@@ -3604,7 +3604,7 @@
       "Breakfast",
       "Creative Meals"
     ],
-    "img": "https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=900&q=85",
+    "img": "https://www.abelandcole.co.uk/media/4392_54349_x.jpg",
     "desc": "Umami šampiňóny s misom, cesnakom a jemným vajíčkom na chrumkavom toaste.",
     "ingredients": [
       [
@@ -3650,12 +3650,12 @@
       "Miso rozmiešaj so sójovou omáčkou a lyžicou vody, vlej k hubám a krátko premiešaj.",
       "Toast opeč, natri cream cheese, pridaj miso huby a rozpolené vajíčko. Posyp jarnou cibuľkou a sezamom."
     ],
-    "source": "SAVOR Original",
+    "source": "SAVOR photo source · Abel & Cole",
     "yieldCount": 1,
     "yieldUnit": "toastu",
     "portionGrams": 247,
     "batchWeight": 247,
-    "sourceUrl": "",
+    "sourceUrl": "https://www.abelandcole.co.uk/recipes/creamy-miso-mushrooms-on-toast",
     "nutritionStatus": "orientačný výpočet podľa generických potravín"
   },
   {
@@ -3673,7 +3673,7 @@
       "Everyday Food",
       "High Protein"
     ],
-    "img": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=85",
+    "img": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/recipe_pics_v2/medium/moroccan_chicken_with_pistachio_couscous.jpg",
     "desc": "Šťavnaté kuracie kúsky v marhuľovo-horčicovej glazúre s citrónovým kuskusom, pistáciami a bylinkami.",
     "ingredients": [
       [
@@ -3719,12 +3719,12 @@
       "Zmiešaj džem, horčicu, sójovú omáčku a lyžicu vody. Pridaj ku kuraciemu mäsu a krátko povar, aby vznikla lesklá glazúra.",
       "Do kuskusu vmiešaj citrón, nasekanú petržlenovú vňať, uhorku a pistácie. Podávaj s kuracím mäsom."
     ],
-    "source": "SAVOR Original",
+    "source": "SAVOR photo source · SnapCalorie",
     "yieldCount": 1,
     "yieldUnit": "porcie",
     "portionGrams": 390,
     "batchWeight": 390,
-    "sourceUrl": "",
+    "sourceUrl": "https://www.snapcalorie.com/recipes/moroccan_chicken_with_pistachio_couscous.html",
     "nutritionStatus": "orientačný výpočet podľa generických potravín"
   },
   {
@@ -3741,7 +3741,7 @@
       "Creative Meals",
       "Everyday Food"
     ],
-    "img": "https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=900&q=85",
+    "img": "https://jkr-spices.de/cdn/shop/articles/Pfeffer-schwarz.jpg?v=1772012027&width=3000",
     "desc": "Letný šalát s jahodami, krémovou burratou, bazalkou, balsamicom a chrumkavými mandľami.",
     "ingredients": [
       [
@@ -3783,12 +3783,12 @@
       "Do stredu polož burratu a jemne ju natrhni.",
       "Pridaj nasekané mandle, bazalku, olivový olej a balzamikovú redukciu. Dochuť čiernym korením."
     ],
-    "source": "SAVOR Original",
+    "source": "SAVOR photo source · JKR Spices",
     "yieldCount": 1,
     "yieldUnit": "porcie",
     "portionGrams": 334,
     "batchWeight": 334,
-    "sourceUrl": "",
+    "sourceUrl": "https://jkr-spices.de/blogs/rezepte/schwarzer-pfeffer-erdbeer-salat-mit-burrata-und-balsamico",
     "nutritionStatus": "orientačný výpočet podľa generických potravín; burrata a redukcia sa líšia podľa značky"
   },
   {
@@ -3806,7 +3806,7 @@
       "High Protein",
       "Single Serve"
     ],
-    "img": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=85",
+    "img": "https://naoq8gawh7kpd7sm.public.blob.vercel-storage.com/Ovsena%20ka%C5%A1a%20s%20jabukom%20i%20cimetom-y867m53yJUbgPhfUIeFeJaCwXos93J.webp",
     "desc": "Jablkové pečené ovsené vločky s jemným slaným miso-karamelovým toppingom a proteínovým jogurtom.",
     "ingredients": [
       [
@@ -3852,12 +3852,12 @@
       "Peč 18–22 minút, kým stred stuhne, ale zostane vláčny.",
       "Miso rozmiešaj s javorovým sirupom a pár kvapkami teplej vody. Pokvapkaj hotové oats a pridaj grécky jogurt."
     ],
-    "source": "SAVOR Original",
+    "source": "SAVOR photo source · Tvoj Recept",
     "yieldCount": 1,
     "yieldUnit": "zapekacej misky",
     "portionGrams": 318,
     "batchWeight": 318,
-    "sourceUrl": "",
+    "sourceUrl": "https://tvojrecept.com/recepti/ovsena-kasa-s-jabukom-i-cimetom",
     "nutritionStatus": "orientačný výpočet podľa generických potravín; proteínový prášok závisí od značky"
   },
   {
@@ -3874,7 +3874,7 @@
       "Sweet Treats",
       "Single Serve"
     ],
-    "img": "https://images.unsplash.com/photo-1481391319762-47dff72954d9?w=900&q=85",
+    "img": "https://art.whisk.com/image/upload/fl_progressive%2Ch_560%2Cw_560%2Cc_fill%2Cdpr_2.0/v1763017646/recipe/89d3e6af602d2bf6dad9f484d94c0230.jpg",
     "desc": "Medjool datle plnené tahini, obalené v horkej čokoláde a dokončené vločkami soli.",
     "ingredients": [
       [
@@ -3904,12 +3904,12 @@
       "Čokoládu rozpusti a datle zľahka pokvapkaj alebo namoč z jednej strany.",
       "Posyp sezamom a vločkami soli. Daj na 10 minút do chladničky, aby čokoláda stuhla."
     ],
-    "source": "SAVOR Original",
+    "source": "SAVOR photo source · Samsung Food",
     "yieldCount": 1,
     "yieldUnit": "porcie (2 plnené datle)",
     "portionGrams": 70,
     "batchWeight": 70,
-    "sourceUrl": "",
+    "sourceUrl": "https://app.samsungfood.com/recipes/10107b945425b3c52d5a4745360ee8faacef276f0ae",
     "nutritionStatus": "orientačný výpočet podľa generických potravín"
   },
   {
@@ -3977,8 +3977,8 @@
     "portionGrams": 465,
     "batchWeight": 465,
     "img": "https://img.hellofresh.com/f_auto%2Cfl_lossy%2Ch_640%2Cq_auto%2Cw_1200/hellofresh_s3/image/HF_Y24_R18_W52_DE_R26264-1_Main_low-d55f8964.jpg",
-    "source": "SAVOR Original",
-    "sourceUrl": "",
+    "source": "SAVOR photo source · HelloFresh",
+    "sourceUrl": "https://www.hellofresh.ch/recipes/souflaki-poulet-auf-couscous-67c08998fee699bdfef7b92b",
     "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť."
   },
   {
@@ -4041,9 +4041,9 @@
     "yieldUnit": "veľkej misky",
     "portionGrams": 490,
     "batchWeight": 490,
-    "img": "https://d1yfn1dfres2va.cloudfront.net/013/10/d5/10d5baee495321546d79c3e185a6eba0_640m.jpg",
-    "source": "SAVOR Original",
-    "sourceUrl": "",
+    "img": "https://images.getrecipekit.com/20240509153450-thai-20salad-20with-20chilled-20shrimp-20main-20image.jpg?aspect_ratio=1%3A1&quality=90",
+    "source": "SAVOR photo source · Sizzlefish",
+    "sourceUrl": "https://www.sizzlefish.com/blogs/shrimp/thai-shrimp-salad",
     "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť."
   },
   {
@@ -4102,9 +4102,9 @@
     "yieldUnit": "zapekacej porcie",
     "portionGrams": 590,
     "batchWeight": 590,
-    "img": "https://cdn.stoneline.de/media/a1/fd/74/1772179785/zucchini-lasagne.jpg?ts=1772179785",
-    "source": "SAVOR Original",
-    "sourceUrl": "",
+    "img": "https://images.squarespace-cdn.com/content/v1/5d440fe2957e790001e1f04c/1584353992093-NSIEJP84KUF9XM3IQI6Z/D8A5850-1.jpg",
+    "source": "SAVOR photo source · Cashew Kitchen",
+    "sourceUrl": "https://www.cashew-kitchen.com/blogg/mains/vegetarisk-lasagne-keso-zucchini-linser",
     "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť."
   },
   {
@@ -4231,9 +4231,9 @@
     "yieldUnit": "panvičky",
     "portionGrams": 430,
     "batchWeight": 430,
-    "img": "https://tomatobliss.com/cdn/shop/articles/Heirloom_Tom_Shakshouka_2560x2560%402x.jpg?v=1710791798",
-    "source": "SAVOR Original",
-    "sourceUrl": "",
+    "img": "https://jolitighza.com/assets/images/1768401295339-9x3xx8n6.webp",
+    "source": "SAVOR photo source · Jolita Ghza",
+    "sourceUrl": "https://jolitighza.com/recipes/shakshuka-spicy-tomato-eggs",
     "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť."
   },
   {
@@ -4300,9 +4300,9 @@
     "yieldUnit": "veľkej misky",
     "portionGrams": 650,
     "batchWeight": 650,
-    "img": "https://itsonly.recipes/images/recipeimages/tomato-and-white-bean-soup.webp",
-    "source": "SAVOR Original",
-    "sourceUrl": "",
+    "img": "https://theflavoursofkitchen.com/wp-content/uploads/2020/10/Tomato-White-Bean-Soup-3-1136x1536.jpg",
+    "source": "SAVOR photo source · The Flavours of Kitchen",
+    "sourceUrl": "https://theflavoursofkitchen.com/tomato-white-beans-soup/",
     "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť."
   },
   {
@@ -4357,9 +4357,9 @@
     "yieldUnit": "pohára",
     "portionGrams": 353,
     "batchWeight": 353,
-    "img": "https://s.yimg.com/os/en/woman_s_world_418/266e2a34c6a70099ae31c412dfaae978",
-    "source": "SAVOR Original",
-    "sourceUrl": "",
+    "img": "https://storage.googleapis.com/48877118-7272-4a4d-b302-0465d8aa4548/9a5d425c-3196-4474-b987-7759a2214114/5ba4c7b7-975d-4be3-a1db-daeda1ce9eaf.jpg",
+    "source": "SAVOR photo source · Cakey Recipes",
+    "sourceUrl": "https://www.cakeyrecipes.com/cottage-cheese-chocolate-mousse/",
     "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť."
   },
   {
@@ -4474,8 +4474,8 @@
     "portionGrams": 226,
     "batchWeight": 226,
     "img": "https://www.airfryer.club/sites/airfryer.club/files/styles/landscape_864x554/public/assets/image/2026-02/gruene-bohnen-in-parmesan.jpg?h=1e17604f&itok=csO-0y1D",
-    "source": "SAVOR Original",
-    "sourceUrl": "",
+    "source": "SAVOR photo source · Air Fryer Club",
+    "sourceUrl": "https://www.airfryer.club/de/rezepte/gruene-bohnen-mit-parmesan.html",
     "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť."
   },
   {
@@ -4539,5 +4539,644 @@
     "source": "SAVOR Original",
     "sourceUrl": "",
     "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť."
+  },
+  {
+    "id": "shrimp-broccoli-cauliflower",
+    "name": "Ginger-garlic krevety s brokolicou a karfiolovou ryžou",
+    "kcal": 341,
+    "p": 48.4,
+    "c": 19.4,
+    "f": 10.1,
+    "time": 20,
+    "tag": "High Protein",
+    "cats": [
+      "High Protein",
+      "Light & Fresh",
+      "Everyday Food"
+    ],
+    "img": "https://s.yimg.com/ny/api/res/1.2/Ju57NzC9l4fzikIKdqJGpQ--/YXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTk2MDtjZj13ZWJw/https%3A/media.zenfs.com/en/eating_well_articles_946/0dc46878fab432cd50534c3eb72949cc",
+    "desc": "Šťavnaté krevety v zázvorovo-cesnakovej omáčke s brokolicou a jemnou karfiolovou ryžou.",
+    "ingredients": [
+      [
+        "Krevety, surové a očistené",
+        "200 g"
+      ],
+      [
+        "Brokolica",
+        "150 g"
+      ],
+      [
+        "Karfiolová ryža",
+        "150 g"
+      ],
+      [
+        "Sójová omáčka",
+        "10 ml"
+      ],
+      [
+        "Olivový olej",
+        "5 ml"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Čerstvý zázvor",
+        "3 g"
+      ],
+      [
+        "Limeta alebo citrón",
+        "10 ml"
+      ],
+      [
+        "Jarná cibuľka",
+        "10 g"
+      ]
+    ],
+    "steps": [
+      "Karfiol nastrúhaj alebo rozmixuj na zrnká a na panvici ho 4–5 minút podus s lyžicou vody.",
+      "Na druhej panvici zohrej olej, pridaj cesnak a zázvor a krátko rozvoňaj.",
+      "Pridaj krevety a opekaj 2–3 minúty, kým zružovejú a budú nepriehľadné.",
+      "Pridaj brokolicu, sójovú omáčku a trochu vody. Zakry a duste 3–4 minúty, aby brokolica zmäkla, ale zostala svieža.",
+      "Dokonči limetkou a jarnou cibuľkou. Podávaj na karfiolovej ryži."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "veľkej misky",
+    "portionGrams": 541,
+    "batchWeight": 541,
+    "source": "SAVOR Original · inšpirácia high-protein shrimp stir-fry",
+    "sourceUrl": "https://www.diabeticplate.com/lunch/shrimp-broccoli-stir-fry-cauliflower-rice/",
+    "nutritionStatus": "Orientačný výpočet podľa gramáže a generických hodnôt surovín; značky a surový/varený stav môžu hodnoty zmeniť."
+  },
+  {
+    "id": "cod-fish-tacos",
+    "name": "Fish tacos s limetkovou kapustou a jogurtovým dipom",
+    "kcal": 313,
+    "p": 36.5,
+    "c": 29.2,
+    "f": 5.7,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "High Protein",
+      "Light & Fresh",
+      "Creative Meals"
+    ],
+    "img": "https://hips.hearstapps.com/hmg-prod/images/fish-tacos-index-64ca974954d47.jpg?crop=0.567xw%3A1.00xh%3B0.218xw%2C0&resize=1200%3A%2A",
+    "desc": "Ľahké tacos s jemnou treskou, chrumkavou kapustou a sviežim limetkovým jogurtom.",
+    "ingredients": [
+      [
+        "Fileta z tresky",
+        "160 g"
+      ],
+      [
+        "Malé kukuričné tortilly",
+        "50 g"
+      ],
+      [
+        "Červená kapusta",
+        "80 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "40 g"
+      ],
+      [
+        "Paradajková salsa",
+        "40 g"
+      ],
+      [
+        "Limeta",
+        "10 ml"
+      ],
+      [
+        "Olivový olej",
+        "3 ml"
+      ]
+    ],
+    "steps": [
+      "Tresku osušíš, osolíš, okoreníš a pokvapkáš limetkou.",
+      "Na panvici zohrej olej a rybu opeč 3–4 minúty z každej strany podľa hrúbky, kým sa ľahko rozdeľuje na lupienky.",
+      "Kapustu nakrájaj najemno a premiešaj s trochou limetkovej šťavy a soli.",
+      "Jogurt dochuť limetkou, soľou a korením.",
+      "Tortilly zohrej nasucho, naplň rybou, kapustou, salsou a jogurtovým dipom."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "porcie (2 malé tacos)",
+    "portionGrams": 383,
+    "batchWeight": 383,
+    "source": "SAVOR Original · inšpirácia fish tacos",
+    "sourceUrl": "https://www.delish.com/cooking/recipe-ideas/a53296/easy-fish-taco-recipe/",
+    "nutritionStatus": "Orientačný výpočet podľa gramáže a generických hodnôt surovín; konkrétne tortilly a ryby môžu hodnoty zmeniť."
+  },
+  {
+    "id": "turkey-zucchini-boats",
+    "name": "Morčacie cuketové lodičky s paradajkami a mozzarellou",
+    "kcal": 315,
+    "p": 42.5,
+    "c": 17.7,
+    "f": 9,
+    "time": 35,
+    "tag": "High Protein",
+    "cats": [
+      "High Protein",
+      "Light & Fresh",
+      "Everyday Food"
+    ],
+    "img": "https://projectfoodbox.org/hubfs/AI-Generated%20Media/Images/Zucchini%20Boats%20With%20Golden%20Turkey%20Filling%20And%20Fresh%20Basil-1.png",
+    "desc": "Pečená cuketa plnená koreneným morčacím mäsom, paradajkami a tenkou vrstvou roztopenej mozzarelly.",
+    "ingredients": [
+      [
+        "Cuketa",
+        "250 g"
+      ],
+      [
+        "Morčacie mleté mäso, chudé",
+        "120 g"
+      ],
+      [
+        "Passata",
+        "100 g"
+      ],
+      [
+        "Mozzarella light",
+        "25 g"
+      ],
+      [
+        "Cibuľa",
+        "30 g"
+      ],
+      [
+        "Olivový olej",
+        "3 ml"
+      ],
+      [
+        "Bazalka",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 200 °C. Cuketu pozdĺžne rozrež a lyžičkou vydlab stred.",
+      "Vydlabanú dužinu nasekaj. Na panvici zohrej olej, pridaj cibuľu, morčacie mäso a cuketovú dužinu.",
+      "Opekaj, kým mäso nie je prepečené, potom vmiešaj passatu, soľ, korenie a oregano.",
+      "Polovice cukety naplň zmesou, posyp mozzarellou a peč 18–22 minút, kým cuketa zmäkne.",
+      "Dokonči čerstvou bazalkou."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "porcie (2 polovice)",
+    "portionGrams": 530,
+    "batchWeight": 530,
+    "source": "SAVOR Original · inšpirácia turkey zucchini boats",
+    "sourceUrl": "https://projectfoodbox.org/es/recetas/barquitos-de-calabac%C3%ADn-rellenos-al-horno",
+    "nutritionStatus": "Orientačný výpočet podľa gramáže a generických hodnôt surovín; závisí od tučnosti mäsa a mozzarelly."
+  },
+  {
+    "id": "tuna-white-bean-salad",
+    "name": "Tuniakový šalát s bielou fazuľou, uhorkou a citrónom",
+    "kcal": 370,
+    "p": 34,
+    "c": 33,
+    "f": 10,
+    "time": 10,
+    "tag": "High Protein",
+    "cats": [
+      "High Protein",
+      "Light & Fresh",
+      "Everyday Food"
+    ],
+    "img": "https://i.etsystatic.com/59725515/r/il/90655a/6979086110/il_fullxfull.6979086110_mrto.jpg",
+    "desc": "Svieži stredomorský šalát s tuniakom, krémovou bielou fazuľou, chrumkavou uhorkou a citrónovou zálievkou.",
+    "ingredients": [
+      [
+        "Tuniak vo vlastnej šťave, scedený",
+        "100 g"
+      ],
+      [
+        "Biela fazuľa, scedená",
+        "100 g"
+      ],
+      [
+        "Uhorka",
+        "100 g"
+      ],
+      [
+        "Paradajky",
+        "100 g"
+      ],
+      [
+        "Feta",
+        "20 g"
+      ],
+      [
+        "Olivový olej",
+        "5 ml"
+      ],
+      [
+        "Petržlenová vňať",
+        "5 g"
+      ],
+      [
+        "Citrónová šťava",
+        "10 ml"
+      ]
+    ],
+    "steps": [
+      "Tuniaka dôkladne sceď a rozdeľ vidličkou na menšie kúsky.",
+      "Fazuľu opláchni a nechaj odkvapkať. Uhorku a paradajky nakrájaj.",
+      "Všetko spoj v miske, pridaj rozdrobenú fetu a petržlen.",
+      "Olej premiešaj s citrónovou šťavou, čiernym korením a trochou soli. Zálievku vmiešaj do šalátu."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "veľkej misky",
+    "portionGrams": 440,
+    "batchWeight": 440,
+    "source": "SAVOR Original · inšpirácia Mediterranean tuna salad",
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/collection/high-protein-lunch-recipes",
+    "nutritionStatus": "Orientačný výpočet podľa gramáže; hodnoty sa menia podľa tuniaka, fazule a fety."
+  },
+  {
+    "id": "chicken-satay-salad",
+    "name": "Kurací satay šalát s chrumkavou kapustou",
+    "kcal": 355,
+    "p": 42,
+    "c": 22,
+    "f": 11,
+    "time": 20,
+    "tag": "High Protein",
+    "cats": [
+      "High Protein",
+      "Light & Fresh",
+      "Creative Meals"
+    ],
+    "img": "https://media.hellofresh.com/q_100%2Cw_3840%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HFCARC-RC37763-1_Hero_SuperquickGrilledChickenSataySaladBowlsWithTangyPeanutSauceDrizzle_W20-1050-2025_004-1_low_Web-07341b14.jpg",
+    "desc": "Grilované kuracie kúsky, svieža kapusta a mrkva s krémovým arašidovo-limetkovým dressingom.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "120 g"
+      ],
+      [
+        "Biela a červená kapusta",
+        "80 g"
+      ],
+      [
+        "Mrkva",
+        "40 g"
+      ],
+      [
+        "Šalátové listy",
+        "50 g"
+      ],
+      [
+        "Cherry paradajky",
+        "80 g"
+      ],
+      [
+        "Arašidové maslo",
+        "10 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "40 g"
+      ],
+      [
+        "Sójová omáčka",
+        "5 ml"
+      ],
+      [
+        "Limeta",
+        "10 ml"
+      ],
+      [
+        "Olivový olej",
+        "3 ml"
+      ]
+    ],
+    "steps": [
+      "Kuracie prsia nakrájaj na pásiky, ochuť sójovou omáčkou, paprikou a korením.",
+      "Na panvici zohrej olej a kuracie kúsky opeč do úplného prepečenia.",
+      "Kapustu nakrájaj najemno, mrkvu nastrúhaj a paradajky prekroj.",
+      "Arašidové maslo rozmiešaj s jogurtom, limetkou a lyžičkou vody na hladký dressing.",
+      "Zeleninu rozlož do misky, pridaj kuracie mäso a dressing."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "veľkej misky",
+    "portionGrams": 438,
+    "batchWeight": 438,
+    "source": "SAVOR Original · inšpirácia HelloFresh chicken satay salad",
+    "sourceUrl": "https://www.hellofresh.ca/recipes/bols-de-salade-au-poulet-grille-satay-super-rapide-698517ca448b2f56618bad45?locale=fr-CA",
+    "nutritionStatus": "Orientačný výpočet podľa gramáže a generických hodnôt surovín; závisí od použitého arašidového masla."
+  },
+  {
+    "id": "greek-yogurt-chicken-salad",
+    "name": "Krémový kurací šalát s gréckym jogurtom a hroznom",
+    "kcal": 284,
+    "p": 38,
+    "c": 15,
+    "f": 8,
+    "time": 15,
+    "tag": "High Protein",
+    "cats": [
+      "High Protein",
+      "Light & Fresh",
+      "Everyday Food"
+    ],
+    "img": "https://s.lightorangebean.com/media/20240914141229/greek-yogurt-chicken-salad_done-1060x864.png",
+    "desc": "Jemný kurací šalát s jogurtovým dressingom, chrumkavým zelerom a sladkým hroznom. Skvelý do wrapu aj na toast.",
+    "ingredients": [
+      [
+        "Kuracie prsia, upečené",
+        "120 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "60 g"
+      ],
+      [
+        "Červené hrozno",
+        "50 g"
+      ],
+      [
+        "Stopkový zeler",
+        "40 g"
+      ],
+      [
+        "Jablko",
+        "50 g"
+      ],
+      [
+        "Šalátové listy",
+        "60 g"
+      ],
+      [
+        "Dijonská horčica",
+        "5 g"
+      ],
+      [
+        "Citrónová šťava",
+        "10 ml"
+      ],
+      [
+        "Mandle",
+        "8 g"
+      ]
+    ],
+    "steps": [
+      "Upečené kuracie mäso nakrájaj alebo natrhaj na malé kúsky.",
+      "Hrozno prekroj, zeler nakrájaj nadrobno a jablko na malé kocky.",
+      "Jogurt zmiešaj s horčicou, citrónovou šťavou, soľou a čiernym korením.",
+      "Všetko premiešaj, pridaj nasekané mandle a podávaj na šalátových listoch."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "veľkej misky",
+    "portionGrams": 403,
+    "batchWeight": 403,
+    "source": "SAVOR Original · inšpirácia Greek yogurt chicken salad",
+    "sourceUrl": "https://lightorangebean.com/greek-yogurt-chicken-salad/",
+    "nutritionStatus": "Orientačný výpočet podľa gramáže; kuracie mäso je uvedené v upečenom stave."
+  },
+  {
+    "id": "cottage-chicken-flatbread",
+    "name": "Cottage flatbread s kuracím mäsom a rukolou",
+    "kcal": 412,
+    "p": 42,
+    "c": 34,
+    "f": 12,
+    "time": 30,
+    "tag": "High Protein",
+    "cats": [
+      "High Protein",
+      "Everyday Food",
+      "Creative Meals"
+    ],
+    "img": "https://fitgirlcode.nl/beeld/2026/372088-Cottage%20cheese%20flatbread%20met%20kip%20en%20avocado.jpg",
+    "desc": "Mäkký plochý chlieb z cottage syra a vajíčka, doplnený kuracím mäsom, paradajkami a rukolou.",
+    "ingredients": [
+      [
+        "Cottage cheese",
+        "150 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Ovsená múka",
+        "25 g"
+      ],
+      [
+        "Kuracie prsia, upečené",
+        "80 g"
+      ],
+      [
+        "Cherry paradajky",
+        "50 g"
+      ],
+      [
+        "Rukola",
+        "20 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "30 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C a plech vylož papierom na pečenie.",
+      "Cottage rozmixuj s vajíčkom a ovsenou múkou. Zmes rozotri do oválu na plech.",
+      "Peč 18–22 minút, kým okraje jemne zozlatnú a stred sa spevní.",
+      "Kuracie mäso nakrájaj, paradajky prekroj a jogurt dochuť citrónom, soľou a korením.",
+      "Flatbread nechaj krátko vychladnúť, potri jogurtom a oblož kuracím mäsom, paradajkami a rukolou."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "plneného flatbreadu",
+    "portionGrams": 405,
+    "batchWeight": 405,
+    "source": "SAVOR Original · inšpirácia cottage cheese flatbread",
+    "sourceUrl": "https://fitgirlcode.nl/artikel/266068-recept-cottage-cheese-flatbread-met-kip-en-avocado",
+    "nutritionStatus": "Orientačný výpočet podľa gramáže a generických hodnôt surovín; hodnoty závisia od cottage syra a veľkosti vajca."
+  },
+  {
+    "id": "cottage-egg-white-frittata",
+    "name": "Špenátová frittata s cottage a fetou",
+    "kcal": 253,
+    "p": 31,
+    "c": 12,
+    "f": 9,
+    "time": 18,
+    "tag": "High Protein",
+    "cats": [
+      "High Protein",
+      "Light & Fresh",
+      "Breakfast",
+      "Everyday Food"
+    ],
+    "img": "https://www.abelandcole.co.uk/media/4392_54349_x.jpg",
+    "desc": "Nadýchaná vajíčková frittata so špenátom, cottage syrom a trochou fety. Výborná teplá aj studená.",
+    "ingredients": [
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Vaječné bielky",
+        "100 g"
+      ],
+      [
+        "Cottage cheese",
+        "80 g"
+      ],
+      [
+        "Špenát",
+        "60 g"
+      ],
+      [
+        "Cherry paradajky",
+        "70 g"
+      ],
+      [
+        "Feta",
+        "15 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 185 °C. Malú zapekaciu nádobu jemne vytri olejom alebo použi nepriľnavú formu.",
+      "Vajce rozšľahaj s bielkami a cottage syrom.",
+      "Vmiešaj nasekaný špenát a prekrojené paradajky, dochuť korením.",
+      "Zmes nalej do nádoby, navrch rozdrob fetu a peč 14–18 minút, kým stred stuhne."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "frittaty",
+    "portionGrams": 375,
+    "batchWeight": 375,
+    "source": "SAVOR Original",
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný výpočet podľa gramáže a generických hodnôt surovín; závisí od druhu cottage a fety."
+  },
+  {
+    "id": "chicken-zucchini-patties",
+    "name": "Kuracie cuketové placky s kôprovým dipom",
+    "kcal": 261,
+    "p": 37,
+    "c": 8,
+    "f": 9,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "High Protein",
+      "Light & Fresh",
+      "Everyday Food"
+    ],
+    "img": "https://www.koolinar.ru/all_image/article/2/2082/article-ac23a277-4fa4-4bba-9e20-3aa5b1225dfb_large.webp",
+    "desc": "Šťavnaté kuracie placky s cuketou, doplnené sviežim jogurtovo-kôprovým dipom.",
+    "ingredients": [
+      [
+        "Kuracie mleté mäso, chudé",
+        "120 g"
+      ],
+      [
+        "Cuketa, nastrúhaná a vyžmýkaná",
+        "100 g"
+      ],
+      [
+        "Vaječné bielky",
+        "30 g"
+      ],
+      [
+        "Ovsená múka",
+        "15 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "40 g"
+      ],
+      [
+        "Limeta",
+        "5 ml"
+      ],
+      [
+        "Kôpor",
+        "3 g"
+      ],
+      [
+        "Olivový olej",
+        "3 ml"
+      ]
+    ],
+    "steps": [
+      "Cuketu nastrúhaj, osoľ a po pár minútach dôkladne vyžmýkaj.",
+      "Zmiešaj kuracie mäso, cuketu, bielky, ovsenú múku, soľ, korenie a cesnak.",
+      "Vytvaruj 4 malé placky. Opekaj na panvici s olejom 4–5 minút z každej strany, podľa hrúbky až do úplného prepečenia.",
+      "Jogurt zmiešaj s limetkou, kôprom a štipkou soli. Podávaj k plackám."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "porcie (4 placky)",
+    "portionGrams": 316,
+    "batchWeight": 316,
+    "source": "SAVOR Original · inšpirácia chicken zucchini patties",
+    "sourceUrl": "https://www.koolinar.ru/article/show/2082/deti-gotovyat-prostye-retsepty-dlya-yunykh-povarov-v-kompanii-roditelei",
+    "nutritionStatus": "Orientačný výpočet podľa gramáže; závisí od tučnosti mletého kuracieho mäsa."
+  },
+  {
+    "id": "eggplant-feta-chickpeas",
+    "name": "Baklažán s paradajkami, cícerom a fetou",
+    "kcal": 288,
+    "p": 17,
+    "c": 28,
+    "f": 12,
+    "time": 30,
+    "tag": "Light & Fresh",
+    "cats": [
+      "Light & Fresh",
+      "Vegetarian",
+      "Creative Meals"
+    ],
+    "img": "https://media.lrytas.lt/images/2022/08/24/061224657-d2c4d2db-5ff4-432e-ab94-78d8a0703675.jpg",
+    "desc": "Mäkký pečený baklažán s paradajkovou salsou, cícerom a slanou fetou. Výrazné stredomorské chute bez zbytočne komplikovaného postupu.",
+    "ingredients": [
+      [
+        "Baklažán",
+        "180 g"
+      ],
+      [
+        "Passata",
+        "100 g"
+      ],
+      [
+        "Feta",
+        "35 g"
+      ],
+      [
+        "Cícer, scedený",
+        "50 g"
+      ],
+      [
+        "Olivový olej",
+        "4 ml"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Petržlenová vňať",
+        "3 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 200 °C. Baklažán nakrájaj na polovice alebo hrubšie plátky a narež dužinu do mriežky.",
+      "Potri olejom, osoľ a peč 18–22 minút, kým zmäkne.",
+      "Passatu zohrej s cesnakom, cícerom, soľou, korením a oreganom.",
+      "Paradajkovú zmes rozlož na baklažán, rozdrob fetu a vráť do rúry na 5 minút.",
+      "Dokonči petržlenovou vňaťou a citrónovou šťavou."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 375,
+    "batchWeight": 375,
+    "source": "SAVOR Original · inšpirácia pečený baklažán s fetou",
+    "sourceUrl": "https://www.lrytas.lt/skonis/mitybos-abc/2022/08/25/news/gydytoja-patare-kaip-kepti-baklazanus-kad-jie-sugertu-kuo-maziau-riebalu-24338747",
+    "nutritionStatus": "Orientačný výpočet podľa gramáže a generických hodnôt surovín; závisí od fety a scedenia cíceru."
   }
 ]
