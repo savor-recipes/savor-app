@@ -130,7 +130,7 @@
       "Everyday Food",
       "High Protein"
     ],
-    "img": "https://images.unsplash.com/photo-1606756790138-261d2b21cd75?auto=format&fit=crop&w=1000&q=85",
+    "img": "https://images.ctfassets.net/6ilzexksnph5/3Gcqv3GuQJiyi3vTwQFrOU/312226cbe316512b68cf563ab0b4928d/Sticky_Tofu_Bowl.jpg?fit=fill&w=1280",
     "desc": "Chrumkavé tofu v sladko-slanom sezamovom glaze so sviežou zeleninou.",
     "ingredients": [
       [
@@ -175,7 +175,7 @@
     "batchWeight": 344,
     "sourceUrl": "https://www.cauldronfoods.co.uk/recipes/sticky-tofu-bowl",
     "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
-    "photo": "Unsplash · tofu and grain bowls"
+    "photo": "Cauldron · sticky tofu rice bowl"
   },
   {
     "id": "pancakes",
@@ -2899,7 +2899,7 @@
       "Everyday Food",
       "Vegetarian"
     ],
-    "img": "https://images.unsplash.com/photo-1606756790138-261d2b21cd75?auto=format&fit=crop&w=1000&q=85",
+    "img": "https://framerusercontent.com/images/Kxx4oor3PMH92xUaFv1dX3CoAA.webp?height=1024&width=1024",
     "desc": "Chrumkavé tofu, pikantné kimchi, ryža a svieže avokádovo-sezamové toppingy.",
     "ingredients": [
       [
@@ -2952,7 +2952,7 @@
     "portionGrams": 300,
     "batchWeight": 600,
     "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
-    "photo": "Unsplash · tofu and grain bowls"
+    "photo": "Kimchi Cure · tofu kimchi rice bowl"
   },
   {
     "id": "chipotle-chicken-enchiladas",
@@ -10761,10 +10761,11 @@
     "yieldUnit": "zapekacej misky",
     "portionGrams": 297,
     "batchWeight": 297,
-    "img": "https://naoq8gawh7kpd7sm.public.blob.vercel-storage.com/Ovsena%20ka%C5%A1a%20s%20jabukom%20i%20cimetom-y867m53yJUbgPhfUIeFeJaCwXos93J.webp",
+    "img": "https://static.wixstatic.com/media/8f78b1_2444012ab0c04717a7078bcfc5a6cce5~mv2.jpg/v1/fit/w_1000%2Ch_1000%2Cq_80/file.png",
     "source": "SAVOR – vlastný recept, inšpirovaný apple crumble baked oats",
     "sourceUrl": "",
-    "nutritionStatus": "Orientačný odhad z gramáží; skontrolovať podľa značky jogurtu a proteínu."
+    "nutritionStatus": "Orientačný odhad z gramáží; skontrolovať podľa značky jogurtu a proteínu.",
+    "photo": "The Health & Nutrition Coach · apple crumble baked oats"
   },
   {
     "id": "savor-brownie-baked-oats",
@@ -10830,10 +10831,11 @@
     "yieldUnit": "zapekacej misky",
     "portionGrams": 212,
     "batchWeight": 212,
-    "img": "https://feelgoodfoodie.net/wp-content/uploads/2021/02/Baked-Oats-12-1.jpg",
+    "img": "https://www.kwestiasmaku.com/sites/v123.kwestiasmaku.com/files/pieczona-owsianka-brownie-01.jpg",
     "source": "SAVOR – vlastná verzia brownie baked oats",
     "sourceUrl": "",
-    "nutritionStatus": "Orientačný odhad z gramáží; presnosť závisí od proteínu a čokolády."
+    "nutritionStatus": "Orientačný odhad z gramáží; presnosť závisí od proteínu a čokolády.",
+    "photo": "Kwestia Smaku · brownie baked oatmeal with raspberries"
   },
   {
     "id": "savor-strawberry-cheesecake-bowl",
@@ -10952,10 +10954,11 @@
     "yieldUnit": "misky",
     "portionGrams": 176,
     "batchWeight": 176,
-    "img": "https://res.cloudinary.com/solin-fitness/image/upload/c_scale%2Cw_800%2Cq_auto%2Cf_auto/single-meal-images/gmvrm9pcxrp2ygxpt5pe",
+    "img": "https://images.squarespace-cdn.com/content/v1/562d2cdce4b03f1a97381c7f/1641958248765-BG7AX80KMN7Y41MTUALK/Peanut-Butter-Chocolate-Chips-Fruit-Dip-2.jpg",
     "source": "SAVOR – vlastná cookie dough bowl",
     "sourceUrl": "",
-    "nutritionStatus": "Orientačný odhad; závisí od proteínu a arašidového masla."
+    "nutritionStatus": "Orientačný odhad; závisí od proteínu a arašidového masla.",
+    "photo": "Poppy Lea Photography · cookie dough yogurt"
   },
   {
     "id": "savor-blueberry-lemon-cheesecake-baked-bowl",
