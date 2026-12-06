@@ -11021,5 +11021,505 @@
     "source": "SAVOR – vlastný recept, cheesecake baked bowl",
     "sourceUrl": "",
     "nutritionStatus": "Orientačný odhad; závisí od konkrétnych mliečnych výrobkov a proteínu."
+  },
+  {
+    "id": "savor-mini-tiramisu-baked-bowl",
+    "name": "Mini tiramisu baked bowl",
+    "kcal": 191,
+    "p": 24,
+    "c": 20,
+    "f": 3.2,
+    "time": 20,
+    "tag": "Breakfast",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve"
+    ],
+    "desc": "Malá teplá kávovo-kakaová baked bowl s jemným vanilkovým krémom.",
+    "ingredients": [
+      [
+        "Ovsené vločky",
+        "15 g"
+      ],
+      [
+        "Vaječné bielky",
+        "40 g"
+      ],
+      [
+        "Biely skyr",
+        "100 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "30 ml"
+      ],
+      [
+        "Vanilkový proteín",
+        "8 g"
+      ],
+      [
+        "Espresso",
+        "15 ml"
+      ],
+      [
+        "Kakao",
+        "3 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "1 g"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C. Vločky zmiešaj s bielkami, mliekom, proteínom, espressom a práškom do pečiva.",
+      "Prelej do malej zapekacej misky a peč 14–17 minút, aby stred zostal vláčny.",
+      "Skyr premiešaj s trochou vanilky a sladidla, navrstvi na mierne vychladnutý základ a popráš kakaom."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "mini misky",
+    "portionGrams": 200,
+    "batchWeight": 200,
+    "img": "https://sprinkledwithbalance.com/wp-content/uploads/2024/02/white-chocolate-raspberry-baked-oats-15-1024x1536.jpg",
+    "source": "SAVOR – vlastný mini dezertový recept",
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa gramáže a generických nutričných hodnôt; hodnoty sa líšia podľa značky surovín."
+  },
+  {
+    "id": "savor-mini-fudgy-brownie-bowl",
+    "name": "Mini fudgy brownie baked bowl",
+    "kcal": 186,
+    "p": 17,
+    "c": 22,
+    "f": 4.2,
+    "time": 18,
+    "tag": "Breakfast",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve"
+    ],
+    "desc": "Malá čokoládová baked bowl s mäkkým brownie stredom a kakaovou chuťou.",
+    "ingredients": [
+      [
+        "Ovsené vločky",
+        "12 g"
+      ],
+      [
+        "Banán",
+        "35 g"
+      ],
+      [
+        "Vaječné bielky",
+        "40 g"
+      ],
+      [
+        "Biely grécky jogurt 0 %",
+        "50 g"
+      ],
+      [
+        "Čokoládový proteín",
+        "8 g"
+      ],
+      [
+        "Kakao",
+        "4 g"
+      ],
+      [
+        "Horká čokoláda",
+        "3 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "1 g"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C. Banán roztlač a premiešaj s bielkami a jogurtom.",
+      "Vmiešaj vločky, proteín, kakao, prášok do pečiva a sladidlo.",
+      "Prelož do malej zapekacej misky, navrch daj nasekanú čokoládu a peč 12–15 minút. Stred nechaj mierne vláčny."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "mini misky",
+    "portionGrams": 200,
+    "batchWeight": 200,
+    "img": "https://belappetit.com/assets/images/1741299454612-rnvm4yrq.webp",
+    "source": "SAVOR – vlastný mini dezertový recept",
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa gramáže a generických nutričných hodnôt; hodnoty sa líšia podľa značky surovín."
+  },
+  {
+    "id": "savor-mini-apple-crumble-bowl",
+    "name": "Mini apple crumble baked bowl",
+    "kcal": 183,
+    "p": 15,
+    "c": 29,
+    "f": 2.6,
+    "time": 18,
+    "tag": "Breakfast",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve"
+    ],
+    "desc": "Teplé škoricové jablko pod jemnou ovsenou posýpkou a krémovým skyr základom.",
+    "ingredients": [
+      [
+        "Jablko",
+        "90 g"
+      ],
+      [
+        "Ovsené vločky",
+        "17 g"
+      ],
+      [
+        "Vaječné bielky",
+        "30 g"
+      ],
+      [
+        "Biely skyr",
+        "70 g"
+      ],
+      [
+        "Javorový sirup",
+        "4 g"
+      ],
+      [
+        "Škorica",
+        "2 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C. Jablko nakrájaj na malé kocky a premiešaj so škoricou.",
+      "Skyr, bielky, 12 g vločiek a prášok do pečiva premiešaj a daj do malej zapekacej misky.",
+      "Zvyšných 5 g vločiek premiešaj so sirupom, rozlož na jablká a peč 15–18 minút."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "mini misky",
+    "portionGrams": 200,
+    "batchWeight": 200,
+    "img": "https://images.mrcook.app/recipe-image/019c767d-81e0-7df0-93a9-9e973d916591/019c767d-85e2-7d60-a555-5e7a0e0a0660?cacheKey=VGh1LCAxOSBGZWIgMjAyNiAxNToyMTo0OSBHTVQ%3D",
+    "source": "SAVOR – vlastný mini dezertový recept",
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa gramáže a generických nutričných hodnôt; hodnoty sa líšia podľa značky surovín."
+  },
+  {
+    "id": "savor-mini-raspberry-cheesecake-bowl",
+    "name": "Mini raspberry cheesecake bowl",
+    "kcal": 181,
+    "p": 20,
+    "c": 20,
+    "f": 3.8,
+    "time": 7,
+    "tag": "Breakfast",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve"
+    ],
+    "desc": "Malý studený cheesecake dezert s malinami, vanilkovým krémom a chrumkavou sušienkou.",
+    "ingredients": [
+      [
+        "Cottage cheese light",
+        "80 g"
+      ],
+      [
+        "Biely skyr",
+        "70 g"
+      ],
+      [
+        "Maliny",
+        "50 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "5 g"
+      ],
+      [
+        "Maslová sušienka",
+        "6 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Cottage rozmixuj so skyrom, proteínom, citrónovou šťavou a vanilkou do hladkého krému.",
+      "Polovicu malín roztlač na rýchly rozvar a navrstvi na krém.",
+      "Pridaj zvyšné maliny a rozdrvenú sušienku. Podávaj hneď alebo krátko vychlaď."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "mini misky",
+    "portionGrams": 200,
+    "batchWeight": 200,
+    "img": "https://res.cloudinary.com/solin-fitness/image/upload/c_scale%2Cw_800%2Cq_auto%2Cf_auto/single-meal-images/phmqc3crfga6qlqzwb6s",
+    "source": "SAVOR – vlastný mini dezertový recept",
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa gramáže a generických nutričných hodnôt; hodnoty sa líšia podľa značky surovín."
+  },
+  {
+    "id": "savor-mini-cinnamon-roll-baked-bowl",
+    "name": "Mini cinnamon roll baked bowl",
+    "kcal": 170,
+    "p": 19,
+    "c": 21,
+    "f": 2.5,
+    "time": 18,
+    "tag": "Breakfast",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve"
+    ],
+    "desc": "Voňavá škoricová mini baked bowl s jemnou jogurtovou polevou.",
+    "ingredients": [
+      [
+        "Ovsené vločky",
+        "15 g"
+      ],
+      [
+        "Vaječné bielky",
+        "35 g"
+      ],
+      [
+        "Biely skyr",
+        "90 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "20 ml"
+      ],
+      [
+        "Vanilkový proteín",
+        "5 g"
+      ],
+      [
+        "Škorica",
+        "2 g"
+      ],
+      [
+        "Javorový sirup",
+        "4 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C. Vločky, bielky, 60 g skyru, mlieko, proteín a prášok do pečiva premiešaj.",
+      "Cesto prelej do malej zapekacej misky a posyp škoricou zmiešanou so sirupom.",
+      "Peč 14–17 minút. Zvyšných 30 g skyru použi ako krémovú polevu."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "mini misky",
+    "portionGrams": 200,
+    "batchWeight": 200,
+    "img": "https://slimmingviolet.com/wp-content/uploads/2024/09/festive-cinnamon-roll-overnight-oats.png",
+    "source": "SAVOR – vlastný mini dezertový recept",
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa gramáže a generických nutričných hodnôt; hodnoty sa líšia podľa značky surovín."
+  },
+  {
+    "id": "savor-mini-kinder-hazelnut-bowl",
+    "name": "Mini Kinder-style hazelnut dessert bowl",
+    "kcal": 167,
+    "p": 19,
+    "c": 17,
+    "f": 5.2,
+    "time": 5,
+    "tag": "Breakfast",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve"
+    ],
+    "desc": "Lieskovo-orieškový kakaový krém s chrumkavou oblátkou – inšpirovaný chuťou Kinder Bueno.",
+    "ingredients": [
+      [
+        "Biely skyr",
+        "100 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "8 g"
+      ],
+      [
+        "Lieskovce",
+        "5 g"
+      ],
+      [
+        "Kakao",
+        "3 g"
+      ],
+      [
+        "Oblátka",
+        "5 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "20 ml"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Skyr premiešaj s proteínom, kakaom a mliekom do hladkého krému.",
+      "Lieskovce nasekaj najemno a vmiešaj polovicu do krému.",
+      "Navrch rozdrob oblátku a pridaj zvyšné lieskovce."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "mini misky",
+    "portionGrams": 200,
+    "batchWeight": 200,
+    "img": "https://images.aktin.cz/recipe-cover/cover-desktop-retina/kinder-bueno-overnight-oats-3.jpeg?v=1672994355",
+    "source": "SAVOR – vlastný mini dezertový recept",
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa gramáže a generických nutričných hodnôt; hodnoty sa líšia podľa značky surovín."
+  },
+  {
+    "id": "savor-mini-cookie-dough-bowl",
+    "name": "Mini cookie dough yogurt bowl",
+    "kcal": 195,
+    "p": 21,
+    "c": 20,
+    "f": 4.8,
+    "time": 5,
+    "tag": "Breakfast",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve"
+    ],
+    "desc": "Hustý vanilkový krém s kúskami čokolády a jemnou cookie dough chuťou.",
+    "ingredients": [
+      [
+        "Biely skyr",
+        "100 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "8 g"
+      ],
+      [
+        "Ovsená múka",
+        "12 g"
+      ],
+      [
+        "Arašidové maslo",
+        "4 g"
+      ],
+      [
+        "Horká čokoláda",
+        "4 g"
+      ],
+      [
+        "Javorový sirup",
+        "3 g"
+      ],
+      [
+        "Štipka soli",
+        "1 štipka"
+      ]
+    ],
+    "steps": [
+      "Skyr premiešaj s proteínom, ovsenou múkou, arašidovým maslom, sirupom a štipkou soli.",
+      "Nechaj 5 minút postáť, aby krém zhustol.",
+      "Vmiešaj nasekanú čokoládu a podávaj vychladené."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "mini misky",
+    "portionGrams": 200,
+    "batchWeight": 200,
+    "img": "https://www.haylskitchen.com/wp-content/uploads/2021/04/Sensational-Single-Serve-Protein-Cookie-Dough-1-768x1024.jpg",
+    "source": "SAVOR – vlastný mini dezertový recept",
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa gramáže a generických nutričných hodnôt; hodnoty sa líšia podľa značky surovín."
+  },
+  {
+    "id": "savor-mini-blueberry-cheesecake-baked-bowl",
+    "name": "Mini blueberry cheesecake baked bowl",
+    "kcal": 195,
+    "p": 19,
+    "c": 23,
+    "f": 3.4,
+    "time": 18,
+    "tag": "Breakfast",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve"
+    ],
+    "desc": "Malá pečená cheesecake miska s čučoriedkami, citrónom a jemným ovseným základom.",
+    "ingredients": [
+      [
+        "Biely skyr",
+        "90 g"
+      ],
+      [
+        "Cottage cheese light",
+        "50 g"
+      ],
+      [
+        "Ovsené vločky",
+        "10 g"
+      ],
+      [
+        "Vaječné bielky",
+        "30 g"
+      ],
+      [
+        "Čučoriedky",
+        "40 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "5 g"
+      ],
+      [
+        "Citrónová kôra",
+        "1 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "1 g"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 175 °C. Skyr, cottage, vločky, bielky, proteín, citrónovú kôru a prášok do pečiva rozmixuj.",
+      "Vmiešaj väčšinu čučoriedok a prelej do malej zapekacej misky.",
+      "Navrch pridaj zvyšné čučoriedky a peč 14–17 minút, kým okraje stuhnú a stred zostane jemný."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "mini misky",
+    "portionGrams": 200,
+    "batchWeight": 200,
+    "img": "https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?auto=format&fit=crop&w=900&q=85",
+    "source": "SAVOR – vlastný mini dezertový recept",
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa gramáže a generických nutričných hodnôt; hodnoty sa líšia podľa značky surovín."
   }
 ]
