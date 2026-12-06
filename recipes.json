@@ -6267,7 +6267,7 @@
       "Vegetarian",
       "High Protein"
     ],
-    "img": "https://www.lotusfoods.com/cdn/shop/files/crispy-rice-paper-dumplings-square_3_800x.jpg?v=1709672490",
+    "img": "https://myhomemaderecipe.com/assets/images/Crispy-Rice-Paper-Dumplings-with-Tofu-and-Vegetables-hero.jpg?w=480",
     "desc": "Zlatisté, na povrchu chrumkavé a vo vnútri šťavnaté taštičky z ryžového papiera plnené tofu, hubami a zeleninou. Podávajú sa s malou porciou edamame ryže, uhorkou a ostrým chilli-limetkovým dipom – teda ako kompletný obed, nie iba snack.",
     "ingredients": [
       [
@@ -6350,7 +6350,7 @@
     "portionGrams": 642,
     "batchWeight": 642,
     "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží a bežných nutričných hodnôt; ryžový papier a tofu sa líšia podľa značky.",
-    "photo": "Lotus Foods · Crispy Rice Paper Dumplings"
+    "photo": "My Home Made Recipe · Crispy Rice Paper Dumplings with Tofu and Vegetables"
   },
   {
     "id": "miso-tahini-butter-beans-rice",
@@ -6458,7 +6458,7 @@
       "Low Calorie",
       "Vegetarian"
     ],
-    "img": "https://cdn.fitdiary.ro/cdn-cgi/image/width%3D800%2Cquality%3D80%2Cformat%3Dauto/retete-sanatoase/mini-negrese-cu-ciocolata-si-dovlecel.png",
+    "img": "https://www.beko.com/content/dam/bekoglobal/beko-germany/blog/rezepte/zucchini-brownies/Beko_ZucchiniBrownies_Header.png/jcr%3Acontent/renditions/original",
     "desc": "Husté, vláčne čokoládové brownies, v ktorých cuketa funguje ako tajná ingrediencia: dodá vlhkosť a po upečení ju takmer necítiť. Menšie štvorčeky majú intenzívnu kakaovú chuť, no vďaka jogurtu, menšiemu množstvu oleja a cukru sú ľahšou verziou klasiky.",
     "ingredients": [
       [
@@ -6521,6 +6521,6 @@
     "portionGrams": 47,
     "batchWeight": 560,
     "nutritionStatus": "Orientačný prepočet celej dávky podľa uvedených surovín; 1 kus = 1/12 dávky. Hmotnosť po upečení je odhad a môže sa líšiť podľa odparenia vody.",
-    "photo": "FitDiary · Mini Chocolate Zucchini Brownies"
+    "photo": "Beko · Vegane Zucchini-Brownies"
   }
 ]
