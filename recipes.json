@@ -10338,5 +10338,287 @@
     "portionGrams": 389,
     "batchWeight": 389,
     "nutritionStatus": "Orientačný odhad podľa gramáže a generických potravín"
+  },
+  {
+    "id": "savor-mini-berry-skyr-bowl",
+    "name": "Mini berry skyr bowl s ovsenými vločkami",
+    "kcal": 210,
+    "p": 21.5,
+    "c": 25.5,
+    "f": 3.2,
+    "time": 5,
+    "tag": "Breakfast",
+    "cats": [
+      "Breakfast",
+      "Single Serve",
+      "High Protein"
+    ],
+    "img": "https://images.arla.com/recordid/163E8B7B-3030-4ECC-AC8DDC467FEC14D5/picture.jpg?format=jpg&height=530&mode=crop&width=750",
+    "desc": "Malá svieža miska zo skyru, lesného ovocia a chrumkavých vločiek. Rýchla kombinácia bez varenia.",
+    "ingredients": [
+      [
+        "Biely skyr",
+        "100 g"
+      ],
+      [
+        "Lesné ovocie",
+        "60 g"
+      ],
+      [
+        "Ovsené vločky",
+        "10 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "10 g"
+      ],
+      [
+        "Chia semienka",
+        "3 g"
+      ],
+      [
+        "Med",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "Skyr premiešaj s proteínom a trochou vody, aby bol krémový.",
+      "Navrch daj ovocie a ovsené vločky.",
+      "Posyp chia semienkami a dochuť medom."
+    ],
+    "source": "SAVOR – vlastná mini verzia skyr berry bowl",
+    "yieldCount": 1,
+    "yieldUnit": "mini bowl",
+    "portionGrams": 188,
+    "batchWeight": 188,
+    "sourceUrl": "https://mealisa.com/recipes/skyr-berry-breakfast-bowl",
+    "nutritionStatus": "Orientačný prepočet; závisí od značky skyru a proteínu",
+    "photo": "Arla – skyr bowl with blueberry compote"
+  },
+  {
+    "id": "savor-mini-choco-raspberry-cottage-bowl",
+    "name": "Čokoládová cottage bowl s malinami",
+    "kcal": 220,
+    "p": 14.5,
+    "c": 24,
+    "f": 7.2,
+    "time": 5,
+    "tag": "Breakfast",
+    "cats": [
+      "Breakfast",
+      "Single Serve",
+      "Sweet Treats"
+    ],
+    "img": "https://res.cloudinary.com/solin-fitness/image/upload/c_scale%2Cw_800%2Cq_auto%2Cf_auto/single-meal-images/gmvrm9pcxrp2ygxpt5pe",
+    "desc": "Krémový kakaový cottage, kyslasté maliny a jemná ovsená chrumkavosť.",
+    "ingredients": [
+      [
+        "Cottage cheese",
+        "100 g"
+      ],
+      [
+        "Maliny",
+        "60 g"
+      ],
+      [
+        "Ovsené vločky",
+        "10 g"
+      ],
+      [
+        "Kakao",
+        "5 g"
+      ],
+      [
+        "Mandľové plátky",
+        "3 g"
+      ],
+      [
+        "Javorový sirup",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "Cottage rozmixuj alebo dôkladne roztlač s kakaom a javorovým sirupom.",
+      "Prelož do malej misky a pridaj maliny.",
+      "Posyp vločkami a mandľovými plátkami."
+    ],
+    "source": "SAVOR – vlastná mini verzia čokoládového cottage bowl",
+    "yieldCount": 1,
+    "yieldUnit": "mini bowl",
+    "portionGrams": 183,
+    "batchWeight": 183,
+    "sourceUrl": "https://www.solin.stream/recipes/257853/high-protein-chocolate-cottage-cheese-swirl-with-toasted-almonds-and-raspberries",
+    "nutritionStatus": "Orientačný prepočet; hodnoty cottage sa líšia podľa značky",
+    "photo": "Solin – chocolate cottage cheese with raspberries"
+  },
+  {
+    "id": "savor-mini-peach-yogurt-bowl",
+    "name": "Broskyňová jogurtová bowl s chia",
+    "kcal": 210,
+    "p": 14,
+    "c": 27,
+    "f": 5.2,
+    "time": 5,
+    "tag": "Breakfast",
+    "cats": [
+      "Breakfast",
+      "Single Serve"
+    ],
+    "img": "https://media.vogue.fr/photos/699d97afe6c2f170974fb0e4/16%3A9/w_1280%2Cc_limit/2081510191",
+    "desc": "Jemný grécky jogurt s broskyňou, vločkami a chia. Svieža mini miska.",
+    "ingredients": [
+      [
+        "Grécky jogurt 2 %",
+        "120 g"
+      ],
+      [
+        "Broskyňa",
+        "80 g"
+      ],
+      [
+        "Ovsené vločky",
+        "15 g"
+      ],
+      [
+        "Chia semienka",
+        "3 g"
+      ],
+      [
+        "Med",
+        "5 g"
+      ],
+      [
+        "Škorica",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Jogurt daj do misky a premiešaj so škoricou.",
+      "Pridaj nakrájanú broskyňu a ovsené vločky.",
+      "Posyp chia semienkami a pokvapkaj medom."
+    ],
+    "source": "SAVOR – vlastná mini jogurtová bowl",
+    "yieldCount": 1,
+    "yieldUnit": "mini bowl",
+    "portionGrams": 224,
+    "batchWeight": 224,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný prepočet podľa generických surovín",
+    "photo": "Inšpiračná fotografia jogurtovej bowl"
+  },
+  {
+    "id": "savor-mini-apple-cinnamon-bowl",
+    "name": "Jablková cinnamon-roll jogurtová bowl",
+    "kcal": 205,
+    "p": 13,
+    "c": 29,
+    "f": 4.8,
+    "time": 7,
+    "tag": "Breakfast",
+    "cats": [
+      "Breakfast",
+      "Single Serve",
+      "Sweet Treats"
+    ],
+    "img": "https://foodblasts.com/wp-content/uploads/2024/12/Easy-and-Tasty-Cinnamon-Apple-Yogurt-Bowls.jpg",
+    "desc": "Jablko krátko zohriate so škoricou, krémový skyr a pár vločiek s orechmi.",
+    "ingredients": [
+      [
+        "Biely skyr",
+        "100 g"
+      ],
+      [
+        "Jablko",
+        "80 g"
+      ],
+      [
+        "Ovsené vločky",
+        "15 g"
+      ],
+      [
+        "Vlašské orechy",
+        "3 g"
+      ],
+      [
+        "Javorový sirup",
+        "5 g"
+      ],
+      [
+        "Škorica",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Jablko nakrájaj na malé kocky a zohrej na panvici s lyžicou vody a škoricou 3–4 minúty.",
+      "Skyr daj do misky a navrch pridaj teplé jablko.",
+      "Posyp vločkami a nasekanými orechmi, dochuť sirupom."
+    ],
+    "source": "SAVOR – vlastná mini verzia apple cinnamon yogurt bowl",
+    "yieldCount": 1,
+    "yieldUnit": "mini bowl",
+    "portionGrams": 204,
+    "batchWeight": 204,
+    "sourceUrl": "https://foodblasts.com/cinnamon-apple-yogurt-bowls/",
+    "nutritionStatus": "Orientačný prepočet z gramáží; závisí od použitého skyru",
+    "photo": "Food Blasts – cinnamon apple yogurt bowl"
+  },
+  {
+    "id": "savor-mini-mango-coconut-bowl",
+    "name": "Mango-coconut skyr bowl s limetkou",
+    "kcal": 205,
+    "p": 13,
+    "c": 27,
+    "f": 5.4,
+    "time": 5,
+    "tag": "Breakfast",
+    "cats": [
+      "Breakfast",
+      "Single Serve"
+    ],
+    "img": "https://recetteproteine.fr/desserts/images/bowl-proteine-mangue.webp",
+    "desc": "Tropické mango, kokos, limetka a hustý skyr v malej krémovej miske.",
+    "ingredients": [
+      [
+        "Biely skyr",
+        "100 g"
+      ],
+      [
+        "Mango",
+        "70 g"
+      ],
+      [
+        "Ovsené vločky",
+        "10 g"
+      ],
+      [
+        "Strúhaný kokos",
+        "3 g"
+      ],
+      [
+        "Chia semienka",
+        "3 g"
+      ],
+      [
+        "Limetková šťava",
+        "5 ml"
+      ],
+      [
+        "Med",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "Skyr premiešaj s limetkovou šťavou.",
+      "Pridaj mango nakrájané na kocky.",
+      "Navrch nasyp vločky, kokos a chia semienka. Jemne pokvapkaj medom."
+    ],
+    "source": "SAVOR – vlastná mini verzia mango yogurt bowl",
+    "yieldCount": 1,
+    "yieldUnit": "mini bowl",
+    "portionGrams": 196,
+    "batchWeight": 196,
+    "sourceUrl": "https://recetteproteine.fr/desserts/yaourt-grec-miel-noix/",
+    "nutritionStatus": "Orientačný prepočet podľa generických surovín",
+    "photo": "Recette Proteine – mango yogurt protein bowl"
   }
 ]
