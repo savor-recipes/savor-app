@@ -7966,5 +7966,230 @@
     "portionGrams": 340,
     "batchWeight": 340,
     "nutritionStatus": "Orientačné hodnoty pre jednoporcovú adaptáciu. Pôvodný recept Lark uvádza na porciu 390 kcal, 32 g bielkovín; Hungry Girl uvádza 380 kcal a 41,5 g bielkovín pri inom pomere cestovín, kuracieho mäsa a cottage omáčky."
+  },
+  {
+    "id": "hayls-chocolate-pb-protein-baked-oats",
+    "name": "Čokoládové baked oats s tekutým arašidovým stredom",
+    "kcal": 377,
+    "p": 33.7,
+    "c": 37.1,
+    "f": 12,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "Single Serve",
+      "High Protein",
+      "Sweet Treats"
+    ],
+    "img": "https://www.haylskitchen.com/wp-content/uploads/2025/11/Chocolate-PB-Protein-Baked-Oats-1-edited.jpg",
+    "desc": "Teplé čokoládové baked oats bez banánu a vajíčka, ukryté arašidové maslo vytvorí mäkký tekutý stred.",
+    "ingredients": [
+      [
+        "Ovsené vločky",
+        "30 g"
+      ],
+      [
+        "Čokoládový proteín",
+        "30 g"
+      ],
+      [
+        "Rice Krispies alebo chrumkavé cereálie",
+        "7 g"
+      ],
+      [
+        "Kakao",
+        "5 g"
+      ],
+      [
+        "Arašidový prášok PB2",
+        "6 g"
+      ],
+      [
+        "Mleté ľanové semienka",
+        "3 g"
+      ],
+      [
+        "Mandľové mlieko nesladené",
+        "120 ml"
+      ],
+      [
+        "Arašidové maslo",
+        "7 g"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 175 °C a priprav malú zapekaciu misku.",
+      "Vločky, proteín, cereálie, kakao, arašidový prášok, ľan a sladidlo rozmixuj najemno.",
+      "Prilej mandľové mlieko a premiešaj alebo krátko premixuj do hladkého cesta.",
+      "Približne dve tretiny cesta nalej do misky. Do stredu daj arašidové maslo a zakry zvyšným cestom.",
+      "Peč 18–20 minút. Vyber, keď sú okraje pevné, ale stred zostáva vláčny."
+    ],
+    "source": "SAVOR preklad a adaptácia podľa Chocolate PB Protein Baked Oats · Hayl’s Kitchen",
+    "sourceUrl": "https://www.haylskitchen.com/chocolate-pb-protein-baked-oats/",
+    "yieldCount": 1,
+    "yieldUnit": "miska",
+    "portionGrams": 208,
+    "batchWeight": 208,
+    "nutritionStatus": "Prebraté orientačné hodnoty z receptu Hayl’s Kitchen; závisia najmä od značky proteínu, arašidového prášku a mlieka."
+  },
+  {
+    "id": "hayls-protein-blackberry-cobbler",
+    "name": "Proteínový černicový cobbler s jogurtovým krémom",
+    "kcal": 227,
+    "p": 24.2,
+    "c": 27,
+    "f": 4,
+    "time": 35,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "Single Serve",
+      "High Protein",
+      "Sweet Treats"
+    ],
+    "img": "https://www.haylskitchen.com/wp-content/uploads/2022/04/Protein-Blackberry-Cobbler-1-1-768x1024.jpg",
+    "desc": "Teplé šťavnaté černice pod mäkkou proteínovou sušienkovou vrstvou a kopčekom vanilkového jogurtového krému.",
+    "ingredients": [
+      [
+        "Černice",
+        "108 g"
+      ],
+      [
+        "Vanilkový proteín do ovocia",
+        "3 g"
+      ],
+      [
+        "Javorový sirup",
+        "5 ml"
+      ],
+      [
+        "Citrónová šťava",
+        "¼ ČL"
+      ],
+      [
+        "Celozrnná múka",
+        "15 g"
+      ],
+      [
+        "Neochutený whey-kazeín proteín",
+        "5 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "5 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "⅜ ČL"
+      ],
+      [
+        "Grécky jogurt 0 % do cesta",
+        "14 g"
+      ],
+      [
+        "Mandľové mlieko",
+        "15 ml"
+      ],
+      [
+        "Studené maslo",
+        "3 g"
+      ],
+      [
+        "Grécky jogurt 0 % na vrch",
+        "56 g"
+      ],
+      [
+        "Vanilkový proteín do krému",
+        "6 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 175 °C. Černice premiešaj s 3 g vanilkového proteínu, javorovým sirupom a citrónovou šťavou. Daj do malej zapekacej misky a peč 15 minút.",
+      "Medzitým zmiešaj múku, oba proteíny a prášok do pečiva. Pridaj jogurt, mandľové mlieko a nastrúhané studené maslo; vytvor husté mäkké cesto.",
+      "Cesto nechaj počas prvého pečenia v chladničke. Potom na horúce černice ukladaj malé kúsky cesta.",
+      "Peč ďalších približne 15 minút, kým je povrch zlatistý a ovocie buble. Nechaj 5 minút vychladnúť.",
+      "Jogurt zmiešaj so 6 g vanilkového proteínu a podávaj navrchu."
+    ],
+    "source": "SAVOR preklad a adaptácia podľa Protein Blackberry Cobbler for One · Hayl’s Kitchen",
+    "sourceUrl": "https://www.haylskitchen.com/protein-blackberry-cobbler/",
+    "yieldCount": 1,
+    "yieldUnit": "zapekacej misky",
+    "portionGrams": 235,
+    "batchWeight": 235,
+    "nutritionStatus": "Pôvodná stránka uvádza 227 kcal, 24,2 g bielkovín, 27 g sacharidov a 4 g tuku. Výsledok závisí od použitých proteínov a jogurtu."
+  },
+  {
+    "id": "hayls-triple-chocolate-protein-cookie-dough",
+    "name": "Triple chocolate proteínové cookie dough",
+    "kcal": 238,
+    "p": 16.8,
+    "c": 31.6,
+    "f": 9.6,
+    "time": 5,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Single Serve",
+      "High Protein",
+      "No Bake"
+    ],
+    "img": "https://www.haylskitchen.com/wp-content/uploads/2021/06/Triple-Chocolate-Protein-Cookie-Dough-for-One-1-768x1024.jpg",
+    "desc": "Husté čokoládové cookie dough s kakaom, čokoládovým proteínom, čoko-orieškovým krémom a kúskami čokolády.",
+    "ingredients": [
+      [
+        "Ovsená múka",
+        "22 g"
+      ],
+      [
+        "Čokoládový proteín",
+        "8 g"
+      ],
+      [
+        "Kakao",
+        "5 g"
+      ],
+      [
+        "Kokosová múka",
+        "7 g"
+      ],
+      [
+        "Neochutený kolagén",
+        "5 g"
+      ],
+      [
+        "Sladidlo",
+        "4 g"
+      ],
+      [
+        "Mandľové mlieko",
+        "30 ml"
+      ],
+      [
+        "Čokoládovo-orieškový krém",
+        "10 g"
+      ],
+      [
+        "Čokoládové kúsky",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "V miske zmiešaj ovsenú a kokosovú múku, čokoládový proteín, kakao, kolagén a sladidlo.",
+      "Prilej mandľové mlieko a pridaj čokoládovo-orieškový krém. Miešaj, kým vznikne husté mäkké cesto.",
+      "Vmiešaj čokoládové kúsky. Ak je cesto príliš tuhé, pridaj po malých dávkach mandľové mlieko.",
+      "Jedz hneď alebo nechaj krátko vychladiť, aby ešte viac zhustlo. Keďže obsahuje surovú múku, použi tepelne ošetrenú múku."
+    ],
+    "source": "SAVOR preklad a adaptácia podľa Triple Chocolate Protein Cookie Dough for One · Hayl’s Kitchen",
+    "sourceUrl": "https://www.haylskitchen.com/chocolate-protein-cookie-dough/",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 96,
+    "batchWeight": 96,
+    "nutritionStatus": "Pôvodná stránka uvádza 238 kcal, 16,8 g bielkovín, 31,6 g sacharidov a 9,6 g tuku. Použi tepelne ošetrenú múku, nie surovú."
   }
 ]
