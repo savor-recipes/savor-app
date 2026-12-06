@@ -7432,5 +7432,392 @@
     "portionGrams": 206,
     "batchWeight": 206,
     "nutritionStatus": "Orientačný prepočet z gramáží; použité sú generické hodnoty. Makrá sa menia podľa značky proteínu, skyru, lieskovoorieškového masla a čokolády."
+  },
+  {
+    "id": "savor-raspberry-white-chocolate-cheesecake-bowl",
+    "name": "Raspberry white chocolate cheesecake bowl",
+    "kcal": 318,
+    "p": 29,
+    "c": 27,
+    "f": 9,
+    "time": 7,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Single Serve",
+      "High Protein"
+    ],
+    "img": "https://yedeni.com/rezeptbild/abbf1207a4e3a4c9_w1280.webp",
+    "desc": "Jemný cheesecake krém z cottage syra s malinovým stredom a tenkou vrstvou bielej čokolády.",
+    "ingredients": [
+      [
+        "Cottage cheese light",
+        "170 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "15 g"
+      ],
+      [
+        "Maliny",
+        "70 g"
+      ],
+      [
+        "Biela čokoláda",
+        "10 g"
+      ],
+      [
+        "Grécky jogurt",
+        "30 g"
+      ],
+      [
+        "Vanilka",
+        "¼ ČL"
+      ],
+      [
+        "Med alebo sladidlo",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Cottage cheese rozmixuj dohladka s proteínom, jogurtom a vanilkou.",
+      "Maliny krátko zohrej v hrnci alebo mikrovlnke, kým vznikne hustejší ovocný rozvar. Nechaj chvíľu vychladnúť.",
+      "Do misky daj polovicu krému, pridaj maliny a prekry zvyšným krémom.",
+      "Bielu čokoládu rozpusti, tenko rozotri na povrch a nechaj v chladničke stuhnúť."
+    ],
+    "source": "SAVOR adaptácia inšpirovaná High Protein Raspberry White Chocolate Cheesecake Bowl · Trim Healthy Mama a Raspberry White Chocolate Oats · Yedeni",
+    "sourceUrl": "https://trimhealthymama.com/recipe/high-protein-raspberry-white-chocolate-cheesecake-bowl/",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 295,
+    "batchWeight": 295,
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží a bežných nutričných hodnôt; hodnoty sa líšia podľa cottage syra a proteínu."
+  },
+  {
+    "id": "savor-bueno-hard-shell-cheesecake-bowl",
+    "name": "Kinder Bueno hard-shell cheesecake bowl",
+    "kcal": 342,
+    "p": 27,
+    "c": 26,
+    "f": 14,
+    "time": 10,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Single Serve",
+      "High Protein"
+    ],
+    "img": "https://img.chefkoch-cdn.de/rezepte/4427221778572990/bilder/1624701/crop-640x427/high-protein-kinder-bueno-bowl.jpg",
+    "desc": "Lieskovoorieškový cheesecake krém s chrumkavou oblátkovou vrstvou a tenkou čokoládovou škrupinkou, ktorá pri lyžičke praskne.",
+    "ingredients": [
+      [
+        "Skyr natural",
+        "150 g"
+      ],
+      [
+        "Light cream cheese",
+        "35 g"
+      ],
+      [
+        "Lieskovoorieškové maslo",
+        "10 g"
+      ],
+      [
+        "Vanilkový alebo lieskový proteín",
+        "10 g"
+      ],
+      [
+        "Oblátka",
+        "8 g"
+      ],
+      [
+        "Mliečna čokoláda",
+        "12 g"
+      ],
+      [
+        "Kakao",
+        "2 g"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Skyr, cream cheese, lieskovoorieškové maslo, proteín a kakao vymiešaj na hladký krém.",
+      "Oblátku nalám na malé kúsky a vmiešaj do krému alebo ju použi ako spodnú vrstvu.",
+      "Čokoládu rozpusti a rozotri v tenkej vrstve po povrchu krému.",
+      "Daj na 10–15 minút do chladničky, kým čokoláda stuhne. Pri jedení ju rozbi lyžičkou."
+    ],
+    "source": "SAVOR adaptácia · inšpirácia Kinder Bueno Bowl a Hardshell Cheesecake Bowl",
+    "sourceUrl": "https://www.youtube.com/watch?v=JeDgj2JworI",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 227,
+    "batchWeight": 227,
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; závisí od značky skyru, proteínu, lieskovoorieškového masla a čokolády."
+  },
+  {
+    "id": "savor-lemon-cream-protein-oats",
+    "name": "Lemon cream protein overnight oats",
+    "kcal": 356,
+    "p": 28,
+    "c": 42,
+    "f": 8,
+    "time": 8,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "Single Serve",
+      "High Protein",
+      "Sweet Treats"
+    ],
+    "img": "https://thedeliciousplate.com/wp-content/uploads/2023/06/Lemon-Cheesecake-Overnight-Oats-30-683x1024.jpg",
+    "desc": "Svieže citrónové overnight oats s hustým vanilkovo-citrónovým krémom a jemnou cheesecake chuťou.",
+    "ingredients": [
+      [
+        "Ovsené vločky",
+        "35 g"
+      ],
+      [
+        "Skyr natural",
+        "120 g"
+      ],
+      [
+        "Nesladený mandľový nápoj",
+        "90 ml"
+      ],
+      [
+        "Vanilkový proteín",
+        "15 g"
+      ],
+      [
+        "Light cream cheese",
+        "20 g"
+      ],
+      [
+        "Citrónová šťava",
+        "12 ml"
+      ],
+      [
+        "Citrónová kôra",
+        "½ ČL"
+      ],
+      [
+        "Chia semienka",
+        "5 g"
+      ],
+      [
+        "Med alebo javorový sirup",
+        "8 g"
+      ]
+    ],
+    "steps": [
+      "Vločky zmiešaj s mandľovým nápojom, polovicou skyru, proteínom a chia semienkami.",
+      "V druhej miske vymiešaj zvyšný skyr s cream cheese, citrónovou šťavou, kôrou a medom.",
+      "Na ovsenú vrstvu navrstvi citrónový krém, uzavri a nechaj v chladničke aspoň 4 hodiny, ideálne cez noc.",
+      "Pred podávaním pridaj trochu citrónovej kôry alebo rozdrvenú sušienku."
+    ],
+    "source": "SAVOR adaptácia inšpirovaná Lemon Cheesecake Overnight Oats · Basics With Bails a Moderately Messy RD",
+    "sourceUrl": "https://basicswithbails.com/course/breakfast/lemon-cheesecake-overnight-oats/",
+    "yieldCount": 1,
+    "yieldUnit": "pohára",
+    "portionGrams": 305,
+    "batchWeight": 305,
+    "nutritionStatus": "Orientačný prepočet z gramáží; podľa konkrétneho proteínu, skyru a cream cheese sa môže meniť."
+  },
+  {
+    "id": "savor-pistachio-pudding-overnight-oats",
+    "name": "Creamy pistachio pudding overnight oats",
+    "kcal": 386,
+    "p": 29,
+    "c": 39,
+    "f": 12,
+    "time": 5,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "Single Serve",
+      "High Protein"
+    ],
+    "img": "https://moderatelymessyrd.com/wp-content/uploads/2025/10/Dessert-Protein-Overnight-Oats.webp",
+    "desc": "Husté pistáciové overnight oats s vanilkovým krémom, banánom a chrumkavými pistáciami.",
+    "ingredients": [
+      [
+        "Ovsené vločky",
+        "40 g"
+      ],
+      [
+        "Skyr natural",
+        "100 g"
+      ],
+      [
+        "Mlieko",
+        "80 ml"
+      ],
+      [
+        "Vanilkový proteín",
+        "15 g"
+      ],
+      [
+        "Pistáciová pasta",
+        "10 g"
+      ],
+      [
+        "Pistácie, nasekané",
+        "8 g"
+      ],
+      [
+        "Banán",
+        "40 g"
+      ],
+      [
+        "Chia semienka",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "Vločky premiešaj so skyrom, mliekom, proteínom a chia semienkami.",
+      "Vmiešaj pistáciovú pastu, aby sa vytvorila jemná oriešková chuť.",
+      "Zakry a nechaj v chladničke aspoň 4 hodiny alebo cez noc.",
+      "Pred podávaním pridaj banán a nasekané pistácie."
+    ],
+    "source": "SAVOR adaptácia inšpirovaná Pistachio Pudding Overnight Oats · Moderately Messy RD",
+    "sourceUrl": "https://moderatelymessyrd.com/dessert-overnight-oats-recipes/",
+    "yieldCount": 1,
+    "yieldUnit": "pohára",
+    "portionGrams": 298,
+    "batchWeight": 298,
+    "nutritionStatus": "Orientačný prepočet podľa generických surovín; pistáciové pasty sa výrazne líšia zložením."
+  },
+  {
+    "id": "savor-smores-protein-overnight-oats",
+    "name": "S'mores protein overnight oats",
+    "kcal": 374,
+    "p": 27,
+    "c": 48,
+    "f": 8,
+    "time": 5,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "Single Serve",
+      "High Protein",
+      "Sweet Treats"
+    ],
+    "img": "https://moderatelymessyrd.com/wp-content/uploads/2025/10/Overnight-Oats-that-Taste-like-Dessert.webp",
+    "desc": "Čokoládové overnight oats s kúskami marshmallow, kakaovými kúskami a sušienkovým toppingom ako americké s'mores.",
+    "ingredients": [
+      [
+        "Ovsené vločky",
+        "40 g"
+      ],
+      [
+        "Skyr natural",
+        "100 g"
+      ],
+      [
+        "Mlieko",
+        "80 ml"
+      ],
+      [
+        "Čokoládový proteín",
+        "15 g"
+      ],
+      [
+        "Kakao",
+        "5 g"
+      ],
+      [
+        "Mini marshmallows",
+        "12 g"
+      ],
+      [
+        "Horká čokoláda",
+        "5 g"
+      ],
+      [
+        "Graham alebo celozrnná sušienka",
+        "10 g"
+      ]
+    ],
+    "steps": [
+      "Vločky zmiešaj so skyrom, mliekom, proteínom a kakaom.",
+      "Zakry a nechaj v chladničke aspoň 4 hodiny alebo cez noc.",
+      "Pred podávaním pridaj marshmallows a nasekanú čokoládu.",
+      "Sušienku rozdrv a nasyp navrch tesne pred jedením, aby zostala chrumkavá."
+    ],
+    "source": "SAVOR adaptácia inšpirovaná S’mores Overnight Oats · Moderately Messy RD",
+    "sourceUrl": "https://moderatelymessyrd.com/dessert-overnight-oats-recipes/",
+    "yieldCount": 1,
+    "yieldUnit": "pohára",
+    "portionGrams": 267,
+    "batchWeight": 267,
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; závisí od proteínu, sušienok a marshmallows."
+  },
+  {
+    "id": "savor-white-chocolate-raspberry-overnight-oats",
+    "name": "White chocolate raspberry cheesecake overnight oats",
+    "kcal": 369,
+    "p": 27,
+    "c": 43,
+    "f": 9,
+    "time": 5,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "Single Serve",
+      "High Protein",
+      "Sweet Treats"
+    ],
+    "img": "https://moderatelymessyrd.com/wp-content/uploads/2025/10/Dessert-Overnight-Oats.webp",
+    "desc": "Vrstvené overnight oats s malinovým rozvarom, vanilkovým krémom a kúskami bielej čokolády.",
+    "ingredients": [
+      [
+        "Ovsené vločky",
+        "35 g"
+      ],
+      [
+        "Skyr natural",
+        "120 g"
+      ],
+      [
+        "Mlieko",
+        "70 ml"
+      ],
+      [
+        "Vanilkový proteín",
+        "15 g"
+      ],
+      [
+        "Maliny",
+        "70 g"
+      ],
+      [
+        "Chia semienka",
+        "5 g"
+      ],
+      [
+        "Biela čokoláda",
+        "8 g"
+      ],
+      [
+        "Grécky jogurt",
+        "30 g"
+      ]
+    ],
+    "steps": [
+      "Vločky premiešaj s mliekom, proteínom, chia semienkami a polovicou skyru.",
+      "Maliny krátko zohrej, roztlač na hustý rozvar a nechaj vychladnúť.",
+      "Zvyšný skyr premiešaj s gréckym jogurtom a navrstvi ho spolu s malinami na vločky.",
+      "Bielu čokoládu rozpusti a tenko rozotri navrch. Nechaj v chladničke aspoň 4 hodiny, ideálne cez noc."
+    ],
+    "source": "SAVOR adaptácia inšpirovaná White Chocolate Raspberry Overnight Oats · Moderately Messy RD a Yedeni",
+    "sourceUrl": "https://moderatelymessyrd.com/dessert-overnight-oats-recipes/",
+    "yieldCount": 1,
+    "yieldUnit": "pohára",
+    "portionGrams": 353,
+    "batchWeight": 353,
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; závisí od značky proteínu, skyru a čokolády."
   }
 ]
