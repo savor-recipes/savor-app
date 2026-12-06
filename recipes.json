@@ -8191,5 +8191,304 @@
     "portionGrams": 96,
     "batchWeight": 96,
     "nutritionStatus": "Pôvodná stránka uvádza 238 kcal, 16,8 g bielkovín, 31,6 g sacharidov a 9,6 g tuku. Použi tepelne ošetrenú múku, nie surovú."
+  },
+  {
+    "id": "savor-mini-chocolate-protein-tart",
+    "name": "Mini čokoládový proteínový tart",
+    "kcal": 148,
+    "p": 14.4,
+    "c": 18.2,
+    "f": 3.1,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Single Serve",
+      "High Protein"
+    ],
+    "img": "https://i0.wp.com/nutritious-delights.com/wp-content/uploads/2022/02/IMG_2337_jpg.jpg?resize=481%2C512&ssl=1",
+    "desc": "Malý chrumkavý ovsený korpus s jemným kakaovým krémom, ktorý stuhne v chladničke.",
+    "ingredients": [
+      [
+        "Ovsená múka",
+        "12 g"
+      ],
+      [
+        "Vanilkový alebo čokoládový proteín do korpusu",
+        "10 g"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ],
+      [
+        "Javorový sirup",
+        "5 ml"
+      ],
+      [
+        "Voda",
+        "10–15 ml"
+      ],
+      [
+        "Mandľové mlieko nesladené",
+        "55 ml"
+      ],
+      [
+        "Kakao",
+        "4 g"
+      ],
+      [
+        "Kukuričný škrob",
+        "3 g"
+      ],
+      [
+        "Proteín do plnky",
+        "5 g"
+      ],
+      [
+        "Štipka soli",
+        "1 štipka"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 170 °C. Ovsenú múku, 10 g proteínu, štipku soli a sladidlo premiešaj.",
+      "Pridaj javorový sirup a postupne 10–15 ml vody, aby vzniklo tvarovateľné cesto. Natlač ho na dno malej formičky a vytiahni aj po bokoch.",
+      "Korpus peč 7–10 minút a nechaj mierne vychladnúť.",
+      "V malom hrnci zohrej mandľové mlieko, kakao a sladidlo. Kukuričný škrob rozmiešaj s trochou studenej vody a vlej do hrnca.",
+      "Za stáleho miešania krátko povar, kým plnka nezhustne. Odstav a vmiešaj 5 g proteínu.",
+      "Plnku nalej do korpusu a nechaj v chladničke aspoň 1 hodinu stuhnúť."
+    ],
+    "source": "SAVOR úprava receptu z používateľkou prepísanej TikTok/Instagram story; znížené množstvo sirupu a ovsenej múky",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "mini tartu",
+    "portionGrams": 125,
+    "batchWeight": 125,
+    "nutritionStatus": "Orientačný prepočet po úprave: približne 148 kcal. Závisí od proteínu, mandľového mlieka a skutočného množstva sirupu; sladidlo bez energie. Pôvodný údaj 145 kcal sa nepotvrdil pri pôvodných 15 g múky a 15 ml sirupu."
+  },
+  {
+    "id": "savor-tofu-black-bean-breakfast-tacos",
+    "name": "Tofu scramble tacos s čiernou fazuľou a salsou",
+    "kcal": 469,
+    "p": 40.9,
+    "c": 45.9,
+    "f": 17.6,
+    "time": 20,
+    "tag": "High Protein",
+    "cats": [
+      "Creative Meals",
+      "Breakfast",
+      "Everyday Food",
+      "High Protein"
+    ],
+    "img": "https://cupofyum.com/uploads/images/000/178/061/178061-vegan-breakfast-tacos-dc0e38c15bb47475a42568b71f7db932.jpg",
+    "desc": "Mexické kukuričné tortilly plnené koreneným tofu, čiernou fazuľou, špenátom a sviežou paradajkovou salsou.",
+    "ingredients": [
+      [
+        "Pevné tofu",
+        "180 g"
+      ],
+      [
+        "Čierna fazuľa, uvarená a scedená",
+        "60 g"
+      ],
+      [
+        "Kukuričné tortilly",
+        "50 g"
+      ],
+      [
+        "Paradajková salsa",
+        "50 g"
+      ],
+      [
+        "Baby špenát",
+        "30 g"
+      ],
+      [
+        "Údená paprika",
+        "½ ČL"
+      ],
+      [
+        "Rímska rasca",
+        "½ ČL"
+      ],
+      [
+        "Kurkuma",
+        "¼ ČL"
+      ],
+      [
+        "Limeta",
+        "¼ ks"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Tofu osušíš papierovou utierkou a rozdrobíš na kúsky.",
+      "Na nepriľnavej panvici opeč tofu s rascou, údenou paprikou, kurkumou, soľou a korením, kým sa odparí prebytočná voda a okraje jemne nezhnednú.",
+      "Pridaj čiernu fazuľu a špenát. Krátko prehrej, aby špenát zvädol.",
+      "Tortilly zohrej na suchej panvici. Naplň ich tofu zmesou a pridaj salsu.",
+      "Dokonči limetkovou šťavou a podľa chuti čerstvým koriandrom alebo chilli."
+    ],
+    "source": "SAVOR jednoporcová adaptácia podľa Tofu Scramble Tacos with Black Beans and Salsa · IZeat; chuťová inšpirácia One Green Planet",
+    "sourceUrl": "https://izeat.app/recipes/high-protein-lunch-ideas",
+    "yieldCount": 1,
+    "yieldUnit": "porcie (2 malé tacos)",
+    "portionGrams": 370,
+    "batchWeight": 370,
+    "nutritionStatus": "Orientačné hodnoty prevzaté z receptového výpočtu IZeat pre uvedené gramáže; závisia od tofu a tortíl."
+  },
+  {
+    "id": "savor-teriyaki-tofu-broccoli-rice-bowl",
+    "name": "Chrumkavé teriyaki tofu s brokolicou a ryžou",
+    "kcal": 457,
+    "p": 33.1,
+    "c": 45.1,
+    "f": 19.6,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Creative Meals",
+      "Everyday Food",
+      "High Protein",
+      "Air Fryer"
+    ],
+    "img": "https://cdn.emmasrezepte.de/images/c53aa0b8-5605-4e3b-b80c-3e072516e3a9_U3_9e87b5db.webp",
+    "desc": "Zlatisté tofu v lesklej sladko-slan ej teriyaki glazúre s brokolicou, paprikou a hnedou ryžou.",
+    "ingredients": [
+      [
+        "Pevné tofu",
+        "150 g"
+      ],
+      [
+        "Brokolica",
+        "120 g"
+      ],
+      [
+        "Hnedá ryža, uvarená",
+        "100 g"
+      ],
+      [
+        "Teriyaki alebo sójová omáčka",
+        "10 g"
+      ],
+      [
+        "Javorový sirup alebo med",
+        "8 g"
+      ],
+      [
+        "Čerstvý zázvor",
+        "3 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Olivový alebo sezamový olej",
+        "5 g"
+      ],
+      [
+        "Sezam",
+        "3 g"
+      ],
+      [
+        "Jarná cibuľka",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Tofu dobre osušíš, nakrájaš na kocky a premiešaš s polovicou sójovej omáčky, zázvorom a cesnakom.",
+      "V teplovzdušnej fritéze peč tofu pri 200 °C približne 12–15 minút, v polovici pretrep. Bez fritézy ho opeč na panvici.",
+      "Brokolicu rozdeľ na malé ružičky a krátko opeč alebo spar, aby zostala svieža a mierne chrumkavá.",
+      "Zvyšnú omáčku premiešaj s javorovým sirupom a lyžičkou vody. Na panvici ňou krátko obal tofu, kým sa vytvorí lesklá glazúra.",
+      "Podávaj s uvarenou ryžou a brokolicou. Posyp sezamom a jarnou cibuľkou."
+    ],
+    "source": "SAVOR jednoporcová adaptácia podľa Teriyaki Tofu Bowls · IZeat a Air Fryer Crispy Teriyaki Tofu Bowls",
+    "sourceUrl": "https://izeat.app/recipes/vegetarian-meal-prep-ideas",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 400,
+    "batchWeight": 400,
+    "nutritionStatus": "Orientačný prepočet z gramáží a generických surovín; závisí od značky tofu, teriyaki omáčky a ryže."
+  },
+  {
+    "id": "savor-greek-chicken-feta-spinach-pasta",
+    "name": "Krémové grécke cestoviny s kuracím mäsom, fetou a špenátom",
+    "kcal": 492,
+    "p": 43,
+    "c": 48,
+    "f": 14,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Creative Meals",
+      "Everyday Food",
+      "High Protein"
+    ],
+    "img": "https://marleyspoon.com/media/recipes/139883/main_photos/large/fast_greek_chicken_pasta-12c62300d577408e8aaadd724e03e9b5.jpeg",
+    "desc": "Cestoviny s citrónovým kuracím mäsom, špenátom, paradajkami a slanou fetou v jemnej jogurtovej omáčke.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "120 g"
+      ],
+      [
+        "Penne alebo fusilli, suché",
+        "60 g"
+      ],
+      [
+        "Baby špenát",
+        "50 g"
+      ],
+      [
+        "Cherry paradajky",
+        "80 g"
+      ],
+      [
+        "Feta",
+        "25 g"
+      ],
+      [
+        "Grécky jogurt biely",
+        "40 g"
+      ],
+      [
+        "Olivový olej",
+        "5 ml"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Citrónová šťava",
+        "10 ml"
+      ],
+      [
+        "Sušené oregano",
+        "½ ČL"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Cestoviny uvar v osolenej vode podľa návodu. Odlož si trochu vody z varenia.",
+      "Kuracie mäso nakrájaj na kúsky, premiešaj s oreganom, citrónovou šťavou, soľou a korením.",
+      "Na panvici rozohrej olej a kuracie kúsky opeč do zlatista a úplne prepeč. Pridaj cesnak a paradajky.",
+      "Pridaj špenát a nechaj ho zvädnúť. Vmiešaj scedené cestoviny a trochu vody z varenia.",
+      "Panvicu odstav z ohňa. Primiešaj grécky jogurt a rozdrobenú fetu. Podľa potreby zrieď vodou z cestovín a dochuť citrónom."
+    ],
+    "source": "SAVOR jednoporcová adaptácia podľa Fast Greek Chicken Pasta with Feta, Spinach & Tomatoes · Marley Spoon",
+    "sourceUrl": "https://marleyspoon.com/menu/139883-fast-greek-chicken-pasta-with-feta-spinach-tomatoes",
+    "yieldCount": 1,
+    "yieldUnit": "veľkej porcie",
+    "portionGrams": 450,
+    "batchWeight": 450,
+    "nutritionStatus": "Orientačný SAVOR prepočet z uvedených gramáží; závisí od druhu cestovín, fety a jogurtu."
   }
 ]
