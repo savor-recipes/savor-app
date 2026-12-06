@@ -5998,7 +5998,7 @@
       "High Protein",
       "Single Serve"
     ],
-    "img": "https://images.pexels.com/photos/36837402/pexels-photo-36837402.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "img": "https://res.cloudinary.com/solin-fitness/image/upload/c_scale%2Cw_800%2Cq_auto%2Cf_auto/single-meal-images/jevwppzalkcvhuxbyve6",
     "desc": "Malý čokoládový koláčik z mikrovlnky s mäkkým brownie stredom. SAVOR verzia je inšpirovaná rýchlymi proteínovými mug cakes od @bakeswith_a.",
     "ingredients": [
       [
@@ -6051,7 +6051,7 @@
     "portionGrams": 124,
     "batchWeight": 124,
     "nutritionStatus": "Orientačný prepočet SAVOR verzie; pôvodný TikTok recept bol upravený, pridaný proteín a zmenené gramáže.",
-    "photo": "Pexels · Gia · chocolate mug cake"
+    "photo": "Solin · High-Protein Chocolate Fudge Mug Cake"
   },
   {
     "id": "spinach-feta-egg-white-bowl",
@@ -6522,5 +6522,139 @@
     "batchWeight": 560,
     "nutritionStatus": "Orientačný prepočet celej dávky podľa uvedených surovín; 1 kus = 1/12 dávky. Hmotnosť po upečení je odhad a môže sa líšiť podľa odparenia vody.",
     "photo": "Beko · Vegane Zucchini-Brownies"
+  },
+  {
+    "id": "bakeswitha-mini-brownie-banana-bread",
+    "name": "Mini brownie banana bread s čokoládovým stredom",
+    "kcal": 250,
+    "p": 21.7,
+    "c": 34.1,
+    "f": 5.1,
+    "time": 15,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Single Serve",
+      "High Protein"
+    ],
+    "img": "https://www.brit.co/media-library/banana-bread-mug-cake-recipe.jpg?id=25633906&quality=50&width=980",
+    "desc": "Malý vláčny banánovo-kakaový koláčik s kúskami čokolády. SAVOR single-serve interpretácia inšpirovaná brownie banana bread kombináciou, ktorú máš rada od @bakeswith_a.",
+    "ingredients": [
+      [
+        "Zrelý banán",
+        "60 g"
+      ],
+      [
+        "Vaječné bielky",
+        "40 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "40 g"
+      ],
+      [
+        "Ovsená múka",
+        "18 g"
+      ],
+      [
+        "Kakao",
+        "6 g"
+      ],
+      [
+        "Čokoládový proteín",
+        "10 g"
+      ],
+      [
+        "Horká čokoláda",
+        "5 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "1,5 g"
+      ],
+      [
+        "Škorica",
+        "1 štipka"
+      ],
+      [
+        "Soľ",
+        "1 štipka"
+      ]
+    ],
+    "steps": [
+      "Banán roztlač na hladké pyré a premiešaj s bielkami a gréckym jogurtom.",
+      "V druhej miske zmiešaj ovsenú múku, kakao, proteín, prášok do pečiva, škoricu a soľ.",
+      "Suché ingrediencie vmiešaj do banánovej zmesi. Cesto prelej do malej zapekacej misky vhodnej do rúry alebo air fryera.",
+      "Do stredu zatlač kúsky horkej čokolády.",
+      "Peč pri 180 °C približne 12–15 minút, alebo v air fryeri pri 160 °C približne 10–12 minút. Vyber, keď je stred ešte vláčny; po krátkom odstátí spevnie."
+    ],
+    "source": "SAVOR single-serve adaptácia · inšpirácia brownie banana bread od @bakeswith_a; fotografia Brit + Co",
+    "sourceUrl": "https://www.brit.co/chocolate-banana-bread/",
+    "yieldCount": 1,
+    "yieldUnit": "mini koláčika",
+    "portionGrams": 180,
+    "batchWeight": 180,
+    "nutritionStatus": "Orientačný výpočet SAVOR adaptácie z uvedených gramáží; hodnoty závisia od konkrétneho proteínu a jogurtu.",
+    "photo": "Brit + Co · Chocolate Banana Bread Mug Cake"
+  },
+  {
+    "id": "healthwthea-speculoos-konjac-rice-pudding",
+    "name": "Speculoos protein rice pudding z konjakovej ryže",
+    "kcal": 132,
+    "p": 18.5,
+    "c": 6.7,
+    "f": 3.3,
+    "time": 4,
+    "tag": "Low Calorie",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "High Protein",
+      "Low Calorie"
+    ],
+    "img": "https://www.power-nutrition.fr/img/cms/Guide/Cr%C3%A8me%20Onctueuse%20Sp%C3%A9culoos.jpg",
+    "desc": "Krémová škoricovo-špekulózová miska inšpirovaná receptom @healthwthea. Je postavená na konjakovej ryži a proteínovom pudingovom prášku; výsledné hodnoty sa menia podľa značky použitých surovín.",
+    "ingredients": [
+      [
+        "Konjaková ryža, scedená a prepláchnutá",
+        "200 g"
+      ],
+      [
+        "Vanilkový proteínový pudingový prášok",
+        "30 g"
+      ],
+      [
+        "Nesladený mandľový nápoj",
+        "125 ml"
+      ],
+      [
+        "Speculoos flavour powder",
+        "2 g"
+      ],
+      [
+        "Škorica",
+        "1 štipka"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Konjakovú ryžu dôkladne sceď a prepláchni podľa návodu na obale.",
+      "V miske metličkou rozmiešaj proteínový pudingový prášok s mandľovým nápojom dohladka.",
+      "Vmiešaj konjakovú ryžu a speculoos prášok. Ak je zmes príliš hustá, pridaj trochu mandľového nápoja.",
+      "Zohrej v mikrovlnke približne 1,5–2 minúty, premiešaj a nechaj krátko postáť, aby puding zhustol.",
+      "Dokonči škoricou a sladidlom podľa chuti. Podávaj teplé alebo vychladené."
+    ],
+    "source": "Adaptované podľa @healthwthea · Cream of Rice / Rice Pudding; fotografia Power Nutrition",
+    "sourceUrl": "https://ttanon.com/discover/healthy-cream-of-rice-recipe",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 360,
+    "batchWeight": 360,
+    "nutritionStatus": "Orientačný prepočet pre uvedené generické suroviny. Pôvodný tvorca uvádza približne 130 kcal a 20 g bielkovín; výsledok závisí najmä od konkrétneho pudingového prášku a konjakovej ryže.",
+    "photo": "Power Nutrition · Crème onctueuse spéculoos"
   }
 ]
