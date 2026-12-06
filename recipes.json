@@ -10620,5 +10620,406 @@
     "sourceUrl": "https://recetteproteine.fr/desserts/yaourt-grec-miel-noix/",
     "nutritionStatus": "Orientačný prepočet podľa generických surovín",
     "photo": "Recette Proteine – mango yogurt protein bowl"
+  },
+  {
+    "id": "savor-tiramisu-baked-oats",
+    "name": "Tiramisu baked oats s kávovým krémom",
+    "kcal": 295,
+    "p": 24,
+    "c": 37,
+    "f": 6.5,
+    "time": 25,
+    "tag": "Breakfast",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "High Protein",
+      "Single Serve"
+    ],
+    "desc": "Teplé kakaovo-kávové baked oats s vrstvou jemného vanilkového krému – raňajky ako malý tiramisu dezert.",
+    "ingredients": [
+      [
+        "Ovsené vločky",
+        "30 g"
+      ],
+      [
+        "Vaječné bielky",
+        "50 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "50 ml"
+      ],
+      [
+        "Vanilkový proteín",
+        "15 g"
+      ],
+      [
+        "Espresso",
+        "20 ml"
+      ],
+      [
+        "Kakao",
+        "4 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "70 g"
+      ],
+      [
+        "Javorový sirup",
+        "5 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C. Vločky zmiešaj s bielkami, mliekom, proteínom, espressom, polovicou kakaa a práškom do pečiva.",
+      "Cesto nalej do malej zapekacej misky a peč 18–22 minút.",
+      "Jogurt premiešaj s javorovým sirupom a navrstvi na mierne vychladnuté oats.",
+      "Popráš zvyšným kakaom. Pre výraznejšiu tiramisu chuť nechaj chvíľu odležať."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "zapekacej misky",
+    "portionGrams": 246,
+    "batchWeight": 246,
+    "img": "https://sprinkledwithbalance.com/wp-content/uploads/2024/02/white-chocolate-raspberry-baked-oats-15-1024x1536.jpg",
+    "source": "SAVOR – vlastný recept, inšpirovaný tiramisu baked oats",
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad z gramáží; podľa konkrétneho proteínu a jogurtu sa môže meniť."
+  },
+  {
+    "id": "savor-apple-crumble-baked-oats",
+    "name": "Jablkový crumble baked oats so škoricou",
+    "kcal": 285,
+    "p": 19,
+    "c": 42,
+    "f": 5.5,
+    "time": 25,
+    "tag": "Breakfast",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "High Protein",
+      "Single Serve"
+    ],
+    "desc": "Mäkký škoricový ovsený základ s teplým jablkom a chrumkavou posýpkou z vločiek.",
+    "ingredients": [
+      [
+        "Ovsené vločky",
+        "30 g"
+      ],
+      [
+        "Jablko",
+        "100 g"
+      ],
+      [
+        "Vaječné bielky",
+        "40 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "60 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "40 ml"
+      ],
+      [
+        "Vanilkový proteín",
+        "10 g"
+      ],
+      [
+        "Ovsené vločky na posýpku",
+        "8 g"
+      ],
+      [
+        "Javorový sirup",
+        "5 g"
+      ],
+      [
+        "Škorica",
+        "2 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C. Jablko nakrájaj na malé kocky a premiešaj so škoricou.",
+      "Základné vločky, bielky, jogurt, mlieko, proteín a prášok do pečiva premiešaj a daj do malej zapekacej misky.",
+      "Navrch rozlož jablko. Zvyšných 8 g vločiek premiešaj so sirupom a posyp nimi povrch.",
+      "Peč 18–22 minút, kým povrch jemne nezozlatne."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "zapekacej misky",
+    "portionGrams": 297,
+    "batchWeight": 297,
+    "img": "https://naoq8gawh7kpd7sm.public.blob.vercel-storage.com/Ovsena%20ka%C5%A1a%20s%20jabukom%20i%20cimetom-y867m53yJUbgPhfUIeFeJaCwXos93J.webp",
+    "source": "SAVOR – vlastný recept, inšpirovaný apple crumble baked oats",
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad z gramáží; skontrolovať podľa značky jogurtu a proteínu."
+  },
+  {
+    "id": "savor-brownie-baked-oats",
+    "name": "Fudgy brownie baked oats s malinami",
+    "kcal": 305,
+    "p": 23,
+    "c": 38,
+    "f": 7,
+    "time": 25,
+    "tag": "Breakfast",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "High Protein",
+      "Single Serve"
+    ],
+    "desc": "Čokoládové pečené oats s mäkkým brownie stredom, kúskami horkej čokolády a malinami.",
+    "ingredients": [
+      [
+        "Ovsené vločky",
+        "30 g"
+      ],
+      [
+        "Čokoládový proteín",
+        "15 g"
+      ],
+      [
+        "Kakao",
+        "5 g"
+      ],
+      [
+        "Vaječné bielky",
+        "50 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "55 ml"
+      ],
+      [
+        "Maliny",
+        "50 g"
+      ],
+      [
+        "Horká čokoláda",
+        "5 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "2 g"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C. Vločky, proteín, kakao a prášok do pečiva premiešaj.",
+      "Pridaj bielky a mlieko a vymiešaj husté cesto. Jemne vmiešaj maliny.",
+      "Prelož do malej zapekacej misky a navrch daj nasekanú čokoládu.",
+      "Peč približne 16–20 minút. Ak chceš fudgy stred, neprepekaj ho."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "zapekacej misky",
+    "portionGrams": 212,
+    "batchWeight": 212,
+    "img": "https://feelgoodfoodie.net/wp-content/uploads/2021/02/Baked-Oats-12-1.jpg",
+    "source": "SAVOR – vlastná verzia brownie baked oats",
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad z gramáží; presnosť závisí od proteínu a čokolády."
+  },
+  {
+    "id": "savor-strawberry-cheesecake-bowl",
+    "name": "Jahodová cheesecake bowl s keksíkovou vrstvou",
+    "kcal": 245,
+    "p": 23,
+    "c": 27,
+    "f": 5.5,
+    "time": 7,
+    "tag": "Sweet Treats",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "High Protein",
+      "Single Serve"
+    ],
+    "desc": "Studený cheesecake krém z cottage a jogurtu s jahodami a tenkou vrstvou rozdrvených sušienok.",
+    "ingredients": [
+      [
+        "Cottage cheese",
+        "100 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "60 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "10 g"
+      ],
+      [
+        "Jahody",
+        "80 g"
+      ],
+      [
+        "Maslová sušienka",
+        "10 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Cottage rozmixuj s jogurtom, proteínom, citrónovou šťavou a vanilkou do hladkého krému.",
+      "Polovicu jahôd roztlač na rýchly ovocný rozvar alebo ich nakrájaj na malé kúsky.",
+      "Do misky daj krém, jahody a rozdrvenú sušienku.",
+      "Podávaj hneď alebo nechaj 20 minút vychladiť, aby krém spevnel."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 265,
+    "batchWeight": 265,
+    "img": "https://res.cloudinary.com/solin-fitness/image/upload/c_scale%2Cw_500%2Cq_auto%2Cf_auto/single-meal-images/iupe9zw5phvqz7ablnid",
+    "source": "SAVOR – vlastná cheesecake bowl",
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad; podľa cottage a sušienok sa hodnoty líšia."
+  },
+  {
+    "id": "savor-cookie-dough-yogurt-bowl",
+    "name": "Cookie dough jogurtová bowl s čokoládou",
+    "kcal": 255,
+    "p": 23,
+    "c": 28,
+    "f": 7,
+    "time": 5,
+    "tag": "Sweet Treats",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "High Protein",
+      "Single Serve"
+    ],
+    "desc": "Hustá vanilkovo-oriešková miska s chuťou cookie dough, kúskami čokolády a jemne opečenými vločkami.",
+    "ingredients": [
+      [
+        "Grécky jogurt 0 %",
+        "130 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "15 g"
+      ],
+      [
+        "Ovsená múka",
+        "15 g"
+      ],
+      [
+        "Arašidové maslo",
+        "5 g"
+      ],
+      [
+        "Horká čokoláda",
+        "6 g"
+      ],
+      [
+        "Javorový sirup",
+        "5 g"
+      ],
+      [
+        "Štipka soli",
+        "1 štipka"
+      ]
+    ],
+    "steps": [
+      "Jogurt premiešaj s proteínom, ovsenou múkou, arašidovým maslom, sirupom a štipkou soli.",
+      "Nechaj 5 minút postáť, aby ovsená múka zahustila krém.",
+      "Vmiešaj nasekanú čokoládu a podávaj vychladené."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 176,
+    "batchWeight": 176,
+    "img": "https://res.cloudinary.com/solin-fitness/image/upload/c_scale%2Cw_800%2Cq_auto%2Cf_auto/single-meal-images/gmvrm9pcxrp2ygxpt5pe",
+    "source": "SAVOR – vlastná cookie dough bowl",
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad; závisí od proteínu a arašidového masla."
+  },
+  {
+    "id": "savor-blueberry-lemon-cheesecake-baked-bowl",
+    "name": "Čučoriedková lemon cheesecake baked bowl",
+    "kcal": 275,
+    "p": 24,
+    "c": 34,
+    "f": 5.5,
+    "time": 22,
+    "tag": "Breakfast",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "High Protein",
+      "Single Serve"
+    ],
+    "desc": "Malý pečený cheesecake bowl s citrónovou kôrou, čučoriedkami a jemným ovseným základom.",
+    "ingredients": [
+      [
+        "Grécky jogurt 0 %",
+        "100 g"
+      ],
+      [
+        "Cottage cheese",
+        "50 g"
+      ],
+      [
+        "Ovsené vločky",
+        "20 g"
+      ],
+      [
+        "Vaječné bielky",
+        "40 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "10 g"
+      ],
+      [
+        "Čučoriedky",
+        "60 g"
+      ],
+      [
+        "Citrónová kôra",
+        "1 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "1 g"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 175 °C. Jogurt, cottage, vločky, bielky, proteín, citrónovú kôru a prášok do pečiva rozmixuj do hladka.",
+      "Vmiešaj väčšinu čučoriedok a prelej do malej zapekacej misky.",
+      "Navrch pridaj zvyšné čučoriedky a peč 16–20 minút, kým okraje stuhnú a stred zostane jemný.",
+      "Nechaj 5 minút odpočinúť. Výborné je aj vychladené."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "zapekacej misky",
+    "portionGrams": 282,
+    "batchWeight": 282,
+    "img": "https://lifemadesweeter.com/wp-content/uploads/TikTok-Vegan-Blueberry-Baked-Oats-Recipe-Photo--500x500.jpg",
+    "source": "SAVOR – vlastný recept, cheesecake baked bowl",
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad; závisí od konkrétnych mliečnych výrobkov a proteínu."
   }
 ]
