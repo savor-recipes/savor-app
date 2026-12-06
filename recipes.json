@@ -5513,10 +5513,10 @@
   {
     "id": "egg-white-blueberry-proats",
     "name": "Nadýchané egg-white oats s čučoriedkami",
-    "kcal": 374,
+    "kcal": 375,
     "p": 31.6,
-    "c": 52.8,
-    "f": 4.6,
+    "c": 53.7,
+    "f": 4.5,
     "time": 12,
     "tag": "High Protein",
     "cats": [
@@ -5577,10 +5577,10 @@
   {
     "id": "chocolate-protein-baked-oats",
     "name": "Čokoládové protein baked oats ako koláčik",
-    "kcal": 343,
-    "p": 27.9,
-    "c": 38,
-    "f": 8.1,
+    "kcal": 369,
+    "p": 28.3,
+    "c": 41.7,
+    "f": 10,
     "time": 25,
     "tag": "High Protein",
     "cats": [
@@ -5714,10 +5714,10 @@
   {
     "id": "lemon-blueberry-protein-oats",
     "name": "Citrónovo-čučoriedkové baked oats",
-    "kcal": 339,
+    "kcal": 338,
     "p": 30,
-    "c": 35,
-    "f": 7.5,
+    "c": 36.6,
+    "f": 8.4,
     "time": 24,
     "tag": "High Protein",
     "cats": [
@@ -5788,8 +5788,8 @@
     "name": "Jablkový crumble oats s vanilkovým proteínom",
     "kcal": 349,
     "p": 29,
-    "c": 45,
-    "f": 5.3,
+    "c": 45.3,
+    "f": 4.8,
     "time": 25,
     "tag": "High Protein",
     "cats": [
@@ -5855,10 +5855,10 @@
   {
     "id": "baked-protein-pancake-bowl",
     "name": "Nadýchaný baked protein pancake bowl",
-    "kcal": 366,
-    "p": 38,
-    "c": 27,
-    "f": 11.6,
+    "kcal": 378,
+    "p": 38.1,
+    "c": 25.8,
+    "f": 11.9,
     "time": 22,
     "tag": "High Protein",
     "cats": [
@@ -5925,9 +5925,9 @@
     "id": "chocolate-protein-cheesecake-bowl",
     "name": "Čokoládový cheesecake bowl s jahodami",
     "kcal": 268,
-    "p": 33.8,
-    "c": 21,
-    "f": 6.7,
+    "p": 33.5,
+    "c": 21.3,
+    "f": 6.8,
     "time": 5,
     "tag": "High Protein",
     "cats": [
@@ -5983,10 +5983,10 @@
   {
     "id": "bakeswitha-chocolate-brownie-mug",
     "name": "Vláčny čokoládový brownie mug cake",
-    "kcal": 227,
-    "p": 20.8,
-    "c": 24,
-    "f": 6.6,
+    "kcal": 225,
+    "p": 20.6,
+    "c": 24.5,
+    "f": 6.1,
     "time": 4,
     "tag": "High Protein",
     "cats": [
@@ -6051,10 +6051,10 @@
   {
     "id": "spinach-feta-egg-white-bowl",
     "name": "Špenátová miska s bielkami, fetou a cottage",
-    "kcal": 267,
+    "kcal": 266,
     "p": 28.4,
-    "c": 8.3,
-    "f": 11.2,
+    "c": 8.4,
+    "f": 13,
     "time": 12,
     "tag": "High Protein",
     "cats": [
@@ -6120,10 +6120,10 @@
   {
     "id": "mexican-street-corn-chicken-bowl",
     "name": "Mexican street-corn chicken bowl",
-    "kcal": 323,
-    "p": 40.3,
-    "c": 22.2,
-    "f": 8.3,
+    "kcal": 321,
+    "p": 41.5,
+    "c": 22.4,
+    "f": 7.9,
     "time": 15,
     "tag": "High Protein",
     "cats": [
@@ -6189,10 +6189,10 @@
   {
     "id": "mango-protein-smoothie-bowl",
     "name": "Mango-pineapple protein smoothie bowl",
-    "kcal": 276,
-    "p": 29.7,
-    "c": 34.5,
-    "f": 3.5,
+    "kcal": 275,
+    "p": 29.5,
+    "c": 34.2,
+    "f": 3.7,
     "time": 5,
     "tag": "High Protein",
     "cats": [
