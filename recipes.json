@@ -8490,5 +8490,570 @@
     "portionGrams": 450,
     "batchWeight": 450,
     "nutritionStatus": "Orientačný SAVOR prepočet z uvedených gramáží; závisí od druhu cestovín, fety a jogurtu."
+  },
+  {
+    "id": "bbc-chicken-leek-lentil-traybake",
+    "name": "Kuracie prsia s pórom, šošovicou a chrumkavou bylinkovou krustou",
+    "kcal": 473,
+    "p": 52,
+    "c": 27,
+    "f": 15,
+    "time": 55,
+    "tag": "High Protein",
+    "cats": [
+      "Everyday Food",
+      "High Protein"
+    ],
+    "img": "https://blog.goodpairdays.com/content/images/2022/08/Depositphotos_349872442_XL.jpg",
+    "desc": "Šťavnaté kuracie prsia na lôžku zo zelenej šošovice a póru, s horčicou a chrumkavou petržlenovou krustou.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "600 g"
+      ],
+      [
+        "Uvarená puy šošovica",
+        "500 g"
+      ],
+      [
+        "Pór",
+        "300 g"
+      ],
+      [
+        "Reďkovky",
+        "200 g"
+      ],
+      [
+        "Cesnak",
+        "4 strúčiky"
+      ],
+      [
+        "Dijonská horčica",
+        "20 g"
+      ],
+      [
+        "Panko strúhanka",
+        "40 g"
+      ],
+      [
+        "Petržlenová vňať",
+        "20 g"
+      ],
+      [
+        "Olivový olej",
+        "22 ml"
+      ],
+      [
+        "Kurací vývar",
+        "300 ml"
+      ],
+      [
+        "Crème fraîche",
+        "60 g"
+      ],
+      [
+        "Čerstvý tymian",
+        "6 vetvičiek"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 200 °C (teplovzdušnú na 180 °C).",
+      "Do pekáča daj nakrájaný pór, šošovicu, reďkovky, pretlačený cesnak a tymian. Premiešaj a vytvor štyri miesta na kuracie prsia.",
+      "Kuracie prsia polož do pekáča a každý potri horčicou.",
+      "Panko premiešaj s nasekanou petržlenovou vňaťou, olivovým olejom a štipkou soli. Rozdeľ na kuracie prsia.",
+      "Vývar opatrne nalej okolo mäsa tak, aby nezmáčal strúhankovú vrstvu.",
+      "Peč 35–40 minút, kým je kura úplne prepečené a krusta zlatistá. Nechaj 10 minút odpočívať.",
+      "Do šošovice vmiešaj crème fraîche, dochuť a rozdeľ na štyri porcie."
+    ],
+    "source": "Adaptované podľa Chicken and leek traybake · Rukmini Iyer, BBC Food",
+    "sourceUrl": "https://www.bbc.co.uk/food/recipes/chicken_lentil_and_leek_58385",
+    "yieldCount": 4,
+    "yieldUnit": "porcie",
+    "portionGrams": 470,
+    "batchWeight": 1880,
+    "nutritionStatus": "473 kcal a makrá sú prevzaté z nutričných údajov zdroja na porciu. Hmotnosť porcie je orientačná. Fotografia je ilustračná, nie potvrdený originál receptu."
+  },
+  {
+    "id": "bbc-roasted-veg-chickpea-halloumi",
+    "name": "Pečená zelenina s cícerom a hasselback halloumi",
+    "kcal": 357,
+    "p": 22,
+    "c": 24,
+    "f": 17,
+    "time": 45,
+    "tag": "Vegetarian",
+    "cats": [
+      "Everyday Food",
+      "High Protein",
+      "Creative Meals"
+    ],
+    "img": "https://images.immediate.co.uk/production/volatile/sites/30/2022/01/211217_ROASTED_VEG_CHICKPEA_AND_HASSEL_BACK_HALLOUMI_TRAY_BAKE_0280_2.8-6283bb3.jpg?quality=90&resize=500%2C454",
+    "desc": "Farebný plech pečenej zeleniny s cícerom, ružovou harissou a zlatistým syrom halloumi.",
+    "ingredients": [
+      [
+        "Červené papriky",
+        "300 g"
+      ],
+      [
+        "Cuketa",
+        "400 g"
+      ],
+      [
+        "Červená cibuľa",
+        "250 g"
+      ],
+      [
+        "Repkový olej",
+        "15 ml"
+      ],
+      [
+        "Cherry paradajky",
+        "200 g"
+      ],
+      [
+        "Ras el hanout",
+        "15 g"
+      ],
+      [
+        "Sušené oregano",
+        "2 ČL"
+      ],
+      [
+        "Ružová harissa",
+        "15 g"
+      ],
+      [
+        "Nakladaný citrón",
+        "30 g"
+      ],
+      [
+        "Cícer, scedený",
+        "240 g"
+      ],
+      [
+        "Light halloumi",
+        "220 g"
+      ],
+      [
+        "Petržlenová vňať",
+        "15 g"
+      ],
+      [
+        "Biely jogurt 0 %",
+        "100 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 200 °C (teplovzdušnú na 180 °C). Papriku, cuketu a cibuľu nakrájaj, premiešaj s olejom a peč 15 minút.",
+      "Pridaj paradajky, ras el hanout, oregano, harissu, nasekaný nakladaný citrón a scedený cícer. Premiešaj.",
+      "Do halloumi urob na vrchu hlboké zárezy do mriežky, ale neprekroj ho úplne.",
+      "Halloumi vlož medzi zeleninu a peč ďalších 15–20 minút, kým zelenina zmäkne a syr zozlatne.",
+      "Posyp petržlenovou vňaťou a podávaj s jogurtom."
+    ],
+    "source": "Adaptované podľa Roasted veg, chickpea & hasselback halloumi traybake · Esther Clark, BBC Good Food",
+    "sourceUrl": "https://www.bbcgoodfood.com/premium/roasted-veg-chickpea-hasselback-halloumi-traybake",
+    "yieldCount": 4,
+    "yieldUnit": "porcie",
+    "portionGrams": 420,
+    "batchWeight": 1680,
+    "nutritionStatus": "357 kcal, 22 g bielkovín, 24 g sacharidov a 17 g tuku sú oficiálne hodnoty zdroja na porciu; gramáže zeleniny sú v SAVOR prepočítané na metrické odhady."
+  },
+  {
+    "id": "bbc-piri-piri-chicken-sweet-potato-traybake",
+    "name": "Piri-piri kuracie stehná so sladkými zemiakovými hranolkami",
+    "kcal": 473,
+    "p": 27,
+    "c": 29,
+    "f": 26,
+    "time": 55,
+    "tag": "High Protein",
+    "cats": [
+      "Everyday Food",
+      "High Protein"
+    ],
+    "img": "https://images.production.immediate.co.uk/volatile/sites/30/2026/04/cropped-peri-peri-chickenstrong-roots-b9d5609.jpg?quality=90&resize=708%2C643",
+    "desc": "Šťavnaté pikantné kura, sladké zemiakové hranolky a pečená paprika z jedného plechu.",
+    "ingredients": [
+      [
+        "Kuracie stehná s kosťou a kožou",
+        "1 kg"
+      ],
+      [
+        "Hranolky zo sladkých zemiakov",
+        "500 g"
+      ],
+      [
+        "Červená a žltá paprika",
+        "300 g"
+      ],
+      [
+        "Červená cibuľa",
+        "150 g"
+      ],
+      [
+        "Olivový olej",
+        "45 ml"
+      ],
+      [
+        "Med",
+        "21 g"
+      ],
+      [
+        "Limeta",
+        "1 ks"
+      ],
+      [
+        "Červený vínny ocot",
+        "15 ml"
+      ],
+      [
+        "Cesnak",
+        "2 strúčiky"
+      ],
+      [
+        "Údená paprika",
+        "2 ČL"
+      ],
+      [
+        "Rímska rasca",
+        "2 ČL"
+      ],
+      [
+        "Mletý koriander",
+        "1 ČL"
+      ],
+      [
+        "Cibuľové granule",
+        "1 ČL"
+      ],
+      [
+        "Chilli vločky",
+        "½ ČL"
+      ],
+      [
+        "Grécky jogurt na podávanie",
+        "80 g"
+      ],
+      [
+        "Čerstvý koriander",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 200 °C (teplovzdušnú na 180 °C). Zmiešaj údenú papriku, rascu, koriander, cibuľové granule, chilli, med, limetkovú šťavu a kôru, ocot, pretlačený cesnak a olivový olej.",
+      "Kuracie stehná, papriku a cibuľu premiešaj s marinádou. Ak máš čas, nechaj ich 1 hodinu marinovať v chladničke.",
+      "Mäso a zeleninu rozlož na veľký plech a peč 25 minút.",
+      "Na druhú polovicu plechu pridaj sladké zemiakové hranolky a peč ďalších 20–25 minút, kým je kura úplne prepečené a hranolky chrumkavé.",
+      "Pred podávaním premiešaj zeleninu s hranolkami. Podávaj s jogurtom, koriandrom a limetkou."
+    ],
+    "source": "Adaptované podľa Piri-piri chicken & sweet potato fry traybake · BBC Good Food",
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/piri-piri-chicken-sweet-potato-fry-traybake",
+    "yieldCount": 4,
+    "yieldUnit": "porcie",
+    "portionGrams": 400,
+    "batchWeight": 1600,
+    "nutritionStatus": "473 kcal, 27 g bielkovín, 29 g sacharidov a 26 g tuku sú oficiálne hodnoty zdroja na porciu. Zdroj uvádza 4–6 porcií; SAVOR používa 4 väčšie porcie. Hmotnosť je orientačná."
+  },
+  {
+    "id": "atk-japanese-salmon-potato-miso-soup",
+    "name": "Japonská miso polievka s lososom a zemiakmi (Ishikari Nabe)",
+    "kcal": 459,
+    "p": 28.6,
+    "c": 30.3,
+    "f": 22.1,
+    "time": 40,
+    "tag": "High Protein",
+    "cats": [
+      "Everyday Food",
+      "High Protein",
+      "Creative Meals"
+    ],
+    "img": "https://res.cloudinary.com/hksqkdlah/image/upload/c_fill%2Cdpr_2.0%2Cf_auto%2Cfl_lossy.progressive.strip_profile%2Cg_faces%3Aauto%2Ch_196%2Cq_auto%3Alow%2Cw_274/2024-2025%20Residents/09-shoot/SFS_Salmon_Potato_Miso_Soup_61858",
+    "desc": "Jemný japonský vývar s misom, kúskami lososa, zemiakmi a daikonom. Hrejivá a sýta miso polievka.",
+    "ingredients": [
+      [
+        "Filet z lososa bez kože",
+        "454 g"
+      ],
+      [
+        "Zemiaky",
+        "454 g"
+      ],
+      [
+        "Biela alebo žltá miso pasta",
+        "64 g"
+      ],
+      [
+        "Saké",
+        "60 ml"
+      ],
+      [
+        "Mirin",
+        "30 ml"
+      ],
+      [
+        "Sójová omáčka",
+        "30 ml"
+      ],
+      [
+        "Instantné dashi",
+        "3 g"
+      ],
+      [
+        "Daikon",
+        "200 g"
+      ],
+      [
+        "Maslo",
+        "28 g"
+      ],
+      [
+        "Jarná cibuľka",
+        "30 g"
+      ],
+      [
+        "Voda",
+        "950 ml"
+      ],
+      [
+        "Soľ",
+        "½ ČL"
+      ]
+    ],
+    "steps": [
+      "Lososa nakrájaj na väčšie kúsky, jemne osoľ a nechaj približne 10 minút odpočívať.",
+      "Zemiaky ošúp a nakrájaj na väčšie kúsky. Daikon ošúp a nakrájaj na tenšie plátky.",
+      "V hrnci metličkou rozmiešaj vodu, miso, saké, mirin, sójovú omáčku a dashi. Priveď do varu.",
+      "Pridaj zemiaky a daikon. Zníž teplotu a var miernym varom 8–10 minút, kým zemiaky takmer nezmäknú.",
+      "Pridaj lososa v jednej vrstve a jemne var približne 2–3 minúty, kým je práve uvarený.",
+      "Odstav z ohňa, vmiešaj maslo a podávaj posypané jarnou cibuľkou."
+    ],
+    "source": "SAVOR metrická adaptácia podľa Japanese Salmon and Potato Miso Soup (Ishikari Nabe) · Maggie Zhu, America’s Test Kitchen",
+    "sourceUrl": "https://www.americastestkitchen.com/recipes/100056-japanese-salmon-potato-miso-soup",
+    "yieldCount": 4,
+    "yieldUnit": "porcie",
+    "portionGrams": 520,
+    "batchWeight": 2080,
+    "nutritionStatus": "Orientačný SAVOR výpočet približne 459 kcal, 28,6 g bielkovín, 30,3 g sacharidov a 22,1 g tuku na porciu; nejde o oficiálne nutričné údaje zdroja."
+  },
+  {
+    "id": "bbc-easy-protein-pancakes",
+    "name": "Nadýchané banánovo-ovsené proteínové lievance",
+    "kcal": 437,
+    "p": 31,
+    "c": 39,
+    "f": 16,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "High Protein"
+    ],
+    "img": "https://images.production.immediate.co.uk/volatile/sites/30/2021/02/Protein-pancakes-b64bd40.jpg?quality=90&resize=500%2C454",
+    "desc": "Mäkké lievance z banánu, ovsených vločiek a vajec s proteínom. Skvelé na víkendové raňajky.",
+    "ingredients": [
+      [
+        "Banán",
+        "120 g"
+      ],
+      [
+        "Ovsené vločky",
+        "75 g"
+      ],
+      [
+        "Vajcia",
+        "3 ks (150 g)"
+      ],
+      [
+        "Mlieko",
+        "30 ml"
+      ],
+      [
+        "Proteínový prášok",
+        "20 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "12 g"
+      ],
+      [
+        "Škorica",
+        "1 g"
+      ],
+      [
+        "Olej na panvicu",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "Banán, vločky, vajcia, mlieko, proteín, prášok do pečiva a škoricu rozmixuj do hladkého cesta.",
+      "Nechaj cesto 3–5 minút postáť, aby vločky trochu nasiakli.",
+      "Na nepriľnavej panvici rozohrej malé množstvo oleja. Opekaj menšie lievance 1–2 minúty, kým sa na povrchu začnú tvoriť bublinky.",
+      "Otoč a dopeč približne 1 minútu. Z uvedeného množstva priprav dve porcie lievancov.",
+      "Podávaj s ovocím alebo jogurtom podľa chuti; doplnkové toppingy nie sú zahrnuté v nutričných hodnotách."
+    ],
+    "source": "Metrická adaptácia podľa Easy protein pancakes · Cassie Best, BBC Good Food",
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/easy-protein-pancakes",
+    "yieldCount": 2,
+    "yieldUnit": "porcie",
+    "portionGrams": 220,
+    "batchWeight": 440,
+    "nutritionStatus": "437 kcal, 31 g bielkovín, 39 g sacharidov a 16 g tuku sú oficiálne hodnoty zdroja na porciu; závisia od použitého proteínu a mlieka."
+  },
+  {
+    "id": "savor-single-serve-apple-crumble-yogurt",
+    "name": "Jednoporcový jablkový crumble s vanilkovým jogurtom",
+    "kcal": 322,
+    "p": 14.4,
+    "c": 49.6,
+    "f": 8.6,
+    "time": 30,
+    "tag": "Sweet Treats",
+    "cats": [
+      "Sweet Treats",
+      "Single Serve"
+    ],
+    "img": "https://images.production.immediate.co.uk/volatile/sites/30/2020/08/the-best-apple-crumble-1fb6036-scaled.jpg?quality=90&resize=500%2C454",
+    "desc": "Teplé škoricové jablko pod chrumkavou ovsenou mrveničkou, doplnené vanilkovým jogurtom.",
+    "ingredients": [
+      [
+        "Jablko, očistené",
+        "150 g"
+      ],
+      [
+        "Ovsené vločky",
+        "20 g"
+      ],
+      [
+        "Hladká alebo špaldová múka",
+        "5 g"
+      ],
+      [
+        "Maslo",
+        "8 g"
+      ],
+      [
+        "Trstinový cukor",
+        "5 g"
+      ],
+      [
+        "Mletá škorica",
+        "1 g"
+      ],
+      [
+        "Grécky jogurt",
+        "100 g"
+      ],
+      [
+        "Javorový sirup",
+        "5 ml"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C. Jablko nakrájaj na malé kúsky, premiešaj so škoricou a daj do malej zapekacej misky.",
+      "Vločky, múku, cukor a studené maslo prstami spracuj na drobivú mrveničku.",
+      "Mrveničku rozlož na jablká a peč 20–25 minút, kým jablká zmäknú a vrch zozlatne.",
+      "Jogurt premiešaj s javorovým sirupom a vanilkou. Podávaj s ešte teplým crumble."
+    ],
+    "source": "SAVOR jednoporcová adaptácia inšpirovaná Easy apple crumble · Orlando Murrin, BBC Good Food",
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/best-apple-crumble",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 270,
+    "batchWeight": 270,
+    "nutritionStatus": "Orientačný SAVOR prepočet pre upravenú jednoporcovú verziu, nie oficiálne hodnoty pôvodného receptu. Fotografia zobrazuje pôvodný väčší crumble."
+  },
+  {
+    "id": "savor-crispy-cauliflower-blackbean-tacos",
+    "name": "Chrumkavé tacos s pečeným karfiolom, čiernou fazuľou a limetkovým krémom",
+    "kcal": 363,
+    "p": 16.1,
+    "c": 53.1,
+    "f": 12.1,
+    "time": 40,
+    "tag": "Vegetarian",
+    "cats": [
+      "Everyday Food",
+      "Creative Meals",
+      "Vegetarian"
+    ],
+    "img": "https://cdn.loveandlemons.com/wp-content/uploads/2021/04/cauliflower-tacos-1.jpg",
+    "desc": "Voňavý pečený karfiol a červená kapusta v kukuričných tortillách s fazuľou a sviežim avokádovo-limetkovým krémom.",
+    "ingredients": [
+      [
+        "Karfiol",
+        "500 g"
+      ],
+      [
+        "Červená kapusta",
+        "400 g"
+      ],
+      [
+        "Čierna fazuľa, scedená",
+        "320 g"
+      ],
+      [
+        "Malé kukuričné tortilly",
+        "160 g"
+      ],
+      [
+        "Avokádo",
+        "80 g"
+      ],
+      [
+        "Grécky jogurt",
+        "100 g"
+      ],
+      [
+        "Olivový olej",
+        "20 ml"
+      ],
+      [
+        "Majonéza",
+        "10 g"
+      ],
+      [
+        "Rímska rasca",
+        "1 ČL"
+      ],
+      [
+        "Mletý koriander",
+        "1 ČL"
+      ],
+      [
+        "Limeta",
+        "1 ks"
+      ],
+      [
+        "Čerstvý koriander",
+        "podľa chuti"
+      ],
+      [
+        "Soľ a chilli",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 200 °C. Karfiol rozdeľ na malé ružičky a kapustu nakrájaj na tenké pásiky.",
+      "Zeleninu premiešaj s olivovým olejom, rascou, koriandrom a soľou. Rozlož na plech a peč 25–30 minút, kým okraje zhnednú.",
+      "Čiernu fazuľu prehrej v malom hrnci s trochou vody, soľou a štipkou chilli.",
+      "Avokádo rozmixuj s gréckym jogurtom, majonézou, limetkovou šťavou a trochou vody na hladký krém.",
+      "Tortilly zohrej na suchej panvici. Naplň ich pečenou zeleninou a fazuľou, pridaj limetkový krém a koriander."
+    ],
+    "source": "SAVOR adaptácia inšpirovaná Roasted Cauliflower Tacos · Jeanine Donofrio, Love and Lemons",
+    "sourceUrl": "https://www.loveandlemons.com/cauliflower-tacos/",
+    "yieldCount": 4,
+    "yieldUnit": "porcie",
+    "portionGrams": 360,
+    "batchWeight": 1440,
+    "nutritionStatus": "Orientačný SAVOR výpočet približne 363 kcal, 16,1 g bielkovín, 53,1 g sacharidov a 12,1 g tuku na porciu. Pridaná fazuľa a jogurtový krém sú úpravy SAVOR; fotografia zobrazuje pôvodnú verziu tacos."
   }
 ]
