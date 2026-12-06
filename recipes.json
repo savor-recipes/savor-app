@@ -8504,7 +8504,7 @@
       "Everyday Food",
       "High Protein"
     ],
-    "img": "https://blog.goodpairdays.com/content/images/2022/08/Depositphotos_349872442_XL.jpg",
+    "img": "https://ichef.bbci.co.uk/food/ic/food_16x9_1600/recipes/chicken_lentil_and_leek_58385_16x9.jpg",
     "desc": "Šťavnaté kuracie prsia na lôžku zo zelenej šošovice a póru, s horčicou a chrumkavou petržlenovou krustou.",
     "ingredients": [
       [
@@ -8591,7 +8591,7 @@
       "High Protein",
       "Creative Meals"
     ],
-    "img": "https://images.immediate.co.uk/production/volatile/sites/30/2022/01/211217_ROASTED_VEG_CHICKPEA_AND_HASSEL_BACK_HALLOUMI_TRAY_BAKE_0280_2.8-6283bb3.jpg?quality=90&resize=500%2C454",
+    "img": "https://images.production.immediate.co.uk/volatile/sites/30/2022/01/211217_ROASTED_VEG_CHICKPEA_AND_HASSEL_BACK_HALLOUMI_TRAY_BAKE_0280_2.8-6283bb3.jpg?quality=90&resize=500%2C454",
     "desc": "Farebný plech pečenej zeleniny s cícerom, ružovou harissou a zlatistým syrom halloumi.",
     "ingredients": [
       [
@@ -9055,5 +9055,401 @@
     "portionGrams": 360,
     "batchWeight": 1440,
     "nutritionStatus": "Orientačný SAVOR výpočet približne 363 kcal, 16,1 g bielkovín, 53,1 g sacharidov a 12,1 g tuku na porciu. Pridaná fazuľa a jogurtový krém sú úpravy SAVOR; fotografia zobrazuje pôvodnú verziu tacos."
+  },
+  {
+    "id": "bbc-tomato-thyme-cod-potatoes",
+    "name": "Treska v paradajkovo-tymianovej omáčke so zemiakmi",
+    "kcal": 315,
+    "p": 32,
+    "c": 34,
+    "f": 7,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Everyday Food",
+      "High Protein"
+    ],
+    "img": "https://images.production.immediate.co.uk/volatile/sites/30/2020/08/recipe-image-legacy-id-192662_12-669095c.jpg?quality=90&resize=440%2C400",
+    "desc": "Jemná treska dusená v paradajkách, tymiane a sójovej omáčke, doplnená varenými zemiakmi. Rýchle kompletné jedlo.",
+    "ingredients": [
+      [
+        "Filety z tresky",
+        "600 g"
+      ],
+      [
+        "Zemiaky",
+        "600 g"
+      ],
+      [
+        "Cibuľa",
+        "150 g"
+      ],
+      [
+        "Krájané paradajky z konzervy",
+        "400 g"
+      ],
+      [
+        "Olivový olej",
+        "15 ml"
+      ],
+      [
+        "Trstinový cukor",
+        "8 g"
+      ],
+      [
+        "Čerstvý tymian",
+        "4 vetvičky"
+      ],
+      [
+        "Sójová omáčka",
+        "15 ml"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ],
+      [
+        "Petržlenová vňať",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Zemiaky nakrájaj na rovnomerné kúsky a uvar v osolenej vode domäkka.",
+      "Na panvici zohrej olej a 5–8 minút opekaj nadrobno nakrájanú cibuľu.",
+      "Pridaj paradajky, cukor, tymian a sójovú omáčku. Priveď k varu a 5 minút jemne povar.",
+      "Do omáčky vlož filety tresky, prikry a na miernom ohni var 8–10 minút, kým sa ryba ľahko rozdeľuje na lupienky.",
+      "Podávaj s varenými zemiakmi a petržlenovou vňaťou."
+    ],
+    "source": "SAVOR kompletné jedlo podľa Tomato & thyme cod · BBC Good Food; pridaná príloha zemiakov",
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/tomato-thyme-cod",
+    "yieldCount": 4,
+    "yieldUnit": "porcie",
+    "portionGrams": 460,
+    "batchWeight": 1840,
+    "nutritionStatus": "Približne 315 kcal a 32 g bielkovín na porciu podľa SAVOR prepočtu vrátane 150 g zemiakov. Zdroj uvádza 187 kcal a 30 g bielkovín na rybu s omáčkou bez zemiakov."
+  },
+  {
+    "id": "bbc-spicy-harissa-butterbean-stew",
+    "name": "Pikantný harissa guláš z maslovej fazule, špenátu a ricotty",
+    "kcal": 340,
+    "p": 14,
+    "c": 34,
+    "f": 14,
+    "time": 40,
+    "tag": "Vegetarian",
+    "cats": [
+      "Everyday Food",
+      "Vegetarian",
+      "Creative Meals"
+    ],
+    "img": "https://images.production.immediate.co.uk/volatile/sites/30/2024/02/Spicy-harissa-bean-stew-29bea27.jpg?quality=90&resize=708%2C643",
+    "desc": "Krémová maslová fazuľa v paradajkovo-harissovej omáčke so špenátom a ricottou. Výrazné korenie, veľa vlákniny a poriadna miska.",
+    "ingredients": [
+      [
+        "Olivový alebo repkový olej",
+        "15 ml"
+      ],
+      [
+        "Červená cibuľa",
+        "150 g"
+      ],
+      [
+        "Červená paprika",
+        "150 g"
+      ],
+      [
+        "Baby paradajky",
+        "100 g"
+      ],
+      [
+        "Cesnak",
+        "2 strúčiky"
+      ],
+      [
+        "Ružová harissa",
+        "30 g"
+      ],
+      [
+        "Baharat korenie",
+        "1 ČL"
+      ],
+      [
+        "Zeleninový vývar",
+        "300 ml"
+      ],
+      [
+        "Maslová fazuľa, scedená",
+        "500 g"
+      ],
+      [
+        "Baby špenát",
+        "120 g"
+      ],
+      [
+        "Červený vínny ocot",
+        "5 ml"
+      ],
+      [
+        "Ricotta",
+        "50 g"
+      ],
+      [
+        "Čerstvá bazalka",
+        "15 g"
+      ]
+    ],
+    "steps": [
+      "Na oleji na miernom ohni opekaj cibuľu a papriku približne 15 minút, kým zmäknú a na okrajoch jemne skaramelizujú.",
+      "Pridaj paradajky a opeč ich 2–3 minúty, kým začnú praskať.",
+      "Vmiešaj cesnak, harissu a baharat. Opekaj asi 3 minúty, aby sa rozvoňali.",
+      "Prilej vývar, priveď do varu a nechaj 10 minút jemne redukovať.",
+      "Pridaj scedenú maslovú fazuľu aj trochu nálevu a var ďalších 5 minút. Vmiešaj špenát a vínny ocot.",
+      "Rozdeľ do misiek, pridaj ricottu a čerstvú bazalku."
+    ],
+    "source": "Preklad a metrická adaptácia podľa Spicy harissa bean stew · Helena Busiakiewicz, BBC Good Food",
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/spicy-harissa-bean-stew",
+    "yieldCount": 2,
+    "yieldUnit": "porcie",
+    "portionGrams": 440,
+    "batchWeight": 880,
+    "nutritionStatus": "Oficiálne hodnoty BBC Good Food na porciu: 340 kcal, 14 g bielkovín, 34 g sacharidov a 14 g tuku. Recept uvádza 2 porcie."
+  },
+  {
+    "id": "bbc-chicken-harissa-crushed-chickpeas",
+    "name": "Za’atar kuracie prsia s roztlačeným harissa cícerom",
+    "kcal": 366,
+    "p": 44,
+    "c": 16,
+    "f": 12,
+    "time": 20,
+    "tag": "High Protein",
+    "cats": [
+      "Everyday Food",
+      "High Protein"
+    ],
+    "img": "https://images.production.immediate.co.uk/volatile/sites/30/2020/08/chicken-with-crushed-harissa-chickpeas-f009cb0.jpg?quality=90&resize=440%2C400",
+    "desc": "Rýchle šťavnaté kuracie prsia s cícerom, paprikou, špenátom a pikantnou harissou. Hotové približne za 20 minút.",
+    "ingredients": [
+      [
+        "Repkový olej",
+        "30 ml"
+      ],
+      [
+        "Cibuľa",
+        "150 g"
+      ],
+      [
+        "Červená paprika",
+        "150 g"
+      ],
+      [
+        "Žltá paprika",
+        "150 g"
+      ],
+      [
+        "Kuracie prsia, surové",
+        "600 g"
+      ],
+      [
+        "Za’atar",
+        "1 PL"
+      ],
+      [
+        "Cícer, scedený",
+        "240 g"
+      ],
+      [
+        "Červená harissa",
+        "22 g"
+      ],
+      [
+        "Baby špenát",
+        "150 g"
+      ],
+      [
+        "Čerstvá petržlenová vňať",
+        "15 g"
+      ],
+      [
+        "Citrón",
+        "1 ks"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Na polovici oleja opeč cibuľu a papriky približne 7 minút, kým zmäknú a zozlatnú.",
+      "Kuracie prsia jemne naklep medzi papiermi na pečenie na rovnomernú hrúbku približne 2 cm.",
+      "Zvyšný olej premiešaj so za’atarom, potri ním kuracie mäso a dochuť.",
+      "Mäso ugriluj alebo opeč na panvici približne 3–4 minúty z každej strany, kým je úplne prepečené.",
+      "Cícer prehrej s harissou a 2 PL vody, potom ho nahrubo roztlač.",
+      "Špenát nechaj zvädnúť a vmiešaj ho spolu s paprikou, cibuľou a petržlenom do cíceru.",
+      "Podávaj s nakrájaným kuracím mäsom a citrónom."
+    ],
+    "source": "Preklad a metrická adaptácia podľa Chicken with crushed harissa chickpeas · Esther Clark, BBC Good Food",
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/chicken-crushed-harissa-chickpeas",
+    "yieldCount": 4,
+    "yieldUnit": "porcie",
+    "portionGrams": 390,
+    "batchWeight": 1560,
+    "nutritionStatus": "Oficiálne hodnoty BBC Good Food na porciu: 366 kcal, 44 g bielkovín, 16 g sacharidov a 12 g tuku."
+  },
+  {
+    "id": "bbc-tuna-bean-olive-salad",
+    "name": "Tuniakový šalát s fazuľou, olivami a citrónovou zálievkou",
+    "kcal": 383,
+    "p": 29,
+    "c": 21,
+    "f": 17,
+    "time": 20,
+    "tag": "High Protein",
+    "cats": [
+      "Everyday Food",
+      "High Protein"
+    ],
+    "img": "https://images.production.immediate.co.uk/volatile/sites/30/2024/06/Tuna-Bean-and-Olive-Salad-6e250a6.jpg?quality=90&resize=708%2C643",
+    "desc": "Sýty svieži šalát s tuniakom, fazuľou, zelenými fazuľkami, olivami a výraznou citrónovo-horčicovou zálievkou.",
+    "ingredients": [
+      [
+        "Zelené fazuľky",
+        "120 g"
+      ],
+      [
+        "Tuniak v olivovom oleji, scedený",
+        "200 g"
+      ],
+      [
+        "Extra panenský olivový olej",
+        "15 ml"
+      ],
+      [
+        "Citrón",
+        "1 ks"
+      ],
+      [
+        "Červený vínny ocot",
+        "15 ml"
+      ],
+      [
+        "Dijonská horčica",
+        "5 g"
+      ],
+      [
+        "Borlotti alebo maslová fazuľa, scedená",
+        "240 g"
+      ],
+      [
+        "Červená cibuľa",
+        "50 g"
+      ],
+      [
+        "Zeler",
+        "1 stonka"
+      ],
+      [
+        "Zelené olivy bez kôstok",
+        "50 g"
+      ],
+      [
+        "Čerstvá petržlenová vňať",
+        "15 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Zelené fazuľky var 1–2 minúty vo vriacej vode, sceď a schlaď studenou vodou.",
+      "V miske zmiešaj olivový olej, citrónovú kôru a šťavu, vínny ocot a dijonskú horčicu. Vymiešaj na zálievku.",
+      "Pridaj zelené fazuľky, scedený tuniak, fazuľu, tenké plátky cibule a zeleru, olivy a petržlen.",
+      "Jemne premiešaj, aby sa tuniak nerozbil na kašu, dochuť korením a podávaj."
+    ],
+    "source": "Preklad a metrická adaptácia podľa Tuna, bean & olive salad · Cassie Best, BBC Good Food",
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/tuna-bean-olive-salad",
+    "yieldCount": 2,
+    "yieldUnit": "porcie",
+    "portionGrams": 420,
+    "batchWeight": 840,
+    "nutritionStatus": "Oficiálne hodnoty BBC Good Food na porciu: 383 kcal, 29 g bielkovín, 21 g sacharidov a 17 g tuku. Tuniak v oleji a jeho scedenie ovplyvňujú výsledok."
+  },
+  {
+    "id": "bbc-smoky-white-bean-ricotta-traybake",
+    "name": "Údený paradajkový plech s bielou fazuľou a ricottou",
+    "kcal": 342,
+    "p": 16,
+    "c": 25,
+    "f": 17,
+    "time": 45,
+    "tag": "Vegetarian",
+    "cats": [
+      "Everyday Food",
+      "Vegetarian",
+      "Creative Meals"
+    ],
+    "img": "https://images.production.immediate.co.uk/volatile/sites/30/2024/06/SmokyWhiteBeanRicottaTraybake294f.2-81cd7d3.jpg?quality=90&resize=500%2C454",
+    "desc": "Zapečená biela fazuľa v údenej paradajkovej omáčke s pečenou zeleninou, tymianom a mäkkou ricottou.",
+    "ingredients": [
+      [
+        "Olivový olej",
+        "30 ml"
+      ],
+      [
+        "Cesnak",
+        "3 strúčiky"
+      ],
+      [
+        "Paradajkový pretlak",
+        "30 g"
+      ],
+      [
+        "Údená paprika",
+        "1 ČL"
+      ],
+      [
+        "Zeleninový vývar",
+        "200 ml"
+      ],
+      [
+        "Čerstvý tymian",
+        "4 vetvičky"
+      ],
+      [
+        "Pečená zelenina (cuketa, paprika, cibuľa)",
+        "350 g"
+      ],
+      [
+        "Biela fazuľa, scedená",
+        "700 g"
+      ],
+      [
+        "Ricotta",
+        "250 g"
+      ],
+      [
+        "Zelený šalát na podávanie",
+        "podľa chuti"
+      ],
+      [
+        "Chrumkavý chlieb na podávanie",
+        "voliteľné"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 200 °C (teplovzdušnú na 180 °C).",
+      "V pekáči premiešaj polovicu oleja s pretlačeným cesnakom, paradajkovým pretlakom, údenou paprikou, vývarom a tymianom.",
+      "Vmiešaj pečenú zeleninu a scedenú bielu fazuľu. Do stredu vlož ricottu a pokvapkaj zvyšným olejom.",
+      "Dochuť a peč 30–35 minút, kým omáčka zhustne a okraje zozlatnú.",
+      "Podávaj so zeleným šalátom a podľa chuti s kúskom chrumkavého chleba."
+    ],
+    "source": "Preklad a metrická adaptácia podľa Smoky white bean & ricotta traybake · Ailsa Burt, BBC Good Food",
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/smoky-white-bean-ricotta-traybake",
+    "yieldCount": 4,
+    "yieldUnit": "porcie",
+    "portionGrams": 430,
+    "batchWeight": 1720,
+    "nutritionStatus": "Oficiálne hodnoty BBC Good Food na porciu: 342 kcal, 16 g bielkovín, 25 g sacharidov a 17 g tuku. Chlieb na podávanie nie je zahrnutý."
   }
 ]
