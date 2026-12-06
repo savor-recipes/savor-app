@@ -6251,5 +6251,276 @@
     "portionGrams": 394,
     "batchWeight": 394,
     "nutritionStatus": "Orientačný prepočet upravenej porcie; hodnoty závisia od proteínu, jogurtu a zrelosti ovocia."
+  },
+  {
+    "id": "crispy-rice-paper-tofu-dumplings",
+    "name": "Chrumkavé rice-paper taštičky s tofu, edamame ryžou a chilli-limetkovým dipom",
+    "kcal": 660,
+    "p": 32,
+    "c": 101,
+    "f": 18,
+    "time": 35,
+    "tag": "Creative",
+    "cats": [
+      "Creative Meals",
+      "Everyday Food",
+      "Vegetarian",
+      "High Protein"
+    ],
+    "img": "https://www.lotusfoods.com/cdn/shop/files/crispy-rice-paper-dumplings-square_3_800x.jpg?v=1709672490",
+    "desc": "Zlatisté, na povrchu chrumkavé a vo vnútri šťavnaté taštičky z ryžového papiera plnené tofu, hubami a zeleninou. Podávajú sa s malou porciou edamame ryže, uhorkou a ostrým chilli-limetkovým dipom – teda ako kompletný obed, nie iba snack.",
+    "ingredients": [
+      [
+        "Ryžový papier",
+        "6 plátkov (60 g)"
+      ],
+      [
+        "Pevné tofu",
+        "120 g"
+      ],
+      [
+        "Biela kapusta, najemno",
+        "80 g"
+      ],
+      [
+        "Mrkva",
+        "50 g"
+      ],
+      [
+        "Šampiňóny",
+        "50 g"
+      ],
+      [
+        "Uvarená jazmínová ryža",
+        "100 g"
+      ],
+      [
+        "Edamame, lúpané",
+        "40 g"
+      ],
+      [
+        "Uhorka",
+        "100 g"
+      ],
+      [
+        "Sójová omáčka",
+        "10 ml"
+      ],
+      [
+        "Ryžový ocot",
+        "10 ml"
+      ],
+      [
+        "Sezamový olej",
+        "3 ml"
+      ],
+      [
+        "Olej na panvicu",
+        "3 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Čerstvý zázvor",
+        "3 g"
+      ],
+      [
+        "Jarná cibuľka",
+        "10 g"
+      ],
+      [
+        "Chilli vločky a limetka",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Tofu osušíš a rozdrobíš. Kapustu, mrkvu a šampiňóny nakrájaj nadrobno. Na nepriľnavej panvici rozohrej 3 g oleja, pridaj huby, tofu, zeleninu, cesnak a zázvor. Opekaj 5–7 minút, kým sa odparí prebytočná voda.",
+      "Vmiešaj polovicu sójovej omáčky a sezamový olej. Zmes nechaj pár minút vychladnúť, aby ryžový papier nezmäkol.",
+      "Každý plátok ryžového papiera krátko namoč podľa návodu na obale. Do stredu daj časť plnky, prelož do štvorčeka a okraje dobre uzavri.",
+      "Taštičky opeč na nepriľnavej panvici nasucho alebo s minimálnym množstvom oleja 2–3 minúty z každej strany, kým budú zlaté a chrumkavé. Nedávaj ich na panvicu príliš natlačené.",
+      "Uvarenú ryžu premiešaj s edamame a jarnou cibuľkou a krátko prehrej. Uhorku nakrájaj na tenké pásiky.",
+      "Zvyšnú sójovú omáčku zmiešaj s ryžovým octom, limetkovou šťavou a chilli. Podávaj taštičky s ryžou, uhorkou a dipom."
+    ],
+    "source": "SAVOR adaptácia inšpirovaná Lotus Foods · Crispy Rice Paper Dumplings; doplnená o edamame ryžu a uhorku ako kompletné jedlo",
+    "sourceUrl": "https://www.lotusfoods.com/blogs/recipes/crispy-rice-paper-dumplings",
+    "yieldCount": 1,
+    "yieldUnit": "kompletná porcia (6 taštičiek + ryža a šalát)",
+    "portionGrams": 642,
+    "batchWeight": 642,
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží a bežných nutričných hodnôt; ryžový papier a tofu sa líšia podľa značky.",
+    "photo": "Lotus Foods · Crispy Rice Paper Dumplings"
+  },
+  {
+    "id": "miso-tahini-butter-beans-rice",
+    "name": "Krémové miso-tahini butter beans s cesnakovou zeleninou a ryžou",
+    "kcal": 579,
+    "p": 34,
+    "c": 77,
+    "f": 17,
+    "time": 30,
+    "tag": "High Protein",
+    "cats": [
+      "Creative Meals",
+      "Everyday Food",
+      "Vegetarian",
+      "High Protein"
+    ],
+    "img": "https://images.squarespace-cdn.com/content/v1/67136dffae33c45590b89fc0/1758194991889-HXKV23NUJ149M845SQ05/Miso%2Btahini%2Bbeans%2Bwith%2Bcavolo%2Bnero.jpg",
+    "desc": "Maslové biele fazule sa zmenia na hodvábne krémovú miso-tahini omáčku s jemným umami, cesnakovou kapustou a citrónom. Ryža a tofu z toho spravia sýte rastlinné jedlo; chuť pripomína niečo medzi krémovým comfort food a modernou ázijskou kuchyňou.",
+    "ingredients": [
+      [
+        "Maslové biele fazule, scedené",
+        "130 g"
+      ],
+      [
+        "Pevné tofu",
+        "100 g"
+      ],
+      [
+        "Uvarená ryža",
+        "120 g"
+      ],
+      [
+        "Kale alebo čierna kapusta",
+        "80 g"
+      ],
+      [
+        "Baby špenát",
+        "40 g"
+      ],
+      [
+        "Fenikel",
+        "50 g"
+      ],
+      [
+        "Cesnak",
+        "5 g"
+      ],
+      [
+        "Biela miso pasta",
+        "10 g"
+      ],
+      [
+        "Tahini",
+        "8 g"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Zeleninový vývar",
+        "50 ml"
+      ],
+      [
+        "Voda",
+        "100 ml"
+      ],
+      [
+        "Citrónová šťava",
+        "10 ml"
+      ],
+      [
+        "Chilli vločky, čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Fenikel nakrájaj na tenké plátky a cesnak nasekaj. Na panvici rozohrej olivový olej, pridaj fenikel a polovicu cesnaku a opekaj 3–4 minúty.",
+      "Miso pastu a tahini rozmiešaj s vývarom a vodou do hladkej omáčky. Pridaj scedené fazule, tofu nakrájané na kocky a omáčku.",
+      "Na miernom ohni var 8–10 minút, občas premiešaj. Ak omáčka príliš zhustne, pridaj trochu vody. Na konci vmiešaj citrónovú šťavu a čierne korenie.",
+      "Na druhej panvici alebo po odložení fazúľ krátko podus kale so zvyšným cesnakom a lyžicou vody. Keď zmäkne, vmiešaj špenát a nechaj ho zvädnúť.",
+      "Podávaj krémové fazule a zeleninu na teplej ryži. Dokonči chilli vločkami a ešte trochou citróna."
+    ],
+    "source": "SAVOR ľahšia kompletná adaptácia inšpirovaná Karina Arora · Creamy Miso Tahini Beans with Garlicky Greens; pridané tofu a ryža pre plnohodnotnú porciu",
+    "sourceUrl": "https://www.betterwithspice.com/recipes/creamy-miso-tahini-beans",
+    "yieldCount": 1,
+    "yieldUnit": "veľká kompletná miska",
+    "portionGrams": 680,
+    "batchWeight": 680,
+    "nutritionStatus": "Orientačný prepočet z uvedených množstiev; hodnoty sa menia podľa scedenia fazúľ, značky tofu, miso pasty a tahini.",
+    "photo": "Better With Spice · Miso tahini beans with cavolo nero"
+  },
+  {
+    "id": "fudgy-chocolate-zucchini-brownies",
+    "name": "Fudgy čokoládové brownies s cuketou",
+    "kcal": 110,
+    "p": 3.4,
+    "c": 16.6,
+    "f": 3.8,
+    "time": 40,
+    "tag": "Sweet Treats",
+    "cats": [
+      "Sweet Treats",
+      "Cookies & Brownies",
+      "Low Calorie",
+      "Vegetarian"
+    ],
+    "img": "https://cdn.fitdiary.ro/cdn-cgi/image/width%3D800%2Cquality%3D80%2Cformat%3Dauto/retete-sanatoase/mini-negrese-cu-ciocolata-si-dovlecel.png",
+    "desc": "Husté, vláčne čokoládové brownies, v ktorých cuketa funguje ako tajná ingrediencia: dodá vlhkosť a po upečení ju takmer necítiť. Menšie štvorčeky majú intenzívnu kakaovú chuť, no vďaka jogurtu, menšiemu množstvu oleja a cukru sú ľahšou verziou klasiky.",
+    "ingredients": [
+      [
+        "Cuketa, najemno nastrúhaná a jemne vyžmýkaná",
+        "200 g"
+      ],
+      [
+        "Pšeničná hladká múka",
+        "120 g"
+      ],
+      [
+        "Nesladené kakao",
+        "30 g"
+      ],
+      [
+        "Horká čokoláda 70 %",
+        "45 g"
+      ],
+      [
+        "Vajce",
+        "1 ks (50 g)"
+      ],
+      [
+        "Grécky jogurt 0–2 %",
+        "100 g"
+      ],
+      [
+        "Cukor",
+        "60 g"
+      ],
+      [
+        "Olej",
+        "15 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "4 g"
+      ],
+      [
+        "Jedlá sóda",
+        "2 g"
+      ],
+      [
+        "Vanilka a soľ",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 175 °C. Menšiu štvorcovú formu približne 20 × 20 cm vylož papierom na pečenie.",
+      "Cuketu najemno nastrúhaj a iba jemne vyžmýkaj – trochu vlhkosti musí zostať, aby brownies neboli suché. Čokoládu rozpusti a nechaj krátko vychladnúť.",
+      "Vajce vyšľahaj s cukrom. Primiešaj jogurt, olej, vanilku a rozpustenú čokoládu, potom aj cuketu.",
+      "V druhej miske premiešaj múku, kakao, prášok do pečiva, sódu a štipku soli. Suchú zmes krátko vmiešaj do mokrej; neprešľahaj.",
+      "Cesto rozotri do formy a peč približne 20–24 minút. Stred má zostať mierne vláčny, špajľa nemá vyjsť úplne suchá.",
+      "Nechaj úplne vychladnúť, ideálne ešte 30 minút v chladničke, a až potom nakrájaj na 12 rovnakých štvorčekov."
+    ],
+    "source": "SAVOR ľahšia adaptácia inšpirovaná FitDiary · Mini Chocolate Zucchini Brownies; upravené množstvá cukru, oleja a čokolády",
+    "sourceUrl": "https://fitdiary.com/recipes/desserts/chocolate-zucchini-brownies",
+    "yieldCount": 12,
+    "yieldUnit": "brownies (12 menších štvorčekov)",
+    "portionGrams": 47,
+    "batchWeight": 560,
+    "nutritionStatus": "Orientačný prepočet celej dávky podľa uvedených surovín; 1 kus = 1/12 dávky. Hmotnosť po upečení je odhad a môže sa líšiť podľa odparenia vody.",
+    "photo": "FitDiary · Mini Chocolate Zucchini Brownies"
   }
 ]
