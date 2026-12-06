@@ -301,7 +301,7 @@
       "Everyday Food",
       "Creative Meals"
     ],
-    "img": "https://www.healthyfreshmeals.com/cdn/shop/files/GreekSalad_2.jpg?v=1750437776",
+    "img": "https://gastro.24sata.hr/media/img/95/17/882f6202eb467178bcae.jpeg",
     "desc": "Chrumkavý cícer, svieža zelenina a slaný feta syr.",
     "ingredients": [
       [
@@ -345,7 +345,8 @@
     "portionGrams": 370,
     "batchWeight": 370,
     "sourceUrl": "https://www.healthyfreshmeals.com/products/greek-salad",
-    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín"
+    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
+    "photo": "24sata Gastro · crispy chickpea salad with feta"
   },
   {
     "id": "overnight",
@@ -3745,7 +3746,7 @@
       "Creative Meals",
       "Everyday Food"
     ],
-    "img": "https://jkr-spices.de/cdn/shop/articles/Pfeffer-schwarz.jpg?v=1772012027&width=3000",
+    "img": "https://www.bonappetit.com/recipe/burrata-strawberry-and-basil-salad",
     "desc": "Letný šalát s jahodami, krémovou burratou, bazalkou, balsamicom a chrumkavými mandľami.",
     "ingredients": [
       [
@@ -3793,7 +3794,8 @@
     "portionGrams": 334,
     "batchWeight": 334,
     "sourceUrl": "https://jkr-spices.de/blogs/rezepte/schwarzer-pfeffer-erdbeer-salat-mit-burrata-und-balsamico",
-    "nutritionStatus": "orientačný výpočet podľa generických potravín; burrata a redukcia sa líšia podľa značky"
+    "nutritionStatus": "orientačný výpočet podľa generických potravín; burrata a redukcia sa líšia podľa značky",
+    "photo": "Bon Appétit · burrata, strawberry and basil salad"
   },
   {
     "id": "miso-caramel-apple-oats",
@@ -10685,10 +10687,11 @@
     "yieldUnit": "zapekacej misky",
     "portionGrams": 246,
     "batchWeight": 246,
-    "img": "https://sprinkledwithbalance.com/wp-content/uploads/2024/02/white-chocolate-raspberry-baked-oats-15-1024x1536.jpg",
+    "img": "https://asset.oceans-nadia.com/upload/save_image/5e/5ed02ab7f3e637039415b98f8ff980cf.jpeg?h=500&impolicy=cropwm&w=500",
     "source": "SAVOR – vlastný recept, inšpirovaný tiramisu baked oats",
     "sourceUrl": "",
-    "nutritionStatus": "Orientačný odhad z gramáží; podľa konkrétneho proteínu a jogurtu sa môže meniť."
+    "nutritionStatus": "Orientačný odhad z gramáží; podľa konkrétneho proteínu a jogurtu sa môže meniť.",
+    "photo": "Nadia · tiramisu-style baked oats"
   },
   {
     "id": "savor-apple-crumble-baked-oats",
@@ -10888,10 +10891,11 @@
     "yieldUnit": "misky",
     "portionGrams": 265,
     "batchWeight": 265,
-    "img": "https://res.cloudinary.com/solin-fitness/image/upload/c_scale%2Cw_500%2Cq_auto%2Cf_auto/single-meal-images/iupe9zw5phvqz7ablnid",
+    "img": "https://www.shopflavcity.com/cdn/shop/articles/IMG_1510_2.jpg?v=1770713384",
     "source": "SAVOR – vlastná cheesecake bowl",
     "sourceUrl": "",
-    "nutritionStatus": "Orientačný odhad; podľa cottage a sušienok sa hodnoty líšia."
+    "nutritionStatus": "Orientačný odhad; podľa cottage a sušienok sa hodnoty líšia.",
+    "photo": "FlavCity · strawberry cheesecake yogurt bowl"
   },
   {
     "id": "savor-cookie-dough-yogurt-bowl",
@@ -11017,10 +11021,11 @@
     "yieldUnit": "zapekacej misky",
     "portionGrams": 282,
     "batchWeight": 282,
-    "img": "https://lifemadesweeter.com/wp-content/uploads/TikTok-Vegan-Blueberry-Baked-Oats-Recipe-Photo--500x500.jpg",
+    "img": "https://static.wixstatic.com/media/8de338_9d1e6d9865dc40c494530e1ec1a44120~mv2.png/v1/fill/w_1000%2Ch_1000%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01/8de338_9d1e6d9865dc40c494530e1ec1a44120~mv2.png",
     "source": "SAVOR – vlastný recept, cheesecake baked bowl",
     "sourceUrl": "",
-    "nutritionStatus": "Orientačný odhad; závisí od konkrétnych mliečnych výrobkov a proteínu."
+    "nutritionStatus": "Orientačný odhad; závisí od konkrétnych mliečnych výrobkov a proteínu.",
+    "photo": "Back to the Garden · lemon blueberry baked oats"
   },
   {
     "id": "savor-mini-tiramisu-baked-bowl",
@@ -11084,11 +11089,11 @@
     "yieldUnit": "mini misky",
     "portionGrams": 200,
     "batchWeight": 200,
-    "img": "https://www.arise-app.com/images/dishes/en/tiramisu-overnight-oats-p3s4br.webp",
+    "img": "https://www.mistydayplantpotions.co.nz/cdn/shop/articles/mdpp78_a_photo_of_tiramisu_baked_oats_with_a_cream_top_-_like_t_b12c5cee-def5-43cc-903b-9311bf843905.png?v=1729974760",
     "source": "SAVOR – vlastný mini dezertový recept",
     "sourceUrl": "",
     "nutritionStatus": "Orientačný odhad podľa gramáže a generických nutričných hodnôt; hodnoty sa líšia podľa značky surovín.",
-    "photo": "Relevantná fotografia podľa typu receptu"
+    "photo": "Misty Day Plant Potions · tiramisu baked oats"
   },
   {
     "id": "savor-mini-fudgy-brownie-bowl",
@@ -11675,7 +11680,7 @@
       "Sweet Treats",
       "Single Serve"
     ],
-    "img": "https://choosingchia.com/jessh-jessh/uploads/2021/08/chocolate-baked-oats-8-600x800.jpg",
+    "img": "https://static.wixstatic.com/media/39c632_08c40edf4f8d4d9dad1db30a4e897d3d~mv2.jpg/v1/fill/w_480%2Ch_534%2Cal_c%2Clg_1%2Cq_80%2Cenc_avif%2Cquality_auto/39c632_08c40edf4f8d4d9dad1db30a4e897d3d~mv2.jpg",
     "desc": "Čokoládový chia puding s višňami a krémovou jogurtovou vrstvou. Bez vajec a bez proteínového prášku.",
     "ingredients": [
       [
@@ -11718,7 +11723,8 @@
     "portionGrams": 211,
     "batchWeight": 211,
     "sourceUrl": "",
-    "nutritionStatus": "Orientačný odhad podľa uvedenej gramáže a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek."
+    "nutritionStatus": "Orientačný odhad podľa uvedenej gramáže a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
+    "photo": "Easy Meals Japan · chocolate chia pudding with sour cherry"
   },
   {
     "id": "savor-mini-strawberry-shortcake-bowl",
