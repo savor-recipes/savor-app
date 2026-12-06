@@ -3665,10 +3665,10 @@
   {
     "id": "apricot-pistachio-chicken",
     "name": "Marhuľové kuracie kúsky s pistáciovým kuskusom",
-    "kcal": 512,
-    "p": 43,
-    "c": 53,
-    "f": 14,
+    "kcal": 445,
+    "p": 41.1,
+    "c": 41.4,
+    "f": 12.5,
     "time": 25,
     "tag": "Sweet & Savory",
     "cats": [
@@ -3686,11 +3686,11 @@
       ],
       [
         "Kuskus, suchý",
-        "55 g"
+        "45 g"
       ],
       [
         "Marhuľový džem",
-        "15 g"
+        "10 g"
       ],
       [
         "Dijonská horčica",
@@ -3702,7 +3702,7 @@
       ],
       [
         "Pistácie",
-        "8 g"
+        "5 g"
       ],
       [
         "Uhorka",
@@ -3726,10 +3726,10 @@
     "source": "SAVOR photo source · SnapCalorie",
     "yieldCount": 1,
     "yieldUnit": "porcie",
-    "portionGrams": 390,
-    "batchWeight": 390,
+    "portionGrams": 372,
+    "batchWeight": 372,
     "sourceUrl": "https://www.snapcalorie.com/recipes/moroccan_chicken_with_pistachio_couscous.html",
-    "nutritionStatus": "orientačný výpočet podľa generických potravín"
+    "nutritionStatus": "Orientačný prepočet po úprave porcie: kuskus 45 g, džem 10 g a pistácie 5 g; závisí od značky džemu a kuracieho mäsa."
   },
   {
     "id": "strawberry-balsamic-burrata",
