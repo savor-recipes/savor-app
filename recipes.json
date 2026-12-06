@@ -6656,5 +6656,228 @@
     "batchWeight": 360,
     "nutritionStatus": "Orientačný prepočet pre uvedené generické suroviny. Pôvodný tvorca uvádza približne 130 kcal a 20 g bielkovín; výsledok závisí najmä od konkrétneho pudingového prášku a konjakovej ryže.",
     "photo": "Power Nutrition · Crème onctueuse spéculoos"
+  },
+  {
+    "id": "bbc-mediterranean-turkey-stuffed-peppers",
+    "name": "Mediterránske plnené papriky s morčacím mäsom",
+    "kcal": 403,
+    "p": 40,
+    "c": 15,
+    "f": 19,
+    "time": 50,
+    "tag": "High Protein",
+    "cats": [
+      "Everyday Food",
+      "High Protein",
+      "Low Calorie"
+    ],
+    "img": "https://images.production.immediate.co.uk/volatile/sites/30/2020/08/red-pepper-a97ba7d.jpg?quality=90&resize=800%2C728",
+    "desc": "Pečené červené papriky plnené šťavnatým morčacím mäsom, paradajkami, hubami a roztopenou mozzarellou. Podávajú sa so zeleninou.",
+    "ingredients": [
+      [
+        "Červená paprika",
+        "2 ks (cca 220 g)"
+      ],
+      [
+        "Olivový olej",
+        "1½ PL (cca 20 ml)"
+      ],
+      [
+        "Mleté morčacie prsia",
+        "240 g"
+      ],
+      [
+        "Cibuľa",
+        "½ malej (cca 40 g)"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Mletá rasca",
+        "1 ČL"
+      ],
+      [
+        "Šampiňóny",
+        "3–4 ks (cca 80 g)"
+      ],
+      [
+        "Krájané paradajky z konzervy",
+        "400 g"
+      ],
+      [
+        "Paradajkový pretlak",
+        "1 PL"
+      ],
+      [
+        "Kurací bujón",
+        "1 kocka"
+      ],
+      [
+        "Čerstvé oregano",
+        "podľa chuti"
+      ],
+      [
+        "Mozzarella",
+        "60 g"
+      ],
+      [
+        "Zelená zelenina na prílohu",
+        "150 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 190 °C (teplovzdušnú na 170 °C). Papriky pozdĺžne prekroj, odstráň semienka a poukladaj na plech. Potri trochou oleja, osoľ a peč 15 minút.",
+      "Na panvici rozohrej približne 1 PL oleja a morčacie mäso krátko opeč, aby sa zatiahlo. Vyber ho bokom.",
+      "Na zvyšnom oleji orestuj nadrobno nakrájanú cibuľu a cesnak. Pridaj rascu a nakrájané šampiňóny.",
+      "Vráť mäso do panvice, pridaj paradajky, pretlak a rozdrobený bujón. Varte 3–4 minúty, dochuť oreganom a korením.",
+      "Zmes rozdeľ do predpečených paprík, posyp mozzarellou a peč ďalších 10–15 minút, kým sa syr neroztopí a nezačne zlatnúť.",
+      "Podávaj s uvarenou alebo sparenou zeleninou."
+    ],
+    "source": "Adaptované a preložené podľa BBC Good Food · Joe Wicks",
+    "yieldCount": 2,
+    "yieldUnit": "porcie",
+    "portionGrams": 450,
+    "batchWeight": 900,
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/mediterranean-turkey-stuffed-peppers",
+    "nutritionStatus": "Makrá a kcal podľa zdroja na porciu; gramáž porcie je orientačný odhad hotového jedla.",
+    "photo": "BBC Good Food · plnené červené papriky"
+  },
+  {
+    "id": "bbc-prawn-jambalaya",
+    "name": "Jednopanvicová jambalaya s krevetami",
+    "kcal": 396,
+    "p": 20,
+    "c": 55,
+    "f": 8,
+    "time": 45,
+    "tag": "Low Calorie",
+    "cats": [
+      "Everyday Food",
+      "Creative Meals",
+      "High Protein",
+      "Low Calorie"
+    ],
+    "img": "https://images.production.immediate.co.uk/volatile/sites/30/2020/08/prawn-jambalaya-ffe597b.jpg?quality=90&resize=800%2C728",
+    "desc": "Voňavá paradajková ryža s krevetami, paprikou, zelerom a koreninami. Všetko sa pripraví v jednej panvici.",
+    "ingredients": [
+      [
+        "Repkový olej",
+        "1 PL (15 ml)"
+      ],
+      [
+        "Cibuľa",
+        "1 ks"
+      ],
+      [
+        "Stopkový zeler",
+        "3 stonky"
+      ],
+      [
+        "Hnedá basmati ryža, suchá",
+        "100 g"
+      ],
+      [
+        "Jemné chilli",
+        "1 ČL"
+      ],
+      [
+        "Mletý koriander",
+        "1 PL"
+      ],
+      [
+        "Feniklové semienka",
+        "½ ČL"
+      ],
+      [
+        "Krájané paradajky z konzervy",
+        "400 g"
+      ],
+      [
+        "Zeleninový bujón",
+        "1 ČL"
+      ],
+      [
+        "Žltá paprika",
+        "1 ks"
+      ],
+      [
+        "Cesnak",
+        "2 strúčiky"
+      ],
+      [
+        "Čerstvý tymian",
+        "1 PL lístkov"
+      ],
+      [
+        "Malé krevety, očistené",
+        "150 g"
+      ],
+      [
+        "Čerstvá petržlenová vňať",
+        "3 PL"
+      ]
+    ],
+    "steps": [
+      "Vo veľkej hlbokej panvici rozohrej olej. Pridaj nadrobno nakrájanú cibuľu a zeler a restuj približne 5 minút.",
+      "Prisyp suchú ryžu, chilli, koriander a fenikel. Premiešaj.",
+      "Pridaj paradajky, približne 350 ml vody, bujón, nakrájanú papriku, cesnak a tymian.",
+      "Prikry a na miernom ohni var približne 30 minút, kým ryža nezmäkne a väčšina tekutiny sa nevstrebe. Podľa potreby pridaj trochu vody.",
+      "Vmiešaj krevety a petržlenovú vňať. Krátko povar, len kým sa krevety prehrejú, a podávaj."
+    ],
+    "source": "Adaptované a preložené podľa BBC Good Food · Sara Buenfeld",
+    "yieldCount": 2,
+    "yieldUnit": "porcie",
+    "portionGrams": 450,
+    "batchWeight": 900,
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/prawn-jambalaya",
+    "nutritionStatus": "Makrá a kcal podľa zdroja na porciu; gramáž porcie je orientačný odhad hotového jedla.",
+    "photo": "BBC Good Food · krevetová jambalaya"
+  },
+  {
+    "id": "bbc-instant-frozen-berry-yogurt",
+    "name": "Rýchly mrazený jogurt s lesným ovocím",
+    "kcal": 80,
+    "p": 7,
+    "c": 11,
+    "f": 0.4,
+    "time": 5,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sweet Treats",
+      "Single Serve",
+      "High Protein",
+      "Low Calorie"
+    ],
+    "img": "https://images.production.immediate.co.uk/volatile/sites/30/2020/08/recipe-image-legacy-id-1029452_10-563fda8.jpg?quality=90&resize=800%2C728",
+    "desc": "Jemný ovocný frozen yogurt z troch surovín. Po rozmixovaní má konzistenciu mäkkej zmrzliny.",
+    "ingredients": [
+      [
+        "Mrazené lesné ovocie",
+        "250 g"
+      ],
+      [
+        "Grécky jogurt",
+        "250 g"
+      ],
+      [
+        "Med alebo agávový sirup",
+        "1 PL (cca 20 g)"
+      ]
+    ],
+    "steps": [
+      "Vlož mrazené ovocie, grécky jogurt a med do výkonného mixéra alebo kuchynského robota.",
+      "Mixuj približne 20 sekúnd, kým sa zmes spojí do hladkej, krémovej konzistencie podobnej mäkkej zmrzline.",
+      "Rozdeľ do misiek a podávaj ihneď. Ak chceš pevnejšiu zmrzlinovú konzistenciu, daj na krátko do mrazničky."
+    ],
+    "source": "Adaptované a preložené podľa BBC Good Food · Cassie Best",
+    "yieldCount": 4,
+    "yieldUnit": "porcie",
+    "portionGrams": 130,
+    "batchWeight": 520,
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/instant-frozen-berry-yogurt",
+    "nutritionStatus": "Makrá a kcal podľa zdroja na porciu; hodnoty sa líšia podľa jogurtu a použitého sirupu.",
+    "photo": "BBC Good Food · mrazený jogurt s lesným ovocím"
   }
 ]
