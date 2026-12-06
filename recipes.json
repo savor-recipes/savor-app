@@ -11152,11 +11152,11 @@
     "yieldUnit": "mini misky",
     "portionGrams": 200,
     "batchWeight": 200,
-    "img": "https://choosingchia.com/jessh-jessh/uploads/2021/08/chocolate-baked-oats-8-600x800.jpg",
+    "img": "https://stephaniebex.be/app/uploads/2023/01/Brownie-havermoutpotjes-1.jpg",
     "source": "SAVOR – vlastný mini dezertový recept",
     "sourceUrl": "",
     "nutritionStatus": "Orientačný odhad podľa gramáže a generických nutričných hodnôt; hodnoty sa líšia podľa značky surovín.",
-    "photo": "Relevantná fotografia podľa typu receptu"
+    "photo": "Fotografia zodpovedajúca receptu"
   },
   {
     "id": "savor-mini-apple-crumble-bowl",
@@ -11543,7 +11543,7 @@
       "Sweet Treats",
       "Single Serve"
     ],
-    "img": "https://cdn.shopify.com/s/files/1/1087/0942/files/Cinnamon_Roll_Swirl_Baked_Oats_1400x.png?v=1666105190",
+    "img": "https://images.contentstack.io/v3/assets/blt9777ffe07a3470fa/bltef8d4a05f2bed223/67387d9bb604f42b98b0feb9/2021-So-Good-Banana-Bread-Baked-Oats.jpg",
     "desc": "Vláčna mini miska s banánom, škoricou a jemnou orechovou chuťou. Bez vajec aj vaječných bielkov.",
     "ingredients": [
       [
@@ -11590,7 +11590,8 @@
     "portionGrams": 166,
     "batchWeight": 166,
     "sourceUrl": "",
-    "nutritionStatus": "Orientačný odhad podľa uvedenej gramáže a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek."
+    "nutritionStatus": "Orientačný odhad podľa uvedenej gramáže a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
+    "photo": "Fotografia zodpovedajúca receptu"
   },
   {
     "id": "savor-mini-carrot-cake-bowl",
@@ -11606,7 +11607,7 @@
       "Sweet Treats",
       "Single Serve"
     ],
-    "img": "https://recipescdn.b-cdn.net/zimage/recipes/baked_oatmeal_with_apples_and_cinnamon_for_classic_breakfast__recipe_angle1.webp",
+    "img": "https://happyzitoune.com/assets/images/1766602795644-41dlocw9.webp",
     "desc": "Mrkvový koláč v podobe krémovej raňajkovej misky s trochou hrozienok a orechov. Bez vaječných bielkov.",
     "ingredients": [
       [
@@ -11657,7 +11658,8 @@
     "portionGrams": 167,
     "batchWeight": 167,
     "sourceUrl": "",
-    "nutritionStatus": "Orientačný odhad podľa uvedenej gramáže a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek."
+    "nutritionStatus": "Orientačný odhad podľa uvedenej gramáže a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
+    "photo": "Fotografia zodpovedajúca receptu"
   },
   {
     "id": "savor-mini-chocolate-cherry-chia",
@@ -11732,7 +11734,7 @@
       "Sweet Treats",
       "Single Serve"
     ],
-    "img": "https://www.mikeysmealz.com/cdn/shop/files/ChatGPTImageApr17_2026_06_47_03AM.png?v=1776433637&width=1024",
+    "img": "https://images.squarespace-cdn.com/content/v1/6451cd0ece8c635ad78d9625/0385587a-5541-4c4d-bc9f-488de68e2edf/Screenshot%2B2026-05-05%2B161910.png",
     "desc": "Jahodový dezert s vanilkovým krémom, kúskami sušienky a ľahkou čokoládovou bodkou. Bez vaječných bielkov.",
     "ingredients": [
       [
@@ -11771,6 +11773,7 @@
     "portionGrams": 216,
     "batchWeight": 216,
     "sourceUrl": "",
-    "nutritionStatus": "Orientačný odhad podľa uvedenej gramáže a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek."
+    "nutritionStatus": "Orientačný odhad podľa uvedenej gramáže a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
+    "photo": "Fotografia zodpovedajúca receptu"
   }
 ]
