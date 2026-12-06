@@ -5509,5 +5509,741 @@
     "source": "SAVOR Original · inšpirácia air-fryer cauliflower bites",
     "sourceUrl": "https://sheerluxe.com/life/food/recipes/our-favourite-easy-delicious-air-fryer-recipes",
     "nutritionStatus": "Orientačný výpočet podľa gramáže a generických hodnôt surovín; panko a parmezán môžu mať odlišné hodnoty."
+  },
+  {
+    "id": "egg-white-blueberry-proats",
+    "name": "Nadýchané egg-white oats s čučoriedkami",
+    "kcal": 374,
+    "p": 31.6,
+    "c": 52.8,
+    "f": 4.6,
+    "time": 12,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "High Protein",
+      "Single Serve"
+    ],
+    "img": "https://kaynutrition.com/wp-content/uploads/2022/03/egg-white-oatmeal-1.jpg",
+    "desc": "Krémová ovsená kaša, do ktorej sa za stáleho miešania zašľahajú bielky. Vďaka nim je krásne nadýchaná; navrchu grécky jogurt, čučoriedky a banán.",
+    "ingredients": [
+      [
+        "Ovsené vločky",
+        "40 g"
+      ],
+      [
+        "Vaječné bielky",
+        "120 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "60 ml"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "100 g"
+      ],
+      [
+        "Čučoriedky",
+        "80 g"
+      ],
+      [
+        "Banán",
+        "30 g"
+      ],
+      [
+        "Škorica",
+        "1 g"
+      ],
+      [
+        "Soľ",
+        "1 štipka"
+      ]
+    ],
+    "steps": [
+      "Vločky daj do menšieho hrnca s mliekom, 100 ml vody, škoricou a štipkou soli. Varte 4–5 minút, kým začnú hustnúť.",
+      "Stíš plameň. Bielky pomaly prilievaj za neustáleho a dôkladného miešania, aby sa nespravili kúsky praženice.",
+      "Miešaj ešte 2–3 minúty na miernom ohni, kým kaša zhustne a bielky sú úplne tepelne upravené.",
+      "Prelož do misky, pridaj grécky jogurt, čučoriedky a banán. Podávaj teplé."
+    ],
+    "source": "Adaptované podľa Stephanie Kay Nutrition · Egg White Oatmeal",
+    "sourceUrl": "https://kaynutrition.com/egg-white-oatmeal/",
+    "yieldCount": 1,
+    "yieldUnit": "veľkej misky",
+    "portionGrams": 431,
+    "batchWeight": 431,
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží a generických hodnôt; podľa typu mlieka a jogurtu sa môže mierne líšiť."
+  },
+  {
+    "id": "chocolate-protein-baked-oats",
+    "name": "Čokoládové protein baked oats ako koláčik",
+    "kcal": 343,
+    "p": 27.9,
+    "c": 38,
+    "f": 8.1,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "High Protein",
+      "Single Serve"
+    ],
+    "img": "https://feelgoodfoodie.net/wp-content/uploads/2021/02/Baked-Oats-12-1.jpg",
+    "desc": "Teplý čokoládový ovsený koláčik z jednej zapekacej mištičky. Vláčny stred, kakao a kúsky čokolády – raňajky, ktoré chutia ako dezert.",
+    "ingredients": [
+      [
+        "Ovsené vločky",
+        "30 g"
+      ],
+      [
+        "Banán",
+        "50 g"
+      ],
+      [
+        "Vajce",
+        "1 ks (50 g)"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "80 g"
+      ],
+      [
+        "Vanilkový alebo čokoládový proteín",
+        "10 g"
+      ],
+      [
+        "Kakao",
+        "5 g"
+      ],
+      [
+        "Javorový sirup",
+        "5 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "2 g"
+      ],
+      [
+        "Horká čokoláda",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C. Malú zapekaciu mištičku zľahka vytri alebo použi papier na pečenie.",
+      "Banán roztlač a zmiešaj s vajcom a jogurtom.",
+      "Vmiešaj vločky, proteín, kakao, sirup a prášok do pečiva. Ak je zmes príliš hustá, pridaj 1–2 lyžice mlieka.",
+      "Prelej do mištičky, posyp nasekanou čokoládou a peč 18–22 minút. Stred má zostať vláčny, nie tekutý."
+    ],
+    "source": "Adaptované podľa Feel Good Foodie · TikTok Baked Oats",
+    "sourceUrl": "https://feelgoodfoodie.net/recipe/baked-oats/",
+    "yieldCount": 1,
+    "yieldUnit": "zapekacej mištičky",
+    "portionGrams": 235,
+    "batchWeight": 235,
+    "nutritionStatus": "Orientačný prepočet upravenej verzie; pôvodný recept bol upravený pridaním proteínu a zmenou gramáží."
+  },
+  {
+    "id": "blueberry-protein-baked-oats",
+    "name": "Čučoriedkové protein baked oats",
+    "kcal": 308,
+    "p": 29.3,
+    "c": 39.3,
+    "f": 4.1,
+    "time": 22,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "High Protein",
+      "Single Serve"
+    ],
+    "img": "https://lifemadesweeter.com/wp-content/uploads/TikTok-Vegan-Blueberry-Baked-Oats-Recipe-Photo--500x500.jpg",
+    "desc": "Nadýchaný ovsený koláčik s čučoriedkami, vanilkou a jemným jogurtovým stredom. Všetko sa zmieša v jednej miske a upečie v jednej porcii.",
+    "ingredients": [
+      [
+        "Ovsené vločky",
+        "35 g"
+      ],
+      [
+        "Vaječné bielky",
+        "80 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "10 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "60 g"
+      ],
+      [
+        "Čučoriedky",
+        "70 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "40 ml"
+      ],
+      [
+        "Prášok do pečiva",
+        "2 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ],
+      [
+        "Škorica",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C a priprav malú zapekaciu mištičku.",
+      "V miske zmiešaj vločky, bielky, proteín, jogurt, mlieko, prášok do pečiva a vanilku.",
+      "Jemne vmiešaj väčšinu čučoriedok a zmes prelej do mištičky.",
+      "Navrch daj zvyšné čučoriedky a peč 18–22 minút, kým povrch spevnie a stred zostane mäkký."
+    ],
+    "source": "Adaptované podľa Life Made Sweeter · Blueberry Baked Oats",
+    "sourceUrl": "https://lifemadesweeter.com/blueberry-baked-oats/",
+    "yieldCount": 1,
+    "yieldUnit": "zapekacej mištičky",
+    "portionGrams": 297,
+    "batchWeight": 297,
+    "nutritionStatus": "Orientačný prepočet upravenej proteínovej verzie; hodnoty závisia od konkrétneho proteínu a jogurtu."
+  },
+  {
+    "id": "lemon-blueberry-protein-oats",
+    "name": "Citrónovo-čučoriedkové baked oats",
+    "kcal": 339,
+    "p": 30,
+    "c": 35,
+    "f": 7.5,
+    "time": 24,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "High Protein",
+      "Single Serve"
+    ],
+    "img": "https://mariasmunchies.com/wp-content/uploads/2022/07/lemon-blueberry-baked-oats.jpg",
+    "desc": "Svieža kombinácia citrónovej kôry, šťavnatých čučoriedok a vanilkového cesta. Jedna porcia v ramekine, s jemným cheesecake nádychom.",
+    "ingredients": [
+      [
+        "Ovsené vločky",
+        "30 g"
+      ],
+      [
+        "Vajce",
+        "1 ks (50 g)"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "100 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "10 g"
+      ],
+      [
+        "Čučoriedky",
+        "70 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "30 ml"
+      ],
+      [
+        "Citrónová kôra",
+        "1 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ],
+      [
+        "Prášok do pečiva",
+        "2 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C. Ramekin priprav tenkou vrstvou oleja alebo papierom.",
+      "Vajce rozšľahaj s jogurtom, mliekom, citrónovou šťavou a vanilkou.",
+      "Pridaj vločky, proteín, prášok do pečiva a citrónovú kôru. Nakoniec opatrne vmiešaj čučoriedky.",
+      "Peč 18–22 minút. Nechaj 3 minúty postáť a podávaj teplé alebo vychladené."
+    ],
+    "source": "Adaptované podľa Maria's Munchies · Lemon Blueberry Baked Oats",
+    "sourceUrl": "https://mariasmunchies.com/lemon-blueberry-baked-oats/",
+    "yieldCount": 1,
+    "yieldUnit": "ramekinu",
+    "portionGrams": 298,
+    "batchWeight": 298,
+    "nutritionStatus": "Orientačný prepočet upravenej verzie s proteínom; závisí od značky proteínu a jogurtu."
+  },
+  {
+    "id": "apple-crumble-protein-oats",
+    "name": "Jablkový crumble oats s vanilkovým proteínom",
+    "kcal": 349,
+    "p": 29,
+    "c": 45,
+    "f": 5.3,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "High Protein",
+      "Single Serve"
+    ],
+    "img": "https://images.mrcook.app/recipe-image/019c767d-81e0-7df0-93a9-9e973d916591/019c767d-85e2-7d60-a555-5e7a0e0a0660?cacheKey=VGh1LCAxOSBGZWIgMjAyNiAxNToyMTo0OSBHTVQ%3D",
+    "desc": "Teplé škoricové jablká pod chrumkavou ovsenou posýpkou. Malý jablkový crumble do jednej mištičky, doplnený krémovým jogurtom.",
+    "ingredients": [
+      [
+        "Jablko",
+        "100 g"
+      ],
+      [
+        "Ovsené vločky",
+        "30 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "100 g"
+      ],
+      [
+        "Vaječné bielky",
+        "50 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "10 g"
+      ],
+      [
+        "Granola",
+        "10 g"
+      ],
+      [
+        "Javorový sirup",
+        "5 g"
+      ],
+      [
+        "Škorica",
+        "2 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C. Jablko nakrájaj na malé kocky, premiešaj so škoricou a citrónovou šťavou a daj na dno ramekinu.",
+      "Vločky zmiešaj s bielkami, proteínom a javorovým sirupom. Vznikne vlhká mrvenička.",
+      "Mrveničku rozlož na jablká a posyp granolou.",
+      "Peč 18–22 minút, kým jablká zmäknú a vrch zozlátne. Podávaj s gréckym jogurtom."
+    ],
+    "source": "Adaptované podľa Mr Cook · Apple Protein Oat Crumble",
+    "sourceUrl": "https://www.mrcook.app/fr/recipes/019c767e-39ab-74c1-8f0f-94d5e4983da1",
+    "yieldCount": 1,
+    "yieldUnit": "malej zapekacej mištičky",
+    "portionGrams": 310,
+    "batchWeight": 310,
+    "nutritionStatus": "Orientačný prepočet upravenej verzie; gramáž a výživové hodnoty granoly a proteínu sa líšia podľa značky."
+  },
+  {
+    "id": "baked-protein-pancake-bowl",
+    "name": "Nadýchaný baked protein pancake bowl",
+    "kcal": 366,
+    "p": 38,
+    "c": 27,
+    "f": 11.6,
+    "time": 22,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "High Protein",
+      "Single Serve"
+    ],
+    "img": "https://tastygusto.com/assets/images/1741611840712-is2bgjmt.webp",
+    "desc": "Nadýchaná palacinka upečená priamo v miske, s cottage syrom a vanilkou. Navrchu grécky jogurt, lesné ovocie a trochu javorového sirupu.",
+    "ingredients": [
+      [
+        "Cottage cheese",
+        "100 g"
+      ],
+      [
+        "Vajce",
+        "1 ks (50 g)"
+      ],
+      [
+        "Vanilkový proteín",
+        "15 g"
+      ],
+      [
+        "Ovsená múka",
+        "20 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "50 g"
+      ],
+      [
+        "Lesné ovocie",
+        "60 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "2 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ],
+      [
+        "Javorový sirup",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C a priprav malú zapekaciu misku.",
+      "Cottage cheese, vajce a vanilku rozmixuj dohladka.",
+      "Primiešaj proteín, ovsenú múku a prášok do pečiva. Cesto prelej do misky a vmiešaj polovicu ovocia.",
+      "Peč 18–20 minút, kým povrch spevnie a stred zostane pružný.",
+      "Podávaj s gréckym jogurtom, zvyšným ovocím a trochou javorového sirupu."
+    ],
+    "source": "Adaptované podľa Tasty Gusto · Baked Protein Pancake Bowl",
+    "sourceUrl": "https://tastygusto.com/recipes/baked-protein-pancake-bowls",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 302,
+    "batchWeight": 302,
+    "nutritionStatus": "Orientačný prepočet upravenej jednej porcie; hodnoty závisia od cottage cheese a proteínu."
+  },
+  {
+    "id": "chocolate-protein-cheesecake-bowl",
+    "name": "Čokoládový cheesecake bowl s jahodami",
+    "kcal": 268,
+    "p": 33.8,
+    "c": 21,
+    "f": 6.7,
+    "time": 5,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "High Protein",
+      "Single Serve"
+    ],
+    "img": "https://res.cloudinary.com/solin-fitness/image/upload/c_scale%2Cw_500%2Cq_auto%2Cf_auto/single-meal-images/iupe9zw5phvqz7ablnid",
+    "desc": "Hustý čokoládový krém s cheesecake chuťou, jahodami a jemnou kakaovou vrstvou. Bez pečenia a namiešaný presne do jednej misky.",
+    "ingredients": [
+      [
+        "Grécky jogurt 0 %",
+        "170 g"
+      ],
+      [
+        "Light cream cheese",
+        "30 g"
+      ],
+      [
+        "Čokoládový proteín",
+        "15 g"
+      ],
+      [
+        "Kakao",
+        "5 g"
+      ],
+      [
+        "Jahody",
+        "50 g"
+      ],
+      [
+        "Maslová sušienka",
+        "8 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Grécky jogurt, cream cheese, proteín, kakao a vanilku vymiešaj alebo krátko rozmixuj do hladkého krému.",
+      "Krém prelož do misky a nechaj 10–15 minút vychladiť, ak chceš pevnejšiu konzistenciu.",
+      "Navrch pridaj nakrájané jahody a rozdrvenú sušienku. Podávaj ako jednu porciu."
+    ],
+    "source": "SAVOR adaptácia · inšpirácia čokoládovým protein cheesecake bowl a receptami NickKazFit",
+    "sourceUrl": "https://www.solin.stream/recipes/243007/creamy-chocolate-protein-cheesecake-bowl",
+    "yieldCount": 1,
+    "yieldUnit": "dezertnej misky",
+    "portionGrams": 278,
+    "batchWeight": 278,
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; pri inom cream cheese alebo proteíne sa hodnoty zmenia."
+  },
+  {
+    "id": "bakeswitha-chocolate-brownie-mug",
+    "name": "Vláčny čokoládový brownie mug cake",
+    "kcal": 227,
+    "p": 20.8,
+    "c": 24,
+    "f": 6.6,
+    "time": 4,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "High Protein",
+      "Single Serve"
+    ],
+    "img": "https://absideonfitness.ca/cdn/shop/articles/ChatGPT_Image_Jun_30_2025_02_16_16_PM.png?v=1751318275",
+    "desc": "Malý čokoládový koláčik z mikrovlnky s mäkkým brownie stredom. SAVOR verzia je inšpirovaná rýchlymi proteínovými mug cakes od @bakeswith_a.",
+    "ingredients": [
+      [
+        "Ovsená múka",
+        "20 g"
+      ],
+      [
+        "Čokoládový proteín",
+        "15 g"
+      ],
+      [
+        "Kakao",
+        "5 g"
+      ],
+      [
+        "Vaječné bielky",
+        "30 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "40 ml"
+      ],
+      [
+        "Horká čokoláda",
+        "8 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "1 g"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "1 štipka"
+      ]
+    ],
+    "steps": [
+      "V hrnčeku vhodnom do mikrovlnky premiešaj ovsenú múku, proteín, kakao, prášok do pečiva a štipku soli.",
+      "Pridaj bielky a mlieko. Vymiešaj na hladké hustejšie cesto; podľa potreby pridaj lyžičku mlieka.",
+      "Do stredu zatlač kúsky horkej čokolády.",
+      "Mikrovlnkuj 35–55 sekúnd podľa výkonu. Radšej kontroluj po 10 sekundách – stred má zostať vláčny a koláčik sa po odstátí ešte spevní."
+    ],
+    "source": "SAVOR adaptácia · inšpirácia @bakeswith_a, protein mug cake",
+    "sourceUrl": "https://www.tiktok.com/@bakeswith_a/video/7260199208764902682",
+    "yieldCount": 1,
+    "yieldUnit": "hrnčeka",
+    "portionGrams": 124,
+    "batchWeight": 124,
+    "nutritionStatus": "Orientačný prepočet SAVOR verzie; pôvodný TikTok recept bol upravený, pridaný proteín a zmenené gramáže."
+  },
+  {
+    "id": "spinach-feta-egg-white-bowl",
+    "name": "Špenátová miska s bielkami, fetou a cottage",
+    "kcal": 267,
+    "p": 28.4,
+    "c": 8.3,
+    "f": 11.2,
+    "time": 12,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "High Protein",
+      "Single Serve",
+      "Light & Fresh"
+    ],
+    "img": "https://res.cloudinary.com/solin-fitness/image/upload/c_scale%2Cw_500%2Cq_auto%2Cf_auto/single-meal-images/kmgez4extmcffjmvx8gg",
+    "desc": "Slaná raňajková miska s jemnými vajíčkami, špenátom, cottage syrom a fetou. Rýchla, sýta a úplne bez potreby variť viac porcií.",
+    "ingredients": [
+      [
+        "Vaječné bielky",
+        "100 g"
+      ],
+      [
+        "Vajce",
+        "1 ks (50 g)"
+      ],
+      [
+        "Cottage cheese",
+        "60 g"
+      ],
+      [
+        "Baby špenát",
+        "50 g"
+      ],
+      [
+        "Cherry paradajky",
+        "80 g"
+      ],
+      [
+        "Feta",
+        "15 g"
+      ],
+      [
+        "Olivový olej",
+        "2 ml"
+      ],
+      [
+        "Cesnakový prášok",
+        "1 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Na nepriľnavej panvici zohrej olej a krátko zvädni špenát.",
+      "Bielky rozšľahaj s vajcom, cesnakovým práškom a korením. Nalej na panvicu a na miernom ohni miešaj, kým sú úplne tepelne upravené.",
+      "Vmiešaj cottage cheese a prelož do misky.",
+      "Pridaj prekrojené cherry paradajky a rozdrobenú fetu. Podávaj hneď."
+    ],
+    "source": "SAVOR adaptácia · inšpirácia egg-white & cottage cheese bowls",
+    "sourceUrl": "https://www.solin.stream/recipes/199565/egg-white-and-cottage-cheese-scramble-with-spinach-and-tomato",
+    "yieldCount": 1,
+    "yieldUnit": "raňajkovej misky",
+    "portionGrams": 356,
+    "batchWeight": 356,
+    "nutritionStatus": "Orientačný prepočet podľa gramáží; závisí od tučnosti cottage cheese a fety."
+  },
+  {
+    "id": "mexican-street-corn-chicken-bowl",
+    "name": "Mexican street-corn chicken bowl",
+    "kcal": 323,
+    "p": 40.3,
+    "c": 22.2,
+    "f": 8.3,
+    "time": 15,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "High Protein",
+      "Single Serve",
+      "Light & Fresh"
+    ],
+    "img": "https://www.slenderkitchen.com/sites/default/files/styles/gws_sq_1440/public/recipe_images/chicken-and-cauliflower-rice-bowls.jpg",
+    "desc": "Mexická miska s kuracím mäsom, karfiolovou ryžou, kukuricou, salsou a sviežim jogurtovým toppingom. Všetko pripravené ako jedna porcia.",
+    "ingredients": [
+      [
+        "Kuracie prsia, tepelne upravené",
+        "100 g"
+      ],
+      [
+        "Karfiolová ryža",
+        "150 g"
+      ],
+      [
+        "Kukurica",
+        "60 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "30 g"
+      ],
+      [
+        "Feta",
+        "15 g"
+      ],
+      [
+        "Salsa",
+        "30 g"
+      ],
+      [
+        "Limeta",
+        "5 ml"
+      ],
+      [
+        "Taco korenie",
+        "2 g"
+      ],
+      [
+        "Koriander",
+        "3 g"
+      ]
+    ],
+    "steps": [
+      "Karfiolovú ryžu opeč na nepriľnavej panvici 4–5 minút s taco korením a trochou vody.",
+      "Uvarené kuracie mäso nakrájaj alebo natrhaj a premiešaj s trochou limetkovej šťavy a taco korenia.",
+      "Do misky daj karfiolovú ryžu, kuracie mäso, kukuricu a salsu.",
+      "Jogurt premiešaj s limetkou, navrstvi na misku a dokonči fetou a koriandrom."
+    ],
+    "source": "Adaptované podľa Slender Kitchen · Chicken and Cauliflower Rice Bowls; postup upravený na 1 porciu",
+    "sourceUrl": "https://www.slenderkitchen.com/web-stories/chicken-and-cauliflower-rice-bowls",
+    "yieldCount": 1,
+    "yieldUnit": "veľkej misky",
+    "portionGrams": 393,
+    "batchWeight": 393,
+    "nutritionStatus": "Orientačný prepočet upravenej jednej porcie; kuracie mäso je vážené po tepelnej úprave."
+  },
+  {
+    "id": "mango-protein-smoothie-bowl",
+    "name": "Mango-pineapple protein smoothie bowl",
+    "kcal": 276,
+    "p": 29.7,
+    "c": 34.5,
+    "f": 3.5,
+    "time": 5,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "High Protein",
+      "Single Serve",
+      "Light & Fresh"
+    ],
+    "img": "https://fedandfit.com/wp-content/uploads/2021/11/211112_Mango-Smoothie-Bowl-2-850x850.jpg",
+    "desc": "Hustá tropická miska z manga, ananásu a vanilkového proteínu. Krémová ako zmrzlina, s kúskami ovocia a chia semienkami.",
+    "ingredients": [
+      [
+        "Mango, mrazené",
+        "120 g"
+      ],
+      [
+        "Ananás, mrazený",
+        "60 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "150 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "15 g"
+      ],
+      [
+        "Nesladené mandľové mlieko",
+        "40 ml"
+      ],
+      [
+        "Chia semienka",
+        "4 g"
+      ],
+      [
+        "Limeta",
+        "5 ml"
+      ]
+    ],
+    "steps": [
+      "Mrazené mango a ananás vlož do výkonného mixéra spolu s jogurtom, proteínom, mandľovým mliekom a limetkovou šťavou.",
+      "Mixuj krátko, len kým vznikne hustá hladká zmes. Ak sa mixér zasekáva, pridaj po lyžičkách trochu mlieka.",
+      "Prelož do vychladenej misky a posyp chia semienkami. Podávaj hneď, kým je zmes hustá."
+    ],
+    "source": "Adaptované podľa Fed & Fit · Protein Smoothie Bowl",
+    "sourceUrl": "https://fedandfit.com/protein-smoothie-bowl/",
+    "yieldCount": 1,
+    "yieldUnit": "smoothie misky",
+    "portionGrams": 394,
+    "batchWeight": 394,
+    "nutritionStatus": "Orientačný prepočet upravenej porcie; hodnoty závisia od proteínu, jogurtu a zrelosti ovocia."
   }
 ]
