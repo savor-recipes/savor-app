@@ -11784,5 +11784,393 @@
     "sourceUrl": "",
     "nutritionStatus": "Orientačný odhad podľa uvedenej gramáže a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
     "photo": "Fotografia zodpovedajúca receptu"
+  },
+  {
+    "id": "savor-matcha-strawberry-chia",
+    "name": "Matcha–jahodový chia pudding s vanilkou",
+    "kcal": 169,
+    "p": 15.2,
+    "c": 19.5,
+    "f": 3.8,
+    "time": 5,
+    "tag": "Low Calorie",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "Low Calorie",
+      "High Protein"
+    ],
+    "img": "https://mmatcha.hu/shop_ordered/88741/pic/receptek/2023_korabbi/M-matcha-chia-puding-eperrel-es-bodzaval-1x1.jpg",
+    "desc": "Jemný zelený matcha puding s jahodami, vanilkou a drobnou chia textúrou. Pripravíš ho večer a ráno len dozdobíš.",
+    "ingredients": [
+      [
+        "Biely skyr",
+        "100 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "60 ml"
+      ],
+      [
+        "Chia semienka",
+        "8 g"
+      ],
+      [
+        "Jahody",
+        "80 g"
+      ],
+      [
+        "Javorový sirup",
+        "4 g"
+      ],
+      [
+        "Matcha prášok",
+        "1 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "V miske metličkou rozmiešaj matchu s trochou mlieka, aby nezostali hrudky.",
+      "Pridaj zvyšné mlieko, skyr, vanilku, javorový sirup a chia semienka.",
+      "Dobre premiešaj, po 10 minútach premiešaj ešte raz a odlož do chladničky aspoň na 3 hodiny.",
+      "Pred podávaním pridaj nakrájané jahody. Ak je puding príliš hustý, zjemni ho trochou mlieka."
+    ],
+    "source": "SAVOR adaptácia podľa Matcha-chia puding s jahodami a bazou · M Matcha",
+    "sourceUrl": "https://mmatcha.hu/blogs/receptek/matcha-chia-puding-1",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 253,
+    "batchWeight": 253,
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží a generických nutričných hodnôt.",
+    "photo": "M Matcha · matcha chia pudding with strawberries"
+  },
+  {
+    "id": "savor-lemon-poppy-cheesecake-oats",
+    "name": "Lemon poppyseed cheesecake overnight oats",
+    "kcal": 195,
+    "p": 17.7,
+    "c": 24.8,
+    "f": 3,
+    "time": 5,
+    "tag": "Low Calorie",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "Low Calorie",
+      "High Protein"
+    ],
+    "img": "https://simplerecetas.com/assets/images/1737718777875-x26mkjb1.webp",
+    "desc": "Svieže citrónové overnight oats s makom a krémovou cheesecake chuťou. Pripomínajú citrónový koláč, no pripravíš ich bez pečenia.",
+    "ingredients": [
+      [
+        "Ovsené vločky",
+        "20 g"
+      ],
+      [
+        "Biely skyr",
+        "120 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "40 ml"
+      ],
+      [
+        "Mak",
+        "2 g"
+      ],
+      [
+        "Med",
+        "4 g"
+      ],
+      [
+        "Citrónová šťava a kôra",
+        "8 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "V miske premiešaj skyr, mlieko, med, citrónovú šťavu, najemno nastrúhanú kôru a vanilku.",
+      "Vmiešaj ovsené vločky a mak.",
+      "Prelož do pohára, zakry a nechaj v chladničke aspoň 4 hodiny, ideálne cez noc.",
+      "Ráno premiešaj. Ak chceš redšiu konzistenciu, pridaj lyžicu mlieka a navrch trochu citrónovej kôry."
+    ],
+    "source": "SAVOR adaptácia podľa Lemon Poppy Seed Overnight Oats · Simple Recetas",
+    "sourceUrl": "https://simplerecetas.com/recipes/avena-noche-limon-amapola",
+    "yieldCount": 1,
+    "yieldUnit": "pohára",
+    "portionGrams": 194,
+    "batchWeight": 194,
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží a generických nutričných hodnôt.",
+    "photo": "Simple Recetas · lemon poppy seed overnight oats"
+  },
+  {
+    "id": "savor-mocha-orange-oats",
+    "name": "Mocha–orange chocolate overnight oats",
+    "kcal": 212,
+    "p": 17.3,
+    "c": 28.8,
+    "f": 4.3,
+    "time": 5,
+    "tag": "Low Calorie",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "Low Calorie",
+      "High Protein"
+    ],
+    "img": "https://images.purplecarrot.com/uploads/product/archive_image/1723/Vegan_Extras_ChocolateOvernightOatswithCacaoNibs_Thumb-545bc192843b23ae9f03263e841ac656.jpg",
+    "desc": "Čokoládovo-kávová miska s čerstvou pomarančovou chuťou a jemným arašidovým zakončením. Trochu ako čokoládová pralinka s pomarančom.",
+    "ingredients": [
+      [
+        "Ovsené vločky",
+        "20 g"
+      ],
+      [
+        "Biely skyr",
+        "100 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "50 ml"
+      ],
+      [
+        "Kakao",
+        "4 g"
+      ],
+      [
+        "Pomaranč",
+        "50 g"
+      ],
+      [
+        "Arašidové maslo",
+        "3 g"
+      ],
+      [
+        "Espresso",
+        "20 ml"
+      ],
+      [
+        "Štipka soli",
+        "1 štipka"
+      ]
+    ],
+    "steps": [
+      "V miske rozmiešaj kakao s espressom a trochou mlieka na hladkú pastu.",
+      "Pridaj skyr, zvyšné mlieko, ovsené vločky a štipku soli.",
+      "Pomaranč ošúp, nakrájaj na malé kúsky a polovicu vmiešaj do ovsenej zmesi.",
+      "Nechaj v chladničke aspoň 4 hodiny alebo cez noc. Pred podávaním pridaj zvyšný pomaranč a malé množstvo arašidového masla."
+    ],
+    "source": "SAVOR adaptácia podľa Chocolate Overnight Oats with Cacao Nibs & Oranges · Purple Carrot",
+    "sourceUrl": "https://www.purplecarrot.com/plant-based-recipes/chocolate-overnight-oats-with-cacao-nibs-oranges",
+    "yieldCount": 1,
+    "yieldUnit": "pohára",
+    "portionGrams": 227,
+    "batchWeight": 227,
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží a generických nutričných hodnôt.",
+    "photo": "Purple Carrot · chocolate overnight oats with orange"
+  },
+  {
+    "id": "savor-raspberry-pistachio-skyr",
+    "name": "Malinovo-pistáciový skyr s mätou",
+    "kcal": 185,
+    "p": 18.6,
+    "c": 21.8,
+    "f": 3.1,
+    "time": 5,
+    "tag": "Low Calorie",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "Low Calorie",
+      "High Protein"
+    ],
+    "img": "https://images.arla.com/recordid/A8414EB5-86C4-4555-BAA991D6E755C1BA/skyr-bowl-met-pistache-en-munt.jpg?format=webp&height=938&mode=crop&width=750",
+    "desc": "Krémový skyr s malinami, pistáciami a mätou. Sladko-kyslá chuť, chrumkavý topping a svieži záver.",
+    "ingredients": [
+      [
+        "Biely skyr",
+        "150 g"
+      ],
+      [
+        "Maliny",
+        "60 g"
+      ],
+      [
+        "Pistácie",
+        "5 g"
+      ],
+      [
+        "Pufovaná quinoa",
+        "5 g"
+      ],
+      [
+        "Med",
+        "4 g"
+      ],
+      [
+        "Čerstvá mäta",
+        "podľa chuti"
+      ],
+      [
+        "Citrónová kôra",
+        "trochu"
+      ]
+    ],
+    "steps": [
+      "Skyr premiešaj s medom a trochou najemno nastrúhanej citrónovej kôry.",
+      "Polovicu malín jemne roztlač vidličkou a rozotri ich na skyr.",
+      "Pridaj zvyšné maliny, nasekané pistácie a pufovanú quinou.",
+      "Ozdob lístkami mäty a podávaj hneď, aby topping zostal chrumkavý."
+    ],
+    "source": "SAVOR adaptácia podľa Skyr bowl met pistache, framboos en munt · Arla",
+    "sourceUrl": "https://www.arla.nl/recepten/skyr-bowl-met-pistache-framboos-en-munt/",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 224,
+    "batchWeight": 224,
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží a generických nutričných hodnôt.",
+    "photo": "Arla · skyr bowl with raspberries, pistachios and mint"
+  },
+  {
+    "id": "savor-peach-almond-crumble",
+    "name": "Broskyňový mandľový crumble bowl s kardamómom",
+    "kcal": 201,
+    "p": 12.9,
+    "c": 30.6,
+    "f": 3.7,
+    "time": 12,
+    "tag": "Low Calorie",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "Low Calorie"
+    ],
+    "img": "https://hips.hearstapps.com/hmg-prod/images/oatmeal-recipes-peach-oatmeal-1672951918.jpeg?crop=1.00xw%3A0.834xh%3B0%2C0.0919xh",
+    "desc": "Teplá miska s karamelizovanou broskyňou, mandľovou mrveničkou a voňavým kardamómom. Bez vajec a bez vaječných bielkov.",
+    "ingredients": [
+      [
+        "Broskyňa",
+        "100 g"
+      ],
+      [
+        "Ovsené vločky",
+        "20 g"
+      ],
+      [
+        "Biely skyr",
+        "70 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "30 ml"
+      ],
+      [
+        "Mandle, nasekané",
+        "3 g"
+      ],
+      [
+        "Javorový sirup",
+        "4 g"
+      ],
+      [
+        "Kardamóm",
+        "1 štipka"
+      ],
+      [
+        "Škorica",
+        "1 štipka"
+      ]
+    ],
+    "steps": [
+      "Broskyňu nakrájaj na malé kúsky a daj do zapekacej misky.",
+      "Ovsené vločky premiešaj s nasekanými mandľami, kardamómom, škoricou a javorovým sirupom.",
+      "Posýpku rozlož na broskyne a peč pri 180 °C približne 10–12 minút, kým ovocie zmäkne a vrch jemne zozlatne.",
+      "Podávaj s bielym skyrom a trochou mlieka rozmiešaného do krémovej konzistencie."
+    ],
+    "source": "SAVOR adaptácia podľa Peach Oatmeal · The Pioneer Woman",
+    "sourceUrl": "https://www.thepioneerwoman.com/food-cooking/meals-menus/g68023750/best-oatmeal-recipes/",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 227,
+    "batchWeight": 227,
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží a generických nutričných hodnôt.",
+    "photo": "The Pioneer Woman · peach oatmeal"
+  },
+  {
+    "id": "savor-banana-bread-walnut-baked-oats",
+    "name": "Mini banana bread baked oats s orechmi",
+    "kcal": 200,
+    "p": 13.1,
+    "c": 29.5,
+    "f": 3.9,
+    "time": 15,
+    "tag": "Low Calorie",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "Low Calorie"
+    ],
+    "img": "https://www.eatingbirdfood.com/wp-content/uploads/2021/12/banana-bread-baked-oatmeal-hero.jpg",
+    "desc": "Teplé, mäkké baked oats s chuťou banánového chlebíka, škoricou a kúskom vlašských orechov. Bez vajec aj bez vaječných bielkov.",
+    "ingredients": [
+      [
+        "Banán",
+        "50 g"
+      ],
+      [
+        "Ovsené vločky",
+        "20 g"
+      ],
+      [
+        "Biely skyr",
+        "80 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "20 ml"
+      ],
+      [
+        "Vlašské orechy",
+        "3 g"
+      ],
+      [
+        "Škorica",
+        "1 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "1 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C. Malú zapekaciu misku zľahka vytri alebo vylož papierom.",
+      "Banán roztlač, primiešaj skyr, mlieko a vanilku.",
+      "Vmiešaj ovsené vločky, škoricu a prášok do pečiva. Navrch daj nasekané vlašské orechy.",
+      "Peč približne 12–15 minút, kým okraje spevnejú a stred zostane vláčny. Pred podávaním nechaj 2 minúty postáť."
+    ],
+    "source": "SAVOR adaptácia podľa Banana Bread Baked Oatmeal · Eating Bird Food",
+    "sourceUrl": "https://www.eatingbirdfood.com/banana-bread-baked-oatmeal/",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 173,
+    "batchWeight": 173,
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží a generických nutričných hodnôt.",
+    "photo": "Eating Bird Food · banana bread baked oatmeal"
   }
 ]
