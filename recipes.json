@@ -7045,5 +7045,266 @@
     "sourceUrl": "https://www.bbcgoodfood.com/recipes/spicy-harissa-bean-stew",
     "nutritionStatus": "Kcal a makrá na porciu podľa BBC Good Food. Recept je uvedený ako 2 porcie s možnými zvyškami; hmotnosť porcie je orientačný odhad.",
     "photo": "Good Food Magazine · Spicy harissa bean stew"
+  },
+  {
+    "id": "hayls-single-serve-protein-cookie-dough",
+    "name": "Jednoporcové proteínové cookie dough",
+    "kcal": 233,
+    "p": 24.3,
+    "c": 23.1,
+    "f": 5.8,
+    "time": 5,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Single Serve",
+      "High Protein"
+    ],
+    "img": "https://www.haylskitchen.com/wp-content/uploads/2021/04/Sensational-Single-Serve-Protein-Cookie-Dough-1-768x1024.jpg",
+    "desc": "Nepečené jedlé cookie dough s kúskami čokolády. Husté, jemne arašidové a hotové za pár minút; konzistenciu si upravíš množstvom mlieka.",
+    "ingredients": [
+      [
+        "Ovsená múka",
+        "17 g"
+      ],
+      [
+        "Vanilkový proteín (whey-kazeín)",
+        "11 g"
+      ],
+      [
+        "Neochutený proteín (whey-kazeín)",
+        "11 g"
+      ],
+      [
+        "Arašidový prášok",
+        "6 g"
+      ],
+      [
+        "Kokosová múka",
+        "7 g"
+      ],
+      [
+        "Nesladený mandľový nápoj",
+        "45 ml"
+      ],
+      [
+        "Čokoládové kúsky",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "V miske dôkladne premiešaj ovsenú múku, oba proteíny, arašidový prášok a kokosovú múku.",
+      "Postupne prilievaj mandľový nápoj a miešaj, kým vznikne husté, hladké cesto. Podľa potreby pridaj ešte trochu tekutiny.",
+      "Vmiešaj čokoládové kúsky a jedz rovno z misky. Ak chceš redšiu konzistenciu na namáčanie, pridaj trochu mlieka."
+    ],
+    "source": "Adaptované a preložené podľa Hayl’s Kitchen · Sensational Single Serve Protein Cookie Dough",
+    "sourceUrl": "https://www.haylskitchen.com/single-serve-protein-cookie-dough/",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 102,
+    "batchWeight": 102,
+    "nutritionStatus": "Výživové hodnoty podľa receptovej karty Hayl’s Kitchen (233 kcal; 24,3 g bielkovín). Závisia od konkrétneho proteínu a čokoládových kúskov.",
+    "photo": "Hayl’s Kitchen · Single Serve Protein Cookie Dough"
+  },
+  {
+    "id": "hayls-single-serve-peach-crisp",
+    "name": "Teplý broskyňový crisp z mikrovlnky",
+    "kcal": 123,
+    "p": 7.1,
+    "c": 19.8,
+    "f": 1.6,
+    "time": 4,
+    "tag": "Low Calorie",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "Low Calorie"
+    ],
+    "img": "https://www.haylskitchen.com/wp-content/uploads/2021/09/Healthy-Single-Serve-Peach-Crisp-in-a-Microwave-1-768x1024.jpg",
+    "desc": "Šťavnaté teplé broskyne so škoricou a chrumkavou granolovou posýpkou. Rýchly dezert alebo sladké raňajky pripravené v jednej miske.",
+    "ingredients": [
+      [
+        "Broskyňa, nakrájaná",
+        "130 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "5 g"
+      ],
+      [
+        "Citrónová šťava",
+        "¼ ČL"
+      ],
+      [
+        "Škorica",
+        "1 štipka"
+      ],
+      [
+        "Granola",
+        "14 g"
+      ]
+    ],
+    "steps": [
+      "Broskyňu nakrájaj na mesiačiky a v miske premiešaj s vanilkovým proteínom, citrónovou šťavou a škoricou, aby sa kúsky rovnomerne obalili.",
+      "Zohrej v mikrovlnke na vysokom výkone približne 1½–2 minúty, kým broskyňa pustí šťavu a zmäkne.",
+      "Nechaj 2 minúty postáť a navrch nasyp granolu. Podávaj teplé; podľa chuti môžeš pridať jogurt."
+    ],
+    "source": "Adaptované a preložené podľa Hayl’s Kitchen · Healthy Single Serve Peach Crisp in a Microwave",
+    "sourceUrl": "https://www.haylskitchen.com/healthy-single-serve-peach-crisp-microwave/",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 149,
+    "batchWeight": 149,
+    "nutritionStatus": "Výživové hodnoty podľa receptovej karty Hayl’s Kitchen; závisia najmä od značky proteínu a granoly.",
+    "photo": "Hayl’s Kitchen · Single Serve Peach Crisp"
+  },
+  {
+    "id": "hayls-single-serve-protein-cinnamon-roll",
+    "name": "Nadýchaný proteínový škoricový slimák",
+    "kcal": 175,
+    "p": 20.3,
+    "c": 30.8,
+    "f": 1.5,
+    "time": 35,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "High Protein"
+    ],
+    "img": "https://www.haylskitchen.com/wp-content/uploads/2021/05/Single-Protein-Cinnamon-Roll-1.jpeg",
+    "desc": "Jeden mäkký škoricový slimák bez kysnutia s jablkovou škoricovou náplňou a jemnou proteínovou polevou. Vláčne cesto z gréckeho jogurtu.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "20 g"
+      ],
+      [
+        "Neochutený rastlinný proteín",
+        "6 g"
+      ],
+      [
+        "Vanilkový whey-kazeín proteín",
+        "6 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "½ ČL"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "60 g"
+      ],
+      [
+        "Nesladené jablkové pyré",
+        "15 g"
+      ],
+      [
+        "Hnedé sladidlo",
+        "8 g"
+      ],
+      [
+        "Škorica",
+        "½ ČL"
+      ],
+      [
+        "Grécky jogurt 0 % na polevu",
+        "14 g"
+      ],
+      [
+        "Vanilkový proteín na polevu",
+        "3 g"
+      ],
+      [
+        "Mandľový nápoj",
+        "trochu podľa potreby"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 175 °C. V miske premiešaj múku, oba proteíny a prášok do pečiva.",
+      "Pridaj studený grécky jogurt a premiešaj na mäkké cesto. Krátko ho premies na pomúčenej doske a vyvaľkaj na dlhý obdĺžnik.",
+      "Jablkové pyré zmiešaj so sladidlom a škoricou. Cesto rozdeľ pozdĺžne na dva pásiky, potri náplňou a prvý pásik zroluj. Na jeho koniec napoj druhý a pokračuj v rolovaní.",
+      "Slimák vlož do malej zapekacej formičky a peč 25–28 minút, kým okraje jemne nezhnednú.",
+      "Na polevu premiešaj jogurt s proteínom a trochou mandľového nápoja. Natri na teplý slimák."
+    ],
+    "source": "Adaptované a preložené podľa Hayl’s Kitchen · Single Serve Protein Cinnamon Roll",
+    "sourceUrl": "https://www.haylskitchen.com/single-serve-protein-cinnamon-roll/",
+    "yieldCount": 1,
+    "yieldUnit": "škoricového slimáka",
+    "portionGrams": 145,
+    "batchWeight": 145,
+    "nutritionStatus": "Výživové hodnoty podľa receptovej karty Hayl’s Kitchen; pôvodné makrá počítajú s konkrétnymi proteínmi a sladidlom. Čas a výsledná hmotnosť sú orientačné.",
+    "photo": "Hayl’s Kitchen · Single Serve Protein Cinnamon Roll"
+  },
+  {
+    "id": "hayls-protein-microwave-lava-cake",
+    "name": "Čokoládový proteínový lava cake",
+    "kcal": 176,
+    "p": 24.4,
+    "c": 17.6,
+    "f": 2.5,
+    "time": 3,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Single Serve",
+      "High Protein"
+    ],
+    "img": "https://www.haylskitchen.com/wp-content/uploads/2022/07/Protein-Microwave-Lava-Cake-1-768x1024.jpg",
+    "desc": "Intenzívny čokoládový koláčik z mikrovlnky s tekutým čokoládovým stredom. Proteínové cesto zostane vláčne, keď ho neprepečieš.",
+    "ingredients": [
+      [
+        "Čokoládový whey-kazeín proteín",
+        "22 g"
+      ],
+      [
+        "Nesladené kakao",
+        "10 g"
+      ],
+      [
+        "Celozrnná hladká múka",
+        "11 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "¼ ČL"
+      ],
+      [
+        "Nesladený mandľový nápoj",
+        "60 ml"
+      ],
+      [
+        "Grécky jogurt",
+        "14 g"
+      ],
+      [
+        "Vaječný bielok",
+        "31 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "¼ ČL"
+      ],
+      [
+        "Kúsok čokolády do stredu",
+        "7 g"
+      ]
+    ],
+    "steps": [
+      "Hrnček vhodný do mikrovlnky zľahka vymaž. V miske premiešaj proteín, kakao, múku a prášok do pečiva.",
+      "Pridaj mandľový nápoj, jogurt, bielok a vanilku. Jemne premiešaj len do spojenia.",
+      "Polovicu cesta nalej do hrnčeka, do stredu vlož čokoládu a prikry zvyšným cestom.",
+      "Zohrievaj na vysokom výkone približne 50–60 sekúnd. Stred má zostať mäkký a mierne tekutý; nechaj krátko postáť."
+    ],
+    "source": "Adaptované a preložené podľa Hayl’s Kitchen · Protein Microwave Lava Cake",
+    "sourceUrl": "https://www.haylskitchen.com/protein-microwave-lava-cake/",
+    "yieldCount": 1,
+    "yieldUnit": "lava cake",
+    "portionGrams": 155,
+    "batchWeight": 155,
+    "nutritionStatus": "Výživové hodnoty podľa receptovej karty Hayl’s Kitchen; pôvodný výpočet používa konkrétny whey-kazeín proteín a čokoládu. Čas v mikrovlnke závisí od jej výkonu.",
+    "photo": "Hayl’s Kitchen · Protein Microwave Lava Cake"
   }
 ]
