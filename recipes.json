@@ -7306,5 +7306,131 @@
     "batchWeight": 155,
     "nutritionStatus": "Výživové hodnoty podľa receptovej karty Hayl’s Kitchen; pôvodný výpočet používa konkrétny whey-kazeín proteín a čokoládu. Čas v mikrovlnke závisí od jej výkonu.",
     "photo": "Hayl’s Kitchen · Protein Microwave Lava Cake"
+  },
+  {
+    "id": "savor-lowcal-oreo-cheesecake-bowl",
+    "name": "Low-calorie Oreo cheesecake bowl",
+    "kcal": 231,
+    "p": 27.7,
+    "c": 16.5,
+    "f": 6.3,
+    "time": 5,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Single Serve",
+      "High Protein",
+      "Low Calorie"
+    ],
+    "img": "https://hips.hearstapps.com/hmg-prod/images/cookies-and-cream-cheesecake-bowl-lead-web-307-del099925-6979265feb884.jpg?crop=1xw%3A0.9996419620479771xh%3Bcenter%2Ctop",
+    "desc": "Hustá cheesecake miska s vanilkovým krémom, kúskami Oreo a jemne kyslastým skyr základom.",
+    "ingredients": [
+      [
+        "Skyr natural",
+        "150 g"
+      ],
+      [
+        "Light cream cheese",
+        "30 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "10 g"
+      ],
+      [
+        "Oreo sušienka",
+        "1 ks (11 g)"
+      ],
+      [
+        "Vanilkový extrakt",
+        "¼ ČL"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Skyr premiešaj s light cream cheese, vanilkovým proteínom, vanilkou a sladidlom do hladkého hustého krému.",
+      "Oreo sušienku rozdrv. Väčšiu časť jemne vmiešaj do krému a trochu si nechaj na vrch.",
+      "Krém prelož do misky, posyp zvyškom Oreo a nechaj aspoň 10–15 minút vychladiť, aby zhustol."
+    ],
+    "source": "SAVOR adaptácia inšpirovaná High-Protein Cookies & Cream Cheesecake Bowl · Delish",
+    "sourceUrl": "https://www.delish.com/cooking/recipe-ideas/a70157445/high-protein-cookies-and-cream-cheesecake-bowl-recipe/",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 201,
+    "batchWeight": 201,
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží a bežných nutričných hodnôt; výsledok závisí od značky skyru, light cream cheese a proteínu."
+  },
+  {
+    "id": "savor-lowcal-kinder-overnight-oats",
+    "name": "Low-calorie Kinder Bueno overnight oats",
+    "kcal": 291,
+    "p": 24,
+    "c": 28.8,
+    "f": 7,
+    "time": 5,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "High Protein",
+      "Low Calorie"
+    ],
+    "img": "https://images.aktin.cz/recipe-cover/cover-desktop-retina/kinder-bueno-overnight-oats-3.jpeg?v=1672994355",
+    "desc": "Krémové kakaovo-orieškové overnight oats s vanilkovým skyr krémom a tenkou čokoládovou vrstvou v štýle Kinder Bueno.",
+    "ingredients": [
+      [
+        "Ovsené vločky",
+        "25 g"
+      ],
+      [
+        "Skyr natural",
+        "100 g"
+      ],
+      [
+        "Nesladený mandľový nápoj",
+        "50 ml"
+      ],
+      [
+        "Vanilkový proteín",
+        "10 g"
+      ],
+      [
+        "Kakao",
+        "3 g"
+      ],
+      [
+        "Lieskovoorieškové maslo",
+        "5 g"
+      ],
+      [
+        "Mliečna čokoláda",
+        "5 g"
+      ],
+      [
+        "Lieskové orechy, nasekané",
+        "3 g"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Vločky zmiešaj s kakaom, proteínom, mandľovým nápojom a polovicou skyru. Podľa chuti pridaj sladidlo.",
+      "Zvyšný skyr premiešaj s lieskovoorieškovým maslom a rozotri na ovsenú vrstvu.",
+      "Čokoládu rozpusti v krátkych intervaloch v mikrovlnke a rozotri navrch. Posyp nasekanými lieskovcami.",
+      "Zakry a nechaj v chladničke aspoň 4 hodiny, ideálne cez noc. Ráno nechaj pár minút povoliť a vychutnaj."
+    ],
+    "source": "SAVOR odľahčená adaptácia · inšpirácia Kinder Bueno Overnight Oats · Aktin",
+    "sourceUrl": "https://aktin.cz/kinder-bueno-overnight-oats",
+    "yieldCount": 1,
+    "yieldUnit": "pohára",
+    "portionGrams": 206,
+    "batchWeight": 206,
+    "nutritionStatus": "Orientačný prepočet z gramáží; použité sú generické hodnoty. Makrá sa menia podľa značky proteínu, skyru, lieskovoorieškového masla a čokolády."
   }
 ]
