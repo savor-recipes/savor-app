@@ -9880,5 +9880,463 @@
     "portionGrams": 267,
     "batchWeight": 267,
     "nutritionStatus": "Hodnoty prevzaté z receptu Fitrecepty.sk"
+  },
+  {
+    "id": "savor-pumpkin-feta-pomegranate-chicken",
+    "name": "Tekvicový šalát s fetou, granátovým jablkom a kuracím",
+    "kcal": 340,
+    "p": 26,
+    "c": 34,
+    "f": 10,
+    "time": 30,
+    "tag": "Creative Meals",
+    "cats": [
+      "Creative Meals",
+      "Everyday Food",
+      "High Protein"
+    ],
+    "img": "https://cdn.stoneline.de/thumbnail/91/80/f7/1761822224/Herbstlicher-Krbis-Feta-Salat-mit-Granatapfelkernen_1920x1920.jpeg?ts=1761822225",
+    "desc": "Teplá pečená tekvica, šťavnaté kuracie kúsky, trochu slanej fety a granátové jablko. Svieži šalát s výraznou sladko-slanou chuťou.",
+    "ingredients": [
+      [
+        "Tekvica, očistená",
+        "180 g"
+      ],
+      [
+        "Kuracie prsia",
+        "85 g"
+      ],
+      [
+        "Quinoa, varená",
+        "55 g"
+      ],
+      [
+        "Feta",
+        "18 g"
+      ],
+      [
+        "Granátové jablko",
+        "20 g"
+      ],
+      [
+        "Rukola",
+        "25 g"
+      ],
+      [
+        "Biely grécky jogurt",
+        "30 g"
+      ],
+      [
+        "Olivový olej",
+        "2 g"
+      ],
+      [
+        "Balzamikový ocot",
+        "8 ml"
+      ],
+      [
+        "Údená paprika",
+        "1 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 200 °C. Tekvicu nakrájaj na kocky, premiešaj s olejom, údenou paprikou, soľou a korením.",
+      "Rozlož ju na plech a peč 20–25 minút, kým zmäkne a na okrajoch skaramelizuje.",
+      "Kuracie prsia osoľ, okoreň a opeč na nepriľnavej panvici alebo upeč vedľa tekvice. Nechaj krátko odpočinúť a nakrájaj.",
+      "Jogurt premiešaj s balzamikom, trochou vody a korením.",
+      "Do misky daj rukolu a quinou, pridaj teplú tekvicu a kuracie mäso. Dokonči fetou, granátovým jablkom a jogurtovým dressingom."
+    ],
+    "source": "SAVOR Original · inšpirované kombináciou tekvice, fety a granátového jablka",
+    "sourceUrl": "https://amiealvarado.com/recipes/pumpkin-salad",
+    "yieldCount": 1,
+    "yieldUnit": "veľkej misky",
+    "portionGrams": 426,
+    "batchWeight": 426,
+    "nutritionStatus": "Orientačný odhad podľa gramáže a generických potravín"
+  },
+  {
+    "id": "savor-mango-chili-lime-tofu",
+    "name": "Mango-chilli tofu bowl s limetkovou ryžou",
+    "kcal": 352,
+    "p": 22,
+    "c": 41,
+    "f": 11,
+    "time": 20,
+    "tag": "High Protein",
+    "cats": [
+      "Creative Meals",
+      "Everyday Food",
+      "High Protein"
+    ],
+    "img": "https://substackcdn.com/image/fetch/%24s_%21lVw9%21%2Cw_600%2Ch_400%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto/https%3A/substack-post-media.s3.amazonaws.com/public/images/8178f0e0-5995-4870-b1ff-cb6e1183d84f_640x427.jpeg",
+    "desc": "Opečené tofu s kúskami manga, chilli, limetkou a sviežou zeleninou. Sladko-pikantná miska s ľahkou ryžovou prílohou.",
+    "ingredients": [
+      [
+        "Tofu natural",
+        "100 g"
+      ],
+      [
+        "Ryža jazmínová, varená",
+        "65 g"
+      ],
+      [
+        "Mango",
+        "60 g"
+      ],
+      [
+        "Edamame, varené",
+        "35 g"
+      ],
+      [
+        "Uhorka",
+        "60 g"
+      ],
+      [
+        "Mrkva",
+        "40 g"
+      ],
+      [
+        "Sójová omáčka",
+        "10 ml"
+      ],
+      [
+        "Limetková šťava",
+        "12 ml"
+      ],
+      [
+        "Sriracha",
+        "5 g"
+      ],
+      [
+        "Med",
+        "4 g"
+      ],
+      [
+        "Sezam",
+        "2 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ]
+    ],
+    "steps": [
+      "Tofu osušíš, nakrájaj na kocky a opeč na nepriľnavej panvici dozlatista.",
+      "Zmiešaj sójovú omáčku, limetkovú šťavu, srirachu, med a pretlačený cesnak.",
+      "Omáčku pridaj k tofu a krátko premiešaj, aby sa tofu obalilo.",
+      "Do misky daj ryžu, edamame, uhorku, mrkvu a mango.",
+      "Navrch pridaj tofu, zvyšnú omáčku a sezam. Podľa chuti pridaj chilli a limetku."
+    ],
+    "source": "SAVOR Original · chuťová inšpirácia mango, chilli a limetka",
+    "sourceUrl": "https://jenneatsgoood.substack.com/",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 396,
+    "batchWeight": 396,
+    "nutritionStatus": "Orientačný odhad podľa gramáže a generických potravín"
+  },
+  {
+    "id": "savor-beet-whipped-feta-pistachio-lentils",
+    "name": "Šošovicový šalát s cviklou, šľahanou fetou a pistáciami",
+    "kcal": 337,
+    "p": 20,
+    "c": 35,
+    "f": 12,
+    "time": 15,
+    "tag": "High Protein",
+    "cats": [
+      "Creative Meals",
+      "Everyday Food",
+      "High Protein"
+    ],
+    "img": "https://s.lightorangebean.com/media/20240927023204/Beet-and-Feta-Pistachio-Salad_post3.jpg",
+    "desc": "Zemitá sladkastá cvikla, jemný krém zo skyru a fety, šošovica a chrumkavé pistácie. Výrazný šalát, ktorý zasýti aj ako obed.",
+    "ingredients": [
+      [
+        "Cvikla, varená",
+        "130 g"
+      ],
+      [
+        "Šošovica, varená a scedená",
+        "100 g"
+      ],
+      [
+        "Skyr natural",
+        "70 g"
+      ],
+      [
+        "Feta",
+        "20 g"
+      ],
+      [
+        "Pistácie, lúpané",
+        "5 g"
+      ],
+      [
+        "Rukola",
+        "25 g"
+      ],
+      [
+        "Citrónová šťava",
+        "10 ml"
+      ],
+      [
+        "Olivový olej",
+        "2 g"
+      ],
+      [
+        "Kôpor",
+        "2 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Skyr, fetu, citrónovú šťavu a čierne korenie rozmixuj na hladký krém. Ak je príliš hustý, pridaj lyžičku vody.",
+      "Cviklu nakrájaj na mesiačiky alebo kocky. Šošovicu prepláchni a nechaj odkvapkať.",
+      "Na tanier rozotri šľahaný feta krém, pridaj rukolu, šošovicu a cviklu.",
+      "Pistácie nasucho krátko opeč, nasekaj a posyp nimi šalát.",
+      "Dokonči kôprom, trochou olivového oleja a citrónovou šťavou."
+    ],
+    "source": "SAVOR Original · inšpirované kombináciou cvikly, fety a pistácií",
+    "sourceUrl": "https://lightorangebean.com/beet-and-feta-pistachio-salad/",
+    "yieldCount": 1,
+    "yieldUnit": "veľkého šalátu",
+    "portionGrams": 364,
+    "batchWeight": 364,
+    "nutritionStatus": "Orientačný odhad podľa gramáže a generických potravín"
+  },
+  {
+    "id": "savor-harissa-yogurt-crispy-chickpea-bowl",
+    "name": "Harissový cícer s chrumkavou zeleninou a mätovým jogurtom",
+    "kcal": 356,
+    "p": 19,
+    "c": 50,
+    "f": 8,
+    "time": 25,
+    "tag": "Creative Meals",
+    "cats": [
+      "Creative Meals",
+      "Everyday Food",
+      "High Protein"
+    ],
+    "img": "https://bowlandbasil.com/assets/images/1775434083022-uvd731jz.webp",
+    "desc": "Pikantný chrumkavý cícer s pečenou zeleninou a sviežim mätovým jogurtom. Všetko dopĺňa malá porcia kuskusu.",
+    "ingredients": [
+      [
+        "Cícer, scedený",
+        "115 g"
+      ],
+      [
+        "Cuketa",
+        "100 g"
+      ],
+      [
+        "Červená paprika",
+        "70 g"
+      ],
+      [
+        "Červená cibuľa",
+        "35 g"
+      ],
+      [
+        "Kuskus, uvarený",
+        "65 g"
+      ],
+      [
+        "Grécky jogurt 0–2 %",
+        "80 g"
+      ],
+      [
+        "Harissa pasta",
+        "10 g"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Citrónová šťava",
+        "10 ml"
+      ],
+      [
+        "Mäta",
+        "3 g"
+      ],
+      [
+        "Rímska rasca",
+        "1 g"
+      ],
+      [
+        "Soľ",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 210 °C. Cícer dôkladne osušíš, premiešaj s harissou, rímskou rascou a olejom.",
+      "Cuketu, papriku a cibuľu nakrájaj na kúsky. Rozlož ich spolu s cícerom na plech.",
+      "Peč 18–22 minút, v polovici premiešaj. Cícer má byť na povrchu chrumkavý a zelenina opečená.",
+      "Jogurt premiešaj s citrónovou šťavou, nasekanou mätou a štipkou soli.",
+      "Podávaj s kuskusom a navrch daj mätový jogurt."
+    ],
+    "source": "SAVOR Original · chuťová inšpirácia harissa, cícer a jogurt",
+    "sourceUrl": "https://bowlandbasil.com/recipes/spicy-harissa-roasted-chickpea-bowl-ultimate",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 492,
+    "batchWeight": 492,
+    "nutritionStatus": "Orientačný odhad podľa gramáže a generických potravín"
+  },
+  {
+    "id": "savor-orange-miso-salmon-broccoli",
+    "name": "Pomarančovo-miso losos so sezamom a brokolicou",
+    "kcal": 350,
+    "p": 25,
+    "c": 34,
+    "f": 10,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Creative Meals",
+      "Everyday Food",
+      "High Protein"
+    ],
+    "img": "https://s.yimg.com/ny/api/res/1.2/MbDLqfTeOPHmRIGt83RVzQ--/YXBwaWQ9aGlnaGxhbmRlcjt3PTI0MDA7aD0xMzUwO2NmPXdlYnA-/https%3A/s.yimg.com/os/creatr-uploaded-images/2025-12/94171480-d6c4-11f0-97e5-df842aef718e",
+    "desc": "Losos s lesklou glazúrou z pomaranča, misa a zázvoru, doplnený brokolicou a ryžou. Sladko-slaná ázijská chuť bez ťažkej omáčky.",
+    "ingredients": [
+      [
+        "Losos, filet",
+        "85 g"
+      ],
+      [
+        "Ryža, varená",
+        "75 g"
+      ],
+      [
+        "Brokolica",
+        "120 g"
+      ],
+      [
+        "Pomarančová šťava",
+        "35 ml"
+      ],
+      [
+        "Miso pasta",
+        "8 g"
+      ],
+      [
+        "Sójová omáčka",
+        "5 ml"
+      ],
+      [
+        "Med",
+        "3 g"
+      ],
+      [
+        "Sezam",
+        "2 g"
+      ],
+      [
+        "Čerstvý zázvor",
+        "3 g"
+      ],
+      [
+        "Jarná cibuľka",
+        "8 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 190 °C. Pomarančovú šťavu zmiešaj s misom, sójovou omáčkou, medom a najemno nastrúhaným zázvorom.",
+      "Lososa polož na papier na pečenie a potri väčšinou glazúry. Peč približne 10–13 minút podľa hrúbky filetu.",
+      "Brokolicu uvar na pare alebo krátko povar, aby zostala svieža a pevná.",
+      "Zvyšnú glazúru krátko zohrej na panvici, kým mierne zhustne. Lososa ňou potri po upečení.",
+      "Podávaj s ryžou a brokolicou, posyp sezamom a jarnou cibuľkou."
+    ],
+    "source": "SAVOR Original · inšpirované kombináciou pomaranča, misa, sezamu a lososa",
+    "sourceUrl": "https://www.epicurious.com/recipes/food/views/sesame-crusted-salmon-with-orange-miso-sauce",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 344,
+    "batchWeight": 344,
+    "nutritionStatus": "Orientačný odhad podľa gramáže a generických potravín"
+  },
+  {
+    "id": "savor-pear-blue-cheese-walnut-chicken-salad",
+    "name": "Hruškový šalát s modrým syrom, orechmi a kuracím",
+    "kcal": 360,
+    "p": 29,
+    "c": 27,
+    "f": 13,
+    "time": 18,
+    "tag": "High Protein",
+    "cats": [
+      "Creative Meals",
+      "Everyday Food",
+      "High Protein"
+    ],
+    "img": "https://sonicskillet.com/assets/images/1770148860549-ssjzifvn.webp",
+    "desc": "Sladká hruška, výrazný modrý syr a opečené vlašské orechy v šaláte s kuracím mäsom. Jemný balzamikový dressing spája sladké a slané chute.",
+    "ingredients": [
+      [
+        "Kuracie prsia",
+        "85 g"
+      ],
+      [
+        "Hruška",
+        "80 g"
+      ],
+      [
+        "Mix šalátových listov a rukoly",
+        "60 g"
+      ],
+      [
+        "Modrý syr",
+        "18 g"
+      ],
+      [
+        "Vlašské orechy",
+        "5 g"
+      ],
+      [
+        "Celozrnný chlieb",
+        "25 g"
+      ],
+      [
+        "Biely grécky jogurt",
+        "25 g"
+      ],
+      [
+        "Balzamikový ocot",
+        "8 ml"
+      ],
+      [
+        "Dijonská horčica",
+        "3 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Kuracie prsia osoľ, okoreň a opeč na nepriľnavej panvici. Nechaj krátko odpočinúť a nakrájaj na plátky.",
+      "Vlašské orechy nasucho krátko opeč na panvici a nasekaj.",
+      "Jogurt premiešaj s balzamikom, horčicou a trochou vody na jemný dressing.",
+      "Na tanier rozlož šalátové listy, pridaj plátky hrušky a kuracie mäso.",
+      "Rozdrobený modrý syr a orechy rozlož navrch. Podávaj s opečeným celozrnným chlebom a dressingom."
+    ],
+    "source": "SAVOR Original · inšpirované klasickou kombináciou hrušky, modrého syra a orechov",
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/pear-chicory-blue-cheese-salad",
+    "yieldCount": 1,
+    "yieldUnit": "veľkého šalátu",
+    "portionGrams": 389,
+    "batchWeight": 389,
+    "nutritionStatus": "Orientačný odhad podľa gramáže a generických potravín"
   }
 ]
