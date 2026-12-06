@@ -540,7 +540,7 @@
       "Sweet Treats",
       "Low Calorie"
     ],
-    "img": "https://images.unsplash.com/photo-1568571780765-9276ac8b75a4?w=900&q=85",
+    "img": "https://images.unsplash.com/photo-1519915028121-7d3463d20b13?auto=format&fit=crop&w=900&q=85",
     "desc": "Mäkký koláč plný jabĺk, bez masla a s jemným jogurtovým cestom.",
     "ingredients": [
       [
@@ -592,8 +592,8 @@
       "Cesto nalej do formy a peč 35–40 minút. Špajľa má vyjsť bez surového cesta.",
       "Nechaj vychladnúť a rozdeľ na 8 rovnakých kúskov."
     ],
-    "source": "SAVOR Adapted · inšpirácia @sofiyuzu",
-    "sourceUrl": "https://www.instagram.com/sofiyuzu/",
+    "source": "SAVOR photo inspiration · Food From Portugal",
+    "sourceUrl": "https://www.foodfromportugal.com/recipes/yogurt-apple-cinnamon-cake/",
     "yieldCount": 8,
     "yieldUnit": "kúskov",
     "portionGrams": 95,
@@ -1305,7 +1305,7 @@
       "Jogurt premiešaj s citrónom, podávaj s dipom. Recept tvorí dve porcie."
     ],
     "source": "SAVOR photo source · Baked Bree",
-    "sourceUrl": "https://bakedbree.com/air-fryer-eggplant",
+    "sourceUrl": "https://bakedbree.com/air-fruyer-eggplant",
     "yieldCount": 2,
     "yieldUnit": "porcií",
     "portionGrams": 194,
@@ -2228,7 +2228,7 @@
       "Sweet Treats",
       "Low Calorie"
     ],
-    "img": "https://images.unsplash.com/photo-1464305795204-6f5bbfc7fb81?w=900&q=85",
+    "img": "https://img.povar.ru/mobile/55/0e/df/66/vishnevii_tart_s_tvorogom-514533.JPG",
     "desc": "Jemný tvarohovo-cottage koláč s čerešňami a tenkým ovseným základom.",
     "ingredients": [
       [
@@ -2276,8 +2276,8 @@
       "Peč 30–35 minút, kým stred stuhne. Úplne vychlaď a daj na 2 hodiny do chladničky.",
       "Rozdeľ na 8 rovnakých kúskov. Jeden kúsok je jedna porcia."
     ],
-    "source": "SAVOR Adapted · inšpirácia @sofiyuzu",
-    "sourceUrl": "https://www.instagram.com/sofiyuzu/",
+    "source": "SAVOR photo source · Povar.ru",
+    "sourceUrl": "https://m.povar.ru/recipes/vishnevyi_tart_s_tvorogom-70494.html",
     "yieldCount": 8,
     "yieldUnit": "kúskov",
     "portionGrams": 70,
@@ -3237,7 +3237,7 @@
       "High Protein",
       "Low Calorie"
     ],
-    "img": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=900&q=85",
+    "img": "https://cdn.food.ru/unsigned/fit/640/480/ce/0/czM6Ly9tZWRpYS9waWN0dXJlcy8yMDI0MDQyNi84U3J0cXAuanBlZw.jpg",
     "desc": "Jemný pečený cheesecake z cottage syra s kúskami jahôd. Najlepší je úplne vychladený.",
     "ingredients": [
       [
@@ -3276,8 +3276,8 @@
       "Prelej do malej zapekacej formy a peč približne 25 minút, kým je stred takmer pevný.",
       "Nechaj vychladnúť a nakrájaj na 4 rovnaké porcie."
     ],
-    "source": "SAVOR Adapted · Sofia Yuzu",
-    "sourceUrl": "https://sofiayuzu.com/recipes/dessert/strawberry-cheesecake-bake/",
+    "source": "SAVOR photo source · Food.ru",
+    "sourceUrl": "https://food.ru/recipes/215330-zapekanka-tvorozhnaja-s-klubnikoi",
     "yieldCount": 4,
     "yieldUnit": "kúskov",
     "portionGrams": 139,
@@ -5178,5 +5178,336 @@
     "source": "SAVOR photo source · Lrytas",
     "sourceUrl": "https://www.lrytas.lt/skonis/mitybos-abc/2022/08/25/news/gydytoja-patare-kaip-kepti-baklazanus-kad-jie-sugertu-kuo-maziau-riebalu-24338747",
     "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických hodnôt surovín; konkrétne značky a úprava môžu hodnoty zmeniť."
+  },
+  {
+    "id": "zucchini-cottage-soup",
+    "name": "Krémová cuketová polievka s cottage a kôprom",
+    "kcal": 233,
+    "p": 21.1,
+    "c": 19.4,
+    "f": 8.5,
+    "time": 20,
+    "tag": "Light & Fresh",
+    "cats": [
+      "Light & Fresh",
+      "High Protein",
+      "Everyday Food"
+    ],
+    "img": "https://telegraf.com.ua/static/storage/thumbs/1200x630/6/53/80af9a40-1452e689b2a967360100738fcd645536.jpg?v=9370_1",
+    "desc": "Jemná zelená polievka rozmixovaná dohladka s cottage syrom a sviežim kôprom. Ľahká, ale vďaka syru aj sýtejšia.",
+    "ingredients": [
+      [
+        "Cuketa",
+        "300 g"
+      ],
+      [
+        "Cottage cheese",
+        "100 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "50 g"
+      ],
+      [
+        "Cibuľa",
+        "30 g"
+      ],
+      [
+        "Zeleninový vývar",
+        "200 ml"
+      ],
+      [
+        "Olivový olej",
+        "3 ml"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Kôpor",
+        "3 g"
+      ]
+    ],
+    "steps": [
+      "Cibuľu nakrájaj nadrobno a na oleji ju krátko zmäkni.",
+      "Pridaj cesnak a cuketu nakrájanú na kocky. Premiešaj a zalej vývarom.",
+      "Var 10–12 minút, kým cuketa úplne zmäkne.",
+      "Pridaj cottage a jogurt, rozmixuj do hladkého krému. Podľa potreby zrieď vývarom alebo vodou.",
+      "Dochuť soľou, čiernym korením a čerstvým kôprom."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "veľkej misky",
+    "portionGrams": 689,
+    "batchWeight": 689,
+    "source": "SAVOR Original · inšpirácia cottage zucchini soup",
+    "sourceUrl": "https://avocadoskillet.com/creamy-zucchini-cottage-cheese-soup/",
+    "nutritionStatus": "Orientačný výpočet podľa gramáže a generických hodnôt surovín; konkrétny cottage a vývar môžu hodnoty zmeniť."
+  },
+  {
+    "id": "tomato-eggwhite-skillet",
+    "name": "Paradajková panvička s vajíčkom, bielkami a fetou",
+    "kcal": 289,
+    "p": 27.7,
+    "c": 17.3,
+    "f": 8.8,
+    "time": 18,
+    "tag": "High Protein",
+    "cats": [
+      "High Protein",
+      "Light & Fresh",
+      "Breakfast",
+      "Everyday Food"
+    ],
+    "img": "https://cdn.apartmenttherapy.info/image/upload/f_jpg%2Cq_auto%3Aeco%2Cc_fill%2Cg_auto%2Cw_1500%2Car_1%3A1/k%2Farchive%2F385bf0429b33b3717a7d1e962366c2c1a5acc189",
+    "desc": "Šťavnatá paradajkovo-papriková omáčka s jedným celým vajíčkom, bielkami a trochou fety. Výborná s kúskom kváskového chleba.",
+    "ingredients": [
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Vaječné bielky",
+        "100 g"
+      ],
+      [
+        "Passata",
+        "150 g"
+      ],
+      [
+        "Červená paprika",
+        "80 g"
+      ],
+      [
+        "Cibuľa",
+        "25 g"
+      ],
+      [
+        "Feta",
+        "15 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "50 g"
+      ],
+      [
+        "Olivový olej",
+        "2 ml"
+      ]
+    ],
+    "steps": [
+      "Na malej panvici zohrej olej a zmäkni nadrobno nakrájanú cibuľu s paprikou.",
+      "Prilej passatu, osoľ, okoreň a nechaj 5 minút jemne prebublávať.",
+      "V strede vytvor jamku a pridaj celé vajce. Okolo opatrne vlej bielky.",
+      "Prikry a var, kým vajce dosiahne želanú konzistenciu a bielky stuhnú.",
+      "Posyp fetou a podávaj s jogurtom a čerstvými bylinkami."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "panvičky",
+    "portionGrams": 472,
+    "batchWeight": 472,
+    "source": "SAVOR Original · inšpirácia tomato egg skillet",
+    "sourceUrl": "https://www.thekitchn.com/5-ways-to-eat-tomatoes-for-breakfast-206675",
+    "nutritionStatus": "Orientačný výpočet podľa gramáže a generických hodnôt surovín; závisí od veľkosti vajca a fety."
+  },
+  {
+    "id": "shrimp-cucumber-dill-salad",
+    "name": "Krevetový šalát s uhorkou, limetkou a kôprom",
+    "kcal": 297,
+    "p": 45.9,
+    "c": 12.3,
+    "f": 8.4,
+    "time": 12,
+    "tag": "High Protein",
+    "cats": [
+      "High Protein",
+      "Light & Fresh",
+      "Everyday Food"
+    ],
+    "img": "https://foodiffy.com/assets/images/1753130330562-gpj31o7y.jpg",
+    "desc": "Studený šalát z kreviet a chrumkavej uhorky s krémovým limetkovo-jogurtovým dressingom a kôprom.",
+    "ingredients": [
+      [
+        "Krevety, uvarené a očistené",
+        "150 g"
+      ],
+      [
+        "Uhorka",
+        "150 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "80 g"
+      ],
+      [
+        "Avokádo",
+        "30 g"
+      ],
+      [
+        "Olivový olej",
+        "3 ml"
+      ],
+      [
+        "Limeta",
+        "10 ml"
+      ],
+      [
+        "Kôpor",
+        "3 g"
+      ]
+    ],
+    "steps": [
+      "Uhorku nakrájaj na malé kocky a krevety nechaj dobre odkvapkať.",
+      "Jogurt zmiešaj s limetkovou šťavou, kôprom, soľou a čiernym korením.",
+      "Pridaj krevety, uhorku a na kocky nakrájané avokádo.",
+      "Jemne premiešaj, pokvapkaj olivovým olejom a podávaj vychladené."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "veľkej misky",
+    "portionGrams": 426,
+    "batchWeight": 426,
+    "source": "SAVOR Original · inšpirácia cucumber shrimp salad",
+    "sourceUrl": "https://foodiffy.com/recipes/cucumber-shrimp-salad-zesty",
+    "nutritionStatus": "Orientačný výpočet podľa gramáže a generických hodnôt surovín; krevety sú uvedené v uvarenom stave."
+  },
+  {
+    "id": "turkey-cabbage-bowl",
+    "name": "Ázijská morčacia panvička s kapustou a sezamom",
+    "kcal": 298,
+    "p": 29.5,
+    "c": 19.9,
+    "f": 13.4,
+    "time": 20,
+    "tag": "High Protein",
+    "cats": [
+      "High Protein",
+      "Light & Fresh",
+      "Creative Meals",
+      "Everyday Food"
+    ],
+    "img": "https://tastybysophie.com/assets/images/1747408962254-5f1c3ids.webp",
+    "desc": "Voňavá panvička inšpirovaná egg-roll bowl: chudé morčacie mäso, veľa kapusty, mrkva, zázvor a sezam.",
+    "ingredients": [
+      [
+        "Morčacie mleté mäso, chudé",
+        "120 g"
+      ],
+      [
+        "Biela kapusta",
+        "150 g"
+      ],
+      [
+        "Mrkva",
+        "50 g"
+      ],
+      [
+        "Sójová omáčka",
+        "10 ml"
+      ],
+      [
+        "Sezamový olej",
+        "3 ml"
+      ],
+      [
+        "Čerstvý zázvor",
+        "3 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Jarná cibuľka",
+        "10 g"
+      ],
+      [
+        "Sezam",
+        "3 g"
+      ]
+    ],
+    "steps": [
+      "Na panvici rozohrej sezamový olej a pridaj morčacie mäso. Opekaj, kým sa rozpadne na malé kúsky a úplne prepečie.",
+      "Pridaj cesnak a zázvor, krátko rozvoňaj.",
+      "Vmiešaj nadrobno nakrájanú kapustu a mrkvu. Opekaj 4–6 minút, aby zelenina zmäkla, ale zostala mierne chrumkavá.",
+      "Dochuti sójovou omáčkou a čiernym korením.",
+      "Podávaj posypané jarnou cibuľkou a sezamom."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "veľkej misky",
+    "portionGrams": 349,
+    "batchWeight": 349,
+    "source": "SAVOR Original · inšpirácia egg roll in a bowl",
+    "sourceUrl": "https://tastybysophie.com/recipes/egg-roll-in-a-bowl",
+    "nutritionStatus": "Orientačný výpočet podľa gramáže a generických hodnôt surovín; závisí od tučnosti mäsa a sójovej omáčky."
+  },
+  {
+    "id": "airfryer-cauliflower-yogurt-dip",
+    "name": "Chrumkavý karfiol z air fryera s jogurtovým dipom",
+    "kcal": 205,
+    "p": 17.9,
+    "c": 21.3,
+    "f": 7,
+    "time": 20,
+    "tag": "Light & Fresh",
+    "cats": [
+      "Light & Fresh",
+      "Air Fryer",
+      "Vegetarian",
+      "Everyday Food"
+    ],
+    "img": "https://media.sheerluxe.com/JBFYkEDxrJYs6224RfJ2_1S9rrU%3D/800x0/smart/https%3A%2F%2Fsheerluxe.com%2Fsites%2Fsheerluxe%2Ffiles%2Farticles%2F2023%2F01%2Fair-fryer-cauliflower-1.png?itok=4TVpQSd_",
+    "desc": "Karfiol s chrumkavým parmezánovo-panko obalom a sviežim cesnakovým jogurtovým dipom.",
+    "ingredients": [
+      [
+        "Karfiol",
+        "200 g"
+      ],
+      [
+        "Vaječné bielky",
+        "30 g"
+      ],
+      [
+        "Panko strúhanka",
+        "10 g"
+      ],
+      [
+        "Parmezán",
+        "8 g"
+      ],
+      [
+        "Olivový olej",
+        "3 ml"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "60 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ],
+      [
+        "Cesnakový prášok",
+        "1 g"
+      ],
+      [
+        "Údená paprika",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Karfiol rozdeľ na malé ružičky a dobre osušíš.",
+      "Premiešaj s bielkami, údenou paprikou, cesnakovým práškom a trochou soli.",
+      "Pridaj panko a najemno nastrúhaný parmezán, premiešaj a jemne pokvapkaj olejom.",
+      "Vlož do air fryera v jednej vrstve a peč pri 190 °C približne 12–15 minút. V polovici pretrep.",
+      "Jogurt zmiešaj s citrónovou šťavou, soľou a korením. Podávaj ako dip."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "porcie s dipom",
+    "portionGrams": 318,
+    "batchWeight": 318,
+    "source": "SAVOR Original · inšpirácia air-fryer cauliflower bites",
+    "sourceUrl": "https://sheerluxe.com/life/food/recipes/our-favourite-easy-delicious-air-fryer-recipes",
+    "nutritionStatus": "Orientačný výpočet podľa gramáže a generických hodnôt surovín; panko a parmezán môžu mať odlišné hodnoty."
   }
 ]
