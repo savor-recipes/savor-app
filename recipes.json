@@ -7368,10 +7368,10 @@
   {
     "id": "savor-lowcal-kinder-overnight-oats",
     "name": "Low-calorie Kinder Bueno overnight oats",
-    "kcal": 291,
-    "p": 24,
-    "c": 28.8,
-    "f": 7,
+    "kcal": 242,
+    "p": 22.7,
+    "c": 22.3,
+    "f": 6.1,
     "time": 5,
     "tag": "High Protein",
     "cats": [
@@ -7386,7 +7386,7 @@
     "ingredients": [
       [
         "Ovsené vločky",
-        "25 g"
+        "15 g"
       ],
       [
         "Skyr natural",
@@ -7410,7 +7410,7 @@
       ],
       [
         "Mliečna čokoláda",
-        "5 g"
+        "3 g"
       ],
       [
         "Lieskové orechy, nasekané",
@@ -7431,9 +7431,9 @@
     "sourceUrl": "https://aktin.cz/kinder-bueno-overnight-oats",
     "yieldCount": 1,
     "yieldUnit": "pohára",
-    "portionGrams": 206,
-    "batchWeight": 206,
-    "nutritionStatus": "Orientačný prepočet z gramáží; použité sú generické hodnoty. Makrá sa menia podľa značky proteínu, skyru, lieskovoorieškového masla a čokolády."
+    "portionGrams": 194,
+    "batchWeight": 194,
+    "nutritionStatus": "Orientačný prepočet po úprave gramáží; hodnoty závisia od konkrétnej značky proteínu, skyru, lieskovoorieškového masla a čokolády."
   },
   {
     "id": "savor-raspberry-white-chocolate-cheesecake-bowl",
