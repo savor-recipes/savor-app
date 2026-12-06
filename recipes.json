@@ -6879,5 +6879,171 @@
     "sourceUrl": "https://www.bbcgoodfood.com/recipes/instant-frozen-berry-yogurt",
     "nutritionStatus": "Makrá a kcal podľa zdroja na porciu; hodnoty sa líšia podľa jogurtu a použitého sirupu.",
     "photo": "BBC Good Food · mrazený jogurt s lesným ovocím"
+  },
+  {
+    "id": "bbc-zaatar-chicken-harissa-chickpeas",
+    "name": "Za’atar kuracie prsia s harissovým cícerom",
+    "kcal": 366,
+    "p": 44,
+    "c": 16,
+    "f": 12,
+    "time": 15,
+    "tag": "High Protein",
+    "cats": [
+      "Everyday Food",
+      "Creative Meals",
+      "High Protein",
+      "Low Calorie"
+    ],
+    "img": "https://www.bbcgoodfoodme.com/assets/legacy/recipe/recipe-image/2020/03/_chicken-with-crushed-harissa-chickpeas.jpg",
+    "desc": "Šťavnaté kuracie prsia s voňavým za’atarom na pikantnom roztlačenom cíceri s paprikou, špenátom a citrónom. Rýchle kompletné jedlo s výraznou chuťou.",
+    "ingredients": [
+      [
+        "Repkový olej",
+        "2 PL (cca 27 g)"
+      ],
+      [
+        "Cibuľa",
+        "1 ks (cca 100 g)"
+      ],
+      [
+        "Červená paprika",
+        "1 ks (cca 150 g)"
+      ],
+      [
+        "Žltá paprika",
+        "1 ks (cca 150 g)"
+      ],
+      [
+        "Kuracie prsia",
+        "4 ks (cca 600 g)"
+      ],
+      [
+        "Za’atar",
+        "1 PL (cca 8 g)"
+      ],
+      [
+        "Cícer, scedený",
+        "240 g"
+      ],
+      [
+        "Červená harissa pasta",
+        "1½ PL (cca 24 g)"
+      ],
+      [
+        "Baby špenát",
+        "150 g"
+      ],
+      [
+        "Petržlenová vňať",
+        "½ malej hrsťi (cca 10 g)"
+      ],
+      [
+        "Citrón",
+        "1 ks, na podávanie"
+      ]
+    ],
+    "steps": [
+      "Na panvici rozohrej približne polovicu oleja a 7 minút restuj nadrobno nakrájanú cibuľu a na prúžky nakrájané papriky, kým zmäknú a jemne zozlatnú.",
+      "Kuracie prsia vlož medzi dva papiere na pečenie a jemne naklep na hrúbku približne 2 cm. Zvyšný olej premiešaj so za’atarom, potri ním mäso a osoľ.",
+      "Kuracie prsia opeč pod rozpáleným grilom alebo na grilovacej panvici približne 3–4 minúty z každej strany, až kým sú úplne prepečené.",
+      "Cícer zohrej s harissou a 2 PL vody, potom ho nahrubo roztlač. Špenát krátko podus s lyžicou vody, aby zvädol.",
+      "Do cíceru vmiešaj paprikovú zmes, špenát a nasekanú petržlenovú vňať. Podávaj s nakrájaným kuracím mäsom a citrónovou šťavou."
+    ],
+    "source": "Adaptované a preložené podľa BBC Good Food · Esther Clark",
+    "yieldCount": 4,
+    "yieldUnit": "porcie",
+    "portionGrams": 350,
+    "batchWeight": 1400,
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/chicken-crushed-harissa-chickpeas",
+    "nutritionStatus": "Kcal a makrá na porciu podľa BBC Good Food. Hmotnosť porcie je orientačný odhad; výsledok závisí od veľkosti kuracích pŕs a scedenia cíceru.",
+    "photo": "BBC Good Food Middle East · Chicken with crushed harissa chickpeas"
+  },
+  {
+    "id": "bbc-spicy-harissa-butter-bean-stew",
+    "name": "Pikantný harissový prívarok z maslových fazúľ s ricottou",
+    "kcal": 340,
+    "p": 14,
+    "c": 34,
+    "f": 14,
+    "time": 40,
+    "tag": "Low Calorie",
+    "cats": [
+      "Everyday Food",
+      "Creative Meals",
+      "Vegetarian",
+      "Low Calorie"
+    ],
+    "img": "https://magazineclonerepub.blob.core.windows.net/live-files/1521/259484/ops/images/650/img_29-1.jpg",
+    "desc": "Hustý paradajkovo-harissový základ s maslovými fazuľami, špenátom a jemnou ricottou. Výrazne korenisté, sýte rastlinné jedlo s množstvom vlákniny.",
+    "ingredients": [
+      [
+        "Rastlinný olej",
+        "2 PL (cca 27 g)"
+      ],
+      [
+        "Červená cibuľa",
+        "1 ks (cca 100 g)"
+      ],
+      [
+        "Červená paprika",
+        "1 ks (cca 150 g)"
+      ],
+      [
+        "Baby paradajky",
+        "100 g"
+      ],
+      [
+        "Cesnak",
+        "2 strúčiky (cca 6 g)"
+      ],
+      [
+        "Ružová harissa",
+        "2 PL (cca 30 g)"
+      ],
+      [
+        "Baharat korenie",
+        "1 ČL (cca 3 g)"
+      ],
+      [
+        "Zeleninový vývar",
+        "300 ml"
+      ],
+      [
+        "Maslové biele fazule, scedené",
+        "cca 400 g"
+      ],
+      [
+        "Baby špenát",
+        "120 g"
+      ],
+      [
+        "Červený vínny ocot",
+        "1 ČL (5 ml)"
+      ],
+      [
+        "Ricotta",
+        "50 g"
+      ],
+      [
+        "Čerstvá bazalka",
+        "15 g"
+      ]
+    ],
+    "steps": [
+      "V hlbšej panvici alebo hrnci rozohrej olej. Pridaj nakrájanú červenú cibuľu a papriku a na strednom ohni restuj približne 15 minút, kým zmäknú a na okrajoch jemne skaramelizujú.",
+      "Pridaj paradajky, zvýš teplotu a opekaj 2–3 minúty, kým začnú praskať. Vmiešaj nasekaný cesnak, harissu a baharat a nechaj asi 3 minúty rozvoňať.",
+      "Zalej vývarom, priveď do varu a potom nechaj 10 minút mierne redukovať.",
+      "Pridaj scedené maslové fazule a prehrej približne 5 minút. Vmiešaj špenát a vínny ocot a var ešte 1–2 minúty, kým špenát zvädne.",
+      "Rozdeľ do misiek, navrch pridaj ricottu, nasekanú bazalku a čierne korenie."
+    ],
+    "source": "Adaptované a preložené podľa BBC Good Food · Helena Busiakiewicz",
+    "yieldCount": 2,
+    "yieldUnit": "veľké porcie",
+    "portionGrams": 520,
+    "batchWeight": 1040,
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/spicy-harissa-bean-stew",
+    "nutritionStatus": "Kcal a makrá na porciu podľa BBC Good Food. Recept je uvedený ako 2 porcie s možnými zvyškami; hmotnosť porcie je orientačný odhad.",
+    "photo": "Good Food Magazine · Spicy harissa bean stew"
   }
 ]
