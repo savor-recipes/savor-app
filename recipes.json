@@ -27489,7 +27489,10 @@
     "portionGrams": 50,
     "batchWeight": 600,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín.",
+    "img": "https://img.iamcook.ru/2023/upl/recipes/cat/u-eceae0301b3ad6ef4d2e6bf77464dff1.jpg",
+    "photo": "IamCook · kysnuté buchtičky s orechovou plnkou",
+    "sourceUrl": "https://www.iamcook.ru/showrecipe/31054"
   },
   {
     "id": "savor-strawberry-daifuku-quark",
@@ -28233,9 +28236,9 @@
     "batchWeight": 300,
     "source": "SAVOR – vlastný recept",
     "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín.",
-    "img": "https://assets.bonappetit.com/photos/5cad1cb59e173502696aeab9/1:1/w_2560,c_limit/muhammara.jpg",
-    "photo": "Bon Appétit · muhammara s vlašskými orechmi (foto Alex Lau)",
-    "sourceUrl": "https://www.bonappetit.com/recipe/muhammara-recipe"
+    "img": "https://asif.org/wp-content/uploads/2021/10/Falastin_Mezzeh-%D7%9E%D7%95%D7%97%D7%9E%D7%A8%D7%94-2.jpg",
+    "photo": "Asif · muhammara s vlašskými orechmi a petržlenovou vňaťou, foto Jenny Zarins",
+    "sourceUrl": "https://asif.org/en/recipes/muhammara-roasted-red-pepper-and-walnut-dip/"
   },
   {
     "id": "savor-whipped-feta-honey-thyme",
@@ -28479,7 +28482,10 @@
     "portionGrams": 25,
     "batchWeight": 400,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín.",
+    "img": "https://papanie.sk/uploads/2026/03/makove-linecke-kolaciky-cover-20260311-084500.webp",
+    "photo": "Papanie.sk · makové linecké koláčiky s džemom",
+    "sourceUrl": "https://papanie.sk/recept/makove-linecke-kolaciky"
   },
   {
     "id": "savor-light-vanilla-walnut-crescents",
@@ -28692,6 +28698,9 @@
     "portionGrams": 55,
     "batchWeight": 440,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín.",
+    "img": "https://cdn2.egglandsbest.com/assets/images/recipes/_recipeImage/spiced_gingerbread_mini_cheesecakes_998x578.jpg",
+    "photo": "Eggland’s Best · mini gingerbread cheesecakes",
+    "sourceUrl": "https://www.egglandsbest.com/recipes/mini-gingerbread-cheesecakes"
   }
 ]
