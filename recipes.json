@@ -1450,12 +1450,13 @@
       "Podávaj s čučoriedkami. Celé množstvo je jedna väčšia porcia alebo dve menšie; výpočet je za polovicu dávky."
     ],
     "source": "SAVOR photo source · Parade",
-    "sourceUrl": "https://parade.com/food/how-to-make-ricotta-cheese",
+    "sourceUrl": "https://parade.com/29446/bobbyflay/lemon-ricotta-pancakes/",
     "yieldCount": 2,
     "yieldUnit": "menších porcií",
     "portionGrams": 152,
     "batchWeight": 303,
-    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín"
+    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
+    "photo": "Parade · Bobby Flay’s Lemon Ricotta Pancakes"
   },
   {
     "id": "chocolate-protein-cake",
@@ -23497,7 +23498,7 @@
     "yieldUnit": "kúskov",
     "portionGrams": 65,
     "batchWeight": 520,
-    "sourceUrl": "https://www.marthastewart.com/275229/fig-recipes",
+    "sourceUrl": "https://www.marthastewart.com/317071/lemon-fig-cake",
     "nutritionStatus": "orientačný prepočet; približne 178 kcal na 1 z 8 kúskov",
     "photo": "Martha Stewart · Lemon-Fig Cake"
   },
@@ -25892,7 +25893,7 @@
       "Talianska kuchyňa",
       "Vegetariánske"
     ],
-    "sourceUrl": "https://bakeplaysmile.com/spinach-feta-pinwheels/",
+    "sourceUrl": "",
     "source": "SAVOR – paradajkovo-mozzarellová obmena slaných slimákov",
     "desc": "Malé chrumkavé slimáky z tenkej vrstvy lístkového cesta s bazalkovým pestom, paradajkami a mozzarellou.",
     "yieldCount": 10,
@@ -26372,7 +26373,7 @@
       "Ovocné",
       "High Protein"
     ],
-    "sourceUrl": "https://www.sidechef.com/recipes/3836/glazed_lemon_poppyseed_mini_muffins/",
+    "sourceUrl": "",
     "source": "SAVOR – malinové mini donuty",
     "desc": "Nadýchané pečené mini donuty s malinami a tenkou polevou z bielej čokolády. Jemne kyslasté, vláčne a porciované po jednom kúsku.",
     "yieldCount": 8,
@@ -26448,7 +26449,7 @@
       "Cookies",
       "High Protein"
     ],
-    "sourceUrl": "https://brokenovenbaking.com/mini-brownie-bites/",
+    "sourceUrl": "",
     "source": "SAVOR – plnené proteínové cookies",
     "desc": "Mäkké mini cookies s vanilkovým cestom a malým lieskovoorieškovým čokoládovým stredom. Najlepšie sú mierne nedopečené a po vychladnutí vláčne.",
     "yieldCount": 8,
@@ -27043,7 +27044,7 @@
     "portionGrams": 32,
     "batchWeight": 320,
     "source": "SAVOR – rýchle jogurtovo-parmezánové tyčinky",
-    "sourceUrl": "https://www.kingarthurbaking.com/recipes/cheese-straws-recipe",
+    "sourceUrl": "",
     "nutritionStatus": "Orientačný odhad na 1 tyčinku; presná hodnota závisí od múky, jogurtu a parmezánu."
   },
   {
