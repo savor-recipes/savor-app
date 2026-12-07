@@ -2696,7 +2696,7 @@
       "Sweet Treats",
       "High Protein"
     ],
-    "img": "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=900&q=85",
+    "img": "https://sofiayuzu.com/images/cherry-tart/1.jpg",
     "desc": "Jemný tart s cottage základom a šťavnatou čerešňovou vrstvou. Po vychladnutí sa krásne krája.",
     "ingredients": [
       [
@@ -2746,7 +2746,8 @@
     "yieldUnit": "kúskov",
     "portionGrams": 119,
     "batchWeight": 713,
-    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín"
+    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
+    "photo": "Sofia Yuzu · original cottage cheese cherry tart photograph"
   },
   {
     "id": "peanut-lime-chicken-patties",
@@ -17087,7 +17088,7 @@
       "Sweet",
       "Single Serve"
     ],
-    "img": "https://images.pexels.com/photos/1321882/pexels-photo-1321882.jpeg?cs=srgb&dl=pexels-valeriya-1321882.jpg&fm=jpg",
+    "img": "https://cdn.centr.com/content/19000/18715/images/landscapemobile3x-cen-pearalmondpancakes-43-1.jpg",
     "desc": "Tri tenké mini palacinky s hruškou opečenou so škoricou, chrumkavými mandľami a jemným vanilkovým jogurtovým krémom.",
     "ingredients": [
       [
@@ -17152,7 +17153,8 @@
     "portionGrams": 270,
     "batchWeight": 270,
     "nutritionStatus": "orientačný prepočet podľa gramáží",
-    "photo": "Valeria Boltneva · Pexels · cottage cheese pancakes"
+    "photo": "Centr · caramelised pear and almond pancakes photograph",
+    "sourceUrl": "https://centr.com/recipe/show/18715/caramelised-pear--almond-pancakes"
   },
   {
     "id": "savor-blueberry-lemon-pancakes",
@@ -18701,8 +18703,8 @@
       "Vegetarian",
       "High Protein"
     ],
-    "img": "https://chefkochen.com/assets/images/1761341441087-k797qpuw.jpg",
-    "photo": "Chef Kochen · creamy spinach and mushroom filled crêpes",
+    "img": "https://images.thewest.com.au/publication/YA-126548/b8839016z.1_20150804135907_000_g569isoi.2_1-1as0lic.jpg",
+    "photo": "The West Australian · real mushroom, spinach and ricotta crêpes photograph",
     "desc": "Tenké špaldové crêpes plnené tymianovými šampiňónmi, špenátom a ricottou. Ľahší taliansky brunch alebo večera.",
     "ingredients": [
       [
@@ -18766,7 +18768,7 @@
       "Crêpes naplň hubovou zmesou, zlož alebo zroluj a krátko prehrej na panvici."
     ],
     "source": "Vlastná ľahšia úprava inšpirovaná Waitrose · Spelt crêpes with spinach, mushroom & ricotta",
-    "sourceUrl": "https://www.waitrose.com/ecom/recipe/spelt-crepes-with-spinach-mushroom-ricotta",
+    "sourceUrl": "https://thewest.com.au/lifestyle/food/buckwheat-crepes-with-field-mushrooms-spinach-ricotta-ng-ya-126548",
     "yieldCount": 1,
     "yieldUnit": "porcie (2 tenké crêpes)",
     "portionGrams": 360,
@@ -20985,7 +20987,7 @@
       "Cheesecake",
       "High Protein"
     ],
-    "img": "https://api.photon.aremedia.net.au/wp-content/uploads/sites/11/food/2015/03/18/f07990069ced4ae5878c4ec722b91c0b/rose-water-and-pistachio-cheesecake.jpg?resize=980%2C980",
+    "img": "https://www.dishbyrish.co.uk/wp-content/uploads/2025/02/20221002183200_IMG_9280-500x500.jpg",
     "desc": "Jemný tvarohový cheesecake s pistáciami, kardamómom a decentnou vôňou ružovej vody. Ružová je len jemný akcent, nie dominantná parfumová chuť.",
     "ingredients": [
       [
@@ -21054,9 +21056,9 @@
     "yieldUnit": "kúskov",
     "portionGrams": 111,
     "batchWeight": 888,
-    "sourceUrl": "https://www.nzwomansweeklyfood.co.nz/recipe/dessert/rose-water-and-pistachio-cheesecake-6050/",
+    "sourceUrl": "https://www.dishbyrish.co.uk/2022/10/baked-pistachio-kulfi-cheesecake/",
     "nutritionStatus": "orientačný prepočet z gramáží; hodnoty sa líšia podľa tvarohu a pistáciovej pasty",
-    "photo": "NZ Woman’s Weekly Food · rose water and pistachio cheesecake"
+    "photo": "Dish by Rish · real pistachio cheesecake slice with rose petals"
   },
   {
     "id": "savor-cottage-black-sesame-chocolate-cheesecake",
