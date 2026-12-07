@@ -12693,5 +12693,493 @@
     "sourceUrl": "https://pescience.com/blogs/protein-kitchen/oreo-protein-cake",
     "nutritionStatus": "Orientačný odhad na 1 zo 4 kúskov; približne 110 kcal a 9,5 g bielkovín. Pôvodných 75 kcal / 7,5 g sa pri uvedenom množstve surovín nepotvrdzuje. Výsledok sa mení podľa značky proteínu, jogurtu a light topping zmesi.",
     "photo": "PEScience · Oreo protein cake"
+  },
+  {
+    "id": "savor-gochujang-chicken-bowl",
+    "name": "Kórejská gochujang chicken bowl s uhorkovým šalátom",
+    "kcal": 438,
+    "p": 39,
+    "c": 48,
+    "f": 10,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Creative Meals",
+      "Everyday Food",
+      "High Protein",
+      "Lunch"
+    ],
+    "img": "https://betterhomebase.com/wp-content/uploads/2025/04/Gochujang-Chicken-Bowl.webp",
+    "desc": "Šťavnaté kuracie kúsky v sladko-pikantnej gochujang glazúre, ryža, chrumkavá zelenina a svieži skyr dip.",
+    "ingredients": [
+      [
+        "Kuracie prsia",
+        "130 g"
+      ],
+      [
+        "Ryža, varená",
+        "110 g"
+      ],
+      [
+        "Uhorka",
+        "70 g"
+      ],
+      [
+        "Mrkva",
+        "50 g"
+      ],
+      [
+        "Červená kapusta",
+        "40 g"
+      ],
+      [
+        "Skyr biely",
+        "50 g"
+      ],
+      [
+        "Gochujang pasta",
+        "12 g"
+      ],
+      [
+        "Sójová omáčka",
+        "8 ml"
+      ],
+      [
+        "Med",
+        "5 g"
+      ],
+      [
+        "Sezam",
+        "3 g"
+      ],
+      [
+        "Cesnak a zázvor",
+        "podľa chuti"
+      ],
+      [
+        "Ryžový ocot alebo limetka",
+        "5 ml"
+      ]
+    ],
+    "steps": [
+      "Kuracie mäso nakrájaj na kúsky. Zmiešaj gochujang, sójovú omáčku, med, pretlačený cesnak, zázvor a lyžicu vody.",
+      "Mäso premiešaj s marinádou a opeč na nepriľnavej panvici 6–8 minút, kým je úplne prepečené a glazúra sa naň prichytí.",
+      "Uhorku, mrkvu a kapustu nakrájaj na tenké pásiky. Pokvapkaj ryžovým octom alebo limetkou.",
+      "Skyr premiešaj s trochou limetky a podľa chuti s malým množstvom gochujangu.",
+      "Do misky daj ryžu, zeleninu a kuracie mäso. Posyp sezamom a podávaj so skyr dipom."
+    ],
+    "source": "SAVOR adaptácia inšpirovaná kórejskými gochujang chicken bowl receptami",
+    "sourceUrl": "https://yedeni.com/en/recipes/gochujang-chicken-bowl",
+    "yieldCount": 1,
+    "yieldUnit": "veľkej misky",
+    "portionGrams": 475,
+    "batchWeight": 475,
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; závisí od značky gochujang, skyru a kuracích pŕs.",
+    "photo": "Better Homebase · Gochujang Chicken Bowl"
+  },
+  {
+    "id": "savor-lemon-chicken-orzo",
+    "name": "Citrónové chicken orzo s baby špenátom a fetou",
+    "kcal": 425,
+    "p": 38,
+    "c": 43,
+    "f": 11,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Creative Meals",
+      "Everyday Food",
+      "High Protein",
+      "Lunch"
+    ],
+    "img": "https://hips.hearstapps.com/hmg-prod/images/one-pan-lemon-chicken-orzo-horizontal-1677263117.jpg?crop=0.612xw%3A0.918xh%3B0.252xw%2C0.0332xh&resize=640%3A%2A",
+    "desc": "Jednopanvicový obed s citrónovým orzom, jemným kuracím mäsom, špenátom a slanou fetou.",
+    "ingredients": [
+      [
+        "Kuracie prsia",
+        "120 g"
+      ],
+      [
+        "Orzo alebo ryžové cestoviny, suché",
+        "45 g"
+      ],
+      [
+        "Baby špenát",
+        "60 g"
+      ],
+      [
+        "Cherry paradajky",
+        "80 g"
+      ],
+      [
+        "Feta",
+        "18 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Citrónová šťava a kôra",
+        "podľa chuti"
+      ],
+      [
+        "Kurací vývar alebo voda",
+        "120 ml"
+      ],
+      [
+        "Oregano, čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Kuracie mäso nakrájaj na menšie kúsky, osoľ, okoreň a na oleji ho krátko opeč dozlatista. Vyber bokom.",
+      "Do tej istej panvice pridaj cesnak a suché orzo. Krátko premiešaj, zalej vývarom a var podľa času na obale, priebežne miešaj.",
+      "Keď je orzo takmer mäkké, pridaj paradajky a špenát. Vráť kuracie mäso a dovar, aby bolo mäso úplne prepečené.",
+      "Panvicu odstav. Vmiešaj jogurt, citrónovú šťavu a kôru. Ak je zmes hustá, pridaj trochu vody.",
+      "Dokonči rozdrobenou fetou, oreganom a čiernym korením."
+    ],
+    "source": "SAVOR ľahšia adaptácia podľa One-Pan Lemon Chicken & Orzo",
+    "sourceUrl": "https://www.delish.com/cooking/recipe-ideas/a43011541/one-pan-lemon-chicken-and-orzo-recipe/",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 520,
+    "batchWeight": 520,
+    "nutritionStatus": "Orientačný prepočet z gramáží; výživové hodnoty sa menia podľa druhu orza, fety a vývaru.",
+    "photo": "Delish · One-Pan Lemon Chicken & Orzo"
+  },
+  {
+    "id": "savor-mango-chili-tofu",
+    "name": "Mango-chilli tofu bowl s limetkovou ryžou",
+    "kcal": 420,
+    "p": 25,
+    "c": 55,
+    "f": 11,
+    "time": 25,
+    "tag": "Vegetarian",
+    "cats": [
+      "Creative Meals",
+      "Everyday Food",
+      "Vegetarian",
+      "High Protein",
+      "Lunch"
+    ],
+    "img": "https://substackcdn.com/image/fetch/%24s_%21lVw9%21%2Cw_600%2Ch_400%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto/https%3A/substack-post-media.s3.amazonaws.com/public/images/8178f0e0-5995-4870-b1ff-cb6e1183d84f_640x427.jpeg",
+    "desc": "Sladké mango, pikantná chilli-limetková omáčka, opečené tofu a svieža zelenina. Výrazná tropická kombinácia, ktorá nie je obyčajná tofu miska.",
+    "ingredients": [
+      [
+        "Tofu natural",
+        "140 g"
+      ],
+      [
+        "Ryža, varená",
+        "100 g"
+      ],
+      [
+        "Mango",
+        "70 g"
+      ],
+      [
+        "Edamame, varené",
+        "45 g"
+      ],
+      [
+        "Uhorka",
+        "50 g"
+      ],
+      [
+        "Mrkva",
+        "40 g"
+      ],
+      [
+        "Sójová omáčka",
+        "8 ml"
+      ],
+      [
+        "Limetková šťava",
+        "10 ml"
+      ],
+      [
+        "Med alebo javorový sirup",
+        "5 g"
+      ],
+      [
+        "Chilli pasta alebo vločky",
+        "podľa chuti"
+      ],
+      [
+        "Sezam",
+        "3 g"
+      ],
+      [
+        "Čerstvý koriander",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Tofu dobre osušíš, nakrájaš na kocky a opečieš na nepriľnavej panvici dozlatista.",
+      "Zmiešaj sójovú omáčku, limetkovú šťavu, med a chilli. Nalej k tofu a krátko premiešaj, aby sa obalilo glazúrou.",
+      "Edamame krátko povar alebo rozmraz. Mango, uhorku a mrkvu nakrájaj na kúsky alebo tenké pásiky.",
+      "Do misky daj ryžu, tofu, edamame a zeleninu s mangom.",
+      "Dokonči sezamom, koriandrom a extra limetkou."
+    ],
+    "source": "SAVOR adaptácia inšpirovaná mango tofu rice bowl",
+    "sourceUrl": "https://jenneatsgoood.substack.com/",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 470,
+    "batchWeight": 470,
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; závisí od tofu a množstva použitej chilli omáčky.",
+    "photo": "Jenn Lueke · Vibrant Tofu and Mango Rice Bowl"
+  },
+  {
+    "id": "savor-harissa-chickpea-sweet-potato",
+    "name": "Harissa cícer s pečeným batatom a cesnakovým jogurtom",
+    "kcal": 405,
+    "p": 22,
+    "c": 58,
+    "f": 9,
+    "time": 35,
+    "tag": "Vegetarian",
+    "cats": [
+      "Creative Meals",
+      "Everyday Food",
+      "Vegetarian",
+      "High Protein",
+      "Lunch"
+    ],
+    "img": "https://data.thefeedfeed.com/static/2020/04/22/15863356065e8d8f76dc986/630x630.jpeg",
+    "desc": "Voňavý pečený batat a cícer s harissou, paradajkami a sviežim cesnakovým jogurtom. Hrejivý severoafrický chuťový profil.",
+    "ingredients": [
+      [
+        "Cícer, scedený",
+        "100 g"
+      ],
+      [
+        "Batat, očistený",
+        "150 g"
+      ],
+      [
+        "Paradajky krájané",
+        "100 g"
+      ],
+      [
+        "Červená cibuľa",
+        "35 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "100 g"
+      ],
+      [
+        "Olivový olej",
+        "4 g"
+      ],
+      [
+        "Harissa pasta",
+        "10 g"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Citrónová šťava",
+        "8 ml"
+      ],
+      [
+        "Rímska rasca a údená paprika",
+        "podľa chuti"
+      ],
+      [
+        "Petržlenová vňať",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 200 °C. Batat nakrájaj na malé kocky a premiešaj s polovicou oleja, rímskou rascou a údenou paprikou.",
+      "Peč 15 minút, potom pridaj scedený cícer premiešaný s harissou a zvyšným olejom. Peč ďalších 12–15 minút.",
+      "Medzitým zohrej paradajky s nadrobno nakrájanou cibuľou a trochou vody. Krátko podus, dochuť soľou a korením.",
+      "Jogurt premiešaj s pretlačeným cesnakom a citrónovou šťavou.",
+      "Na tanier daj paradajkovo-cibuľový základ, navrch batat s cícerom a zakonči cesnakovým jogurtom a petržlenovou vňaťou."
+    ],
+    "source": "SAVOR adaptácia podľa Chickpea Stew With Harissa And Yogurt",
+    "sourceUrl": "https://thefeedfeed.com/feastingathome/chickpea-stew-with-harissa-and-yogurt",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 515,
+    "batchWeight": 515,
+    "nutritionStatus": "Orientačný prepočet z gramáží; harissa a cícer sa líšia podľa značky.",
+    "photo": "The Feedfeed · Harissa chickpea stew"
+  },
+  {
+    "id": "savor-vietnamese-lemongrass-chicken-noodles",
+    "name": "Vietnamský šalát s citrónovou trávou, kuracím mäsom a ryžovými rezancami",
+    "kcal": 430,
+    "p": 36,
+    "c": 52,
+    "f": 8,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Creative Meals",
+      "Everyday Food",
+      "High Protein",
+      "Lunch"
+    ],
+    "img": "https://cook-room.com/uploads/recipe/big/1769510729372_recipe-1769510729005.jpeg",
+    "desc": "Svieži vietnamský obed s voňavým kuracím mäsom, ryžovými rezancami, chrumkavou zeleninou, bylinkami a limetkovým dressingom.",
+    "ingredients": [
+      [
+        "Kuracie prsia",
+        "120 g"
+      ],
+      [
+        "Ryžové rezance, suché",
+        "45 g"
+      ],
+      [
+        "Uhorka",
+        "60 g"
+      ],
+      [
+        "Mrkva",
+        "50 g"
+      ],
+      [
+        "Šalát",
+        "35 g"
+      ],
+      [
+        "Biela reďkovka alebo klíčky",
+        "30 g"
+      ],
+      [
+        "Só­jová alebo rybia omáčka",
+        "8 ml"
+      ],
+      [
+        "Limetková šťava",
+        "12 ml"
+      ],
+      [
+        "Med",
+        "4 g"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Citrónová tráva, jemne nasekaná",
+        "5 g"
+      ],
+      [
+        "Mäta a koriander",
+        "podľa chuti"
+      ],
+      [
+        "Arašídy",
+        "4 g"
+      ]
+    ],
+    "steps": [
+      "Ryžové rezance priprav podľa návodu na obale, sceď a prepláchni studenou vodou.",
+      "Kuracie mäso nakrájaj na pásiky. Premiešaj s nasekanou citrónovou trávou, cesnakom a trochou sójovej alebo rybej omáčky.",
+      "Mäso opeč na panvici 6–8 minút, kým je úplne prepečené a na okrajoch zlatisté.",
+      "Zvyšnú omáčku zmiešaj s limetkovou šťavou, medom a lyžicou vody.",
+      "Do veľkej misky daj rezance, šalát, uhorku, mrkvu a reďkovku. Pridaj kuracie mäso, dressing, mätu, koriander a nasekané arašidy."
+    ],
+    "source": "SAVOR ľahšia adaptácia vietnamského bún rezancového šalátu s citrónovou trávou",
+    "sourceUrl": "https://cook-room.com/recipes/vtorye-blyuda/s-myasom/1372-vetnamskaya-lapsha-s-kuricej-i-lemongrassom",
+    "yieldCount": 1,
+    "yieldUnit": "veľkej misky",
+    "portionGrams": 475,
+    "batchWeight": 475,
+    "nutritionStatus": "Orientačný prepočet z gramáží; závisí od druhu rezancov a použitej omáčky.",
+    "photo": "Cook-room · Vietnamese Lemongrass Chicken Noodle Bowl"
+  },
+  {
+    "id": "savor-roasted-pepper-chicken-pasta-bake",
+    "name": "Zapekané cestoviny s pečenou paprikou, kuracím mäsom a cottage krémom",
+    "kcal": 445,
+    "p": 40,
+    "c": 48,
+    "f": 10,
+    "time": 35,
+    "tag": "High Protein",
+    "cats": [
+      "Creative Meals",
+      "Everyday Food",
+      "High Protein",
+      "Lunch"
+    ],
+    "img": "https://kcuk.hacdn.org/media/images/222._Roasted_red_pepper_and_chicke.2e16d0ba.fill-700x520.jpg",
+    "desc": "Krémové zapekané cestoviny s omáčkou z pečenej papriky, cottage syra a cesnaku, doplnené kuracím mäsom a jemnou syrovou kôrkou.",
+    "ingredients": [
+      [
+        "Kuracie prsia",
+        "120 g"
+      ],
+      [
+        "Penne, suché",
+        "45 g"
+      ],
+      [
+        "Červená paprika",
+        "100 g"
+      ],
+      [
+        "Cottage cheese",
+        "80 g"
+      ],
+      [
+        "Paradajkový pretlak",
+        "15 g"
+      ],
+      [
+        "Mozzarella light",
+        "25 g"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Údená paprika, oregano",
+        "podľa chuti"
+      ],
+      [
+        "Voda z cestovín",
+        "30–50 ml"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 190 °C. Cestoviny uvar v osolenej vode o minútu kratšie, než uvádza obal. Trochu vody z varenia odlož.",
+      "Papriku nakrájaj a opeč na panvici alebo upeč v rúre, kým zmäkne a miestami zhnedne.",
+      "Papriku rozmixuj s cottage syrom, pretlakom, cesnakom, údenou paprikou a trochou vody z cestovín na hladkú omáčku.",
+      "Kuracie mäso nakrájaj na kúsky a na panvici opeč do úplného prepečenia. Zmiešaj s cestovinami a omáčkou.",
+      "Prelož do malej zapekacej nádoby, posyp mozzarellou a peč 10–12 minút, kým sa syr roztopí a povrch jemne zapečie."
+    ],
+    "source": "SAVOR ľahšia adaptácia podľa Roasted Red Pepper and Chicken Pasta Bake",
+    "sourceUrl": "https://kidneycareuk.org/get-support/healthy-diet-support/kidney-kitchen/recipe-index/roasted-red-pepper-and-chicken-pasta-bake/",
+    "yieldCount": 1,
+    "yieldUnit": "zapekacej porcie",
+    "portionGrams": 480,
+    "batchWeight": 480,
+    "nutritionStatus": "Orientačný prepočet z gramáží; závisí od cestovín, cottage syra a light mozzarelly.",
+    "photo": "Kidney Care UK · Roasted Red Pepper and Chicken Pasta Bake"
   }
 ]
