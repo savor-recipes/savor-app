@@ -3477,7 +3477,7 @@
       "Breakfast",
       "Creative Meals"
     ],
-    "img": "https://i.etsystatic.com/60586977/r/il/ca7e97/7394651509/il_fullxfull.7394651509_6ptl.jpg",
+    "img": "https://seaneenssunnysidekitchen.com/wp-content/uploads/2021/07/img_20210717_1527551684964573298118086.jpg?w=1024",
     "desc": "Sladké teplé hrozno s rozmarínom na slanom našľahanom feta kréme a chrumkavom chlebe.",
     "ingredients": [
       [
@@ -3524,8 +3524,9 @@
     "yieldUnit": "toastu",
     "portionGrams": 213,
     "batchWeight": 213,
-    "sourceUrl": "https://www.etsy.com/listing/4396860973/hot-honey-whipped-feta-roasted-grape",
-    "nutritionStatus": "orientačný výpočet podľa generických potravín"
+    "sourceUrl": "https://seaneenssunnysidekitchen.com/2021/07/",
+    "nutritionStatus": "orientačný výpočet podľa generických potravín",
+    "photo": "Seaneen’s Sunnyside Kitchen · real whipped feta and roasted grape crostini photograph"
   },
   {
     "id": "hot-honey-halloumi-peach",
@@ -3746,7 +3747,7 @@
       "Creative Meals",
       "Everyday Food"
     ],
-    "img": "https://jkr-spices.de/cdn/shop/articles/Pfeffer-schwarz.jpg?v=1772012027&width=3000",
+    "img": "https://media.lacucinaitaliana.com/photos/6093f7f4806a4272707a9816/master/h_900%2Cc_limit/Burrata%20Salad%20With%20Strawberry%20Dressing.jpg",
     "desc": "Letný šalát s jahodami, krémovou burratou, bazalkou, balsamicom a chrumkavými mandľami.",
     "ingredients": [
       [
@@ -3793,9 +3794,9 @@
     "yieldUnit": "porcie",
     "portionGrams": 334,
     "batchWeight": 334,
-    "sourceUrl": "https://jkr-spices.de/blogs/rezepte/schwarzer-pfeffer-erdbeer-salat-mit-burrata-und-balsamico",
+    "sourceUrl": "https://www.lacucinaitaliana.com/italian-food/italian-dishes/burrata-salad-with-strawberry-dressing",
     "nutritionStatus": "orientačný výpočet podľa generických potravín; burrata a redukcia sa líšia podľa značky",
-    "photo": "JKR Spices · strawberry burrata arugula salad"
+    "photo": "La Cucina Italiana · real strawberry burrata salad photograph"
   },
   {
     "id": "miso-caramel-apple-oats",
@@ -20979,7 +20980,7 @@
       "Cheesecake",
       "High Protein"
     ],
-    "img": "https://i.etsystatic.com/29939627/r/il/1ab3a6/6608987081/il_1588xN.6608987081_8f57.jpg",
+    "img": "https://api.photon.aremedia.net.au/wp-content/uploads/sites/11/food/2015/03/18/f07990069ced4ae5878c4ec722b91c0b/rose-water-and-pistachio-cheesecake.jpg?resize=980%2C980",
     "desc": "Jemný tvarohový cheesecake s pistáciami, kardamómom a decentnou vôňou ružovej vody. Ružová je len jemný akcent, nie dominantná parfumová chuť.",
     "ingredients": [
       [
@@ -21048,9 +21049,9 @@
     "yieldUnit": "kúskov",
     "portionGrams": 111,
     "batchWeight": 888,
-    "sourceUrl": "https://www.americanpistachios.org/recipes-and-snacking/recipes/white-chocolate-pistachio-cheesecake",
+    "sourceUrl": "https://www.nzwomansweeklyfood.co.nz/recipe/dessert/rose-water-and-pistachio-cheesecake-6050/",
     "nutritionStatus": "orientačný prepočet z gramáží; hodnoty sa líšia podľa tvarohu a pistáciovej pasty",
-    "photo": "Pistachio rose cheesecake · visual reference"
+    "photo": "NZ Woman’s Weekly Food · rose water and pistachio cheesecake"
   },
   {
     "id": "savor-cottage-black-sesame-chocolate-cheesecake",
@@ -21563,7 +21564,7 @@
       "Indian",
       "High Protein"
     ],
-    "img": "https://mealpractice.b-cdn.net/139216252043399168/spicy-tandoori-chicken-with-garlic-naan-and-cucumber-raita-bnp9v861iK.webp",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Homemade_chicken_tandoori.jpg",
     "desc": "Kuracie mäso marinované v jogurte, cesnaku, zázvore a tandoori korení, opečené do tmavých voňavých okrajov. K tomu malý domáci cesnakový naan a svieža mätová raita.",
     "ingredients": [
       [
@@ -21639,9 +21640,9 @@
     "yieldUnit": "porcia",
     "portionGrams": 430,
     "batchWeight": 430,
-    "sourceUrl": "https://www.parveenthespicequeen.com/_webedit/uploaded-files/All%20Files/RECIPES/Parveens%20Tandoori%20Chicken.pdf",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Homemade_chicken_tandoori.jpg",
     "nutritionStatus": "orientačný prepočet z gramáží; kuracie mäso je vážené surové, naan z 38 g suchej múky",
-    "photo": "MealPractice · tandoori chicken with garlic naan and raita"
+    "photo": "Cloud2225 · homemade chicken tandoori · Wikimedia Commons CC BY-SA 4.0"
   },
   {
     "id": "savor-light-palak-paneer-mini-naan",
@@ -21659,7 +21660,7 @@
       "Vegetarian",
       "High Protein"
     ],
-    "img": "https://mealpractice.b-cdn.net/48752593387786240/palak-paneer-with-garlic-naan-bqaDFgvUc4.webp",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Palak_Paneer_%26_Methi_Roti.jpg",
     "desc": "Indická klasika z paneeru v hladkej špenátovej omáčke s cesnakom, zázvorom a garam masalou. Odľahčená verzia s jogurtom namiesto veľkého množstva smotany a domácim mini naanom.",
     "ingredients": [
       [
@@ -21732,9 +21733,9 @@
     "yieldUnit": "porcia",
     "portionGrams": 420,
     "batchWeight": 420,
-    "sourceUrl": "https://mealpractice.com/recipes/palak-paneer-with-garlic-naan-6We7tYFNrg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palak_Paneer_%26_Methi_Roti.jpg",
     "nutritionStatus": "orientačný prepočet z gramáží; paneer light sa líši podľa značky",
-    "photo": "MealPractice · palak paneer with garlic naan"
+    "photo": "Anna Ekambaram · homemade palak paneer with methi roti · Wikimedia Commons CC BY-SA 4.0"
   },
   {
     "id": "savor-chana-masala-mini-naan",
@@ -21751,7 +21752,7 @@
       "Indian",
       "Vegetarian"
     ],
-    "img": "https://mealpractice.b-cdn.net/47763572322865152/chana-masala-with-garlic-naan-bqZpqlHTXQ.webp",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Channa_masala_picture.JPG",
     "desc": "Cícer v hustej paradajkovo-cibuľovej omáčke s garam masalou, koriandrom a zázvorom. Výrazné, sýte a prirodzene rastlinné jedlo s čerstvým domácim naanom.",
     "ingredients": [
       [
@@ -21828,8 +21829,8 @@
     "yieldUnit": "porcia",
     "portionGrams": 420,
     "batchWeight": 420,
-    "sourceUrl": "https://cookingwithsapana.com/under-30-minutes-chana-masala-and-naan-bread/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Channa_masala_picture.JPG",
     "nutritionStatus": "orientačný prepočet z gramáží; cícer je vážený po uvarení a scedení",
-    "photo": "MealPractice · chana masala with garlic naan"
+    "photo": "Nithyasrm · chana masala served with rotis · Wikimedia Commons CC BY-SA 4.0"
   }
 ]
