@@ -1538,7 +1538,7 @@
       "High Protein",
       "Vegetarian"
     ],
-    "img": "https://images.news.ru/2026/09/07/Ie69T4wzlgsY2SYyDNdlo9f7hxBUhteixfNp0BbS_1200.png",
+    "img": "https://www.healthyfood.com/wp-content/uploads/2025/11/HFG1125_Cottage-Cheese_Fritters-944x1024.jpg",
     "desc": "Chrumkavé placky z cukety a cottage syra s bylinkovým dipom.",
     "ingredients": [
       [
@@ -1577,12 +1577,13 @@
       "Jogurt premiešaj s kôprom a podávaj ako dip. Celá dávka predstavuje dve porcie."
     ],
     "source": "SAVOR photo source · News.ru",
-    "sourceUrl": "https://news.ru/society/osennij-zavtrak-iz-kabachkov-tvoroga-i-chesnoka-nezhnee-syrnikov-bystree-omleta",
+    "sourceUrl": "https://www.healthyfood.com/healthy-recipes/zucchini-and-cottage-cheese-fritters/",
     "yieldCount": 2,
     "yieldUnit": "porcií (6 placiek)",
     "portionGrams": 240,
     "batchWeight": 479,
-    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín"
+    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
+    "photo": "Healthy Food Guide · real zucchini and cottage cheese fritters"
   },
   {
     "id": "greek-chicken-bowl",
@@ -6285,7 +6286,7 @@
       "Vegetarian",
       "High Protein"
     ],
-    "img": "https://myhomemaderecipe.com/assets/images/Crispy-Rice-Paper-Dumplings-with-Tofu-and-Vegetables-hero.jpg?w=480",
+    "img": "https://images.aws.nestle.recipes/resized/c138462a5d5385e9de461b6cc01a273e_qb_184695_reispapier_dumplings_16x9_944_531.jpg",
     "desc": "Zlatisté, na povrchu chrumkavé a vo vnútri šťavnaté taštičky z ryžového papiera plnené tofu, hubami a zeleninou. Podávajú sa s malou porciou edamame ryže, uhorkou a ostrým chilli-limetkovým dipom – teda ako kompletný obed, nie iba snack.",
     "ingredients": [
       [
@@ -6362,13 +6363,13 @@
       "Zvyšnú sójovú omáčku zmiešaj s ryžovým octom, limetkovou šťavou a chilli. Podávaj taštičky s ryžou, uhorkou a dipom."
     ],
     "source": "SAVOR adaptácia inšpirovaná Lotus Foods · Crispy Rice Paper Dumplings; doplnená o edamame ryžu a uhorku ako kompletné jedlo",
-    "sourceUrl": "https://www.lotusfoods.com/blogs/recipes/crispy-rice-paper-dumplings",
+    "sourceUrl": "https://www.maggi.de/rezepte/reispapier-dumplings",
     "yieldCount": 2,
     "yieldUnit": "porcií (3 taštičky s polovicou ryže a šalátu)",
     "portionGrams": 321,
     "batchWeight": 642,
     "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží a bežných nutričných hodnôt; ryžový papier a tofu sa líšia podľa značky.",
-    "photo": "My Home Made Recipe · Crispy Rice Paper Dumplings with Tofu and Vegetables"
+    "photo": "MAGGI · real crispy rice-paper dumplings with tofu and vegetables"
   },
   {
     "id": "miso-tahini-butter-beans-rice",
@@ -20405,7 +20406,7 @@
       "Baking",
       "Loaf Cake"
     ],
-    "img": "https://myhomemaderecipe.com/assets/images/Easy-Almond-Cherry-Bread-Recipe-with-Fresh-Cherries-and-Glaze-hero.jpg?w=480",
+    "img": "https://aem.sobeys.com/adobe/dynamicmedia/deliver/dm-aid--53d93b6b-2ebc-4aa2-a2b9-d073a1589033/bs0104257-cake-aux-cerises-et-aux-amandes-1160x650.jpg.webp?preferwebp=true",
     "desc": "Mäkký vanilkový jogurtový koláč s kúskami šťavnatých čerešní a jemnou mandľovou vôňou. Bez hrubej cukrovej polevy, aby zostal ľahší.",
     "ingredients": [
       [
@@ -20465,9 +20466,9 @@
     "yieldUnit": "plátkov",
     "portionGrams": 54,
     "batchWeight": 540,
-    "sourceUrl": "https://www.icelandicprovisions.org/skyr-recipes/cherry-almond-skyr-cake/",
+    "sourceUrl": "https://www.iga.ca/fr/recettes/cake_aux_cerises_et_aux_amandes",
     "nutritionStatus": "orientačný prepočet z gramáží; 10 bežných plátkov",
-    "photo": "My Homemade Recipe · cherry almond quick bread"
+    "photo": "IGA · real cherry and almond loaf cake"
   },
   {
     "id": "savor-italian-prosciutto-fig-ricotta-plate",
