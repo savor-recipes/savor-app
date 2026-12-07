@@ -12901,7 +12901,7 @@
       "Lunch"
     ],
     "img": "https://d121ck0xk6rnj0.cloudfront.net/eyJidWNrZXQiOiJyaXZpYW5hLWJ1Y2tldCIsImtleSI6ImltYWdlcy9DUklTUFktVE9GVS1SSUNFLUJPV0wtV0lUSC1NQU5HTy1TQUxTQS3igJMtT0gtMDM3LTF4MS1IaWdoLVJlcy1KUEVHX1YyXzIwMjQtMDktMzAtMDk0NDIxX2xiY3EuanBnIiwiZWRpdHMiOnsianBlZyI6eyJxdWFsaXR5IjoxMDAsInByb2dyZXNzaXZlIjp0cnVlLCJ0cmVsbGlzUXVhbnRpc2F0aW9uIjp0cnVlLCJvdmVyc2hvb3REZXJpbmdpbmciOnRydWV9LCJyZXNpemUiOnsid2lkdGgiOjEyMDAsImhlaWdodCI6MTIwMCwiZml0IjoiY292ZXIifX19",
-    "desc": "Sladké mango, pikantná chilli-limetková omáčka, opečené tofu a svieža zelenina. Výrazná tropická kombinácia, ktorá nie je obyčajná tofu miska.",
+    "desc": "Sladké mango, pikantná chilli-limetková omáčka, opečené tofu a svieža zelenina. Výrazná tropická kombinácia s ryžou.",
     "ingredients": [
       [
         "Tofu natural",
@@ -23591,10 +23591,10 @@
   {
     "id": "savor-protein-brookies-zero-drink",
     "name": "Mega low-cal proteínové brookies s chrumkavou sušienkou",
-    "kcal": 72,
+    "kcal": 110,
     "p": 10,
-    "c": 4,
-    "f": 2,
+    "c": 11,
+    "f": 3,
     "time": 30,
     "tag": "Pečenie",
     "cats": [
@@ -23606,7 +23606,7 @@
       "Bez pridaného cukru"
     ],
     "img": "",
-    "desc": "Vláčne čokoládové proteínové brownie s jemnou vanilkovou chuťou, na ktorom sa pri pečení upečie vrstva chrumkavých sušienok. Zero perlivý nápoj pomáha vytvoriť ľahké cesto bez pridania klasického cukru. Samotné brownie cesto má približne 72 kcal na kúsok; energia zo sušienky navyše závisí od zvoleného typu.",
+    "desc": "Vláčne čokoládové proteínové brookies s chrumkavou sušienkou na povrchu. Uvedené makrá zahŕňajú aj jednu sušienku na každý kúsok; výsledok závisí od zvoleného typu sušienok.",
     "ingredients": [
       [
         "Jemná celozrnná ovsená múka",
@@ -23644,18 +23644,18 @@
     "source": "Recept a skúsenosť používateľky SAVOR",
     "yieldCount": 9,
     "yieldUnit": "kúskov",
-    "portionGrams": 0,
-    "batchWeight": 0,
+    "portionGrams": 56,
+    "batchWeight": 504,
     "sourceUrl": "",
-    "nutritionStatus": "Približne 72 kcal na 1/9 samotného brownie cesta podľa dodaných hodnôt surovín; sušienka nie je započítaná, jej kalórie závisia od konkrétneho výrobku."
+    "nutritionStatus": "Orientačný odhad na 1/9 dávky vrátane jednej sušienky; hodnoty sa líšia podľa značky proteínu a sušienok."
   },
   {
     "id": "savor-protein-cookie-bars-chocolate",
     "name": "Mäkké proteínové cookie bars s čokoládou",
-    "kcal": 145,
-    "p": 12,
-    "c": 16,
-    "f": 4,
+    "kcal": 95,
+    "p": 9,
+    "c": 10,
+    "f": 3,
     "time": 25,
     "tag": "Pečenie",
     "cats": [
@@ -23722,15 +23722,15 @@
     "portionGrams": 0,
     "batchWeight": 0,
     "sourceUrl": "",
-    "nutritionStatus": "Orientačný odhad približne 145 kcal na 1 z 9 rezov; závisí od použitého proteínu a čokolády."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 9 rezov."
   },
   {
     "id": "savor-protein-cheesecake-brownies",
     "name": "Proteínové cheesecake brownies s tvarohovou vrstvou",
-    "kcal": 145,
-    "p": 13,
-    "c": 15,
-    "f": 4,
+    "kcal": 80,
+    "p": 7,
+    "c": 9,
+    "f": 2,
     "time": 40,
     "tag": "Pečenie",
     "cats": [
@@ -23806,7 +23806,7 @@
     "portionGrams": 0,
     "batchWeight": 0,
     "sourceUrl": "",
-    "nutritionStatus": "Orientačný odhad približne 145 kcal na 1 z 9 kúskov."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 9 kúskov."
   },
   {
     "id": "savor-protein-cinnamon-rolls",
@@ -24049,10 +24049,10 @@
   {
     "id": "savor-protein-brookie-muffins",
     "name": "Proteínové brookie muffins – brownie a cookie v jednom",
-    "kcal": 155,
-    "p": 11,
-    "c": 17,
-    "f": 5,
+    "kcal": 100,
+    "p": 9,
+    "c": 13,
+    "f": 3,
     "time": 30,
     "tag": "Pečenie",
     "cats": [
@@ -24124,15 +24124,15 @@
     "portionGrams": 0,
     "batchWeight": 0,
     "sourceUrl": "",
-    "nutritionStatus": "Orientačný odhad približne 155 kcal na 1 muffin."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 zo 6 muffinov."
   },
   {
     "id": "savor-mini-raspberry-protein-cheesecake-bites",
     "name": "Mini proteínové cheesecake bites s malinami",
-    "kcal": 105,
+    "kcal": 75,
     "p": 8,
-    "c": 10,
-    "f": 3,
+    "c": 6,
+    "f": 2,
     "time": 35,
     "tag": "Dezerty",
     "cats": [
@@ -24193,7 +24193,7 @@
     "yieldUnit": "mini cheesecakov",
     "portionGrams": 0,
     "batchWeight": 0,
-    "nutritionStatus": "Orientačný odhad približne 105 kcal na kus; závisí od sušienok a proteínu."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 8 mini cheesecakov."
   },
   {
     "id": "savor-mini-fudgy-protein-brownie-bites",
@@ -24827,10 +24827,10 @@
   {
     "id": "savor-mini-spinach-feta-crustless-quiches",
     "name": "Mini špenátovo-fetové quiche bez cesta",
-    "kcal": 115,
-    "p": 9,
-    "c": 5,
-    "f": 6,
+    "kcal": 95,
+    "p": 8,
+    "c": 4,
+    "f": 5,
     "time": 40,
     "tag": "Slané snacky",
     "cats": [
@@ -24901,7 +24901,7 @@
     "yieldUnit": "mini quiche",
     "portionGrams": 0,
     "batchWeight": 0,
-    "nutritionStatus": "Orientačný odhad približne 115 kcal na 1 mini quiche; podľa veľkosti vajec a použitej fety."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 zo 6 mini quiche."
   },
   {
     "id": "savor-light-quiche-lorraine-oat-crust",
@@ -25733,10 +25733,10 @@
   {
     "id": "savor-mini-cottage-spinach-muffins",
     "name": "Mini cottage muffiny so špenátom, fetou a paradajkami",
-    "kcal": 92,
+    "kcal": 78,
     "p": 8,
     "c": 6,
-    "f": 4,
+    "f": 3,
     "time": 30,
     "tag": "Slané snacky",
     "cats": [
@@ -25796,7 +25796,8 @@
       "Vmiešaj nasekaný špenát, nadrobno nakrájané sušené paradajky, fetu a oregano.",
       "Rozdeľ do formičiek a peč 18–22 minút, kým povrch spevnie a zozlatne.",
       "Nechaj 5 minút vychladnúť. Uchovávaj v chladničke."
-    ]
+    ],
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 8 mini muffinov."
   },
   {
     "id": "savor-baked-rice-paper-dumplings",
@@ -25879,10 +25880,10 @@
   {
     "id": "savor-tomato-mozzarella-pesto-pinwheels",
     "name": "Paradajkovo-mozzarellové slimáky s pestom",
-    "kcal": 118,
-    "p": 5,
-    "c": 13,
-    "f": 5,
+    "kcal": 80,
+    "p": 4,
+    "c": 9,
+    "f": 4,
     "time": 30,
     "tag": "Slané snacky",
     "cats": [
@@ -25933,7 +25934,8 @@
       "Posyp nastrúhanou mozzarellou, pridaj nadrobno nakrájané a osušené paradajky a oregano.",
       "Cesto pevne zroluj, nakrájaj na 10 slimákov a ulož na plech reznou stranou nahor.",
       "Potri vajcom a peč 15–18 minút dozlatista."
-    ]
+    ],
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 10 slimákov."
   },
   {
     "id": "savor-smoky-roasted-chickpeas",
@@ -26055,10 +26057,10 @@
   {
     "id": "savor-mini-pistachio-raspberry-cheesecake-bites",
     "name": "Mini pistáciovo-malinové cheesecake bites",
-    "kcal": 125,
+    "kcal": 82,
     "p": 7,
-    "c": 12,
-    "f": 6,
+    "c": 8,
+    "f": 4,
     "time": 40,
     "tag": "Mini dezerty",
     "cats": [
@@ -26121,15 +26123,16 @@
       "Do stredu každého základu daj pár kúskov malín a zakry tvarohovým krémom.",
       "Peč približne 18–20 minút, stred môže zostať jemne pružný. Nechaj vychladnúť a aspoň 2 hodiny chladiť.",
       "Pistáciový krém zrieď kvapkou teplej vody a tenko ním ozdob vrch."
-    ]
+    ],
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 8 kúskov."
   },
   {
     "id": "savor-mini-chocolate-orange-brownie-bites",
     "name": "Mini čokoládovo-pomarančové brownie bites",
-    "kcal": 105,
+    "kcal": 70,
     "p": 5,
-    "c": 13,
-    "f": 4,
+    "c": 8,
+    "f": 3,
     "time": 30,
     "tag": "Mini dezerty",
     "cats": [
@@ -26191,7 +26194,8 @@
       "Vmiešaj pomarančovú kôru a nasekanú čokoládu. Cesto bude husté.",
       "Rozotri do formy a peč 14–17 minút. Stred má zostať vláčny, neprepekaj ho.",
       "Po úplnom vychladnutí nakrájaj na 8 kúskov."
-    ]
+    ],
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 8 kúskov."
   },
   {
     "id": "savor-mini-apple-crisp-cheesecake-bites",
@@ -26355,10 +26359,10 @@
   {
     "id": "savor-mini-raspberry-white-chocolate-donuts",
     "name": "Mini malinové donuty s bielou čokoládou",
-    "kcal": 125,
-    "p": 6,
-    "c": 18,
-    "f": 3,
+    "kcal": 82,
+    "p": 5,
+    "c": 12,
+    "f": 2,
     "time": 35,
     "tag": "Mini dezerty",
     "cats": [
@@ -26426,15 +26430,16 @@
       "Jemne vmiešaj maliny. Cesto naplň do formy približne do 3/4.",
       "Peč 12–15 minút, nechaj 5 minút vo forme a potom vyklop.",
       "Bielu čokoládu rozpusti a tenko ňou ozdob vychladnuté donuty."
-    ]
+    ],
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 8 mini donutov."
   },
   {
     "id": "savor-mini-hazelnut-filled-protein-cookies",
     "name": "Mini lieskovoorieškové plnené proteínové cookies",
-    "kcal": 142,
-    "p": 7,
-    "c": 16,
-    "f": 6,
+    "kcal": 82,
+    "p": 6,
+    "c": 9,
+    "f": 4,
     "time": 30,
     "tag": "Mini dezerty",
     "cats": [
@@ -26494,7 +26499,8 @@
       "Cesto rozdeľ na 8 častí. Každú roztlač, do stredu vlož zmrazený krém a uzavri.",
       "Ulož na plech, jemne splošti a peč pri 175 °C 9–11 minút. Stred má zostať mäkký.",
       "Po vytiahnutí nechaj cookies aspoň 10 minút stuhnúť na plechu."
-    ]
+    ],
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 8 cookies."
   },
   {
     "id": "savor-protein-homemade-pita",
@@ -26557,9 +26563,9 @@
   {
     "id": "savor-greek-yogurt-naan",
     "name": "Rýchly grécky jogurtový naan",
-    "kcal": 141,
+    "kcal": 130,
     "p": 7,
-    "c": 27,
+    "c": 25,
     "f": 1,
     "time": 25,
     "tag": "Domáce pečivo",
@@ -26607,7 +26613,8 @@
       "Každý kúsok rozvaľkaj na ovál hrubý asi 4 mm.",
       "Opekaj na suchej rozpálenej panvici 1–2 minúty z každej strany, kým sa vytvoria bubliny a hnedé škvrny.",
       "Po upečení môžeš potrieť trochou vody s cesnakom a posypať petržlenom."
-    ]
+    ],
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 zo 6 naan chlebíkov."
   },
   {
     "id": "savor-cottage-cheese-protein-buns",
@@ -26780,21 +26787,11 @@
       ]
     ],
     "steps": [
-      [
-        "Vodu zmiešaj s droždím a nechaj 5 minút postáť. Pridaj múku a soľ a premiešaj, kým nevznikne mäkké, lepkavé cesto."
-      ],
-      [
-        "Vmiešaj 8 g olivového oleja. Cesto prikry a nechaj kysnúť 60–75 minút, kým viditeľne zväčší objem."
-      ],
-      [
-        "Menší plech približne 20 × 30 cm vytri zvyšnými 10 g oleja. Cesto opatrne prelož do plechu a nechaj ďalších 25–30 minút podkysnúť."
-      ],
-      [
-        "Prsty namočenými v oleji alebo vode vytlač do cesta typické jamky. Pridaj prekrojené cherry paradajky a rozmarín, jemne posyp hrubozrnnou soľou."
-      ],
-      [
-        "Peč v rúre vyhriatej na 220 °C približne 20–25 minút dozlatista. Pred krájaním nechaj aspoň 10 minút vychladnúť."
-      ]
+      "Vodu zmiešaj s droždím a nechaj 5 minút postáť. Pridaj múku a soľ a premiešaj, kým nevznikne mäkké, lepkavé cesto.",
+      "Vmiešaj 8 g olivového oleja. Cesto prikry a nechaj kysnúť 60–75 minút, kým viditeľne zväčší objem.",
+      "Menší plech približne 20 × 30 cm vytri zvyšnými 10 g oleja. Cesto opatrne prelož do plechu a nechaj ďalších 25–30 minút podkysnúť.",
+      "Prsty namočenými v oleji alebo vode vytlač do cesta typické jamky. Pridaj prekrojené cherry paradajky a rozmarín, jemne posyp hrubozrnnou soľou.",
+      "Peč v rúre vyhriatej na 220 °C približne 20–25 minút dozlatista. Pred krájaním nechaj aspoň 10 minút vychladnúť."
     ],
     "yieldCount": 8,
     "yieldUnit": "kúskov",
@@ -26809,10 +26806,10 @@
   {
     "id": "savor-protein-cottage-focaccia",
     "name": "Proteínová cottage focaccia s cesnakom a bylinkami",
-    "kcal": 162,
-    "p": 11,
-    "c": 24,
-    "f": 2,
+    "kcal": 152,
+    "p": 9,
+    "c": 25,
+    "f": 3,
     "time": 75,
     "tag": "Domáce pečivo",
     "cats": [
@@ -26861,21 +26858,11 @@
       ]
     ],
     "steps": [
-      [
-        "Cottage rozmixuj dohladka s vodou. Primiešaj droždie a nechaj 5 minút postáť."
-      ],
-      [
-        "Pridaj múku, soľ a oregano. Vypracuj mäkké cesto; podľa hustoty cottage pridaj ešte 1–2 lyžice vody alebo trochu múky."
-      ],
-      [
-        "Vmiešaj olivový olej a nasekaný cesnak. Cesto prikry a nechaj kysnúť 40–50 minút."
-      ],
-      [
-        "Rozotri ho do menšej formy vystlanej papierom na pečenie. Navlhčenými prstami vytlač jamky a posyp rozmarínom."
-      ],
-      [
-        "Peč pri 200 °C približne 20–23 minút, kým je povrch zlatistý a stred prepečený. Nechaj vychladnúť a rozdeľ na 6 kúskov."
-      ]
+      "Cottage rozmixuj dohladka s vodou. Primiešaj droždie a nechaj 5 minút postáť.",
+      "Pridaj múku, soľ a oregano. Vypracuj mäkké cesto; podľa hustoty cottage pridaj ešte 1–2 lyžice vody alebo trochu múky.",
+      "Vmiešaj olivový olej a nasekaný cesnak. Cesto prikry a nechaj kysnúť 40–50 minút.",
+      "Rozotri ho do menšej formy vystlanej papierom na pečenie. Navlhčenými prstami vytlač jamky a posyp rozmarínom.",
+      "Peč pri 200 °C približne 20–23 minút, kým je povrch zlatistý a stred prepečený. Nechaj vychladnúť a rozdeľ na 6 kúskov."
     ],
     "yieldCount": 6,
     "yieldUnit": "kúskov",
@@ -26883,7 +26870,7 @@
     "batchWeight": 390,
     "source": "SAVOR – cottage focaccia s vyšším obsahom bielkovín",
     "sourceUrl": "https://www.kingarthurbaking.com/recipes/no-fuss-focaccia-recipe",
-    "nutritionStatus": "Orientačný odhad na 1/6; bielkoviny a kalórie závisia od konkrétneho cottage syra."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 zo 6 kúskov."
   },
   {
     "id": "savor-herb-garlic-grissini",
@@ -26936,21 +26923,11 @@
       ]
     ],
     "steps": [
-      [
-        "Múku zmiešaj s droždím, soľou, cesnakom a rozmarínom. Pridaj vodu a olej a vypracuj hladké pružné cesto."
-      ],
-      [
-        "Prikry a nechaj kysnúť približne 45 minút, kým zväčší objem."
-      ],
-      [
-        "Cesto rozdeľ na 12 kúskov. Každý vyvaľkaj na tenkú tyčinku dlhú približne 20–25 cm."
-      ],
-      [
-        "Ulož na plech s papierom, nechaj 10 minút odpočinúť a peč pri 190 °C približne 15–18 minút dozlatista."
-      ],
-      [
-        "Pre extra chrumkavosť vypni rúru a nechaj tyčinky ešte 5 minút dosušiť pri pootvorených dvierkach. Úplne vychladni na mriežke."
-      ]
+      "Múku zmiešaj s droždím, soľou, cesnakom a rozmarínom. Pridaj vodu a olej a vypracuj hladké pružné cesto.",
+      "Prikry a nechaj kysnúť približne 45 minút, kým zväčší objem.",
+      "Cesto rozdeľ na 12 kúskov. Každý vyvaľkaj na tenkú tyčinku dlhú približne 20–25 cm.",
+      "Ulož na plech s papierom, nechaj 10 minút odpočinúť a peč pri 190 °C približne 15–18 minút dozlatista.",
+      "Pre extra chrumkavosť vypni rúru a nechaj tyčinky ešte 5 minút dosušiť pri pootvorených dvierkach. Úplne vychladni na mriežke."
     ],
     "yieldCount": 12,
     "yieldUnit": "tyčiniek",
@@ -26965,9 +26942,9 @@
   {
     "id": "savor-yogurt-parmesan-breadsticks",
     "name": "Jogurtovo-parmezánové slané tyčinky",
-    "kcal": 88,
-    "p": 5,
-    "c": 12,
+    "kcal": 78,
+    "p": 4,
+    "c": 11,
     "f": 2,
     "time": 35,
     "tag": "Domáce pečivo",
@@ -27017,21 +26994,11 @@
       ]
     ],
     "steps": [
-      [
-        "Rúru predhrej na 190 °C a plech vystel papierom na pečenie."
-      ],
-      [
-        "Múku zmiešaj s práškom do pečiva, parmezánom, cesnakom, oreganom a soľou."
-      ],
-      [
-        "Pridaj jogurt a olej. Vypracuj mäkké cesto; ak sa príliš lepí, prisyp len trochu múky."
-      ],
-      [
-        "Rozdeľ na 10 kúskov a vyvaľkaj tyčinky. Ulož ich na plech, jemne potri rozšľahaným vajcom."
-      ],
-      [
-        "Peč 15–18 minút dozlatista. Nechaj pár minút vychladnúť, aby sa povrch spevnil."
-      ]
+      "Rúru predhrej na 190 °C a plech vystel papierom na pečenie.",
+      "Múku zmiešaj s práškom do pečiva, parmezánom, cesnakom, oreganom a soľou.",
+      "Pridaj jogurt a olej. Vypracuj mäkké cesto; ak sa príliš lepí, prisyp len trochu múky.",
+      "Rozdeľ na 10 kúskov a vyvaľkaj tyčinky. Ulož ich na plech, jemne potri rozšľahaným vajcom.",
+      "Peč 15–18 minút dozlatista. Nechaj pár minút vychladnúť, aby sa povrch spevnil."
     ],
     "yieldCount": 10,
     "yieldUnit": "tyčiniek",
@@ -27039,15 +27006,15 @@
     "batchWeight": 320,
     "source": "SAVOR – rýchle jogurtovo-parmezánové tyčinky",
     "sourceUrl": "",
-    "nutritionStatus": "Orientačný odhad na 1 tyčinku; presná hodnota závisí od múky, jogurtu a parmezánu."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 10 tyčiniek."
   },
   {
     "id": "savor-poppy-syrniki-sour-cherry",
     "name": "Makové syrniki s vanilkovým krémom a višňovým rozvarom",
-    "kcal": 345,
-    "p": 25,
-    "c": 39,
-    "f": 10,
+    "kcal": 480,
+    "p": 34,
+    "c": 53,
+    "f": 14,
     "time": 25,
     "tag": "High Protein",
     "cats": [
@@ -27114,15 +27081,15 @@
     "portionGrams": 465,
     "batchWeight": 465,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; jedna porcia vrátane vanilkového krému a višňového rozvaru."
   },
   {
     "id": "savor-pistachio-syrniki-raspberry",
     "name": "Pistáciové syrniki s malinami",
-    "kcal": 355,
-    "p": 24,
-    "c": 37,
-    "f": 12,
+    "kcal": 500,
+    "p": 33,
+    "c": 49,
+    "f": 17,
     "time": 25,
     "tag": "High Protein",
     "cats": [
@@ -27184,7 +27151,7 @@
     "portionGrams": 455,
     "batchWeight": 455,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; jedna porcia vrátane jogurtového krému a malinového rozvaru."
   },
   {
     "id": "savor-vanilla-quinoa-raspberry-pudding",
@@ -27250,10 +27217,10 @@
   {
     "id": "savor-poppy-cherry-quinoa-pudding",
     "name": "Makovo-višňový quinoa pudding",
-    "kcal": 315,
-    "p": 14,
-    "c": 47,
-    "f": 8,
+    "kcal": 380,
+    "p": 15,
+    "c": 55,
+    "f": 10,
     "time": 25,
     "tag": "Raňajky",
     "cats": [
@@ -27312,7 +27279,7 @@
     "portionGrams": 480,
     "batchWeight": 480,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; quinoa je započítaná v suchom stave."
   },
   {
     "id": "savor-poppy-yeast-rolls",
@@ -27493,10 +27460,10 @@
   {
     "id": "savor-strawberry-daifuku-quark",
     "name": "Jahodové mochi s tvarohovým krémom",
-    "kcal": 125,
-    "p": 5,
-    "c": 23,
-    "f": 2,
+    "kcal": 75,
+    "p": 3,
+    "c": 14,
+    "f": 1,
     "time": 35,
     "tag": "Dezert",
     "cats": [
@@ -27552,7 +27519,7 @@
     "portionGrams": 65,
     "batchWeight": 520,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 8 mochi."
   },
   {
     "id": "savor-light-swedish-almond-cake",
@@ -27636,10 +27603,10 @@
   {
     "id": "savor-swedish-meatballs-potato-lingonberry",
     "name": "Švédske mäsové guľky s pyré a brusnicami",
-    "kcal": 425,
-    "p": 34,
-    "c": 43,
-    "f": 13,
+    "kcal": 610,
+    "p": 38,
+    "c": 70,
+    "f": 20,
     "time": 40,
     "tag": "High Protein",
     "cats": [
@@ -27718,7 +27685,7 @@
     "portionGrams": 650,
     "batchWeight": 650,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; jedna kompletná porcia vrátane pyré, omáčky a brusnicového džemu."
   },
   {
     "id": "savor-salmon-dill-potatoes",
@@ -27851,10 +27818,10 @@
   {
     "id": "savor-salmon-cream-cheese-bagel",
     "name": "Bagel s lososom a bylinkovým cream cheese",
-    "kcal": 365,
-    "p": 25,
-    "c": 42,
-    "f": 10,
+    "kcal": 375,
+    "p": 23,
+    "c": 48,
+    "f": 9,
     "time": 10,
     "tag": "High Protein",
     "cats": [
@@ -27905,15 +27872,15 @@
     "portionGrams": 252,
     "batchWeight": 252,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+    "nutritionStatus": "Orientačný prepočet; závisí najmä od veľkosti a zloženia bagelu a údeného lososa."
   },
   {
     "id": "savor-pesto-mozzarella-bagel",
     "name": "Pesto mozzarella bagel s paradajkami",
-    "kcal": 390,
-    "p": 20,
-    "c": 45,
-    "f": 14,
+    "kcal": 450,
+    "p": 22,
+    "c": 49,
+    "f": 16,
     "time": 10,
     "tag": "Vegetariánske",
     "cats": [
@@ -27961,7 +27928,7 @@
     "portionGrams": 272,
     "batchWeight": 272,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+    "nutritionStatus": "Orientačný prepočet; závisí najmä od veľkosti bagelu, pesta a konkrétnej light mozzarelly."
   },
   {
     "id": "savor-chicken-karicka-stuffed",
