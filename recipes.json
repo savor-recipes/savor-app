@@ -3690,7 +3690,7 @@
       "Everyday Food",
       "High Protein"
     ],
-    "img": "https://mincedblog.com/wp-content/uploads/2016/01/dsc_0737.jpg",
+    "img": "https://images.ctfassets.net/uw7yiu2kuigc/1bQGs3wrkkYBoRTZWhF2SE/30fb89ddf1af22d834927bea10b04d3c/Apricot-Chicken-Lead.jpg",
     "desc": "Šťavnaté kuracie kúsky v marhuľovo-horčicovej glazúre s citrónovým kuskusom, pistáciami a bylinkami.",
     "ingredients": [
       [
@@ -3741,9 +3741,9 @@
     "yieldUnit": "porcie",
     "portionGrams": 372,
     "batchWeight": 372,
-    "sourceUrl": "https://mincedblog.com/2016/01/20/chicken-apricot-tagine/",
+    "sourceUrl": "https://www.cuisineathome.com/recipes/lunch-dinner/apricot-chicken/",
     "nutritionStatus": "Orientačný prepočet po úprave porcie: kuskus 45 g, džem 10 g a pistácie 5 g; závisí od značky džemu a kuracieho mäsa.",
-    "photo": "Minced · real chicken and apricot tagine"
+    "photo": "Cuisine at Home · real apricot-glazed chicken breast with couscous"
   },
   {
     "id": "strawberry-balsamic-burrata",
