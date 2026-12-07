@@ -1863,7 +1863,7 @@
     "cats": [
       "Sweet Treats"
     ],
-    "img": "https://cookrisp.com/assets/images/1764004095588-so8q3b2t.jpg",
+    "img": "https://www.twopeasandtheirpod.com/wp-content/uploads/2017/01/Chocolate-Cherry-Cookies-5.jpg",
     "desc": "Mäkké kakaové sušienky s kúskami čerešní a horkej čokolády.",
     "ingredients": [
       [
@@ -1912,12 +1912,13 @@
       "Peč 10–12 minút. Po vytiahnutí budú mäkké, spevnejú pri chladnutí."
     ],
     "source": "SAVOR photo source · CookRisp",
-    "sourceUrl": "https://cookrisp.com/recipes/chocolate-cherry-cookies-treats",
+    "sourceUrl": "https://www.twopeasandtheirpod.com/chocolate-cherry-cookies/",
     "yieldCount": 10,
     "yieldUnit": "cookies",
     "portionGrams": 34,
     "batchWeight": 335,
-    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín"
+    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
+    "photo": "Two Peas & Their Pod · real chocolate cookies with dried cherries and chunks"
   },
   {
     "id": "protein-baked-oats",
@@ -2312,7 +2313,7 @@
       "Creative Meals",
       "High Protein"
     ],
-    "img": "https://items.waiterio.com/6c5c5cce4d2df3ffa8ba9ff5.jpg",
+    "img": "https://media-assets.lacucinaitaliana.it/photos/646cb6e2735dd5efb2d4f9d0/1%3A1/w_640%2Cc_limit/1093570584",
     "desc": "Kuracie kúsky v jemnej jogurtovo-horčicovej omáčke s ryžou.",
     "ingredients": [
       [
@@ -2356,12 +2357,13 @@
       "Pridaj kôpor a podávaj s ryžou. Rozdeľ na dve rovnaké porcie."
     ],
     "source": "SAVOR photo source · Waiterio",
-    "sourceUrl": "https://serafinos.waiterio.com/ko/order",
+    "sourceUrl": "https://www.lacucinaitaliana.it/news/cucina/ricette-secondi-piatti-di-pollo/",
     "yieldCount": 2,
     "yieldUnit": "porcií",
     "portionGrams": 301,
     "batchWeight": 602,
-    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín"
+    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
+    "photo": "La Cucina Italiana · real chicken in creamy dill sauce"
   },
   {
     "id": "raspberry-protein-cheesecake",
@@ -2443,7 +2445,7 @@
       "High Protein",
       "Single Serve"
     ],
-    "img": "https://art.whisk.com/image/upload/fl_progressive%2Ch_600%2Cw_800%2Cc_fill/v1761709797931/recipe/31b524f5e0e033fbe4e1b93605179e06.jpg",
+    "img": "https://static.wixstatic.com/media/a04971_45e7796535eb4b24be8462dbdc5e94b2~mv2.jpg/v1/fill/w_1000%2Ch_922%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01/a04971_45e7796535eb4b24be8462dbdc5e94b2~mv2.jpg",
     "desc": "Svieži kôprový dip s kyslými uhorkami, cesnakom a cottage syrom.",
     "ingredients": [
       [
@@ -2483,7 +2485,7 @@
       "Rozdeľ do dvoch menších misiek. Podávaj so zeleninou alebo pečenými zemiakmi."
     ],
     "source": "SAVOR photo source · Samsung Food",
-    "sourceUrl": "https://app.samsungfood.com/recipes/101bbcc9e092e635eba661405627ca37bd02931c4b1",
+    "sourceUrl": "https://www.tasteandadjust.com/post/cottage-cheese-dill-pickle-dip",
     "yieldCount": 2,
     "yieldUnit": "porcií",
     "portionGrams": 127,
@@ -2491,7 +2493,8 @@
     "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
     "nutritionUnknown": [
       "Nálev z uhoriek"
-    ]
+    ],
+    "photo": "Taste and Adjust · real cottage cheese dill pickle dip with chopped pickles"
   },
   {
     "id": "blueberry-protein-muffins",
