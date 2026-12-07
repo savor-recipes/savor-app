@@ -15581,65 +15581,73 @@
   },
   {
     "id": "savor-light-bryndza-podpecnik",
-    "name": "Odľahčený bryndzový podpecník s červenou cibuľou a chrumkavou slaninkou",
-    "kcal": 372,
-    "p": 23.4,
-    "c": 49.1,
-    "f": 9.2,
-    "time": 55,
-    "tag": "Lightened Classic",
+    "name": "Ľahší slovenský podpecník s bryndzou, cibuľkou a morčacou šunkou",
+    "kcal": 205,
+    "p": 13.8,
+    "c": 27.2,
+    "f": 5.4,
+    "time": 90,
+    "tag": "High Protein",
     "cats": [
       "Creative Meals",
-      "Dinner",
-      "Slovak Classics",
-      "Meal Prep"
+      "Everyday Food",
+      "Slovak",
+      "High Protein"
     ],
-    "img": "https://img.aktuality.sk/foto/MHg0Njk6NDkyOHgzMjQxL2ZpdC1pbi85MjB4NTE4L2ltZw%3D%3D/2BW-HlZiSU7Wz1hxQWstnQ.jpg?e=0&st=4NHaganEhn8BqtD87dBCt-PQXntToP80o-92hycegiU&ts=1537448387",
-    "desc": "Slovenská klasika v menšej, ľahšej porcii: mäkké kysnuté cesto s tenšou vrstvou bryndzovo-skyrovej nátierky, červenou cibuľou a trochou chrumkavej slaninky. Recept je na 4 samostatné podpecníky; hodnoty sú na jeden kus.",
+    "img": "https://kamzakrasou.sk/storage/app/uploads/public/67c/578/f0c/9mbfEzuOtLjiUOJvo4PdeiZ6hDzbgV4kS5Jj28Et_984_600_.webp",
+    "desc": "Tenkší, mäkký podpecník s bryndzovým krémom, červenou cibuľou a morčacou šunkou. Ľahšia domáca verzia slovenskej klasiky.",
     "ingredients": [
       [
-        "Hladká špaldová múka",
+        "Hladká múka",
         "180 g"
       ],
       [
-        "Voda, vlažná",
-        "105 ml"
+        "Uvarený zemiak, ošúpaný",
+        "80 g"
+      ],
+      [
+        "Skyr biely",
+        "60 g"
+      ],
+      [
+        "Vlažná voda",
+        "55 ml"
+      ],
+      [
+        "Olivový olej",
+        "8 g"
       ],
       [
         "Sušené droždie",
         "3 g"
       ],
       [
-        "Biely jogurt 0–2 %",
-        "35 g"
-      ],
-      [
         "Soľ",
         "3 g"
       ],
       [
-        "Cukor",
-        "2 g"
-      ],
-      [
         "Bryndza",
-        "100 g"
+        "45 g"
       ],
       [
-        "Skyr biely",
-        "120 g"
+        "Cottage cheese light",
+        "70 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "Morčacia šunka",
+        "60 g"
       ],
       [
         "Červená cibuľa",
-        "100 g"
+        "50 g"
       ],
       [
-        "Slanina, chudšia",
-        "40 g"
-      ],
-      [
-        "Pažítka",
-        "8 g"
+        "Kôpor alebo pažítka",
+        "4 g"
       ],
       [
         "Čierne korenie",
@@ -15647,21 +15655,21 @@
       ]
     ],
     "steps": [
-      "Zmiešaj múku, droždie, cukor a soľ. Pridaj vlažnú vodu a jogurt a vypracuj pružné cesto. Prikry a nechaj kysnúť približne 35–45 minút.",
-      "Cesto rozdeľ na 4 rovnaké časti a vytvaruj menšie oválne placky. Prenes ich na papier na pečenie.",
-      "Bryndzu vymiešaj so skyrom a čiernym korením. Zmes rozdeľ na placky, okraje nechaj voľné.",
-      "Cibuľu nakrájaj na tenké prúžky a slaninu na malé kocky. Rozdeľ ich na vrch podpecníkov.",
-      "Peč v rúre vyhriatej na 220–230 °C približne 10–14 minút, kým okraje zhnednú a cesto sa prepečie.",
-      "Po upečení posyp pažítkou. Jeden podpecník je jedna porcia."
+      "Múku zmiešaj s droždím a soľou. Pridaj nastrúhaný uvarený zemiak, skyr, vodu a olej.",
+      "Vypracuj mäkké cesto a nechaj ho prikryté kysnúť približne 45–60 minút.",
+      "Bryndzu vymiešaj s cottage a jogurtom do krémovej nátierky. Cibuľu nakrájaj na tenké pásiky a šunku na kúsky.",
+      "Cesto rozdeľ na 6 menších častí a každú vytiahni alebo vyvaľkaj na tenký ovál.",
+      "Potri bryndzovým krémom, pridaj cibuľu a morčaciu šunku.",
+      "Peč na rozpálenom plechu pri 220 °C približne 10–13 minút, kým okraje nezozlatnú. Posyp kôprom alebo pažítkou."
     ],
     "source": "SAVOR – odľahčená úprava tradičného slovenského podpecníka",
-    "yieldCount": 4,
+    "yieldCount": 6,
     "yieldUnit": "menších podpecníkov",
-    "portionGrams": 210,
-    "batchWeight": 840,
+    "portionGrams": 150,
+    "batchWeight": 900,
     "sourceUrl": "https://www.plnielanu.sk/fotorecept-tradicny-bryndzovy-podplamennik/",
-    "nutritionStatus": "orientačný výpočet na 1 zo 4 kusov; závisí od tuku bryndze a slaniny",
-    "photo": "RECEPTY.sk · traditional Slovak podplamenník"
+    "nutritionStatus": "orientačne prepočítané z gramáže; 205 kcal na menší kus",
+    "photo": "KamzaKrásou · domáci podpecník"
   },
   {
     "id": "savor-italian-tomato-chicken-gnocchi",
@@ -17060,7 +17068,7 @@
   },
   {
     "id": "savor-pear-almond-caramel-pancakes",
-    "name": "Mini palacinky s karamelizovanou hruškou, mandľami a vanilkovým krémom",
+    "name": "Mini lievance s karamelizovanou hruškou, mandľami a vanilkovým krémom",
     "kcal": 238,
     "p": 17.2,
     "c": 31.5,
@@ -17141,7 +17149,7 @@
   },
   {
     "id": "savor-blueberry-lemon-pancakes",
-    "name": "Citrónové palacinky s čučoriedkami a ricottovým krémom",
+    "name": "Citrónové lievance s čučoriedkami a ricottovým krémom",
     "kcal": 226,
     "p": 16.8,
     "c": 29.4,
@@ -17984,10 +17992,10 @@
   {
     "id": "savor-light-ladyfingers",
     "name": "Domáce ľahké piškóty na tiramisu",
-    "kcal": 42,
-    "p": 2.1,
-    "c": 7.4,
-    "f": 0.5,
+    "kcal": 18,
+    "p": 1.1,
+    "c": 3.1,
+    "f": 0.3,
     "time": 35,
     "tag": "Baking",
     "cats": [
@@ -17997,7 +18005,7 @@
       "Basic"
     ],
     "img": "https://webrecipebd6e4fe4f2c24d7c8eecd1d356000f82cd915-dev.s3.eu-central-1.amazonaws.com/public/blog/dd4af289-d7d4-4c66-a269-bcfbf4e35805/v2/1777803296998-ladyfingers-biscuits-desserts-tiramisu.desktop.webp",
-    "desc": "Ľahučké domáce piškóty s nadýchaným bielkovým základom. Výborné do odľahčeného tiramisu, pohárov aj ovocných dezertov. Hodnoty sú na jeden kus.",
+    "desc": "Drobnejšie domáce piškóty na tiramisu. Menší kus má približne 18 kcal; presná hodnota závisí od vysušenia a veľkosti.",
     "ingredients": [
       [
         "Vaječné bielky",
@@ -18009,15 +18017,15 @@
       ],
       [
         "Jemný kryštálový cukor",
-        "22 g"
+        "18 g"
       ],
       [
         "Hladká múka",
-        "28 g"
+        "25 g"
       ],
       [
         "Kukuričný škrob",
-        "8 g"
+        "6 g"
       ],
       [
         "Vanilka",
@@ -18025,28 +18033,27 @@
       ],
       [
         "Práškový cukor",
-        "3 g"
+        "2 g"
       ]
     ],
     "steps": [
-      "Rúru predhrej na 180 °C a plech vylož papierom na pečenie.",
-      "Bielky vyšľahaj do peny, postupne prisyp cukor a vyšľahaj pevný lesklý sneh.",
-      "Žĺtok jemne zašľahaj do snehu. Múku a škrob preosej a stierkou ich opatrne zapracuj, aby pena nespadla.",
-      "Cesto prelož do cukrárskeho vrecka a nastriekaj približne 10–12 piškót dlhých 7–8 cm.",
-      "Zľahka popráš práškovým cukrom a peč 10–12 minút do svetlozlatej farby.",
-      "Nechaj úplne vychladnúť. Na tiramisu ich môžeš krátko namáčať v káve."
+      "Bielky vyšľahaj so štipkou soli do peny, potom postupne zašľahaj cukor na pevný lesklý sneh.",
+      "Žĺtok jemne vmiešaj stierkou. Preosej múku so škrobom a zapracuj ju nadľahka, aby pena nespadla.",
+      "Cesto prelož do cukrárskeho vrecka a nastriekaj 16 kratších piškót na plech s papierom na pečenie.",
+      "Zľahka popráš práškovým cukrom a peč pri 180 °C približne 9–11 minút dozlatista.",
+      "Nechaj úplne vychladnúť. Ak ich chceš použiť do tiramisu, nechaj ich ešte chvíľu preschnúť."
     ],
     "source": "SAVOR · vlastný recept na domáce piškóty",
-    "yieldCount": 12,
-    "yieldUnit": "piškót",
-    "portionGrams": 12,
-    "batchWeight": 144,
-    "nutritionStatus": "orientačný prepočet; hodnoty na 1 piškótu",
+    "yieldCount": 16,
+    "yieldUnit": "menších piškót",
+    "portionGrams": 7,
+    "batchWeight": 112,
+    "nutritionStatus": "orientačne prepočítané z uvedených surovín; 18 kcal na menší kus, závisí od finálnej hmotnosti",
     "photo": "Culinum · ladyfinger biscuits"
   },
   {
     "id": "savor-savory-cottage-pancakes",
-    "name": "Slané cottage palacinky s bylinkovým krémom a údeným lososom",
+    "name": "Slané cottage lievance s bylinkovým krémom a údeným lososom",
     "kcal": 254,
     "p": 25.8,
     "c": 19.2,
@@ -18126,5 +18133,470 @@
     "sourceUrl": "https://www.washingtonpost.com/food/2024/11/06/cottage-cheese-pancakes/",
     "nutritionStatus": "orientačný prepočet podľa gramáží",
     "photo": "The Washington Post · savory cottage cheese pancakes"
+  },
+  {
+    "id": "savor-italian-antipasti-mini-plate",
+    "name": "Mini taliansky antipasti plate s prosciuttom a artičokmi",
+    "kcal": 262,
+    "p": 16.5,
+    "c": 22.4,
+    "f": 11.2,
+    "time": 10,
+    "tag": "Snack Plate",
+    "cats": [
+      "Snacks",
+      "Snack Plates",
+      "Italian"
+    ],
+    "img": "https://asset.jamieoliver.com/images/cq7w2e71/production/5f9422cc7f1897605c7d0537f5ac1e31188942f8-767x1025.jpg/5f9422cc7f1897605c7d0537f5ac1e31188942f8-767x1025.webp?auto=format&fit=crop&fm=webp&h=725&q=80&rect=0%2C2%2C767%2C1022&w=544",
+    "photo": "Jamie Oliver · Italian-style antipasti plate",
+    "desc": "Malý taliansky tanier s prosciuttom, mozzarellou, artičokmi, olivami a chrumkavým pečivom.",
+    "ingredients": [
+      [
+        "Prosciutto crudo",
+        "20 g"
+      ],
+      [
+        "Mozzarella light",
+        "40 g"
+      ],
+      [
+        "Marinované artičoky, odkvapkané",
+        "40 g"
+      ],
+      [
+        "Pečená červená paprika",
+        "40 g"
+      ],
+      [
+        "Cherry paradajky",
+        "60 g"
+      ],
+      [
+        "Zelené a čierne olivy",
+        "10 g"
+      ],
+      [
+        "Parmezán",
+        "4 g"
+      ],
+      [
+        "Grissini alebo chrumkavý chlieb",
+        "15 g"
+      ],
+      [
+        "Čerstvá bazalka",
+        "3 g"
+      ],
+      [
+        "Balzamikový ocot",
+        "5 ml"
+      ]
+    ],
+    "steps": [
+      "Mozzarellu natrhaj na menšie kúsky a paradajky prekroj.",
+      "Na tanier poukladaj prosciutto, mozzarellu, artičoky, papriku, paradajky a olivy.",
+      "Pridaj hoblinky parmezánu, bazalku a balzamikový ocot.",
+      "Podávaj s grissini alebo malým kúskom chrumkavého chleba."
+    ],
+    "source": "Inšpirované Jamie Oliver · Italian-style antipasti plate",
+    "sourceUrl": "https://www.jamieoliver.com/recipes/duck/italian-style-antipasti-plate/",
+    "yieldCount": 1,
+    "yieldUnit": "snack plate",
+    "portionGrams": 244,
+    "batchWeight": 244,
+    "nutritionStatus": "orientačne prepočítané z gramáže; hodnoty sa líšia podľa značky mozzarelly a marinády"
+  },
+  {
+    "id": "savor-prosciutto-melon-stracciatella-plate",
+    "name": "Prosciutto e melone snack plate so stracciatellou",
+    "kcal": 224,
+    "p": 12.4,
+    "c": 21.5,
+    "f": 9.1,
+    "time": 8,
+    "tag": "Snack Plate",
+    "cats": [
+      "Snacks",
+      "Snack Plates",
+      "Italian"
+    ],
+    "img": "https://www.gzrecipes.com/content/uploads/sites/2/2025/10/IMG_4763-9263-68ee9acc120482-16261060-683x1024.jpg",
+    "photo": "GZ Recipes · Prosciutto and Melon Crostini",
+    "desc": "Sladký melón, slané prosciutto a krémová stracciatella v ľahšej verzii talianskeho aperitivo tanierika.",
+    "ingredients": [
+      [
+        "Prosciutto crudo",
+        "20 g"
+      ],
+      [
+        "Stracciatella alebo vnútro burraty",
+        "25 g"
+      ],
+      [
+        "Cantaloupe melón",
+        "80 g"
+      ],
+      [
+        "Kvásková bagetka",
+        "25 g"
+      ],
+      [
+        "Rukola",
+        "15 g"
+      ],
+      [
+        "Čerstvá mäta",
+        "2 g"
+      ],
+      [
+        "Balzamiková redukcia",
+        "4 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Bagetku nakrájaj na tenké plátky a krátko opeč nasucho alebo v hriankovači.",
+      "Melón nakrájaj na tenké mesiačiky.",
+      "Na tanier rozlož rukolu, melón a voľne nariasené prosciutto.",
+      "Pridaj malé kúsky stracciatelly, mätu, balzamikovú redukciu a čierne korenie.",
+      "Podávaj s opečenou bagetkou."
+    ],
+    "source": "Inšpirované GZ Recipes · Prosciutto and Melon Crostini",
+    "sourceUrl": "https://www.gzrecipes.com/en/maniinfrolla/prosciutto-and-melon-crostini/",
+    "yieldCount": 1,
+    "yieldUnit": "snack plate",
+    "portionGrams": 171,
+    "batchWeight": 171,
+    "nutritionStatus": "orientačne prepočítané z gramáže; stracciatella a pečivo sa líšia podľa výrobcu"
+  },
+  {
+    "id": "savor-italian-prosciutto-mozzarella-plate",
+    "name": "Italian caprese snack plate s prosciuttom a olivami",
+    "kcal": 258,
+    "p": 19.2,
+    "c": 14.8,
+    "f": 13.6,
+    "time": 7,
+    "tag": "Snack Plate",
+    "cats": [
+      "Snacks",
+      "Snack Plates",
+      "Italian",
+      "High Protein"
+    ],
+    "img": "https://i.dietdoctor.com/wp-content/uploads/2017/09/DD_ItalianPlate_FoodPhotographerLenkaSelinger-1.jpg?auto=compress%2Cformat&fit=crop&h=1800&w=1200",
+    "photo": "Diet Doctor · Italian plate with prosciutto and mozzarella",
+    "desc": "Jednoduchý, ale chuťovo výrazný taliansky tanier s prosciuttom, mozzarellou, paradajkami, olivami a bazalkou.",
+    "ingredients": [
+      [
+        "Prosciutto crudo",
+        "25 g"
+      ],
+      [
+        "Mozzarella light",
+        "50 g"
+      ],
+      [
+        "Paradajka",
+        "120 g"
+      ],
+      [
+        "Zelené olivy",
+        "12 g"
+      ],
+      [
+        "Kváskový chlieb",
+        "20 g"
+      ],
+      [
+        "Čerstvá bazalka",
+        "3 g"
+      ],
+      [
+        "Olivový olej",
+        "2 g"
+      ],
+      [
+        "Balzamikový ocot",
+        "5 ml"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Paradajku nakrájaj na plátky a mozzarellu natrhaj.",
+      "Na tanier poukladaj paradajku, mozzarellu a prosciutto.",
+      "Pridaj olivy, bazalku, olivový olej a balzamikový ocot.",
+      "Dochuť čiernym korením a podávaj s malým kúskom kváskového chleba."
+    ],
+    "source": "Inšpirované Diet Doctor · Italian plate",
+    "sourceUrl": "https://www.dietdoctor.com/recipes/italian-keto-plate",
+    "yieldCount": 1,
+    "yieldUnit": "snack plate",
+    "portionGrams": 237,
+    "batchWeight": 237,
+    "nutritionStatus": "orientačne prepočítané z gramáže; podľa mozzarelly a prosciutta"
+  },
+  {
+    "id": "savor-lemon-shrimp-risotto-light",
+    "name": "Krémové citrónové rizoto s krevetami a cuketou",
+    "kcal": 356,
+    "p": 30.8,
+    "c": 44.2,
+    "f": 7.6,
+    "time": 30,
+    "tag": "High Protein",
+    "cats": [
+      "Creative Meals",
+      "Everyday Food",
+      "Italian",
+      "High Protein"
+    ],
+    "img": "https://en.petitchef.com/imgupl/recipe/shrimp-and-lemon-risotto-an-elegant-meal-and-easy-to-prepare--lg-468602p750641.webp",
+    "photo": "Petitchef · shrimp and lemon risotto",
+    "desc": "Jemné talianske rizoto s citrónovou kôrou, krevetami a cuketou; krémovosť vytvorí škrob z ryže, nie veľké množstvo masla.",
+    "ingredients": [
+      [
+        "Ryža arborio alebo carnaroli (suchá)",
+        "45 g"
+      ],
+      [
+        "Krevety, očistené",
+        "120 g"
+      ],
+      [
+        "Cuketa",
+        "80 g"
+      ],
+      [
+        "Šalotka",
+        "25 g"
+      ],
+      [
+        "Suché biele víno",
+        "15 ml"
+      ],
+      [
+        "Zeleninový alebo rybací vývar",
+        "220 ml"
+      ],
+      [
+        "Parmezán",
+        "8 g"
+      ],
+      [
+        "Olivový olej",
+        "4 g"
+      ],
+      [
+        "Citrónová kôra",
+        "1 g"
+      ],
+      [
+        "Citrónová šťava",
+        "8 ml"
+      ],
+      [
+        "Petržlenová vňať",
+        "4 g"
+      ],
+      [
+        "Cesnak",
+        "1/2 strúčika"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Vývar zohrej a udržuj horúci. Šalotku a cesnak nadrobno nasekaj, cuketu nakrájaj na malé kocky.",
+      "Na oleji krátko zmäkni šalotku s cesnakom, pridaj suchú ryžu a 1 minútu ju premiešavaj.",
+      "Prilej víno a nechaj odpariť. Potom postupne prilievaj horúci vývar a často miešaj.",
+      "Po približne 10 minútach pridaj cuketu. Pokračuj, kým ryža nebude al dente, približne 17–19 minút.",
+      "Krevety opeč na samostatnej panvici 1–2 minúty z každej strany a vmiešaj ich do rizota.",
+      "Odstav, pridaj parmezán, citrónovú kôru a šťavu. Nechaj minútu odpočívať a podávaj s petržlenom."
+    ],
+    "source": "Inšpirované Petitchef · Shrimp and lemon risotto",
+    "sourceUrl": "https://en.petitchef.com/recipes/main-dish/shrimp-and-lemon-risotto-the-elegant-and-easy-to-prepare-first-course-fid-1582343",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 420,
+    "batchWeight": 420,
+    "nutritionStatus": "orientačne prepočítané z gramáže; ryža je uvedená v suchej hmotnosti"
+  },
+  {
+    "id": "savor-almond-cherry-low-sugar-granola",
+    "name": "Mandľová granola s višňami, kardamómom a kakaovými nibs",
+    "kcal": 91,
+    "p": 3.2,
+    "c": 12.1,
+    "f": 3.4,
+    "time": 35,
+    "tag": "Low Calorie",
+    "cats": [
+      "Breakfast",
+      "Snacks",
+      "Granola",
+      "Meal Prep"
+    ],
+    "img": "https://cdn.loveandlemons.com/wp-content/uploads/2020/01/granola.jpg",
+    "photo": "Love and Lemons · homemade granola",
+    "desc": "Chrumkavá granola s mandľami, višňami a kardamómom. Porcia je 25 g, aby sa dala jednoducho odvážiť ako topping.",
+    "ingredients": [
+      [
+        "Ovsené vločky",
+        "180 g"
+      ],
+      [
+        "Mandle, nasekané",
+        "25 g"
+      ],
+      [
+        "Tekvicové semienka",
+        "12 g"
+      ],
+      [
+        "Jablkové pyré bez cukru",
+        "60 g"
+      ],
+      [
+        "Javorový sirup",
+        "15 g"
+      ],
+      [
+        "Sušené višne",
+        "20 g"
+      ],
+      [
+        "Kakaové nibs",
+        "8 g"
+      ],
+      [
+        "Mletý kardamóm",
+        "1 g"
+      ],
+      [
+        "Škorica",
+        "1 g"
+      ],
+      [
+        "Soľ",
+        "štipka"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 160 °C a plech vylož papierom na pečenie.",
+      "Vločky zmiešaj s mandľami, tekvicovými semienkami, kardamómom, škoricou a soľou.",
+      "Pridaj jablkové pyré a javorový sirup. Dobre premiešaj, aby sa zmes rovnomerne obalila.",
+      "Rozprestri na plech v tenkej vrstve a peč 25–30 minút, počas pečenia raz premiešaj.",
+      "Po úplnom vychladnutí vmiešaj sušené višne a kakaové nibs. Odváž 25 g porcie."
+    ],
+    "source": "Vlastná ľahšia úprava inšpirovaná Love and Lemons · Homemade Granola",
+    "sourceUrl": "https://www.loveandlemons.com/granola/",
+    "yieldCount": 13,
+    "yieldUnit": "porcií po 25 g",
+    "portionGrams": 25,
+    "batchWeight": 325,
+    "nutritionStatus": "orientačne prepočítané z gramáže; 91 kcal na 25 g porciu, výsledok závisí od vysušenia"
+  },
+  {
+    "id": "savor-soft-high-protein-vanocka",
+    "name": "Mega vláčna tvarohovo-skyr vianočka s vanilkou a mandľami",
+    "kcal": 124,
+    "p": 5.1,
+    "c": 19.1,
+    "f": 2.6,
+    "time": 150,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Baking",
+      "Christmas",
+      "High Protein"
+    ],
+    "img": "https://www.protein.sk/imgs/2203.jpg",
+    "photo": "Protein.sk · braided Christmas vánočka",
+    "desc": "Mäkká, vláčna vianočka s tvarohom a skyrom priamo v ceste. Bez proteínového prášku; bielkoviny zvyšuje najmä tvaroh a skyr.",
+    "ingredients": [
+      [
+        "Hladká chlebová múka",
+        "230 g"
+      ],
+      [
+        "Jemný nízkotučný tvaroh",
+        "100 g"
+      ],
+      [
+        "Skyr biely",
+        "80 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "65 ml"
+      ],
+      [
+        "Maslo",
+        "18 g"
+      ],
+      [
+        "Cukor",
+        "25 g"
+      ],
+      [
+        "Čerstvé droždie",
+        "15 g"
+      ],
+      [
+        "Hrozienka",
+        "20 g"
+      ],
+      [
+        "Mandľové lupienky",
+        "8 g"
+      ],
+      [
+        "Citrónová kôra",
+        "2 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "2 g"
+      ],
+      [
+        "Vajce na potretie",
+        "1/2 ks"
+      ]
+    ],
+    "steps": [
+      "Mlieko zohrej na vlažnú teplotu, rozdrob doň droždie a pridaj lyžičku cukru. Nechaj 10–15 minút aktivovať.",
+      "Múku zmiešaj so zvyšným cukrom, soľou a citrónovou kôrou. Pridaj tvaroh, skyr, vajce, vanilku a kvások.",
+      "Vypracuj mäkké cesto. Postupne zapracuj zmäknuté maslo a mies 8–10 minút; ak je cesto veľmi lepivé, nechaj ho 10 minút odpočinúť, až potom jemne podsyp.",
+      "Vmiešaj hrozienka, prikry a nechaj kysnúť približne 60–75 minút, kým viditeľne zväčší objem.",
+      "Rozdeľ na tri pramene, upleť vianočku a prenes na plech. Nechaj ešte 25–35 minút podkysnúť.",
+      "Potri rozšľahaným vajcom, posyp mandľami a peč pri 170 °C približne 30–35 minút. Ak povrch tmavne príliš rýchlo, prikry ho papierom na pečenie.",
+      "Nechaj úplne vychladnúť pred krájaním, aby zostala vláčna a nedrobila sa."
+    ],
+    "source": "Vlastný recept SAVOR; technika kysnutého cesta inšpirovaná tradičnou vianočkou",
+    "sourceUrl": "https://www.protein.sk/predlzte-si-vianoce-vyskusajte-recept-na-zdravu-vianocku-726-clanok",
+    "yieldCount": 12,
+    "yieldUnit": "plátkov",
+    "portionGrams": 47,
+    "batchWeight": 564,
+    "nutritionStatus": "orientačne prepočítané z gramáže; bez proteínového prášku, makrá závisia od použitého tvarohu a skyru"
   }
 ]
