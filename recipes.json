@@ -3481,7 +3481,7 @@
       "Breakfast",
       "Creative Meals"
     ],
-    "img": "https://seaneenssunnysidekitchen.com/wp-content/uploads/2021/07/img_20210717_1527551684964573298118086.jpg?w=1024",
+    "img": "https://www.thespeckledpalate.com/wp-content/uploads/2026/06/Roasted-Grape-Bruschetta-Picture.jpg",
     "desc": "Sladké teplé hrozno s rozmarínom na slanom našľahanom feta kréme a chrumkavom chlebe.",
     "ingredients": [
       [
@@ -3528,9 +3528,9 @@
     "yieldUnit": "toastu",
     "portionGrams": 213,
     "batchWeight": 213,
-    "sourceUrl": "https://seaneenssunnysidekitchen.com/2021/07/",
+    "sourceUrl": "https://www.thespeckledpalate.com/roasted-grape-bruschetta/",
     "nutritionStatus": "orientačný výpočet podľa generických potravín",
-    "photo": "Seaneen’s Sunnyside Kitchen · real whipped feta and roasted grape crostini photograph"
+    "photo": "The Speckled Palate · real roasted grape bruschetta with whipped feta"
   },
   {
     "id": "hot-honey-halloumi-peach",
@@ -6145,7 +6145,7 @@
       "Single Serve",
       "Light & Fresh"
     ],
-    "img": "https://cdn-aboak.nitrocdn.com/QJsLnWfsWAiuukSIMowyVEHtotvSQZoR/assets/images/optimized/rev-ca18e1d/www.slenderkitchen.com/sites/default/files/styles/featured_square_1280/public/recipe_images/chicken-and-cauliflower-rice-bowls.jpg",
+    "img": "https://healthyfitnessmeals.com/wp-content/uploads/2023/06/Chipotle-chicken-rice-bowl-7-768x983.jpg",
     "desc": "Mexická miska s kuracím mäsom, karfiolovou ryžou, kukuricou, salsou a sviežim jogurtovým toppingom. Všetko pripravené ako jedna porcia.",
     "ingredients": [
       [
@@ -6192,13 +6192,13 @@
       "Jogurt premiešaj s limetkou, navrstvi na misku a dokonči fetou a koriandrom."
     ],
     "source": "Adaptované podľa Slender Kitchen · Chicken and Cauliflower Rice Bowls; postup upravený na 1 porciu",
-    "sourceUrl": "https://www.slenderkitchen.com/recipe/rice-bowl-recipes",
+    "sourceUrl": "https://healthyfitnessmeals.com/chipotle-chicken-rice-bowl/",
     "yieldCount": 1,
     "yieldUnit": "veľkej misky",
     "portionGrams": 393,
     "batchWeight": 393,
     "nutritionStatus": "Orientačný prepočet upravenej jednej porcie; kuracie mäso je vážené po tepelnej úprave.",
-    "photo": "Slender Kitchen · chicken and cauliflower rice bowl with corn and salsa"
+    "photo": "Healthy Fitness Meals · chipotle chicken with corn and cauliflower rice"
   },
   {
     "id": "mango-protein-smoothie-bowl",
