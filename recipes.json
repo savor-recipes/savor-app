@@ -20515,5 +20515,452 @@
     "sourceUrl": "https://www.bbcgoodfood.com/recipes/ricotta-fig-prosciutto-crostini",
     "nutritionStatus": "orientačný prepočet z uvedených gramáží",
     "photo": "BBC Good Food · ricotta, fig and prosciutto crostini"
+  },
+  {
+    "id": "savor-beef-prune-balsamic-celeriac",
+    "name": "Hovädzie na balzamiku so sušenými slivkami a zelerovým pyré",
+    "kcal": 378,
+    "p": 35,
+    "c": 32,
+    "f": 12,
+    "time": 55,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "European"
+    ],
+    "img": "https://www.cuisine-du-quotidien.fr/uploads/featured/boeuf-aux-pruneaux-a-lancienne-20260423121717.webp",
+    "desc": "Jemné hovädzie s červenou cibuľou, balzamikom, rozmarínom a kúskami sušených sliviek. Podávané s ľahkým zelerovo-zemiakovým pyré, ktoré krásne nasaje tmavú šťavu.",
+    "ingredients": [
+      [
+        "Chudé hovädzie na dusenie",
+        "130 g"
+      ],
+      [
+        "Sušené slivky bez kôstok",
+        "22 g"
+      ],
+      [
+        "Červená cibuľa",
+        "55 g"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Balzamikový ocot",
+        "12 ml"
+      ],
+      [
+        "Hovädzí vývar",
+        "100 ml"
+      ],
+      [
+        "Paradajkový pretlak",
+        "8 g"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Rozmarín",
+        "1 vetvička"
+      ],
+      [
+        "Tymián",
+        "1/2 ČL"
+      ],
+      [
+        "Zeler",
+        "130 g"
+      ],
+      [
+        "Zemiaky",
+        "70 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "25 ml"
+      ],
+      [
+        "Horčica dijonská",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "Hovädzie nakrájaj na menšie kocky, osušíš a opeč na rozpálenej panvici s olejom zo všetkých strán. Odlož bokom.",
+      "Do tej istej panvice pridaj červenú cibuľu a cesnak. Restuj do zmäknutia, vmiešaj pretlak a balzamikový ocot.",
+      "Vráť mäso, pridaj vývar, rozmarín a tymian. Prikry a na miernom ohni duste 35–45 minút, podľa druhu mäsa.",
+      "Pridaj nasekané sušené slivky a duste ďalších 8–10 minút, kým omáčka zhustne a mäso zmäkne.",
+      "Zeler a zemiaky uvar domäkka, sceď a roztlač s mliekom a dijonskou horčicou. Podávaj s hovädzím a slivkovou omáčkou."
+    ],
+    "source": "SAVOR – odľahčená inšpirácia hovädzím ragú so slivkami a balzamikom",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 440,
+    "batchWeight": 440,
+    "sourceUrl": "https://www.slimmingeats.com/blog/rich-beef-and-prune-stew-instant-pot-or-slow-cooker",
+    "nutritionStatus": "orientačný prepočet z gramáží; čas dusenia závisí od konkrétneho kusa mäsa",
+    "photo": "Cuisine du Quotidien · boeuf aux pruneaux"
+  },
+  {
+    "id": "savor-pistachio-orange-blossom-protein-loaf",
+    "name": "Pistáciový skyr loaf s pomarančovým kvetom a kardamómom",
+    "kcal": 149,
+    "p": 10.2,
+    "c": 18.5,
+    "f": 4.1,
+    "time": 50,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Baking",
+      "Loaf Cake",
+      "High Protein"
+    ],
+    "img": "https://www.revistasuplementacao.com.br/_client/materia/5ab3b74b852e5.jpg",
+    "desc": "Vláčny pistáciový loaf s jemnou vôňou pomarančového kvetu a kardamómu. Skyr a malé množstvo vanilkového proteínu zvýšia obsah bielkovín bez toho, aby koláč chutil ako proteínová tyčinka.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "105 g"
+      ],
+      [
+        "Ovsená múka",
+        "35 g"
+      ],
+      [
+        "Skyr biely",
+        "180 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Vaječný bielok",
+        "1 ks"
+      ],
+      [
+        "Vanilkový proteín",
+        "25 g"
+      ],
+      [
+        "Mleté pistácie",
+        "18 g"
+      ],
+      [
+        "Cukor",
+        "30 g"
+      ],
+      [
+        "Rep. olej",
+        "10 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "30 ml"
+      ],
+      [
+        "Prášok do pečiva",
+        "6 g"
+      ],
+      [
+        "Voda z pomarančových kvetov",
+        "1/2 ČL"
+      ],
+      [
+        "Kardamóm",
+        "1/4 ČL"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 170 °C a menšiu formu na loaf vylož papierom.",
+      "Skyr premiešaj s vajcom, bielkom, cukrom, olejom, mliekom a vodou z pomarančových kvetov.",
+      "V druhej miske spoj múku, ovsenú múku, proteín, mleté pistácie, kardamóm a prášok do pečiva.",
+      "Suchú zmes krátko vmiešaj do mokrej. Ak je cesto príliš husté, pridaj 1–2 PL mlieka.",
+      "Peč približne 35–40 minút. Nechaj úplne vychladnúť a nakrájaj na 10 normálnych plátkov."
+    ],
+    "source": "SAVOR – vlastná high-protein verzia pistáciového loafu",
+    "yieldCount": 10,
+    "yieldUnit": "plátkov",
+    "portionGrams": 48,
+    "batchWeight": 480,
+    "sourceUrl": "https://www.revistasuplementacao.com.br/impresso/detalhes/2766-suplementacao-gourmet-bolo-proteico-de-pistache.html",
+    "nutritionStatus": "orientačný prepočet z gramáží; proteínový prášok je doplnkový, nie hlavná surovina",
+    "photo": "Revista SuplementAção · pistachio protein cake"
+  },
+  {
+    "id": "savor-tahini-cocoa-marble-protein-loaf",
+    "name": "Mramorový tahini-kakaový protein loaf s kúskami horkej čokolády",
+    "kcal": 158,
+    "p": 10.1,
+    "c": 19,
+    "f": 4.6,
+    "time": 55,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Baking",
+      "Loaf Cake",
+      "High Protein"
+    ],
+    "img": "https://www.gzrecipes.com/content/uploads/sites/6/2025/12/Plumcake-com-tahine-e-cacau_028-7-69468784410872-19874875.jpg",
+    "desc": "Jemne orieškový sezamový základ s kakaovým mramorovaním, kvapkou javorového sirupu a kúskami horkej čokolády. Chuťou pripomína halvu v čokoládovom koláči.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "105 g"
+      ],
+      [
+        "Ovsená múka",
+        "30 g"
+      ],
+      [
+        "Skyr biely",
+        "180 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Vaječný bielok",
+        "1 ks"
+      ],
+      [
+        "Vanilkový proteín",
+        "25 g"
+      ],
+      [
+        "Tahini",
+        "18 g"
+      ],
+      [
+        "Kakao",
+        "12 g"
+      ],
+      [
+        "Javorový sirup",
+        "20 g"
+      ],
+      [
+        "Horká čokoláda 70 %",
+        "12 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "35 ml"
+      ],
+      [
+        "Prášok do pečiva",
+        "6 g"
+      ],
+      [
+        "Vanilka",
+        "1 ČL"
+      ],
+      [
+        "Štipka soli",
+        "1"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 170 °C a formu vylož papierom na pečenie.",
+      "Skyr, vajce, bielok, tahini, javorový sirup a vanilku vymiešaj dohladka.",
+      "Pridaj múku, ovsenú múku, proteín, prášok do pečiva a mlieko. Vymiešaj len krátko.",
+      "Približne tretinu cesta oddeľ a vmiešaj do nej kakao s 1–2 PL mlieka. Do svetlého cesta vmiešaj nasekanú čokoládu.",
+      "Do formy striedavo ukladaj svetlé a kakaové cesto a špajdľou vytvor mramorovanie. Peč 38–43 minút, nechaj úplne vychladnúť a rozdeľ na 10 plátkov."
+    ],
+    "source": "SAVOR – ľahšia high-protein variácia talianskeho tahini-kakaového plumcake",
+    "yieldCount": 10,
+    "yieldUnit": "plátkov",
+    "portionGrams": 49,
+    "batchWeight": 490,
+    "sourceUrl": "https://www.gzrecipes.com/pt/passionecooking/plumcake-com-tahine-e-cacau/",
+    "nutritionStatus": "orientačný prepočet z gramáží",
+    "photo": "GZ Recipes · tahini and cocoa plumcake"
+  },
+  {
+    "id": "savor-pumpkin-mocha-protein-loaf",
+    "name": "Tekvicový mocha loaf s horkou čokoládou a škoricou",
+    "kcal": 145,
+    "p": 10.5,
+    "c": 18,
+    "f": 3.8,
+    "time": 55,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Baking",
+      "Loaf Cake",
+      "High Protein"
+    ],
+    "img": "https://sheko.com/cdn/shop/articles/high-protein-pumpkin-bread-7652196.jpg?v=1766995039&width=1690",
+    "desc": "Mimoriadne vláčny tekvicový koláč s espressom, kakaom a kúskami horkej čokolády. Tekvicové pyré drží striedku šťavnatú, skyr a trochu proteínu pridajú bielkoviny.",
+    "ingredients": [
+      [
+        "Tekvicové pyré bez cukru",
+        "220 g"
+      ],
+      [
+        "Ovsená múka",
+        "75 g"
+      ],
+      [
+        "Hladká múka",
+        "35 g"
+      ],
+      [
+        "Skyr biely",
+        "100 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Vaječné bielky",
+        "60 g"
+      ],
+      [
+        "Čokoládový proteín",
+        "20 g"
+      ],
+      [
+        "Kakao",
+        "8 g"
+      ],
+      [
+        "Instantné espresso",
+        "2 g"
+      ],
+      [
+        "Horká čokoláda",
+        "12 g"
+      ],
+      [
+        "Javorový sirup",
+        "15 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "6 g"
+      ],
+      [
+        "Škorica",
+        "1 ČL"
+      ],
+      [
+        "Mletý zázvor",
+        "1/4 ČL"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 170 °C a formu na loaf vylož papierom.",
+      "Tekvicové pyré premiešaj so skyrom, vajcom, bielkami a javorovým sirupom.",
+      "V druhej miske spoj ovsenú a hladkú múku, proteín, kakao, espresso, prášok do pečiva a koreniny.",
+      "Suchú zmes vmiešaj do tekvicovej. Nakoniec pridaj nasekanú čokoládu.",
+      "Cesto nalej do formy a peč 40–45 minút. Nechaj úplne vychladnúť, aby sa striedka spevnila, a rozdeľ na 10 plátkov."
+    ],
+    "source": "SAVOR – vlastná high-protein variácia tekvicového mocha loafu",
+    "yieldCount": 10,
+    "yieldUnit": "plátkov",
+    "portionGrams": 55,
+    "batchWeight": 550,
+    "sourceUrl": "https://app.samsungfood.com/recipes/107018b3e9ae48a72f8b83b6bb9192401be",
+    "nutritionStatus": "orientačný prepočet z gramáží",
+    "photo": "SHEKO · high protein pumpkin bread"
+  },
+  {
+    "id": "savor-black-sesame-pear-earl-grey-loaf",
+    "name": "Čierny sezamový loaf s hruškou a Earl Grey",
+    "kcal": 152,
+    "p": 9.4,
+    "c": 21,
+    "f": 4.2,
+    "time": 55,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Baking",
+      "Loaf Cake",
+      "High Protein"
+    ],
+    "img": "https://cdn.snapdish.jp/photo/dish/63241e2098716c57e0d23374/resize/960.webp",
+    "desc": "Jemne orieškový čierny sezam, voňavý čaj Earl Grey a šťavnatá hruška. Neobvyklý elegantný loaf s jogurtovým základom a bielkovinami zo skyru a vanilkového proteínu.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "105 g"
+      ],
+      [
+        "Ovsená múka",
+        "30 g"
+      ],
+      [
+        "Skyr biely",
+        "180 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Vaječný bielok",
+        "1 ks"
+      ],
+      [
+        "Vanilkový proteín",
+        "20 g"
+      ],
+      [
+        "Hruška",
+        "130 g"
+      ],
+      [
+        "Čierny sezam",
+        "12 g"
+      ],
+      [
+        "Cukor",
+        "25 g"
+      ],
+      [
+        "Rep. olej",
+        "10 g"
+      ],
+      [
+        "Silný Earl Grey čaj, vychladnutý",
+        "40 ml"
+      ],
+      [
+        "Prášok do pečiva",
+        "6 g"
+      ],
+      [
+        "Vanilka",
+        "1 ČL"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 170 °C a formu vylož papierom na pečenie. Earl Grey priprav silnejší a nechaj vychladnúť.",
+      "Hrušku ošúp, odstráň jadrovník a nakrájaj na malé kocky. Čierny sezam krátko nasucho opraž a časť rozdrv.",
+      "Skyr vymiešaj s vajcom, bielkom, cukrom, olejom, vanilkou a čajom.",
+      "Pridaj múku, ovsenú múku, proteín, sezam a prášok do pečiva. Krátko premiešaj a zľahka vmiešaj hrušku.",
+      "Peč 38–45 minút, podľa vlhkosti hrušky. Nechaj úplne vychladnúť a nakrájaj na 10 plátkov."
+    ],
+    "source": "SAVOR – vlastná high-protein variácia hruškovo-čajového loafu",
+    "yieldCount": 10,
+    "yieldUnit": "plátkov",
+    "portionGrams": 52,
+    "batchWeight": 520,
+    "sourceUrl": "https://snapdish.jp/d/qrLbGa",
+    "nutritionStatus": "orientačný prepočet z gramáží",
+    "photo": "Snapdish · pear and Earl Grey pound cake"
   }
 ]
