@@ -21878,7 +21878,7 @@
       "Loaf Cake",
       "Low Calorie"
     ],
-    "img": "https://prod-coeliac-media.s3.eu-west-2.amazonaws.com/recipes/gluten-free-low-cal-lemon-poppyseed-loaf/conversions/PsCCEyB7cAOhefnKJDzBvFv3Q3MceAvTKPdgLmgv-webp.webp",
+    "img": "https://images.squarespace-cdn.com/content/v1/667d49ef3cf70358d0d4ee29/66899142-d429-4323-b6a9-289caf1434c9/Product-59-lemon-poppy-seed-regular.jpg",
     "desc": "Ľahký, mäkký citrónový loaf s gréckym jogurtom, makom a sviežou citrónovou vôňou. Bez ťažkej maslovej polevy.",
     "ingredients": [
       [
@@ -21925,7 +21925,7 @@
     "batchWeight": 580,
     "sourceUrl": "https://www.coeliacsanctuary.co.uk/recipe/gluten-free-low-cal-lemon-poppyseed-loaf",
     "nutritionStatus": "orientačné hodnoty podľa pôvodného receptu; sladidlo bez energetickej hodnoty",
-    "photo": "Coeliac Sanctuary · Gluten Free Low Cal Lemon Poppyseed Loaf"
+    "photo": "Chamomile Living · lemon poppy seed loaf"
   },
   {
     "id": "savor-plum-almond-cardamom-loaf",
@@ -22261,6 +22261,6 @@
     "batchWeight": 780,
     "sourceUrl": "https://eetse.nl/recepten/34/sinaasappel-olijfolie-cake-met-een-vleugje-vijfkruidenpoeder",
     "nutritionStatus": "orientačný prepočet z gramáží; použitý erytritol a 70 % čokoláda",
-    "photo": "Eetse · Sinaasappel-Olijfolie Cake"
+    "photo": "Eetse · Orange olive oil cake"
   }
 ]
