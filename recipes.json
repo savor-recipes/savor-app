@@ -2314,7 +2314,6 @@
       "Creative Meals",
       "High Protein"
     ],
-    "img": "https://media-assets.lacucinaitaliana.it/photos/646cb6e2735dd5efb2d4f9d0/1%3A1/w_640%2Cc_limit/1093570584",
     "desc": "Kuracie kúsky v jemnej jogurtovo-horčicovej omáčke s ryžou.",
     "ingredients": [
       [
@@ -2358,13 +2357,11 @@
       "Pridaj kôpor a podávaj s ryžou. Rozdeľ na dve rovnaké porcie."
     ],
     "source": "SAVOR photo source · Waiterio",
-    "sourceUrl": "https://www.lacucinaitaliana.it/news/cucina/ricette-secondi-piatti-di-pollo/",
     "yieldCount": 2,
     "yieldUnit": "porcií",
     "portionGrams": 301,
     "batchWeight": 602,
-    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
-    "photo": "La Cucina Italiana · real chicken in creamy dill sauce"
+    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín"
   },
   {
     "id": "raspberry-protein-cheesecake",
@@ -11756,7 +11753,7 @@
     "yieldUnit": "pohára",
     "portionGrams": 211,
     "batchWeight": 211,
-    "sourceUrl": "https://thefeedfeed.com/healthy_belly/blueberry-overnight-oats",
+    "sourceUrl": "",
     "nutritionStatus": "Orientačný odhad podľa uvedenej gramáže a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
     "photo": "The Feedfeed · real chocolate chia pudding with cherries"
   },
@@ -24136,9 +24133,6 @@
       "Mini dezerty",
       "High Protein"
     ],
-    "img": "https://poppyskillet.com/assets/images/1772640926564-s4vzyiko.webp",
-    "photo": "Poppy's Skillet · Mini cheesecakes",
-    "sourceUrl": "https://poppyskillet.com/recipes/housewarming-mini-cheesecakes",
     "desc": "Malé pečené cheesecaky s jemným tvarohovo-jogurtovým krémom, malinami a tenkým kakaovým sušienkovým základom. Sú krémové, svieže a ideálne ku káve.",
     "ingredients": [
       [
@@ -24839,9 +24833,6 @@
       "High Protein",
       "Meal Prep"
     ],
-    "img": "https://www.quaker.co.uk/prod/s3fs-public/2023-11/fetaquiche-10-2.jpg",
-    "photo": "Quaker · Feta, Red Onion and Seaweed Crustless Quiche Muffins",
-    "sourceUrl": "https://www.quaker.co.uk/recipes/feta-red-onion-and-seaweed-crustless-quiche",
     "desc": "Malé nadýchané quiche muffiny so špenátom, fetou a jemne sladkastou červenou cibuľkou. Bez klasického cesta, ale s trochou ovsených vločiek pre pevnejšiu a príjemnejšiu štruktúru. Výborné na raňajky aj do slanej krabičky.",
     "ingredients": [
       [
@@ -24921,9 +24912,6 @@
       "High Protein",
       "Meal Prep"
     ],
-    "img": "https://www.weightwatchers.com/ch-fr/recipe/quiche-lorraine-light/5a0c105f91c8ec4ae3e40484",
-    "photo": "WW · Quiche Lorraine Light",
-    "sourceUrl": "https://www.weightwatchers.com/ch-fr/recipe/quiche-lorraine-light/5a0c105f91c8ec4ae3e40484",
     "desc": "Ľahšia quiche Lorraine s tenkým, jemne chrumkavým ovseným korpusom a krémovou plnkou z cottage syra, vajec, morčacej šunky, póru a trochy syra. Cesto je iba na spodku a po bokoch, takže si zachová príjemnú quiche štruktúru bez ťažkého maslového základu.",
     "ingredients": [
       [
