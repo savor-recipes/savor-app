@@ -27239,7 +27239,10 @@
     "portionGrams": 470,
     "batchWeight": 470,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín.",
+    "img": "https://images.lecker.de/superkraftigendes-quinoa-porridge,id=abe60b05,b=lecker,w=1200,rm=sk.jpeg",
+    "photo": "LECKER · quinoa porridge s malinami a vanilkou (fotografia House of Food / Bauer Food Experts)",
+    "sourceUrl": "https://www.lecker.de/superkraeftigendes-quinoa-porridge-80301.html"
   },
   {
     "id": "savor-poppy-cherry-quinoa-pudding",
@@ -27391,7 +27394,10 @@
     "portionGrams": 64,
     "batchWeight": 770,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín.",
+    "img": "https://www.zuckerzimtundliebe.de/wp-content/uploads/2021/08/Mohnschnecken-4-500x500.jpg",
+    "photo": "Zucker, Zimt und Liebe · domáce makové kysnuté slimáky",
+    "sourceUrl": "https://www.zuckerzimtundliebe.de/2021/08/liebstes-mohnschnecken-rezept/"
   },
   {
     "id": "savor-mini-walnut-yeast-buns",
@@ -27616,7 +27622,10 @@
     "portionGrams": 75,
     "batchWeight": 600,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín.",
+    "img": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/1_1/public/2024-10/schwedische_mandeltorte_1.jpg?h=40d362f1&itok=iJltCeDq",
+    "photo": "Einfach Backen · švédska mandľová torta",
+    "sourceUrl": "https://www.einfachbacken.de/rezepte/schwedische-mandeltorte-schmeckt-nach-sommer-bullerbue"
   },
   {
     "id": "savor-swedish-meatballs-potato-lingonberry",
@@ -28210,7 +28219,10 @@
     "portionGrams": 50,
     "batchWeight": 300,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín.",
+    "img": "https://assets.bonappetit.com/photos/5cad1cb59e173502696aeab9/1:1/w_2560,c_limit/muhammara.jpg",
+    "photo": "Bon Appétit · muhammara s vlašskými orechmi (foto Alex Lau)",
+    "sourceUrl": "https://www.bonappetit.com/recipe/muhammara-recipe"
   },
   {
     "id": "savor-whipped-feta-honey-thyme",
