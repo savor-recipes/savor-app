@@ -6007,7 +6007,10 @@
     "yieldUnit": "dezertnej misky",
     "portionGrams": 278,
     "batchWeight": 278,
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; pri inom cream cheese alebo proteíne sa hodnoty zmenia."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; pri inom cream cheese alebo proteíne sa hodnoty zmenia.",
+    "img": "https://res.cloudinary.com/solin-fitness/image/upload/c_scale%2Cw_500%2Cq_auto%2Cf_auto/single-meal-images/iupe9zw5phvqz7ablnid",
+    "photo": "Solin · Creamy Chocolate Protein Cheesecake Bowl",
+    "sourceUrl": "https://www.solin.stream/recipes/243007/creamy-chocolate-protein-cheesecake-bowl"
   },
   {
     "id": "bakeswitha-chocolate-brownie-mug",
@@ -22958,7 +22961,10 @@
     "yieldUnit": "pizze",
     "portionGrams": 230,
     "batchWeight": 230,
-    "nutritionStatus": "orientačný prepočet z gramáží; tortilla a mozzarella sa líšia podľa značky"
+    "nutritionStatus": "orientačný prepočet z gramáží; tortilla a mozzarella sa líšia podľa značky",
+    "img": "https://www.santamariaworld.com/optimized/recipe-medium/globalassets/_recipes/tex-mex/margherita.jpg",
+    "photo": "Santa Maria · Tortillapizza Margherita",
+    "sourceUrl": "https://www.santamariaworld.com/nl-be/recepten/tortillapizza-margherita/"
   },
   {
     "id": "savor-italian-tomato-ricotta-pasta",
