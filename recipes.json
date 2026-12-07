@@ -25003,5 +25003,207 @@
     "portionGrams": 0,
     "batchWeight": 0,
     "nutritionStatus": "Orientačný odhad približne 215 kcal na 1/6 quiche pri použití nízkotučného cottage, light syra a uvedených gramáží. Skutočná hodnota závisí od značiek surovín."
+  },
+  {
+    "id": "savor-spinach-feta-sundried-tomato-quiche",
+    "name": "Špenátová quiche s fetou a sušenými paradajkami",
+    "kcal": 190,
+    "p": 14,
+    "c": 22,
+    "f": 6,
+    "time": 65,
+    "tag": "Obedy a večere",
+    "cats": [
+      "Slané jedlá",
+      "Obed",
+      "Večera",
+      "Quiche",
+      "Vegetariánske",
+      "Stredomorská kuchyňa",
+      "Meal Prep"
+    ],
+    "img": "https://www.kuechengoetter.de/uploads/media/630x630/09/69999-spinat-quiche-mit-feta.jpg?v=1-0",
+    "photo": "Küchengötter · Spinat-Quiche mit Feta",
+    "sourceUrl": "https://www.kuechengoetter.de/rezepte/spinat-quiche-mit-feta-76545",
+    "desc": "Stredomorsky ladená quiche so špenátom, fetou, sušenými paradajkami a olivami. Tenký ovsený korpus a krémová vajíčkovo-cottage plnka.",
+    "ingredients": [
+      [
+        "Jemná ovsená múka",
+        "85 g"
+      ],
+      [
+        "Hladká špaldová múka",
+        "25 g"
+      ],
+      [
+        "Grécky jogurt 0–2 %",
+        "55 g"
+      ],
+      [
+        "Olivový olej",
+        "8 g"
+      ],
+      [
+        "Studená voda",
+        "15–25 ml"
+      ],
+      [
+        "Soľ do cesta",
+        "1 g"
+      ],
+      [
+        "Vajcia do plnky",
+        "2 ks"
+      ],
+      [
+        "Vaječné bielky",
+        "100 g"
+      ],
+      [
+        "Cottage cheese",
+        "160 g"
+      ],
+      [
+        "Light feta",
+        "45 g"
+      ],
+      [
+        "Baby špenát",
+        "100 g"
+      ],
+      [
+        "Sušené paradajky, osušené",
+        "30 g"
+      ],
+      [
+        "Čierne olivy",
+        "15 g"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Sušené oregano",
+        "1 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C. Ovsenú a špaldovú múku premiešaj so soľou. Pridaj jogurt a olej, potom po lyžiciach studenú vodu a vypracuj mäkké cesto.",
+      "Cesto rozvaľkaj medzi dvoma papiermi na pečenie, prenes do formy s priemerom približne 22 cm a vytvaruj tenké dno aj nízke okraje. Popichaj vidličkou a predpeč 10–12 minút.",
+      "Špenát krátko podus na nepriľnavej panvici s cesnakom, kým zvädne. Nechaj mierne vychladnúť a ak pustil vodu, zľahka ho vyžmýkaj. Sušené paradajky a olivy nakrájaj.",
+      "Cottage rozmixuj dohladka s vajcami a bielkami. Ochuť oreganom a korením. Primiešaj špenát, paradajky, olivy a rozdrobenú fetu.",
+      "Plnku rozotri na predpečený korpus a peč 30–35 minút, kým je stred pevný a povrch jemne zlatistý.",
+      "Pred krájaním nechaj quiche aspoň 15 minút odpočívať. Rozdeľ na 6 porcií."
+    ],
+    "source": "SAVOR – ľahšia úprava inšpirovaná Küchengötter",
+    "yieldCount": 6,
+    "yieldUnit": "porcií",
+    "portionGrams": 0,
+    "batchWeight": 0,
+    "nutritionStatus": "Orientačný odhad približne 190 kcal na porciu pri 6 porciách; skutočná hodnota závisí od použitých syrov a cottage."
+  },
+  {
+    "id": "savor-caramelized-onion-goat-cheese-quiche",
+    "name": "Quiche s karamelizovanou cibuľkou a kozím syrom",
+    "kcal": 205,
+    "p": 13,
+    "c": 23,
+    "f": 8,
+    "time": 75,
+    "tag": "Obedy a večere",
+    "cats": [
+      "Slané jedlá",
+      "Obed",
+      "Večera",
+      "Quiche",
+      "Vegetariánske",
+      "Francúzska kuchyňa",
+      "Meal Prep"
+    ],
+    "img": "https://www.amummytoo.co.uk/wp-content/uploads/2022/07/caramelised-onion-and-goats-cheese-tart-2.jpg",
+    "photo": "A Mummy Too · Caramelised Onion and Goat Cheese Tart",
+    "sourceUrl": "https://www.amummytoo.co.uk/caramelised-onion-and-goats-cheese-tart/",
+    "desc": "Jemne sladkastá pomaly karamelizovaná cibuľka sa spája s výrazným kozím syrom a krémovou vajíčkovou plnkou. Tenký ovsený korpus odľahčuje klasický maslový základ.",
+    "ingredients": [
+      [
+        "Jemná ovsená múka",
+        "85 g"
+      ],
+      [
+        "Hladká špaldová múka",
+        "25 g"
+      ],
+      [
+        "Grécky jogurt 0–2 %",
+        "55 g"
+      ],
+      [
+        "Olivový olej",
+        "8 g"
+      ],
+      [
+        "Studená voda",
+        "15–25 ml"
+      ],
+      [
+        "Soľ do cesta",
+        "1 g"
+      ],
+      [
+        "Vajcia do plnky",
+        "2 ks"
+      ],
+      [
+        "Vaječné bielky",
+        "100 g"
+      ],
+      [
+        "Cottage cheese",
+        "150 g"
+      ],
+      [
+        "Čerstvý kozí syr",
+        "40 g"
+      ],
+      [
+        "Žltá cibuľa",
+        "280 g"
+      ],
+      [
+        "Balzamikový ocot",
+        "8 ml"
+      ],
+      [
+        "Tymián",
+        "1 g"
+      ],
+      [
+        "Dijonská horčica",
+        "5 g"
+      ],
+      [
+        "Čierne korenie a soľ",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C. Ovsenú a špaldovú múku premiešaj so soľou. Pridaj jogurt a olej, potom po lyžiciach studenú vodu a vypracuj mäkké cesto.",
+      "Cesto rozvaľkaj medzi dvoma papiermi na pečenie, prenes do formy s priemerom približne 22 cm a vytvaruj tenké dno aj nízke okraje. Popichaj vidličkou a predpeč 10–12 minút.",
+      "Cibuľu nakrájaj na tenké polmesiačiky. Na nepriľnavej panvici ju pomaly opekaj na miernom ohni s 2–3 lyžicami vody približne 18–25 minút. Keď zmäkne a zozlatne, pridaj balzamikový ocot a tymián a nechaj odpariť.",
+      "Cottage rozmixuj dohladka s vajcami, bielkami a horčicou. Ochuť korením a trochou soli. Primiešaj väčšinu vychladnutej cibule.",
+      "Plnku nalej na predpečený korpus, navrch rozlož zvyšnú cibuľu a nadrob kozí syr.",
+      "Peč 30–35 minút, kým je stred pevný a povrch jemne zlatistý. Pred krájaním nechaj aspoň 15 minút odpočívať. Rozdeľ na 6 porcií."
+    ],
+    "source": "SAVOR – ľahšia úprava inšpirovaná A Mummy Too",
+    "yieldCount": 6,
+    "yieldUnit": "porcií",
+    "portionGrams": 0,
+    "batchWeight": 0,
+    "nutritionStatus": "Orientačný odhad približne 205 kcal na porciu pri 6 porciách; skutočná hodnota závisí od použitých syrov a cottage."
   }
 ]
