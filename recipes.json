@@ -15662,5 +15662,497 @@
     "sourceUrl": "https://www.plnielanu.sk/fotorecept-tradicny-bryndzovy-podplamennik/",
     "nutritionStatus": "orientačný výpočet na 1 zo 4 kusov; závisí od tuku bryndze a slaniny",
     "photo": "RECEPTY.sk · traditional Slovak podplamenník"
+  },
+  {
+    "id": "savor-italian-tomato-chicken-gnocchi",
+    "name": "Talianske paradajkovo-smotanové gnocchi s kuracím a špenátom",
+    "kcal": 389,
+    "p": 39.1,
+    "c": 43.2,
+    "f": 7.8,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Creative Meals",
+      "Dinner",
+      "High Protein",
+      "Talianska kuchyňa"
+    ],
+    "img": "https://production-media.gousto.co.uk/cms/mood-image/2032---10-Min-Creamy-Tomato--Chicken-Gnocchi-0086-1638875810949-x700.jpg",
+    "desc": "Mäkké zemiakové gnocchi v paradajkovej omáčke zjemnenej skyrom, s kuracím mäsom, špenátom a trochou parmezánu. Jedna panvica, veľa chuti a žiadna ťažká smotanová omáčka.",
+    "ingredients": [
+      [
+        "Zemiakové gnocchi",
+        "100 g"
+      ],
+      [
+        "Kuracie prsia, surové",
+        "120 g"
+      ],
+      [
+        "Cherry paradajky",
+        "100 g"
+      ],
+      [
+        "Passata",
+        "80 g"
+      ],
+      [
+        "Skyr biely",
+        "45 g"
+      ],
+      [
+        "Baby špenát",
+        "40 g"
+      ],
+      [
+        "Parmezán",
+        "7 g"
+      ],
+      [
+        "Sušené paradajky, scedené",
+        "8 g"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Olivový olej",
+        "2 g"
+      ],
+      [
+        "Oregano",
+        "podľa chuti"
+      ],
+      [
+        "Bazalka",
+        "podľa chuti"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Kuracie mäso nakrájaj na kúsky, okoreň a opeč na panvici s olejom. Keď je hotové, odlož ho bokom.",
+      "Do panvice pridaj cesnak a nasekané sušené paradajky. Krátko opeč, pridaj passatu, cherry paradajky a oregano.",
+      "Prilej 50–70 ml vody, pridaj gnocchi a prikry. Varte podľa návodu na obale, zvyčajne 4–6 minút, kým zmäknú.",
+      "Vmiešaj špenát a vráť kuracie mäso. Panvicu odstav z ohňa a až potom vmiešaj skyr, aby sa omáčka nezrazila.",
+      "Dokonči parmezánom a čerstvou bazalkou."
+    ],
+    "source": "SAVOR – odľahčená talianska inšpirácia",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 510,
+    "batchWeight": 510,
+    "sourceUrl": "https://www.gousto.co.uk/cookbook/recipes/creamy-tomato-chicken-gnocchi",
+    "nutritionStatus": "orientačný výpočet podľa gramáží; závisí od značky gnocchi a skyru",
+    "photo": "Gousto · creamy tomato chicken gnocchi"
+  },
+  {
+    "id": "savor-ricotta-tomato-bruschetta",
+    "name": "Bruschetta s ricottou, marinovanými paradajkami a bazalkou",
+    "kcal": 286,
+    "p": 15.8,
+    "c": 39.1,
+    "f": 7.2,
+    "time": 15,
+    "tag": "Light Meal",
+    "cats": [
+      "Lunch",
+      "Snack",
+      "Talianska kuchyňa"
+    ],
+    "img": "https://oilandvinegarusa.com/cdn/shop/articles/Bruschetta_8ac0f5e5-aa21-40ed-99cb-af29af9ebb4b.jpg?v=1742223136&width=1360",
+    "desc": "Chrumkavý opečený chlieb s ľahkou ricottou a šťavnatými paradajkami marinovanými s bazalkou, cesnakom a balzamikom. Výborné ako ľahký obed alebo večera s veľkým šalátom.",
+    "ingredients": [
+      [
+        "Celozrnný kváskový chlieb",
+        "75 g"
+      ],
+      [
+        "Ricotta",
+        "55 g"
+      ],
+      [
+        "Cherry paradajky",
+        "150 g"
+      ],
+      [
+        "Cesnak",
+        "1/2 strúčika"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Balzamikový ocot",
+        "8 ml"
+      ],
+      [
+        "Čerstvá bazalka",
+        "5 g"
+      ],
+      [
+        "Citrónová kôra",
+        "podľa chuti"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Paradajky nakrájaj na malé kúsky. Zmiešaj ich s nasekanou bazalkou, balzamikom, olejom, soľou a korením. Nechaj 5–10 minút marinovať.",
+      "Chlieb opeč na suchej panvici alebo v hriankovači dozlatista.",
+      "Ricottu premiešaj s trochou citrónovej kôry, čiernym korením a štipkou soli.",
+      "Opečený chlieb potri ricottou a navrch rozlož marinované paradajky aj šťavu z misky.",
+      "Dokonči bazalkou a podávaj ihneď, aby chlieb zostal chrumkavý."
+    ],
+    "source": "SAVOR – talianska inšpirácia",
+    "yieldCount": 1,
+    "yieldUnit": "porcie (2 bruschetty)",
+    "portionGrams": 316,
+    "batchWeight": 316,
+    "sourceUrl": "https://oilandvinegarusa.com/blogs/recipes/tomato-basil-bruschetta",
+    "nutritionStatus": "orientačný výpočet podľa gramáží; závisí od chleba a ricotty",
+    "photo": "Oil & Vinegar USA · tomato basil ricotta bruschetta"
+  },
+  {
+    "id": "savor-greek-chicken-tzatziki-bowl",
+    "name": "Grécka kuracia miska s tzatziki, zemiakmi a fetou",
+    "kcal": 392,
+    "p": 42.5,
+    "c": 37.8,
+    "f": 9.6,
+    "time": 30,
+    "tag": "High Protein",
+    "cats": [
+      "Creative Meals",
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Grécka kuchyňa"
+    ],
+    "img": "https://img.hellofresh.com/hellofresh_s3/image/5de10878682e9f450908ba35-4292f4fe.jpg",
+    "desc": "Gyros korenené kuracie kúsky, chrumkavé zemiaky, paradajky, uhorka a svieže domáce tzatziki. Trocha fety dodá slanú chuť, takže jej netreba veľa.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "130 g"
+      ],
+      [
+        "Zemiaky",
+        "150 g"
+      ],
+      [
+        "Grécky jogurt 0–2 %",
+        "80 g"
+      ],
+      [
+        "Uhorka",
+        "80 g"
+      ],
+      [
+        "Paradajka",
+        "100 g"
+      ],
+      [
+        "Feta",
+        "15 g"
+      ],
+      [
+        "Červená cibuľa",
+        "20 g"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Citrónová šťava",
+        "10 ml"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Sušené oregano",
+        "podľa chuti"
+      ],
+      [
+        "Mletá paprika",
+        "podľa chuti"
+      ],
+      [
+        "Kôpor",
+        "podľa chuti"
+      ],
+      [
+        "Soľ a korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Zemiaky nakrájaj na mesiačiky, premiešaj s polovicou oleja, paprikou, oreganom a soľou. Peč v air fryeri pri 190–200 °C približne 15–20 minút.",
+      "Kuracie mäso nakrájaj na kúsky a ochuť oreganom, paprikou, cesnakom, soľou a korením. Opeč na panvici na zvyšnom oleji, kým je úplne prepečené.",
+      "Uhorku nastrúhaj a vytlač z nej prebytočnú vodu. Zmiešaj s jogurtom, citrónovou šťavou, kôprom a trochou cesnaku.",
+      "Do misky daj zemiaky, kuracie mäso, nakrájanú paradajku, uhorku a cibuľu.",
+      "Pridaj tzatziki a rozdrobenú fetu. Podávaj s citrónom."
+    ],
+    "source": "SAVOR – odľahčená grécka inšpirácia",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 623,
+    "batchWeight": 623,
+    "sourceUrl": "https://www.hellofresh.at/recipes/gyros-mit-griechischem-salat-5de10878682e9f450908ba35",
+    "nutritionStatus": "orientačný výpočet podľa gramáží; závisí od fety a jogurtu",
+    "photo": "HelloFresh · gyros with Greek salad, tzatziki and potatoes"
+  },
+  {
+    "id": "savor-greek-lemon-chicken-orzo",
+    "name": "Grécke citrónové orzo s kuracím, olivami a fetou",
+    "kcal": 384,
+    "p": 38.2,
+    "c": 42.4,
+    "f": 8.3,
+    "time": 30,
+    "tag": "High Protein",
+    "cats": [
+      "Creative Meals",
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Grécka kuchyňa"
+    ],
+    "img": "https://cdn.pinrezepte.de/images/f37a26d9-ce33-4ce1-ad9a-4f5be7e3455e_U3_370845b8.webp",
+    "desc": "Jednohrncové orzo s kuracím mäsom, paradajkami, olivami, citrónom a trochou fety. Inšpirované gréckymi chuťami – oregano, cesnak a citrón robia väčšinu práce.",
+    "ingredients": [
+      [
+        "Orzo cestovina, suchá",
+        "42 g"
+      ],
+      [
+        "Kuracie prsia, surové",
+        "120 g"
+      ],
+      [
+        "Cherry paradajky",
+        "100 g"
+      ],
+      [
+        "Kalamata olivy",
+        "10 g"
+      ],
+      [
+        "Feta",
+        "15 g"
+      ],
+      [
+        "Cibuľa",
+        "25 g"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Kurací vývar, nízkoslaný",
+        "150 ml"
+      ],
+      [
+        "Citrónová šťava",
+        "12 ml"
+      ],
+      [
+        "Olivový olej",
+        "2 g"
+      ],
+      [
+        "Oregano",
+        "podľa chuti"
+      ],
+      [
+        "Petržlenová vňať",
+        "5 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Kuracie mäso nakrájaj na kúsky, okoreň oreganom a korením a krátko opeč na oleji. Odlož bokom.",
+      "Na tej istej panvici zmäkni cibuľu a cesnak. Prisyp suché orzo a premiešaj.",
+      "Prilej vývar, pridaj paradajky a var na miernom ohni podľa návodu na cestoviny, občas premiešaj. Ak treba, pridaj trochu vody.",
+      "Keď je orzo mäkké a tekutina takmer vsiaknutá, vmiešaj kuracie mäso, olivy a citrónovú šťavu.",
+      "Odstav, posyp fetou a petržlenovou vňaťou. Podávaj s čerstvou citrónovou kôrou."
+    ],
+    "source": "SAVOR – odľahčená grécka inšpirácia",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 490,
+    "batchWeight": 490,
+    "sourceUrl": "https://pinrezepte.de/einfaches-one-pot-greek-orzo-mit-hahnchen-rezept/",
+    "nutritionStatus": "orientačný výpočet podľa gramáží; orzo je uvedené v suchej hmotnosti",
+    "photo": "Pinrezepte · one-pot Greek chicken orzo"
+  },
+  {
+    "id": "savor-spanish-gambas-al-ajillo",
+    "name": "Španielske gambas al ajillo s cesnakom, chilli a petržlenom",
+    "kcal": 329,
+    "p": 34.6,
+    "c": 30.2,
+    "f": 8.1,
+    "time": 15,
+    "tag": "High Protein",
+    "cats": [
+      "Creative Meals",
+      "Dinner",
+      "High Protein",
+      "Spanish cuisine"
+    ],
+    "img": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/recipe_pics_v2/medium/spanish_garlic_shrimp.jpg",
+    "desc": "Šťavnaté krevety v intenzívnom cesnakovo-paprikovom oleji s chilli, citrónom a petržlenom. Malý kúsok opečeného chleba je ideálny na vytretie omáčky.",
+    "ingredients": [
+      [
+        "Krevety, očistené a surové",
+        "150 g"
+      ],
+      [
+        "Celozrnný kváskový chlieb",
+        "45 g"
+      ],
+      [
+        "Olivový olej",
+        "5 g"
+      ],
+      [
+        "Cesnak",
+        "2 strúčiky"
+      ],
+      [
+        "Údená paprika",
+        "1 g"
+      ],
+      [
+        "Chilli vločky",
+        "podľa chuti"
+      ],
+      [
+        "Citrónová šťava",
+        "8 ml"
+      ],
+      [
+        "Petržlenová vňať",
+        "6 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Chlieb opeč nasucho dozlatista.",
+      "Na malej panvici zohrej olej na miernom ohni. Pridaj na plátky nakrájaný cesnak a chilli a krátko zahrievaj, aby cesnak voňal, nie zhnedol.",
+      "Pridaj krevety, údenú papriku a korenie. Opekaj približne 1–2 minúty z každej strany, kým budú nepriehľadné a prepečené.",
+      "Pridaj citrónovú šťavu a nasekanú petržlenovú vňať. Premiešaj a ihneď odstav.",
+      "Podávaj s opečeným chlebom, ktorým môžeš vytierať cesnakovú šťavu."
+    ],
+    "source": "SAVOR – odľahčená španielska tapas inšpirácia",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 220,
+    "batchWeight": 220,
+    "sourceUrl": "https://www.snapcalorie.com/recipes/spanish_garlic_shrimp.html",
+    "nutritionStatus": "orientačný výpočet podľa gramáží; chlieb a olej sú započítané",
+    "photo": "SnapCalorie · Spanish garlic shrimp"
+  },
+  {
+    "id": "savor-spanish-baked-tortilla",
+    "name": "Španielska tortilla de patatas z rúry s paprikou a cibuľou",
+    "kcal": 286,
+    "p": 20.1,
+    "c": 31.2,
+    "f": 8.4,
+    "time": 35,
+    "tag": "Light Meal",
+    "cats": [
+      "Breakfast",
+      "Lunch",
+      "Dinner",
+      "Spanish cuisine"
+    ],
+    "img": "https://patatasmelendez.com/wp-content/uploads/2022/08/tortilla-de-patatas-al-horno-scaled-1-600x520.jpg",
+    "desc": "Ľahšia verzia španielskej zemiakovej tortilly pečená v rúre. Časť vajec dopĺňajú bielky, takže zostane sýta a pevná, no nepotrebuje veľa oleja. Hodnoty sú na jednu porciu z dvojporciovej tortilly.",
+    "ingredients": [
+      [
+        "Zemiaky",
+        "180 g"
+      ],
+      [
+        "Vajce",
+        "1 ks (50 g)"
+      ],
+      [
+        "Vaječné bielky",
+        "80 g"
+      ],
+      [
+        "Cibuľa",
+        "35 g"
+      ],
+      [
+        "Červená paprika",
+        "40 g"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Údená paprika",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "podľa chuti"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ],
+      [
+        "Petržlenová vňať",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 190 °C. Menšiu zapekaciu formu vylož papierom na pečenie.",
+      "Zemiaky nakrájaj na tenké plátky alebo malé kocky. Cibuľu a papriku nakrájaj nadrobno.",
+      "Zemiaky s cibuľou a paprikou premiešaj s olejom, údenou paprikou, soľou a korením. Podlej 1–2 lyžicami vody, prikry a predpeč približne 15 minút, kým zemiaky zmäknú.",
+      "Vajce rozšľahaj s bielkami. Zeleninu nechaj chvíľu vychladnúť a vmiešaj ju do vajíčkovej zmesi.",
+      "Vlej do formy a peč odkryté ďalších 12–16 minút, kým stred stuhne. Nechaj 5 minút odpočinúť a rozdeľ na dve porcie.",
+      "Jedna porcia je polovica tortilly."
+    ],
+    "source": "SAVOR – odľahčená španielska inšpirácia",
+    "yieldCount": 2,
+    "yieldUnit": "porcií",
+    "portionGrams": 195,
+    "batchWeight": 390,
+    "sourceUrl": "https://patatasmelendez.com/recetas/tortilla-de-patatas-al-horno/",
+    "nutritionStatus": "orientačný výpočet na 1 z 2 porcií; hodnoty závisia od veľkosti vajca a zemiakov",
+    "photo": "Patatas Meléndez · oven-baked Spanish potato tortilla"
   }
 ]
