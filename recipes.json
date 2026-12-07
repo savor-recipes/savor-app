@@ -1595,7 +1595,7 @@
       "Everyday Food",
       "High Protein"
     ],
-    "img": "https://www.cookedandloved.com/wp-content/uploads/2020/09/low-carb-greek-chicken-bowls-1.jpg",
+    "img": "https://feelgoodfoodie.net/wp-content/uploads/2026/08/Greek-Chicken-Bowl-09-500x500.jpg",
     "desc": "Grécky korenené kuracie mäso, ryža, zelenina a svieže tzatziki.",
     "ingredients": [
       [
@@ -1643,13 +1643,13 @@
       "Doplň tzatziki a podávaj."
     ],
     "source": "SAVOR photo source · TastyChuck",
-    "sourceUrl": "https://www.cookedandloved.com/recipes/low-carb-greek-chicken-bowls/",
+    "sourceUrl": "https://feelgoodfoodie.net/recipe/greek-chicken-bowl/",
     "yieldCount": 2,
     "yieldUnit": "porcií",
     "portionGrams": 360,
     "batchWeight": 720,
     "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
-    "photo": "Cooked & Loved · real Greek chicken bowl with tzatziki photograph"
+    "photo": "Feel Good Foodie · Greek chicken bowl with rice, tzatziki and feta"
   },
   {
     "id": "korean-beef-bowl",
@@ -6145,7 +6145,7 @@
       "Single Serve",
       "Light & Fresh"
     ],
-    "img": "https://cdn-aboak.nitrocdn.com/QJsLnWfsWAiuukSIMowyVEHtotvSQZoR/assets/images/optimized/rev-ca18e1d/www.slenderkitchen.com/sites/default/files/styles/featured_1500/public/recipe_images/mexican-street-corn-chicken-bowl.jpg",
+    "img": "https://cdn-aboak.nitrocdn.com/QJsLnWfsWAiuukSIMowyVEHtotvSQZoR/assets/images/optimized/rev-ca18e1d/www.slenderkitchen.com/sites/default/files/styles/featured_square_1280/public/recipe_images/chicken-and-cauliflower-rice-bowls.jpg",
     "desc": "Mexická miska s kuracím mäsom, karfiolovou ryžou, kukuricou, salsou a sviežim jogurtovým toppingom. Všetko pripravené ako jedna porcia.",
     "ingredients": [
       [
@@ -6192,13 +6192,13 @@
       "Jogurt premiešaj s limetkou, navrstvi na misku a dokonči fetou a koriandrom."
     ],
     "source": "Adaptované podľa Slender Kitchen · Chicken and Cauliflower Rice Bowls; postup upravený na 1 porciu",
-    "sourceUrl": "https://www.slenderkitchen.com/recipe/mexican-street-corn-chicken-bowl",
+    "sourceUrl": "https://www.slenderkitchen.com/recipe/rice-bowl-recipes",
     "yieldCount": 1,
     "yieldUnit": "veľkej misky",
     "portionGrams": 393,
     "batchWeight": 393,
     "nutritionStatus": "Orientačný prepočet upravenej jednej porcie; kuracie mäso je vážené po tepelnej úprave.",
-    "photo": "Slender Kitchen · Mexican street corn chicken bowl photograph"
+    "photo": "Slender Kitchen · chicken and cauliflower rice bowl with corn and salsa"
   },
   {
     "id": "mango-protein-smoothie-bowl",
