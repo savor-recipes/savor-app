@@ -13480,7 +13480,7 @@
       "Creative Meals",
       "High Protein"
     ],
-    "img": "https://images.unsplash.com/photo-1547592180-85f173990554?w=1000&q=85",
+    "img": "https://savouryflavor.com/assets/images/1745715735394-rum4hnjp.webp",
     "desc": "Šťavnaté kuracie kúsky v ľahkej arašidovo-limetkovej omáčke, chrumkavá zelenina a svieže bylinky.",
     "ingredients": [
       [
@@ -13532,7 +13532,8 @@
     "yieldUnit": "porcie",
     "portionGrams": 425,
     "batchWeight": 425,
-    "nutritionStatus": "orientačný výpočet z uvedených gramáží; hodnoty sa líšia podľa značiek"
+    "nutritionStatus": "orientačný výpočet z uvedených gramáží; hodnoty sa líšia podľa značiek",
+    "photo": "Savoury Flavor · Thai peanut chicken stir-fry"
   },
   {
     "id": "peanut-shrimp-salad",
@@ -13548,7 +13549,7 @@
       "Creative Meals",
       "High Protein"
     ],
-    "img": "https://images.unsplash.com/photo-1553909489-cd47e0ef937f?w=1000&q=85",
+    "img": "https://www.fr.de/assets/images/42/170/42170291-eine-grosse-bunte-schale-gefuellt-mit-einem-frischen-salat-aus-garnelen-avocado-und-gemuese-ueberzogen-mit-cremigem-dressing-NM7d.jpg",
     "desc": "Ľahký svieži šalát s krevetami, uhorkou a mrkvou, doplnený pikantným arašidovo-limetkovým dressingom.",
     "ingredients": [
       [
@@ -13600,7 +13601,8 @@
     "yieldUnit": "veľkej misky",
     "portionGrams": 425,
     "batchWeight": 425,
-    "nutritionStatus": "orientačný výpočet z uvedených gramáží; hodnoty sa líšia podľa značiek"
+    "nutritionStatus": "orientačný výpočet z uvedených gramáží; hodnoty sa líšia podľa značiek",
+    "photo": "FR · crunchy shrimp and peanut salad"
   },
   {
     "id": "peanut-turkey-lettuce",
@@ -13617,7 +13619,7 @@
       "High Protein",
       "Creative Meals"
     ],
-    "img": "https://images.unsplash.com/photo-1559847844-5315695dadae?w=1000&q=85",
+    "img": "https://parade.com/.image/c_fill%2Cw_1200%2Ch_1200%2Cg_faces%3Acenter/MTkwNTgwMjI3MzQzMTMyNTQw/19-dairy-free-low-carb-dinners-featured.jpg",
     "desc": "Voňavá morčacia zmes s cesnakom, zázvorom a sójovou omáčkou zabalená v chrumkavých šalátových listoch.",
     "ingredients": [
       [
@@ -13673,7 +13675,8 @@
     "yieldUnit": "porcie (6 cups)",
     "portionGrams": 365,
     "batchWeight": 365,
-    "nutritionStatus": "orientačný výpočet z uvedených gramáží; hodnoty sa líšia podľa značiek"
+    "nutritionStatus": "orientačný výpočet z uvedených gramáží; hodnoty sa líšia podľa značiek",
+    "photo": "Parade · turkey lettuce wraps with peanut sauce"
   },
   {
     "id": "peanut-chicken-slaw-wrap",
@@ -13689,7 +13692,7 @@
       "High Protein",
       "Everyday Food"
     ],
-    "img": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1000&q=85",
+    "img": "https://garlicgroove.com/cdn-cgi/image/fit%3Dcontain%2Cwidth%3D768%2Cquality%3D80%2Cformat%3Dauto/assets/images/1759574711676-joecixG4.webp",
     "desc": "Veľký wrap plnený kuracím mäsom, chrumkavou kapustou a tenkou vrstvou krémovej arašidovej omáčky.",
     "ingredients": [
       [
@@ -13741,7 +13744,8 @@
     "yieldUnit": "wrapu",
     "portionGrams": 391,
     "batchWeight": 391,
-    "nutritionStatus": "orientačný výpočet z uvedených gramáží; hodnoty sa líšia podľa značiek"
+    "nutritionStatus": "orientačný výpočet z uvedených gramáží; hodnoty sa líšia podľa značiek",
+    "photo": "Garlic Groove · Thai peanut chicken wraps with crunchy vegetables"
   },
   {
     "id": "spicy-peanut-beef",
@@ -13757,7 +13761,7 @@
       "High Protein",
       "Creative Meals"
     ],
-    "img": "https://images.unsplash.com/photo-1569562211093-4ed0d0758f12?w=1000&q=85",
+    "img": "https://ba-image.wonder.com/image/origin/blueapron/83d32fea-fdc2-4840-adfe-358cda32f6d6.jpg",
     "desc": "Ázijsky ladená miska s chudým hovädzím mäsom, kapustou a pikantnou arašidovou omáčkou.",
     "ingredients": [
       [
@@ -13809,7 +13813,8 @@
     "yieldUnit": "misky",
     "portionGrams": 344,
     "batchWeight": 344,
-    "nutritionStatus": "orientačný výpočet z uvedených gramáží; hodnoty sa líšia podľa značiek"
+    "nutritionStatus": "orientačný výpočet z uvedených gramáží; hodnoty sa líšia podľa značiek",
+    "photo": "Blue Apron · Asian beef rice bowl with spicy peanut sauce"
   },
   {
     "id": "peanut-edamame-tofu",
@@ -13826,7 +13831,7 @@
       "Vegetarian",
       "Creative Meals"
     ],
-    "img": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1000&q=85",
+    "img": "https://art.whisk.com/image/upload/fl_progressive%2Ch_560%2Cw_560%2Cc_fill%2Cdpr_2/v1761755726184/recipe/077ace8631bde765deb94c7865cae0e6.jpg",
     "desc": "Chrumkavé tofu a edamame so sviežou zeleninou a výrazným arašidovo-limetkovým dipom.",
     "ingredients": [
       [
@@ -13878,7 +13883,8 @@
     "yieldUnit": "misky",
     "portionGrams": 373,
     "batchWeight": 373,
-    "nutritionStatus": "orientačný výpočet z uvedených gramáží; hodnoty sa líšia podľa značiek"
+    "nutritionStatus": "orientačný výpočet z uvedených gramáží; hodnoty sa líšia podľa značiek",
+    "photo": "Whisk · tofu bowl with peanut sauce and edamame"
   },
   {
     "id": "thai-chicken-cucumber",
@@ -13894,7 +13900,7 @@
       "Low Calorie",
       "High Protein"
     ],
-    "img": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=1000&q=85",
+    "img": "https://www.norturaproff.no/assets/images/oppskrifter/_1000x1000_crop_center-center_none/Salat-med-strimlet-kyllingfilet-og-pean%C3%B8ttdressing.jpg",
     "desc": "Ľahký šalát s kuracím mäsom, uhorkovými rezancami, bylinkami a limetkovým dressingom.",
     "ingredients": [
       [
@@ -13942,7 +13948,8 @@
     "yieldUnit": "misky",
     "portionGrams": 451,
     "batchWeight": 451,
-    "nutritionStatus": "orientačný výpočet z uvedených gramáží; hodnoty sa líšia podľa značiek"
+    "nutritionStatus": "orientačný výpočet z uvedených gramáží; hodnoty sa líšia podľa značiek",
+    "photo": "Nortura Proff · chicken salad with cucumber ribbons and peanut dressing"
   },
   {
     "id": "peanut-chicken-cabbage",
@@ -13959,7 +13966,7 @@
       "Low Calorie",
       "Everyday Food"
     ],
-    "img": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=1000&q=85",
+    "img": "https://cdn.apartmenttherapy.info/image/upload/v1732303401/k/Photo/Recipes/2024-11-15-minute-peanuty-chicken-vegetable-skillet/15-minute-peanuty-chicken-vegetable-skillet-189.jpg",
     "desc": "Rýchla panvica s kuracím mäsom, kapustou a paprikou v lesklej sladko-slan ej arašidovej omáčke.",
     "ingredients": [
       [
@@ -14011,7 +14018,8 @@
     "yieldUnit": "porcie",
     "portionGrams": 367,
     "batchWeight": 367,
-    "nutritionStatus": "orientačný výpočet z uvedených gramáží; hodnoty sa líšia podľa značiek"
+    "nutritionStatus": "orientačný výpočet z uvedených gramáží; hodnoty sa líšia podľa značiek",
+    "photo": "The Kitchn · peanut chicken and cabbage skillet"
   },
   {
     "id": "savor-chocolate-peanut-butter-oats",
@@ -14028,7 +14036,7 @@
       "Single Serve",
       "High Protein"
     ],
-    "img": "https://images.pexels.com/photos/1099680/pexels-photo-1099680.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "img": "https://sweetandsear.com/assets/images/1775409947611-bwb430s0.webp",
     "desc": "Krémová čokoládová ovsená kaša s malou porciou pravého arašidového masla a sviežimi jahodami. Arašidové maslo sa vmieša až na záver, aby vytvorilo jemný vír.",
     "ingredients": [
       [
@@ -14076,7 +14084,8 @@
     "portionGrams": 228,
     "batchWeight": 228,
     "sourceUrl": "",
-    "nutritionStatus": "Orientačný výpočet podľa gramáže a generických nutričných hodnôt; hodnoty sa líšia podľa značky."
+    "nutritionStatus": "Orientačný výpočet podľa gramáže a generických nutričných hodnôt; hodnoty sa líšia podľa značky.",
+    "photo": "Sweet & Sear · chocolate peanut butter oats with strawberries"
   },
   {
     "id": "savor-peanut-butter-cheesecake-cup",
@@ -14093,7 +14102,7 @@
       "Single Serve",
       "High Protein"
     ],
-    "img": "https://www.mikeysmealz.com/cdn/shop/files/ChatGPTImageApr17_2026_06_47_03AM.png?v=1776433637&width=1024",
+    "img": "https://cdn.vilgain.com/image/recipe-cover/cover-desktop/fit-arasidovy-cheesecake-do-sklenicky-3.jpeg?v=1678640058",
     "desc": "Malý krémový cheesecake pohárik s chuťou arašidového masla, kakaom a ovocím. Bez proteínového prášku, pripravený za pár minút.",
     "ingredients": [
       [
@@ -14138,7 +14147,7 @@
     "batchWeight": 235,
     "sourceUrl": "",
     "nutritionStatus": "Orientačný výpočet podľa gramáže a generických nutričných hodnôt; hodnoty sa líšia podľa značky.",
-    "photo": "Mikey's Mealz · raspberry cheesecake bowl reference"
+    "photo": "Vilgain · peanut butter cheesecake in a jar"
   },
   {
     "id": "savor-spicy-peanut-chicken-noodles",
@@ -14155,7 +14164,7 @@
       "High Protein",
       "Single Serve"
     ],
-    "img": "https://images.pexels.com/photos/2347311/pexels-photo-2347311.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "img": "https://yumbyjess.com/assets/images/1753544270823-zjtk5w4v.jpg",
     "desc": "Výrazné ázijské rezance s kuracím mäsom, limetkou a pikantnou arašidovou omáčkou. Menšia porcia rezancov a veľa zeleniny udržia jedlo sýte, no stále ľahšie.",
     "ingredients": [
       [
@@ -14220,7 +14229,8 @@
     "portionGrams": 390,
     "batchWeight": 390,
     "sourceUrl": "",
-    "nutritionStatus": "Orientačný výpočet podľa gramáže a generických nutričných hodnôt; kuracie mäso je vážené surové a rezance v suchom stave."
+    "nutritionStatus": "Orientačný výpočet podľa gramáže a generických nutričných hodnôt; kuracie mäso je vážené surové a rezance v suchom stave.",
+    "photo": "Yum by Jess · creamy peanut-lime chicken noodles"
   },
   {
     "id": "savor-chocolate-peanut-butter-bites",
@@ -14237,7 +14247,7 @@
       "No Bake",
       "Single Serve"
     ],
-    "img": "https://images.pexels.com/photos/4110101/pexels-photo-4110101.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "img": "https://thewholesomebakeronline.com/cdn/shop/files/DCEB3.jpg?v=1691007239&width=1946",
     "desc": "Dve malé nepečené guľôčky s arašidovým maslom, ovsenými vločkami a horkou čokoládou. Malá sladká bodka bez proteínového prášku.",
     "ingredients": [
       [
@@ -14277,7 +14287,8 @@
     "portionGrams": 38,
     "batchWeight": 38,
     "sourceUrl": "",
-    "nutritionStatus": "Orientačný výpočet podľa gramáže a generických nutričných hodnôt; hodnoty sa líšia podľa značky."
+    "nutritionStatus": "Orientačný výpočet podľa gramáže a generických nutričných hodnôt; hodnoty sa líšia podľa značky.",
+    "photo": "The Wholesome Baker · double chocolate peanut butter bites"
   },
   {
     "id": "savor-peanut-butter-mug-cake",
@@ -14294,7 +14305,7 @@
       "Single Serve",
       "High Protein"
     ],
-    "img": "https://images.pexels.com/photos/36837402/pexels-photo-36837402.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "img": "https://cdn.homecookingstyle.com/images/50e4a599-e505-4a74-8b96-e7b0ca8dc3c2_1_1e7e96b2.webp",
     "desc": "Rýchly mäkký čokoládový koláčik s arašidovým maslom uprostred. Vláčnosť zabezpečí skyr a malé množstvo arašidového masla dodá výraznú chuť.",
     "ingredients": [
       [
@@ -14347,6 +14358,7 @@
     "portionGrams": 162,
     "batchWeight": 162,
     "sourceUrl": "",
-    "nutritionStatus": "Orientačný výpočet podľa gramáže a generických nutričných hodnôt; hodnoty sa líšia podľa značky."
+    "nutritionStatus": "Orientačný výpočet podľa gramáže a generických nutričných hodnôt; hodnoty sa líšia podľa značky.",
+    "photo": "Home Cooking Style · chocolate peanut butter mug cake"
   }
 ]
