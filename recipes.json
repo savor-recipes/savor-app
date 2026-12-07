@@ -2847,7 +2847,7 @@
       "Everyday Food",
       "Vegetarian"
     ],
-    "img": "https://storage.googleapis.com/dishingupthedirt-uploads/wp-content/uploads/2019/04/191104_DUTD_Roasted-Carrots-with-Yogurt-808x1024.jpg",
+    "img": "https://topassiette.com/assets/images/1742145292033-wbexu1j6.webp",
     "desc": "Sladko-slaná mrkva s korením, chrumkavými arašidmi a sviežim jogurtovým základom.",
     "ingredients": [
       [
@@ -2901,7 +2901,7 @@
     "portionGrams": 233,
     "batchWeight": 466,
     "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
-    "photo": "Dishing Up the Dirt · real roasted carrots with yogurt and peanuts"
+    "photo": "TopAssiette · roasted carrots with yogurt and nuts"
   },
   {
     "id": "kimchi-crispy-tofu-bowl",
@@ -4911,7 +4911,7 @@
       "Light & Fresh",
       "Everyday Food"
     ],
-    "img": "https://s.lightorangebean.com/media/20240914141229/greek-yogurt-chicken-salad_done-1060x864.png",
+    "img": "https://i0.wp.com/s.lightorangebean.com/media/20240914141229/greek-yogurt-chicken-salad_done.png?fit=1376%2C864&quality=80&ssl=1",
     "desc": "Jemný kurací šalát s jogurtovým dressingom, chrumkavým zelerom a sladkým hroznom. Skvelý do wrapu aj na toast.",
     "ingredients": [
       [
@@ -4963,7 +4963,8 @@
     "batchWeight": 403,
     "source": "SAVOR photo source · Light Orange Bean",
     "sourceUrl": "https://lightorangebean.com/greek-yogurt-chicken-salad/",
-    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických hodnôt surovín; konkrétne značky a úprava môžu hodnoty zmeniť."
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických hodnôt surovín; konkrétne značky a úprava môžu hodnoty zmeniť.",
+    "photo": "Light Orange Bean · Greek yogurt chicken salad with grapes"
   },
   {
     "id": "cottage-chicken-flatbread",
@@ -10082,7 +10083,7 @@
       "Everyday Food",
       "High Protein"
     ],
-    "img": "https://s.lightorangebean.com/media/20240927022705/Beet-and-Feta-Pistachio-Salad_done.jpg",
+    "img": "https://media.hachette.fr/fit-in/750x488/10/2026-06/Image-recette-SW-svg.png",
     "desc": "Zemitá sladkastá cvikla, jemný krém zo skyru a fety, šošovica a chrumkavé pistácie. Výrazný šalát, ktorý zasýti aj ako obed.",
     "ingredients": [
       [
@@ -10139,7 +10140,8 @@
     "yieldUnit": "veľkého šalátu",
     "portionGrams": 364,
     "batchWeight": 364,
-    "nutritionStatus": "Orientačný odhad podľa gramáže a generických potravín"
+    "nutritionStatus": "Orientačný odhad podľa gramáže a generických potravín",
+    "photo": "La Maison Hachette Pratique · lentil, beetroot, feta and pistachio salad"
   },
   {
     "id": "savor-harissa-yogurt-crispy-chickpea-bowl",
@@ -14193,7 +14195,7 @@
       "High Protein",
       "Single Serve"
     ],
-    "img": "https://yumbyjess.com/assets/images/1753544270823-zjtk5w4v.jpg",
+    "img": "https://yumbyjess.com/assets/images/1755653596001-cpglh6op.jpg",
     "desc": "Výrazné ázijské rezance s kuracím mäsom, limetkou a pikantnou arašidovou omáčkou. Menšia porcia rezancov a veľa zeleniny udržia jedlo sýte, no stále ľahšie.",
     "ingredients": [
       [
@@ -14646,7 +14648,7 @@
       "High Protein",
       "Single Serve"
     ],
-    "img": "https://stepbystepmeals.com/assets/images/1761654070042-1ukt118u.jpg",
+    "img": "https://stepbystepmeals.com/assets/images/1761654006967-x7lai0j5.jpg",
     "photo": "Step by Step Meals · Korean BBQ chicken wrap",
     "desc": "Kórejsky ladený wrap s kuracím mäsom v gochujangovo-sójovej marináde, arašidovým dressingom, kapustou a sezamom. Pikantný, sladko-slaný a plný chuti.",
     "ingredients": [
@@ -15155,7 +15157,7 @@
       "Dinner",
       "High Protein"
     ],
-    "img": "https://flavorlore.com/images/lemon-garlic-shrimp-orzo1.jpg",
+    "img": "https://www.umami.recipes/api/image/recipes/d9iNycdxae5cO9WgiGLd/images/cLZyQ0xP1VD92wZjVqjUHQ?q=75&w=2048",
     "desc": "Svieže citrónovo-cesnakové orzotto, ktoré sa varí podobne ako rizoto. Veľa kreviet, špenát a parmezán v malej dávke pre plnú chuť.",
     "ingredients": [
       [
@@ -15216,7 +15218,7 @@
     "batchWeight": 470,
     "sourceUrl": "https://flavorlore.com/recipee/lemon-garlic-shrimp-orzo",
     "nutritionStatus": "orientačný výpočet podľa uvedených gramáží; orzo je uvedené v suchej hmotnosti",
-    "photo": "FlavorLore · lemon garlic shrimp orzo"
+    "photo": "Umami · lemon shrimp orzo with spinach"
   },
   {
     "id": "savor-chicken-gyoza-slaw",
@@ -16935,7 +16937,7 @@
       "Light Meal",
       "High Protein"
     ],
-    "img": "https://www.jonathangarnier.com/cdn/shop/articles/Rouleaux_de_printemps_au_poulet_et_aux_crevettes.png?v=1754595908",
+    "img": "https://myhomemaderecipe.com/assets/images/Easy-Vietnamese-Rice-Paper-Rolls-with-Peanut-Sauce-hero.jpg?w=280",
     "desc": "Tri svieže ryžové závitky plnené krevetami, ryžovými rezancami, chrumkavou zeleninou, mätou a koriandrom. K tomu výrazný arašidovo-limetkový dip.",
     "ingredients": [
       [
@@ -17010,7 +17012,7 @@
     "batchWeight": 330,
     "sourceUrl": "https://www.jonathangarnier.com/blogs/recettes/rouleaux-de-printemps-au-poulet-et-aux-crevettes",
     "nutritionStatus": "orientačný prepočet podľa gramáží",
-    "photo": "Jonathan Garnier · spring rolls with chicken and shrimp"
+    "photo": "My Homemade Recipe · Vietnamese shrimp spring rolls with peanut sauce"
   },
   {
     "id": "savor-chicken-mango-spring-rolls",
@@ -18251,8 +18253,8 @@
       "Snack Plates",
       "Italian"
     ],
-    "img": "https://www.gzrecipes.com/content/uploads/sites/2/2025/10/IMG_4763-9263-68ee9acc120482-16261060-683x1024.jpg",
-    "photo": "GZ Recipes · Prosciutto and Melon Crostini",
+    "img": "https://inside.violas.de/app/uploads/2023/07/Melonen-Salat-01.jpg",
+    "photo": "Inside Violas · melon, prosciutto and creamy burrata",
     "desc": "Sladký melón, slané prosciutto a krémová stracciatella v ľahšej verzii talianskeho aperitivo tanierika.",
     "ingredients": [
       [
@@ -19752,8 +19754,8 @@
       "Seafood",
       "High Protein"
     ],
-    "img": "https://s7g10.scene7.com/is/image/aldi/202303030459",
-    "photo": "HOFER / ALDI recipe inspiration · Shrimp Bowl with Pineapple Salsa",
+    "img": "https://cdn.flavorsprint.com/images/9f0eeb61-e960-47df-bfd9-374728b25516_3afce17a.webp",
+    "photo": "FlavorSprint · shrimp rice bowl with pineapple salsa",
     "desc": "Šťavnatý ananás, chilli-limetková salsa, krevety a ryža. Sladko-pikantná miska s výraznou sviežou chuťou.",
     "ingredients": [
       [
