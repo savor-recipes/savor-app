@@ -27770,7 +27770,10 @@
     "portionGrams": 510,
     "batchWeight": 510,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín.",
+    "img": "https://cdn.adh.reperio.news/image-f/f144f023-ca49-41f5-bb5d-77cf6dc93907/index.jpeg?p=f%3Djpeg%26w%3D1400%26r%3Dcontain",
+    "photo": "ClickPoftaBuna · losos s pečenými zemiakmi a kôprovým jogurtovým dipom",
+    "sourceUrl": "https://clickpoftabuna.ro/retete/somon-cu-cartofi-la-cuptor-490937.html"
   },
   {
     "id": "savor-cottage-bagels",
@@ -27825,7 +27828,10 @@
     "portionGrams": 100,
     "batchWeight": 400,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín.",
+    "img": "https://assets.meillakotona.fi/elvis/file/8pDcrdZB4WU8ndUg7utIQ4/%2A/raejuustobagel_1770182637537_5jIPE.jpg?q=75&w=3840",
+    "photo": "Meillä Kotona · cottage bagely, fotograf Antti Raatikainen",
+    "sourceUrl": "https://www.meillakotona.fi/artikkelit/leivo-raejuustosta"
   },
   {
     "id": "savor-salmon-cream-cheese-bagel",
