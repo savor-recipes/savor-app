@@ -24491,83 +24491,6 @@
     "nutritionStatus": "Orientačný odhad približne 110 kcal na pohárik."
   },
   {
-    "id": "savor-chicken-stuffed-zucchini-boats",
-    "name": "Kuracie cuketové lodičky s paradajkami a mozzarellou",
-    "kcal": 335,
-    "p": 39,
-    "c": 19,
-    "f": 11,
-    "time": 40,
-    "tag": "Obedy a večere",
-    "cats": [
-      "Slané jedlá",
-      "Obed",
-      "Večera",
-      "High Protein",
-      "Talianska kuchyňa",
-      "Low Carb"
-    ],
-    "img": "https://feelgoodfoodie.net/wp-content/uploads/2022/10/Stuffed-Zucchini-Boats-10-500x500.jpg",
-    "photo": "Feel Good Foodie · Stuffed Zucchini Boats",
-    "sourceUrl": "https://feelgoodfoodie.net/recipe/stuffed-zucchini-boats/",
-    "desc": "Polovice cukety plnené šťavnatým kuracím mäsom v paradajkovej omáčke, zapečené s trochou mozzarelly a parmezánu. Chutia ako ľahšia verzia talianskej zapekanej večere.",
-    "ingredients": [
-      [
-        "Cuketa",
-        "300 g"
-      ],
-      [
-        "Kuracie prsia, surové",
-        "130 g"
-      ],
-      [
-        "Passata",
-        "100 g"
-      ],
-      [
-        "Light mozzarella",
-        "25 g"
-      ],
-      [
-        "Parmezán",
-        "8 g"
-      ],
-      [
-        "Olivový olej",
-        "4 g"
-      ],
-      [
-        "Cesnak",
-        "1 strúčik"
-      ],
-      [
-        "Talianske bylinky",
-        "1 g"
-      ],
-      [
-        "Čerstvá bazalka",
-        "podľa chuti"
-      ],
-      [
-        "Soľ a čierne korenie",
-        "podľa chuti"
-      ]
-    ],
-    "steps": [
-      "Rúru predhrej na 200 °C. Cuketu pozdĺžne rozrež, lyžičkou vydlab časť stredu a vnútro nasekaj.",
-      "Polovice cukety predpeč reznou stranou nahor približne 10–12 minút.",
-      "Kuracie mäso nakrájaj nadrobno. Na panvici zohrej olej, opeč mäso s cesnakom, pridaj nasekaný stred cukety, passatu a bylinky. Krátko podus, kým je mäso hotové.",
-      "Zmes rozdeľ do cuketových lodičiek, posyp mozzarellou a parmezánom.",
-      "Zapeč ďalších 8–10 minút, kým sa syr roztopí. Dokonči čerstvou bazalkou."
-    ],
-    "source": "SAVOR – ľahšia úprava receptu Feel Good Foodie",
-    "yieldCount": 1,
-    "yieldUnit": "porcia (2 plnené polovice)",
-    "portionGrams": 0,
-    "batchWeight": 0,
-    "nutritionStatus": "Orientačný odhad približne 335 kcal na porciu podľa uvedených gramáží."
-  },
-  {
     "id": "savor-baked-zucchini-feta-fritters-tzatziki",
     "name": "Pečené cuketovo-fetové placky s mätovým tzatziki",
     "kcal": 315,
@@ -24740,5 +24663,344 @@
     "portionGrams": 0,
     "batchWeight": 0,
     "nutritionStatus": "Orientačný odhad približne 365 kcal na porciu bez prílohy."
+  },
+  {
+    "id": "savor-spinach-feta-puff-pastry-pinwheels",
+    "name": "Špenátovo-fetové slimáky z lístkového cesta",
+    "kcal": 125,
+    "p": 5,
+    "c": 10,
+    "f": 7,
+    "time": 30,
+    "tag": "Slané snacky",
+    "cats": [
+      "Slané jedlá",
+      "Slané snacky",
+      "Snack",
+      "Vegetariánske",
+      "Grécka kuchyňa",
+      "Air fryer"
+    ],
+    "img": "https://bakeplaysmile.com/wp-content/uploads/2022/06/Spinach-Feta-Pinwheels-1-4.jpg",
+    "photo": "Bake Play Smile · Spinach & Feta Pinwheels",
+    "sourceUrl": "https://bakeplaysmile.com/spinach-feta-pinwheels/",
+    "desc": "Chrumkavé zlatisté slimáky z lístkového cesta s výraznou špenátovo-fetovou plnkou, trochou parmezánu a sezamom. Ľahšia verzia s menším množstvom syra a odľahčeným cestom; výborné aj studené do krabičky.",
+    "ingredients": [
+      [
+        "Odľahčené lístkové cesto",
+        "1 plát (cca 230 g)"
+      ],
+      [
+        "Mrazený špenát, rozmrazený a vyžmýkaný",
+        "100 g"
+      ],
+      [
+        "Feta",
+        "55 g"
+      ],
+      [
+        "Parmezán",
+        "15 g"
+      ],
+      [
+        "Jarná cibuľka",
+        "25 g"
+      ],
+      [
+        "Cesnak",
+        "1/2 strúčika"
+      ],
+      [
+        "Vajce na potretie",
+        "15 g"
+      ],
+      [
+        "Sezam",
+        "3 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ],
+      [
+        "Kôpor",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 200 °C. Špenát po rozmrazení naozaj dôkladne vyžmýkaj, aby cesto nezvlhlo.",
+      "Špenát nasekaj a premiešaj s rozdrobenou fetou, parmezánom, nadrobno nakrájanou jarnou cibuľkou, cesnakom, kôprom a korením.",
+      "Plát cesta rozlož, rovnomerne naň rozotri plnku a zroluj ho z dlhšej strany do pevnej rolky.",
+      "Rolku nakrájaj na 8 rovnakých slimákov, ulož ich na plech reznou stranou nahor a jemne potri rozšľahaným vajíčkom.",
+      "Posyp sezamom a peč približne 18–22 minút dozlatista. Vychladnuté môžeš skladovať v uzatvorenej nádobe v chladničke."
+    ],
+    "source": "SAVOR – ľahšia úprava receptu Bake Play Smile",
+    "yieldCount": 8,
+    "yieldUnit": "slimákov",
+    "portionGrams": 0,
+    "batchWeight": 0,
+    "nutritionStatus": "Orientačný odhad približne 125 kcal na 1 slimák; závisí najmä od konkrétneho lístkového cesta."
+  },
+  {
+    "id": "savor-wholegrain-pizza-snails",
+    "name": "Celozrnné pizza slimáky so šunkou a mozzarellou",
+    "kcal": 78,
+    "p": 4,
+    "c": 11,
+    "f": 2,
+    "time": 45,
+    "tag": "Slané snacky",
+    "cats": [
+      "Slané jedlá",
+      "Slané snacky",
+      "Snack",
+      "High Protein",
+      "Talianska kuchyňa",
+      "Meal Prep"
+    ],
+    "img": "https://d50-a.sdn.cz/d_50/c_img_QI_g/HJ9J/pecivo-sunka-syr-jidlo-pohosteni.jpeg?fl=cro%2C0%2C0%2C1820%2C1365%7Cres%2C1200%2C%2C1%7Cwebp%2C75",
+    "photo": "Proženy.cz · Celozrnné pizza šneky",
+    "sourceUrl": "https://www.prozeny.cz/clanek/celozrnne-pizza-sneky-s-rajcatovou-naplni-a-mozzarellou-74136",
+    "desc": "Mäkké celozrnné slimáky bez kysnutia s paradajkovou pizzovou omáčkou, šunkou a roztopenou mozzarellou. Sú malé, dobre sa prenášajú a chutia teplé aj studené.",
+    "ingredients": [
+      [
+        "Celozrnná pšeničná múka",
+        "180 g"
+      ],
+      [
+        "Voda",
+        "90 ml"
+      ],
+      [
+        "Olivový olej",
+        "12 g"
+      ],
+      [
+        "Jedlá sóda",
+        "2 g"
+      ],
+      [
+        "Soľ",
+        "2 g"
+      ],
+      [
+        "Paradajkový pretlak",
+        "25 g"
+      ],
+      [
+        "Passata",
+        "35 g"
+      ],
+      [
+        "Sušené oregano",
+        "1 g"
+      ],
+      [
+        "Cesnakový prášok",
+        "1 g"
+      ],
+      [
+        "Kuracia alebo morčacia šunka",
+        "70 g"
+      ],
+      [
+        "Light mozzarella",
+        "85 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C. Múku zmiešaj so sódou a soľou, pridaj vodu a olej a vypracuj mäkké, nelepivé cesto. Nechaj ho 10 minút odpočívať.",
+      "Pretlak premiešaj s passatou, oreganom a cesnakovým práškom. Šunku nakrájaj nadrobno a mozzarellu nastrúhaj.",
+      "Cesto rozvaľkaj na obdĺžnik približne 30 × 32 cm. Potri ho paradajkovou zmesou, posyp šunkou a mozzarellou, pričom jeden dlhší okraj nechaj voľný.",
+      "Zroluj do pevnej rolky a nakrájaj na 16 slimákov. Ulož ich na plech vystlaný papierom na pečenie.",
+      "Peč približne 20–25 minút, kým sú okraje zlatisté a cesto prepečené. Pred prenášaním nechaj mierne vychladnúť."
+    ],
+    "source": "SAVOR – ľahšia úprava celozrnných pizza slimákov podľa Proženy.cz",
+    "yieldCount": 16,
+    "yieldUnit": "slimákov",
+    "portionGrams": 0,
+    "batchWeight": 0,
+    "nutritionStatus": "Orientačný odhad približne 78 kcal na 1 slimák pri 16 kusoch; skontroluj podľa použitej múky a mozzarelly."
+  },
+  {
+    "id": "savor-mini-spinach-feta-crustless-quiches",
+    "name": "Mini špenátovo-fetové quiche bez cesta",
+    "kcal": 115,
+    "p": 9,
+    "c": 5,
+    "f": 6,
+    "time": 40,
+    "tag": "Slané snacky",
+    "cats": [
+      "Slané jedlá",
+      "Slané snacky",
+      "Quiche",
+      "Raňajky",
+      "Vegetariánske",
+      "High Protein",
+      "Meal Prep"
+    ],
+    "img": "https://www.quaker.co.uk/prod/s3fs-public/2023-11/fetaquiche-10-2.jpg",
+    "photo": "Quaker · Feta, Red Onion and Seaweed Crustless Quiche Muffins",
+    "sourceUrl": "https://www.quaker.co.uk/recipes/feta-red-onion-and-seaweed-crustless-quiche",
+    "desc": "Malé nadýchané quiche muffiny so špenátom, fetou a jemne sladkastou červenou cibuľkou. Bez klasického cesta, ale s trochou ovsených vločiek pre pevnejšiu a príjemnejšiu štruktúru. Výborné na raňajky aj do slanej krabičky.",
+    "ingredients": [
+      [
+        "Vajcia",
+        "2 ks"
+      ],
+      [
+        "Vaječné bielky",
+        "100 g"
+      ],
+      [
+        "Grécky jogurt 0–2 %",
+        "60 g"
+      ],
+      [
+        "Ovsená múka",
+        "20 g"
+      ],
+      [
+        "Light feta",
+        "55 g"
+      ],
+      [
+        "Čerstvý špenát",
+        "100 g"
+      ],
+      [
+        "Červená cibuľa",
+        "35 g"
+      ],
+      [
+        "Olivový olej",
+        "2 g"
+      ],
+      [
+        "Cesnak",
+        "1/2 strúčika"
+      ],
+      [
+        "Muškátový oriešok",
+        "štipka"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C. Formu na 6 väčších muffinov jemne vystriekaj olejom alebo vylož papierovými košíčkami.",
+      "Cibuľu nakrájaj nadrobno a krátko ju opeč na panvici s olejom. Pridaj cesnak a špenát a miešaj, kým špenát zvädne a odparí sa prebytočná voda.",
+      "V miske vyšľahaj vajcia, bielky, jogurt a ovsenú múku. Ochuť muškátovým orieškom, korením a trochou soli.",
+      "Primiešaj vychladnutú špenátovú zmes a rozdrobenú fetu. Zmes rozdeľ do 6 priehlbín formy.",
+      "Peč približne 22–28 minút, kým sú quiche pevné aj v strede. Nechaj ich 5–10 minút odpočívať, potom vyber z formy."
+    ],
+    "source": "SAVOR – ľahšia úprava mini quiche inšpirovaná receptom Quaker",
+    "yieldCount": 6,
+    "yieldUnit": "mini quiche",
+    "portionGrams": 0,
+    "batchWeight": 0,
+    "nutritionStatus": "Orientačný odhad približne 115 kcal na 1 mini quiche; podľa veľkosti vajec a použitej fety."
+  },
+  {
+    "id": "savor-light-quiche-lorraine-oat-crust",
+    "name": "Ľahká quiche Lorraine s ovseným cestom a morčacou šunkou",
+    "kcal": 235,
+    "p": 16,
+    "c": 22,
+    "f": 9,
+    "time": 65,
+    "tag": "Obedy a večere",
+    "cats": [
+      "Slané jedlá",
+      "Obed",
+      "Večera",
+      "Quiche",
+      "Francúzska kuchyňa",
+      "High Protein",
+      "Meal Prep"
+    ],
+    "img": "https://assets.afcdn.com/story/20260401/2321688_w1500h1125c1.webp",
+    "photo": "Marmiton · Lightened Quiche Lorraine",
+    "sourceUrl": "https://www.marmiton.org/trucs-et-astuces/plus-jamais-je-ne-racheterai-de-creme-apres-avoir-goute-cette-quiche-lorraine-d-une-legerete-insolente-bluffante-s4129044.html",
+    "desc": "Plnohodnotná slaná quiche s tenkým domácim ovseným korpusom a krémovou plnkou z vajec, cottage syra, morčacej šunky a trošky syra. Má klasickú quiche štruktúru, no namiesto smotany používa cottage a jogurt. Ideálna na viac porcií a chutí aj studená.",
+    "ingredients": [
+      [
+        "Jemná ovsená múka",
+        "100 g"
+      ],
+      [
+        "Hladká špaldová múka",
+        "35 g"
+      ],
+      [
+        "Vajce do cesta",
+        "1 ks"
+      ],
+      [
+        "Biely grécky jogurt 0–2 %",
+        "35 g"
+      ],
+      [
+        "Olivový olej",
+        "8 g"
+      ],
+      [
+        "Studená voda",
+        "15–25 ml"
+      ],
+      [
+        "Vajcia do plnky",
+        "2 ks"
+      ],
+      [
+        "Vaječné bielky",
+        "100 g"
+      ],
+      [
+        "Cottage cheese",
+        "180 g"
+      ],
+      [
+        "Morčacia šunka",
+        "100 g"
+      ],
+      [
+        "Light strúhaný syr",
+        "45 g"
+      ],
+      [
+        "Cibuľa",
+        "70 g"
+      ],
+      [
+        "Dijonská horčica",
+        "5 g"
+      ],
+      [
+        "Muškátový oriešok",
+        "štipka"
+      ],
+      [
+        "Čierne korenie a soľ",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C. Ovsenú a špaldovú múku premiešaj, pridaj vajce, jogurt, olej a najprv 15 ml vody. Vypracuj mäkké cesto; podľa potreby pridaj ešte trochu vody.",
+      "Cesto rozvaľkaj medzi dvoma papiermi na pečenie a prenes do koláčovej formy s priemerom približne 22 cm. Popichaj vidličkou a predpeč 10 minút.",
+      "Cibuľu nakrájaj nadrobno a na nepriľnavej panvici ju zmäkči s lyžicou vody. Šunku nakrájaj na malé kúsky.",
+      "Cottage rozmixuj dohladka s vajcami, bielkami, horčicou, muškátovým orieškom a korením. Primiešaj šunku, cibuľu a väčšinu syra.",
+      "Plnku nalej na predpečený korpus, posyp zvyšným syrom a peč ďalších 30–35 minút, kým je stred pevný a povrch zlatistý.",
+      "Pred krájaním nechaj quiche aspoň 15 minút odpočívať. Rozdeľ na 6 porcií."
+    ],
+    "source": "SAVOR – vlastná ľahšia úprava quiche Lorraine",
+    "yieldCount": 6,
+    "yieldUnit": "porcií",
+    "portionGrams": 0,
+    "batchWeight": 0,
+    "nutritionStatus": "Orientačný odhad približne 235 kcal na 1/6 quiche podľa uvedených gramáží; presná hodnota závisí od cottage, šunky a syra."
   }
 ]
