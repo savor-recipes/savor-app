@@ -13181,5 +13181,288 @@
     "batchWeight": 480,
     "nutritionStatus": "Orientačný prepočet z gramáží; závisí od cestovín, cottage syra a light mozzarelly.",
     "photo": "Kidney Care UK · Roasted Red Pepper and Chicken Pasta Bake"
+  },
+  {
+    "id": "savor-light-bryndzove-halusky",
+    "name": "Odľahčené bryndzové halušky s chrumkavou morčacou šunkou",
+    "kcal": 365,
+    "p": 20,
+    "c": 52,
+    "f": 8,
+    "time": 30,
+    "tag": "Traditional Slovak",
+    "cats": [
+      "Traditional Slovak",
+      "Creative Meals",
+      "Everyday Food",
+      "Lunch",
+      "High Protein"
+    ],
+    "img": "https://menucka.sk/img/photo_of_carte/stefankabypulitzer/Cestoviny_halusky.jpg",
+    "desc": "Slovenská klasika v menšej, ale plnohodnotnej porcii: zemiakové halušky, výrazná bryndza zjemnená skyrom a chrumkavá morčacia šunka namiesto veľkej dávky slaniny.",
+    "ingredients": [
+      [
+        "Zemiaky, očistené",
+        "150 g"
+      ],
+      [
+        "Hladká alebo polohrubá múka",
+        "30 g"
+      ],
+      [
+        "Bryndza",
+        "25 g"
+      ],
+      [
+        "Skyr biely",
+        "60 g"
+      ],
+      [
+        "Morčacia šunka",
+        "25 g"
+      ],
+      [
+        "Jarná cibuľka alebo pažítka",
+        "5 g"
+      ],
+      [
+        "Soľ",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Zemiaky najemno nastrúhaj, jemne osoľ a postupne vmiešaj múku. Cesto má byť husté, ale stále mäkké.",
+      "Cez haluškovač pretlač cesto do vriacej osolenej vody. Keď halušky vyplávajú, povar ich ešte približne 1 minútu a sceď.",
+      "Bryndzu rozmiešaj so skyrom a 2–3 lyžicami horúcej vody z halušiek na hladký krém.",
+      "Morčaciu šunku nakrájaj na malé kúsky a nasucho opeč dochrumkava.",
+      "Halušky premiešaj s bryndzovým krémom, posyp šunkou a pažítkou. Podávaj hneď."
+    ],
+    "source": "SAVOR ľahšia adaptácia tradičných bryndzových halušiek",
+    "sourceUrl": "https://slovakia.travel/bryndzove-halusky",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 330,
+    "batchWeight": 330,
+    "nutritionStatus": "Orientačný odhad podľa gramáží; závisí od obsahu tuku a zloženia bryndze, skyru a morčacej šunky.",
+    "photo": "Štefánka by Pulitzer · bryndzové halušky"
+  },
+  {
+    "id": "savor-slovak-holubky",
+    "name": "Slovenské holúbky s morčacím mäsom v paradajkovej omáčke",
+    "kcal": 375,
+    "p": 30,
+    "c": 45,
+    "f": 8,
+    "time": 55,
+    "tag": "Traditional Slovak",
+    "cats": [
+      "Traditional Slovak",
+      "Creative Meals",
+      "Everyday Food",
+      "Lunch",
+      "High Protein"
+    ],
+    "img": "https://varimeslaskou.sk/upload/holubky-500x500.webp",
+    "desc": "Kapustové závitky plnené chudým morčacím mäsom a ryžou, pomaly dusené v jemnej paradajkovo-paprikovej omáčke.",
+    "ingredients": [
+      [
+        "Listy bielej kapusty",
+        "150 g"
+      ],
+      [
+        "Morčacie mleté mäso",
+        "110 g"
+      ],
+      [
+        "Ryža, varená",
+        "65 g"
+      ],
+      [
+        "Cibuľa",
+        "25 g"
+      ],
+      [
+        "Paradajková passata",
+        "130 g"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Olivový olej",
+        "2 g"
+      ],
+      [
+        "Sladká paprika, majorán, čierne korenie",
+        "podľa chuti"
+      ],
+      [
+        "Petržlenová vňať",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Kapustové listy krátko povar vo vriacej vode, aby zmäkli a dali sa dobre zrolovať. Hrubú žilu môžeš jemne narezať.",
+      "Mleté morčacie mäso zmiešaj s uvarenou ryžou, nadrobno nakrájanou cibuľou, cesnakom, majoránom, paprikou a korením.",
+      "Plnku rozdeľ na kapustové listy, boky zahnúť dovnútra a pevne zroluj.",
+      "Na dne menšieho hrnca zohrej olej, nalej passatu a trochu vody. Závitky ulož do omáčky, prikry a na miernom ohni duste približne 35–40 minút, kým je mäso úplne prepečené a kapusta mäkká.",
+      "Podávaj s omáčkou a petržlenovou vňaťou. Ak chceš, pridaj lyžicu bieleho jogurtu."
+    ],
+    "source": "SAVOR ľahšia adaptácia tradičných holúbkov",
+    "sourceUrl": "https://varimeslaskou.sk/tradicne-holubky-ako-od-babicky-fantasticky-stavnate-a-plne-lahodnej-chuti/",
+    "yieldCount": 1,
+    "yieldUnit": "veľkej porcie (2–3 závitky)",
+    "portionGrams": 500,
+    "batchWeight": 500,
+    "nutritionStatus": "Orientačný prepočet; závisí od tučnosti mletého mäsa a passaty.",
+    "photo": "Varíme s Láskou · holúbky"
+  },
+  {
+    "id": "savor-light-leco-potatoes",
+    "name": "Domáce lečo s vajíčkom, morčacou klobáskou a opekanými zemiakmi",
+    "kcal": 385,
+    "p": 24,
+    "c": 48,
+    "f": 10,
+    "time": 25,
+    "tag": "Traditional Slovak",
+    "cats": [
+      "Traditional Slovak",
+      "Everyday Food",
+      "Creative Meals",
+      "Lunch",
+      "High Protein"
+    ],
+    "img": "https://varecha.pravda.sk/uploady/velky-pvsk25003_12a-41629.jpg",
+    "desc": "Letné lečo z papriky a paradajok s vajíčkom, menším množstvom morčacej klobásky a opekanými zemiakmi – sýty obed z jednej panvice.",
+    "ingredients": [
+      [
+        "Zemiaky, varené",
+        "130 g"
+      ],
+      [
+        "Červená a zelená paprika",
+        "130 g"
+      ],
+      [
+        "Paradajky",
+        "150 g"
+      ],
+      [
+        "Cibuľa",
+        "35 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Morčacia klobáska",
+        "35 g"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Údená paprika, čierne korenie",
+        "podľa chuti"
+      ],
+      [
+        "Petržlenová vňať",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Uvarené zemiaky nakrájaj na menšie kocky a opeč na nepriľnavej panvici s polovicou oleja dozlatista. Odlož bokom.",
+      "Na tej istej panvici opeč nadrobno nakrájanú cibuľu a morčaciu klobásku. Pridaj papriku a restuj 4–5 minút.",
+      "Pridaj paradajky, údenú papriku a trochu vody. Duste, kým zelenina zmäkne a vznikne šťavnatá zmes.",
+      "Do leča rozklepni vajce a pomaly miešaj, kým sa zatiahne. Vráť opečené zemiaky a krátko spolu prehrej.",
+      "Dochuť korením a petržlenovou vňaťou."
+    ],
+    "source": "SAVOR ľahšia adaptácia tradičného domáceho leča",
+    "sourceUrl": "https://varecha.pravda.sk/recepty/leco-s-paprikovou-klobasou/83640-recept.html",
+    "yieldCount": 1,
+    "yieldUnit": "veľkej panvicovej porcie",
+    "portionGrams": 520,
+    "batchWeight": 520,
+    "nutritionStatus": "Orientačný prepočet; klobásky sa výrazne líšia obsahom tuku a energie.",
+    "photo": "Varecha · lečo s paprikovou klobásou"
+  },
+  {
+    "id": "savor-light-kapustnica",
+    "name": "Ľahšia slovenská kapustnica s údeným morčacím mäsom a hubami",
+    "kcal": 295,
+    "p": 22,
+    "c": 31,
+    "f": 8,
+    "time": 40,
+    "tag": "Traditional Slovak",
+    "cats": [
+      "Traditional Slovak",
+      "Everyday Food",
+      "Lunch",
+      "High Protein"
+    ],
+    "img": "https://bonvivani.sk/sites/default/files/styles/142_x_142_scale_crop/public/2022-12/11204.jpg?itok=cM7M15T2",
+    "desc": "Voňavá kyslá kapustnica s hubami, zemiakmi a údeným morčacím mäsom. Zachováva typickú paprikovo-kyslú chuť, ale je pripravená s menším množstvom údeniny.",
+    "ingredients": [
+      [
+        "Kyslá kapusta",
+        "180 g"
+      ],
+      [
+        "Zemiaky",
+        "100 g"
+      ],
+      [
+        "Údené morčacie mäso",
+        "65 g"
+      ],
+      [
+        "Sušené alebo čerstvé huby",
+        "20 g"
+      ],
+      [
+        "Cibuľa",
+        "25 g"
+      ],
+      [
+        "Paradajkový pretlak",
+        "10 g"
+      ],
+      [
+        "Smotana na varenie 10 %",
+        "20 ml"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Sladká paprika, rasca, čierne korenie, bobkový list",
+        "podľa chuti"
+      ],
+      [
+        "Voda alebo vývar",
+        "350 ml"
+      ]
+    ],
+    "steps": [
+      "Huby namoč, ak používaš sušené. Cibuľu nakrájaj nadrobno a krátko ju podus na panvici s lyžicou vody.",
+      "Pridaj papriku, pretlak, kapustu, huby, bobkový list, rascu a vývar. Var približne 15 minút.",
+      "Pridaj na kocky nakrájané zemiaky a údené morčacie mäso. Var ďalších 15–20 minút, kým zemiaky zmäknú.",
+      "Smotanu premiešaj s trochou horúcej polievky a vlej späť do hrnca. Už len krátko prehrej, nevar prudko.",
+      "Dochuť cesnakom a korením. Pred podávaním nechaj pár minút odstáť."
+    ],
+    "source": "SAVOR ľahšia adaptácia tradičnej kapustnice",
+    "sourceUrl": "https://bonvivani.sk/recepty/vianocna-kapustnica",
+    "yieldCount": 1,
+    "yieldUnit": "veľkého taniera",
+    "portionGrams": 600,
+    "batchWeight": 600,
+    "nutritionStatus": "Orientačný prepočet; závisí od druhu údeného mäsa, kyslej kapusty a smotany.",
+    "photo": "Bonviváni · vianočná kapustnica"
   }
 ]
