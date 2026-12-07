@@ -15219,11 +15219,11 @@
   {
     "id": "savor-chicken-gyoza-slaw",
     "name": "Domáce kuracie gyozy s ázijským šalátom a chilli dipom",
-    "kcal": 368,
-    "p": 31.2,
-    "c": 43.8,
-    "f": 7.1,
-    "time": 40,
+    "kcal": 425,
+    "p": 31.5,
+    "c": 59,
+    "f": 4.2,
+    "time": 55,
     "tag": "High Protein",
     "cats": [
       "Creative Meals",
@@ -15232,15 +15232,23 @@
       "High Protein"
     ],
     "img": "https://cdn.rasa.my/2021/09/401610.jpeg",
-    "desc": "Šťavnaté domáce taštičky plnené kuracím mäsom a kapustou. Namiesto vyprážania sa najprv opečú nasucho a potom dodusia pod pokrievkou.",
+    "desc": "Šťavnaté kuracie gyozy s kapustovou plnkou, pripravené úplne od základu – aj tenké pružné cesto je domáce. Gyozy sa opečú nasucho a potom dodusia pod pokrievkou, takže netreba veľa oleja.",
     "ingredients": [
       [
         "Kuracie prsia, surové, nasekané najemno",
         "100 g"
       ],
       [
-        "Gyoza cestové obaly",
-        "6 ks (cca 60 g)"
+        "Pšeničná hladká múka",
+        "60 g (suchá hmotnosť na domáce cesto)"
+      ],
+      [
+        "Horúca voda na cesto",
+        "30 ml"
+      ],
+      [
+        "Soľ do cesta",
+        "1 malá štipka"
       ],
       [
         "Biela kapusta, najemno",
@@ -15288,19 +15296,20 @@
       ]
     ],
     "steps": [
+      "Múku zmiešaj so štipkou soli. Postupne prilievaj horúcu, nie vriacu vodu a miešaj, kým sa cesto spojí. Vypracuj hladké pružné cesto; ak sa lepí, pridaj len trochu múky.",
+      "Cesto prikry a nechaj odpočívať 20–30 minút. Potom ho rozdeľ na 6 rovnakých kúskov. Každý vyvaľkaj na veľmi tenký kruh s priemerom približne 8–9 cm; okraje môžu byť o trochu tenšie než stred.",
       "Kuracie mäso nasekaj alebo krátko rozmixuj na hrubšiu plnku. Zmiešaj ho s kapustou, jarnou cibuľkou, zázvorom, cesnakom a polovicou sójovej omáčky.",
-      "Na každý obal daj malú lyžičku plnky, okraje navlhči vodou, prelož a pevne uzavri.",
-      "Gyozy poukladaj na rozohriatu nepriľnavú panvicu. Opekaj 1–2 minúty, kým spodok zozlatne.",
-      "Prilej vodu, prikry a duste 5–7 minút, kým je plnka úplne prepečená. Odkry a nechaj odpariť zvyšnú vodu.",
-      "Uhorku a mrkvu nakrájaj na tenké pásiky. Zvyšnú sójovú omáčku zmiešaj s octom a sweet chilli. Podávaj spolu so sezamom."
+      "Na každý kruh daj približne šestinu plnky. Okraj navlhči vodou, prelož a dôkladne pritlač alebo vytvor malé záhyby, aby sa gyozy počas varenia neotvorili.",
+      "Gyozy poukladaj na rozohriatu nepriľnavú panvicu a opekaj 1–2 minúty, kým spodok zozlatne. Prilej 30 ml vody, prikry a duste 6–8 minút, kým je kuracia plnka úplne prepečená. Odkry a nechaj odpariť zvyšnú vodu.",
+      "Uhorku a mrkvu nakrájaj na tenké pásiky. Zvyšnú sójovú omáčku zmiešaj s ryžovým octom a sweet chilli. Podávaj s gyozami a posyp sezamom."
     ],
-    "source": "SAVOR – vlastná odľahčená úprava",
+    "source": "SAVOR – vlastná odľahčená úprava s domácim cestom",
     "yieldCount": 1,
-    "yieldUnit": "porcie (6 gyoz)",
-    "portionGrams": 398,
-    "batchWeight": 398,
-    "sourceUrl": "https://www.rasa.my/cara-buat-dumpling-wrapper-sendiri-inti-gyoza-ayam-sedap/",
-    "nutritionStatus": "orientačný výpočet; závisí od značky a veľkosti gyoza obalov",
+    "yieldUnit": "porcie (6 domácich gyoz)",
+    "portionGrams": 428,
+    "batchWeight": 428,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad pre celú porciu 6 gyoz; prepočet upravený na 60 g suchej múky v domácom ceste. Výsledok závisí od presnej múky a veľkosti taštičiek.",
     "photo": "Rasa Malaysia · real homemade chicken gyoza with dipping sauce"
   },
   {
