@@ -14012,5 +14012,340 @@
     "portionGrams": 367,
     "batchWeight": 367,
     "nutritionStatus": "orientačný výpočet z uvedených gramáží; hodnoty sa líšia podľa značiek"
+  },
+  {
+    "id": "savor-chocolate-peanut-butter-oats",
+    "name": "Čokoládové arašidové oats s jahodami",
+    "kcal": 262,
+    "p": 19.1,
+    "c": 31.2,
+    "f": 7.1,
+    "time": 8,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "High Protein"
+    ],
+    "img": "https://images.pexels.com/photos/1099680/pexels-photo-1099680.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "desc": "Krémová čokoládová ovsená kaša s malou porciou pravého arašidového masla a sviežimi jahodami. Arašidové maslo sa vmieša až na záver, aby vytvorilo jemný vír.",
+    "ingredients": [
+      [
+        "Ovsené vločky",
+        "25 g"
+      ],
+      [
+        "Skyr biely",
+        "100 g"
+      ],
+      [
+        "Arašidové maslo",
+        "8 g"
+      ],
+      [
+        "Kakao",
+        "5 g"
+      ],
+      [
+        "Jahody",
+        "50 g"
+      ],
+      [
+        "Mlieko",
+        "30 ml"
+      ],
+      [
+        "Javorový sirup",
+        "5 g"
+      ],
+      [
+        "Štipka soli",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Ovsené vločky zalej mliekom a krátko povar alebo priprav v mikrovlnke, kým zmäknú.",
+      "Vmiešaj kakao, štipku soli a polovicu skyru.",
+      "Zvyšný skyr daj navrch, pridaj arašidové maslo a jemne premiešaj do mramorového efektu.",
+      "Podávaj s nakrájanými jahodami a javorovým sirupom."
+    ],
+    "source": "SAVOR Original",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 228,
+    "batchWeight": 228,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný výpočet podľa gramáže a generických nutričných hodnôt; hodnoty sa líšia podľa značky."
+  },
+  {
+    "id": "savor-peanut-butter-cheesecake-cup",
+    "name": "Mini arašidový cheesecake pohárik",
+    "kcal": 222,
+    "p": 21.4,
+    "c": 18.2,
+    "f": 7.4,
+    "time": 5,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Dessert",
+      "Single Serve",
+      "High Protein"
+    ],
+    "img": "https://images.pexels.com/photos/ cheesecake/pexels-photo- cheesecake.jpeg",
+    "desc": "Malý krémový cheesecake pohárik s chuťou arašidového masla, kakaom a ovocím. Bez proteínového prášku, pripravený za pár minút.",
+    "ingredients": [
+      [
+        "Skyr biely",
+        "150 g"
+      ],
+      [
+        "Light cream cheese",
+        "40 g"
+      ],
+      [
+        "Arašidové maslo",
+        "5 g"
+      ],
+      [
+        "Kakao",
+        "5 g"
+      ],
+      [
+        "Maliny alebo jahody",
+        "30 g"
+      ],
+      [
+        "Rozdrvená maslová sušienka",
+        "5 g"
+      ],
+      [
+        "Vanilka a sladidlo",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Skyr vymiešaj s cream cheese, vanilkou a sladidlom do hladkého krému.",
+      "Odober lyžičku krému a rozmiešaj ju s kakaom a arašidovým maslom.",
+      "Do pohárika navrstvi krém, arašidovo-kakaovú zmes a ovocie.",
+      "Navrch rozdrob sušienku. Môžeš podávať hneď alebo nechať 20–30 minút vychladiť."
+    ],
+    "source": "SAVOR Original",
+    "yieldCount": 1,
+    "yieldUnit": "pohárika",
+    "portionGrams": 235,
+    "batchWeight": 235,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný výpočet podľa gramáže a generických nutričných hodnôt; hodnoty sa líšia podľa značky."
+  },
+  {
+    "id": "savor-spicy-peanut-chicken-noodles",
+    "name": "Pikantné arašidové rezance s kuracím mäsom",
+    "kcal": 342,
+    "p": 35.6,
+    "c": 34.1,
+    "f": 7.3,
+    "time": 20,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Single Serve"
+    ],
+    "img": "https://images.pexels.com/photos/2347311/pexels-photo-2347311.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "desc": "Výrazné ázijské rezance s kuracím mäsom, limetkou a pikantnou arašidovou omáčkou. Menšia porcia rezancov a veľa zeleniny udržia jedlo sýte, no stále ľahšie.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "120 g"
+      ],
+      [
+        "Ryžové rezance, suché",
+        "30 g"
+      ],
+      [
+        "Mrkva",
+        "50 g"
+      ],
+      [
+        "Červená kapusta",
+        "50 g"
+      ],
+      [
+        "Uhorka",
+        "50 g"
+      ],
+      [
+        "Arašidové maslo",
+        "8 g"
+      ],
+      [
+        "Sójová omáčka",
+        "10 ml"
+      ],
+      [
+        "Limetková šťava",
+        "10 ml"
+      ],
+      [
+        "Med",
+        "5 g"
+      ],
+      [
+        "Sriracha",
+        "5 g"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Voda",
+        "15–20 ml"
+      ]
+    ],
+    "steps": [
+      "Ryžové rezance odváž v suchom stave a priprav podľa návodu na obale. Po uvarení ich sceď.",
+      "Kuracie prsia nakrájaj na tenké kúsky, osoľ a opeč na nepriľnavej panvici.",
+      "Zmiešaj arašidové maslo, sójovú omáčku, limetkovú šťavu, med, srirachu, pretlačený cesnak a vodu.",
+      "Do panvice pridaj mrkvu a kapustu, krátko opeč, potom vmiešaj rezance a omáčku.",
+      "Podávaj s čerstvou uhorkou. Podľa chuti pridaj limetku alebo chilli."
+    ],
+    "source": "SAVOR Original",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 390,
+    "batchWeight": 390,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný výpočet podľa gramáže a generických nutričných hodnôt; kuracie mäso je vážené surové a rezance v suchom stave."
+  },
+  {
+    "id": "savor-chocolate-peanut-butter-bites",
+    "name": "Čokoládovo-arašidové mini bites",
+    "kcal": 137,
+    "p": 5.1,
+    "c": 12.4,
+    "f": 7.7,
+    "time": 10,
+    "tag": "Sweet Treats",
+    "cats": [
+      "Sweet Treats",
+      "Snack",
+      "No Bake",
+      "Single Serve"
+    ],
+    "img": "https://images.pexels.com/photos/4110101/pexels-photo-4110101.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "desc": "Dve malé nepečené guľôčky s arašidovým maslom, ovsenými vločkami a horkou čokoládou. Malá sladká bodka bez proteínového prášku.",
+    "ingredients": [
+      [
+        "Arašidové maslo",
+        "10 g"
+      ],
+      [
+        "Ovsené vločky",
+        "8 g"
+      ],
+      [
+        "Horká čokoláda",
+        "5 g"
+      ],
+      [
+        "Med",
+        "5 g"
+      ],
+      [
+        "Skyr biely",
+        "10 g"
+      ],
+      [
+        "Štipka soli",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Ovsené vločky jemne podrv alebo rozmixuj.",
+      "Zmiešaj ich s arašidovým maslom, medom, skyrom a štipkou soli.",
+      "Vmiešaj nadrobno nasekanú horkú čokoládu a vytvaruj dve malé guľôčky.",
+      "Daj aspoň na 10 minút do chladničky, aby spevneli."
+    ],
+    "source": "SAVOR Original",
+    "yieldCount": 1,
+    "yieldUnit": "dvoch mini bites",
+    "portionGrams": 38,
+    "batchWeight": 38,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný výpočet podľa gramáže a generických nutričných hodnôt; hodnoty sa líšia podľa značky."
+  },
+  {
+    "id": "savor-peanut-butter-mug-cake",
+    "name": "Arašidový čokoládový mug cake",
+    "kcal": 225,
+    "p": 18.2,
+    "c": 22.1,
+    "f": 7.2,
+    "time": 6,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Dessert",
+      "Single Serve",
+      "High Protein"
+    ],
+    "img": "https://images.pexels.com/photos/36837402/pexels-photo-36837402.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "desc": "Rýchly mäkký čokoládový koláčik s arašidovým maslom uprostred. Vláčnosť zabezpečí skyr a malé množstvo arašidového masla dodá výraznú chuť.",
+    "ingredients": [
+      [
+        "Ovsená múka",
+        "20 g"
+      ],
+      [
+        "Vaječný bielok",
+        "60 g"
+      ],
+      [
+        "Skyr biely",
+        "50 g"
+      ],
+      [
+        "Arašidové maslo",
+        "10 g"
+      ],
+      [
+        "Kakao",
+        "5 g"
+      ],
+      [
+        "Mlieko",
+        "15 ml"
+      ],
+      [
+        "Prášok do pečiva",
+        "2 g"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ],
+      [
+        "Štipka soli",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "V hrnčeku vhodnom do mikrovlnky premiešaj ovsenú múku, kakao, prášok do pečiva, sladidlo a soľ.",
+      "Pridaj bielok, skyr a mlieko. Premiešaj na hladké hustejšie cesto.",
+      "Do stredu vlož arašidové maslo a zľahka ho prikry cestom.",
+      "V mikrovlnke priprav približne 60–90 sekúnd podľa výkonu. Radšej kontroluj skôr, aby koláčik nevyschol.",
+      "Nechaj minútu postáť a podávaj teplý."
+    ],
+    "source": "SAVOR Original",
+    "yieldCount": 1,
+    "yieldUnit": "hrnčeka",
+    "portionGrams": 162,
+    "batchWeight": 162,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný výpočet podľa gramáže a generických nutričných hodnôt; hodnoty sa líšia podľa značky."
   }
 ]
