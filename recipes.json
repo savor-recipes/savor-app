@@ -22352,5 +22352,463 @@
     "sourceUrl": "https://www.oetker.cz/receptare/r/strouhany-kolac-s-tvarohem",
     "nutritionStatus": "orientačný prepočet z gramáží; použi jemný nízkotučný tvaroh a erytritol",
     "photo": "Dr. Oetker · Strouhaný koláč s tvarohem"
+  },
+  {
+    "id": "savor-classic-light-svickova",
+    "name": "Odľahčená sviečková na smotane s knedľou",
+    "kcal": 438,
+    "p": 36,
+    "c": 43,
+    "f": 12,
+    "time": 150,
+    "tag": "Naše klasiky",
+    "cats": [
+      "Naše klasiky",
+      "Obed",
+      "Hlavné jedlá",
+      "Tradičné"
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Sv%C3%ADckov%C3%A1_na_smetane%2C_houskov%C3%BD_knedl%C3%ADk%2C_citron%2C_brusinky.jpg/960px-Sv%C3%ADckov%C3%A1_na_smetane%2C_houskov%C3%BD_knedl%C3%ADk%2C_citron%2C_brusinky.jpg",
+    "desc": "Jemné hovädzie, koreňová zelenina rozmixovaná do krémovej omáčky, trochu smotany a domáca knedľa. Chuť zostáva tradičná, zbytočný tuk je obmedzený.",
+    "ingredients": [
+      [
+        "Chudé hovädzie zadné",
+        "130 g"
+      ],
+      [
+        "Mrkva",
+        "90 g"
+      ],
+      [
+        "Petržlen",
+        "45 g"
+      ],
+      [
+        "Zeler",
+        "35 g"
+      ],
+      [
+        "Cibuľa",
+        "35 g"
+      ],
+      [
+        "Dijonská horčica",
+        "5 g"
+      ],
+      [
+        "Olej",
+        "3 g"
+      ],
+      [
+        "Smotana na varenie 10 %",
+        "25 ml"
+      ],
+      [
+        "Hladká múka",
+        "5 g"
+      ],
+      [
+        "Hovädzí vývar",
+        "120 ml"
+      ],
+      [
+        "Bobkový list, nové korenie, citrón",
+        "podľa chuti"
+      ],
+      [
+        "Housková knedľa",
+        "100 g"
+      ],
+      [
+        "Brusnice",
+        "8 g"
+      ]
+    ],
+    "steps": [
+      "Mäso osoľ, okoreň a prudko opeč na oleji zo všetkých strán. Odlož bokom.",
+      "V tom istom hrnci opeč cibuľu a koreňovú zeleninu. Pridaj horčicu, koreniny a vývar.",
+      "Vráť mäso, prikry a pomaly duste alebo peč pri 160 °C, kým nezmäkne.",
+      "Mäso vyber. Zeleninu s výpekom rozmixuj dohladka, pridaj smotanu a podľa potreby zahusti malým množstvom múky.",
+      "Dochuť citrónom, soľou a korením. Podávaj s odváženou porciou knedle a brusnicami."
+    ],
+    "source": "SAVOR – odľahčená domáca verzia tradičnej sviečkovej",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 650,
+    "batchWeight": 650,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sv%C3%ADckov%C3%A1_na_smetane,_houskov%C3%BD_knedl%C3%ADk,_citron,_brusinky.jpg",
+    "nutritionStatus": "orientačný prepočet z uvedených gramáží; závisí od mäsa a knedle",
+    "photo": "Jacek Halicki / Wikimedia Commons · svíčková s houskovým knedlíkem (CC BY-SA)"
+  },
+  {
+    "id": "savor-light-chicken-perkelt-halusky",
+    "name": "Kurací perkelt s domácimi haluškami",
+    "kcal": 425,
+    "p": 39,
+    "c": 42,
+    "f": 11,
+    "time": 65,
+    "tag": "Naše klasiky",
+    "cats": [
+      "Naše klasiky",
+      "Obed",
+      "Hlavné jedlá",
+      "Tradičné"
+    ],
+    "img": "https://varecha.pravda.sk/usercontent/images/velky-recept118650_1282726409.jpg",
+    "desc": "Paprikový perkelt z kuracieho mäsa s jemnou omáčkou a domácimi haluškami. Odľahčený pomer mäsa, omáčky a prílohy, bez straty domácej chuti.",
+    "ingredients": [
+      [
+        "Kuracie stehná bez kože a kosti",
+        "130 g"
+      ],
+      [
+        "Cibuľa",
+        "60 g"
+      ],
+      [
+        "Červená paprika mletá",
+        "3 g"
+      ],
+      [
+        "Olej",
+        "3 g"
+      ],
+      [
+        "Smotana na varenie 10 %",
+        "35 ml"
+      ],
+      [
+        "Hladká múka",
+        "4 g"
+      ],
+      [
+        "Hladká múka na halušky",
+        "45 g"
+      ],
+      [
+        "Vajce",
+        "20 g"
+      ],
+      [
+        "Voda na halušky",
+        "25 ml"
+      ],
+      [
+        "Soľ, čierne korenie, rasca",
+        "podľa chuti"
+      ],
+      [
+        "Petržlenová vňať",
+        "3 g"
+      ]
+    ],
+    "steps": [
+      "Cibuľu pomaly opeč na oleji dosklovita. Odstav hrniec z plameňa a vmiešaj mletú papriku.",
+      "Pridaj kuracie mäso, osoľ, okoreň a krátko opeč. Podlej vodou alebo vývarom a duste domäkka.",
+      "Smotanu rozmiešaj s múkou, vlej do šťavy a krátko povar, aby vznikla jemná omáčka.",
+      "Z múky, vajca, vody a soli priprav hustejšie haluškové cesto. Pretláčaj ho do vriacej osolenej vody a var, kým vyplávajú.",
+      "Podávaj s odváženou porciou halušiek a petržlenovou vňaťou."
+    ],
+    "source": "SAVOR – ľahšia domáca verzia; inšpirácia fotoreceptom Varecha",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 390,
+    "batchWeight": 390,
+    "sourceUrl": "https://varecha.pravda.sk/recepty/kuraci-perkelt-s-domacimi-haluskami-fotorecept/9164-recept.html",
+    "nutritionStatus": "orientačný prepočet z gramáží; kuracie mäso bez kože",
+    "photo": "Varecha.sk · Kurací perkelt s domácimi haluškami, fotorecept"
+  },
+  {
+    "id": "savor-light-bryndza-pirohy",
+    "name": "Bryndzové pirohy s pažítkou",
+    "kcal": 415,
+    "p": 19,
+    "c": 56,
+    "f": 12,
+    "time": 65,
+    "tag": "Naše klasiky",
+    "cats": [
+      "Naše klasiky",
+      "Obed",
+      "Hlavné jedlá",
+      "Tradičné",
+      "Vegetariánske"
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Bryndzov%C3%A9_pirohy.JPG/960px-Bryndzov%C3%A9_pirohy.JPG",
+    "desc": "Mäkké zemiakové pirohy plnené bryndzou, podávané s trochou kyslej smotany a pažítkou. Tradičná chuť v rozumnej porcii.",
+    "ingredients": [
+      [
+        "Zemiaky, uvarené a vychladnuté",
+        "100 g"
+      ],
+      [
+        "Hladká múka",
+        "65 g"
+      ],
+      [
+        "Vajce",
+        "15 g"
+      ],
+      [
+        "Bryndza",
+        "55 g"
+      ],
+      [
+        "Zemiaky do plnky",
+        "35 g"
+      ],
+      [
+        "Biely jogurt 2 %",
+        "25 g"
+      ],
+      [
+        "Cibuľa",
+        "15 g"
+      ],
+      [
+        "Olej",
+        "2 g"
+      ],
+      [
+        "Pažítka",
+        "3 g"
+      ],
+      [
+        "Soľ",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Zemiaky na cesto pretlač, pridaj múku, vajce a soľ. Vypracuj mäkké cesto a nechaj krátko odpočívať.",
+      "Bryndzu premiešaj s uvarenými roztlačenými zemiakmi.",
+      "Cesto vyvaľkaj na tenko, vykrajuj kolieska, naplň bryndzovou plnkou a dôkladne uzavri.",
+      "Pirohy var v osolenej vode, kým vyplávajú, potom ešte krátko dovar.",
+      "Cibuľu opeč na minimálnom množstve oleja. Pirohy podávaj s jogurtom, cibuľkou a pažítkou."
+    ],
+    "source": "SAVOR – odľahčená verzia tradičných bryndzových pirohov",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 330,
+    "batchWeight": 330,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bryndzov%C3%A9_pirohy.JPG",
+    "nutritionStatus": "orientačný prepočet z gramáží; bryndza a múka sa líšia podľa značky",
+    "photo": "Branork / Wikimedia Commons · Bryndzové pirohy (CC BY-SA 3.0)"
+  },
+  {
+    "id": "savor-apricot-quark-dumplings",
+    "name": "Marhuľové tvarohové guľky s jemným tvarohovým posypom",
+    "kcal": 395,
+    "p": 22,
+    "c": 57,
+    "f": 8,
+    "time": 45,
+    "tag": "Naše klasiky",
+    "cats": [
+      "Naše klasiky",
+      "Sladké jedlá",
+      "Obed",
+      "Tradičné"
+    ],
+    "img": "https://1gr.cz/fotky/idnes/24/022/cl8h/JVE86e2ad_23721_101101114.jpg",
+    "desc": "Jemné tvarohové cesto ukrýva šťavnatú marhuľu. Podávané s nastrúhaným tvarohom, škoricou a malým množstvom masla.",
+    "ingredients": [
+      [
+        "Jemný nízkotučný tvaroh",
+        "100 g"
+      ],
+      [
+        "Hladká múka",
+        "55 g"
+      ],
+      [
+        "Vajce",
+        "20 g"
+      ],
+      [
+        "Marhuľa, čerstvá alebo kompótová scedená",
+        "100 g"
+      ],
+      [
+        "Polotučný tvrdý tvaroh na posyp",
+        "35 g"
+      ],
+      [
+        "Maslo",
+        "4 g"
+      ],
+      [
+        "Erytritol alebo práškový cukor",
+        "5 g"
+      ],
+      [
+        "Škorica",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "štipka"
+      ]
+    ],
+    "steps": [
+      "Tvaroh zmiešaj s vajcom, štipkou soli a múkou. Vypracuj mäkké, mierne lepivé cesto.",
+      "Marhule rozdeľ na menšie kúsky. Cesto rozdeľ na guľky, do každej zabaľ kúsok marhule a uzavri.",
+      "Guľky vlož do mierne vriacej osolenej vody. Keď vyplávajú, var ešte približne 2 minúty.",
+      "Podávaj s nastrúhaným tvarohom, škoricou, sladidlom a malým kúskom rozpusteného masla."
+    ],
+    "source": "SAVOR – ľahšia verzia marhuľových tvarohových knedlíkov",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 320,
+    "batchWeight": 320,
+    "sourceUrl": "https://recepty.idnes.cz/magazin/merunkove-tvarohove-knedliky-jako-od-babicky-vychutnete-si-je-i-po-sezone.A260911_195025_recepty-magazin_pbu",
+    "nutritionStatus": "orientačný prepočet z gramáží; pri kompótových marhuliach počítaj hmotnosť po scedení",
+    "photo": "Kulinární studio MAFRA / iDNES · marhuľové tvarohové knedlíky"
+  },
+  {
+    "id": "savor-light-steamed-buchty",
+    "name": "Paren é buchty s lekvárom a makom",
+    "kcal": 430,
+    "p": 13,
+    "c": 75,
+    "f": 9,
+    "time": 100,
+    "tag": "Naše klasiky",
+    "cats": [
+      "Naše klasiky",
+      "Sladké jedlá",
+      "Pečenie",
+      "Tradičné"
+    ],
+    "img": "https://cdn.receptovna.cz/api/v1/media/fce358fc-b585-4a85-bd10-1141a323746e?fit=crop&h=820&view=true&w=1400",
+    "desc": "Nadýchané parené kysnuté buchty plnené slivkovým lekvárom, s makom a trochou masla. Mäkké a voňavé, nie suché.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "90 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "55 ml"
+      ],
+      [
+        "Čerstvé droždie",
+        "6 g"
+      ],
+      [
+        "Vajce",
+        "15 g"
+      ],
+      [
+        "Maslo",
+        "7 g"
+      ],
+      [
+        "Erytritol",
+        "8 g"
+      ],
+      [
+        "Slivkový lekvár",
+        "35 g"
+      ],
+      [
+        "Mletý mak",
+        "8 g"
+      ],
+      [
+        "Práškový cukor alebo sladidlo",
+        "3 g"
+      ],
+      [
+        "Soľ, citrónová kôra, vanilka",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Z vlažného mlieka, droždia a štipky sladidla priprav kvások.",
+      "Múku zmiešaj so soľou, pridaj kvások, vajce a rozpustené maslo. Vypracuj pružné cesto a nechaj vykysnúť.",
+      "Cesto rozdeľ na dve menšie buchty, naplň lekvárom a dôkladne uzavri. Nechaj ešte 15 minút podkysnúť.",
+      "Buchty par približne 10–12 minút, počas parenia neodkrývaj pokrievku.",
+      "Podávaj s makom, trochou sladidla a malým množstvom rozpusteného masla."
+    ],
+    "source": "SAVOR – odľahčená verzia tradičných parených buchiet",
+    "yieldCount": 1,
+    "yieldUnit": "väčšej porcie (2 buchty)",
+    "portionGrams": 300,
+    "batchWeight": 300,
+    "sourceUrl": "https://www.receptovna.cz/en/recipe/steamed-yeast-buns-with-plum-jam",
+    "nutritionStatus": "orientačný prepočet; výsledok závisí od množstva lekváru a skutočnej veľkosti buchiet",
+    "photo": "Receptovna.cz · steamed yeast buns filled with plum jam and poppy seeds"
+  },
+  {
+    "id": "savor-light-garlic-soup",
+    "name": "Tradičná cesnaková polievka s chrumkavými krutónmi",
+    "kcal": 235,
+    "p": 10,
+    "c": 31,
+    "f": 7,
+    "time": 30,
+    "tag": "Naše klasiky",
+    "cats": [
+      "Naše klasiky",
+      "Polievky",
+      "Obed",
+      "Tradičné"
+    ],
+    "img": "https://varecha.pravda.sk/usercontent/images/velky-recept41538_1500367599.jpg",
+    "desc": "Výrazná cesnačka so zemiakmi, petržlenovou vňaťou a chrumkavým opečeným chlebom. Jednoduchá klasika, ktorá zahreje.",
+    "ingredients": [
+      [
+        "Zemiaky",
+        "170 g"
+      ],
+      [
+        "Cesnak",
+        "12 g"
+      ],
+      [
+        "Zeleninový vývar",
+        "350 ml"
+      ],
+      [
+        "Maslo",
+        "4 g"
+      ],
+      [
+        "Chlieb na krutóny",
+        "25 g"
+      ],
+      [
+        "Olej na krutóny",
+        "2 g"
+      ],
+      [
+        "Tvrdý syr, strúhaný",
+        "15 g"
+      ],
+      [
+        "Petržlenová vňať",
+        "4 g"
+      ],
+      [
+        "Rasca, majorán, soľ, čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Zemiaky nakrájaj na malé kocky a var ich vo vývare s rascou a majoránom do mäkka.",
+      "Cesnak krátko rozvoňaj na masle, dávaj pozor, aby nezhnedol a nezhorkol. Pridaj ho do polievky.",
+      "Časť zemiakov môžeš jemne roztlačiť, aby polievka získala prirodzene hustejšiu konzistenciu.",
+      "Chlieb nakrájaj na kocky a opeč nasucho alebo s minimom oleja do chrumkava.",
+      "Podávaj s krutónmi, trochou strúhaného syra a petržlenovou vňaťou."
+    ],
+    "source": "SAVOR – ľahšia domáca cesnačka; inšpirácia fotoreceptom Varecha",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 600,
+    "batchWeight": 600,
+    "sourceUrl": "https://varecha.pravda.sk/recepty/cesnakova-polievka-s-opekanym-chlebikom-fotorecept/68150-recept.html",
+    "nutritionStatus": "orientačný prepočet z gramáží; syr a chlieb podľa zvolenej značky",
+    "photo": "Varecha.sk · Cesnaková polievka s opekaným chlebíkom, fotorecept"
   }
 ]
