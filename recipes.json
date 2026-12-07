@@ -23633,8 +23633,8 @@
     ],
     "steps": [
       "Rúru predhrej na 180 °C. Menšiu štvorcovú alebo obdĺžnikovú formu vylož papierom na pečenie.",
-      "V miske premiešaj ovsenú múku, kokosovú múku, kakao, vanilkový proteín a kypriaci prášok.",
-      "Postupne prilievaj zero perlivý nápoj a miešaj, kým vznikne hustejšie, hladké brownie cesto. Podľa savosti múky nechaj cesto chvíľku postáť; kokosová múka tekutinu výrazne zahusťuje.",
+      "V miske premiešaj ovsenú múku, kakao, vanilkový proteín a kypriaci prášok.",
+      "Postupne prilievaj zero perlivý nápoj a miešaj, kým vznikne hladké, hustejšie brownie cesto. Nechaj ho krátko postáť, aby ovsená múka nasiakla tekutinu.",
       "Cesto rozotri do formy a povrch zarovnaj. Pomyselne ho rozdeľ na 9 rovnakých častí a na každú polož jednu sušienku bez pridaného cukru.",
       "Peč pri 180 °C približne 25 minút. Ak je stred ešte príliš mäkký, pridaj niekoľko minút; riaď sa konzistenciou, pretože rôzne proteíny a formy sa správajú odlišne.",
       "Nechaj vychladnúť a rozdeľ na 9 kúskov tak, aby mal každý svoju sušienku."
@@ -23646,5 +23646,479 @@
     "batchWeight": 0,
     "sourceUrl": "",
     "nutritionStatus": "Približne 72 kcal na 1/9 samotného brownie cesta podľa dodaných hodnôt surovín; sušienka nie je započítaná, jej kalórie závisia od konkrétneho výrobku."
+  },
+  {
+    "id": "savor-protein-cookie-bars-chocolate",
+    "name": "Mäkké proteínové cookie bars s čokoládou",
+    "kcal": 145,
+    "p": 12,
+    "c": 16,
+    "f": 4,
+    "time": 25,
+    "tag": "Pečenie",
+    "cats": [
+      "Sladké jedlá",
+      "Pečenie",
+      "Sušienky",
+      "High Protein",
+      "Meal Prep"
+    ],
+    "img": "",
+    "desc": "Mäkké, jemne žuvacie sušienkové rezy s vanilkou a kúskami čokolády. Sú praktické na prípravu vopred a výborne chutia aj po vychladnutí.",
+    "ingredients": [
+      [
+        "Jemné ovsené vločky",
+        "80 g"
+      ],
+      [
+        "Vanilkový srvátkový proteín",
+        "60 g"
+      ],
+      [
+        "Biely grécky jogurt 0–2 %",
+        "100 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Jablkové pyré bez cukru",
+        "80 g"
+      ],
+      [
+        "Erytritol",
+        "25 g"
+      ],
+      [
+        "Horká čokoláda",
+        "20 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "4 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "štipka"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 175 °C a menšiu formu približne 18 × 18 cm vylož papierom na pečenie.",
+      "Ovsené vločky krátko rozmixuj na jemnejšiu múku. Zmiešaj ich s proteínom, práškom do pečiva a soľou.",
+      "V druhej miske premiešaj jogurt, vajce, jablkové pyré, erytritol a vanilku. Spoj so suchými surovinami a vmiešaj nasekanú čokoládu.",
+      "Cesto natlač do formy a uhlaď. Peč približne 16–20 minút; stred má zostať mäkký, nie vysušený.",
+      "Nechaj úplne vychladnúť a nakrájaj na 9 rezov."
+    ],
+    "source": "SAVOR – vlastná odľahčená proteínová verzia",
+    "yieldCount": 9,
+    "yieldUnit": "rezov",
+    "portionGrams": 0,
+    "batchWeight": 0,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad približne 145 kcal na 1 z 9 rezov; závisí od použitého proteínu a čokolády."
+  },
+  {
+    "id": "savor-protein-cheesecake-brownies",
+    "name": "Proteínové cheesecake brownies s tvarohovou vrstvou",
+    "kcal": 145,
+    "p": 13,
+    "c": 15,
+    "f": 4,
+    "time": 40,
+    "tag": "Pečenie",
+    "cats": [
+      "Sladké jedlá",
+      "Pečenie",
+      "Brownies",
+      "Cheesecake",
+      "High Protein"
+    ],
+    "img": "",
+    "desc": "Dve vrstvy v jednom dezerte: vláčne kakaové brownie a jemná vanilkovo-tvarohová vrstva. Po vychladnutí sa krásne krája na malé kúsky.",
+    "ingredients": [
+      [
+        "Jemné ovsené vločky",
+        "45 g"
+      ],
+      [
+        "Prírodné kakao",
+        "20 g"
+      ],
+      [
+        "Čokoládový srvátkový proteín",
+        "25 g"
+      ],
+      [
+        "Jablkové pyré bez cukru",
+        "80 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Biely grécky jogurt 0–2 %",
+        "50 g"
+      ],
+      [
+        "Polotučný jemný tvaroh",
+        "180 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "20 g"
+      ],
+      [
+        "Vaječný bielok",
+        "1 ks (30 g)"
+      ],
+      [
+        "Erytritol",
+        "35 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "3 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 170 °C. Malú štvorcovú formu približne 16 × 16 cm vylož papierom.",
+      "Ovsené vločky rozmixuj. Na brownie vrstvu zmiešaj vločky, kakao, čokoládový proteín, jablkové pyré, vajce, jogurt, polovicu erytritolu a prášok do pečiva.",
+      "Na tvarohovú vrstvu vymiešaj tvaroh, vanilkový proteín, bielok, zvyšný erytritol a vanilku do hladkého krému.",
+      "Kakaové cesto rozotri do formy. Navrch rozlož tvarohovú vrstvu a jemne ju premiešaj špičkou noža, aby vzniklo mramorovanie.",
+      "Peč približne 25–30 minút. Stred môže byť po dopečení jemne mäkký; nechaj úplne vychladnúť a potom aspoň hodinu zachlaď.",
+      "Nakrájaj na 9 kúskov."
+    ],
+    "source": "SAVOR – vlastná odľahčená proteínová verzia",
+    "yieldCount": 9,
+    "yieldUnit": "kúskov",
+    "portionGrams": 0,
+    "batchWeight": 0,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad približne 145 kcal na 1 z 9 kúskov."
+  },
+  {
+    "id": "savor-protein-cinnamon-rolls",
+    "name": "Mäkké proteínové škoricové slimáky s jogurtovou polevou",
+    "kcal": 165,
+    "p": 11,
+    "c": 24,
+    "f": 3,
+    "time": 35,
+    "tag": "Pečenie",
+    "cats": [
+      "Sladké jedlá",
+      "Pečenie",
+      "Kysnuté a kysnuté bez droždia",
+      "High Protein"
+    ],
+    "img": "",
+    "desc": "Malé mäkké škoricové slimáky s voňavou škoricovou náplňou a sviežou jogurtovou polevou. Rýchle cesto bez kysnutia, ktoré zostáva vláčne vďaka jogurtu.",
+    "ingredients": [
+      [
+        "Jemná špaldová múka",
+        "120 g"
+      ],
+      [
+        "Vanilkový srvátkový proteín",
+        "35 g"
+      ],
+      [
+        "Biely grécky jogurt 0–2 %",
+        "130 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "5 g"
+      ],
+      [
+        "Erytritol",
+        "25 g"
+      ],
+      [
+        "Škorica",
+        "5 g"
+      ],
+      [
+        "Jablkové pyré bez cukru",
+        "35 g"
+      ],
+      [
+        "Mlieko",
+        "15 ml"
+      ],
+      [
+        "Na polevu – grécky jogurt",
+        "50 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C a malý plech vylož papierom na pečenie.",
+      "Zmiešaj múku, proteín, prášok do pečiva a polovicu erytritolu. Pridaj jogurt a vypracuj mäkké, mierne lepivé cesto. Ak je príliš suché, pridaj lyžičku mlieka.",
+      "Cesto rozvaľkaj medzi dvoma papiermi na obdĺžnik. Potri jablkovým pyré a posyp zvyšným erytritolom zmiešaným so škoricou.",
+      "Zroluj, nakrájaj na 6 slimákov a ulož ich na plech s malými rozostupmi.",
+      "Peč približne 16–20 minút, len kým sú pevné a jemne zlatisté. Neprepekaj ich, aby nevyschli.",
+      "Jogurt premiešaj s vanilkou a natri na mierne vychladnuté slimáky."
+    ],
+    "source": "SAVOR – vlastná odľahčená proteínová verzia",
+    "yieldCount": 6,
+    "yieldUnit": "slimákov",
+    "portionGrams": 0,
+    "batchWeight": 0,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad približne 165 kcal na 1 slimák."
+  },
+  {
+    "id": "savor-chocolate-protein-lava-cakes",
+    "name": "Čokoládové protein lava cakes s tekutým stredom",
+    "kcal": 195,
+    "p": 15,
+    "c": 19,
+    "f": 6,
+    "time": 15,
+    "tag": "Dezerty",
+    "cats": [
+      "Sladké jedlá",
+      "Dezerty",
+      "Čokoládové",
+      "High Protein",
+      "Jedna porcia"
+    ],
+    "img": "",
+    "desc": "Dva malé teplé čokoládové koláčiky s jemným, tekutým stredom. Najlepšie chutia čerstvo po upečení, keď sa do nich rozkrojíš lyžičkou.",
+    "ingredients": [
+      [
+        "Jemné ovsené vločky",
+        "25 g"
+      ],
+      [
+        "Prírodné kakao",
+        "12 g"
+      ],
+      [
+        "Čokoládový srvátkový proteín",
+        "20 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Biely grécky jogurt 0–2 %",
+        "35 g"
+      ],
+      [
+        "Mlieko",
+        "25 ml"
+      ],
+      [
+        "Erytritol",
+        "15 g"
+      ],
+      [
+        "Horká čokoláda",
+        "10 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "1 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 200 °C. Dve malé zapekacie formičky jemne vystriekaj olejom alebo vylož papierom na pečenie.",
+      "Ovsené vločky rozmixuj na múku a premiešaj s kakaom, proteínom, erytritolom a práškom do pečiva.",
+      "Pridaj vajce, jogurt, mlieko a vanilku. Vymiešaj husté hladké cesto.",
+      "Polovicu cesta rozdeľ do formičiek, do stredu každej vlož polovicu nasekanej čokolády a zakry zvyšným cestom.",
+      "Peč približne 7–9 minút. Okraje majú byť pevné, stred sa má ešte jemne triasť. Čas prispôsob veľkosti formičiek a rúre.",
+      "Nechaj 1 minútu postáť a podávaj teplé."
+    ],
+    "source": "SAVOR – vlastná odľahčená proteínová verzia",
+    "yieldCount": 2,
+    "yieldUnit": "koláčikov",
+    "portionGrams": 0,
+    "batchWeight": 0,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad približne 195 kcal na 1 z 2 koláčikov; tekutý stred závisí od presného času pečenia."
+  },
+  {
+    "id": "savor-carrot-cake-baked-oats",
+    "name": "Mrkvový carrot cake baked oats s krémovou vrstvou",
+    "kcal": 295,
+    "p": 22,
+    "c": 36,
+    "f": 7,
+    "time": 30,
+    "tag": "Raňajky",
+    "cats": [
+      "Sladké jedlá",
+      "Raňajky",
+      "Baked oats",
+      "High Protein",
+      "Mrkvové"
+    ],
+    "img": "",
+    "desc": "Vláčny pečený ovsený koláčik s nastrúhanou mrkvou, škoricou a vanilkou, doplnený krémovou tvarohovo-jogurtovou vrstvou. Chutí ako malý carrot cake.",
+    "ingredients": [
+      [
+        "Jemné ovsené vločky",
+        "40 g"
+      ],
+      [
+        "Mrkva najemno nastrúhaná",
+        "60 g"
+      ],
+      [
+        "Vanilkový srvátkový proteín",
+        "20 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Mlieko",
+        "45 ml"
+      ],
+      [
+        "Prášok do pečiva",
+        "3 g"
+      ],
+      [
+        "Škorica",
+        "2 g"
+      ],
+      [
+        "Erytritol",
+        "10 g"
+      ],
+      [
+        "Polotučný jemný tvaroh",
+        "60 g"
+      ],
+      [
+        "Biely grécky jogurt 0–2 %",
+        "35 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ],
+      [
+        "Vlašské orechy",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C a menšiu zapekaciu misku jemne vystriekaj olejom.",
+      "Ovsené vločky premiešaj s proteínom, práškom do pečiva, škoricou a polovicou erytritolu.",
+      "Pridaj vajce, mlieko a nastrúhanú mrkvu. Premiešaj a prelož do misky.",
+      "Peč približne 18–22 minút, kým povrch spevnie a stred zostane vláčny.",
+      "Tvaroh vymiešaj s jogurtom, zvyšným erytritolom a vanilkou. Natri na mierne vychladnutý baked oats.",
+      "Posyp nasekanými orechmi a podávaj."
+    ],
+    "source": "SAVOR – vlastná proteínová verzia carrot cake baked oats",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 0,
+    "batchWeight": 0,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad približne 295 kcal na celú porciu."
+  },
+  {
+    "id": "savor-protein-brookie-muffins",
+    "name": "Proteínové brookie muffins – brownie a cookie v jednom",
+    "kcal": 155,
+    "p": 11,
+    "c": 17,
+    "f": 5,
+    "time": 30,
+    "tag": "Pečenie",
+    "cats": [
+      "Sladké jedlá",
+      "Pečenie",
+      "Muffiny",
+      "Brownies",
+      "High Protein"
+    ],
+    "img": "",
+    "desc": "Muffiny, ktoré spájajú vláčny kakaový brownie základ s mäkkou vanilkovou cookie vrstvou a kúskami čokolády. Dva obľúbené dezerty v jednom malom koláčiku.",
+    "ingredients": [
+      [
+        "Jemné ovsené vločky",
+        "55 g"
+      ],
+      [
+        "Vanilkový srvátkový proteín",
+        "30 g"
+      ],
+      [
+        "Prírodné kakao",
+        "12 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Biely grécky jogurt 0–2 %",
+        "70 g"
+      ],
+      [
+        "Jablkové pyré bez cukru",
+        "50 g"
+      ],
+      [
+        "Erytritol",
+        "25 g"
+      ],
+      [
+        "Horká čokoláda",
+        "18 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "3 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ],
+      [
+        "Mlieko",
+        "15 ml"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 175 °C a formu na 6 muffinov vylož papierovými košíčkami.",
+      "Ovsené vločky rozmixuj na múku. Zmiešaj ich s proteínom, práškom do pečiva a erytritolom.",
+      "Vajce premiešaj s jogurtom, jablkovým pyré a mliekom. Mokré suroviny spoj so suchými a rozdeľ cesto na dve časti.",
+      "Do jednej polovice vmiešaj kakao. Do druhej pridaj vanilku a polovicu nasekanej čokolády.",
+      "Do košíčkov striedavo rozdeľ kakaové a vanilkové cesto. Povrch posyp zvyšnou čokoládou a špajľou jemne vytvor mramorovanie.",
+      "Peč približne 16–20 minút. Nechaj 10 minút vychladnúť vo forme a potom vyber."
+    ],
+    "source": "SAVOR – vlastná odľahčená proteínová verzia",
+    "yieldCount": 6,
+    "yieldUnit": "muffinov",
+    "portionGrams": 0,
+    "batchWeight": 0,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad približne 155 kcal na 1 muffin."
   }
 ]
