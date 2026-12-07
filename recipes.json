@@ -22262,5 +22262,95 @@
     "sourceUrl": "https://eetse.nl/recepten/34/sinaasappel-olijfolie-cake-met-een-vleugje-vijfkruidenpoeder",
     "nutritionStatus": "orientačný prepočet z gramáží; použitý erytritol a 70 % čokoláda",
     "photo": "Eetse · Orange olive oil cake"
+  },
+  {
+    "id": "savor-light-grated-cocoa-quark-cake",
+    "name": "Odľahčený strúhaný kakaovo-tvarohový koláč",
+    "kcal": 97,
+    "p": 8,
+    "c": 11,
+    "f": 2.7,
+    "time": 55,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Baking",
+      "Cakes",
+      "Low Calorie",
+      "High Protein"
+    ],
+    "img": "https://recipesblob.azureedge.net/assets/05e18ec7bffa4d06b874dfb5e9f45651/1272x764/strouhan-kol-s-tvarohemjpg.jpg",
+    "desc": "Klasický strúhaný koláč s kakaovým cestom a nadýchanou tvarohovou plnkou, len s tenšou vrstvou cesta a ľahším tvarohovým stredom. Vrchné cesto sa strúha priamo na plnku.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "120 g"
+      ],
+      [
+        "Kakao",
+        "20 g"
+      ],
+      [
+        "Maslo",
+        "20 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Skyr biely",
+        "40 g"
+      ],
+      [
+        "Erytritol",
+        "45 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "4 g"
+      ],
+      [
+        "Jemný nízkotučný tvaroh",
+        "400 g"
+      ],
+      [
+        "Vaječné bielky",
+        "100 g"
+      ],
+      [
+        "Vajce do plnky",
+        "1 ks"
+      ],
+      [
+        "Kukuričný škrob alebo vanilkový pudingový prášok",
+        "15 g"
+      ],
+      [
+        "Citrónová kôra",
+        "z 1/2 citróna"
+      ],
+      [
+        "Vanilka",
+        "1 ČL"
+      ]
+    ],
+    "steps": [
+      "Z múky, kakaa, masla, vajca, skyru, polovice erytritolu a prášku do pečiva vypracuj pevné kakaové cesto. Ak je príliš mäkké, pridaj 1–2 ČL múky.",
+      "Cesto rozdeľ na dve časti, jednu o trochu väčšiu. Obe zabaľ a vlož aspoň na 30 minút do mrazničky.",
+      "Rúru predhrej na 180 °C. Menší plech približne 20 × 25 cm vylož papierom na pečenie.",
+      "Tvaroh zmiešaj so zvyšným erytritolom, vajcom, škrobom, vanilkou a citrónovou kôrou. Bielky vyšľahaj na pevný sneh a jemne ich vmiešaj do tvarohovej zmesi.",
+      "Väčšiu časť cesta nahrubo nastrúhaj na dno plechu a jemne pritlač. Rozotri tvarohovú plnku.",
+      "Navrch nastrúhaj zvyšné kakaové cesto. Peč približne 30–35 minút, kým sa plnka spevní.",
+      "Nechaj úplne vychladnúť, ideálne ešte zachlaď a nakrájaj na 12 rovnakých kúskov."
+    ],
+    "source": "SAVOR – odľahčená verzia tradičného strúhaného koláča",
+    "yieldCount": 12,
+    "yieldUnit": "kúskov",
+    "portionGrams": 92,
+    "batchWeight": 1104,
+    "sourceUrl": "https://www.oetker.cz/receptare/r/strouhany-kolac-s-tvarohem",
+    "nutritionStatus": "orientačný prepočet z gramáží; použi jemný nízkotučný tvaroh a erytritol",
+    "photo": "Dr. Oetker · Strouhaný koláč s tvarohem"
   }
 ]
