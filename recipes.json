@@ -16882,5 +16882,1249 @@
     "sourceUrl": "https://storage.googleapis.com/dzypwuedfexcce/paprika-chicken-gousto.html",
     "nutritionStatus": "orientačný prepočet podľa uvedených gramáží",
     "photo": "Gousto · smoky Spanish chicken with patatas bravas"
+  },
+  {
+    "id": "savor-shrimp-spring-rolls",
+    "name": "Vietnamské jarné závitky s krevetami a arašidovo-limetkovým dipom",
+    "kcal": 298,
+    "p": 25.6,
+    "c": 34.2,
+    "f": 6.8,
+    "time": 35,
+    "tag": "Light Meal",
+    "cats": [
+      "Lunch",
+      "Asian",
+      "Light Meal",
+      "High Protein"
+    ],
+    "img": "https://www.jonathangarnier.com/cdn/shop/articles/Rouleaux_de_printemps_au_poulet_et_aux_crevettes.png?v=1754595908",
+    "desc": "Tri svieže ryžové závitky plnené krevetami, ryžovými rezancami, chrumkavou zeleninou, mätou a koriandrom. K tomu výrazný arašidovo-limetkový dip.",
+    "ingredients": [
+      [
+        "Ryžový papier",
+        "3 pláty (24 g)"
+      ],
+      [
+        "Krevety, očistené",
+        "90 g"
+      ],
+      [
+        "Ryžové rezance (suché)",
+        "15 g"
+      ],
+      [
+        "Mrkva",
+        "35 g"
+      ],
+      [
+        "Uhorka",
+        "40 g"
+      ],
+      [
+        "Červená kapusta",
+        "25 g"
+      ],
+      [
+        "Šalát",
+        "20 g"
+      ],
+      [
+        "Mäta",
+        "3 g"
+      ],
+      [
+        "Koriander",
+        "3 g"
+      ],
+      [
+        "Arašidové maslo",
+        "8 g"
+      ],
+      [
+        "Sója so zníženým obsahom soli",
+        "5 ml"
+      ],
+      [
+        "Limetková šťava",
+        "10 ml"
+      ],
+      [
+        "Voda",
+        "15 ml"
+      ],
+      [
+        "Chilli",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rezance zalej horúcou vodou podľa návodu, sceď a nechaj vychladnúť.",
+      "Krevety uvar alebo opeč na suchej panvici, potom ich pozdĺžne prekroj.",
+      "Mrkvu, uhorku a kapustu nakrájaj na tenké prúžky. Priprav bylinky a šalát.",
+      "Arašidové maslo rozmiešaj so sójovou omáčkou, limetkou, chilli a vodou na hladký dip.",
+      "Ryžový papier krátko namoč do vlažnej vody. Na spodnú tretinu daj šalát, zeleninu, rezance, bylinky a krevety.",
+      "Prelož boky a pevne zroluj. Podávaj tri závitky s dipom."
+    ],
+    "source": "SAVOR · inšpirované vietnamskými fresh spring rolls",
+    "yieldCount": 1,
+    "yieldUnit": "porcie (3 závitky)",
+    "portionGrams": 330,
+    "batchWeight": 330,
+    "sourceUrl": "https://www.jonathangarnier.com/blogs/recettes/rouleaux-de-printemps-au-poulet-et-aux-crevettes",
+    "nutritionStatus": "orientačný prepočet podľa gramáží",
+    "photo": "Jonathan Garnier · spring rolls with chicken and shrimp"
+  },
+  {
+    "id": "savor-chicken-mango-spring-rolls",
+    "name": "Jarné závitky s kuracím mäsom, mangom a mätou",
+    "kcal": 286,
+    "p": 27.8,
+    "c": 33.4,
+    "f": 4.9,
+    "time": 30,
+    "tag": "Light Meal",
+    "cats": [
+      "Lunch",
+      "Asian",
+      "Light Meal",
+      "High Protein"
+    ],
+    "img": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/recipe_pics_v2/medium/fresh_summer_rolls.jpg",
+    "desc": "Svieža sladko-slaná kombinácia šťavnatého kuracieho mäsa, manga, uhorky, mrkvy a mäty s ľahkým chilli-limetkovým dipom.",
+    "ingredients": [
+      [
+        "Ryžový papier",
+        "3 pláty (24 g)"
+      ],
+      [
+        "Kuracie prsia, surové",
+        "90 g"
+      ],
+      [
+        "Mango",
+        "45 g"
+      ],
+      [
+        "Uhorka",
+        "40 g"
+      ],
+      [
+        "Mrkva",
+        "30 g"
+      ],
+      [
+        "Šalát",
+        "20 g"
+      ],
+      [
+        "Mäta",
+        "4 g"
+      ],
+      [
+        "Biely grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "Limetková šťava",
+        "10 ml"
+      ],
+      [
+        "Sweet chilli omáčka",
+        "8 g"
+      ],
+      [
+        "Sója",
+        "4 ml"
+      ],
+      [
+        "Zázvor",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Kuracie mäso osoľ, okoreň a opeč na nepriľnavej panvici. Nechaj vychladnúť a nakrájaj na tenké pásiky.",
+      "Mango, uhorku a mrkvu nakrájaj na tenké prúžky.",
+      "Jogurt premiešaj s limetkovou šťavou, sweet chilli, sójou a nastrúhaným zázvorom.",
+      "Ryžový papier namoč, naplň šalátom, zeleninou, mangom, kuracím mäsom a mätou.",
+      "Zroluj a podávaj s dipom."
+    ],
+    "source": "SAVOR · vlastná variácia fresh summer rolls",
+    "yieldCount": 1,
+    "yieldUnit": "porcie (3 závitky)",
+    "portionGrams": 320,
+    "batchWeight": 320,
+    "sourceUrl": "https://www.jonathangarnier.com/blogs/recettes/rouleaux-de-printemps-au-poulet-et-aux-crevettes",
+    "nutritionStatus": "orientačný prepočet podľa gramáží",
+    "photo": "SnapCalorie · fresh summer rolls"
+  },
+  {
+    "id": "savor-pear-almond-caramel-pancakes",
+    "name": "Mini palacinky s karamelizovanou hruškou, mandľami a vanilkovým krémom",
+    "kcal": 238,
+    "p": 17.2,
+    "c": 31.5,
+    "f": 5.4,
+    "time": 20,
+    "tag": "Breakfast",
+    "cats": [
+      "Breakfast",
+      "Sweet",
+      "Single Serve"
+    ],
+    "img": "https://www.pexels.com/photo/tasty-cottage-cheese-pancakes-with-strawberries-and-sour-cream-sauce-1321882/",
+    "desc": "Tri tenké mini palacinky s hruškou opečenou so škoricou, chrumkavými mandľami a jemným vanilkovým jogurtovým krémom.",
+    "ingredients": [
+      [
+        "Vajce",
+        "1/2 ks (25 g)"
+      ],
+      [
+        "Vaječný bielok",
+        "35 g"
+      ],
+      [
+        "Ovsená múka",
+        "22 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "35 ml"
+      ],
+      [
+        "Prášok do pečiva",
+        "1 g"
+      ],
+      [
+        "Hruška",
+        "90 g"
+      ],
+      [
+        "Mandľové lupienky",
+        "5 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "55 g"
+      ],
+      [
+        "Javorový sirup",
+        "5 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ],
+      [
+        "Škorica",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "štipka"
+      ]
+    ],
+    "steps": [
+      "Vajce, bielok, ovsenú múku, mlieko, prášok do pečiva a štipku soli rozmixuj na hladké cesto.",
+      "Na dobre rozohriatej nepriľnavej panvici upeč tri malé tenké palacinky.",
+      "Hrušku nakrájaj na mesiačiky. Na panvici ju opeč so škoricou a lyžicou vody, na záver pridaj javorový sirup a nechaj jemne skaramelizovať.",
+      "Jogurt premiešaj s vanilkou. Mandľové lupienky nasucho krátko opeč.",
+      "Palacinky podávaj s vanilkovým krémom, teplou hruškou a mandľami."
+    ],
+    "source": "SAVOR · vlastný recept",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 270,
+    "batchWeight": 270,
+    "nutritionStatus": "orientačný prepočet podľa gramáží",
+    "photo": "Pexels · cottage cheese pancakes with berries (referenčná fotografia palaciniek)"
+  },
+  {
+    "id": "savor-blueberry-lemon-pancakes",
+    "name": "Citrónové palacinky s čučoriedkami a ricottovým krémom",
+    "kcal": 226,
+    "p": 16.8,
+    "c": 29.4,
+    "f": 5.1,
+    "time": 18,
+    "tag": "Breakfast",
+    "cats": [
+      "Breakfast",
+      "Sweet",
+      "Single Serve"
+    ],
+    "img": "https://data.thefeedfeed.com/static/2020/07/15/15948505065f0f7cca8c773.jpg",
+    "desc": "Nadýchané citrónové mini palacinky s čučoriedkovým rozvarom a ľahkým ricottovo-jogurtovým krémom.",
+    "ingredients": [
+      [
+        "Ovsená múka",
+        "25 g"
+      ],
+      [
+        "Vaječný bielok",
+        "45 g"
+      ],
+      [
+        "Vajce",
+        "1/2 ks (25 g)"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "45 g"
+      ],
+      [
+        "Ricotta light",
+        "25 g"
+      ],
+      [
+        "Čučoriedky",
+        "65 g"
+      ],
+      [
+        "Citrónová kôra",
+        "1 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "20 ml"
+      ],
+      [
+        "Prášok do pečiva",
+        "1 g"
+      ],
+      [
+        "Javorový sirup",
+        "4 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Zmiešaj ovsenú múku, bielok, vajce, 20 g jogurtu, mlieko, citrónovú kôru, prášok do pečiva a vanilku.",
+      "Na nepriľnavej panvici upeč malé palacinky z oboch strán.",
+      "Čučoriedky krátko povar s citrónovou šťavou a lyžicou vody, kým pustia šťavu a časť bobúľ sa rozpadne.",
+      "Ricottu premiešaj so zvyšným jogurtom a javorovým sirupom.",
+      "Palacinky navrstvi s krémom a čučoriedkovým rozvarom."
+    ],
+    "source": "SAVOR · vlastný recept, inšpirovaný lemon blueberry poppy loaf",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 250,
+    "batchWeight": 250,
+    "nutritionStatus": "orientačný prepočet podľa gramáží",
+    "photo": "The Feedfeed · lemon blueberry poppy seed loaf (ovocná chuťová referencia)"
+  },
+  {
+    "id": "savor-pear-almond-rice-porridge",
+    "name": "Vanilková ryžová kaša s karamelizovanou hruškou a mandľami",
+    "kcal": 198,
+    "p": 10.8,
+    "c": 31.6,
+    "f": 3.4,
+    "time": 18,
+    "tag": "Breakfast",
+    "cats": [
+      "Breakfast",
+      "Sweet",
+      "Single Serve"
+    ],
+    "img": "https://lassie-assets.ams3.digitaloceanspaces.com/web/images/recipe/638-Half-volkoren-Toverrijst-Rijstepap.jpg",
+    "desc": "Jemná ryžová kaša s vanilkou, škoricovou hruškou, pár mandľami a lyžicou skyru. Sladká, krémová a stále ľahká.",
+    "ingredients": [
+      [
+        "Ryža guľatozrnná (suchá)",
+        "25 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "100 ml"
+      ],
+      [
+        "Voda",
+        "100 ml"
+      ],
+      [
+        "Skyr biely",
+        "45 g"
+      ],
+      [
+        "Hruška",
+        "70 g"
+      ],
+      [
+        "Mandľové lupienky",
+        "4 g"
+      ],
+      [
+        "Javorový sirup",
+        "4 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ],
+      [
+        "Škorica",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "štipka"
+      ]
+    ],
+    "steps": [
+      "Ryžu prepláchni a daj variť s mliekom, vodou, štipkou soli a vanilkou na miernom ohni. Pravidelne miešaj 15–18 minút; podľa potreby pridaj vodu.",
+      "Hrušku nakrájaj na malé kocky a na nepriľnavej panvici ju opeč so škoricou a lyžicou vody. Na záver pridaj javorový sirup.",
+      "Kašu odstav a vmiešaj skyr, aby bola krémová.",
+      "Podávaj s teplou hruškou a nasucho opečenými mandľami."
+    ],
+    "source": "SAVOR · inšpirované rice pudding with caramelized pear",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 350,
+    "batchWeight": 350,
+    "sourceUrl": "https://lassie.nl/recepten/rijstepap-gekarameliseerde-peer",
+    "nutritionStatus": "orientačný prepočet podľa gramáží",
+    "photo": "Lassie · rice pudding with caramelized pear"
+  },
+  {
+    "id": "savor-blueberry-lemon-rice-pudding",
+    "name": "Citrónová ryžová kaša s čučoriedkami a cheesecake krémom",
+    "kcal": 205,
+    "p": 12.4,
+    "c": 33.2,
+    "f": 2.8,
+    "time": 20,
+    "tag": "Breakfast",
+    "cats": [
+      "Breakfast",
+      "Sweet",
+      "Single Serve"
+    ],
+    "img": "https://cdn.prod.website-files.com/689e316f3cf01850fcc68c2f/6980ea7bbad8c8051521b32b_EDITED_Jan%20Kitchen%20Day_Lemon%20Blueberry%20Rice%20Pudding%20_ARVA_2026-18.png",
+    "desc": "Citrónová ryžová kaša s čučoriedkami a sviežim cheesecake krémom zo skyru a jemného cream cheese.",
+    "ingredients": [
+      [
+        "Ryža guľatozrnná (suchá)",
+        "25 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "100 ml"
+      ],
+      [
+        "Voda",
+        "100 ml"
+      ],
+      [
+        "Skyr biely",
+        "60 g"
+      ],
+      [
+        "Light cream cheese",
+        "15 g"
+      ],
+      [
+        "Čučoriedky",
+        "65 g"
+      ],
+      [
+        "Citrónová kôra",
+        "1 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ],
+      [
+        "Javorový sirup",
+        "4 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Ryžu uvar pomaly v mlieku a vode do mäkka a krémova, približne 15–18 minút.",
+      "Skyr premiešaj s cream cheese, citrónovou kôrou, šťavou, vanilkou a javorovým sirupom.",
+      "Polovicu čučoriedok krátko povar s lyžicou vody, zvyšok nechaj čerstvý.",
+      "Kašu nechaj minútu vychladnúť a vmiešaj polovicu cheesecake krému.",
+      "Navrch daj zvyšný krém, čučoriedkový rozvar a čerstvé bobule."
+    ],
+    "source": "SAVOR · inšpirované lemon blueberry rice pudding",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 370,
+    "batchWeight": 370,
+    "sourceUrl": "https://www.riceland.com/recipes/lemon-blueberry-rice-pudding",
+    "nutritionStatus": "orientačný prepočet podľa gramáží",
+    "photo": "Riceland · lemon blueberry rice pudding"
+  },
+  {
+    "id": "savor-sweet-potato-hummus-bowl",
+    "name": "Bowl s pečeným batatom, hummusom, granátovým jablkom a fetou",
+    "kcal": 365,
+    "p": 20.8,
+    "c": 48.2,
+    "f": 10.2,
+    "time": 35,
+    "tag": "Vegetarian",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Vegetarian",
+      "Bowl"
+    ],
+    "img": "https://proteingarden.gr/assets/sunset-salmon-bowl.webp",
+    "desc": "Farebná miska s korenistým batatom, domácim citrónovým hummusom, uhorkou, granátovým jablkom, fetou a bylinkami. Sladko-slaná kombinácia s chrumkavými semienkami.",
+    "ingredients": [
+      [
+        "Batat",
+        "145 g"
+      ],
+      [
+        "Cícer, uvarený a scedený",
+        "55 g"
+      ],
+      [
+        "Tahini",
+        "5 g"
+      ],
+      [
+        "Citrónová šťava",
+        "12 ml"
+      ],
+      [
+        "Cesnak",
+        "1/2 strúčika"
+      ],
+      [
+        "Feta light",
+        "25 g"
+      ],
+      [
+        "Uhorka",
+        "60 g"
+      ],
+      [
+        "Granátové jablko",
+        "25 g"
+      ],
+      [
+        "Rukola",
+        "20 g"
+      ],
+      [
+        "Tekvicové semienka",
+        "4 g"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Údená paprika",
+        "1 g"
+      ],
+      [
+        "Rímska rasca",
+        "štipka"
+      ],
+      [
+        "Petržlenová vňať",
+        "4 g"
+      ]
+    ],
+    "steps": [
+      "Batat nakrájaj na mesiačiky, premiešaj s olejom, údenou paprikou a rascou. Peč pri 210 °C 22–25 minút.",
+      "Cícer rozmixuj s tahini, citrónovou šťavou, cesnakom, soľou a trochou studenej vody na hladký hummus.",
+      "Uhorku nakrájaj, granátové jablko očisti a fetu rozdroľ.",
+      "Do misky daj rukolu, pečený batat a hummus. Pridaj uhorku, granátové jablko a fetu.",
+      "Posyp tekvicovými semienkami a petržlenom. Podľa chuti pridaj citrón."
+    ],
+    "source": "SAVOR · vlastná variácia sweet potato hummus bowl",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 390,
+    "batchWeight": 390,
+    "nutritionStatus": "orientačný prepočet podľa gramáží",
+    "photo": "Protein Garden · sweet potato and hummus bowl (referenčná fotografia)"
+  },
+  {
+    "id": "savor-nori-salmon-rice-bowl",
+    "name": "Japonská miska s lososom, nori, edamame a uhorkou",
+    "kcal": 389,
+    "p": 29.5,
+    "c": 43.2,
+    "f": 11.2,
+    "time": 25,
+    "tag": "Asian",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Asian",
+      "Bowl",
+      "High Protein"
+    ],
+    "img": "https://proteingarden.gr/assets/sunset-salmon-bowl.webp",
+    "desc": "Teplá miska s menšou porciou ryže, glazovaným lososom, edamame, uhorkou, mrkvou, nori a pikantným jogurtovým dressingom.",
+    "ingredients": [
+      [
+        "Ryža (suchá)",
+        "40 g"
+      ],
+      [
+        "Losos, surový",
+        "90 g"
+      ],
+      [
+        "Edamame, lúpané",
+        "35 g"
+      ],
+      [
+        "Uhorka",
+        "45 g"
+      ],
+      [
+        "Mrkva",
+        "30 g"
+      ],
+      [
+        "Nori plátok",
+        "1/2 ks (1,5 g)"
+      ],
+      [
+        "Skyr biely",
+        "35 g"
+      ],
+      [
+        "Sója so zníženým obsahom soli",
+        "8 ml"
+      ],
+      [
+        "Med",
+        "3 g"
+      ],
+      [
+        "Ryžový ocot",
+        "5 ml"
+      ],
+      [
+        "Sriracha",
+        "4 g"
+      ],
+      [
+        "Sezam",
+        "2 g"
+      ],
+      [
+        "Jarná cibuľka",
+        "5 g"
+      ],
+      [
+        "Zázvor",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Ryžu prepláchni a uvar podľa návodu. Ryžu váž v suchom stave pred varením.",
+      "Lososa potri sójovou omáčkou, medom a nastrúhaným zázvorom. Opeč na panvici alebo upeč pri 200 °C, kým je hotový.",
+      "Edamame krátko povar, uhorku a mrkvu nakrájaj na tenké prúžky.",
+      "Skyr premiešaj so srirachou a ryžovým octom; podľa potreby zrieď lyžičkou vody.",
+      "Do misky daj ryžu, lososa, edamame a zeleninu. Posyp natrhaným nori, sezamom a jarnou cibuľkou, podávaj s dressingom."
+    ],
+    "source": "SAVOR · vlastná nori salmon bowl",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 380,
+    "batchWeight": 380,
+    "nutritionStatus": "orientačný prepočet podľa gramáží",
+    "photo": "Protein Garden · salmon bowl with rice and vegetables"
+  },
+  {
+    "id": "savor-cherry-chocolate-loaf",
+    "name": "Čokoládovo-čerešňový jogurtový loaf",
+    "kcal": 188,
+    "p": 7.8,
+    "c": 29.6,
+    "f": 4.5,
+    "time": 55,
+    "tag": "Sweet Treats",
+    "cats": [
+      "Sweet Treats",
+      "Baking",
+      "Dessert"
+    ],
+    "img": "https://cdn.gutekueche.de/media/recipe/33684/kirschkuchen-mit-schoko.jpg",
+    "desc": "Vláčny kakaový loaf s višňami alebo čerešňami, jogurtom a kúskami horkej čokolády. Nie suchý banana bread, ale šťavnatý ovocný chlebíček.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "90 g"
+      ],
+      [
+        "Ovsená múka",
+        "35 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "100 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "35 ml"
+      ],
+      [
+        "Kakao",
+        "12 g"
+      ],
+      [
+        "Čerešne alebo višne, odkôstkované",
+        "130 g"
+      ],
+      [
+        "Horká čokoláda 70 %",
+        "12 g"
+      ],
+      [
+        "Javorový sirup",
+        "25 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "5 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "štipka"
+      ]
+    ],
+    "steps": [
+      "Rúru rozohrej na 175 °C. Malú loaf formu vylož papierom na pečenie.",
+      "Vajce vyšľahaj s jogurtom, mliekom, javorovým sirupom a vanilkou.",
+      "V druhej miske premiešaj obe múky, kakao, prášok do pečiva a soľ.",
+      "Suché suroviny vmiešaj do mokrých len do spojenia. Jemne zapracuj odkôstkované čerešne a nasekanú čokoládu.",
+      "Cesto prelož do formy a peč 35–42 minút. Špajľa môže mať pár vlhkých omrviniek, ale nie surové cesto.",
+      "Nechaj úplne vychladnúť a rozdeľ na 8 rovnakých plátkov."
+    ],
+    "source": "SAVOR · inšpirované chocolate cherry loaf cake",
+    "yieldCount": 8,
+    "yieldUnit": "plátkov",
+    "portionGrams": 62,
+    "batchWeight": 496,
+    "sourceUrl": "https://www.gutekueche.de/kirschkuchen-mit-schoko-rezept-6936",
+    "nutritionStatus": "orientačný prepočet; hodnoty na 1 plátok",
+    "photo": "GuteKueche · chocolate cherry loaf cake"
+  },
+  {
+    "id": "savor-lemon-poppy-blueberry-loaf",
+    "name": "Citrónovo-makový loaf s čučoriedkami",
+    "kcal": 176,
+    "p": 7.2,
+    "c": 27.8,
+    "f": 4.1,
+    "time": 55,
+    "tag": "Sweet Treats",
+    "cats": [
+      "Sweet Treats",
+      "Baking",
+      "Dessert"
+    ],
+    "img": "https://data.thefeedfeed.com/static/2020/07/15/15948505065f0f7cca8c773.jpg",
+    "desc": "Vláčny citrónový chlebíček s makom a čučoriedkami, s tenkou citrónovou polevou. Svieži, jemne kyslastý a ideálny ku káve.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "85 g"
+      ],
+      [
+        "Ovsená múka",
+        "35 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "100 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "30 ml"
+      ],
+      [
+        "Čučoriedky",
+        "100 g"
+      ],
+      [
+        "Mletý mak",
+        "12 g"
+      ],
+      [
+        "Javorový sirup",
+        "25 g"
+      ],
+      [
+        "Citrónová kôra",
+        "2 g"
+      ],
+      [
+        "Citrónová šťava",
+        "15 ml"
+      ],
+      [
+        "Prášok do pečiva",
+        "5 g"
+      ],
+      [
+        "Práškový cukor",
+        "8 g"
+      ],
+      [
+        "Soľ",
+        "štipka"
+      ]
+    ],
+    "steps": [
+      "Rúru rozohrej na 175 °C a malú formu vylož papierom.",
+      "Vajce premiešaj s jogurtom, mliekom, javorovým sirupom, citrónovou kôrou a polovicou citrónovej šťavy.",
+      "Múky zmiešaj s makom, práškom do pečiva a soľou. Spoj s mokrou zmesou.",
+      "Jemne vmiešaj čučoriedky, cesto nalej do formy a peč 35–40 minút.",
+      "Po vychladnutí zmiešaj práškový cukor so zvyšnou citrónovou šťavou a tenučko polej loaf.",
+      "Rozdeľ na 8 plátkov."
+    ],
+    "source": "SAVOR · inšpirované lemon blueberry poppy seed loaf",
+    "yieldCount": 8,
+    "yieldUnit": "plátkov",
+    "portionGrams": 60,
+    "batchWeight": 480,
+    "sourceUrl": "https://thefeedfeed.com/itsallgoodvegan/lemon-blueberry-poppy-seed-loaf",
+    "nutritionStatus": "orientačný prepočet; hodnoty na 1 plátok",
+    "photo": "The Feedfeed · lemon blueberry poppy seed loaf"
+  },
+  {
+    "id": "savor-christmas-orange-cranberry-loaf",
+    "name": "Vianočný pomarančovo-brusnicový loaf s perníkovým korením",
+    "kcal": 182,
+    "p": 6.5,
+    "c": 30.2,
+    "f": 4.1,
+    "time": 60,
+    "tag": "Christmas",
+    "cats": [
+      "Sweet Treats",
+      "Baking",
+      "Christmas",
+      "Dessert"
+    ],
+    "img": "https://kamzakrasou.sk/storage/app/media/articles/07-11/20302/ovocne-chlebiky-1573138967.png",
+    "desc": "Vianočne voňajúci vláčny chlebíček s pomarančovou kôrou, brusnicami, škoricou, klinčekmi a jemnou jogurtovou striedkou.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "90 g"
+      ],
+      [
+        "Ovsená múka",
+        "30 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "100 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "30 ml"
+      ],
+      [
+        "Sušené brusnice",
+        "25 g"
+      ],
+      [
+        "Pomarančová kôra",
+        "2 g"
+      ],
+      [
+        "Pomarančová šťava",
+        "25 ml"
+      ],
+      [
+        "Javorový sirup",
+        "20 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "5 g"
+      ],
+      [
+        "Škorica",
+        "1 g"
+      ],
+      [
+        "Mleté klinčeky",
+        "štipka"
+      ],
+      [
+        "Mletý zázvor",
+        "0,5 g"
+      ],
+      [
+        "Soľ",
+        "štipka"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 175 °C a formu vylož papierom.",
+      "Vajce premiešaj s jogurtom, mliekom, pomarančovou šťavou, kôrou a javorovým sirupom.",
+      "Múky zmiešaj s práškom do pečiva, škoricou, klinčekmi, zázvorom a soľou.",
+      "Suché suroviny vmiešaj do mokrých, pridaj brusnice a cesto prelož do formy.",
+      "Peč 38–45 minút, podľa potreby posledných 10 minút prikry papierom, aby povrch príliš nestmavol.",
+      "Nechaj úplne vychladnúť a nakrájaj na 8 plátkov."
+    ],
+    "source": "SAVOR · vlastná vianočná variácia ovocného loaf cake",
+    "yieldCount": 8,
+    "yieldUnit": "plátkov",
+    "portionGrams": 61,
+    "batchWeight": 488,
+    "nutritionStatus": "orientačný prepočet; hodnoty na 1 plátok",
+    "photo": "KamzaKrasou · fruit loaf reference photograph"
+  },
+  {
+    "id": "savor-hummus-snack-plate",
+    "name": "Stredomorský snack plate s hummusom, vajíčkom a chrumkavou zeleninou",
+    "kcal": 246,
+    "p": 17.8,
+    "c": 26.4,
+    "f": 8.1,
+    "time": 15,
+    "tag": "Snack",
+    "cats": [
+      "Snack",
+      "Savory",
+      "Vegetarian"
+    ],
+    "img": "https://www.przyslijprzepis.pl/media/cache/big/uploads/media/recipe/0009/95/hummus-bowl.jpeg",
+    "desc": "Malý pestrý tanier pre tých, ktorí chcú veľa chutí a textúr: citrónový hummus, vajíčko, korenistý cícer, zelenina, olivy a chrumkavý pita trojuholník.",
+    "ingredients": [
+      [
+        "Cícer, uvarený a scedený",
+        "45 g"
+      ],
+      [
+        "Tahini",
+        "4 g"
+      ],
+      [
+        "Citrónová šťava",
+        "8 ml"
+      ],
+      [
+        "Cesnak",
+        "1/2 strúčika"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Uhorka",
+        "60 g"
+      ],
+      [
+        "Mrkva",
+        "45 g"
+      ],
+      [
+        "Reďkovky",
+        "35 g"
+      ],
+      [
+        "Cherry paradajky",
+        "50 g"
+      ],
+      [
+        "Olivy",
+        "10 g"
+      ],
+      [
+        "Pita chlieb",
+        "20 g"
+      ],
+      [
+        "Údená paprika",
+        "štipka"
+      ],
+      [
+        "Rímska rasca",
+        "štipka"
+      ],
+      [
+        "Petržlenová vňať",
+        "3 g"
+      ]
+    ],
+    "steps": [
+      "Cícer rozmixuj s tahini, citrónovou šťavou, cesnakom, soľou a trochou vody na hladký hummus.",
+      "Vajíčko uvar 7–8 minút, schlaď a prekroj.",
+      "Zvyšných pár cícerových zrniek premiešaj s údenou paprikou a rascou a krátko opeč nasucho.",
+      "Uhorku, mrkvu, reďkovky a paradajky nakrájaj na kúsky. Pitu nasucho opeč a nakrájaj na trojuholníky.",
+      "Na tanier naaranžuj hummus, vajíčko, zeleninu, olivy, korenistý cícer a pitu. Posyp petržlenom."
+    ],
+    "source": "SAVOR · inšpirované hummus bowl",
+    "yieldCount": 1,
+    "yieldUnit": "snack plate",
+    "portionGrams": 360,
+    "batchWeight": 360,
+    "sourceUrl": "https://www.przyslijprzepis.pl/przepis/hummus-bowl",
+    "nutritionStatus": "orientačný prepočet podľa gramáží",
+    "photo": "PrzyslijPrzepis · hummus bowl"
+  },
+  {
+    "id": "savor-prosciutto-pea-ravioli",
+    "name": "Ravioli s prosciuttom, hráškom, ricottou a citrónom",
+    "kcal": 386,
+    "p": 24.6,
+    "c": 43.2,
+    "f": 12.1,
+    "time": 20,
+    "tag": "Italian",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Italian"
+    ],
+    "img": "https://marleyspoon.com/media/recipes/325651/main_photos/large/cheese_ravioli_with_prosciutto_basil_peas-3eba84036d1c67cf829dd0313a62dda7.jpeg",
+    "desc": "Jemné syrové ravioli s hráškom, tenkými kúskami prosciutta, citrónovou kôrou, bazalkou a ľahkou ricottovou omáčkou.",
+    "ingredients": [
+      [
+        "Čerstvé syrové ravioli",
+        "125 g"
+      ],
+      [
+        "Prosciutto",
+        "22 g"
+      ],
+      [
+        "Hrášok",
+        "65 g"
+      ],
+      [
+        "Ricotta light",
+        "35 g"
+      ],
+      [
+        "Parmezán",
+        "8 g"
+      ],
+      [
+        "Citrónová kôra",
+        "1 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ],
+      [
+        "Cesnak",
+        "1/2 strúčika"
+      ],
+      [
+        "Zeleninový vývar",
+        "35 ml"
+      ],
+      [
+        "Olivový olej",
+        "2 g"
+      ],
+      [
+        "Čerstvá bazalka",
+        "4 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Ravioli uvar podľa návodu; poslednú minútu varenia pridaj hrášok. Odlož si trochu vody z cestovín.",
+      "Prosciutto natrhaj na kúsky a nasucho opeč na panvici do jemnej chrumkavosti. Odlož bokom.",
+      "Na tej istej panvici krátko zohrej cesnak s olejom, prilej vývar a vmiešaj ricottu.",
+      "Pridaj citrónovú kôru, šťavu a trochu vody z cestovín, aby vznikla hladká omáčka.",
+      "Vmiešaj ravioli s hráškom, jemne premiešaj a navrch daj prosciutto, parmezán, bazalku a čierne korenie."
+    ],
+    "source": "SAVOR · inšpirované ravioli with prosciutto and peas",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 330,
+    "batchWeight": 330,
+    "sourceUrl": "https://marleyspoon.com/menu/325651-asparagus-gruyere-ravioli-with-prosciutto-mint-peas",
+    "nutritionStatus": "orientačný prepočet podľa gramáží",
+    "photo": "Marley Spoon · cheese ravioli with prosciutto, basil and peas"
+  },
+  {
+    "id": "savor-light-ladyfingers",
+    "name": "Domáce ľahké piškóty na tiramisu",
+    "kcal": 42,
+    "p": 2.1,
+    "c": 7.4,
+    "f": 0.5,
+    "time": 35,
+    "tag": "Baking",
+    "cats": [
+      "Baking",
+      "Sweet Treats",
+      "Dessert",
+      "Basic"
+    ],
+    "img": "https://webrecipebd6e4fe4f2c24d7c8eecd1d356000f82cd915-dev.s3.eu-central-1.amazonaws.com/public/blog/dd4af289-d7d4-4c66-a269-bcfbf4e35805/v2/1777803296998-ladyfingers-biscuits-desserts-tiramisu.desktop.webp",
+    "desc": "Ľahučké domáce piškóty s nadýchaným bielkovým základom. Výborné do odľahčeného tiramisu, pohárov aj ovocných dezertov. Hodnoty sú na jeden kus.",
+    "ingredients": [
+      [
+        "Vaječné bielky",
+        "60 g"
+      ],
+      [
+        "Vaječný žĺtok",
+        "18 g"
+      ],
+      [
+        "Jemný kryštálový cukor",
+        "22 g"
+      ],
+      [
+        "Hladká múka",
+        "28 g"
+      ],
+      [
+        "Kukuričný škrob",
+        "8 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ],
+      [
+        "Práškový cukor",
+        "3 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C a plech vylož papierom na pečenie.",
+      "Bielky vyšľahaj do peny, postupne prisyp cukor a vyšľahaj pevný lesklý sneh.",
+      "Žĺtok jemne zašľahaj do snehu. Múku a škrob preosej a stierkou ich opatrne zapracuj, aby pena nespadla.",
+      "Cesto prelož do cukrárskeho vrecka a nastriekaj približne 10–12 piškót dlhých 7–8 cm.",
+      "Zľahka popráš práškovým cukrom a peč 10–12 minút do svetlozlatej farby.",
+      "Nechaj úplne vychladnúť. Na tiramisu ich môžeš krátko namáčať v káve."
+    ],
+    "source": "SAVOR · vlastný recept na domáce piškóty",
+    "yieldCount": 12,
+    "yieldUnit": "piškót",
+    "portionGrams": 12,
+    "batchWeight": 144,
+    "nutritionStatus": "orientačný prepočet; hodnoty na 1 piškótu",
+    "photo": "Culinum · ladyfinger biscuits"
+  },
+  {
+    "id": "savor-savory-cottage-pancakes",
+    "name": "Slané cottage palacinky s bylinkovým krémom a údeným lososom",
+    "kcal": 254,
+    "p": 25.8,
+    "c": 19.2,
+    "f": 7.1,
+    "time": 20,
+    "tag": "Breakfast",
+    "cats": [
+      "Breakfast",
+      "Savory",
+      "High Protein",
+      "Single Serve"
+    ],
+    "img": "https://www.washingtonpost.com/wp-apps/imrs.php?h=1800&src=https%3A%2F%2Farc-anglerfish-washpost-prod-washpost.s3.amazonaws.com%2Fpublic%2F56RLWVFCOTNFYVJTY3GPJXBVBY.jpg&w=1800",
+    "desc": "Jemné slané cottage palacinky s kôprom, pažítkou, citrónovým jogurtovým krémom a malou porciou údeného lososa.",
+    "ingredients": [
+      [
+        "Cottage cheese light",
+        "70 g"
+      ],
+      [
+        "Vajce",
+        "1/2 ks (25 g)"
+      ],
+      [
+        "Vaječný bielok",
+        "35 g"
+      ],
+      [
+        "Ovsená múka",
+        "18 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "1 g"
+      ],
+      [
+        "Údený losos",
+        "35 g"
+      ],
+      [
+        "Skyr biely",
+        "45 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ],
+      [
+        "Kôpor",
+        "2 g"
+      ],
+      [
+        "Pažítka",
+        "3 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ],
+      [
+        "Uhorka",
+        "40 g"
+      ]
+    ],
+    "steps": [
+      "Cottage, vajce, bielok a ovsenú múku rozmixuj s práškom do pečiva a štipkou soli.",
+      "Na nepriľnavej panvici upeč tri malé palacinky z oboch strán.",
+      "Skyr premiešaj s citrónovou šťavou, kôprom, pažítkou a čiernym korením.",
+      "Palacinky potri bylinkovým krémom, pridaj údeného lososa a tenké plátky uhorky.",
+      "Podávaj ihneď s čerstvým kôprom."
+    ],
+    "source": "SAVOR · inšpirované savory cottage cheese pancakes",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 280,
+    "batchWeight": 280,
+    "sourceUrl": "https://www.washingtonpost.com/food/2024/11/06/cottage-cheese-pancakes/",
+    "nutritionStatus": "orientačný prepočet podľa gramáží",
+    "photo": "The Washington Post · savory cottage cheese pancakes"
   }
 ]
