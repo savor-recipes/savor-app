@@ -27037,5 +27037,1618 @@
     "source": "SAVOR – rýchle jogurtovo-parmezánové tyčinky",
     "sourceUrl": "https://www.kingarthurbaking.com/recipes/cheese-straws-recipe",
     "nutritionStatus": "Orientačný odhad na 1 tyčinku; presná hodnota závisí od múky, jogurtu a parmezánu."
+  },
+  {
+    "id": "savor-poppy-syrniki-sour-cherry",
+    "name": "Makové syrniki s vanilkovým krémom a višňovým rozvarom",
+    "kcal": 345,
+    "p": 25,
+    "c": 39,
+    "f": 10,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Raňajky",
+      "Sladké",
+      "High Protein",
+      "Makové"
+    ],
+    "desc": "Mäkké tvarohové syrniki s makom, vanilkovým krémom a šťavnatým višňovým rozvarom.",
+    "ingredients": [
+      [
+        "Jemný nízkotučný tvaroh",
+        "180 g"
+      ],
+      [
+        "Vajce",
+        "1 ks (50 g)"
+      ],
+      [
+        "Hladká múka",
+        "30 g"
+      ],
+      [
+        "Mletý mak",
+        "12 g"
+      ],
+      [
+        "Erytritol",
+        "12 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "70 g"
+      ],
+      [
+        "Vanilkový pudingový prášok",
+        "4 g"
+      ],
+      [
+        "Mrazené višne",
+        "100 g"
+      ],
+      [
+        "Voda",
+        "25 ml"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ],
+      [
+        "Kukuričný škrob",
+        "3 g"
+      ]
+    ],
+    "steps": [
+      "Višne povar s vodou a citrónom. Škrob rozmiešaj v troške studenej vody, vmiešaj a nechaj zhustnúť na lesklý rozvar.",
+      "Tvaroh premiešaj s vajcom, múkou, makom a polovicou sladidla. Nechaj 5 minút postáť.",
+      "Vytvaruj 5–6 placiek a opekaj na nepriľnavej panvici na miernom ohni asi 3 minúty z každej strany.",
+      "Jogurt premiešaj s pudingovým práškom, vanilkou a zvyšným sladidlom. Podávaj syrniki s krémom a teplými višňami."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "porcia (5–6 kusov)",
+    "portionGrams": 465,
+    "batchWeight": 465,
+    "source": "SAVOR – vlastný recept",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+  },
+  {
+    "id": "savor-pistachio-syrniki-raspberry",
+    "name": "Pistáciové syrniki s malinami",
+    "kcal": 355,
+    "p": 24,
+    "c": 37,
+    "f": 12,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Raňajky",
+      "Sladké",
+      "High Protein"
+    ],
+    "desc": "Jemné tvarohové syrniki s pistáciovou chuťou, malinovým rozvarom a ľahkým krémom.",
+    "ingredients": [
+      [
+        "Jemný nízkotučný tvaroh",
+        "180 g"
+      ],
+      [
+        "Vajce",
+        "1 ks (50 g)"
+      ],
+      [
+        "Hladká múka",
+        "28 g"
+      ],
+      [
+        "Mleté pistácie",
+        "12 g"
+      ],
+      [
+        "Pistáciová pasta 100 %",
+        "8 g"
+      ],
+      [
+        "Erytritol",
+        "10 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "60 g"
+      ],
+      [
+        "Maliny",
+        "120 g"
+      ],
+      [
+        "Kukuričný škrob",
+        "3 g"
+      ],
+      [
+        "Nasekané pistácie",
+        "4 g"
+      ]
+    ],
+    "steps": [
+      "Maliny krátko povar, časť roztlač a zahusti škrobom rozmiešaným v troške vody.",
+      "Tvaroh zmiešaj s vajcom, múkou, pistáciami, pistáciovou pastou a sladidlom.",
+      "Vytvaruj 5–6 syrniki a opekaj na miernom ohni z oboch strán, kým sú prepečené.",
+      "Podávaj s jogurtovým krémom, malinovým rozvarom a nasekanými pistáciami."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 455,
+    "batchWeight": 455,
+    "source": "SAVOR – vlastný recept",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+  },
+  {
+    "id": "savor-vanilla-quinoa-raspberry-pudding",
+    "name": "Vanilkový quinoa pudding s malinami",
+    "kcal": 285,
+    "p": 15,
+    "c": 43,
+    "f": 5,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Raňajky",
+      "Sladké",
+      "High Protein",
+      "Quinoa"
+    ],
+    "desc": "Krémový puding z dobre rozvarenej quinoy, vanilky a mlieka s malinami. Quinoa je vážená suchá.",
+    "ingredients": [
+      [
+        "Quinoa – suchá, pred varením",
+        "45 g"
+      ],
+      [
+        "Polotučné mlieko",
+        "150 ml"
+      ],
+      [
+        "Voda",
+        "100 ml"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "80 g"
+      ],
+      [
+        "Erytritol",
+        "10 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "3 g"
+      ],
+      [
+        "Maliny",
+        "80 g"
+      ]
+    ],
+    "steps": [
+      "Quinou dôkladne prepláchni a var s mliekom a vodou na miernom ohni 18–22 minút do mäkka a krémova.",
+      "Odstav, vmiešaj sladidlo a vanilku. Nechaj 5 minút postáť.",
+      "Po miernom vychladnutí vmiešaj jogurt. Podávaj s malinami, časť môžeš roztlačiť na omáčku."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "veľká miska",
+    "portionGrams": 470,
+    "batchWeight": 470,
+    "source": "SAVOR – vlastný recept",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+  },
+  {
+    "id": "savor-poppy-cherry-quinoa-pudding",
+    "name": "Makovo-višňový quinoa pudding",
+    "kcal": 315,
+    "p": 14,
+    "c": 47,
+    "f": 8,
+    "time": 25,
+    "tag": "Raňajky",
+    "cats": [
+      "Raňajky",
+      "Sladké",
+      "Quinoa",
+      "Makové"
+    ],
+    "desc": "Krémová quinoa kaša s makom a višňami. Mak sa zjemní horúcim mliekom, aby neostal suchý.",
+    "ingredients": [
+      [
+        "Quinoa – suchá, pred varením",
+        "40 g"
+      ],
+      [
+        "Polotučné mlieko",
+        "170 ml"
+      ],
+      [
+        "Voda",
+        "80 ml"
+      ],
+      [
+        "Mletý mak",
+        "12 g"
+      ],
+      [
+        "Mrazené višne",
+        "100 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "60 g"
+      ],
+      [
+        "Erytritol",
+        "12 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "2 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ]
+    ],
+    "steps": [
+      "Quinou prepláchni a var s mliekom a vodou 18–22 minút do mäkka.",
+      "Mak zalej trochou horúceho mlieka, nechaj 5 minút napučať a vmiešaj do quinoy.",
+      "Višne krátko povar so sladidlom a citrónovou šťavou na šťavnatý rozvar.",
+      "Do quinoy vmiešaj vanilku a po miernom vychladnutí jogurt. Podávaj s teplými višňami."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "miska",
+    "portionGrams": 480,
+    "batchWeight": 480,
+    "source": "SAVOR – vlastný recept",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+  },
+  {
+    "id": "savor-poppy-yeast-rolls",
+    "name": "Makové kysnuté slimáky s vláčnou plnkou",
+    "kcal": 185,
+    "p": 6,
+    "c": 30,
+    "f": 4,
+    "time": 145,
+    "tag": "Pečenie",
+    "cats": [
+      "Pečivo",
+      "Pečenie",
+      "Kysnuté a kysnuté bez droždia",
+      "Makové",
+      "Sladké"
+    ],
+    "desc": "Mäkké kysnuté slimáky s bohatou vláčnou makovou plnkou zohriatou v mlieku a zjemnenou lekvárom.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "230 g"
+      ],
+      [
+        "Vlažné mlieko",
+        "120 ml"
+      ],
+      [
+        "Sušené droždie",
+        "5 g"
+      ],
+      [
+        "Vajce",
+        "1 ks (50 g)"
+      ],
+      [
+        "Biely jogurt 0 %",
+        "50 g"
+      ],
+      [
+        "Maslo",
+        "18 g"
+      ],
+      [
+        "Erytritol",
+        "20 g"
+      ],
+      [
+        "Mletý mak",
+        "90 g"
+      ],
+      [
+        "Mlieko do plnky",
+        "110 ml"
+      ],
+      [
+        "Slivkový lekvár",
+        "35 g"
+      ],
+      [
+        "Med",
+        "12 g"
+      ],
+      [
+        "Citrónová kôra",
+        "2 g"
+      ],
+      [
+        "Vajce na potretie",
+        "15 g"
+      ]
+    ],
+    "steps": [
+      "Droždie rozmiešaj vo vlažnom mlieku s trochou sladidla a nechaj 10 minút aktivovať.",
+      "Múku spoj so zvyškom sladidla, vajcom, jogurtom, rozpusteným maslom a kváskom. Vypracuj pružné cesto a nechaj prikryté kysnúť 60–75 minút.",
+      "Mlieko na plnku zohrej, vmiešaj mak a 2–3 minúty miešaj. Odstav, pridaj lekvár, med a citrónovú kôru. Plnka má byť vlhká; ak zhustne, pridaj mlieko.",
+      "Cesto rozvaľkaj na obdĺžnik, rozotri vychladnutú plnku, zroluj a nakrájaj na 12 slimákov.",
+      "Nechaj 20 minút podkysnúť, potri vajcom a peč pri 180 °C 16–20 minút. Po upečení neprepekaj, aby zostali mäkké."
+    ],
+    "yieldCount": 12,
+    "yieldUnit": "slimákov",
+    "portionGrams": 64,
+    "batchWeight": 770,
+    "source": "SAVOR – vlastný recept",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+  },
+  {
+    "id": "savor-mini-walnut-yeast-buns",
+    "name": "Mini orechové buchtičky s vláčnou vlašskou plnkou",
+    "kcal": 165,
+    "p": 6,
+    "c": 25,
+    "f": 5,
+    "time": 150,
+    "tag": "Pečenie",
+    "cats": [
+      "Pečivo",
+      "Pečenie",
+      "Kysnuté a kysnuté bez droždia",
+      "Orechové",
+      "Sladké"
+    ],
+    "desc": "Mäkké mini buchtičky s vlašskou plnkou zaliatou mliekom a zjemnenou jablkovým pyré.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "220 g"
+      ],
+      [
+        "Polotučné mlieko",
+        "110 ml"
+      ],
+      [
+        "Sušené droždie",
+        "5 g"
+      ],
+      [
+        "Vajce",
+        "1 ks (50 g)"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "60 g"
+      ],
+      [
+        "Maslo",
+        "15 g"
+      ],
+      [
+        "Erytritol",
+        "18 g"
+      ],
+      [
+        "Mleté vlašské orechy",
+        "75 g"
+      ],
+      [
+        "Mlieko do plnky",
+        "85 ml"
+      ],
+      [
+        "Jablkové pyré bez cukru",
+        "45 g"
+      ],
+      [
+        "Med",
+        "10 g"
+      ],
+      [
+        "Škorica",
+        "1 g"
+      ],
+      [
+        "Vajce na potretie",
+        "15 g"
+      ]
+    ],
+    "steps": [
+      "Z vlažného mlieka, droždia a trochy sladidla priprav kvások.",
+      "Spoj múku, kvások, vajce, jogurt, maslo, sladidlo a štipku soli. Vypracuj mäkké cesto a nechaj kysnúť 60–75 minút.",
+      "Orechy zalej horúcim mliekom, vmiešaj pyré, med a škoricu. Plnka má byť krémová a vláčna.",
+      "Cesto rozdeľ na 12 kúskov, naplň orechovou zmesou a dobre uzavri. Nechaj 20 minút podkysnúť.",
+      "Potri vajcom a peč pri 180 °C 15–18 minút. Po upečení prikry utierkou, aby kôrka zmäkla."
+    ],
+    "yieldCount": 12,
+    "yieldUnit": "buchtičiek",
+    "portionGrams": 50,
+    "batchWeight": 600,
+    "source": "SAVOR – vlastný recept",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+  },
+  {
+    "id": "savor-strawberry-daifuku-quark",
+    "name": "Jahodové mochi s tvarohovým krémom",
+    "kcal": 125,
+    "p": 5,
+    "c": 23,
+    "f": 2,
+    "time": 35,
+    "tag": "Dezert",
+    "cats": [
+      "Sladké",
+      "Dezert",
+      "Bez pečenia",
+      "Mini dezerty"
+    ],
+    "desc": "Mäkké mochi s celou jahodou a ľahkým vanilkovým tvarohovým krémom. Najlepšie čerstvé.",
+    "ingredients": [
+      [
+        "Lepkavá ryžová múka",
+        "100 g"
+      ],
+      [
+        "Voda",
+        "130 ml"
+      ],
+      [
+        "Erytritol",
+        "18 g"
+      ],
+      [
+        "Kukuričný škrob na podsyp",
+        "15 g"
+      ],
+      [
+        "Jahody",
+        "120 g"
+      ],
+      [
+        "Jemný nízkotučný tvaroh",
+        "100 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "40 g"
+      ],
+      [
+        "Vanilka",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Tvaroh zmiešaj s jogurtom a vanilkou a daj schladiť.",
+      "Jahody osušíš; okolo každej natri trochu tvarohového krému a krátko zamraz, aby sa ľahšie obaľovali.",
+      "Ryžovú múku zmiešaj s vodou a sladidlom. Ohrievaj v mikrovlnke po minútach a medzi intervalmi premiešaj, kým vznikne pružné priesvitné cesto; alebo naparuj asi 15 minút.",
+      "Plochu bohato popráš škrobom. Cesto rozdeľ na 8 dielov, roztlač na placky a do každej zabaľ jahodu s krémom.",
+      "Spoj dobre uzavri a nechaj vychladnúť. Použi výhradne lepkavú ryžovú múku."
+    ],
+    "yieldCount": 8,
+    "yieldUnit": "mochi",
+    "portionGrams": 65,
+    "batchWeight": 520,
+    "source": "SAVOR – vlastný recept",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+  },
+  {
+    "id": "savor-light-swedish-almond-cake",
+    "name": "Ľahšia švédska mandľová IKEA torta",
+    "kcal": 235,
+    "p": 13,
+    "c": 22,
+    "f": 11,
+    "time": 65,
+    "tag": "Dezert",
+    "cats": [
+      "Koláče",
+      "Dezert",
+      "High Protein",
+      "Vianoce"
+    ],
+    "desc": "Mandľový korpus s jemným vanilkovým krémom v ľahšej verzii, inšpirovaný švédskou mandľovou tortou.",
+    "ingredients": [
+      [
+        "Mleté mandle",
+        "90 g"
+      ],
+      [
+        "Vaječné bielky",
+        "150 g"
+      ],
+      [
+        "Erytritol práškový",
+        "55 g"
+      ],
+      [
+        "Kukuričný škrob",
+        "22 g"
+      ],
+      [
+        "Vajce",
+        "1 ks (50 g)"
+      ],
+      [
+        "Vaječné žĺtky",
+        "2 ks (36 g)"
+      ],
+      [
+        "Polotučné mlieko",
+        "180 ml"
+      ],
+      [
+        "Erytritol do krému",
+        "25 g"
+      ],
+      [
+        "Vanilka",
+        "4 g"
+      ],
+      [
+        "Maslo",
+        "18 g"
+      ],
+      [
+        "Plátky mandlí",
+        "12 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 170 °C. Bielky vyšľahaj do pevného snehu a postupne zašľahaj práškový erytritol.",
+      "Opatrne vmiešaj mandle a 10 g škrobu. Rozotri na dva kruhy s priemerom asi 18 cm a peč 15–18 minút. Nechaj vychladnúť.",
+      "Vajce, žĺtky, mlieko, zvyšný škrob, sladidlo a vanilku zahrievaj za stáleho miešania, kým vznikne hustý krém. Odstav a vmiešaj maslo.",
+      "Krém prikry fóliou priamo na povrchu a nechaj vychladnúť. Naplň ním korpusy a potri vrch aj boky.",
+      "Plátky mandlí nasucho opraž a ozdob tortu. Chlaď aspoň 3 hodiny."
+    ],
+    "yieldCount": 8,
+    "yieldUnit": "rezov",
+    "portionGrams": 75,
+    "batchWeight": 600,
+    "source": "SAVOR – vlastný recept",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+  },
+  {
+    "id": "savor-swedish-meatballs-potato-lingonberry",
+    "name": "Švédske mäsové guľky s pyré a brusnicami",
+    "kcal": 425,
+    "p": 34,
+    "c": 43,
+    "f": 13,
+    "time": 40,
+    "tag": "High Protein",
+    "cats": [
+      "Hlavné jedlá",
+      "Večera",
+      "High Protein"
+    ],
+    "desc": "Šťavnaté morčacie guľky v jemnej omáčke, zemiakové pyré a kyslasté brusnice.",
+    "ingredients": [
+      [
+        "Mleté morčacie mäso",
+        "150 g"
+      ],
+      [
+        "Cibuľa",
+        "30 g"
+      ],
+      [
+        "Strúhanka",
+        "12 g"
+      ],
+      [
+        "Vajce",
+        "20 g"
+      ],
+      [
+        "Mlieko",
+        "15 ml"
+      ],
+      [
+        "Zemiaky, surové",
+        "220 g"
+      ],
+      [
+        "Mlieko do pyré",
+        "35 ml"
+      ],
+      [
+        "Maslo",
+        "5 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "Vývar",
+        "100 ml"
+      ],
+      [
+        "Light smotanový syr",
+        "20 g"
+      ],
+      [
+        "Kukuričný škrob",
+        "3 g"
+      ],
+      [
+        "Brusnicový džem",
+        "20 g"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ]
+    ],
+    "steps": [
+      "Zemiaky uvar domäkka, roztlač s mliekom a maslom; po miernom vychladnutí vmiešaj jogurt.",
+      "Mäso premiešaj s nastrúhanou cibuľou, strúhankou, vajcom, mliekom a koreninami. Vytvaruj malé guľky.",
+      "Na oleji guľky opeč zo všetkých strán a pod pokrievkou dopeč približne 6–8 minút.",
+      "Do panvice nalej vývar, vmiešaj smotanový syr a škrob rozmiešaný v studenej vode. Krátko povar a vráť guľky.",
+      "Podávaj s pyré a brusnicovým džemom."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "tanier",
+    "portionGrams": 650,
+    "batchWeight": 650,
+    "source": "SAVOR – vlastný recept",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+  },
+  {
+    "id": "savor-salmon-dill-potatoes",
+    "name": "Losos s kôprovým dipom a pečenými zemiakmi",
+    "kcal": 440,
+    "p": 35,
+    "c": 39,
+    "f": 16,
+    "time": 35,
+    "tag": "High Protein",
+    "cats": [
+      "Hlavné jedlá",
+      "Seafood",
+      "High Protein",
+      "Večera"
+    ],
+    "desc": "Pečený losos s citrónom, chrumkavými zemiakmi a sviežim kôprovým jogurtovým dipom.",
+    "ingredients": [
+      [
+        "Filet z lososa",
+        "125 g"
+      ],
+      [
+        "Zemiaky, surové",
+        "220 g"
+      ],
+      [
+        "Olivový olej",
+        "5 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "80 g"
+      ],
+      [
+        "Čerstvý kôpor",
+        "5 g"
+      ],
+      [
+        "Citrónová šťava",
+        "10 ml"
+      ],
+      [
+        "Dijonská horčica",
+        "5 g"
+      ],
+      [
+        "Uhorka",
+        "60 g"
+      ],
+      [
+        "Cesnak",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 210 °C. Zemiaky nakrájaj, premiešaj s olejom a korením a peč 25–30 minút.",
+      "Lososa osoľ, okoreň a pokvapkaj citrónom. Pridaj na plech na posledných 10–13 minút podľa hrúbky.",
+      "Jogurt zmiešaj s kôprom, horčicou, citrónom a cesnakom. Uhorku nakrájaj nadrobno a vmiešaj.",
+      "Podávaj lososa so zemiakmi a vychladeným dipom."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 510,
+    "batchWeight": 510,
+    "source": "SAVOR – vlastný recept",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+  },
+  {
+    "id": "savor-cottage-bagels",
+    "name": "Domáce cottage bagely",
+    "kcal": 185,
+    "p": 12,
+    "c": 29,
+    "f": 2,
+    "time": 40,
+    "tag": "High Protein",
+    "cats": [
+      "Pečivo",
+      "Raňajky",
+      "High Protein",
+      "Meal Prep"
+    ],
+    "desc": "Mäkké bagely z cottage syra a múky s pružnou striedkou. Rýchle cesto bez kysnutia.",
+    "ingredients": [
+      [
+        "Hladká špaldová múka",
+        "180 g"
+      ],
+      [
+        "Cottage cheese light",
+        "180 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "8 g"
+      ],
+      [
+        "Soľ",
+        "3 g"
+      ],
+      [
+        "Vajce na potretie",
+        "25 g"
+      ],
+      [
+        "Sezam alebo mak",
+        "8 g"
+      ]
+    ],
+    "steps": [
+      "Cottage syr rozmixuj dohladka. Múku premiešaj s práškom do pečiva a soľou.",
+      "Pridaj cottage a vypracuj mäkké cesto. Nechaj 5 minút postáť, aby múka nasiakla.",
+      "Rozdeľ na 4 diely, vytvaruj valčeky a spoj do bagelových kruhov.",
+      "Potri vajcom, posyp sezamom alebo makom a peč pri 190 °C 20–24 minút. Pred rozkrojením nechaj vychladnúť."
+    ],
+    "yieldCount": 4,
+    "yieldUnit": "bagely",
+    "portionGrams": 100,
+    "batchWeight": 400,
+    "source": "SAVOR – vlastný recept",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+  },
+  {
+    "id": "savor-salmon-cream-cheese-bagel",
+    "name": "Bagel s lososom a bylinkovým cream cheese",
+    "kcal": 365,
+    "p": 25,
+    "c": 42,
+    "f": 10,
+    "time": 10,
+    "tag": "High Protein",
+    "cats": [
+      "Raňajky",
+      "Obed",
+      "High Protein",
+      "Pečivo"
+    ],
+    "desc": "Bagel s bylinkovým krémovým syrom, údeným lososom, uhorkou a kôprom.",
+    "ingredients": [
+      [
+        "Cottage bagel alebo celozrnný bagel",
+        "1 ks (100 g)"
+      ],
+      [
+        "Light cream cheese",
+        "35 g"
+      ],
+      [
+        "Údený losos",
+        "55 g"
+      ],
+      [
+        "Uhorka",
+        "45 g"
+      ],
+      [
+        "Červená cibuľa",
+        "10 g"
+      ],
+      [
+        "Kôpor",
+        "2 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ]
+    ],
+    "steps": [
+      "Bagel rozkroj a podľa chuti krátko opeč.",
+      "Cream cheese premiešaj s kôprom a citrónovou šťavou.",
+      "Obe polovice natri krémom, pridaj lososa, uhorku a červenú cibuľu.",
+      "Podávaj ihneď."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "bagel",
+    "portionGrams": 252,
+    "batchWeight": 252,
+    "source": "SAVOR – vlastný recept",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+  },
+  {
+    "id": "savor-pesto-mozzarella-bagel",
+    "name": "Pesto mozzarella bagel s paradajkami",
+    "kcal": 390,
+    "p": 20,
+    "c": 45,
+    "f": 14,
+    "time": 10,
+    "tag": "Vegetariánske",
+    "cats": [
+      "Raňajky",
+      "Obed",
+      "Vegetariánske",
+      "Pečivo",
+      "Talianska kuchyňa"
+    ],
+    "desc": "Teplý bagel s bazalkovým pestom, mozzarellou, šťavnatými paradajkami a rukolou.",
+    "ingredients": [
+      [
+        "Cottage bagel alebo celozrnný bagel",
+        "1 ks (100 g)"
+      ],
+      [
+        "Bazalkové pesto",
+        "12 g"
+      ],
+      [
+        "Mozzarella light",
+        "65 g"
+      ],
+      [
+        "Cherry paradajky",
+        "80 g"
+      ],
+      [
+        "Rukola",
+        "10 g"
+      ],
+      [
+        "Balzamikový ocot",
+        "5 ml"
+      ]
+    ],
+    "steps": [
+      "Bagel rozkroj a vnútorné strany potri pestom.",
+      "Na spodnú polovicu daj mozzarellu a paradajky.",
+      "Zapeč pri 180 °C 4–6 minút, kým sa mozzarella začne topiť.",
+      "Pridaj rukolu a balzamikový ocot, priklop druhou polovicou."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "bagel",
+    "portionGrams": 272,
+    "batchWeight": 272,
+    "source": "SAVOR – vlastný recept",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+  },
+  {
+    "id": "savor-chicken-karicka-stuffed",
+    "name": "Kuracie prsia plnené Karičkou, špenátom a sušenými paradajkami",
+    "kcal": 385,
+    "p": 48,
+    "c": 13,
+    "f": 15,
+    "time": 35,
+    "tag": "High Protein",
+    "cats": [
+      "Hlavné jedlá",
+      "High Protein",
+      "Večera"
+    ],
+    "desc": "Šťavnaté kuracie prsia s krémovou syrovou náplňou z Karičky, špenátu a sušených paradajok.",
+    "ingredients": [
+      [
+        "Kuracie prsia",
+        "160 g"
+      ],
+      [
+        "Karička – smotanový syr",
+        "35 g"
+      ],
+      [
+        "Baby špenát",
+        "35 g"
+      ],
+      [
+        "Sušené paradajky, odkvapkané",
+        "18 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Parmezán",
+        "8 g"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Oregano",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 190 °C. Kuracie prsia narež tak, aby vzniklo plniace vrecko.",
+      "Karičku zmiešaj s nasekaným špenátom, paradajkami, cesnakom, parmezánom a oreganom.",
+      "Naplň mäso a okraje zaisti špáradlami. Osoľ a okoreň.",
+      "Na panvici s olejom mäso krátko opeč z oboch strán, potom dopeč v rúre 14–18 minút podľa hrúbky, kým je stred bezpečne prepečený. Nechaj 3 minúty odpočinúť."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 265,
+    "batchWeight": 265,
+    "source": "SAVOR – vlastný recept",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+  },
+  {
+    "id": "savor-pesto-gnocchi-ricotta",
+    "name": "Pesto gnocchi s ricottou a cuketou",
+    "kcal": 425,
+    "p": 19,
+    "c": 54,
+    "f": 15,
+    "time": 20,
+    "tag": "Vegetariánske",
+    "cats": [
+      "Hlavné jedlá",
+      "Večera",
+      "Vegetariánske",
+      "Talianska kuchyňa"
+    ],
+    "desc": "Gnocchi v krémovej pesto-ricottovej omáčke s opečenou cuketou a cherry paradajkami.",
+    "ingredients": [
+      [
+        "Zemiakové gnocchi",
+        "180 g"
+      ],
+      [
+        "Ricotta light",
+        "55 g"
+      ],
+      [
+        "Bazalkové pesto",
+        "15 g"
+      ],
+      [
+        "Cuketa",
+        "100 g"
+      ],
+      [
+        "Cherry paradajky",
+        "80 g"
+      ],
+      [
+        "Parmezán",
+        "8 g"
+      ],
+      [
+        "Voda z varenia gnocchi",
+        "40 ml"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Citrónová kôra",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Gnocchi uvar podľa návodu a odlož trochu vody z varenia.",
+      "Na panvici opeč cuketu, pridaj cesnak a paradajky.",
+      "Ricottu rozmiešaj s pestom, citrónovou kôrou a vodou z gnocchi.",
+      "Pridaj gnocchi a omáčku, jemne premiešaj a krátko prehrej. Podávaj s parmezánom."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 480,
+    "batchWeight": 480,
+    "source": "SAVOR – vlastný recept",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+  },
+  {
+    "id": "savor-yeast-pizza-knots",
+    "name": "Kysnuté slané pizza uzlíky",
+    "kcal": 105,
+    "p": 5,
+    "c": 16,
+    "f": 2,
+    "time": 115,
+    "tag": "Slané snacky",
+    "cats": [
+      "Pečivo",
+      "Slané snacky",
+      "Kysnuté a kysnuté bez droždia",
+      "Talianska kuchyňa"
+    ],
+    "desc": "Mäkké uzlíky z kysnutého cesta plnené paradajkovou omáčkou, mozzarellou a oreganom.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "220 g"
+      ],
+      [
+        "Vlažná voda",
+        "135 ml"
+      ],
+      [
+        "Sušené droždie",
+        "5 g"
+      ],
+      [
+        "Olivový olej",
+        "8 g"
+      ],
+      [
+        "Soľ",
+        "4 g"
+      ],
+      [
+        "Passata",
+        "70 g"
+      ],
+      [
+        "Mozzarella light",
+        "65 g"
+      ],
+      [
+        "Oregano",
+        "2 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Vajce na potretie",
+        "15 g"
+      ]
+    ],
+    "steps": [
+      "Droždie rozmiešaj vo vlažnej vode a nechaj 10 minút aktivovať.",
+      "Múku spoj so soľou, kváskom a olejom. Vypracuj pružné cesto a nechaj kysnúť 60 minút.",
+      "Passatu ochuť cesnakom a oreganom. Mozzarellu nastrúhaj a dobre osušíš.",
+      "Cesto rozvaľkaj, nakrájaj na 12 pásikov, potri trochou passaty, posyp mozzarellou, zroluj a stoč do uzlíkov.",
+      "Nechaj 15 minút podkysnúť, potri vajcom a peč pri 190 °C 14–17 minút."
+    ],
+    "yieldCount": 12,
+    "yieldUnit": "uzlíkov",
+    "portionGrams": 42,
+    "batchWeight": 504,
+    "source": "SAVOR – vlastný recept",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+  },
+  {
+    "id": "savor-muhammara-walnut-spread",
+    "name": "Muhammara – paprikovo-vlašská nátierka",
+    "kcal": 95,
+    "p": 2,
+    "c": 8,
+    "f": 7,
+    "time": 35,
+    "tag": "Nátierky",
+    "cats": [
+      "Nátierky",
+      "Snacky",
+      "Vegetariánske",
+      "Stredomorská kuchyňa"
+    ],
+    "desc": "Paprikovo-vlašská nátierka s cesnakom, granátovou melasou a rímskou rascou.",
+    "ingredients": [
+      [
+        "Červená paprika",
+        "250 g"
+      ],
+      [
+        "Vlašské orechy",
+        "25 g"
+      ],
+      [
+        "Strúhanka",
+        "12 g"
+      ],
+      [
+        "Olivový olej",
+        "5 g"
+      ],
+      [
+        "Granátová melasa",
+        "8 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Citrónová šťava",
+        "8 ml"
+      ],
+      [
+        "Údená paprika a rímska rasca",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Papriku rozpoľ a peč reznou stranou nadol pri 220 °C 20–25 minút, kým šupka sčernie.",
+      "Zakry ju na 10 minút, potom stiahni šupku a nechaj odkvapkať.",
+      "Orechy krátko opraž a pulzuj so strúhankou, cesnakom a koreninami.",
+      "Pridaj papriku, olej, melasu a citrón. Mixuj krátko, aby nátierka zostala jemne štruktúrovaná. Nechaj odležať."
+    ],
+    "yieldCount": 6,
+    "yieldUnit": "porcií po približne 50 g",
+    "portionGrams": 50,
+    "batchWeight": 300,
+    "source": "SAVOR – vlastný recept",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+  },
+  {
+    "id": "savor-whipped-feta-honey-thyme",
+    "name": "Šľahaná feta s medom a tymianom",
+    "kcal": 105,
+    "p": 5,
+    "c": 5,
+    "f": 8,
+    "time": 10,
+    "tag": "Nátierky",
+    "cats": [
+      "Nátierky",
+      "Snacky",
+      "Vegetariánske",
+      "Stredomorská kuchyňa"
+    ],
+    "desc": "Vzdušný slano-sladký feta krém s gréckym jogurtom, medom, citrónom a tymianom.",
+    "ingredients": [
+      [
+        "Feta light",
+        "60 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "80 g"
+      ],
+      [
+        "Med",
+        "8 g"
+      ],
+      [
+        "Citrónová kôra",
+        "1 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ],
+      [
+        "Čerstvý tymian",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Fetu rozdrob a vlož do mixéra s jogurtom.",
+      "Mixuj 1–2 minúty do hladkého nadýchaného krému.",
+      "Vmiešaj citrónovú kôru, šťavu a korenie.",
+      "Prelož do misky, pokvapkaj medom a posyp tymianom. Podávaj vychladené."
+    ],
+    "yieldCount": 2,
+    "yieldUnit": "porcie",
+    "portionGrams": 78,
+    "batchWeight": 156,
+    "source": "SAVOR – vlastný recept",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+  },
+  {
+    "id": "savor-avocado-cottage-spread",
+    "name": "Avokádovo-cottage nátierka s limetkou",
+    "kcal": 90,
+    "p": 7,
+    "c": 4,
+    "f": 5,
+    "time": 8,
+    "tag": "Nátierky",
+    "cats": [
+      "Nátierky",
+      "Raňajky",
+      "High Protein",
+      "Vegetariánske"
+    ],
+    "desc": "Svieža zelená nátierka z avokáda a cottage syra s limetkou, koriandrom a chilli.",
+    "ingredients": [
+      [
+        "Avokádo, dužina",
+        "45 g"
+      ],
+      [
+        "Cottage cheese light",
+        "100 g"
+      ],
+      [
+        "Limetková šťava",
+        "8 ml"
+      ],
+      [
+        "Čerstvý koriander",
+        "3 g"
+      ],
+      [
+        "Jarná cibuľka",
+        "10 g"
+      ],
+      [
+        "Chilli, soľ a korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Cottage rozmixuj dohladka alebo nechaj mierne hrudkovitý.",
+      "Avokádo roztlač a ihneď premiešaj s limetkovou šťavou.",
+      "Spoj s cottage syrom, koriandrom a jarnou cibuľkou.",
+      "Dochuť chilli, soľou a korením. Uchovávaj prikryté v chladničke a spotrebuj v ten istý deň."
+    ],
+    "yieldCount": 2,
+    "yieldUnit": "porcie",
+    "portionGrams": 85,
+    "batchWeight": 170,
+    "source": "SAVOR – vlastný recept",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+  },
+  {
+    "id": "savor-pesto-cottage-spread",
+    "name": "Pesto cottage nátierka",
+    "kcal": 75,
+    "p": 8,
+    "c": 3,
+    "f": 3,
+    "time": 5,
+    "tag": "High Protein",
+    "cats": [
+      "Nátierky",
+      "Raňajky",
+      "High Protein",
+      "Vegetariánske"
+    ],
+    "desc": "Jemná proteínová nátierka s cottage syrom, bazalkovým pestom a citrónom.",
+    "ingredients": [
+      [
+        "Cottage cheese light",
+        "120 g"
+      ],
+      [
+        "Bazalkové pesto",
+        "12 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "20 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ],
+      [
+        "Čerstvá bazalka",
+        "3 g"
+      ]
+    ],
+    "steps": [
+      "Cottage, pesto a jogurt vlož do mixéra.",
+      "Krátko mixuj do hladkej nátierky alebo ponechaj jemnú štruktúru.",
+      "Dochuť citrónovou šťavou a korením, vmiešaj bazalku.",
+      "Podávaj vychladené s bagelom alebo zeleninovými tyčinkami."
+    ],
+    "yieldCount": 2,
+    "yieldUnit": "porcie",
+    "portionGrams": 80,
+    "batchWeight": 160,
+    "source": "SAVOR – vlastný recept",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+  },
+  {
+    "id": "savor-poppy-linzer-cookies",
+    "name": "Makové linecké koláčiky s vláčnou višňovou plnkou",
+    "kcal": 105,
+    "p": 3,
+    "c": 15,
+    "f": 4,
+    "time": 75,
+    "tag": "Vianočné pečenie",
+    "cats": [
+      "Vianoce",
+      "Sušienky",
+      "Pečenie",
+      "Makové",
+      "Sladké"
+    ],
+    "desc": "Jemné linecké koláčiky s makom v ceste a šťavnatou višňovo-makovou plnkou zjemnenou lekvárom a horúcim mliekom.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "150 g"
+      ],
+      [
+        "Mletý mak do cesta",
+        "25 g"
+      ],
+      [
+        "Maslo",
+        "45 g"
+      ],
+      [
+        "Jemný nízkotučný tvaroh",
+        "45 g"
+      ],
+      [
+        "Žĺtok",
+        "1 ks (18 g)"
+      ],
+      [
+        "Erytritol práškový",
+        "35 g"
+      ],
+      [
+        "Mletý mak do plnky",
+        "35 g"
+      ],
+      [
+        "Horúce mlieko",
+        "45 ml"
+      ],
+      [
+        "Višňový lekvár",
+        "35 g"
+      ],
+      [
+        "Med",
+        "8 g"
+      ],
+      [
+        "Citrónová kôra",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Múku, mak a sladidlo premiešaj. Pridaj studené maslo, tvaroh a žĺtok, rýchlo vypracuj cesto a chlaď 30 minút.",
+      "Mak na plnku zalej horúcim mliekom a nechaj 5 minút napučať. Vmiešaj lekvár, med a citrón. Plnka má byť mäkká a roztierateľná.",
+      "Cesto rozvaľkaj na 3 mm a vykrajuj plné a dierkované kolieska.",
+      "Peč pri 170 °C 8–10 minút, len kým okraje jemne zlatnú. Nechaj vychladnúť.",
+      "Plné kolieska naplň makovo-višňovou plnkou a priklop dierkovanými. Nechaj v dóze odležať cez noc, aby zmäkli."
+    ],
+    "yieldCount": 16,
+    "yieldUnit": "zlepených koláčikov",
+    "portionGrams": 25,
+    "batchWeight": 400,
+    "source": "SAVOR – vlastný recept",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+  },
+  {
+    "id": "savor-light-vanilla-walnut-crescents",
+    "name": "Ľahšie vanilkové rožky",
+    "kcal": 75,
+    "p": 2,
+    "c": 8,
+    "f": 4,
+    "time": 55,
+    "tag": "Vianočné pečenie",
+    "cats": [
+      "Vianoce",
+      "Sušienky",
+      "Pečenie",
+      "Orechové",
+      "Sladké"
+    ],
+    "desc": "Krehké malé vanilkové rožky s vlašskými orechmi. Menšie kúsky zachovajú sviatočnú chuť.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "100 g"
+      ],
+      [
+        "Mleté vlašské orechy",
+        "45 g"
+      ],
+      [
+        "Maslo",
+        "45 g"
+      ],
+      [
+        "Jemný nízkotučný tvaroh",
+        "30 g"
+      ],
+      [
+        "Erytritol práškový",
+        "25 g"
+      ],
+      [
+        "Vanilka",
+        "2 g"
+      ],
+      [
+        "Vanilkový práškový erytritol na obaľovanie",
+        "10 g"
+      ]
+    ],
+    "steps": [
+      "Múku, orechy a sladidlo premiešaj. Pridaj studené maslo, tvaroh a vanilku.",
+      "Rýchlo vypracuj cesto a chlaď 30 minút.",
+      "Rúru predhrej na 170 °C. Vytvaruj 24 malých rožkov.",
+      "Peč 10–12 minút; rožky majú zostať svetlé.",
+      "Po 5 minútach ich opatrne obaľ vo vanilkovom práškovom erytritole. Skladuj v uzavretej dóze."
+    ],
+    "yieldCount": 24,
+    "yieldUnit": "rožkov",
+    "portionGrams": 10,
+    "batchWeight": 240,
+    "source": "SAVOR – vlastný recept",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+  },
+  {
+    "id": "savor-walnut-rugelach",
+    "name": "Orechové rugelach s kakaom a škoricou",
+    "kcal": 115,
+    "p": 3,
+    "c": 13,
+    "f": 6,
+    "time": 80,
+    "tag": "Vianočné pečenie",
+    "cats": [
+      "Vianoce",
+      "Pečenie",
+      "Orechové",
+      "Sušienky",
+      "Sladké"
+    ],
+    "desc": "Krehké rožteky z tvarohového cesta s vláčnou vlašskou orechovou, kakaovou a škoricovou plnkou.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "145 g"
+      ],
+      [
+        "Jemný nízkotučný tvaroh",
+        "100 g"
+      ],
+      [
+        "Maslo",
+        "40 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "25 g"
+      ],
+      [
+        "Erytritol",
+        "20 g"
+      ],
+      [
+        "Mleté vlašské orechy",
+        "65 g"
+      ],
+      [
+        "Kakao",
+        "8 g"
+      ],
+      [
+        "Polotučné mlieko",
+        "45 ml"
+      ],
+      [
+        "Slivkový lekvár",
+        "25 g"
+      ],
+      [
+        "Škorica",
+        "2 g"
+      ],
+      [
+        "Vaječný bielok na potretie",
+        "15 g"
+      ]
+    ],
+    "steps": [
+      "Múku, sladidlo, tvaroh, studené maslo a jogurt rýchlo spracuj na cesto. Chlaď 30 minút.",
+      "Orechy zalej horúcim mliekom, vmiešaj kakao, lekvár a škoricu. Plnka má byť vlhká a roztierateľná; podľa potreby pridaj mlieko.",
+      "Cesto rozdeľ na dve časti, každú vyvaľkaj na kruh, potri plnkou a nakrájaj na 12 trojuholníkov.",
+      "Zroluj od širšej strany, ulož špičkou nadol a potri bielkom.",
+      "Peč pri 175 °C 16–19 minút dozlatista."
+    ],
+    "yieldCount": 24,
+    "yieldUnit": "rugelach",
+    "portionGrams": 19,
+    "batchWeight": 456,
+    "source": "SAVOR – vlastný recept",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+  },
+  {
+    "id": "savor-mini-gingerbread-cheesecakes",
+    "name": "Mini perníkové cheesecakes",
+    "kcal": 125,
+    "p": 8,
+    "c": 13,
+    "f": 5,
+    "time": 45,
+    "tag": "Vianočné pečenie",
+    "cats": [
+      "Vianoce",
+      "Cheesecake",
+      "Mini dezerty",
+      "High Protein",
+      "Pečenie"
+    ],
+    "desc": "Mini krémové cheesecakes s perníkovým korením a tenkým kakaovo-ovseným základom.",
+    "ingredients": [
+      [
+        "Ovsené vločky, pomleté",
+        "35 g"
+      ],
+      [
+        "Kakao",
+        "5 g"
+      ],
+      [
+        "Maslo",
+        "10 g"
+      ],
+      [
+        "Jemný nízkotučný tvaroh",
+        "180 g"
+      ],
+      [
+        "Cream cheese light",
+        "70 g"
+      ],
+      [
+        "Vajce",
+        "1 ks (50 g)"
+      ],
+      [
+        "Erytritol",
+        "35 g"
+      ],
+      [
+        "Vanilkový pudingový prášok",
+        "8 g"
+      ],
+      [
+        "Perníkové korenie",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 160 °C. Vločky zmiešaj s kakaom a rozpusteným maslom, rozdeľ do 8 košíčkov a utlač na dno.",
+      "Tvaroh, cream cheese, vajce, sladidlo, pudingový prášok a perníkové korenie premiešaj do hladkého krému.",
+      "Krém rozdeľ na základy a formu jemne poklep.",
+      "Peč 20–24 minút, kým okraje držia a stred sa ešte mierne chveje. Nechaj pomaly chladnúť.",
+      "Úplne vychlaď a daj aspoň na 3 hodiny do chladničky."
+    ],
+    "yieldCount": 8,
+    "yieldUnit": "mini cheesecakov",
+    "portionGrams": 55,
+    "batchWeight": 440,
+    "source": "SAVOR – vlastný recept",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
   }
 ]
