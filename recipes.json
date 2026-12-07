@@ -1665,7 +1665,7 @@
       "Everyday Food",
       "High Protein"
     ],
-    "img": "https://www.onceuponachef.com/images/2015/03/Beef-and-Broccoli-14-scaled-1200x1622.jpg",
+    "img": "https://www.skinnytaste.com/wp-content/uploads/2016/03/Korean-Beef-Rice-Bowls-9.jpg",
     "desc": "Sladko-slané hovädzie s cesnakom, sójou, brokolicou a ryžou.",
     "ingredients": [
       [
@@ -1708,13 +1708,13 @@
       "Podávaj s ryžou a brokolicou, posyp sezamom. Rozdeľ na dve porcie."
     ],
     "source": "SAVOR photo source · Send a Meal",
-    "sourceUrl": "https://www.onceuponachef.com/recipes/beef-bulgogi.html",
+    "sourceUrl": "https://www.skinnytaste.com/korean-beef-rice-bowls/",
     "yieldCount": 2,
     "yieldUnit": "porcií",
     "portionGrams": 300,
     "batchWeight": 600,
     "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
-    "photo": "Once Upon a Chef · beef and broccoli rice bowl photograph"
+    "photo": "Skinnytaste · real Korean ground beef rice bowl"
   },
   {
     "id": "carrot-ginger-soup",
@@ -1992,7 +1992,7 @@
       "Everyday Food",
       "High Protein"
     ],
-    "img": "https://yummygusto.com/assets/images/1741295792191-1l31stxl.webp",
+    "img": "https://tarasmulticulturaltable.com/wp-content/uploads/2013/07/spinach-feta-wrap-3-of-3-e1677078861315-1024x1024.jpg",
     "desc": "Teplý wrap s vajíčkom, špenátom, fetou a jogurtovým dressingom.",
     "ingredients": [
       [
@@ -2031,12 +2031,13 @@
       "Zabaľ a krátko opeč nasucho z oboch strán. Celý wrap je jedna porcia."
     ],
     "source": "SAVOR photo source · Yummy Gusto",
-    "sourceUrl": "https://yummygusto.com/recipes/spinach-feta-tortilla",
+    "sourceUrl": "https://tarasmulticulturaltable.com/spinach-feta-wrap/",
     "yieldCount": 1,
     "yieldUnit": "wrapu",
     "portionGrams": 275,
     "batchWeight": 275,
-    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín"
+    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
+    "photo": "Tara’s Multicultural Table · real spinach, egg-white and feta wrap"
   },
   {
     "id": "crispy-chickpeas",
@@ -2500,7 +2501,7 @@
       "Breakfast",
       "High Protein"
     ],
-    "img": "https://www.gymgrossisten.com/on/demandware.static/-/Sites-Gymgrossisten-Library/default/dw887eed88/Editorial/shutterstock_599122805%20%281%29.jpg",
+    "img": "https://www.elmundoeats.com/wp-content/uploads/2025/04/Blueberry-protein-muffins-on-a-cooling-rack.jpg",
     "desc": "Mäkké jogurtové muffiny s čučoriedkami a vanilkovým proteínom.",
     "ingredients": [
       [
@@ -2549,12 +2550,13 @@
       "Nechaj vychladnúť. Recept dá 8 muffinov; jeden muffin je jedna porcia."
     ],
     "source": "SAVOR photo source · Gymgrossisten",
-    "sourceUrl": "https://www.gymgrossisten.com/havremuffins-med-blabar.html",
+    "sourceUrl": "https://www.elmundoeats.com/blueberry-protein-muffins/",
     "yieldCount": 8,
     "yieldUnit": "muffinov",
     "portionGrams": 55,
     "batchWeight": 437,
-    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín"
+    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
+    "photo": "El Mundo Eats · real blueberry protein muffins on cooling rack"
   },
   {
     "id": "spicy-chicken-rice",
@@ -2835,7 +2837,7 @@
       "Everyday Food",
       "Vegetarian"
     ],
-    "img": "https://www.inutilisimas.com/images/971102b11ed44e0a78a87c0c0050e840.jpg/400x400",
+    "img": "https://storage.googleapis.com/dishingupthedirt-uploads/wp-content/uploads/2019/04/191104_DUTD_Roasted-Carrots-with-Yogurt-808x1024.jpg",
     "desc": "Sladko-slaná mrkva s korením, chrumkavými arašidmi a sviežim jogurtovým základom.",
     "ingredients": [
       [
@@ -2888,7 +2890,8 @@
     "yieldUnit": "porcií",
     "portionGrams": 233,
     "batchWeight": 466,
-    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín"
+    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
+    "photo": "Dishing Up the Dirt · real roasted carrots with yogurt and peanuts"
   },
   {
     "id": "kimchi-crispy-tofu-bowl",
