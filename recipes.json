@@ -14360,5 +14360,329 @@
     "sourceUrl": "",
     "nutritionStatus": "Orientačný výpočet podľa gramáže a generických nutričných hodnôt; hodnoty sa líšia podľa značky.",
     "photo": "Home Cooking Style · chocolate peanut butter mug cake"
+  },
+  {
+    "id": "sweet-chilli-peanut-chicken-wrap",
+    "name": "Sweet chilli peanut chicken wrap",
+    "kcal": 356,
+    "p": 39.2,
+    "c": 34.5,
+    "f": 8.1,
+    "time": 20,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Single Serve"
+    ],
+    "img": "https://garlicgroove.com/cdn-cgi/image/fit%3Dcontain%2Cwidth%3D768%2Cquality%3D80%2Cformat%3Dauto/assets/images/1759574711676-joecixG4.webp",
+    "photo": "Garlic Groove · chicken wrap with crunchy slaw (illustrative reference)",
+    "desc": "Šťavnaté kuracie mäso, chrumkavý kapustový šalát a sladko-pikantná chilli-arašidová omáčka v menšej tortille. Omáčka je výrazná, no vďaka skyru jej netreba veľa.",
+    "ingredients": [
+      [
+        "Celozrnná tortilla, menšia",
+        "45 g"
+      ],
+      [
+        "Kuracie prsia, surové",
+        "120 g"
+      ],
+      [
+        "Arašidové maslo",
+        "7 g"
+      ],
+      [
+        "Skyr biely",
+        "30 g"
+      ],
+      [
+        "Sweet chilli omáčka",
+        "12 g"
+      ],
+      [
+        "Červená kapusta",
+        "50 g"
+      ],
+      [
+        "Mrkva",
+        "35 g"
+      ],
+      [
+        "Uhorka",
+        "35 g"
+      ],
+      [
+        "Limetková šťava",
+        "8 ml"
+      ],
+      [
+        "Sójová omáčka",
+        "5 ml"
+      ],
+      [
+        "Chilli vločky",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Kuracie prsia nakrájaj na pásiky, ochuť sójovou omáčkou a opeč na nepriľnavej panvici, kým sú úplne prepečené.",
+      "Arašidové maslo rozmiešaj so skyrom, sweet chilli omáčkou a limetkovou šťavou. Ak je omáčka hustá, pridaj lyžičku vody.",
+      "Kapustu, mrkvu a uhorku nakrájaj na tenké pásiky a premiešaj s polovicou omáčky.",
+      "Tortillu krátko zohrej, rozlož na ňu zeleninu a kuracie mäso, pridaj zvyšnú omáčku a pevne zaviň.",
+      "Ak chceš chrumkavý povrch, wrap krátko opeč nasucho na panvici z oboch strán."
+    ],
+    "source": "SAVOR Original",
+    "yieldCount": 1,
+    "yieldUnit": "wrapu",
+    "portionGrams": 395,
+    "batchWeight": 395,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný výpočet; kuracie mäso je vážené surové. Hodnoty závisia od značky tortilly a sweet chilli omáčky."
+  },
+  {
+    "id": "satay-chicken-wrap",
+    "name": "Satay chicken wrap s limetkovým dressingom",
+    "kcal": 349,
+    "p": 40.1,
+    "c": 31.7,
+    "f": 8.8,
+    "time": 20,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Single Serve"
+    ],
+    "img": "https://www.recipetineats.com/tachyon/2019/03/Chicken-Satay-Salad_3.jpg",
+    "photo": "RecipeTin Eats · chicken satay salad with peanut dressing (wrap-style inspiration)",
+    "desc": "Inšpirovaný chicken satay: kuracie mäso s cesnakom a zázvorom, svieža zelenina a hustejšia arašidovo-limetková omáčka. Chuť je výrazná, ale porcia zostáva ľahšia.",
+    "ingredients": [
+      [
+        "Celozrnná tortilla, menšia",
+        "45 g"
+      ],
+      [
+        "Kuracie prsia, surové",
+        "125 g"
+      ],
+      [
+        "Arašidové maslo",
+        "8 g"
+      ],
+      [
+        "Skyr biely",
+        "25 g"
+      ],
+      [
+        "Sójová omáčka",
+        "7 ml"
+      ],
+      [
+        "Limetková šťava",
+        "10 ml"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Čerstvý zázvor",
+        "3 g"
+      ],
+      [
+        "Uhorka",
+        "45 g"
+      ],
+      [
+        "Mrkva",
+        "35 g"
+      ],
+      [
+        "Šalátové listy",
+        "15 g"
+      ],
+      [
+        "Voda",
+        "10–15 ml"
+      ]
+    ],
+    "steps": [
+      "Kuracie mäso nakrájaj na pásiky a ochuť pretlačeným cesnakom, nastrúhaným zázvorom a polovicou sójovej omáčky.",
+      "Opeč na panvici bez zbytočného oleja, kým je mäso prepečené.",
+      "Arašidové maslo rozmiešaj so skyrom, limetkovou šťavou, zvyšnou sójovou omáčkou a vodou na krémový satay dressing.",
+      "Tortillu zohrej, pridaj šalát, uhorku, mrkvu a kuracie mäso. Prelej dressingom a pevne zaviň.",
+      "Wrap môžeš ešte krátko opiecť na suchej panvici."
+    ],
+    "source": "SAVOR Original",
+    "yieldCount": 1,
+    "yieldUnit": "wrapu",
+    "portionGrams": 395,
+    "batchWeight": 395,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný výpočet; kuracie mäso je vážené surové. Hodnoty závisia od značky tortilly a skyru."
+  },
+  {
+    "id": "crunchy-mango-peanut-chicken-wrap",
+    "name": "Crunchy mango peanut chicken wrap",
+    "kcal": 367,
+    "p": 38.1,
+    "c": 39.6,
+    "f": 7.7,
+    "time": 20,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Single Serve"
+    ],
+    "img": "https://www.recipetineats.com/tachyon/2019/03/Chicken-Satay-Salad_3.jpg",
+    "photo": "RecipeTin Eats · chicken salad with peanut dressing (mango slaw wrap inspiration)",
+    "desc": "Sladké mango, chrumkavá kapusta a uhorka, kuracie mäso a jemná arašidovo-limetková omáčka. Ovocie dodá sviežosť a vyváži slanú omáčku.",
+    "ingredients": [
+      [
+        "Celozrnná tortilla, menšia",
+        "45 g"
+      ],
+      [
+        "Kuracie prsia, surové",
+        "115 g"
+      ],
+      [
+        "Arašidové maslo",
+        "7 g"
+      ],
+      [
+        "Skyr biely",
+        "25 g"
+      ],
+      [
+        "Mango",
+        "45 g"
+      ],
+      [
+        "Červená kapusta",
+        "45 g"
+      ],
+      [
+        "Uhorka",
+        "40 g"
+      ],
+      [
+        "Mrkva",
+        "25 g"
+      ],
+      [
+        "Limetková šťava",
+        "10 ml"
+      ],
+      [
+        "Sójová omáčka",
+        "5 ml"
+      ],
+      [
+        "Čerstvý koriander",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Kuracie mäso nakrájaj na pásiky, ochuť soľou a korením a opeč na panvici, kým je úplne prepečené.",
+      "Arašidové maslo rozmiešaj so skyrom, limetkovou šťavou, sójovou omáčkou a trochou vody.",
+      "Mango, kapustu, uhorku a mrkvu nakrájaj na tenké pásiky. Zeleninu premiešaj s trochou dressingom.",
+      "Na zohriatu tortillu daj zeleninu s mangom, kuracie mäso a zvyšný dressing. Pridaj koriander a pevne zaviň.",
+      "Podávaj hneď, aby zelenina zostala chrumkavá."
+    ],
+    "source": "SAVOR Original",
+    "yieldCount": 1,
+    "yieldUnit": "wrapu",
+    "portionGrams": 407,
+    "batchWeight": 407,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný výpočet; kuracie mäso je vážené surové. Hodnoty závisia od značky tortilly a zrelosti manga."
+  },
+  {
+    "id": "korean-gochujang-peanut-chicken-wrap",
+    "name": "Korean gochujang peanut chicken wrap",
+    "kcal": 361,
+    "p": 39.4,
+    "c": 35.2,
+    "f": 8.3,
+    "time": 20,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Single Serve"
+    ],
+    "img": "https://www.recipetineats.com/tachyon/2019/03/Chicken-Satay-Salad_3.jpg",
+    "photo": "RecipeTin Eats · chicken satay salad (Korean spicy chicken wrap inspiration)",
+    "desc": "Kórejsky ladený wrap s kuracím mäsom v gochujangovo-sójovej marináde, arašidovým dressingom, kapustou a sezamom. Pikantný, sladko-slaný a plný chuti.",
+    "ingredients": [
+      [
+        "Celozrnná tortilla, menšia",
+        "45 g"
+      ],
+      [
+        "Kuracie prsia, surové",
+        "120 g"
+      ],
+      [
+        "Arašidové maslo",
+        "6 g"
+      ],
+      [
+        "Skyr biely",
+        "25 g"
+      ],
+      [
+        "Gochujang",
+        "10 g"
+      ],
+      [
+        "Sójová omáčka",
+        "5 ml"
+      ],
+      [
+        "Med",
+        "4 g"
+      ],
+      [
+        "Červená kapusta",
+        "55 g"
+      ],
+      [
+        "Uhorka",
+        "35 g"
+      ],
+      [
+        "Jarná cibuľka",
+        "8 g"
+      ],
+      [
+        "Sezam",
+        "2 g"
+      ],
+      [
+        "Ryžový ocot",
+        "5 ml"
+      ]
+    ],
+    "steps": [
+      "Zmiešaj gochujang, sójovú omáčku a med. Polovicu marinády premiešaj s kuracím mäsom nakrájaným na pásiky.",
+      "Kuracie mäso opeč na panvici, kým je úplne prepečené. Na záver pridaj zvyšok marinády a krátko nechaj obaliť mäso.",
+      "Arašidové maslo rozmiešaj so skyrom, ryžovým octom a trochou vody na jemný dressing.",
+      "Tortillu zohrej, pridaj kapustu, uhorku, kuracie mäso a arašidový dressing.",
+      "Posyp jarnou cibuľkou a sezamom, pevne zaviň a podľa chuti krátko opeč."
+    ],
+    "source": "SAVOR Original",
+    "yieldCount": 1,
+    "yieldUnit": "wrapu",
+    "portionGrams": 400,
+    "batchWeight": 400,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný výpočet; kuracie mäso je vážené surové. Obsah kalórií gochujang a tortilly sa líši podľa značky."
   }
 ]
