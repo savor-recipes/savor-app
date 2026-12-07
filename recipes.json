@@ -14684,5 +14684,261 @@
     "batchWeight": 400,
     "sourceUrl": "",
     "nutritionStatus": "Orientačný výpočet; kuracie mäso je vážené surové. Obsah kalórií gochujang a tortilly sa líši podľa značky."
+  },
+  {
+    "id": "savor-airfryer-bangbang-salmon-bowl",
+    "name": "Air-fryer lososové bites s brokolicou a ľahkou bang bang omáčkou",
+    "kcal": 520,
+    "p": 36.1,
+    "c": 52.9,
+    "f": 19.3,
+    "time": 30,
+    "tag": "High Protein",
+    "cats": [
+      "Dinner",
+      "Lunch",
+      "Air Fryer",
+      "High Protein",
+      "Creative Meals"
+    ],
+    "img": "https://inquiringchef.com/wp-content/uploads/2025/01/Air-Fryer-Salmon-Bites-8222.jpg",
+    "desc": "Šťavnaté kúsky lososa z teplovzdušnej fritézy, opečená brokolica, ryža a krémová pikantno-sladká omáčka z gréckeho jogurtu, chilli a gochujangu. Ryžu váž v suchom stave.",
+    "ingredients": [
+      [
+        "Filet z lososa bez kože",
+        "100 g"
+      ],
+      [
+        "Jazmínová ryža, suchá",
+        "35 g"
+      ],
+      [
+        "Brokolica",
+        "180 g"
+      ],
+      [
+        "Edamame, lúpané",
+        "30 g"
+      ],
+      [
+        "Grécky jogurt biely",
+        "35 g"
+      ],
+      [
+        "Sweet chilli omáčka",
+        "10 g"
+      ],
+      [
+        "Gochujang pasta",
+        "6 g"
+      ],
+      [
+        "Sójová omáčka",
+        "5 ml"
+      ],
+      [
+        "Limetková šťava",
+        "10 ml"
+      ],
+      [
+        "Sezam",
+        "2 g"
+      ],
+      [
+        "Olivový olej",
+        "2 g"
+      ],
+      [
+        "Cesnakový prášok",
+        "podľa chuti"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Ryžu odváž v suchom stave a uvar podľa návodu. Edamame pridaj na posledné 3 minúty varenia alebo ho priprav zvlášť.",
+      "Lososa osušíš, nakrájaš na približne 2–3 cm kúsky a premiešaš so sójovou omáčkou, cesnakovým práškom a korením.",
+      "Brokolicu rozdeľ na malé ružičky, premiešaj s olejom a vlož do fritézy vyhriatej na 190 °C. Peč 5 minút.",
+      "Pridaj lososa v jednej vrstve a peč ďalších 6–8 minút pri 190 °C; v polovici kúsky otoč. Losos má byť nepriehľadný a ľahko sa oddeľovať vidličkou.",
+      "Zmiešaj grécky jogurt, sweet chilli omáčku, gochujang a limetkovú šťavu. Podľa hustoty pridaj lyžičku vody.",
+      "Do misky daj ryžu s edamame, brokolicu a lososa. Prelej omáčkou a posyp sezamom."
+    ],
+    "source": "Vlastná odľahčená adaptácia inšpirovaná Air Fryer Salmon Bites with Broccoli – Inquiring Chef (Jess Smith). Pôvodná majonézová omáčka je nahradená jogurtovou.",
+    "yieldCount": 1,
+    "yieldUnit": "kompletnej misky",
+    "portionGrams": 470,
+    "batchWeight": 470,
+    "sourceUrl": "https://inquiringchef.com/air-fryer-salmon-bites-with-broccoli/",
+    "nutritionStatus": "Orientačný vlastný prepočet z uvedených gramáží a generických nutričných hodnôt. Ryža je vážená suchá; výsledná hmotnosť porcie približne 470 g zahŕňa vodu absorbovanú pri varení. Skutočné hodnoty sa líšia podľa lososa, jogurtu a omáčok.",
+    "photo": "Inquiring Chef · Air Fryer Salmon Bites with Broccoli"
+  },
+  {
+    "id": "savor-raspberry-tahini-baked-oats",
+    "name": "Malinové baked oats s tekutým stredom a tahini",
+    "kcal": 443,
+    "p": 23.6,
+    "c": 60.1,
+    "f": 13.7,
+    "time": 32,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "Single Serve",
+      "Sweet Treats",
+      "High Protein"
+    ],
+    "img": "https://www.driscolls.com/_next/image?q=75&url=https%3A%2F%2Fedge.sitecorecloud.io%2Fdriscollsin7a07-driscolls1bc6-prod99c8-40a3%2Fmedia%2FProject%2Fdriscolls%2Fus%2FAssets%2FNorthstar%2FAssets%2FRecipes%2FJune-2023%2FRaspberry-baked-oats-horizontal-product-5_CC_221115_WEB-item-v-1757497303.jpg%3Fh%3D1000%26iar%3D0%26w%3D1500%26sc_lang%3Den&w=3840",
+    "desc": "Jednoporcové pečené ovsené vločky s malinami rozmixovanými priamo v ceste, malinovým stredom a jemnou sezamovo-orieškovou chuťou tahini. Skyr pridáva krémovosť aj bielkoviny.",
+    "ingredients": [
+      [
+        "Ovsené vločky",
+        "40 g"
+      ],
+      [
+        "Maliny",
+        "100 g"
+      ],
+      [
+        "Banán",
+        "50 g"
+      ],
+      [
+        "Vajce",
+        "1 ks (50 g)"
+      ],
+      [
+        "Mlieko",
+        "60 ml"
+      ],
+      [
+        "Tahini",
+        "8 g"
+      ],
+      [
+        "Skyr biely",
+        "50 g"
+      ],
+      [
+        "Javorový sirup",
+        "5 g"
+      ],
+      [
+        "Citrónová šťava",
+        "3 ml"
+      ],
+      [
+        "Štipka soli",
+        "podľa chuti"
+      ],
+      [
+        "Škorica",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 175 °C. Malú zapekaciu misku alebo ramekin jemne vytri olejom.",
+      "Približne 25 g malín roztlač s citrónovou šťavou na hustý stred.",
+      "Zvyšné maliny rozmixuj s ovsenými vločkami, banánom, vajcom, mliekom, skyrom, tahini a javorovým sirupom. Pridaj štipku soli a škoricu.",
+      "Polovicu cesta nalej do misky, do stredu daj malinové pyré a prikry zvyšným cestom.",
+      "Peč približne 20–22 minút, kým okraje držia tvar a stred zostane mäkký. Pred jedením nechaj 3 minúty postáť."
+    ],
+    "source": "Vlastná jednoporcová adaptácia Raspberry Tahini Baked Oats – Driscoll’s. Upravené množstvá, pridaný skyr a malinový stred bez dosladzovania cukrom.",
+    "yieldCount": 1,
+    "yieldUnit": "zapekacej misky",
+    "portionGrams": 340,
+    "batchWeight": 340,
+    "sourceUrl": "https://www.driscolls.com/Recipes/raspberry-tahini-baked-oats",
+    "nutritionStatus": "Orientačný vlastný prepočet z gramáží a generických nutričných hodnôt. Hmotnosť po upečení je odhad približne 340 g; výsledok závisí od zrelosti banánu, typu mlieka a straty vody pri pečení.",
+    "photo": "Driscoll’s · Raspberry Tahini Baked Oats"
+  },
+  {
+    "id": "savor-chipotle-chickpea-aubergine-pitas",
+    "name": "Chipotle cícer s baklažánom, pita chlebom a limetkovým tahini dipom",
+    "kcal": 464,
+    "p": 24.6,
+    "c": 72.7,
+    "f": 10.1,
+    "time": 25,
+    "tag": "Creative Meals",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Vegetarian",
+      "Creative Meals",
+      "High Protein"
+    ],
+    "img": "https://images.production.immediate.co.uk/volatile/sites/30/2021/04/Chipotle-chickpeas-c60d6b5.jpg?quality=90&resize=708%2C643",
+    "desc": "Teplý údeno-pikantný cícer s opečeným baklažánom na chrumkavom celozrnnom pita chlebe. Navrch ide svieži limetkový dip zo skyru a tahini. Kompletné vegetariánske jedlo s vlákninou aj bielkovinami.",
+    "ingredients": [
+      [
+        "Celozrnný pita chlieb",
+        "50 g"
+      ],
+      [
+        "Cícer, uvarený a scedený",
+        "90 g"
+      ],
+      [
+        "Baklažán",
+        "150 g"
+      ],
+      [
+        "Cibuľa",
+        "40 g"
+      ],
+      [
+        "Skyr biely",
+        "80 g"
+      ],
+      [
+        "Tahini",
+        "6 g"
+      ],
+      [
+        "Limetková šťava",
+        "15 ml"
+      ],
+      [
+        "Chipotle pasta",
+        "8 g"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Cesnak",
+        "1/2 strúčika"
+      ],
+      [
+        "Čerstvý koriander",
+        "5 g"
+      ],
+      [
+        "Voda",
+        "10–20 ml"
+      ],
+      [
+        "Soľ",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 200 °C. Pita chlieb rozrež alebo natrhaj na väčšie kúsky a na plechu ho krátko opeč 6–8 minút, aby bol na okrajoch chrumkavý.",
+      "Baklažán nakrájaj na malé kocky a cibuľu nadrobno. Na panvici rozohrej olej, pridaj cibuľu a baklažán a opekaj 8–10 minút, kým zmäknú a získajú zlaté okraje.",
+      "Vmiešaj scedený cícer a chipotle pastu. Podlej 1–2 lyžicami vody a opekaj ďalšie 3–4 minúty, aby sa chute spojili.",
+      "Na dip premiešaj skyr, tahini, limetkovú šťavu a pretlačený cesnak. Po troškách pridávaj vodu, kým vznikne hladká omáčka.",
+      "Na teplý pita chlieb rozlož cícerovo-baklažánovú zmes, pridaj dip a nasekaný koriander. Podávaj s limetkou."
+    ],
+    "source": "Vlastná adaptácia Chipotle Chickpeas with Aubergine & Pitta – BBC Good Food (Liberty Mendez). Pôvodný crème fraîche dip je upravený na skyr s menším množstvom tahini.",
+    "yieldCount": 1,
+    "yieldUnit": "kompletnej porcie",
+    "portionGrams": 420,
+    "batchWeight": 420,
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/chipotle-chickpeas-with-aubergine-pitta",
+    "nutritionStatus": "Orientačný vlastný prepočet z uvedených gramáží a generických nutričných hodnôt. Cícer je uvedený po uvarení a scedení; konečná hmotnosť po opečení je odhad približne 420 g. Výsledok závisí najmä od pita chleba, skyru a chipotle pasty.",
+    "photo": "BBC Good Food · Chipotle chickpeas with aubergine & pitta"
   }
 ]
