@@ -18765,5 +18765,613 @@
     "portionGrams": 360,
     "batchWeight": 360,
     "nutritionStatus": "orientačne prepočítané z gramáže; hodnoty závisia od ricotty a múky"
+  },
+  {
+    "id": "savor-lemon-pistachio-yogurt-loaf",
+    "name": "Citrónovo-pistáciový jogurtový loaf s kardamómom",
+    "kcal": 192,
+    "p": 6.4,
+    "c": 25.8,
+    "f": 7.1,
+    "time": 75,
+    "tag": "Dessert",
+    "cats": [
+      "Sweet Treats",
+      "Baking",
+      "Loaf Cakes",
+      "Dessert"
+    ],
+    "img": "https://assets.epicurious.com/photos/5da0c42f7e9a8e0008826fbb/1%3A1/w_2560%2Cc_limit/Lemon-Pistachio-Loaf-recipe-BA-101119.jpg",
+    "photo": "Epicurious / Bon Appétit · Lemon-Pistachio Loaf",
+    "desc": "Vláčny citrónový loaf s pistáciami, jemným kardamómom a tenkou citrónovou polevou. Kalórie sú uvedené na 1 z 8 plátkov.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "125 g"
+      ],
+      [
+        "Ovsená múka",
+        "35 g"
+      ],
+      [
+        "Vajce",
+        "2 ks"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "130 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "35 ml"
+      ],
+      [
+        "Mleté pistácie",
+        "25 g"
+      ],
+      [
+        "Javorový sirup",
+        "45 g"
+      ],
+      [
+        "Olivový olej",
+        "12 g"
+      ],
+      [
+        "Citrónová kôra",
+        "3 g"
+      ],
+      [
+        "Citrónová šťava",
+        "25 ml"
+      ],
+      [
+        "Prášok do pečiva",
+        "6 g"
+      ],
+      [
+        "Mletý kardamóm",
+        "0,5 g"
+      ],
+      [
+        "Práškový cukor na polevu",
+        "12 g"
+      ],
+      [
+        "Soľ",
+        "štipka"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 170 °C. Menšiu chlebíkovú formu vylož papierom na pečenie.",
+      "Vajcia vyšľahaj s javorovým sirupom, jogurtom, mliekom, olejom, citrónovou šťavou a kôrou.",
+      "V druhej miske zmiešaj obe múky, mleté pistácie, prášok do pečiva, kardamóm a soľ.",
+      "Suché ingrediencie krátko vmiešaj do mokrých. Cesto neprešľahaj, aby loaf zostal jemný.",
+      "Prelej do formy a peč 40–50 minút, podľa výšky formy. Špajľa má vyjsť bez surového cesta, ale striedka má zostať vláčna.",
+      "Nechaj úplne vychladnúť. Práškový cukor rozmiešaj s trochou citrónovej šťavy a urob tenkú polevu; posyp trochou nasekaných pistácií."
+    ],
+    "source": "Ľahšia jogurtová úprava inšpirovaná Epicurious / Bon Appétit · Lemon-Pistachio Loaf",
+    "sourceUrl": "https://www.epicurious.com/recipes/food/views/vegan-lemon-pistachio-loaf",
+    "yieldCount": 8,
+    "yieldUnit": "plátkov",
+    "portionGrams": 58,
+    "batchWeight": 464,
+    "nutritionStatus": "orientačne prepočítané z gramáže; kcal na 1/8 loaf, podľa veľkosti plátkov a množstva polevy"
+  },
+  {
+    "id": "savor-raspberry-white-chocolate-loaf",
+    "name": "Malinový loaf s kúskami bielej čokolády a vanilkovým jogurtom",
+    "kcal": 198,
+    "p": 5.8,
+    "c": 29.2,
+    "f": 6.5,
+    "time": 95,
+    "tag": "Dessert",
+    "cats": [
+      "Sweet Treats",
+      "Baking",
+      "Loaf Cakes",
+      "Dessert"
+    ],
+    "img": "https://www.recipetineats.com/tachyon/2024/09/White-chocolate-raspberry-loaf_0.jpg",
+    "photo": "RecipeTin Eats · White Chocolate Raspberry Loaf",
+    "desc": "Šťavnatý malinový loaf s malými kúskami bielej čokolády. Jogurt v ceste pomáha udržať mäkkú striedku; hodnoty sú na 1 z 9 plátkov.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "145 g"
+      ],
+      [
+        "Ovsená múka",
+        "25 g"
+      ],
+      [
+        "Vajce",
+        "2 ks"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "130 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "35 ml"
+      ],
+      [
+        "Maliny čerstvé alebo mrazené",
+        "125 g"
+      ],
+      [
+        "Biela čokoláda",
+        "28 g"
+      ],
+      [
+        "Javorový sirup",
+        "45 g"
+      ],
+      [
+        "Maslo",
+        "12 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "5 g"
+      ],
+      [
+        "Jedlá sóda",
+        "1 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ],
+      [
+        "Citrónová kôra",
+        "1 g"
+      ],
+      [
+        "Soľ",
+        "štipka"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 170 °C a formu na loaf vylož papierom. Mrazené maliny nechaj zmrazené až do vmiešania.",
+      "Vajcia rozšľahaj s javorovým sirupom. Pridaj rozpustené vychladnuté maslo, jogurt, mlieko, vanilku a citrónovú kôru.",
+      "Múku zmiešaj s práškom do pečiva, sódou a soľou. Krátko vmiešaj do mokrej zmesi.",
+      "Maliny zľahka obaľ v lyžičke múky odobratej z odváženej múky. Spolu s nasekanou bielou čokoládou ich jemne vmiešaj do cesta.",
+      "Cesto prelož do formy a peč približne 50–60 minút. Ak povrch príliš tmavne, prikry ho papierom na pečenie.",
+      "Nechaj 15 minút vo forme, potom vyber a nechaj úplne vychladnúť. Krájaj na 9 rovnakých plátkov."
+    ],
+    "source": "Ľahšia jogurtová úprava inšpirovaná RecipeTin Eats · White Chocolate Raspberry Loaf",
+    "sourceUrl": "https://www.recipetineats.com/white-chocolate-raspberry-loaf/",
+    "yieldCount": 9,
+    "yieldUnit": "plátkov",
+    "portionGrams": 65,
+    "batchWeight": 585,
+    "nutritionStatus": "orientačne prepočítané z gramáže; znížené množstvo čokolády a tuku oproti pôvodnému loaf receptu"
+  },
+  {
+    "id": "savor-carrot-orange-walnut-loaf",
+    "name": "Mrkvový loaf s pomarančom, vlašskými orechmi a škoricovým krémom",
+    "kcal": 186,
+    "p": 6.1,
+    "c": 25.7,
+    "f": 7.2,
+    "time": 85,
+    "tag": "Dessert",
+    "cats": [
+      "Sweet Treats",
+      "Baking",
+      "Loaf Cakes",
+      "Dessert"
+    ],
+    "img": "https://images.production.immediate.co.uk/volatile/sites/30/2020/08/recipe-image-legacy-id-363739_12-8f18da7.jpg?quality=90&resize=440%2C400",
+    "photo": "BBC Good Food · Carrot loaf cake",
+    "desc": "Vláčny mrkvový loaf s pomarančovou kôrou, škoricou a chrumkavými orechmi. Navrchu je len tenká vrstva ľahkého škoricového krému, nie hrubá maslová poleva.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "105 g"
+      ],
+      [
+        "Špaldová celozrnná múka",
+        "45 g"
+      ],
+      [
+        "Mrkva, najemno nastrúhaná",
+        "150 g"
+      ],
+      [
+        "Vajce",
+        "2 ks"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "100 g"
+      ],
+      [
+        "Jablkové pyré bez cukru",
+        "65 g"
+      ],
+      [
+        "Javorový sirup",
+        "35 g"
+      ],
+      [
+        "Vlašské orechy",
+        "18 g"
+      ],
+      [
+        "Hrozienka",
+        "15 g"
+      ],
+      [
+        "Pomarančová kôra",
+        "2 g"
+      ],
+      [
+        "Pomarančová šťava",
+        "20 ml"
+      ],
+      [
+        "Škorica",
+        "2 g"
+      ],
+      [
+        "Zázvor mletý",
+        "0,5 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "5 g"
+      ],
+      [
+        "Jedlá sóda",
+        "1 g"
+      ],
+      [
+        "Soľ",
+        "štipka"
+      ],
+      [
+        "Light cream cheese",
+        "45 g"
+      ],
+      [
+        "Skyr biely",
+        "35 g"
+      ],
+      [
+        "Práškový cukor",
+        "8 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 170 °C a formu vylož papierom na pečenie.",
+      "Vajcia premiešaj s jogurtom, jablkovým pyré, javorovým sirupom a pomarančovou šťavou.",
+      "V druhej miske zmiešaj múky, prášok do pečiva, sódu, škoricu, zázvor a soľ.",
+      "Pridaj mrkvu, pomarančovú kôru, nasekané orechy a hrozienka. Spoj s mokrou zmesou len do premiešania.",
+      "Peč 45–55 minút, kým špajľa nevyjde bez surového cesta. Nechaj úplne vychladnúť.",
+      "Cream cheese vymiešaj so skyrom a práškovým cukrom. Natri len tenkú vrstvu na vrch a nakrájaj na 9 plátkov."
+    ],
+    "source": "Ľahšia jogurtová úprava inšpirovaná BBC Good Food · Carrot loaf cake",
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/carrot-cake-cinnamon-frosting",
+    "yieldCount": 9,
+    "yieldUnit": "plátkov",
+    "portionGrams": 66,
+    "batchWeight": 594,
+    "nutritionStatus": "orientačne prepočítané z gramáže; kcal na plátok vrátane tenkej jogurtovej polevy"
+  },
+  {
+    "id": "savor-greek-mezze-snack-plate",
+    "name": "Grécky mezze snack plate s marinovanou fetou a tzatziki",
+    "kcal": 278,
+    "p": 17.9,
+    "c": 25.4,
+    "f": 12.1,
+    "time": 12,
+    "tag": "Snack Plate",
+    "cats": [
+      "Snacks",
+      "Snack Plates",
+      "Greek",
+      "High Protein"
+    ],
+    "img": "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2016/10/4/4/BX1205H_Greek-mezze-platter_s4x3.jpg.rend.hgtvcom.1280.720.suffix/1478638885174.webp",
+    "photo": "Food Network · Greek Mezze Platter",
+    "desc": "Malý grécky tanier s fetou, tzatziki, olivami, pečenou paprikou, uhorkou a pita trojuholníčkami.",
+    "ingredients": [
+      [
+        "Feta light",
+        "35 g"
+      ],
+      [
+        "Skyr biely",
+        "55 g"
+      ],
+      [
+        "Uhorka",
+        "70 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "Cesnak",
+        "1/2 strúčika"
+      ],
+      [
+        "Kôpor",
+        "2 g"
+      ],
+      [
+        "Pečená červená paprika",
+        "45 g"
+      ],
+      [
+        "Olivy Kalamata",
+        "12 g"
+      ],
+      [
+        "Hrozno",
+        "35 g"
+      ],
+      [
+        "Pita chlieb",
+        "30 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ],
+      [
+        "Sušené oregano",
+        "štipka"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Skyr a jogurt premiešaj s nastrúhanou uhorkou, cesnakom, kôprom, citrónovou šťavou a korením.",
+      "Fetu nakrájaj na kocky a dochuť oreganom a trochou citrónovej kôry.",
+      "Na tanier daj tzatziki, fetu, pečenú papriku, olivy a hrozno.",
+      "Pitu nakrájaj na trojuholníky a krátko opeč nasucho. Pridaj na tanier a podávaj."
+    ],
+    "source": "Ľahšia porciovaná úprava inšpirovaná Food Network · Greek Mezze Platter",
+    "sourceUrl": "https://www.foodnetwork.com/recipes/ina-garten/greek-mezze-platter-3532352",
+    "yieldCount": 1,
+    "yieldUnit": "snack plate",
+    "portionGrams": 360,
+    "batchWeight": 360,
+    "nutritionStatus": "orientačne prepočítané z gramáže; znížené množstvo fety a oleja oproti klasickému mezze"
+  },
+  {
+    "id": "savor-smoked-salmon-cucumber-snack-plate",
+    "name": "Lososový snack plate s uhorkovými jednohubkami, kaparami a kôprom",
+    "kcal": 236,
+    "p": 23.4,
+    "c": 17.1,
+    "f": 8.2,
+    "time": 10,
+    "tag": "Snack Plate",
+    "cats": [
+      "Snacks",
+      "Snack Plates",
+      "High Protein",
+      "Seafood"
+    ],
+    "img": "https://digitalcontent.api.tesco.com/v2/media/realfood/cc750ca1-073e-4ba5-bf06-39e920e71170/1400x919%2B%2BPhilly%2BSmokedSalmonCreamCheeseandCucumberBites%2BRecipe.jpeg",
+    "photo": "Tesco Real Food · Smoked salmon, cream cheese and cucumber bites",
+    "desc": "Svieži snack plate s uhorkovými kolieskami, údeným lososom, ľahkým krémovým syrom, kaparami a malým krajcom ražného chleba.",
+    "ingredients": [
+      [
+        "Uhorka",
+        "130 g"
+      ],
+      [
+        "Údený losos",
+        "65 g"
+      ],
+      [
+        "Light cream cheese",
+        "35 g"
+      ],
+      [
+        "Skyr biely",
+        "25 g"
+      ],
+      [
+        "Kapary",
+        "5 g"
+      ],
+      [
+        "Kôpor",
+        "3 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ],
+      [
+        "Ražný chlieb",
+        "30 g"
+      ],
+      [
+        "Reďkovky",
+        "45 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Cream cheese vymiešaj so skyrom, citrónovou šťavou, nasekaným kôprom a čiernym korením.",
+      "Uhorku nakrájaj na hrubšie kolieska a na každé daj trochu krému.",
+      "Navrch rozdeľ kúsky údeného lososa a kapary.",
+      "Podávaj s reďkovkami a malým krajcom ražného chleba."
+    ],
+    "source": "Ľahšia snack plate úprava inšpirovaná Tesco · Smoked salmon, cream cheese and cucumber bites",
+    "sourceUrl": "https://www.tesco.com/recipes/en-GB/recipe/smoked-salmon-cream-cheese-and-cucumber-bites",
+    "yieldCount": 1,
+    "yieldUnit": "snack plate",
+    "portionGrams": 343,
+    "batchWeight": 343,
+    "nutritionStatus": "orientačne prepočítané z gramáže; losos a cream cheese majú rozdielne hodnoty podľa značky"
+  },
+  {
+    "id": "savor-spanish-tapas-snack-plate",
+    "name": "Španielsky tapas snack plate so serranom, manchegom a figami",
+    "kcal": 286,
+    "p": 17.2,
+    "c": 24.6,
+    "f": 13.1,
+    "time": 12,
+    "tag": "Snack Plate",
+    "cats": [
+      "Snacks",
+      "Snack Plates",
+      "Spanish",
+      "High Protein"
+    ],
+    "img": "https://www.goya.com/wp-content/uploads/2023/10/spanish-tapas-platter-900x900.jpg",
+    "photo": "GOYA Foods · Spanish Tapas Platter",
+    "desc": "Malý tapas tanier so serrano šunkou, manchegom, olivami, pečenou paprikou, figou a mandľami. Chuťovo výrazný, ale rozumne naporciovaný.",
+    "ingredients": [
+      [
+        "Serrano šunka",
+        "25 g"
+      ],
+      [
+        "Manchego",
+        "25 g"
+      ],
+      [
+        "Zelené olivy",
+        "15 g"
+      ],
+      [
+        "Pečená červená paprika",
+        "45 g"
+      ],
+      [
+        "Čerstvá figa",
+        "45 g"
+      ],
+      [
+        "Cherry paradajky",
+        "50 g"
+      ],
+      [
+        "Mandle",
+        "6 g"
+      ],
+      [
+        "Kváskový chlieb",
+        "25 g"
+      ],
+      [
+        "Sherry ocot",
+        "5 ml"
+      ],
+      [
+        "Čerstvý tymian",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Šunku voľne narias a manchego nakrájaj na tenké plátky.",
+      "Na tanier poukladaj olivy, pečenú papriku, figu a paradajky.",
+      "Pridaj mandle, tymian a pár kvapiek sherry octu.",
+      "Podávaj s malým kúskom kváskového chleba."
+    ],
+    "source": "Ľahšia individuálna porcia inšpirovaná GOYA Foods · Spanish Tapas Platter",
+    "sourceUrl": "https://www.goya.com/en/recipes/spanish-tapas-platter/",
+    "yieldCount": 1,
+    "yieldUnit": "snack plate",
+    "portionGrams": 242,
+    "batchWeight": 242,
+    "nutritionStatus": "orientačne prepočítané z gramáže; individuálna malá porcia oproti veľkému zdieľanému tapas boardu"
+  },
+  {
+    "id": "savor-peach-halloumi-mortadella-plate",
+    "name": "Grilovaná broskyňa s halloumi, mortadellou a mätovým dressingom",
+    "kcal": 294,
+    "p": 18.3,
+    "c": 19.2,
+    "f": 15.1,
+    "time": 15,
+    "tag": "Snack Plate",
+    "cats": [
+      "Snacks",
+      "Snack Plates",
+      "Mediterranean",
+      "High Protein"
+    ],
+    "img": "https://images.squarespace-cdn.com/content/v1/660d9e057f81f26b8d700ecc/1726581844725-K2YLOTZUFVOU0BTUEZMA/IMG_4547.jpg",
+    "photo": "Acid League · Peach Halloumi Mortadella Platter",
+    "desc": "Sladká grilovaná broskyňa, slaný halloumi, tenké plátky mortadelly a svieži citrónovo-mätový dressing. Nezvyčajná sladko-slaná kombinácia.",
+    "ingredients": [
+      [
+        "Broskyňa",
+        "100 g"
+      ],
+      [
+        "Halloumi light",
+        "45 g"
+      ],
+      [
+        "Mortadella",
+        "25 g"
+      ],
+      [
+        "Rukola",
+        "25 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "Citrónová šťava",
+        "8 ml"
+      ],
+      [
+        "Dijonská horčica",
+        "3 g"
+      ],
+      [
+        "Javorový sirup",
+        "3 g"
+      ],
+      [
+        "Čerstvá mäta",
+        "3 g"
+      ],
+      [
+        "Olivový olej",
+        "2 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Broskyňu nakrájaj na mesiačiky a na rozpálenej nepriľnavej panvici ju opeč z oboch strán, aby jemne skaramelizovala.",
+      "Halloumi nakrájaj na tenké plátky a opeč dozlatista.",
+      "Jogurt premiešaj s citrónovou šťavou, dijonskou horčicou, javorovým sirupom, nasekanou mätou a olivovým olejom.",
+      "Na tanier rozlož rukolu, broskyňu, halloumi a mortadellu. Prelej dressingom a dochuť korením."
+    ],
+    "source": "Ľahšia snack plate úprava inšpirovaná Acid League · Peach Halloumi Mortadella Platter",
+    "sourceUrl": "https://www.acidleague.com/recipes/peach-halloumi-mortadella-platter",
+    "yieldCount": 1,
+    "yieldUnit": "snack plate",
+    "portionGrams": 254,
+    "batchWeight": 254,
+    "nutritionStatus": "orientačne prepočítané z gramáže; halloumi light a mortadella sa líšia podľa značky"
   }
 ]
