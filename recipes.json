@@ -12889,7 +12889,7 @@
   },
   {
     "id": "savor-mango-chili-tofu",
-    "name": "Mango-chilli tofu bowl s limetkovou ryžou",
+    "name": "Mango-chilli tofu bowl s chrumkavým tofu a limetkovou ryžou",
     "kcal": 420,
     "p": 25,
     "c": 55,
@@ -23725,8 +23725,8 @@
     "source": "SAVOR – vlastná odľahčená proteínová verzia",
     "yieldCount": 9,
     "yieldUnit": "rezov",
-    "portionGrams": 0,
-    "batchWeight": 0,
+    "portionGrams": 47,
+    "batchWeight": 419,
     "sourceUrl": "",
     "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 9 rezov."
   },
@@ -23809,8 +23809,8 @@
     "source": "SAVOR – vlastná odľahčená proteínová verzia",
     "yieldCount": 9,
     "yieldUnit": "kúskov",
-    "portionGrams": 0,
-    "batchWeight": 0,
+    "portionGrams": 60,
+    "batchWeight": 538,
     "sourceUrl": "",
     "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 9 kúskov."
   },
@@ -23884,8 +23884,8 @@
     "source": "SAVOR – vlastná odľahčená proteínová verzia",
     "yieldCount": 6,
     "yieldUnit": "slimákov",
-    "portionGrams": 0,
-    "batchWeight": 0,
+    "portionGrams": 70,
+    "batchWeight": 420,
     "sourceUrl": "https://www.eatingbirdfood.com/protein-cinnamon-rolls/",
     "nutritionStatus": "Orientačný odhad približne 165 kcal na 1 slimák.",
     "photo": "Eating Bird Food · protein cinnamon rolls with glaze"
@@ -23961,8 +23961,8 @@
     "source": "SAVOR – vlastná odľahčená proteínová verzia",
     "yieldCount": 2,
     "yieldUnit": "koláčikov",
-    "portionGrams": 0,
-    "batchWeight": 0,
+    "portionGrams": 97,
+    "batchWeight": 193,
     "sourceUrl": "https://www.bakerita.com/paleo-chocolate-melting-cakes/",
     "nutritionStatus": "Orientačný odhad približne 195 kcal na 1 z 2 koláčikov; tekutý stred závisí od presného času pečenia.",
     "photo": "Bakerita · chocolate melting cakes in ramekins"
@@ -24046,8 +24046,8 @@
     "source": "SAVOR – vlastná proteínová verzia carrot cake baked oats",
     "yieldCount": 1,
     "yieldUnit": "porcia",
-    "portionGrams": 0,
-    "batchWeight": 0,
+    "portionGrams": 330,
+    "batchWeight": 330,
     "sourceUrl": "https://www.einfachbacken.de/rezepte/carrot-cake-baked-oats",
     "nutritionStatus": "Orientačný odhad približne 295 kcal na celú porciu.",
     "photo": "Einfach Backen · carrot cake baked oats with cream topping"
@@ -24127,8 +24127,8 @@
     "source": "SAVOR – vlastná odľahčená proteínová verzia",
     "yieldCount": 6,
     "yieldUnit": "muffinov",
-    "portionGrams": 0,
-    "batchWeight": 0,
+    "portionGrams": 55,
+    "batchWeight": 328,
     "sourceUrl": "",
     "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 zo 6 muffinov."
   },
@@ -24197,8 +24197,8 @@
     "source": "SAVOR – odľahčená proteínová úprava mini cheesecakov",
     "yieldCount": 8,
     "yieldUnit": "mini cheesecakov",
-    "portionGrams": 0,
-    "batchWeight": 0,
+    "portionGrams": 59,
+    "batchWeight": 475,
     "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 8 mini cheesecakov."
   },
   {
@@ -24269,8 +24269,8 @@
     "source": "SAVOR – vlastná odľahčená proteínová verzia",
     "yieldCount": 8,
     "yieldUnit": "mini brownie bites",
-    "portionGrams": 0,
-    "batchWeight": 0,
+    "portionGrams": 36,
+    "batchWeight": 287,
     "nutritionStatus": "Orientačný odhad približne 95 kcal na kus."
   },
   {
@@ -24346,8 +24346,8 @@
     "source": "SAVOR – odľahčená proteínová verzia mini slimáčikov",
     "yieldCount": 8,
     "yieldUnit": "mini slimáčikov",
-    "portionGrams": 0,
-    "batchWeight": 0,
+    "portionGrams": 42,
+    "batchWeight": 338,
     "nutritionStatus": "Orientačný odhad približne 110 kcal na kus."
   },
   {
@@ -24426,8 +24426,8 @@
     "source": "SAVOR – vlastná odľahčená proteínová verzia",
     "yieldCount": 8,
     "yieldUnit": "mini muffinov",
-    "portionGrams": 0,
-    "batchWeight": 0,
+    "portionGrams": 40,
+    "batchWeight": 316,
     "nutritionStatus": "Orientačný odhad približne 105 kcal na mini muffin."
   },
   {
@@ -24494,8 +24494,8 @@
     "source": "SAVOR – odľahčená proteínová úprava tiramisu",
     "yieldCount": 4,
     "yieldUnit": "mini pohárikov",
-    "portionGrams": 0,
-    "batchWeight": 0,
+    "portionGrams": 63,
+    "batchWeight": 252,
     "nutritionStatus": "Orientačný odhad približne 110 kcal na pohárik."
   },
   {
@@ -24583,8 +24583,8 @@
     "source": "SAVOR – odľahčená úprava pečených cuketovo-fetových placiek",
     "yieldCount": 2,
     "yieldUnit": "porcie",
-    "portionGrams": 0,
-    "batchWeight": 0,
+    "portionGrams": 263,
+    "batchWeight": 526,
     "nutritionStatus": "Orientačný odhad približne 315 kcal na porciu (3 placky s tzatziki)."
   },
   {
@@ -24668,8 +24668,8 @@
     "source": "SAVOR – odľahčená úprava gréckych kuracích guliek",
     "yieldCount": 1,
     "yieldUnit": "porcia",
-    "portionGrams": 0,
-    "batchWeight": 0,
+    "portionGrams": 318,
+    "batchWeight": 318,
     "nutritionStatus": "Orientačný odhad približne 365 kcal na porciu bez prílohy."
   },
   {
@@ -24745,8 +24745,8 @@
     "source": "SAVOR – ľahšia úprava receptu Bake Play Smile",
     "yieldCount": 8,
     "yieldUnit": "slimákov",
-    "portionGrams": 0,
-    "batchWeight": 0,
+    "portionGrams": 56,
+    "batchWeight": 447,
     "nutritionStatus": "Orientačný odhad približne 125 kcal na 1 slimák; závisí najmä od konkrétneho lístkového cesta."
   },
   {
@@ -24826,8 +24826,8 @@
     "source": "SAVOR – ľahšia úprava celozrnných pizza slimákov podľa Proženy.cz",
     "yieldCount": 16,
     "yieldUnit": "slimákov",
-    "portionGrams": 0,
-    "batchWeight": 0,
+    "portionGrams": 31,
+    "batchWeight": 503,
     "nutritionStatus": "Orientačný odhad približne 78 kcal na 1 slimák pri 16 kusoch; skontroluj podľa použitej múky a mozzarelly."
   },
   {
@@ -24905,8 +24905,8 @@
     "source": "SAVOR – ľahšia úprava mini quiche inšpirovaná receptom Quaker",
     "yieldCount": 6,
     "yieldUnit": "mini quiche",
-    "portionGrams": 0,
-    "batchWeight": 0,
+    "portionGrams": 79,
+    "batchWeight": 475,
     "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 zo 6 mini quiche."
   },
   {
@@ -25002,8 +25002,8 @@
     "source": "SAVOR – vlastná ľahšia úprava quiche Lorraine",
     "yieldCount": 6,
     "yieldUnit": "porcií",
-    "portionGrams": 0,
-    "batchWeight": 0,
+    "portionGrams": 134,
+    "batchWeight": 804,
     "nutritionStatus": "Orientačný odhad približne 215 kcal na 1/6 quiche pri použití nízkotučného cottage, light syra a uvedených gramáží. Skutočná hodnota závisí od značiek surovín."
   },
   {
@@ -25105,8 +25105,8 @@
     "source": "SAVOR – ľahšia úprava inšpirovaná Küchengötter",
     "yieldCount": 6,
     "yieldUnit": "porcií",
-    "portionGrams": 0,
-    "batchWeight": 0,
+    "portionGrams": 125,
+    "batchWeight": 748,
     "nutritionStatus": "Orientačný odhad približne 190 kcal na porciu pri 6 porciách; skutočná hodnota závisí od použitých syrov a cottage."
   },
   {
@@ -25204,8 +25204,8 @@
     "source": "SAVOR – ľahšia úprava inšpirovaná A Mummy Too",
     "yieldCount": 6,
     "yieldUnit": "porcií",
-    "portionGrams": 0,
-    "batchWeight": 0,
+    "portionGrams": 146,
+    "batchWeight": 878,
     "nutritionStatus": "Orientačný odhad približne 205 kcal na porciu pri 6 porciách; skutočná hodnota závisí od použitých syrov a cottage."
   },
   {
