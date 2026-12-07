@@ -19373,5 +19373,595 @@
     "portionGrams": 254,
     "batchWeight": 254,
     "nutritionStatus": "orientačne prepočítané z gramáže; halloumi light a mortadella sa líšia podľa značky"
+  },
+  {
+    "id": "savor-chocolate-orange-prune-loaf",
+    "name": "Čokoládovo-pomarančový loaf so sušenými slivkami a mandľami",
+    "kcal": 184,
+    "p": 5.2,
+    "c": 27.1,
+    "f": 6.4,
+    "time": 65,
+    "tag": "Dessert",
+    "cats": [
+      "Sweet Treats",
+      "Baking",
+      "Loaf Cakes",
+      "Dessert"
+    ],
+    "img": "https://www.ralucagateste.com/_next/image?q=75&url=%2Fimages%2Fchec-cu-cacao%2Fhero.jpg&w=1920",
+    "photo": "Raluca Găteşte · Cocoa Loaf Cake with Dried Plums",
+    "desc": "Vláčny kakaový loaf, v ktorom sušené slivky dodajú sladkosť a šťavnatosť. Pomarančová kôra, espresso a mandle zvýraznia čokoládovú chuť. Hodnota na 1 z 9 plátkov.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "115 g"
+      ],
+      [
+        "Ovsená múka",
+        "30 g"
+      ],
+      [
+        "Kakao",
+        "22 g"
+      ],
+      [
+        "Vajcia",
+        "2 ks"
+      ],
+      [
+        "Skyr biely",
+        "100 g"
+      ],
+      [
+        "Sušené slivky bez kôstok",
+        "65 g"
+      ],
+      [
+        "Voda na namočenie sliviek",
+        "50 ml"
+      ],
+      [
+        "Javorový sirup",
+        "25 g"
+      ],
+      [
+        "Olej",
+        "10 g"
+      ],
+      [
+        "Horká čokoláda 70 %",
+        "18 g"
+      ],
+      [
+        "Mandľové lupienky",
+        "12 g"
+      ],
+      [
+        "Pomarančová kôra",
+        "2 g"
+      ],
+      [
+        "Instantná káva",
+        "1 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "5 g"
+      ],
+      [
+        "Soľ",
+        "štipka"
+      ]
+    ],
+    "steps": [
+      "Sušené slivky zalej horúcou vodou na 10 minút. Potom ich rozmixuj s časťou vody na husté pyré.",
+      "Rúru predhrej na 170 °C a menšiu chlebíkovú formu vylož papierom.",
+      "Vajcia premiešaj so skyrom, slivkovým pyré, javorovým sirupom a olejom.",
+      "Múku, kakao, prášok do pečiva, kávu a soľ premiešaj a krátko zapracuj do mokrej zmesi.",
+      "Vmiešaj nasekanú čokoládu a pomarančovú kôru. Cesto prelej do formy a posyp mandľami.",
+      "Peč približne 35–45 minút. Stred má zostať vláčny, ale špajľa nesmie vyjsť obalená surovým cestom. Nechaj úplne vychladnúť a rozdeľ na 9 plátkov."
+    ],
+    "source": "Ľahšia jogurtová úprava inšpirovaná Raluca Găteşte · Cocoa Loaf Cake with Dried Plums",
+    "sourceUrl": "https://www.ralucagateste.com/en/chec-cu-cacao",
+    "yieldCount": 9,
+    "yieldUnit": "plátkov",
+    "portionGrams": 52,
+    "batchWeight": 468,
+    "nutritionStatus": "orientačne prepočítané z uvedených surovín; kcal na 1/9 loaf"
+  },
+  {
+    "id": "savor-blackberry-lemon-ricotta-loaf",
+    "name": "Černicovo-citrónový ricottový loaf s vanilkou",
+    "kcal": 196,
+    "p": 6.3,
+    "c": 25.4,
+    "f": 7.6,
+    "time": 70,
+    "tag": "Dessert",
+    "cats": [
+      "Sweet Treats",
+      "Baking",
+      "Loaf Cakes",
+      "Dessert"
+    ],
+    "img": "https://i.guim.co.uk/img/media/1bd15a886bc255eb5b4f85973eaef7fd33b50176/686_1809_4707_5875/master/4707.jpg?crop=none&dpr=1&s=none&width=465",
+    "photo": "The Guardian · Ricotta, blackberry and lemon cake",
+    "desc": "Mäkký ricottový koláč s černicami, citrónovou kôrou a vanilkou. Ovocie zostane v ceste šťavnaté a kyslasté. Hodnota na 1 z 9 plátkov.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "120 g"
+      ],
+      [
+        "Ovsená múka",
+        "25 g"
+      ],
+      [
+        "Ricotta light",
+        "90 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "70 g"
+      ],
+      [
+        "Vajcia",
+        "2 ks"
+      ],
+      [
+        "Černice čerstvé alebo mrazené",
+        "120 g"
+      ],
+      [
+        "Javorový sirup",
+        "40 g"
+      ],
+      [
+        "Olivový olej",
+        "10 g"
+      ],
+      [
+        "Citrónová kôra",
+        "3 g"
+      ],
+      [
+        "Citrónová šťava",
+        "10 ml"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ],
+      [
+        "Prášok do pečiva",
+        "5 g"
+      ],
+      [
+        "Soľ",
+        "štipka"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 170 °C a formu vylož papierom na pečenie.",
+      "Vajcia vyšľahaj s javorovým sirupom, pridaj ricottu, jogurt, olej, citrónovú šťavu a vanilku.",
+      "Múku premiešaj s práškom do pečiva, soľou a citrónovou kôrou. Krátko spoj s mokrou zmesou.",
+      "Černice jemne vmiešaj do cesta; väčšie plody môžeš prekrojiť.",
+      "Cesto prelej do formy a peč 40–50 minút. Ak povrch tmavne, prikry ho papierom.",
+      "Nechaj vychladnúť a nakrájaj na 9 rovnakých plátkov."
+    ],
+    "source": "Ľahšia loaf úprava inšpirovaná The Guardian · Ricotta, blackberry and lemon cake",
+    "sourceUrl": "https://www.theguardian.com/food/2026/sep/11/ricotta-blackberry-lemon-cake-benjamina-ebuehi-recipe",
+    "yieldCount": 9,
+    "yieldUnit": "plátkov",
+    "portionGrams": 55,
+    "batchWeight": 495,
+    "nutritionStatus": "orientačne prepočítané z gramáže; kcal na plátok"
+  },
+  {
+    "id": "savor-fig-ricotta-thyme-snack-plate",
+    "name": "Figový snack plate s ricottou, tymianom a medovým toastom",
+    "kcal": 248,
+    "p": 14.2,
+    "c": 31.1,
+    "f": 7.2,
+    "time": 10,
+    "tag": "Snack Plate",
+    "cats": [
+      "Snacks",
+      "Snack Plates",
+      "Mediterranean",
+      "Vegetarian"
+    ],
+    "img": "https://slimmingviolet.com/wp-content/uploads/2024/07/fig-ricotta-toast.png",
+    "photo": "Slimming Violet · Fig Ricotta Toast",
+    "desc": "Sladko-slaný stredomorský tanier s čerstvými figami, našľahanou ricottou, tymianom a tenkým toastom. Figy sú tu hlavnou chuťou, nie iba dekoráciou.",
+    "ingredients": [
+      [
+        "Čerstvé figy",
+        "100 g"
+      ],
+      [
+        "Ricotta light",
+        "55 g"
+      ],
+      [
+        "Skyr biely",
+        "35 g"
+      ],
+      [
+        "Kváskový chlieb",
+        "35 g"
+      ],
+      [
+        "Med",
+        "5 g"
+      ],
+      [
+        "Pistácie",
+        "5 g"
+      ],
+      [
+        "Čerstvý tymian",
+        "1 g"
+      ],
+      [
+        "Citrónová kôra",
+        "štipka"
+      ],
+      [
+        "Morská soľ",
+        "štipka"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Chlieb opeč nasucho alebo v hriankovači.",
+      "Ricottu vymiešaj so skyrom, citrónovou kôrou, štipkou soli a čiernym korením.",
+      "Figy nakrájaj na štvrtiny a krátko ich premiešaj s medom a lístkami tymianu.",
+      "Na tanier daj ricottový krém, figy a toast nakrájaný na prúžky.",
+      "Posyp nasekanými pistáciami a ešte trochou tymianu."
+    ],
+    "source": "Ľahšia porciovaná úprava inšpirovaná Slimming Violet · Fig Ricotta Toast",
+    "sourceUrl": "https://slimmingviolet.com/ricotta-toast-ideas/",
+    "yieldCount": 1,
+    "yieldUnit": "snack plate",
+    "portionGrams": 242,
+    "batchWeight": 242,
+    "nutritionStatus": "orientačne prepočítané z gramáže"
+  },
+  {
+    "id": "savor-nectarine-fennel-burrata-plate",
+    "name": "Nektarinkový snack plate s feniklom, burratou a lieskovcami",
+    "kcal": 286,
+    "p": 13.8,
+    "c": 22.6,
+    "f": 16.1,
+    "time": 15,
+    "tag": "Snack Plate",
+    "cats": [
+      "Snacks",
+      "Snack Plates",
+      "Italian",
+      "Vegetarian"
+    ],
+    "img": "https://www.harrisfarm.com.au/cdn/shop/collections/1024233.jpg?v=1670295013&width=1200",
+    "photo": "Harris Farm Markets · Grilled Nectarine and Burrata Salad",
+    "desc": "Šťavnatá nektarinka, chrumkavý fenikel, mäta a krémová burrata. Menšia porcia inšpirovaná talianskym letným antipasti tanierom.",
+    "ingredients": [
+      [
+        "Nektarinka",
+        "110 g"
+      ],
+      [
+        "Burrata",
+        "45 g"
+      ],
+      [
+        "Fenikel",
+        "55 g"
+      ],
+      [
+        "Rukola",
+        "20 g"
+      ],
+      [
+        "Lieskové orechy",
+        "7 g"
+      ],
+      [
+        "Čerstvá mäta",
+        "3 g"
+      ],
+      [
+        "Balzamikový ocot",
+        "6 ml"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Nektarinku nakrájaj na mesiačiky a krátko ogriluj na suchej grilovacej panvici.",
+      "Fenikel nakrájaj na veľmi tenké plátky a premiešaj s citrónovou šťavou.",
+      "Na tanier rozlož rukolu a fenikel, pridaj teplú nektarinku a kúsky burraty.",
+      "Posyp nasekanými lieskovcami a mätou. Pokvapkaj balzamikom a olivovým olejom."
+    ],
+    "source": "Ľahšia malá porcia inšpirovaná Waitrose · Nectarine, Fennel & Burrata Salad",
+    "sourceUrl": "https://www.waitrose.com/ecom/recipe/nectarine-fennel-burrata-salad",
+    "yieldCount": 1,
+    "yieldUnit": "snack plate",
+    "portionGrams": 254,
+    "batchWeight": 254,
+    "nutritionStatus": "orientačne prepočítané z gramáže; burrata je energeticky výraznejšia zložka"
+  },
+  {
+    "id": "savor-pineapple-chilli-shrimp-bowl",
+    "name": "Ananásovo-chilli bowl s krevetami, limetkou a koriandrom",
+    "kcal": 374,
+    "p": 30.2,
+    "c": 48.1,
+    "f": 6.8,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Creative Meals",
+      "Everyday Food",
+      "Seafood",
+      "High Protein"
+    ],
+    "img": "https://s7g10.scene7.com/is/image/aldi/202303030459",
+    "photo": "HOFER / ALDI recipe inspiration · Shrimp Bowl with Pineapple Salsa",
+    "desc": "Šťavnatý ananás, chilli-limetková salsa, krevety a ryža. Sladko-pikantná miska s výraznou sviežou chuťou.",
+    "ingredients": [
+      [
+        "Ryža basmati (suchá)",
+        "45 g"
+      ],
+      [
+        "Krevety, očistené",
+        "130 g"
+      ],
+      [
+        "Čerstvý ananás",
+        "90 g"
+      ],
+      [
+        "Červená paprika",
+        "45 g"
+      ],
+      [
+        "Uhorka",
+        "50 g"
+      ],
+      [
+        "Avokádo",
+        "25 g"
+      ],
+      [
+        "Červená cibuľa",
+        "15 g"
+      ],
+      [
+        "Limetková šťava",
+        "12 ml"
+      ],
+      [
+        "Sójová omáčka light",
+        "8 ml"
+      ],
+      [
+        "Med",
+        "4 g"
+      ],
+      [
+        "Chilli",
+        "podľa chuti"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Čerstvý koriander",
+        "4 g"
+      ],
+      [
+        "Sezam",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Ryžu odváž v suchom stave, prepláchni a uvar podľa návodu.",
+      "Ananás, papriku, uhorku a cibuľu nakrájaj na malé kocky. Premiešaj s limetkovou šťavou, koriandrom a chilli.",
+      "Krevety premiešaj so sójovou omáčkou, medom, cesnakom a chilli.",
+      "Na rozpálenej nepriľnavej panvici ich opeč 1–2 minúty z každej strany, kým budú ružové a nepriehľadné.",
+      "Do misky daj uvarenú ryžu, ananásovú salsu, krevety a avokádo. Posyp sezamom a koriandrom."
+    ],
+    "source": "Vlastná ľahšia úprava inšpirovaná HOFER · Garnelen-Bowl mit Ananas-Salsa",
+    "sourceUrl": "https://www.hofer.at/de/r.garnelen-bowl-mit-ananas-salsa.Article_1588161403958875.html",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 460,
+    "batchWeight": 460,
+    "nutritionStatus": "orientačne prepočítané z gramáže; ryža uvedená v suchej hmotnosti"
+  },
+  {
+    "id": "savor-apricot-chicken-almond-couscous",
+    "name": "Marocké kuracie s marhuľami, škoricou a mandľovým kuskusom",
+    "kcal": 389,
+    "p": 34.1,
+    "c": 43.2,
+    "f": 9.4,
+    "time": 35,
+    "tag": "High Protein",
+    "cats": [
+      "Creative Meals",
+      "Everyday Food",
+      "Mediterranean",
+      "High Protein"
+    ],
+    "img": "https://menusain.fr/vignettes/Tajine_de_poulet_aux_abricots_semoule_complete.webp",
+    "photo": "MenuSain · Chicken and Apricot Tagine with Couscous",
+    "desc": "Voňavé kuracie kúsky s marhuľami, cícerom, škoricou a zázvorom. Sladko-slaná marocká inšpirácia s malou porciou kuskusu.",
+    "ingredients": [
+      [
+        "Kuracie prsia",
+        "120 g"
+      ],
+      [
+        "Sušené marhule",
+        "22 g"
+      ],
+      [
+        "Cícer, uvarený a scedený",
+        "45 g"
+      ],
+      [
+        "Kuskus (suchý)",
+        "35 g"
+      ],
+      [
+        "Cibuľa",
+        "35 g"
+      ],
+      [
+        "Paradajkový pretlak",
+        "10 g"
+      ],
+      [
+        "Zeleninový vývar",
+        "100 ml"
+      ],
+      [
+        "Mandle",
+        "6 g"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Mletá škorica",
+        "0,5 g"
+      ],
+      [
+        "Mletý zázvor",
+        "0,5 g"
+      ],
+      [
+        "Rímska rasca",
+        "0,5 g"
+      ],
+      [
+        "Kurkuma",
+        "štipka"
+      ],
+      [
+        "Čerstvá petržlenová vňať",
+        "4 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ]
+    ],
+    "steps": [
+      "Kuracie mäso nakrájaj na kúsky. Cibuľu nasekaj a marhule rozštvrť.",
+      "Na oleji zmäkni cibuľu, pridaj kuracie mäso a krátko opeč.",
+      "Prisyp škoricu, zázvor, rímsku rascu a kurkumu. Pridaj pretlak, marhule, cícer a vývar.",
+      "Prikry a na miernom ohni duste 12–15 minút, kým je mäso hotové a omáčka mierne zhustne.",
+      "Kuskus odváž v suchom stave, zalej rovnakým objemom vriaceho vývaru alebo vody, prikry a nechaj 5 minút napučať. Nakypri vidličkou.",
+      "Podávaj kuracie s kuskusom, nasekanými mandľami, petržlenom a citrónovou šťavou."
+    ],
+    "source": "Ľahšia porciovaná úprava inšpirovaná MenuSain · Chicken and Apricot Tagine",
+    "sourceUrl": "https://menusain.fr/recettes/",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 430,
+    "batchWeight": 430,
+    "nutritionStatus": "orientačne prepočítané z gramáže; kuskus uvedený v suchej hmotnosti"
+  },
+  {
+    "id": "savor-kiwi-lime-skyr-chia-bowl",
+    "name": "Kiwi-limetková skyr miska s chia, kokosom a pistáciami",
+    "kcal": 207,
+    "p": 19.2,
+    "c": 23.1,
+    "f": 5.4,
+    "time": 5,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Bowls",
+      "High Protein"
+    ],
+    "img": "https://www.innerbuddies.com/cdn/shop/files/kiwi-lime-chia-yogurt-bowl_154fddd2-cfa6-467e-bc91-bf760ef408e7.webp?v=1780679367&width=1600",
+    "photo": "InnerBuddies · Kiwi Lime Chia Yogurt Bowl",
+    "desc": "Svieža kyslastá miska s kiwi, limetkou a skyrom. Chia ju jemne zahustia a pistácie s kokosom pridajú chrumkavosť.",
+    "ingredients": [
+      [
+        "Skyr biely",
+        "150 g"
+      ],
+      [
+        "Kiwi, očistené",
+        "90 g"
+      ],
+      [
+        "Chia semienka",
+        "6 g"
+      ],
+      [
+        "Kokosové vločky",
+        "4 g"
+      ],
+      [
+        "Pistácie",
+        "5 g"
+      ],
+      [
+        "Limetková šťava",
+        "5 ml"
+      ],
+      [
+        "Limetková kôra",
+        "štipka"
+      ],
+      [
+        "Javorový sirup",
+        "4 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Skyr premiešaj s limetkovou šťavou, kôrou, vanilkou a javorovým sirupom.",
+      "Vmiešaj chia semienka a nechaj 5 minút postáť, aby mierne zhustli.",
+      "Kiwi nakrájaj na kúsky a poukladaj na skyr.",
+      "Posyp kokosovými vločkami a nasekanými pistáciami."
+    ],
+    "source": "Ľahšia skyr úprava inšpirovaná InnerBuddies · Kiwi Lime Chia Yogurt Bowl",
+    "sourceUrl": "https://www.innerbuddies.com/pages/recipe/kiwi-lime-chia-yogurt-bowl",
+    "yieldCount": 1,
+    "yieldUnit": "miska",
+    "portionGrams": 264,
+    "batchWeight": 264,
+    "nutritionStatus": "orientačne prepočítané z gramáže"
   }
 ]
