@@ -18598,5 +18598,172 @@
     "portionGrams": 47,
     "batchWeight": 564,
     "nutritionStatus": "orientačne prepočítané z gramáže; bez proteínového prášku, makrá závisia od použitého tvarohu a skyru"
+  },
+  {
+    "id": "savor-passionfruit-vanilla-crepes",
+    "name": "Vanilkové crêpes s marakujovým skyr krémom",
+    "kcal": 218,
+    "p": 15.6,
+    "c": 29.1,
+    "f": 4.7,
+    "time": 25,
+    "tag": "Low Calorie",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Crêpes",
+      "High Protein"
+    ],
+    "img": "https://images.immediate.co.uk/production/volatile/sites/30/2026/01/Passion-fruit-and-vanilla-mascarpone-c00c538.jpg?quality=90&resize=708%2C643",
+    "photo": "BBC Good Food · Passion fruit and vanilla mascarpone crêpes",
+    "desc": "Skutočné tenké francúzske crêpes s ľahkým vanilkovým skyr krémom a kyslastou marakujou. Nie sú to lievance.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "28 g"
+      ],
+      [
+        "Vajce",
+        "1/2 ks (25 g)"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "65 ml"
+      ],
+      [
+        "Voda",
+        "25 ml"
+      ],
+      [
+        "Grécky jogurt 0 % alebo skyr",
+        "90 g"
+      ],
+      [
+        "Light cream cheese",
+        "12 g"
+      ],
+      [
+        "Marakuja, dužina",
+        "35 g"
+      ],
+      [
+        "Javorový sirup",
+        "5 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ],
+      [
+        "Citrónová kôra",
+        "štipka"
+      ],
+      [
+        "Soľ",
+        "štipka"
+      ]
+    ],
+    "steps": [
+      "Múku, vajce, mlieko, vodu a štipku soli rozšľahaj na riedke hladké cesto. Nechaj 10–15 minút odpočívať.",
+      "Rozohrej nepriľnavú panvicu a zľahka ju potri olejom. Nalej tenkú vrstvu cesta a krúživým pohybom ju rozlej po celej ploche.",
+      "Crêpe opeč približne 45–60 sekúnd, otoč a krátko dopeč z druhej strany. Z dávky priprav 2 tenké crêpes.",
+      "Skyr vymiešaj s cream cheese, vanilkou, javorovým sirupom a citrónovou kôrou.",
+      "Crêpes naplň krémom, prelož na štvrtiny a navrch daj dužinu z marakuje."
+    ],
+    "source": "Vlastná ľahšia úprava inšpirovaná BBC Good Food · Passion fruit & vanilla mascarpone crêpes",
+    "sourceUrl": "https://www.bbcgoodfood.com/premium/passion-fruit-vanilla-mascarpone-crepes",
+    "yieldCount": 1,
+    "yieldUnit": "porcie (2 tenké crêpes)",
+    "portionGrams": 230,
+    "batchWeight": 230,
+    "nutritionStatus": "orientačne prepočítané z gramáže; krém je odľahčený skyr verziou namiesto mascarpone a šľahačky"
+  },
+  {
+    "id": "savor-mushroom-spinach-ricotta-crepes",
+    "name": "Slané špaldové crêpes s hubami, špenátom a ricottou",
+    "kcal": 298,
+    "p": 19.1,
+    "c": 29.4,
+    "f": 10.2,
+    "time": 30,
+    "tag": "High Protein",
+    "cats": [
+      "Creative Meals",
+      "Everyday Food",
+      "Crêpes",
+      "Vegetarian",
+      "High Protein"
+    ],
+    "img": "https://chefkochen.com/assets/images/1761341441087-k797qpuw.jpg",
+    "photo": "Chef Kochen · creamy spinach and mushroom filled crêpes",
+    "desc": "Tenké špaldové crêpes plnené tymianovými šampiňónmi, špenátom a ricottou. Ľahší taliansky brunch alebo večera.",
+    "ingredients": [
+      [
+        "Špaldová múka",
+        "30 g"
+      ],
+      [
+        "Vajce",
+        "1/2 ks (25 g)"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "70 ml"
+      ],
+      [
+        "Voda",
+        "20 ml"
+      ],
+      [
+        "Šampiňóny",
+        "100 g"
+      ],
+      [
+        "Baby špenát",
+        "45 g"
+      ],
+      [
+        "Ricotta light",
+        "45 g"
+      ],
+      [
+        "Parmezán",
+        "5 g"
+      ],
+      [
+        "Šalotka",
+        "20 g"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Čerstvý tymian",
+        "1 g"
+      ],
+      [
+        "Muškátový oriešok",
+        "štipka"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Z múky, vajca, mlieka, vody a štipky soli priprav hladké riedke cesto. Nechaj 10 minút odpočívať.",
+      "Na nepriľnavej panvici upeč z cesta 2 tenké crêpes; panvicu len jemne potri olejom.",
+      "Šalotku a šampiňóny opeč na zvyšnom oleji s tymianom, kým sa odparí väčšina tekutiny.",
+      "Pridaj špenát a nechaj ho zvädnúť. Odstav, vmiešaj ricottu, parmezán, muškátový oriešok a korenie.",
+      "Crêpes naplň hubovou zmesou, zlož alebo zroluj a krátko prehrej na panvici."
+    ],
+    "source": "Vlastná ľahšia úprava inšpirovaná Waitrose · Spelt crêpes with spinach, mushroom & ricotta",
+    "sourceUrl": "https://www.waitrose.com/ecom/recipe/spelt-crepes-with-spinach-mushroom-ricotta",
+    "yieldCount": 1,
+    "yieldUnit": "porcie (2 tenké crêpes)",
+    "portionGrams": 360,
+    "batchWeight": 360,
+    "nutritionStatus": "orientačne prepočítané z gramáže; hodnoty závisia od ricotty a múky"
   }
 ]
