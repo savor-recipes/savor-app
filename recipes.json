@@ -23585,5 +23585,70 @@
     "sourceUrl": "https://valleyfig.com/wp-content/uploads/2019/08/discover-california-figs.pdf",
     "nutritionStatus": "orientačný prepočet z uvedených gramáží",
     "photo": ""
+  },
+  {
+    "id": "savor-protein-brookies-zero-drink",
+    "name": "Mega low-cal proteínové brookies s chrumkavou sušienkou",
+    "kcal": 70,
+    "p": 10,
+    "c": 4,
+    "f": 2,
+    "time": 30,
+    "tag": "Pečenie",
+    "cats": [
+      "Sladké jedlá",
+      "Pečenie",
+      "Brownies",
+      "High Protein",
+      "Low Calorie",
+      "Bez pridaného cukru"
+    ],
+    "img": "",
+    "desc": "Vláčne čokoládové proteínové brownie s jemnou vanilkovou chuťou, na ktorom sa pri pečení upečie vrstva chrumkavých sušienok. Zero perlivý nápoj pomáha vytvoriť ľahké cesto bez pridania klasického cukru. Základné brownie má približne 70 kcal na kúsok; energia zo sušienky navyše závisí od zvoleného typu.",
+    "ingredients": [
+      [
+        "Jemná celozrnná ovsená múka",
+        "20 g"
+      ],
+      [
+        "Kokosová múka",
+        "20 g"
+      ],
+      [
+        "Prírodné kakao",
+        "40 g"
+      ],
+      [
+        "Vanilkový srvátkový proteín",
+        "90 g"
+      ],
+      [
+        "Kypriaci prášok do pečiva s vínnym kameňom",
+        "4 g"
+      ],
+      [
+        "Zero perlivý nápoj",
+        "330 ml"
+      ],
+      [
+        "Sušienky bez pridaného cukru",
+        "9 ks"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C. Menšiu štvorcovú alebo obdĺžnikovú formu vylož papierom na pečenie.",
+      "V miske premiešaj ovsenú múku, kokosovú múku, kakao, vanilkový proteín a kypriaci prášok.",
+      "Postupne prilievaj zero perlivý nápoj a miešaj, kým vznikne hustejšie, hladké brownie cesto. Podľa savosti múky nechaj cesto chvíľku postáť; kokosová múka tekutinu výrazne zahusťuje.",
+      "Cesto rozotri do formy a povrch zarovnaj. Pomyselne ho rozdeľ na 9 rovnakých častí a na každú polož jednu sušienku bez pridaného cukru.",
+      "Peč pri 180 °C približne 25 minút. Ak je stred ešte príliš mäkký, pridaj niekoľko minút; riaď sa konzistenciou, pretože rôzne proteíny a formy sa správajú odlišne.",
+      "Nechaj vychladnúť a rozdeľ na 9 kúskov tak, aby mal každý svoju sušienku."
+    ],
+    "source": "Recept a skúsenosť používateľky SAVOR",
+    "yieldCount": 9,
+    "yieldUnit": "kúskov",
+    "portionGrams": 0,
+    "batchWeight": 0,
+    "sourceUrl": "",
+    "nutritionStatus": "orientačne 70 kcal na 1/9 samotného brownie cesta; sušienka nie je započítaná, jej kalórie závisia od konkrétneho výrobku"
   }
 ]
