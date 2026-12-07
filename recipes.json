@@ -6550,7 +6550,7 @@
       "Single Serve",
       "High Protein"
     ],
-    "img": "https://www.brit.co/media-library/banana-bread-mug-cake-recipe.jpg?id=25633906&quality=50&width=980",
+    "img": "https://images.squarespace-cdn.com/content/v1/65c3e29954a54703b46fe0ae/5012d0a1-2880-4482-8b00-08473cbeaed8/IMG_4382%2B2.jpg",
     "desc": "Malý vláčny banánovo-kakaový koláčik s kúskami čokolády. SAVOR single-serve interpretácia inšpirovaná brownie banana bread kombináciou, ktorú máš rada od @bakeswith_a.",
     "ingredients": [
       [
@@ -6602,13 +6602,13 @@
       "Peč pri 180 °C približne 12–15 minút, alebo v air fryeri pri 160 °C približne 10–12 minút. Vyber, keď je stred ešte vláčny; po krátkom odstátí spevnie."
     ],
     "source": "SAVOR single-serve adaptácia · inšpirácia brownie banana bread od @bakeswith_a; fotografia Brit + Co",
-    "sourceUrl": "https://www.brit.co/chocolate-banana-bread/",
+    "sourceUrl": "https://www.wellmadebykiley.com/blog/brownie-stuffed-banana-bread-with-brown-butter",
     "yieldCount": 1,
     "yieldUnit": "mini koláčika",
     "portionGrams": 180,
     "batchWeight": 180,
     "nutritionStatus": "Orientačný výpočet SAVOR adaptácie z uvedených gramáží; hodnoty závisia od konkrétneho proteínu a jogurtu.",
-    "photo": "Brit + Co · Chocolate Banana Bread Mug Cake"
+    "photo": "Well Made by Kiley · real brownie-stuffed banana bread"
   },
   {
     "id": "healthwthea-speculoos-konjac-rice-pudding",
@@ -11476,11 +11476,11 @@
     "yieldUnit": "mini misky",
     "portionGrams": 200,
     "batchWeight": 200,
-    "img": "https://cdn11.bigcommerce.com/s-5ljyj9oebs/images/stencil/600x600/products/17155/44299/P051625171215_1__90183.1767817511.jpg?c=2",
+    "img": "https://images.squarespace-cdn.com/content/v1/562d2cdce4b03f1a97381c7f/1641958248765-BG7AX80KMN7Y41MTUALK/Peanut-Butter-Chocolate-Chips-Fruit-Dip-2.jpg",
     "source": "SAVOR – vlastný mini dezertový recept",
-    "sourceUrl": "",
+    "sourceUrl": "https://www.poppyleaphotography.com/blog/2022/1/11/healthy-macro-friendly-cookie-dough-yogurt-dana-point-orange-county",
     "nutritionStatus": "Orientačný odhad podľa gramáže a generických nutričných hodnôt; hodnoty sa líšia podľa značky surovín.",
-    "photo": "Relevantná fotografia podľa typu receptu"
+    "photo": "Poppy Lea Photography · real peanut butter chocolate-chip cookie dough yogurt"
   },
   {
     "id": "savor-mini-blueberry-cheesecake-baked-bowl",
@@ -11544,11 +11544,11 @@
     "yieldUnit": "mini misky",
     "portionGrams": 200,
     "batchWeight": 200,
-    "img": "https://cdn2.familie.de/99/3b/3f/37ef1568e13a3dd3126f8c1cc2_ZmMgODE1NTZlODBmZmZmIDE2MDAgMTIwMAM5YjNmNjEzMzZjYw%3D%3D.png",
+    "img": "https://images.squarespace-cdn.com/content/58383bede4fcb5ab0ef74666/1641767187642-1LBED69OKH4YSQR11QIJ/BLUEBERRY%2BCHEESECAKE%2BBAKED%2BOATS.jpeg?content-type=image%2Fjpeg&format=1500w",
     "source": "SAVOR – vlastný mini dezertový recept",
-    "sourceUrl": "",
+    "sourceUrl": "https://www.drtarasunshine.com/food-joy/blueberry-cheesecake-baked-oats",
     "nutritionStatus": "Orientačný odhad podľa gramáže a generických nutričných hodnôt; hodnoty sa líšia podľa značky surovín.",
-    "photo": "Relevantná fotografia podľa typu receptu"
+    "photo": "Dr Tara’s Sunshine · real blueberry cheesecake baked oats"
   },
   {
     "id": "savor-mini-banana-bread-baked-bowl",
@@ -11696,7 +11696,7 @@
       "Sweet Treats",
       "Single Serve"
     ],
-    "img": "https://www.kencko.com/cdn/shop/files/ZAduiEXNeFRRwkeP4nsG16CLQ5I_1.webp?v=1770289793&width=2500",
+    "img": "https://data.thefeedfeed.com/static/2019/07/19/15635446125d31cc246ec12/630x630.png",
     "desc": "Čokoládový chia puding s višňami a krémovou jogurtovou vrstvou. Bez vajec a bez proteínového prášku.",
     "ingredients": [
       [
@@ -11738,9 +11738,9 @@
     "yieldUnit": "pohára",
     "portionGrams": 211,
     "batchWeight": 211,
-    "sourceUrl": "",
+    "sourceUrl": "https://thefeedfeed.com/healthy_belly/blueberry-overnight-oats",
     "nutritionStatus": "Orientačný odhad podľa uvedenej gramáže a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
-    "photo": "Easy Meals Japan · chocolate chia pudding with sour cherry"
+    "photo": "The Feedfeed · real chocolate chia pudding with cherries"
   },
   {
     "id": "savor-mini-strawberry-shortcake-bowl",
