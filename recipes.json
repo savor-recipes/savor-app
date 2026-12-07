@@ -20966,10 +20966,10 @@
   {
     "id": "savor-cottage-pistachio-rose-cheesecake",
     "name": "Pistáciovo-ružový tvarohový cheesecake s kardamómom",
-    "kcal": 198,
-    "p": 13.2,
-    "c": 20.1,
-    "f": 7.1,
+    "kcal": 170,
+    "p": 12,
+    "c": 15.9,
+    "f": 8.1,
     "time": 65,
     "tag": "High Protein",
     "cats": [
@@ -20983,7 +20983,7 @@
     "ingredients": [
       [
         "Jemný nízkotučný tvaroh",
-        "300 g"
+        "400 g"
       ],
       [
         "Skyr biely",
@@ -21028,6 +21028,10 @@
       [
         "Sušené jedlé ružové lupienky",
         "2 g"
+      ],
+      [
+        "Vaječné bielky",
+        "66 g"
       ]
     ],
     "steps": [
@@ -21041,8 +21045,8 @@
     "source": "SAVOR – odľahčená tvarohová verzia pistáciovo-ružového cheesecaku",
     "yieldCount": 8,
     "yieldUnit": "kúskov",
-    "portionGrams": 90,
-    "batchWeight": 720,
+    "portionGrams": 111,
+    "batchWeight": 888,
     "sourceUrl": "https://www.americanpistachios.org/recipes-and-snacking/recipes/white-chocolate-pistachio-cheesecake",
     "nutritionStatus": "orientačný prepočet z gramáží; hodnoty sa líšia podľa tvarohu a pistáciovej pasty",
     "photo": "Pistachio rose cheesecake · visual reference"
@@ -21050,10 +21054,10 @@
   {
     "id": "savor-cottage-black-sesame-chocolate-cheesecake",
     "name": "Čierny sezamový tvarohový cheesecake s horkou čokoládou",
-    "kcal": 190,
-    "p": 13.5,
-    "c": 18.2,
-    "f": 7.4,
+    "kcal": 174,
+    "p": 11.9,
+    "c": 16.2,
+    "f": 8.5,
     "time": 65,
     "tag": "High Protein",
     "cats": [
@@ -21067,7 +21071,7 @@
     "ingredients": [
       [
         "Jemný nízkotučný tvaroh",
-        "300 g"
+        "400 g"
       ],
       [
         "Skyr biely",
@@ -21108,6 +21112,10 @@
       [
         "Vanilka",
         "1 ČL"
+      ],
+      [
+        "Vaječné bielky",
+        "66 g"
       ]
     ],
     "steps": [
@@ -21121,8 +21129,8 @@
     "source": "SAVOR – vlastná odľahčená kombinácia čierneho sezamu a čokolády",
     "yieldCount": 8,
     "yieldUnit": "kúskov",
-    "portionGrams": 88,
-    "batchWeight": 704,
+    "portionGrams": 112,
+    "batchWeight": 899,
     "sourceUrl": "https://shop.queso-sweets.com/items/78682002",
     "nutritionStatus": "orientačný prepočet z gramáží; obrázok je ilustračná vizuálna referencia, nie potvrdená fotografia presnej verzie",
     "photo": "QUESO · black sesame Basque cheesecake"
@@ -21130,10 +21138,10 @@
   {
     "id": "savor-hazelnut-espresso-cottage-cheesecake",
     "name": "Lieskovcovo-kávový tvarohový cheesecake s čokoládovým základom",
-    "kcal": 205,
-    "p": 13.1,
-    "c": 19.5,
-    "f": 8.2,
+    "kcal": 173,
+    "p": 11.7,
+    "c": 15.6,
+    "f": 8.8,
     "time": 65,
     "tag": "High Protein",
     "cats": [
@@ -21147,7 +21155,7 @@
     "ingredients": [
       [
         "Jemný nízkotučný tvaroh",
-        "300 g"
+        "400 g"
       ],
       [
         "Skyr biely",
@@ -21188,6 +21196,10 @@
       [
         "Horká čokoláda",
         "10 g"
+      ],
+      [
+        "Vaječné bielky",
+        "66 g"
       ]
     ],
     "steps": [
@@ -21201,8 +21213,8 @@
     "source": "SAVOR – odľahčená tvarohová verzia lieskovcovo-kávového cheesecaku",
     "yieldCount": 8,
     "yieldUnit": "kúskov",
-    "portionGrams": 90,
-    "batchWeight": 720,
+    "portionGrams": 111,
+    "batchWeight": 889,
     "sourceUrl": "https://www.buonissimo.it/lericette/6009_Cheesecake_alle_nocciole/amp/",
     "nutritionStatus": "orientačný prepočet z gramáží",
     "photo": "Buonissimo · hazelnut cheesecake"
@@ -21210,10 +21222,10 @@
   {
     "id": "savor-miso-salted-caramel-cottage-cheesecake",
     "name": "Vanilkový tvarohový cheesecake s miso slaným karamelom",
-    "kcal": 202,
-    "p": 13.4,
-    "c": 21.3,
-    "f": 7.1,
+    "kcal": 153,
+    "p": 11.1,
+    "c": 17.5,
+    "f": 5.7,
     "time": 70,
     "tag": "High Protein",
     "cats": [
@@ -21227,7 +21239,7 @@
     "ingredients": [
       [
         "Jemný nízkotučný tvaroh",
-        "300 g"
+        "400 g"
       ],
       [
         "Skyr biely",
@@ -21268,6 +21280,10 @@
       [
         "Mlieko 1,5 %",
         "10 ml"
+      ],
+      [
+        "Vaječné bielky",
+        "66 g"
       ]
     ],
     "steps": [
@@ -21281,8 +21297,8 @@
     "source": "SAVOR – odľahčená verzia inšpirovaná coffee cheesecake with miso caramel",
     "yieldCount": 8,
     "yieldUnit": "kúskov",
-    "portionGrams": 88,
-    "batchWeight": 704,
+    "portionGrams": 111,
+    "batchWeight": 891,
     "sourceUrl": "https://www.sainsburysmagazine.co.uk/recipes/desserts/coffee-cheesecake-with-miso-caramel",
     "nutritionStatus": "orientačný prepočet z gramáží; karamelová omáčka sa líši obsahom cukru",
     "photo": "Sainsbury's Magazine · coffee cheesecake with miso caramel"
@@ -21290,10 +21306,10 @@
   {
     "id": "savor-chestnut-vanilla-cottage-cheesecake",
     "name": "Gaštanovo-vanilkový tvarohový cheesecake s kúskami gaštanov",
-    "kcal": 194,
-    "p": 12.8,
-    "c": 22.1,
-    "f": 6.4,
+    "kcal": 160,
+    "p": 11.3,
+    "c": 18.6,
+    "f": 5.8,
     "time": 65,
     "tag": "High Protein",
     "cats": [
@@ -21307,7 +21323,7 @@
     "ingredients": [
       [
         "Jemný nízkotučný tvaroh",
-        "300 g"
+        "400 g"
       ],
       [
         "Skyr biely",
@@ -21344,6 +21360,10 @@
       [
         "Maslo",
         "12 g"
+      ],
+      [
+        "Vaječné bielky",
+        "66 g"
       ]
     ],
     "steps": [
@@ -21357,8 +21377,8 @@
     "source": "SAVOR – odľahčená tvarohová verzia gaštanového cheesecaku",
     "yieldCount": 8,
     "yieldUnit": "kúskov",
-    "portionGrams": 89,
-    "batchWeight": 712,
+    "portionGrams": 118,
+    "batchWeight": 946,
     "sourceUrl": "https://recipe.rakuten.co.jp/recipe/1780037545/",
     "nutritionStatus": "orientačný prepočet z gramáží; použi nesladené gaštanové pyré",
     "photo": "Cake.jp · chestnut cream cheese cake"
@@ -21366,10 +21386,10 @@
   {
     "id": "savor-matcha-white-chocolate-cottage-cheesecake",
     "name": "Matcha tvarohový cheesecake s bielou čokoládou",
-    "kcal": 207,
-    "p": 13.1,
-    "c": 21.4,
-    "f": 7.8,
+    "kcal": 157,
+    "p": 11.4,
+    "c": 15.7,
+    "f": 6.9,
     "time": 65,
     "tag": "High Protein",
     "cats": [
@@ -21383,7 +21403,7 @@
     "ingredients": [
       [
         "Jemný nízkotučný tvaroh",
-        "300 g"
+        "400 g"
       ],
       [
         "Skyr biely",
@@ -21420,6 +21440,10 @@
       [
         "Vanilka",
         "1/2 ČL"
+      ],
+      [
+        "Vaječné bielky",
+        "66 g"
       ]
     ],
     "steps": [
@@ -21433,8 +21457,8 @@
     "source": "SAVOR – odľahčená tvarohová verzia matcha white chocolate cheesecaku",
     "yieldCount": 8,
     "yieldUnit": "kúskov",
-    "portionGrams": 88,
-    "batchWeight": 704,
+    "portionGrams": 109,
+    "batchWeight": 871,
     "sourceUrl": "https://food52.com/recipes/29955-green-tea-and-white-chocolate-cheesecake",
     "nutritionStatus": "orientačný prepočet z gramáží",
     "photo": "Food52 · green tea and white chocolate cheesecake"
@@ -21442,10 +21466,10 @@
   {
     "id": "savor-pecan-maple-cottage-cheesecake",
     "name": "Pekanový tvarohový cheesecake s javorovým sirupom a škoricou",
-    "kcal": 210,
-    "p": 12.9,
-    "c": 21.5,
-    "f": 8.4,
+    "kcal": 157,
+    "p": 11.2,
+    "c": 14.7,
+    "f": 7.6,
     "time": 65,
     "tag": "High Protein",
     "cats": [
@@ -21459,7 +21483,7 @@
     "ingredients": [
       [
         "Jemný nízkotučný tvaroh",
-        "300 g"
+        "400 g"
       ],
       [
         "Skyr biely",
@@ -21500,6 +21524,10 @@
       [
         "Vanilka",
         "1/2 ČL"
+      ],
+      [
+        "Vaječné bielky",
+        "66 g"
       ]
     ],
     "steps": [
@@ -21513,8 +21541,8 @@
     "source": "SAVOR – odľahčená tvarohová verzia pekanovo-javorového cheesecaku",
     "yieldCount": 8,
     "yieldUnit": "kúskov",
-    "portionGrams": 90,
-    "batchWeight": 720,
+    "portionGrams": 110,
+    "batchWeight": 881,
     "sourceUrl": "https://www.kimecopak.ca/blogs/cuisine/maple-pecan-cake",
     "nutritionStatus": "orientačný prepočet z gramáží",
     "photo": "KimEcopak · maple pecan cheesecake"
