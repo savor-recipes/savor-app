@@ -23589,7 +23589,7 @@
   {
     "id": "savor-protein-brookies-zero-drink",
     "name": "Mega low-cal proteínové brookies s chrumkavou sušienkou",
-    "kcal": 70,
+    "kcal": 72,
     "p": 10,
     "c": 4,
     "f": 2,
@@ -23604,19 +23604,15 @@
       "Bez pridaného cukru"
     ],
     "img": "",
-    "desc": "Vláčne čokoládové proteínové brownie s jemnou vanilkovou chuťou, na ktorom sa pri pečení upečie vrstva chrumkavých sušienok. Zero perlivý nápoj pomáha vytvoriť ľahké cesto bez pridania klasického cukru. Základné brownie má približne 70 kcal na kúsok; energia zo sušienky navyše závisí od zvoleného typu.",
+    "desc": "Vláčne čokoládové proteínové brownie s jemnou vanilkovou chuťou, na ktorom sa pri pečení upečie vrstva chrumkavých sušienok. Zero perlivý nápoj pomáha vytvoriť ľahké cesto bez pridania klasického cukru. Samotné brownie cesto má približne 72 kcal na kúsok; energia zo sušienky navyše závisí od zvoleného typu.",
     "ingredients": [
       [
         "Jemná celozrnná ovsená múka",
-        "20 g"
-      ],
-      [
-        "Kokosová múka",
-        "20 g"
+        "40 g"
       ],
       [
         "Prírodné kakao",
-        "40 g"
+        "45 g"
       ],
       [
         "Vanilkový srvátkový proteín",
@@ -23649,6 +23645,6 @@
     "portionGrams": 0,
     "batchWeight": 0,
     "sourceUrl": "",
-    "nutritionStatus": "orientačne 70 kcal na 1/9 samotného brownie cesta; sušienka nie je započítaná, jej kalórie závisia od konkrétneho výrobku"
+    "nutritionStatus": "Približne 72 kcal na 1/9 samotného brownie cesta podľa dodaných hodnôt surovín; sušienka nie je započítaná, jej kalórie závisia od konkrétneho výrobku."
   }
 ]
