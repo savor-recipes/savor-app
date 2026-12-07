@@ -19963,5 +19963,557 @@
     "portionGrams": 264,
     "batchWeight": 264,
     "nutritionStatus": "orientačne prepočítané z gramáže"
+  },
+  {
+    "id": "savor-moroccan-chicken-prune-tagine",
+    "name": "Marocké kuracie s karamelizovanými slivkami, citrónom a mandľami",
+    "kcal": 389,
+    "p": 36,
+    "c": 43,
+    "f": 10,
+    "time": 35,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Moroccan"
+    ],
+    "img": "https://lesbonnesrecettes.fr/images/recettes-600/tajine-de-poulet-aux-pruneaux-recette-traditionnelle-marocaine-savoureuse-7509.webp",
+    "desc": "Voňavé kuracie s jemne sladkými sušenými slivkami, marockým korením, citrónom a chrumkavými mandľami. Menšia porcia kuskusu zachytí všetku šťavu.",
+    "ingredients": [
+      [
+        "Kuracie prsia",
+        "130 g"
+      ],
+      [
+        "Sušené slivky bez kôstok",
+        "18 g"
+      ],
+      [
+        "Sušené marhule",
+        "10 g"
+      ],
+      [
+        "Cibuľa",
+        "40 g"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Paradajkový pretlak",
+        "10 g"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Mletá škorica",
+        "1/4 ČL"
+      ],
+      [
+        "Mletý zázvor",
+        "1/4 ČL"
+      ],
+      [
+        "Rímska rasca",
+        "1/4 ČL"
+      ],
+      [
+        "Kuskus – suchý stav",
+        "35 g"
+      ],
+      [
+        "Mandle",
+        "5 g"
+      ],
+      [
+        "Citrónová šťava",
+        "10 ml"
+      ],
+      [
+        "Čerstvý koriander",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "Kuskus odváž v suchom stave, zalej horúcou vodou podľa návodu a nechaj napučať.",
+      "Na oleji zmäkči cibuľu, pridaj cesnak, pretlak a koreniny.",
+      "Pridaj kuracie mäso nakrájané na kúsky, krátko opeč a podlej trochou vody.",
+      "Vmiešaj nakrájané slivky a marhule. Prikry a duste približne 12–15 minút, kým je mäso hotové a omáčka zhustne.",
+      "Dochuť citrónovou šťavou a koriandrom. Podávaj s kuskusom a nasucho opečenými mandľami."
+    ],
+    "source": "SAVOR – vlastná odľahčená inšpirácia tradičným marockým tajine",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 340,
+    "batchWeight": 340,
+    "sourceUrl": "https://www.epicurious.com/recipes/food/views/moroccan-tagine-of-chicken-with-prunes-apricots-and-almonds-374002",
+    "nutritionStatus": "orientačný prepočet z uvedených gramáží; kuskus uvedený v suchom stave",
+    "photo": "LesBonnesRecettes · chicken tagine with prunes"
+  },
+  {
+    "id": "savor-turkey-meatballs-prune-tomato",
+    "name": "Morčacie guľôčky v paradajkovo-slivkovej omáčke s cuketovými stužkami",
+    "kcal": 342,
+    "p": 34,
+    "c": 25,
+    "f": 11,
+    "time": 30,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Italian"
+    ],
+    "img": "https://www.inspiredtaste.net/wp-content/uploads/2013/01/Turkey-Meatballs-Recipe-3-1200.jpg",
+    "desc": "Šťavnaté morčacie guľôčky v bohatej paradajkovej omáčke, v ktorej sa sušené slivky rozvaria do jemnej sladkokyslej chuti. Cuketové stužky odľahčia celé jedlo.",
+    "ingredients": [
+      [
+        "Morčacie mleté mäso",
+        "140 g"
+      ],
+      [
+        "Vaječný bielok",
+        "20 g"
+      ],
+      [
+        "Strúhanka",
+        "10 g"
+      ],
+      [
+        "Parmezán",
+        "8 g"
+      ],
+      [
+        "Passata",
+        "150 g"
+      ],
+      [
+        "Sušené slivky",
+        "15 g"
+      ],
+      [
+        "Cibuľa",
+        "30 g"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Cuketa",
+        "180 g"
+      ],
+      [
+        "Bazalka",
+        "5 g"
+      ],
+      [
+        "Balzamikový ocot",
+        "5 ml"
+      ]
+    ],
+    "steps": [
+      "Morčacie mäso premiešaj s bielkom, strúhankou, parmezánom, soľou a korením. Vytvaruj malé guľôčky.",
+      "Na oleji zmäkči cibuľu a cesnak, pridaj passatu, nasekané slivky a balzamikový ocot.",
+      "Omáčku nechaj 5 minút prebublávať, potom do nej vlož guľôčky. Prikry a na miernom ohni var 12–15 minút, kým sú úplne prepečené.",
+      "Cuketu pomocou škrabky nakrájaj na dlhé stužky a krátko ich prehrej na panvici alebo podávaj svieže.",
+      "Guľôčky podávaj s omáčkou na cuketových stužkách a čerstvou bazalkou."
+    ],
+    "source": "SAVOR – vlastná odľahčená variácia morčacích guľôčok v paradajkovej omáčke",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 390,
+    "batchWeight": 390,
+    "sourceUrl": "https://www.inspiredtaste.net/20529/turkey-meatballs-recipe-with-light-tomato-sauce/",
+    "nutritionStatus": "orientačný prepočet z uvedených gramáží",
+    "photo": "Inspired Taste · turkey meatballs in tomato basil sauce"
+  },
+  {
+    "id": "savor-pumpkin-prune-feta-chickpea-salad",
+    "name": "Teplý šalát z pečenej tekvice, cíceru, sušených sliviek a fety",
+    "kcal": 368,
+    "p": 17,
+    "c": 48,
+    "f": 12,
+    "time": 30,
+    "tag": "Vegetarian",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Vegetarian",
+      "Salads"
+    ],
+    "img": "https://www.healthyfood.com/wp-content/uploads/2021/07/Roast-Pumpkin-feta-salad-1024x652.jpg",
+    "desc": "Sladká pečená tekvica a slivky sa stretnú so slanou fetou, cícerom a citrónovo-balzamikovým dressingom. Teplý šalát, ktorý funguje aj ako plnohodnotný obed.",
+    "ingredients": [
+      [
+        "Tekvica hokkaido alebo maslová",
+        "180 g"
+      ],
+      [
+        "Cícer – uvarený a scedený",
+        "80 g"
+      ],
+      [
+        "Sušené slivky",
+        "18 g"
+      ],
+      [
+        "Feta light",
+        "35 g"
+      ],
+      [
+        "Rukola",
+        "25 g"
+      ],
+      [
+        "Červená cibuľa",
+        "25 g"
+      ],
+      [
+        "Olivový olej",
+        "4 g"
+      ],
+      [
+        "Balzamikový ocot",
+        "10 ml"
+      ],
+      [
+        "Tekvicové semienka",
+        "5 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ],
+      [
+        "Tymián",
+        "1/2 ČL"
+      ]
+    ],
+    "steps": [
+      "Tekvicu nakrájaj na menšie mesiačiky alebo kocky, premiešaj s olejom, tymianom, soľou a korením.",
+      "Peč pri 200 °C približne 20–25 minút, kým zmäkne a na okrajoch skaramelizuje.",
+      "Posledných 5 minút pridaj na plech scedený cícer a kúsky sušených sliviek, aby sa prehriali.",
+      "Zmiešaj balzamikový ocot s citrónovou šťavou. Na tanier daj rukolu, teplú tekvicu s cícerom a slivkami.",
+      "Rozdro b fetu, posyp tekvicovými semienkami a polej dressingom."
+    ],
+    "source": "SAVOR – vlastná kombinácia inšpirovaná pečenou tekvicou s fetou",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 400,
+    "batchWeight": 400,
+    "sourceUrl": "https://www.healthyfood.com/healthy-recipes/roast-pumpkin-and-feta-salad/",
+    "nutritionStatus": "orientačný prepočet z uvedených gramáží",
+    "photo": "Healthy Food Guide · roast pumpkin and feta salad"
+  },
+  {
+    "id": "savor-passionfruit-coconut-skyr-loaf",
+    "name": "Marakujovo-kokosový skyr loaf s limetkovou kôrou",
+    "kcal": 148,
+    "p": 7,
+    "c": 23,
+    "f": 3.5,
+    "time": 50,
+    "tag": "Sweet Treats",
+    "cats": [
+      "Sweet Treats",
+      "Baking",
+      "Loaf Cake"
+    ],
+    "img": "https://www.gatherandfeast.com/sites/gatherandfeast/files/styles/slider/public/images/posts/01-passionfruit-yoghurt-loaf-recipe-title.jpg?itok=LdC-VRu7",
+    "desc": "Vláčny citrusový loaf s marakujou, kokosom a sviežou limetkou. Ľahšia skyr verzia bez ťažkej polevy; porcia je normálny plátok z 10 kúskov.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "150 g"
+      ],
+      [
+        "Skyr biely",
+        "170 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Vaječný bielok",
+        "1 ks"
+      ],
+      [
+        "Trstinový cukor",
+        "45 g"
+      ],
+      [
+        "Marakujová dužina",
+        "70 g"
+      ],
+      [
+        "Kokos strúhaný",
+        "10 g"
+      ],
+      [
+        "Rep. olej",
+        "15 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "6 g"
+      ],
+      [
+        "Limetková kôra",
+        "1 ks"
+      ],
+      [
+        "Vanilkový extrakt",
+        "1 ČL"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 175 °C a menšiu formu na loaf vylož papierom na pečenie.",
+      "Vajce, bielok a cukor vyšľahaj, primiešaj skyr, olej, marakujovú dužinu a limetkovú kôru.",
+      "V druhej miske premiešaj múku, kokos a prášok do pečiva. Suchú zmes krátko zapracuj do mokrej.",
+      "Cesto nalej do formy a peč približne 35–40 minút. Špajdľa má vyjsť bez surového cesta, ale stred nechaj vláčny.",
+      "Nechaj úplne vychladnúť a rozkrájaj na 10 rovnakých plátkov."
+    ],
+    "source": "SAVOR – odľahčená skyr verzia inšpirovaná Gather & Feast",
+    "yieldCount": 10,
+    "yieldUnit": "plátkov",
+    "portionGrams": 55,
+    "batchWeight": 550,
+    "sourceUrl": "https://www.gatherandfeast.com/passionfruit-yoghurt-loaf",
+    "nutritionStatus": "orientačný prepočet z gramáží; 10 bežných plátkov, nie mini kúsky",
+    "photo": "Gather & Feast · passionfruit yoghurt loaf"
+  },
+  {
+    "id": "savor-orange-poppy-yogurt-loaf",
+    "name": "Pomarančovo-makový jogurtový loaf s kardamómom",
+    "kcal": 142,
+    "p": 6,
+    "c": 23,
+    "f": 3.2,
+    "time": 48,
+    "tag": "Sweet Treats",
+    "cats": [
+      "Sweet Treats",
+      "Baking",
+      "Loaf Cake"
+    ],
+    "img": "https://www.delscookingtwist.com/wp-content/uploads/2023/02/Orange-Poppy-Seed-Yogurt-Loaf_1.jpg",
+    "desc": "Jemný, svieži a vláčny pomarančový loaf s makom a štipkou kardamómu. Bez maslovej polevy, s jogurtovým základom a výraznou citrusovou vôňou.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "145 g"
+      ],
+      [
+        "Skyr biely",
+        "160 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Vaječný bielok",
+        "1 ks"
+      ],
+      [
+        "Cukor",
+        "45 g"
+      ],
+      [
+        "Pomarančová šťava",
+        "60 ml"
+      ],
+      [
+        "Pomarančová kôra",
+        "1 ks"
+      ],
+      [
+        "Mak",
+        "12 g"
+      ],
+      [
+        "Rep. olej",
+        "12 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "6 g"
+      ],
+      [
+        "Kardamóm",
+        "1/4 ČL"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 175 °C a formu na loaf vylož papierom.",
+      "Skyr premiešaj s vajcom, bielkom, cukrom, olejom, pomarančovou šťavou a kôrou.",
+      "Múku premiešaj s makom, práškom do pečiva a kardamómom.",
+      "Suché ingrediencie krátko vmiešaj do mokrých, len kým sa spoja.",
+      "Peč 35–40 minút. Po vychladnutí nakrájaj na 10 plátkov."
+    ],
+    "source": "SAVOR – odľahčená jogurtová verzia inšpirovaná Del's Cooking Twist",
+    "yieldCount": 10,
+    "yieldUnit": "plátkov",
+    "portionGrams": 52,
+    "batchWeight": 520,
+    "sourceUrl": "https://www.delscookingtwist.com/orange-poppy-seed-yogurt-loaf/",
+    "nutritionStatus": "orientačný prepočet z gramáží; 10 bežných plátkov",
+    "photo": "Del's Cooking Twist · orange poppy seed yogurt loaf"
+  },
+  {
+    "id": "savor-cherry-almond-skyr-loaf",
+    "name": "Čerešňovo-mandľový skyr loaf s vanilkou",
+    "kcal": 151,
+    "p": 7,
+    "c": 24,
+    "f": 3.8,
+    "time": 50,
+    "tag": "Sweet Treats",
+    "cats": [
+      "Sweet Treats",
+      "Baking",
+      "Loaf Cake"
+    ],
+    "img": "https://myhomemaderecipe.com/assets/images/Easy-Almond-Cherry-Bread-Recipe-with-Fresh-Cherries-and-Glaze-hero.jpg?w=480",
+    "desc": "Mäkký vanilkový jogurtový koláč s kúskami šťavnatých čerešní a jemnou mandľovou vôňou. Bez hrubej cukrovej polevy, aby zostal ľahší.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "145 g"
+      ],
+      [
+        "Skyr biely",
+        "160 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Vaječný bielok",
+        "1 ks"
+      ],
+      [
+        "Cukor",
+        "45 g"
+      ],
+      [
+        "Čerstvé alebo mrazené čerešne",
+        "130 g"
+      ],
+      [
+        "Mleté mandle",
+        "12 g"
+      ],
+      [
+        "Rep. olej",
+        "12 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "6 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "1 ČL"
+      ],
+      [
+        "Citrónová kôra",
+        "1/2 ks"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 175 °C a formu vylož papierom na pečenie.",
+      "Čerešne vykôstkuj, väčšie prekroj a jemne osušíš papierovou utierkou.",
+      "Vajce, bielok a cukor premiešaj so skyrom, olejom a vanilkou.",
+      "Múku spoj s mletými mandľami a práškom do pečiva. Krátko vmiešaj do mokrej zmesi a nakoniec pridaj čerešne.",
+      "Peč približne 38–42 minút. Nechaj vychladnúť a rozdeľ na 10 plátkov."
+    ],
+    "source": "SAVOR – odľahčená skyr verzia inšpirovaná čerešňovo-mandľovým loafom",
+    "yieldCount": 10,
+    "yieldUnit": "plátkov",
+    "portionGrams": 54,
+    "batchWeight": 540,
+    "sourceUrl": "https://www.icelandicprovisions.org/skyr-recipes/cherry-almond-skyr-cake/",
+    "nutritionStatus": "orientačný prepočet z gramáží; 10 bežných plátkov",
+    "photo": "My Homemade Recipe · cherry almond quick bread"
+  },
+  {
+    "id": "savor-italian-prosciutto-fig-ricotta-plate",
+    "name": "Taliansky snack plate s prosciuttom, figami a šľahanou ricottou",
+    "kcal": 258,
+    "p": 17,
+    "c": 27,
+    "f": 9,
+    "time": 10,
+    "tag": "Snack",
+    "cats": [
+      "Snacks",
+      "Italian",
+      "Snack Plates"
+    ],
+    "img": "https://images.production.immediate.co.uk/volatile/sites/30/2020/08/recipe-image-legacy-id-1070511_11-47f6fa6.jpg?quality=90&resize=440%2C400",
+    "desc": "Malý taliansky aperitivo tanierik: krémová ricotta s citrónom, slané prosciutto, sladké figy a chrumkavý opečený kváskový chlieb.",
+    "ingredients": [
+      [
+        "Ricotta light",
+        "70 g"
+      ],
+      [
+        "Prosciutto",
+        "35 g"
+      ],
+      [
+        "Čerstvé figy",
+        "70 g"
+      ],
+      [
+        "Kváskový chlieb",
+        "45 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ],
+      [
+        "Med",
+        "4 g"
+      ],
+      [
+        "Čerstvý tymian",
+        "1/2 ČL"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Ricottu vyšľahaj alebo intenzívne premiešaj s citrónovou šťavou a čiernym korením.",
+      "Chlieb nasucho opeč na panvici alebo v hriankovači.",
+      "Na tanier rozotri ricottu, pridaj prosciutto a nakrájané figy.",
+      "Dokonči kvapkou medu, tymianom a opečeným chlebom."
+    ],
+    "source": "SAVOR – ľahšia snack plate inšpirovaná talianskym crostini",
+    "yieldCount": 1,
+    "yieldUnit": "tanierika",
+    "portionGrams": 230,
+    "batchWeight": 230,
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/ricotta-fig-prosciutto-crostini",
+    "nutritionStatus": "orientačný prepočet z uvedených gramáží",
+    "photo": "BBC Good Food · ricotta, fig and prosciutto crostini"
   }
 ]
