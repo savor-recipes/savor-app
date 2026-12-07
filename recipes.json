@@ -12596,5 +12596,102 @@
     "batchWeight": 300,
     "nutritionStatus": "Upravený orientačný odhad po miernom znížení niektorých gramáží; skontrolovať podľa konkrétnych značiek a surovín.",
     "photo": ""
+  },
+  {
+    "id": "savor-oreo-protein-cake",
+    "name": "Oreo protein cake s cookies & cream krémom",
+    "kcal": 110,
+    "p": 9.5,
+    "c": 14.5,
+    "f": 3.4,
+    "time": 30,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "High Protein",
+      "Cake",
+      "Meal Prep"
+    ],
+    "desc": "Mäkký kakaový koláč s kúskami Oreo, navrchu nadýchaný cookies & cream krém z gréckeho jogurtu a light šľahačky. Jeden koláč rozdelený na 4 menšie kúsky.",
+    "ingredients": [
+      [
+        "Ovsená múka",
+        "30 g"
+      ],
+      [
+        "Čokoládový proteín",
+        "15 g"
+      ],
+      [
+        "Kakao",
+        "10 g"
+      ],
+      [
+        "Grécky jogurt 0 % – do cesta",
+        "60 g"
+      ],
+      [
+        "Vaječný bielok",
+        "30 g"
+      ],
+      [
+        "Sladidlo v prášku",
+        "8 g alebo podľa chuti"
+      ],
+      [
+        "Prášok do pečiva",
+        "1 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "1 ml"
+      ],
+      [
+        "Oreo sušienka – do cesta",
+        "1 ks (11 g)"
+      ],
+      [
+        "Nesladené mandľové mlieko",
+        "30–45 ml podľa hustoty cesta"
+      ],
+      [
+        "Grécky jogurt 0 % – na krém",
+        "80 g"
+      ],
+      [
+        "Light šľahačková topping zmes",
+        "30 g"
+      ],
+      [
+        "Sladidlo v prášku – do krému",
+        "8 g alebo podľa chuti"
+      ],
+      [
+        "Vanilkový extrakt – do krému",
+        "1 ml"
+      ],
+      [
+        "Oreo sušienka – na krém",
+        "1 ks (11 g)"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 175–180 °C. Malú štvorcovú formu približne 12–14 cm vylož papierom na pečenie.",
+      "V miske premiešaj ovsenú múku, čokoládový proteín, kakao, sladidlo a prášok do pečiva.",
+      "Pridaj grécky jogurt, bielok, vanilku a najprv 30 ml mandľového mlieka. Premiešaj; podľa potreby pridaj ešte trochu mlieka, aby vzniklo hladké hustejšie cesto.",
+      "Jednu Oreo sušienku nahrubo podrv a vmiešaj do cesta. Cesto rozotri do formy a peč približne 15–20 minút. Stred má zostať mäkký, ale nie surový.",
+      "Koláč nechaj úplne vychladnúť. Na krém premiešaj grécky jogurt, light topping, vanilku a sladidlo do nadýchanej hladkej zmesi.",
+      "Krém rozotri na vychladnutý koláč, druhú Oreo sušienku podrv navrch a daj aspoň na 30–60 minút do chladničky.",
+      "Nakrájaj na 4 rovnaké kúsky."
+    ],
+    "yieldCount": 4,
+    "yieldUnit": "kúsky",
+    "portionGrams": 83,
+    "batchWeight": 332,
+    "img": "https://pescience.com/cdn/shop/articles/oreo-protein-cake-851046.jpg?v=1749565907&width=1100",
+    "source": "Recept dodaný používateľkou · SAVOR prepočet a úprava gramáží",
+    "sourceUrl": "https://pescience.com/blogs/protein-kitchen/oreo-protein-cake",
+    "nutritionStatus": "Orientačný odhad na 1 zo 4 kúskov; približne 110 kcal a 9,5 g bielkovín. Pôvodných 75 kcal / 7,5 g sa pri uvedenom množstve surovín nepotvrdzuje. Výsledok sa mení podľa značky proteínu, jogurtu a light topping zmesi.",
+    "photo": "PEScience · Oreo protein cake"
   }
 ]
