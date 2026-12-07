@@ -22810,5 +22810,464 @@
     "sourceUrl": "https://varecha.pravda.sk/recepty/cesnakova-polievka-s-opekanym-chlebikom-fotorecept/68150-recept.html",
     "nutritionStatus": "orientačný prepočet z gramáží; syr a chlieb podľa zvolenej značky",
     "photo": "Varecha.sk · Cesnaková polievka s opekaným chlebíkom, fotorecept"
+  },
+  {
+    "id": "savor-italian-light-vegetable-lasagna",
+    "name": "Talianska zeleninová lasagne s cottage syrom a špenátom",
+    "kcal": 385,
+    "p": 29,
+    "c": 43,
+    "f": 11,
+    "time": 75,
+    "tag": "Italian",
+    "cats": [
+      "Talianska kuchyňa",
+      "Obed",
+      "Večera",
+      "Hlavné jedlá",
+      "High Protein"
+    ],
+    "img": "https://www.cookedandloved.com/wp-content/uploads/2023/09/vegetable-cottage-cheese-lasagna-1.jpg",
+    "desc": "Vrstvená lasagne s paradajkovou omáčkou, opečenou cuketou, šampiňónmi, špenátom a krémovou cottage-ricotta plnkou. Bez ťažkého bešamelu, ale stále šťavnatá a syrová.",
+    "ingredients": [
+      [
+        "Suché pláty na lasagne",
+        "45 g"
+      ],
+      [
+        "Cottage cheese",
+        "90 g"
+      ],
+      [
+        "Ricotta light",
+        "35 g"
+      ],
+      [
+        "Paradajková passata",
+        "150 g"
+      ],
+      [
+        "Cuketa",
+        "80 g"
+      ],
+      [
+        "Šampiňóny",
+        "60 g"
+      ],
+      [
+        "Baby špenát",
+        "40 g"
+      ],
+      [
+        "Mozzarella light",
+        "30 g"
+      ],
+      [
+        "Parmezán",
+        "8 g"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Bazalka, oregano, soľ, čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Cuketu a šampiňóny nakrájaj a opeč na panvici s olejom, cesnakom a bylinkami. Primiešaj špenát, nech zvädne.",
+      "Cottage cheese rozmixuj s ricottou, čiernym korením a štipkou soli.",
+      "Na dno malej zapekacej nádoby daj trochu passaty. Vrstvi pláty, zeleninu, cottage zmes a passatu.",
+      "Opakuj, poslednú vrstvu zakonči passatou, mozzarellou a parmezánom.",
+      "Zakry a peč pri 180 °C približne 30 minút, potom odkry a dopeč 10–15 minút dozlatista. Pred krájaním nechaj 10 minút odpočívať."
+    ],
+    "source": "SAVOR – odľahčená verzia zeleninovej lasagne inšpirovaná Cooked & Loved",
+    "yieldCount": 1,
+    "yieldUnit": "veľkej porcie",
+    "portionGrams": 600,
+    "batchWeight": 600,
+    "sourceUrl": "https://www.cookedandloved.com/recipes/vegetable-cottage-cheese-lasagna/",
+    "nutritionStatus": "orientačný prepočet z uvedených gramáží; závisí od plátov a syrov",
+    "photo": "Cooked & Loved · Vegetable cottage cheese lasagna"
+  },
+  {
+    "id": "savor-italian-thin-crust-pizza",
+    "name": "Tenká talianska pizza s mozzarellou, paradajkami a bazalkou",
+    "kcal": 295,
+    "p": 18,
+    "c": 39,
+    "f": 8,
+    "time": 20,
+    "tag": "Italian",
+    "cats": [
+      "Talianska kuchyňa",
+      "Obed",
+      "Večera",
+      "Hlavné jedlá"
+    ],
+    "img": "https://www.skinnytaste.com/wp-content/uploads/2019/04/Easy-Tortilla-Thin-Crust-Pizza-4-170x255.jpg",
+    "desc": "Chrumkavá tenká pizza s paradajkovým základom, mozzarellou, čerstvými paradajkami a bazalkou. Rýchla domáca verzia s tenkým základom a plnou pizzovou chuťou.",
+    "ingredients": [
+      [
+        "Tenká pšeničná tortilla",
+        "1 ks (60 g)"
+      ],
+      [
+        "Passata alebo pizza omáčka",
+        "45 g"
+      ],
+      [
+        "Mozzarella light",
+        "55 g"
+      ],
+      [
+        "Cherry paradajky",
+        "60 g"
+      ],
+      [
+        "Čerstvá bazalka",
+        "5 g"
+      ],
+      [
+        "Parmezán",
+        "5 g"
+      ],
+      [
+        "Oregano, cesnak, čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 220 °C alebo rozohrej panvicu vhodnú do rúry.",
+      "Tortillu krátko predpeč, aby základ zostal chrumkavý.",
+      "Potri ju tenkou vrstvou passaty ochutenej cesnakom a oreganom.",
+      "Pridaj mozzarellu, rozpolené cherry paradajky a trochu parmezánu.",
+      "Peč 5–8 minút, kým sa syr roztopí a okraje sú chrumkavé. Dokonči čerstvou bazalkou."
+    ],
+    "source": "SAVOR – ľahšia tenká pizza inšpirovaná Skinnytaste",
+    "yieldCount": 1,
+    "yieldUnit": "pizze",
+    "portionGrams": 230,
+    "batchWeight": 230,
+    "sourceUrl": "https://www.skinnytaste.com/cast-iron-thin-crust-pizza/",
+    "nutritionStatus": "orientačný prepočet z gramáží; tortilla a mozzarella sa líšia podľa značky",
+    "photo": "Skinnytaste · Thin Tortilla Pizza"
+  },
+  {
+    "id": "savor-italian-tomato-ricotta-pasta",
+    "name": "Krémové paradajkovo-ricottové cestoviny so zeleninou",
+    "kcal": 398,
+    "p": 23,
+    "c": 58,
+    "f": 9,
+    "time": 30,
+    "tag": "Italian",
+    "cats": [
+      "Talianska kuchyňa",
+      "Obed",
+      "Večera",
+      "Cestoviny",
+      "Vegetariánske"
+    ],
+    "img": "https://www.canada.ca/content/dam/hc-sc/images/services/food-guide/eating-support/kitchen/recipes/tomato-ricotta-pasta/tomato-ricotta-pasta-1170x420.jpg",
+    "desc": "Paradajková omáčka s ricottou, cuketou, mrkvou a paprikou. Zelenina sa v omáčke zjemní a ricotta vytvorí krémovú textúru bez veľkého množstva smotany.",
+    "ingredients": [
+      [
+        "Cestoviny, suché",
+        "75 g"
+      ],
+      [
+        "Ricotta light",
+        "65 g"
+      ],
+      [
+        "Passata",
+        "150 g"
+      ],
+      [
+        "Cuketa",
+        "70 g"
+      ],
+      [
+        "Mrkva",
+        "40 g"
+      ],
+      [
+        "Červená paprika",
+        "40 g"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Parmezán",
+        "8 g"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Oregano, bazalka, soľ, čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Cestoviny uvar v osolenej vode al dente. Pred scedením si odlož trochu vody z varenia.",
+      "Na oleji opeč cesnak, nastrúhanú cuketu, mrkvu a papriku. Pridaj oregano a bazalku.",
+      "Zalej passatou a trochou vody z cestovín. Nechaj 8–10 minút jemne prebublávať.",
+      "Stiahni plameň a vmiešaj ricottu. Omáčku rozrieď podľa potreby vodou z cestovín.",
+      "Pridaj cestoviny, premiešaj a podávaj s parmezánom a čerstvou bazalkou."
+    ],
+    "source": "SAVOR – ľahšia verzia Tomato and Ricotta Pasta podľa Health Canada",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 500,
+    "batchWeight": 500,
+    "sourceUrl": "https://www.canada.ca/en/health-canada/services/food-guide/eating-support/kitchen/recipes/tomato-ricotta-pasta.html",
+    "nutritionStatus": "orientačný prepočet z gramáží; cestoviny sú vážené v suchom stave",
+    "photo": "Health Canada · Tomato and Ricotta Pasta"
+  },
+  {
+    "id": "savor-italian-chicken-mushroom-risotto",
+    "name": "Krémové kuracie rizoto so šampiňónmi a parmezánom",
+    "kcal": 425,
+    "p": 34,
+    "c": 52,
+    "f": 9,
+    "time": 40,
+    "tag": "Italian",
+    "cats": [
+      "Talianska kuchyňa",
+      "Obed",
+      "Večera",
+      "Rizotá",
+      "High Protein"
+    ],
+    "img": "https://images.immediate.co.uk/production/volatile/sites/30/2020/08/chicken-mushroom-risotto-5ed8f22.jpg?quality=90&resize=900%2C818",
+    "desc": "Poctivo krémové arborio rizoto s kuracím mäsom, šampiňónmi, cesnakom a parmezánom. Krémovosť vzniká postupným prilievaním vývaru, nie veľkým množstvom masla či smotany.",
+    "ingredients": [
+      [
+        "Ryža arborio, suchá",
+        "65 g"
+      ],
+      [
+        "Kuracie prsia",
+        "100 g"
+      ],
+      [
+        "Šampiňóny",
+        "100 g"
+      ],
+      [
+        "Cibuľa",
+        "35 g"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Kurací vývar",
+        "250–300 ml"
+      ],
+      [
+        "Parmezán",
+        "12 g"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Petržlenová vňať",
+        "5 g"
+      ],
+      [
+        "Čierne korenie, soľ",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Kuracie mäso nakrájaj na malé kúsky, osoľ a krátko opeč na panvici. Odlož bokom.",
+      "Na tej istej panvici zmäkni cibuľu, pridaj cesnak a šampiňóny. Opekaj, kým pustia vodu a začnú zlatnúť.",
+      "Prisyp suchú ryžu arborio a minútu premiešavaj, aby sa obalila výpekom.",
+      "Po naberačkách prilievaj horúci vývar a často miešaj. Ďalšiu dávku pridaj až po vstrebaní predchádzajúcej.",
+      "Po 18–20 minútach vmiešaj kuracie mäso. Keď je ryža krémová a stále jemne al dente, odstav a vmiešaj parmezán a petržlen."
+    ],
+    "source": "SAVOR – odľahčená verzia kuracieho a hubového rizota",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 480,
+    "batchWeight": 480,
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/chicken-mushroom-risotto",
+    "nutritionStatus": "orientačný prepočet z gramáží; ryža je vážená v suchom stave",
+    "photo": "BBC Good Food · One pot chicken and mushroom risotto"
+  },
+  {
+    "id": "savor-italian-zucchini-parmigiana",
+    "name": "Zapečená cuketová parmigiana s paradajkami a mozzarellou",
+    "kcal": 310,
+    "p": 22,
+    "c": 19,
+    "f": 16,
+    "time": 65,
+    "tag": "Italian",
+    "cats": [
+      "Talianska kuchyňa",
+      "Obed",
+      "Večera",
+      "Vegetariánske",
+      "Low Calorie"
+    ],
+    "img": "https://www.recipesfromitaly.com/wp-content/uploads/2022/05/zucchini-parmigiana-recipe-1-1200px.jpg",
+    "desc": "Vrstvy pečenej cukety, hustej paradajkovej omáčky, mozzarelly, parmezánu a bazalky. Chuťou pripomína parmigianu, ale cuketa sa pečie namiesto vyprážania.",
+    "ingredients": [
+      [
+        "Cuketa",
+        "250 g"
+      ],
+      [
+        "Passata",
+        "130 g"
+      ],
+      [
+        "Mozzarella light",
+        "55 g"
+      ],
+      [
+        "Parmezán",
+        "15 g"
+      ],
+      [
+        "Olivový olej",
+        "4 g"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Čerstvá bazalka",
+        "6 g"
+      ],
+      [
+        "Soľ, čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Cuketu nakrájaj pozdĺžne na plátky, osoľ a nechaj 10 minút vypotiť. Osuš ju papierovou utierkou.",
+      "Plátky rozlož na plech, jemne potri olejom a peč pri 190 °C 10–15 minút.",
+      "Passatu krátko povar s cesnakom, bazalkou, soľou a korením, aby zhustla.",
+      "Do malej zapekacej nádoby vrstvite paradajkovú omáčku, cuketu, mozzarellu a parmezán. Opakuj.",
+      "Peč pri 180 °C približne 25–30 minút. Pred podávaním nechaj aspoň 10 minút odpočívať."
+    ],
+    "source": "SAVOR – ľahšia pečená verzia talianskej zucchini parmigiana",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 450,
+    "batchWeight": 450,
+    "sourceUrl": "https://www.recipesfromitaly.com/no-fry-zucchini-parmesan/",
+    "nutritionStatus": "orientačný prepočet z gramáží; mozzarella light podľa značky",
+    "photo": "Recipes from Italy · Light Zucchini Parmigiana"
+  },
+  {
+    "id": "savor-light-moravian-kolache",
+    "name": "Odľahčené moravské dvojctihodné koláče s tvarohom a slivkovým lekvárom",
+    "kcal": 195,
+    "p": 8,
+    "c": 30,
+    "f": 5,
+    "time": 110,
+    "tag": "Naše klasiky",
+    "cats": [
+      "Naše klasiky",
+      "Sladké jedlá",
+      "Pečenie",
+      "Tradičné"
+    ],
+    "img": "https://cooklikeczechs.com/wp-content/uploads/2021/02/moravian-kolaches2.jpg",
+    "desc": "Mäkké kysnuté koláčiky s tvarohovou plnkou vo vnútri, slivkovým lekvárom navrchu a tenkou maslovou posýpkou. Zachovávajú typickú dvojitú náplň, len majú menšie množstvo tuku a sladidla.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "180 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "90 ml"
+      ],
+      [
+        "Čerstvé droždie",
+        "10 g"
+      ],
+      [
+        "Vajce",
+        "25 g"
+      ],
+      [
+        "Maslo",
+        "12 g"
+      ],
+      [
+        "Erytritol",
+        "25 g"
+      ],
+      [
+        "Citrónová kôra",
+        "podľa chuti"
+      ],
+      [
+        "Jemný nízkotučný tvaroh",
+        "140 g"
+      ],
+      [
+        "Vaječný žĺtok",
+        "10 g"
+      ],
+      [
+        "Vanilkový pudingový prášok",
+        "5 g"
+      ],
+      [
+        "Slivkový lekvár",
+        "55 g"
+      ],
+      [
+        "Múka na posýpku",
+        "18 g"
+      ],
+      [
+        "Maslo na posýpku",
+        "8 g"
+      ],
+      [
+        "Erytritol na posýpku",
+        "8 g"
+      ]
+    ],
+    "steps": [
+      "Z vlažného mlieka, droždia a lyžičky erytritolu priprav kvások.",
+      "Múku zmiešaj so štipkou soli a citrónovou kôrou. Pridaj kvások, vajce a rozpustené maslo. Vypracuj mäkké kysnuté cesto a nechaj ho približne 45–60 minút kysnúť.",
+      "Tvaroh premiešaj so žĺtkom, pudingovým práškom, vanilkou a sladidlom.",
+      "Cesto rozdeľ na 8 rovnakých kúskov, vytvaruj koláčiky a do stredu každého vlož tvarohovú plnku. Nechaj ešte 10 minút podkysnúť.",
+      "Do stredu daj malé množstvo slivkového lekváru. Posýpku priprav trením múky, masla a erytritolu a jemne ňou posyp okraje.",
+      "Peč pri 180 °C približne 15–18 minút dozlatista. Nechaj vychladnúť."
+    ],
+    "source": "SAVOR – odľahčená verzia moravských dvojctihodných koláčov",
+    "yieldCount": 8,
+    "yieldUnit": "koláčikov",
+    "portionGrams": 75,
+    "batchWeight": 600,
+    "sourceUrl": "https://www.cooklikeczechs.com/moravian-kolache-moravske-kolace/",
+    "nutritionStatus": "orientačný prepočet z gramáží; približne 195 kcal na jeden z 8 koláčikov",
+    "photo": "Cook Like Czechs · Moravian kolache with double filling"
   }
 ]
