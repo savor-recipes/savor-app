@@ -15216,7 +15216,7 @@
       "Dinner",
       "High Protein"
     ],
-    "img": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/recipe_pics_v2/medium/chicken_gyoza.jpg",
+    "img": "https://cdn.rasa.my/2021/09/401610.jpeg",
     "desc": "Šťavnaté domáce taštičky plnené kuracím mäsom a kapustou. Namiesto vyprážania sa najprv opečú nasucho a potom dodusia pod pokrievkou.",
     "ingredients": [
       [
@@ -15284,9 +15284,9 @@
     "yieldUnit": "porcie (6 gyoz)",
     "portionGrams": 398,
     "batchWeight": 398,
-    "sourceUrl": "https://www.snapcalorie.com/recipes/chicken_gyoza.html",
+    "sourceUrl": "https://www.rasa.my/cara-buat-dumpling-wrapper-sendiri-inti-gyoza-ayam-sedap/",
     "nutritionStatus": "orientačný výpočet; závisí od značky a veľkosti gyoza obalov",
-    "photo": "SnapCalorie · chicken gyoza dumplings"
+    "photo": "Rasa Malaysia · real homemade chicken gyoza with dipping sauce"
   },
   {
     "id": "savor-fruity-vanilla-rice-porridge",
@@ -16039,7 +16039,7 @@
       "High Protein",
       "Španielska kuchyňa"
     ],
-    "img": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/recipe_pics_v2/medium/spanish_garlic_shrimp.jpg",
+    "img": "https://static.wixstatic.com/media/b1af7f_058762d2a193457fb713f0b76dd6cf9f~mv2.png/v1/fill/w_980%2Ch_1470%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/b1af7f_058762d2a193457fb713f0b76dd6cf9f~mv2.png",
     "desc": "Šťavnaté krevety v intenzívnom cesnakovo-paprikovom oleji s chilli, citrónom a petržlenom. Malý kúsok opečeného chleba je ideálny na vytretie omáčky.",
     "ingredients": [
       [
@@ -16095,9 +16095,9 @@
     "yieldUnit": "porcie",
     "portionGrams": 220,
     "batchWeight": 220,
-    "sourceUrl": "https://www.snapcalorie.com/recipes/spanish_garlic_shrimp.html",
+    "sourceUrl": "https://www.lovemogan.com/post/my-gambas-al-ajillo-authentic-spanish-garlic-prawns-home-style",
     "nutritionStatus": "orientačný výpočet podľa gramáží; chlieb a olej sú započítané",
-    "photo": "SnapCalorie · Spanish garlic shrimp"
+    "photo": "Love Mogan · real gambas al ajillo with garlic, chilli and parsley"
   },
   {
     "id": "savor-spanish-baked-tortilla",
