@@ -361,7 +361,7 @@
       "Breakfast",
       "High Protein"
     ],
-    "img": "https://slimmingviolet.com/wp-content/uploads/2024/09/festive-cinnamon-roll-overnight-oats.png",
+    "img": "https://chbmkrtsaa.cloudimg.io/_cp_/cinnamon-roll-overnight-oats-2.jpg",
     "desc": "Raňajky pripravené večer vopred s chuťou škoricového slimáka.",
     "ingredients": [
       [
@@ -399,8 +399,9 @@
     "yieldUnit": "pohára",
     "portionGrams": 242,
     "batchWeight": 242,
-    "sourceUrl": "https://slimmingviolet.com/christmas-overnight-oats-recipes/",
-    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín"
+    "sourceUrl": "https://cleanplates.com/recipe-roundup/overnight-oats-recipes/",
+    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
+    "photo": "Clean Plates · real cinnamon roll overnight oats in a jar"
   },
   {
     "id": "wrap",
