@@ -21862,5 +21862,405 @@
     "sourceUrl": "https://upbeetanisha.com/chana-masala-indian-chickpea-curry/",
     "nutritionStatus": "orientačný prepočet z gramáží; cícer je vážený po uvarení a scedení",
     "photo": "Upbeet Anisha · real chana masala with naan in the background"
+  },
+  {
+    "id": "savor-lemon-poppy-yogurt-loaf",
+    "name": "Citrónovo-makový jogurtový loaf",
+    "kcal": 107,
+    "p": 6,
+    "c": 16,
+    "f": 2,
+    "time": 65,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sweet Treats",
+      "Baking",
+      "Loaf Cake",
+      "Low Calorie"
+    ],
+    "img": "https://prod-coeliac-media.s3.eu-west-2.amazonaws.com/recipes/gluten-free-low-cal-lemon-poppyseed-loaf/conversions/PsCCEyB7cAOhefnKJDzBvFv3Q3MceAvTKPdgLmgv-webp.webp",
+    "desc": "Ľahký, mäkký citrónový loaf s gréckym jogurtom, makom a sviežou citrónovou vôňou. Bez ťažkej maslovej polevy.",
+    "ingredients": [
+      [
+        "Vajcia",
+        "4 ks"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "250 g"
+      ],
+      [
+        "Bezlepková samokypriaca múka",
+        "175 g"
+      ],
+      [
+        "Mak",
+        "5 g"
+      ],
+      [
+        "Erytritol alebo stévia vhodná na pečenie",
+        "podľa sladivosti"
+      ],
+      [
+        "Citrónová kôra",
+        "z 1 citróna"
+      ],
+      [
+        "Citrónová šťava",
+        "15 ml"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C. Formu na chlebíček vylož papierom na pečenie.",
+      "Vajcia vyšľahaj do svetlej nadýchanej peny.",
+      "Zašľahaj grécky jogurt a sladidlo.",
+      "Jemne vmiešaj múku, mak, citrónovú kôru a šťavu. Miešaj iba do spojenia.",
+      "Cesto nalej do formy a peč približne 50–60 minút. Ak povrch tmavne príliš rýchlo, prikry ho papierom na pečenie.",
+      "Nechaj úplne vychladnúť a nakrájaj na 10 rovnakých plátkov."
+    ],
+    "source": "SAVOR – odľahčená verzia receptu Coeliac Sanctuary",
+    "yieldCount": 10,
+    "yieldUnit": "plátkov",
+    "portionGrams": 58,
+    "batchWeight": 580,
+    "sourceUrl": "https://www.coeliacsanctuary.co.uk/recipe/gluten-free-low-cal-lemon-poppyseed-loaf",
+    "nutritionStatus": "orientačné hodnoty podľa pôvodného receptu; sladidlo bez energetickej hodnoty",
+    "photo": "Coeliac Sanctuary · Gluten Free Low Cal Lemon Poppyseed Loaf"
+  },
+  {
+    "id": "savor-plum-almond-cardamom-loaf",
+    "name": "Slivkovo-mandľový loaf s kardamómom",
+    "kcal": 110,
+    "p": 6.5,
+    "c": 15,
+    "f": 3.8,
+    "time": 75,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sweet Treats",
+      "Baking",
+      "Loaf Cake",
+      "Low Calorie"
+    ],
+    "img": "https://realfood.tesco.com/media/images/Plum-and-Almond-Loaf-LGH-v2-650b7d9c-1409-4bfc-af75-b39ed857935a-0-1400x919.jpg",
+    "desc": "Vláčny mandľový korpus so šťavnatými slivkami, kardamómom a jemnou mandľovou vôňou. Odľahčený loaf s ovocím aj na povrchu.",
+    "ingredients": [
+      [
+        "Slivky, odkôstkované",
+        "300 g"
+      ],
+      [
+        "Vajcia",
+        "2 ks"
+      ],
+      [
+        "Vaječné bielky",
+        "100 g"
+      ],
+      [
+        "Skyr biely",
+        "150 g"
+      ],
+      [
+        "Hladká múka",
+        "120 g"
+      ],
+      [
+        "Mleté mandle",
+        "25 g"
+      ],
+      [
+        "Olivový olej",
+        "10 g"
+      ],
+      [
+        "Erytritol",
+        "45 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "6 g"
+      ],
+      [
+        "Mandľový extrakt",
+        "1/2 ČL"
+      ],
+      [
+        "Mletý kardamóm",
+        "1/3 ČL"
+      ],
+      [
+        "Citrónová kôra",
+        "1/2 ČL"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 170 °C. Menšiu chlebíčkovú formu vylož papierom.",
+      "Slivky rozdeľ: polovicu nakrájaj na malé kúsky do cesta, zvyšok na tenké mesiačiky na vrch.",
+      "Vajcia, bielky, skyr, erytritol a mandľový extrakt krátko vyšľahaj.",
+      "Vmiešaj múku, mleté mandle, prášok do pečiva, kardamóm a citrónovú kôru. Nakoniec zapracuj olej a kúsky sliviek.",
+      "Cesto nalej do formy, navrch poukladaj mesiačiky sliviek a jemne ich zatlač.",
+      "Peč 45–55 minút, podľa potreby prikry vrch. Nechaj vychladnúť a rozdeľ na 10 plátkov."
+    ],
+    "source": "SAVOR – odľahčená inšpirácia Tesco Plum and Almond Loaf",
+    "yieldCount": 10,
+    "yieldUnit": "plátkov",
+    "portionGrams": 82,
+    "batchWeight": 820,
+    "sourceUrl": "https://realfood.tesco.com/recipes/plum-and-almond-loaf.html",
+    "nutritionStatus": "orientačný prepočet z uvedených gramáží; hodnoty sa líšia podľa skyru a múky",
+    "photo": "Tesco Real Food · Plum and Almond Loaf"
+  },
+  {
+    "id": "savor-black-bean-espresso-brownies",
+    "name": "Fudgy brownies z čiernej fazule, espressa a čokolády",
+    "kcal": 90,
+    "p": 5.5,
+    "c": 11,
+    "f": 3.2,
+    "time": 40,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sweet Treats",
+      "Baking",
+      "Brownies",
+      "Low Calorie"
+    ],
+    "img": "https://chickslovefood.com/app/uploads/2020/08/Zwarte-bonen-brownies_005.jpg",
+    "desc": "Hutné čokoládové brownies s vláčnym stredom. Čierna fazuľa sa rozmixuje úplne dohladka a spolu s espressom zvýrazní chuť kakaa.",
+    "ingredients": [
+      [
+        "Čierna fazuľa, uvarená a scedená",
+        "240 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Vaječné bielky",
+        "100 g"
+      ],
+      [
+        "Kakao",
+        "25 g"
+      ],
+      [
+        "Ovsená múka",
+        "25 g"
+      ],
+      [
+        "Horká čokoláda 70 %",
+        "20 g"
+      ],
+      [
+        "Mandľové maslo",
+        "15 g"
+      ],
+      [
+        "Erytritol",
+        "45 g"
+      ],
+      [
+        "Espresso, vychladnuté",
+        "25 ml"
+      ],
+      [
+        "Vanilka",
+        "1 ČL"
+      ],
+      [
+        "Prášok do pečiva",
+        "3 g"
+      ],
+      [
+        "Soľ",
+        "1 štipka"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 175 °C a malú formu približne 18 × 18 cm vylož papierom.",
+      "Fazuľu dôkladne prepláchni a osušíš. Rozmixuj ju s vajcom, bielkami, espressom a mandľovým maslom na úplne hladký krém.",
+      "Pridaj kakao, ovsenú múku, erytritol, vanilku, prášok do pečiva a soľ. Krátko premixuj.",
+      "Horkú čokoládu nasekaj a vmiešaj do cesta.",
+      "Cesto rozotri do formy a peč 18–22 minút. Stred má zostať mierne mäkký.",
+      "Nechaj úplne vychladnúť a potom aspoň hodinu zachlaď. Nakrájaj na 9 väčších štvorcov."
+    ],
+    "source": "SAVOR – ľahšia vlastná verzia inšpirovaná black bean brownies",
+    "yieldCount": 9,
+    "yieldUnit": "väčších brownies",
+    "portionGrams": 55,
+    "batchWeight": 495,
+    "sourceUrl": "https://chickslovefood.com/recept/zwarte-bonen-brownies/",
+    "nutritionStatus": "orientačný prepočet; použité čierne fazule bez nálevu a čokoláda 70 %",
+    "photo": "Chickslovefood · Zwarte bonen brownies"
+  },
+  {
+    "id": "savor-apple-cinnamon-yogurt-cake",
+    "name": "Jablkovo-škoricový jogurtový koláč s chrumkavým vrchom",
+    "kcal": 100,
+    "p": 4.5,
+    "c": 17,
+    "f": 2.5,
+    "time": 50,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sweet Treats",
+      "Baking",
+      "Cakes",
+      "Low Calorie"
+    ],
+    "img": "https://www.annalenashearthbeat.com/wp-content/uploads/2021/09/06DF48B4-87B2-4B9C-9F35-5D7841046D53_1_201_a.jpeg",
+    "desc": "Mäkký jogurtový koláč s množstvom jabĺk, škoricou a tenkou chrumkavou vrstvou na povrchu. Jednoduchý domáci koláč, ktorý nie je suchý.",
+    "ingredients": [
+      [
+        "Jablká, očistené",
+        "300 g"
+      ],
+      [
+        "Vajcia",
+        "2 ks"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "150 g"
+      ],
+      [
+        "Hladká múka",
+        "100 g"
+      ],
+      [
+        "Ovsené vločky, jemné",
+        "25 g"
+      ],
+      [
+        "Olivový olej",
+        "8 g"
+      ],
+      [
+        "Erytritol",
+        "45 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "6 g"
+      ],
+      [
+        "Škorica",
+        "2 ČL"
+      ],
+      [
+        "Vanilka",
+        "1 ČL"
+      ],
+      [
+        "Citrónová kôra",
+        "1/2 ČL"
+      ],
+      [
+        "Soľ",
+        "1 štipka"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 175 °C a okrúhlu formu s priemerom 20 cm vylož papierom.",
+      "Jablká nakrájaj na tenké plátky. Polovicu premiešaj so škoricou a citrónovou kôrou.",
+      "Vajcia vyšľahaj s erytritolom, pridaj jogurt, olej a vanilku.",
+      "Vmiešaj múku, ovsené vločky, prášok do pečiva a štipku soli. Nakoniec zľahka zapracuj polovicu jabĺk.",
+      "Cesto rozotri do formy a na vrch poukladaj zvyšné jablká. Jemne ich popráš škoricou.",
+      "Peč 30–38 minút, kým je stred upečený a povrch jemne zlatistý. Pred krájaním nechaj vychladnúť."
+    ],
+    "source": "SAVOR Original – inšpirácia domácim jablkovo-jogurtovým koláčom",
+    "yieldCount": 10,
+    "yieldUnit": "kúskov",
+    "portionGrams": 75,
+    "batchWeight": 750,
+    "sourceUrl": "https://www.annalenashearthbeat.com/schneller-apfelkuchen-applecake/",
+    "nutritionStatus": "orientačný prepočet z gramáží",
+    "photo": "Annalena’s Heart(h)beat · Apple Yogurt Cake"
+  },
+  {
+    "id": "savor-orange-olive-oil-yogurt-loaf",
+    "name": "Pomarančovo-olivový loaf s kúskami horkej čokolády",
+    "kcal": 100,
+    "p": 5.5,
+    "c": 16,
+    "f": 3.5,
+    "time": 60,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sweet Treats",
+      "Baking",
+      "Loaf Cake",
+      "Low Calorie"
+    ],
+    "img": "https://eetse.nl/uploads/images/kruidige-sinaasappel-olijfoliecake.jpg",
+    "desc": "Jemný pomarančový loaf s olivovým olejom, voňavou kôrou a kúskami horkej čokolády. Šťavnatý citrusový korpus s ľahko stredomorským charakterom.",
+    "ingredients": [
+      [
+        "Vajcia",
+        "2 ks"
+      ],
+      [
+        "Skyr biely",
+        "150 g"
+      ],
+      [
+        "Hladká múka",
+        "120 g"
+      ],
+      [
+        "Kukuričná múka",
+        "25 g"
+      ],
+      [
+        "Olivový olej",
+        "12 g"
+      ],
+      [
+        "Pomarančová šťava",
+        "50 ml"
+      ],
+      [
+        "Pomarančová kôra",
+        "z 1 pomaranča"
+      ],
+      [
+        "Horká čokoláda 70 %",
+        "10 g"
+      ],
+      [
+        "Erytritol",
+        "45 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "6 g"
+      ],
+      [
+        "Vanilka",
+        "1/2 ČL"
+      ],
+      [
+        "Štipka soli",
+        "1 štipka"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 175 °C a menšiu chlebíčkovú formu vylož papierom.",
+      "Vajcia vyšľahaj s erytritolom do svetlej peny. Zašľahaj skyr, pomarančovú šťavu, kôru a vanilku.",
+      "Vmiešaj olivový olej.",
+      "V druhej miske premiešaj hladkú a kukuričnú múku, prášok do pečiva a soľ. Suchú zmes krátko zapracuj do mokrej.",
+      "Horkú čokoládu nasekaj nadrobno a vmiešaj do cesta.",
+      "Nalej do formy a peč 35–45 minút. Nechaj vychladnúť a nakrájaj na 10 plátkov."
+    ],
+    "source": "SAVOR Original – inšpirácia pomarančovým olivovým koláčom",
+    "yieldCount": 10,
+    "yieldUnit": "plátkov",
+    "portionGrams": 78,
+    "batchWeight": 780,
+    "sourceUrl": "https://eetse.nl/recepten/34/sinaasappel-olijfolie-cake-met-een-vleugje-vijfkruidenpoeder",
+    "nutritionStatus": "orientačný prepočet z gramáží; použitý erytritol a 70 % čokoláda",
+    "photo": "Eetse · Sinaasappel-Olijfolie Cake"
   }
 ]
