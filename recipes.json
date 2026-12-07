@@ -14940,5 +14940,551 @@
     "sourceUrl": "https://www.bbcgoodfood.com/recipes/chipotle-chickpeas-with-aubergine-pitta",
     "nutritionStatus": "Orientačný vlastný prepočet z uvedených gramáží a generických nutričných hodnôt. Cícer je uvedený po uvarení a scedení; konečná hmotnosť po opečení je odhad približne 420 g. Výsledok závisí najmä od pita chleba, skyru a chipotle pasty.",
     "photo": "BBC Good Food · Chipotle chickpeas with aubergine & pitta"
+  },
+  {
+    "id": "savor-miso-tempeh-bowl",
+    "name": "Miso tempeh bowl s edamame a chrumkavou zeleninou",
+    "kcal": 382,
+    "p": 27.5,
+    "c": 39.2,
+    "f": 13.1,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Creative Meals",
+      "Lunch",
+      "High Protein",
+      "Vegetarian"
+    ],
+    "img": "https://www.innerbuddies.com/cdn/shop/files/miso-sesame-tempeh-bowl.webp?v=1781026502&width=1600",
+    "desc": "Výrazne umami miso-tempeh s edamame, sviežou zeleninou a malou porciou ryže. Tempeh sa najprv opečie a potom obalí v lesklej miso glazúre.",
+    "ingredients": [
+      [
+        "Tempeh",
+        "90 g"
+      ],
+      [
+        "Jazmínová ryža, suchá (pred varením)",
+        "30 g (cca 90 g uvarenej)"
+      ],
+      [
+        "Edamame, lúpané",
+        "40 g"
+      ],
+      [
+        "Biela miso pasta",
+        "10 g"
+      ],
+      [
+        "Sójová omáčka",
+        "8 ml"
+      ],
+      [
+        "Ryžový ocot",
+        "8 ml"
+      ],
+      [
+        "Javorový sirup",
+        "4 g"
+      ],
+      [
+        "Sezamový olej",
+        "2 g"
+      ],
+      [
+        "Mrkva",
+        "40 g"
+      ],
+      [
+        "Reďkovky",
+        "40 g"
+      ],
+      [
+        "Špenát",
+        "30 g"
+      ],
+      [
+        "Sezam",
+        "2 g"
+      ],
+      [
+        "Voda",
+        "15 ml"
+      ]
+    ],
+    "steps": [
+      "Ryžu prepláchni a uvar podľa návodu.",
+      "Tempeh nakrájaj na tenké plátky. Na nepriľnavej panvici ho opeč dozlatista; podľa potreby pridaj lyžicu vody.",
+      "Miso pastu rozmiešaj so sójovou omáčkou, octom, javorovým sirupom a vodou.",
+      "Glazúru vlej k tempehu a krátko povar, aby sa tempeh obalil. Na konci pridaj sezamový olej.",
+      "Edamame krátko povar alebo rozmraz. Do misky daj ryžu, špenát, mrkvu, reďkovky, edamame a tempeh. Posyp sezamom."
+    ],
+    "source": "SAVOR – vlastná odľahčená úprava",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 341,
+    "batchWeight": 341,
+    "sourceUrl": "https://www.innerbuddies.com/pages/recipe/miso-sesame-tempeh-bowl",
+    "nutritionStatus": "orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značky tempehu a miso pasty",
+    "photo": "InnerBuddies · miso sesame tempeh bowl"
+  },
+  {
+    "id": "savor-creamy-mushroom-chicken-risotto",
+    "name": "Krémové hubové rizoto s kuracím mäsom a parmezánom",
+    "kcal": 386,
+    "p": 39.5,
+    "c": 43.1,
+    "f": 7.8,
+    "time": 35,
+    "tag": "High Protein",
+    "cats": [
+      "Creative Meals",
+      "Lunch",
+      "Dinner",
+      "High Protein"
+    ],
+    "img": "https://www.knuspr.de/cdn-cgi/image/f%3Dauto%2Cfit%3Dcover%2Cg%3D0.5x0.5%2Cw%3D900%2Ch%3D900/https%3A/cdn.knuspr.de/images/meals/small/recipe_2698_1777323850106_creamy-mushroom-risotto-with-chicken-breast_7ed1d75d.jpg",
+    "desc": "Jemné krémové rizoto bez smotany – krémovosť vytvorí škrob z ryže, vývar a trocha parmezánu. S opečeným kuracím mäsom a šampiňónmi.",
+    "ingredients": [
+      [
+        "Ryža arborio, suchá (pred varením)",
+        "45 g"
+      ],
+      [
+        "Kuracie prsia, surové",
+        "120 g"
+      ],
+      [
+        "Šampiňóny",
+        "120 g"
+      ],
+      [
+        "Cibuľa",
+        "30 g"
+      ],
+      [
+        "Parmezán",
+        "8 g"
+      ],
+      [
+        "Kurací vývar, nízkoslaný",
+        "180 ml"
+      ],
+      [
+        "Biele víno alebo voda",
+        "30 ml"
+      ],
+      [
+        "Olivový olej",
+        "2 g"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Čerstvá petržlenová vňať",
+        "5 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Kuracie mäso nakrájaj na kúsky, okoreň a na nepriľnavej panvici opeč na polovici oleja. Odlož bokom.",
+      "Na tej istej panvici zohrej zvyšok oleja, pridaj cibuľu, cesnak a šampiňóny. Opekaj, kým sa odparí väčšina vody.",
+      "Prisyp suchú ryžu a minútu ju premiešavaj. Prilej víno alebo vodu.",
+      "Po naberačkách pridávaj horúci vývar a často miešaj. Ďalšiu dávku pridaj, keď sa tekutina takmer vsiakne. Varte približne 18–20 minút.",
+      "Vráť kuracie mäso, vmiešaj parmezán a petržlen. Nechaj minútu odpočinúť a podávaj."
+    ],
+    "source": "SAVOR – vlastná odľahčená úprava",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 560,
+    "batchWeight": 560,
+    "sourceUrl": "https://www.knuspr.de/en-DE/chef/2698-creamy-mushroom-risotto-with-chicken-breast",
+    "nutritionStatus": "orientačný výpočet podľa uvedených gramáží; ryža je uvedená v suchej hmotnosti",
+    "photo": "Knuspr · creamy mushroom risotto with chicken breast"
+  },
+  {
+    "id": "savor-lemon-shrimp-orzotto",
+    "name": "Citrónové krevety s krémovým orzottom a špenátom",
+    "kcal": 354,
+    "p": 32.8,
+    "c": 43.5,
+    "f": 5.7,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Creative Meals",
+      "Lunch",
+      "Dinner",
+      "High Protein"
+    ],
+    "img": "https://flavorlore.com/images/lemon-garlic-shrimp-orzo1.jpg",
+    "desc": "Svieže citrónovo-cesnakové orzotto, ktoré sa varí podobne ako rizoto. Veľa kreviet, špenát a parmezán v malej dávke pre plnú chuť.",
+    "ingredients": [
+      [
+        "Orzo cestovina, suchá",
+        "45 g"
+      ],
+      [
+        "Krevety, očistené a surové",
+        "130 g"
+      ],
+      [
+        "Baby špenát",
+        "50 g"
+      ],
+      [
+        "Parmezán",
+        "7 g"
+      ],
+      [
+        "Kurací alebo zeleninový vývar",
+        "170 ml"
+      ],
+      [
+        "Citrónová šťava",
+        "12 ml"
+      ],
+      [
+        "Citrónová kôra",
+        "podľa chuti"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Olivový olej",
+        "2 g"
+      ],
+      [
+        "Petržlenová vňať",
+        "5 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Na panvici zohrej olej a krátko opeč cesnak.",
+      "Prisyp suché orzo, premiešaj a postupne prilievaj horúci vývar. Miešaj, kým cestovina zmäkne a vznikne krémová konzistencia.",
+      "Pridaj krevety a var 2–3 minúty, kým zružovejú a budú hotové.",
+      "Vmiešaj špenát, citrónovú šťavu, kôru, parmezán a petržlen. Podľa potreby pridaj trochu vody alebo vývaru."
+    ],
+    "source": "SAVOR – vlastná odľahčená úprava",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 470,
+    "batchWeight": 470,
+    "sourceUrl": "https://flavorlore.com/recipee/lemon-garlic-shrimp-orzo",
+    "nutritionStatus": "orientačný výpočet podľa uvedených gramáží; orzo je uvedené v suchej hmotnosti",
+    "photo": "FlavorLore · lemon garlic shrimp orzo"
+  },
+  {
+    "id": "savor-chicken-gyoza-slaw",
+    "name": "Domáce kuracie gyozy s ázijským šalátom a chilli dipom",
+    "kcal": 368,
+    "p": 31.2,
+    "c": 43.8,
+    "f": 7.1,
+    "time": 40,
+    "tag": "High Protein",
+    "cats": [
+      "Creative Meals",
+      "Lunch",
+      "Dinner",
+      "High Protein"
+    ],
+    "img": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/recipe_pics_v2/medium/chicken_gyoza.jpg",
+    "desc": "Šťavnaté domáce taštičky plnené kuracím mäsom a kapustou. Namiesto vyprážania sa najprv opečú nasucho a potom dodusia pod pokrievkou.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové, nasekané najemno",
+        "100 g"
+      ],
+      [
+        "Gyoza cestové obaly",
+        "6 ks (cca 60 g)"
+      ],
+      [
+        "Biela kapusta, najemno",
+        "55 g"
+      ],
+      [
+        "Jarná cibuľka",
+        "12 g"
+      ],
+      [
+        "Zázvor",
+        "3 g"
+      ],
+      [
+        "Sójová omáčka",
+        "10 ml"
+      ],
+      [
+        "Cesnak",
+        "1/2 strúčika"
+      ],
+      [
+        "Ryžový ocot",
+        "8 ml"
+      ],
+      [
+        "Sweet chilli omáčka",
+        "8 g"
+      ],
+      [
+        "Uhorka",
+        "100 g"
+      ],
+      [
+        "Mrkva",
+        "40 g"
+      ],
+      [
+        "Sezam",
+        "2 g"
+      ],
+      [
+        "Voda na podliatie",
+        "30 ml"
+      ]
+    ],
+    "steps": [
+      "Kuracie mäso nasekaj alebo krátko rozmixuj na hrubšiu plnku. Zmiešaj ho s kapustou, jarnou cibuľkou, zázvorom, cesnakom a polovicou sójovej omáčky.",
+      "Na každý obal daj malú lyžičku plnky, okraje navlhči vodou, prelož a pevne uzavri.",
+      "Gyozy poukladaj na rozohriatu nepriľnavú panvicu. Opekaj 1–2 minúty, kým spodok zozlatne.",
+      "Prilej vodu, prikry a duste 5–7 minút, kým je plnka úplne prepečená. Odkry a nechaj odpariť zvyšnú vodu.",
+      "Uhorku a mrkvu nakrájaj na tenké pásiky. Zvyšnú sójovú omáčku zmiešaj s octom a sweet chilli. Podávaj spolu so sezamom."
+    ],
+    "source": "SAVOR – vlastná odľahčená úprava",
+    "yieldCount": 1,
+    "yieldUnit": "porcie (6 gyoz)",
+    "portionGrams": 398,
+    "batchWeight": 398,
+    "sourceUrl": "https://www.snapcalorie.com/recipes/chicken_gyoza.html",
+    "nutritionStatus": "orientačný výpočet; závisí od značky a veľkosti gyoza obalov",
+    "photo": "SnapCalorie · chicken gyoza dumplings"
+  },
+  {
+    "id": "savor-fruity-vanilla-rice-porridge",
+    "name": "Vanilková ryžová kaša s mangom, jahodami a skyrom",
+    "kcal": 248,
+    "p": 17.6,
+    "c": 40.2,
+    "f": 2.1,
+    "time": 25,
+    "tag": "Low Calorie",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "High Protein",
+      "Single Serve"
+    ],
+    "img": "https://www.anareus.cz/img/p/5/3/4/3/5/53435-thickbox_default.webp",
+    "desc": "Jemná mliečna ryžová kaša s poriadnou porciou ovocia. Skyr sa pridáva až po miernom vychladnutí, aby bola porcia krémová a mala viac bielkovín.",
+    "ingredients": [
+      [
+        "Ryža guľatozrnná, suchá (pred varením)",
+        "30 g"
+      ],
+      [
+        "Polotučné mlieko",
+        "100 ml"
+      ],
+      [
+        "Voda",
+        "100 ml"
+      ],
+      [
+        "Skyr biely",
+        "80 g"
+      ],
+      [
+        "Mango",
+        "50 g"
+      ],
+      [
+        "Jahody",
+        "70 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "podľa chuti"
+      ],
+      [
+        "Škorica",
+        "podľa chuti"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ],
+      [
+        "Štipka soli",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Ryžu prepláchni. V malom hrnci ju zalej mliekom a vodou, pridaj štipku soli a var na miernom ohni 18–22 minút. Často miešaj a podľa potreby pridaj vodu.",
+      "Keď je ryža mäkká a kaša krémová, odstav ju a nechaj 3–4 minúty vychladnúť.",
+      "Vmiešaj vanilku, škoricu a sladidlo. Potom jemne zamiešaj skyr.",
+      "Navrch poukladaj mango a jahody. Podávaj teplé alebo vychladené."
+    ],
+    "source": "SAVOR – vlastná odľahčená úprava",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 430,
+    "batchWeight": 430,
+    "sourceUrl": "https://www.anareus.cz/gb/meals-coffee/15778-lightweight-rice-porridge-with-strawberry-mango-and-vanilla-8595648660652.html",
+    "nutritionStatus": "orientačný výpočet podľa uvedených gramáží; ryža je uvedená v suchej hmotnosti",
+    "photo": "Anareus · strawberry mango vanilla rice porridge"
+  },
+  {
+    "id": "savor-raspberry-lemon-tahini-cheesecake-bowl",
+    "name": "Malinovo-citrónová cheesecake miska s tahini",
+    "kcal": 236,
+    "p": 21.8,
+    "c": 25.4,
+    "f": 5.3,
+    "time": 7,
+    "tag": "Low Calorie",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "High Protein",
+      "Single Serve"
+    ],
+    "img": "https://www.mikeysmealz.com/cdn/shop/files/ChatGPTImageApr17_2026_06_47_03AM.png?v=1776433637&width=1024",
+    "desc": "Svieža cheesecake miska s malinami, citrónom a jemným sezamovým tónom tahini. Trocha rozdrveného sušienkového základu dodá dezertnú chrumkavosť.",
+    "ingredients": [
+      [
+        "Skyr biely",
+        "150 g"
+      ],
+      [
+        "Cottage cheese jemný",
+        "50 g"
+      ],
+      [
+        "Maliny",
+        "80 g"
+      ],
+      [
+        "Tahini",
+        "6 g"
+      ],
+      [
+        "Maslové sušienky",
+        "8 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ],
+      [
+        "Citrónová kôra",
+        "podľa chuti"
+      ],
+      [
+        "Vanilkový extrakt",
+        "podľa chuti"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Skyr a cottage rozmixuj alebo dôkladne vyšľahaj s vanilkou, citrónovou šťavou a sladidlom.",
+      "Maliny roztlač vidličkou a časťou prelej krém.",
+      "Tahini rozmiešaj s pár kvapkami vody, aby vznikla tekutá poleva.",
+      "Krém navrstvi do misky, pridaj malinové pyré, tahini a rozdrvené sušienky. Dokonči citrónovou kôrou."
+    ],
+    "source": "SAVOR – vlastná odľahčená úprava",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 299,
+    "batchWeight": 299,
+    "sourceUrl": "https://www.mikeysmealz.com/products/lemon-raspberry-cheesecake-yogurt-bowl",
+    "nutritionStatus": "orientačný výpočet podľa uvedených gramáží; závisí od druhu cottage a sušienok",
+    "photo": "Mikey's Mealz · lemon raspberry cheesecake yogurt bowl"
+  },
+  {
+    "id": "savor-crunchy-maple-cinnamon-granola",
+    "name": "Chrumkavá domáca granola s javorom, škoricou a mandľami",
+    "kcal": 112,
+    "p": 3.7,
+    "c": 17.1,
+    "f": 3.1,
+    "time": 25,
+    "tag": "Meal Prep",
+    "cats": [
+      "Breakfast",
+      "Meal Prep",
+      "Sweet Treats"
+    ],
+    "img": "https://enmicocina.com/api/media/file/granola-casera-con-requeson-y-arandanos.jpg",
+    "desc": "Voňavá granola s veľkými chrumkavými kúskami, ale bez zbytočného množstva oleja a orechov. Jablkové pyré a bielok pomôžu vytvoriť zhluky. Nutričné hodnoty sú na 25 g porciu.",
+    "ingredients": [
+      [
+        "Ovsené vločky",
+        "150 g"
+      ],
+      [
+        "Jablkové pyré bez cukru",
+        "70 g"
+      ],
+      [
+        "Vaječný bielok",
+        "35 g"
+      ],
+      [
+        "Javorový sirup",
+        "15 g"
+      ],
+      [
+        "Mandle, nasekané",
+        "15 g"
+      ],
+      [
+        "Škorica",
+        "3 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ],
+      [
+        "Štipka soli",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 160 °C a plech vylož papierom na pečenie.",
+      "V miske premiešaj jablkové pyré, bielok, javorový sirup, vanilku, škoricu a soľ.",
+      "Pridaj vločky a nasekané mandle. Premiešaj, aby sa všetko rovnomerne obalilo.",
+      "Zmes rozprestri na plech a jemne pritlač do tenkej vrstvy. Ak chceš väčšie kúsky, počas pečenia ju nemiešaj.",
+      "Peč 20–25 minút dozlatista. Nechaj úplne vychladnúť na plechu – až potom granola stvrdne a bude chrumkavá.",
+      "Rozlám na kúsky a skladuj vo vzduchotesnej nádobe. Jedna porcia je 25 g."
+    ],
+    "source": "SAVOR – vlastná odľahčená úprava",
+    "yieldCount": 10,
+    "yieldUnit": "porcií po 25 g",
+    "portionGrams": 25,
+    "batchWeight": 250,
+    "sourceUrl": "https://enmicocina.com/recetas/granola-casera-con-requeson-y-arandanos",
+    "nutritionStatus": "orientačný výpočet na 25 g porciu; celá dávka má približne 250 g",
+    "photo": "En mi cocina · homemade granola with cottage cheese and blueberries"
   }
 ]
