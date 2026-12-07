@@ -20962,5 +20962,845 @@
     "sourceUrl": "https://snapdish.jp/d/qrLbGa",
     "nutritionStatus": "orientačný prepočet z gramáží",
     "photo": "Snapdish · pear and Earl Grey pound cake"
+  },
+  {
+    "id": "savor-cottage-pistachio-rose-cheesecake",
+    "name": "Pistáciovo-ružový tvarohový cheesecake s kardamómom",
+    "kcal": 198,
+    "p": 13.2,
+    "c": 20.1,
+    "f": 7.1,
+    "time": 65,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Baking",
+      "Cheesecake",
+      "High Protein"
+    ],
+    "img": "https://i.etsystatic.com/29939627/r/il/1ab3a6/6608987081/il_1588xN.6608987081_8f57.jpg",
+    "desc": "Jemný tvarohový cheesecake s pistáciami, kardamómom a decentnou vôňou ružovej vody. Ružová je len jemný akcent, nie dominantná parfumová chuť.",
+    "ingredients": [
+      [
+        "Jemný nízkotučný tvaroh",
+        "300 g"
+      ],
+      [
+        "Skyr biely",
+        "150 g"
+      ],
+      [
+        "Vajcia",
+        "2 ks"
+      ],
+      [
+        "Pistáciová pasta 100 %",
+        "25 g"
+      ],
+      [
+        "Mleté pistácie",
+        "12 g"
+      ],
+      [
+        "Trstinový cukor",
+        "40 g"
+      ],
+      [
+        "Kukuričný škrob",
+        "16 g"
+      ],
+      [
+        "Ružová voda",
+        "1/2 ČL"
+      ],
+      [
+        "Kardamóm",
+        "1/4 ČL"
+      ],
+      [
+        "Maslové sušienky",
+        "65 g"
+      ],
+      [
+        "Maslo",
+        "12 g"
+      ],
+      [
+        "Sušené jedlé ružové lupienky",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 155 °C. Dno malej tortovej formy s priemerom približne 16 cm vylož papierom.",
+      "Sušienky rozdrv najemno, zmiešaj s roztopeným maslom a utlač na dno formy. Predpeč 8 minút.",
+      "Tvaroh, skyr, vajcia, cukor, pistáciovú pastu, škrob, kardamóm a ružovú vodu krátko rozmixuj dohladka. Neprešľahaj.",
+      "Zmes nalej na korpus a peč približne 40–45 minút, kým okraje držia a stred sa ešte jemne trasie.",
+      "Nechaj pomaly vychladnúť pri pootvorených dvierkach a potom daj aspoň na 4 hodiny do chladničky.",
+      "Nakrájaj na 8 kúskov a ozdob mletými pistáciami a jedlými lupienkami ruží."
+    ],
+    "source": "SAVOR – odľahčená tvarohová verzia pistáciovo-ružového cheesecaku",
+    "yieldCount": 8,
+    "yieldUnit": "kúskov",
+    "portionGrams": 90,
+    "batchWeight": 720,
+    "sourceUrl": "https://www.americanpistachios.org/recipes-and-snacking/recipes/white-chocolate-pistachio-cheesecake",
+    "nutritionStatus": "orientačný prepočet z gramáží; hodnoty sa líšia podľa tvarohu a pistáciovej pasty",
+    "photo": "Pistachio rose cheesecake · visual reference"
+  },
+  {
+    "id": "savor-cottage-black-sesame-chocolate-cheesecake",
+    "name": "Čierny sezamový tvarohový cheesecake s horkou čokoládou",
+    "kcal": 190,
+    "p": 13.5,
+    "c": 18.2,
+    "f": 7.4,
+    "time": 65,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Baking",
+      "Cheesecake",
+      "High Protein"
+    ],
+    "img": "https://www.gettyimages.com/",
+    "desc": "Krémový cheesecake s čiernou sezamovou pastou, kakaovým korpusom a tenkou vrstvou horkej čokolády. Chuťou pripomína sezamovú pralinku.",
+    "ingredients": [
+      [
+        "Jemný nízkotučný tvaroh",
+        "300 g"
+      ],
+      [
+        "Skyr biely",
+        "150 g"
+      ],
+      [
+        "Vajcia",
+        "2 ks"
+      ],
+      [
+        "Čierna sezamová pasta",
+        "22 g"
+      ],
+      [
+        "Kakao",
+        "8 g"
+      ],
+      [
+        "Horká čokoláda 70 %",
+        "22 g"
+      ],
+      [
+        "Cukor",
+        "38 g"
+      ],
+      [
+        "Kukuričný škrob",
+        "16 g"
+      ],
+      [
+        "Kakaové sušienky",
+        "60 g"
+      ],
+      [
+        "Maslo",
+        "12 g"
+      ],
+      [
+        "Vanilka",
+        "1 ČL"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 155 °C a dno 16 cm formy vylož papierom.",
+      "Kakaové sušienky rozdrv, spoj s roztopeným maslom a utlač na dno. Predpeč 8 minút.",
+      "Tvaroh, skyr, vajcia, cukor, škrob, vanilku a sezamovú pastu rozmixuj dohladka.",
+      "Polovicu zmesi môžeš jemne zafarbiť kakaom a vytvoriť mramorovanie. Nalej na korpus.",
+      "Peč 40–45 minút, nechaj vychladnúť a odlož na niekoľko hodín do chladničky.",
+      "Horkú čokoládu roztop, rozotri v tenkej vrstve na vychladený koláč a nechaj stuhnúť. Rozdeľ na 8 kúskov."
+    ],
+    "source": "SAVOR – vlastná odľahčená kombinácia čierneho sezamu a čokolády",
+    "yieldCount": 8,
+    "yieldUnit": "kúskov",
+    "portionGrams": 88,
+    "batchWeight": 704,
+    "sourceUrl": "https://www.merkur.de/leben/genuss/der-suesse-genuss-in-schichten-knusprige-tahini-chocolate-cheesecake-bars-93870325.html",
+    "nutritionStatus": "orientačný prepočet z gramáží; obrázok je ilustračná vizuálna referencia, nie potvrdená fotografia presnej verzie",
+    "photo": "Getty Images · black sesame cheesecake reference"
+  },
+  {
+    "id": "savor-hazelnut-espresso-cottage-cheesecake",
+    "name": "Lieskovcovo-kávový tvarohový cheesecake s čokoládovým základom",
+    "kcal": 205,
+    "p": 13.1,
+    "c": 19.5,
+    "f": 8.2,
+    "time": 65,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Baking",
+      "Cheesecake",
+      "High Protein"
+    ],
+    "img": "https://wips.plug.it/cips/buonissimo.org/cms/2011/11/cheesecake-alle-nocciole.jpg",
+    "desc": "Tvarohový cheesecake s praženými lieskovcami, espressom a tenkým kakaovým korpusom. Trochu ako jemné cappuccino s lieskovoorieškovou pralinkou.",
+    "ingredients": [
+      [
+        "Jemný nízkotučný tvaroh",
+        "300 g"
+      ],
+      [
+        "Skyr biely",
+        "150 g"
+      ],
+      [
+        "Vajcia",
+        "2 ks"
+      ],
+      [
+        "Lieskovooriešková pasta 100 %",
+        "20 g"
+      ],
+      [
+        "Mleté lieskovce",
+        "15 g"
+      ],
+      [
+        "Instantné espresso",
+        "2 g"
+      ],
+      [
+        "Cukor",
+        "38 g"
+      ],
+      [
+        "Kukuričný škrob",
+        "16 g"
+      ],
+      [
+        "Kakaové sušienky",
+        "60 g"
+      ],
+      [
+        "Maslo",
+        "12 g"
+      ],
+      [
+        "Horká čokoláda",
+        "10 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 155 °C a priprav 16 cm tortovú formu.",
+      "Sušienky rozdrv, spoj s maslom a utlač na dno formy. Predpeč 8 minút.",
+      "Espresso rozpusti v lyžičke horúcej vody. Tvaroh, skyr, vajcia, lieskovcovú pastu, cukor, škrob a kávu rozmixuj.",
+      "Vmiešaj mleté lieskovce, zmes nalej na korpus a peč 40–45 minút.",
+      "Nechaj pomaly vychladnúť a potom vychladiť v chladničke aspoň 4 hodiny.",
+      "Ozdob nasekanými opečenými lieskovcami a trochou nastrúhanej čokolády. Rozdeľ na 8 kúskov."
+    ],
+    "source": "SAVOR – odľahčená tvarohová verzia lieskovcovo-kávového cheesecaku",
+    "yieldCount": 8,
+    "yieldUnit": "kúskov",
+    "portionGrams": 90,
+    "batchWeight": 720,
+    "sourceUrl": "https://www.buonissimo.it/lericette/6009_Cheesecake_alle_nocciole/amp/",
+    "nutritionStatus": "orientačný prepočet z gramáží",
+    "photo": "Buonissimo · hazelnut cheesecake"
+  },
+  {
+    "id": "savor-miso-salted-caramel-cottage-cheesecake",
+    "name": "Vanilkový tvarohový cheesecake s miso slaným karamelom",
+    "kcal": 202,
+    "p": 13.4,
+    "c": 21.3,
+    "f": 7.1,
+    "time": 70,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Baking",
+      "Cheesecake",
+      "High Protein"
+    ],
+    "img": "https://www.sainsburysmagazine.co.uk/uploads/media/1080x1155/05/18105-cheesecake-with-miso-caramel.jpg?v=1-0",
+    "desc": "Jemný vanilkový tvarohový cheesecake s tenkou vrstvou slaného karamelu, do ktorého malé množstvo bieleho misa pridá príjemnú umami hĺbku. Miso má zvýrazniť karamel, nie chutiť ako polievka.",
+    "ingredients": [
+      [
+        "Jemný nízkotučný tvaroh",
+        "300 g"
+      ],
+      [
+        "Skyr biely",
+        "150 g"
+      ],
+      [
+        "Vajcia",
+        "2 ks"
+      ],
+      [
+        "Vanilka",
+        "1 ČL"
+      ],
+      [
+        "Cukor",
+        "35 g"
+      ],
+      [
+        "Kukuričný škrob",
+        "16 g"
+      ],
+      [
+        "Maslové sušienky",
+        "60 g"
+      ],
+      [
+        "Maslo",
+        "12 g"
+      ],
+      [
+        "Karamelová omáčka",
+        "35 g"
+      ],
+      [
+        "Biele miso",
+        "7 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "10 ml"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 155 °C a dno 16 cm formy vylož papierom.",
+      "Sušienky rozdrv, zmiešaj s maslom a utlač na dno. Predpeč 8 minút.",
+      "Tvaroh, skyr, vajcia, cukor, škrob a vanilku rozmixuj dohladka.",
+      "Zmes nalej na korpus a peč 40–45 minút, kým stred zostane mierne pružný. Nechaj vychladnúť a vychladiť.",
+      "Karamelovú omáčku zohrej s mliekom, odstav a dôkladne v nej rozmiešaj biele miso. Ochutnaj – má byť slano-karamelová, nie výrazne slaná.",
+      "Karamel rozotri v tenkej vrstve na cheesecake a nechaj stuhnúť. Rozdeľ na 8 kúskov."
+    ],
+    "source": "SAVOR – odľahčená verzia inšpirovaná coffee cheesecake with miso caramel",
+    "yieldCount": 8,
+    "yieldUnit": "kúskov",
+    "portionGrams": 88,
+    "batchWeight": 704,
+    "sourceUrl": "https://www.sainsburysmagazine.co.uk/recipes/desserts/coffee-cheesecake-with-miso-caramel",
+    "nutritionStatus": "orientačný prepočet z gramáží; karamelová omáčka sa líši obsahom cukru",
+    "photo": "Sainsbury's Magazine · coffee cheesecake with miso caramel"
+  },
+  {
+    "id": "savor-chestnut-vanilla-cottage-cheesecake",
+    "name": "Gaštanovo-vanilkový tvarohový cheesecake s kúskami gaštanov",
+    "kcal": 194,
+    "p": 12.8,
+    "c": 22.1,
+    "f": 6.4,
+    "time": 65,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Baking",
+      "Cheesecake",
+      "High Protein"
+    ],
+    "img": "https://resized-assets.cake.jp/bp/itemimg/12535/14969841336850c3d9027d020250617.jpg?h=680",
+    "desc": "Jemný jesenný cheesecake s gaštanovým pyré, pravou vanilkou a kúskami pečených gaštanov. Nie je presladený a má hladkú, krémovú štruktúru.",
+    "ingredients": [
+      [
+        "Jemný nízkotučný tvaroh",
+        "300 g"
+      ],
+      [
+        "Skyr biely",
+        "150 g"
+      ],
+      [
+        "Vajcia",
+        "2 ks"
+      ],
+      [
+        "Nesladené gaštanové pyré",
+        "85 g"
+      ],
+      [
+        "Pečené gaštany",
+        "25 g"
+      ],
+      [
+        "Cukor",
+        "32 g"
+      ],
+      [
+        "Kukuričný škrob",
+        "16 g"
+      ],
+      [
+        "Vanilka",
+        "1 ČL"
+      ],
+      [
+        "Sušienky",
+        "60 g"
+      ],
+      [
+        "Maslo",
+        "12 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 155 °C. Priprav 16 cm formu s papierom na dne.",
+      "Sušienky rozdrv, spoj s maslom a utlač na dno formy. Predpeč 8 minút.",
+      "Tvaroh, skyr, vajcia, gaštanové pyré, cukor, škrob a vanilku rozmixuj dohladka.",
+      "Vmiešaj nasekané gaštany, nalej na korpus a peč 40–45 minút.",
+      "Po upečení nechaj pomaly vychladnúť a potom odlož na 4 hodiny do chladničky.",
+      "Rozdeľ na 8 kúskov a podľa chuti ozdob malým množstvom gaštanového pyré."
+    ],
+    "source": "SAVOR – odľahčená tvarohová verzia gaštanového cheesecaku",
+    "yieldCount": 8,
+    "yieldUnit": "kúskov",
+    "portionGrams": 89,
+    "batchWeight": 712,
+    "sourceUrl": "https://recipe.rakuten.co.jp/recipe/1780037545/",
+    "nutritionStatus": "orientačný prepočet z gramáží; použi nesladené gaštanové pyré",
+    "photo": "Cake.jp · chestnut cream cheese cake"
+  },
+  {
+    "id": "savor-matcha-white-chocolate-cottage-cheesecake",
+    "name": "Matcha tvarohový cheesecake s bielou čokoládou",
+    "kcal": 207,
+    "p": 13.1,
+    "c": 21.4,
+    "f": 7.8,
+    "time": 65,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Baking",
+      "Cheesecake",
+      "High Protein"
+    ],
+    "img": "https://images.food52.com/BYO_buY6YQEpdV8jMalPuunH9bA%3D/1000x1000/3a8a2824-8573-44df-a0dd-e161ba3fd04e--2016-0920_green-tea-and-white-chocolate-cheesecake_bobbi-lin_5855.jpg",
+    "desc": "Zemitá matcha chuť v krémovom tvarohovom základe, vyvážená tenkou vrstvou bielej čokolády. Jemný, nie presladený dezert s výraznou zelenou farbou.",
+    "ingredients": [
+      [
+        "Jemný nízkotučný tvaroh",
+        "300 g"
+      ],
+      [
+        "Skyr biely",
+        "150 g"
+      ],
+      [
+        "Vajcia",
+        "2 ks"
+      ],
+      [
+        "Matcha prášok",
+        "5 g"
+      ],
+      [
+        "Biela čokoláda",
+        "28 g"
+      ],
+      [
+        "Cukor",
+        "32 g"
+      ],
+      [
+        "Kukuričný škrob",
+        "16 g"
+      ],
+      [
+        "Maslové sušienky",
+        "60 g"
+      ],
+      [
+        "Maslo",
+        "12 g"
+      ],
+      [
+        "Vanilka",
+        "1/2 ČL"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 155 °C a dno 16 cm formy vylož papierom.",
+      "Sušienky rozdrv, spoj s maslom a utlač na dno. Predpeč 8 minút.",
+      "Matchu preosej a rozmiešaj v 1 PL teplej vody na hladkú pastu.",
+      "Tvaroh, skyr, vajcia, cukor, škrob a vanilku rozmixuj. Vmiešaj matcha pastu.",
+      "Nalej na korpus a peč 40–45 minút. Nechaj vychladnúť a vychladiť.",
+      "Bielu čokoládu roztop, rozotri v tenkej vrstve na povrch a nechaj stuhnúť. Nakrájaj na 8 kúskov."
+    ],
+    "source": "SAVOR – odľahčená tvarohová verzia matcha white chocolate cheesecaku",
+    "yieldCount": 8,
+    "yieldUnit": "kúskov",
+    "portionGrams": 88,
+    "batchWeight": 704,
+    "sourceUrl": "https://food52.com/recipes/29955-green-tea-and-white-chocolate-cheesecake",
+    "nutritionStatus": "orientačný prepočet z gramáží",
+    "photo": "Food52 · green tea and white chocolate cheesecake"
+  },
+  {
+    "id": "savor-pecan-maple-cottage-cheesecake",
+    "name": "Pekanový tvarohový cheesecake s javorovým sirupom a škoricou",
+    "kcal": 210,
+    "p": 12.9,
+    "c": 21.5,
+    "f": 8.4,
+    "time": 65,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Baking",
+      "Cheesecake",
+      "High Protein"
+    ],
+    "img": "https://cdn.shopify.com/s/files/1/0518/3825/5255/files/Why_Maple_Pecan_Cake_Is_a_Fall_Favorite.png?v=1760591113",
+    "desc": "Javorový sirup, opečené pekany a štipka škorice v krémovom tvarohovom cheesecaku. Chuť pripomína pekanový koláč, ale v ľahšej a bielkovinovejšej verzii.",
+    "ingredients": [
+      [
+        "Jemný nízkotučný tvaroh",
+        "300 g"
+      ],
+      [
+        "Skyr biely",
+        "150 g"
+      ],
+      [
+        "Vajcia",
+        "2 ks"
+      ],
+      [
+        "Javorový sirup",
+        "35 g"
+      ],
+      [
+        "Pekanové orechy",
+        "22 g"
+      ],
+      [
+        "Cukor",
+        "15 g"
+      ],
+      [
+        "Kukuričný škrob",
+        "16 g"
+      ],
+      [
+        "Škorica",
+        "1/2 ČL"
+      ],
+      [
+        "Sušienky",
+        "60 g"
+      ],
+      [
+        "Maslo",
+        "12 g"
+      ],
+      [
+        "Vanilka",
+        "1/2 ČL"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 155 °C a priprav 16 cm formu.",
+      "Sušienky rozdrv, zmiešaj s maslom a utlač na dno formy. Predpeč 8 minút.",
+      "Tvaroh, skyr, vajcia, javorový sirup, cukor, škrob, škoricu a vanilku rozmixuj dohladka.",
+      "Polovicu pekanov nasekaj a vmiešaj do zmesi. Nalej na korpus.",
+      "Peč 40–45 minút, nechaj vychladnúť a vychladiť v chladničke.",
+      "Zvyšné pekany nasucho opeč a ozdob nimi vrch. Rozdeľ na 8 kúskov."
+    ],
+    "source": "SAVOR – odľahčená tvarohová verzia pekanovo-javorového cheesecaku",
+    "yieldCount": 8,
+    "yieldUnit": "kúskov",
+    "portionGrams": 90,
+    "batchWeight": 720,
+    "sourceUrl": "https://www.kimecopak.ca/blogs/cuisine/maple-pecan-cake",
+    "nutritionStatus": "orientačný prepočet z gramáží",
+    "photo": "KimEcopak · maple pecan cheesecake"
+  },
+  {
+    "id": "savor-indian-tandoori-chicken-mini-naan",
+    "name": "Tandoori kuracie kúsky s domácim cesnakovým naanom a mätovou raitou",
+    "kcal": 398,
+    "p": 39.2,
+    "c": 39.1,
+    "f": 8.7,
+    "time": 45,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Indian",
+      "High Protein"
+    ],
+    "img": "https://mealpractice.b-cdn.net/139216252043399168/spicy-tandoori-chicken-with-garlic-naan-and-cucumber-raita-bnp9v861iK.webp",
+    "desc": "Kuracie mäso marinované v jogurte, cesnaku, zázvore a tandoori korení, opečené do tmavých voňavých okrajov. K tomu malý domáci cesnakový naan a svieža mätová raita.",
+    "ingredients": [
+      [
+        "Kuracie prsia",
+        "135 g"
+      ],
+      [
+        "Skyr biely",
+        "45 g"
+      ],
+      [
+        "Tandoori korenie",
+        "5 g"
+      ],
+      [
+        "Cesnak",
+        "2 strúčiky"
+      ],
+      [
+        "Čerstvý zázvor",
+        "5 g"
+      ],
+      [
+        "Citrónová šťava",
+        "8 ml"
+      ],
+      [
+        "Hladká múka na naan",
+        "38 g"
+      ],
+      [
+        "Grécky jogurt 0 % na naan",
+        "28 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "1 g"
+      ],
+      [
+        "Cesnak do naanu",
+        "1/2 strúčika"
+      ],
+      [
+        "Olivový olej",
+        "2 g"
+      ],
+      [
+        "Uhorka",
+        "70 g"
+      ],
+      [
+        "Grécky jogurt 0 % na raitu",
+        "45 g"
+      ],
+      [
+        "Mäta",
+        "4 g"
+      ],
+      [
+        "Rímska rasca",
+        "1 štipka"
+      ]
+    ],
+    "steps": [
+      "Kuracie nakrájaj na kúsky. Zmiešaj skyr, tandoori korenie, pretlačený cesnak, zázvor a citrónovú šťavu. Mäso obaľ v marináde a nechaj aspoň 20 minút odležať.",
+      "Múku zmiešaj s jogurtom, práškom do pečiva a štipkou soli. Vypracuj mäkké cesto, nechaj 10 minút odpočívať a vyvaľkaj malý naan.",
+      "Naan opeč na suchej horúcej panvici z oboch strán, kým sa vytvoria hnedé škvrny. Potri minimom oleja s cesnakom.",
+      "Kuracie kúsky upeč v air fryeri pri 190 °C približne 10–14 minút alebo na panvici, kým sú úplne prepečené.",
+      "Uhorku nastrúhaj, jemne vyžmýkaj a zmiešaj s jogurtom, mätou a rímskou rascou. Podávaj s kuracím a teplým naanom."
+    ],
+    "source": "SAVOR – odľahčená domáca verzia tandoori chicken; inšpirácia Parveen's Indian Kitchen",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 430,
+    "batchWeight": 430,
+    "sourceUrl": "https://www.parveenthespicequeen.com/_webedit/uploaded-files/All%20Files/RECIPES/Parveens%20Tandoori%20Chicken.pdf",
+    "nutritionStatus": "orientačný prepočet z gramáží; kuracie mäso je vážené surové, naan z 38 g suchej múky",
+    "photo": "MealPractice · tandoori chicken with garlic naan and raita"
+  },
+  {
+    "id": "savor-light-palak-paneer-mini-naan",
+    "name": "Palak paneer s domácim mini naanom a koriandrom",
+    "kcal": 399,
+    "p": 25.1,
+    "c": 42.2,
+    "f": 13.2,
+    "time": 35,
+    "tag": "Vegetarian",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Indian",
+      "Vegetarian",
+      "High Protein"
+    ],
+    "img": "https://mealpractice.b-cdn.net/48752593387786240/palak-paneer-with-garlic-naan-bqaDFgvUc4.webp",
+    "desc": "Indická klasika z paneeru v hladkej špenátovej omáčke s cesnakom, zázvorom a garam masalou. Odľahčená verzia s jogurtom namiesto veľkého množstva smotany a domácim mini naanom.",
+    "ingredients": [
+      [
+        "Paneer light",
+        "85 g"
+      ],
+      [
+        "Čerstvý špenát",
+        "160 g"
+      ],
+      [
+        "Cibuľa",
+        "35 g"
+      ],
+      [
+        "Paradajka",
+        "70 g"
+      ],
+      [
+        "Skyr biely",
+        "30 g"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Čerstvý zázvor",
+        "5 g"
+      ],
+      [
+        "Garam masala",
+        "1/2 ČL"
+      ],
+      [
+        "Rímska rasca",
+        "1/4 ČL"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Hladká múka na naan",
+        "38 g"
+      ],
+      [
+        "Grécky jogurt 0 % na naan",
+        "28 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "1 g"
+      ],
+      [
+        "Koriander",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "Múku, jogurt na naan, prášok do pečiva a štipku soli spoj do mäkkého cesta. Nechaj 10 minút odpočívať.",
+      "Cesto vyvaľkaj na malý naan a opeč nasucho na horúcej panvici z oboch strán.",
+      "Na oleji zmäkči cibuľu, pridaj cesnak, zázvor, rímsku rascu a garam masalu.",
+      "Pridaj paradajku a špenát. Podlej lyžicou vody a krátko podus, kým špenát zvädne.",
+      "Zmes rozmixuj dohladka, vráť na panvicu a vmiešaj skyr. Už prudko nevar.",
+      "Paneer nakrájaj na kocky, pridaj do omáčky a jemne prehrej. Podávaj s naanom a koriandrom."
+    ],
+    "source": "SAVOR – ľahšia domáca verzia palak paneer",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 420,
+    "batchWeight": 420,
+    "sourceUrl": "https://mealpractice.com/recipes/palak-paneer-with-garlic-naan-6We7tYFNrg",
+    "nutritionStatus": "orientačný prepočet z gramáží; paneer light sa líši podľa značky",
+    "photo": "MealPractice · palak paneer with garlic naan"
+  },
+  {
+    "id": "savor-chana-masala-mini-naan",
+    "name": "Chana masala s domácim cesnakovým mini naanom",
+    "kcal": 386,
+    "p": 17.2,
+    "c": 58.1,
+    "f": 8.4,
+    "time": 35,
+    "tag": "Vegetarian",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Indian",
+      "Vegetarian"
+    ],
+    "img": "https://mealpractice.b-cdn.net/47763572322865152/chana-masala-with-garlic-naan-bqZpqlHTXQ.webp",
+    "desc": "Cícer v hustej paradajkovo-cibuľovej omáčke s garam masalou, koriandrom a zázvorom. Výrazné, sýte a prirodzene rastlinné jedlo s čerstvým domácim naanom.",
+    "ingredients": [
+      [
+        "Cícer, uvarený a scedený",
+        "115 g"
+      ],
+      [
+        "Passata",
+        "120 g"
+      ],
+      [
+        "Cibuľa",
+        "45 g"
+      ],
+      [
+        "Cesnak",
+        "2 strúčiky"
+      ],
+      [
+        "Čerstvý zázvor",
+        "6 g"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Garam masala",
+        "1/2 ČL"
+      ],
+      [
+        "Rímska rasca",
+        "1/4 ČL"
+      ],
+      [
+        "Mletý koriander",
+        "1/2 ČL"
+      ],
+      [
+        "Kashmiri chilli",
+        "1 štipka"
+      ],
+      [
+        "Hladká múka na naan",
+        "38 g"
+      ],
+      [
+        "Grécky jogurt 0 % na naan",
+        "28 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "1 g"
+      ],
+      [
+        "Čerstvý koriander",
+        "5 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ]
+    ],
+    "steps": [
+      "Múku zmiešaj s jogurtom na naan, práškom do pečiva a štipkou soli. Vypracuj cesto a nechaj 10 minút odpočívať.",
+      "Cesto vyvaľkaj na malý naan a opeč na suchej horúcej panvici z oboch strán.",
+      "Na oleji orestuj cibuľu, pridaj cesnak, zázvor a všetky koreniny. Krátko rozvoňaj.",
+      "Pridaj passatu a 2–3 lyžice vody. Varte 5 minút, potom vmiešaj cícer a duste ďalších 10 minút.",
+      "Časť cíceru roztlač vareškou, aby omáčka zhustla. Dokonči citrónovou šťavou a koriandrom.",
+      "Podávaj s teplým domácim naanom."
+    ],
+    "source": "SAVOR – domáca verzia chana masala",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 420,
+    "batchWeight": 420,
+    "sourceUrl": "https://cookingwithsapana.com/under-30-minutes-chana-masala-and-naan-bread/",
+    "nutritionStatus": "orientačný prepočet z gramáží; cícer je vážený po uvarení a scedení",
+    "photo": "MealPractice · chana masala with garlic naan"
   }
 ]
