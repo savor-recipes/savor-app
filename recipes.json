@@ -16258,7 +16258,7 @@
       "Italian",
       "Vegetarian"
     ],
-    "img": "https://ik.imagekit.io/menuchat/menu-items/menu-item-parmigiana-di-melanzane-1766398699535_Xmuu0Ihjq",
+    "img": "https://media.lacucinaitaliana.com/photos/60d897da5914aadc5d88e523/1%3A1/pass/Easy%20Eggplant%20Parmigiana%20Recipe.jpg",
     "desc": "Vrstvy opečeného baklažánu, paradajkovej omáčky, mozzarelly a parmezánu. Talianska klasika v ľahšej porcii, ale stále poriadne zapečená.",
     "ingredients": [
       [
@@ -16323,9 +16323,9 @@
     "yieldUnit": "porcie",
     "portionGrams": 540,
     "batchWeight": 540,
-    "sourceUrl": "https://menuchat-frontend.vercel.app/menu/694140ab3b4149bd513370cf",
+    "sourceUrl": "https://www.lacucinaitaliana.com/italian-food/italian-dishes/whats-the-deal-with-eggplant-parmigiana",
     "nutritionStatus": "orientačný prepočet podľa uvedených gramáží",
-    "photo": "MenuChat · eggplant parmigiana"
+    "photo": "La Cucina Italiana · eggplant parmigiana"
   },
   {
     "id": "greek-chicken-feta-meatballs-orzo",
@@ -16727,7 +16727,7 @@
       "Spanish",
       "High Protein"
     ],
-    "img": "https://cdn.babyseo.ai/images/foodshot.ai/spanish-food-photography/gambas-al-ajillo-cazuela-closeup.webp",
+    "img": "https://spanishsabores.com/wp-content/uploads/2014/04/Gambas-al-ajillo-6282-Blog.jpg",
     "desc": "Španielske krevety v aromatickom cesnakovo-chilli oleji s citrónom, petržlenom a kúskom opečeného chleba na vytretie omáčky.",
     "ingredients": [
       [
@@ -16787,9 +16787,9 @@
     "yieldUnit": "porcie",
     "portionGrams": 320,
     "batchWeight": 320,
-    "sourceUrl": "https://foodshot.ai/blog/spanish-food-photography",
+    "sourceUrl": "https://spanishsabores.com/gambas-al-ajillo-recipe-spanish-garlic-shrimp/",
     "nutritionStatus": "orientačný prepočet podľa uvedených gramáží",
-    "photo": "FoodShot · gambas al ajillo reference photo"
+    "photo": "Spanish Sabores · photograph by Giulia Verdinelli"
   },
   {
     "id": "spanish-smoky-chicken-patatas-bravas",
