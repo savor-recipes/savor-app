@@ -16154,5 +16154,733 @@
     "sourceUrl": "https://patatasmelendez.com/recetas/tortilla-de-patatas-al-horno/",
     "nutritionStatus": "orientačný výpočet na 1 z 2 porcií; hodnoty závisia od veľkosti vajca a zemiakov",
     "photo": "Patatas Meléndez · oven-baked Spanish potato tortilla"
+  },
+  {
+    "id": "italian-spinach-ricotta-gnocchi",
+    "name": "Talianske ricottovo-špenátové gnocchi v paradajkovej omáčke",
+    "kcal": 368,
+    "p": 25.4,
+    "c": 43.1,
+    "f": 10.2,
+    "time": 35,
+    "tag": "Italian",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Italian",
+      "High Protein"
+    ],
+    "img": "https://happyhealthyyou.com/cdn/shop/articles/Ricotta_and_Spinach_Gnocchi_with_Tomato_Sauce_1200x630.jpg?v=1648436373",
+    "desc": "Jemné domáce ricottové gnocchi so špenátom, cesnakom, bazalkou a pomaly varenou paradajkovou omáčkou. Navrch trochu parmezánu.",
+    "ingredients": [
+      [
+        "Ricotta light",
+        "90 g"
+      ],
+      [
+        "Zemiaky, uvarené a vychladnuté",
+        "100 g"
+      ],
+      [
+        "Hladká múka",
+        "35 g"
+      ],
+      [
+        "Baby špenát",
+        "45 g"
+      ],
+      [
+        "Vaječný žĺtok",
+        "12 g"
+      ],
+      [
+        "Parmezán",
+        "10 g"
+      ],
+      [
+        "Passata",
+        "150 g"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Cibuľa",
+        "25 g"
+      ],
+      [
+        "Olivový olej",
+        "4 g"
+      ],
+      [
+        "Čerstvá bazalka",
+        "5 g"
+      ],
+      [
+        "Muškátový oriešok",
+        "štipka"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Špenát krátko podus na suchej panvici, nechaj vychladnúť a dôkladne z neho vytlač vodu. Nasekaj ho nadrobno.",
+      "Zemiaky roztlač najemno. Primiešaj ricottu, žĺtok, špenát, polovicu parmezánu, muškátový oriešok, soľ a korenie.",
+      "Prisyp múku a rýchlo spoj na mäkké cesto. Na pomúčenej doske vytvaruj valčeky a nakrájaj malé gnocchi.",
+      "Na oleji zmäkni nadrobno nakrájanú cibuľu, pridaj cesnak a passatu. Osoľ, okoreň a var 12–15 minút; na konci pridaj bazalku.",
+      "Gnocchi var v osolenej vode po dávkach. Keď vyplávajú, nechaj ich ešte približne 30 sekúnd a vyber.",
+      "Premiešaj s omáčkou a podávaj so zvyšným parmezánom."
+    ],
+    "source": "SAVOR · inšpirované talianskymi ricotta-spinach gnocchi",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 560,
+    "batchWeight": 560,
+    "sourceUrl": "https://happyhealthyyou.com/blogs/recipes/ricotta-and-spinach-gnocchi-with-tomato-sauce",
+    "nutritionStatus": "orientačný prepočet podľa uvedených gramáží",
+    "photo": "Happy Healthy You · ricotta and spinach gnocchi with tomato sauce"
+  },
+  {
+    "id": "italian-light-eggplant-parmigiana",
+    "name": "Ľahšia talianska melanzane alla parmigiana",
+    "kcal": 342,
+    "p": 24.1,
+    "c": 29.5,
+    "f": 14.2,
+    "time": 50,
+    "tag": "Italian",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Italian",
+      "Vegetarian"
+    ],
+    "img": "https://ik.imagekit.io/menuchat/menu-items/menu-item-parmigiana-di-melanzane-1766398699535_Xmuu0Ihjq",
+    "desc": "Vrstvy opečeného baklažánu, paradajkovej omáčky, mozzarelly a parmezánu. Talianska klasika v ľahšej porcii, ale stále poriadne zapečená.",
+    "ingredients": [
+      [
+        "Baklažán",
+        "220 g"
+      ],
+      [
+        "Passata",
+        "180 g"
+      ],
+      [
+        "Mozzarella light",
+        "65 g"
+      ],
+      [
+        "Parmezán",
+        "15 g"
+      ],
+      [
+        "Cibuľa",
+        "35 g"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Olivový olej",
+        "6 g"
+      ],
+      [
+        "Strúhanka",
+        "8 g"
+      ],
+      [
+        "Čerstvá bazalka",
+        "6 g"
+      ],
+      [
+        "Oregano",
+        "1 g"
+      ],
+      [
+        "Balzamikový ocot",
+        "5 ml"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Baklažán nakrájaj na 7–8 mm plátky, jemne osoľ a nechaj 15 minút vypotiť. Osuš papierovou utierkou.",
+      "Plátky poukladaj na plech, potri časťou oleja a peč pri 220 °C približne 15 minút, v polovici otoč.",
+      "Na zvyšku oleja orestuj cibuľu, pridaj cesnak, passatu, oregano a balzamikový ocot. Osoľ, okoreň a var 10 minút.",
+      "Do malej zapekacej nádoby daj vrstvu omáčky, baklažán, kúsky mozzarelly a bazalku. Vrstvy zopakuj.",
+      "Navrch daj zvyšnú omáčku, parmezán a strúhanku. Peč pri 200 °C 18–20 minút, kým povrch zozlátne.",
+      "Pred krájaním nechaj 5 minút odpočívať."
+    ],
+    "source": "SAVOR · inšpirované talianskou parmigiana di melanzane",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 540,
+    "batchWeight": 540,
+    "sourceUrl": "https://menuchat-frontend.vercel.app/menu/694140ab3b4149bd513370cf",
+    "nutritionStatus": "orientačný prepočet podľa uvedených gramáží",
+    "photo": "MenuChat · eggplant parmigiana"
+  },
+  {
+    "id": "greek-chicken-feta-meatballs-orzo",
+    "name": "Grécke kuracie guľky s fetou a citrónovým orzottom",
+    "kcal": 389,
+    "p": 38.2,
+    "c": 38.5,
+    "f": 10.4,
+    "time": 35,
+    "tag": "Greek",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Greek",
+      "High Protein"
+    ],
+    "img": "https://linacooks.com/assets/images/1737264233709-kh5mkli7.webp",
+    "desc": "Šťavnaté kuracie guľky s fetou, oreganom a petržlenom na citrónovom orzotte. Výrazná grécka chuť v jednej panvici.",
+    "ingredients": [
+      [
+        "Mleté kuracie prsia",
+        "130 g"
+      ],
+      [
+        "Orzo (suché)",
+        "42 g"
+      ],
+      [
+        "Feta light",
+        "22 g"
+      ],
+      [
+        "Biely grécky jogurt 0 %",
+        "25 g"
+      ],
+      [
+        "Červená cibuľa",
+        "25 g"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Citrónová kôra",
+        "1 g"
+      ],
+      [
+        "Citrónová šťava",
+        "12 ml"
+      ],
+      [
+        "Petržlenová vňať",
+        "5 g"
+      ],
+      [
+        "Oregano",
+        "1 g"
+      ],
+      [
+        "Strúhanka",
+        "8 g"
+      ],
+      [
+        "Kurací vývar",
+        "130 ml"
+      ],
+      [
+        "Špenát",
+        "35 g"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Mleté kuracie mäso premiešaj s nadrobno nakrájanou cibuľou, cesnakom, fetou, strúhankou, oreganom, petržlenom a korením.",
+      "Navlhčenými rukami vytvaruj malé guľky. Opeč ich na oleji zo všetkých strán a odlož bokom; nemusia byť ešte úplne hotové.",
+      "Do tej istej panvice nasyp suché orzo, krátko ho premiešaj vo výpeku a zalej vývarom.",
+      "Var na miernom ohni za občasného miešania približne 8–10 minút. Podľa potreby pridaj trochu vody.",
+      "Vráť guľky do panvice, prikry a dovar 5–7 minút, kým sú úplne prepečené a orzo mäkké.",
+      "Vmiešaj špenát, citrónovú kôru a šťavu. Jogurt rozmiešaj s lyžicou teplej tekutiny a pridaj až na záver mimo prudkého varu."
+    ],
+    "source": "SAVOR · inšpirované gréckymi chicken feta meatballs with lemon orzo",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 430,
+    "batchWeight": 430,
+    "sourceUrl": "https://linacooks.com/recipes/chicken-feta-meatballs-orzo",
+    "nutritionStatus": "orientačný prepočet podľa uvedených gramáží",
+    "photo": "Lina Cooks · chicken feta meatballs with lemon orzo"
+  },
+  {
+    "id": "greek-chicken-feta-stuffed-peppers",
+    "name": "Grécke papriky plnené kuracím mäsom, ryžou a fetou",
+    "kcal": 376,
+    "p": 36.4,
+    "c": 36.1,
+    "f": 10.1,
+    "time": 45,
+    "tag": "Greek",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Greek",
+      "High Protein"
+    ],
+    "img": "https://s.parapolitika.gr/images/1130x667/jpg/files/2024-01-31/piperies_gemistes.jpg",
+    "desc": "Farebné papriky plnené ochuteným kuracím mäsom, ryžou, paradajkami, bylinkami a slanou fetou. Pečené do mäkka s voňavou šťavou.",
+    "ingredients": [
+      [
+        "Červená paprika",
+        "180 g"
+      ],
+      [
+        "Mleté kuracie prsia",
+        "115 g"
+      ],
+      [
+        "Ryža (suchá)",
+        "35 g"
+      ],
+      [
+        "Feta light",
+        "25 g"
+      ],
+      [
+        "Paradajky",
+        "70 g"
+      ],
+      [
+        "Cibuľa",
+        "30 g"
+      ],
+      [
+        "Mrkva",
+        "25 g"
+      ],
+      [
+        "Kukurica",
+        "15 g"
+      ],
+      [
+        "Paradajkový pretlak",
+        "10 g"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Olivový olej",
+        "4 g"
+      ],
+      [
+        "Oregano",
+        "1 g"
+      ],
+      [
+        "Petržlenová vňať",
+        "5 g"
+      ],
+      [
+        "Citrónová kôra",
+        "štipka"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Ryžu uvar v osolenej vode približne o 2 minúty kratšie, než je uvedené na obale; sceď ju.",
+      "Papriky pozdĺžne rozrež a odstráň semienka. Ulož ich do menšej zapekacej nádoby.",
+      "Na oleji orestuj cibuľu a nastrúhanú mrkvu. Pridaj cesnak, kuracie mäso a opeč, kým sa zatiahne.",
+      "Vmiešaj paradajky, kukuricu, pretlak, oregano, petržlen, citrónovú kôru a uvarenú ryžu. Osoľ a okoreň.",
+      "Zmes odstav, primiešaj rozdrobenú fetu a naplň ňou papriky.",
+      "Do nádoby nalej 2–3 lyžice vody, prikry alobalom a peč pri 190 °C 25 minút. Potom odkry a dopeč ďalších 10–12 minút."
+    ],
+    "source": "SAVOR · inšpirované gréckymi plnenými paprikami",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 510,
+    "batchWeight": 510,
+    "sourceUrl": "https://www.parapolitika.gr/gefsis/article/1342461/piperies-gemistes-me-kotopoulo-kai-feta/",
+    "nutritionStatus": "orientačný prepočet podľa uvedených gramáží",
+    "photo": "Parapolitika · stuffed peppers with chicken and feta"
+  },
+  {
+    "id": "greek-chicken-spanakopita-pie",
+    "name": "Grécky kurací filo koláč so špenátom a fetou",
+    "kcal": 397,
+    "p": 35.2,
+    "c": 31.6,
+    "f": 14.8,
+    "time": 50,
+    "tag": "Greek",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Greek",
+      "High Protein"
+    ],
+    "img": "https://www.irishtimes.com/resizer/v2/JC7C63GGYPCLICUHL5SXUMGIJM.jpg?auth=209e140cb858a82efab1c704c0274644bc77f295c11849298e391a48cf3cf84f&height=900&smart=true&width=1600",
+    "desc": "Chrumkavé vrstvy filo cesta ukrývajú šťavnatú plnku z kuracieho mäsa, špenátu, fety, kôpru a citrónu.",
+    "ingredients": [
+      [
+        "Kuracie prsia",
+        "115 g"
+      ],
+      [
+        "Filo cesto",
+        "42 g"
+      ],
+      [
+        "Baby špenát",
+        "100 g"
+      ],
+      [
+        "Feta light",
+        "35 g"
+      ],
+      [
+        "Biely grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "Vajce",
+        "25 g"
+      ],
+      [
+        "Jarná cibuľka",
+        "20 g"
+      ],
+      [
+        "Kôpor",
+        "4 g"
+      ],
+      [
+        "Petržlenová vňať",
+        "4 g"
+      ],
+      [
+        "Citrónová kôra",
+        "1 g"
+      ],
+      [
+        "Olivový olej",
+        "4 g"
+      ],
+      [
+        "Cesnak",
+        "1/2 strúčika"
+      ],
+      [
+        "Muškátový oriešok",
+        "štipka"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Kuracie mäso nakrájaj na malé kúsky, osoľ a okoreň. Na nepriľnavej panvici ho opeč na polovici oleja a odlož.",
+      "Na tej istej panvici nechaj zvädnúť špenát s cesnakom a jarnou cibuľkou. Vychladnutý špenát jemne vyžmýkaj.",
+      "V miske premiešaj jogurt, vajce, rozdrobenú fetu, kôpor, petržlen, citrónovú kôru a muškátový oriešok.",
+      "Do zmesi vmiešaj špenát a opečené kuracie mäso. Ochutnaj a dolaď korenie.",
+      "Malú zapekaciu nádobu vylož vrstvami filo cesta; každú jemne potri zvyšným olejom. Naplň a vrch prekry ďalšími pokrčenými plátkami.",
+      "Peč pri 190 °C približne 25–30 minút, kým je filo zlatisté a chrumkavé. Pred krájaním nechaj 5 minút postáť."
+    ],
+    "source": "SAVOR · inšpirované gréckym chicken spanakopita pie",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 440,
+    "batchWeight": 440,
+    "sourceUrl": "https://www.irishtimes.com/life-and-style/food-and-drink/recipes/greek-chicken-pie-1.4178382",
+    "nutritionStatus": "orientačný prepočet podľa uvedených gramáží",
+    "photo": "The Irish Times · Greek chicken pie"
+  },
+  {
+    "id": "spanish-seafood-paella-light",
+    "name": "Španielska paella s krevetami a mušľami",
+    "kcal": 392,
+    "p": 31.8,
+    "c": 48.2,
+    "f": 7.6,
+    "time": 40,
+    "tag": "Spanish",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Spanish",
+      "High Protein"
+    ],
+    "img": "https://dgwworkshops.com/cdn/shop/products/paella_530x%402x.jpg?v=1644795789",
+    "desc": "Šafranová ryža s krevetami, mušľami, paprikou, hráškom a údenou paprikou. Všetka chuť paelly v odľahčenej porcii.",
+    "ingredients": [
+      [
+        "Ryža na paellu alebo guľatozrnná ryža (suchá)",
+        "55 g"
+      ],
+      [
+        "Krevety, očistené",
+        "90 g"
+      ],
+      [
+        "Mušle bez schránok",
+        "50 g"
+      ],
+      [
+        "Červená paprika",
+        "50 g"
+      ],
+      [
+        "Zelené fazuľky",
+        "35 g"
+      ],
+      [
+        "Hrášok",
+        "25 g"
+      ],
+      [
+        "Cibuľa",
+        "25 g"
+      ],
+      [
+        "Paradajkový pretlak",
+        "12 g"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Olivový olej",
+        "4 g"
+      ],
+      [
+        "Rybací alebo zeleninový vývar",
+        "190 ml"
+      ],
+      [
+        "Šafran",
+        "malá štipka"
+      ],
+      [
+        "Údená paprika",
+        "1 g"
+      ],
+      [
+        "Citrón",
+        "1/4 ks"
+      ],
+      [
+        "Petržlenová vňať",
+        "4 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Šafran zalej lyžicou teplého vývaru a nechaj lúhovať. Krevety a mušle osušíš a jemne osolíš.",
+      "V širokej panvici rozohrej olej, krátko opeč krevety z oboch strán a vyber ich. Rovnako krátko opeč mušle.",
+      "Pridaj cibuľu, papriku a fazuľky. Opekaj 3–4 minúty, potom vmiešaj cesnak, údenú papriku a paradajkový pretlak.",
+      "Prisyp suchú ryžu a premiešaj, aby sa obalila v základe. Zalej vývarom so šafranom a dochuť.",
+      "Ryžu rozprestri rovnomerne a od tejto chvíle ju už zbytočne nemiešaj. Var na miernom ohni približne 15–18 minút; podľa potreby pridaj trochu vývaru.",
+      "Na posledných 5 minút rozlož na ryžu krevety, mušle a hrášok. Keď je ryža mäkká a tekutina vsiaknutá, odstav a prikry na 5 minút.",
+      "Podávaj s citrónom a nasekanou petržlenovou vňaťou."
+    ],
+    "source": "SAVOR · inšpirované španielskou seafood paellou",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 520,
+    "batchWeight": 520,
+    "sourceUrl": "https://dgwworkshops.com/products/hands-on-spanish-chicken-and-seafood-paella-garlic-mushrooms-workshop",
+    "nutritionStatus": "orientačný prepočet podľa uvedených gramáží",
+    "photo": "The Domestic Goddess Workshops · seafood paella"
+  },
+  {
+    "id": "spanish-gambas-al-ajillo",
+    "name": "Gambas al ajillo s chilli, petržlenom a chrumkavým chlebom",
+    "kcal": 356,
+    "p": 34.1,
+    "c": 31.2,
+    "f": 10.5,
+    "time": 18,
+    "tag": "Spanish",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Spanish",
+      "High Protein"
+    ],
+    "img": "https://cdn.babyseo.ai/images/foodshot.ai/spanish-food-photography/gambas-al-ajillo-cazuela-closeup.webp",
+    "desc": "Španielske krevety v aromatickom cesnakovo-chilli oleji s citrónom, petržlenom a kúskom opečeného chleba na vytretie omáčky.",
+    "ingredients": [
+      [
+        "Krevety, očistené",
+        "160 g"
+      ],
+      [
+        "Olivový olej",
+        "7 g"
+      ],
+      [
+        "Cesnak",
+        "3 strúčiky"
+      ],
+      [
+        "Chilli vločky",
+        "0,5 g"
+      ],
+      [
+        "Údená paprika",
+        "0,5 g"
+      ],
+      [
+        "Suché biele víno",
+        "25 ml"
+      ],
+      [
+        "Citrónová šťava",
+        "10 ml"
+      ],
+      [
+        "Petržlenová vňať",
+        "8 g"
+      ],
+      [
+        "Kváskový chlieb",
+        "45 g"
+      ],
+      [
+        "Cherry paradajky",
+        "60 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Chlieb nakrájaj na tenké plátky a opeč nasucho alebo v hriankovači.",
+      "V malej panvici zohrej olivový olej na miernom ohni. Pridaj na tenké plátky nakrájaný cesnak a chilli; pomaly zahrievaj, aby cesnak voňal, ale nezhnedol.",
+      "Prisyp údenú papriku, pridaj krevety, osoľ a okoreň. Opekaj približne 1 minútu z každej strany.",
+      "Prilej víno a nechaj krátko odpariť. Pridaj paradajky a var ešte 1–2 minúty, kým krevety nie sú hotové.",
+      "Odstav, pridaj citrónovú šťavu a nasekanú petržlenovú vňať. Podávaj ihneď s opečeným chlebom."
+    ],
+    "source": "SAVOR · inšpirované španielskymi gambas al ajillo",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 320,
+    "batchWeight": 320,
+    "sourceUrl": "https://foodshot.ai/blog/spanish-food-photography",
+    "nutritionStatus": "orientačný prepočet podľa uvedených gramáží",
+    "photo": "FoodShot · gambas al ajillo reference photo"
+  },
+  {
+    "id": "spanish-smoky-chicken-patatas-bravas",
+    "name": "Španielske smoky kurča s patatas bravas a paprikovou omáčkou",
+    "kcal": 398,
+    "p": 40.2,
+    "c": 39.1,
+    "f": 9.2,
+    "time": 40,
+    "tag": "Spanish",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Spanish",
+      "High Protein"
+    ],
+    "img": "https://production-media.gousto.co.uk/cms/mood-image/1107---Smoky-Spanish-Chicken-Patatas-Bravas--Aioli-_01-1600773953391.jpg",
+    "desc": "Kuracie prsia s údenou paprikou, pečené zemiaky a pikantná paradajkovo-papriková omáčka. K tomu ľahký cesnakový jogurt namiesto ťažkej aioli.",
+    "ingredients": [
+      [
+        "Kuracie prsia",
+        "130 g"
+      ],
+      [
+        "Zemiaky",
+        "150 g"
+      ],
+      [
+        "Červená paprika",
+        "60 g"
+      ],
+      [
+        "Červená cibuľa",
+        "35 g"
+      ],
+      [
+        "Passata",
+        "80 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "Olivový olej",
+        "5 g"
+      ],
+      [
+        "Cesnak",
+        "2 strúčiky"
+      ],
+      [
+        "Údená paprika",
+        "2 g"
+      ],
+      [
+        "Sladká paprika",
+        "1 g"
+      ],
+      [
+        "Kajenské korenie",
+        "štipka"
+      ],
+      [
+        "Jablčný ocot",
+        "5 ml"
+      ],
+      [
+        "Petržlenová vňať",
+        "4 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru rozohrej na 220 °C. Zemiaky nakrájaj na menšie kocky, premiešaj s polovicou oleja, údenou paprikou, soľou a korením.",
+      "Rozlož ich na plech a peč 25–30 minút, počas pečenia raz otoč.",
+      "Kuracie mäso potri zvyšným olejom, údenou a sladkou paprikou, kajenským korením, soľou a korením. Opeč na panvici alebo upeč vedľa zemiakov, kým je úplne hotové.",
+      "Na panvici zmäkni cibuľu a papriku, pridaj jeden nasekaný strúčik cesnaku a passatu. Dochucuj octom, kajenským korením a soľou; var 8–10 minút.",
+      "Jogurt premiešaj s druhým prelisovaným strúčikom cesnaku, štipkou soli a trochou vody na jemný dip.",
+      "Kurča nakrájaj na plátky a podávaj so zemiakmi, paprikovou omáčkou a cesnakovým jogurtom. Posyp petržlenom."
+    ],
+    "source": "SAVOR · inšpirované smoky Spanish chicken with patatas bravas",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 520,
+    "batchWeight": 520,
+    "sourceUrl": "https://storage.googleapis.com/dzypwuedfexcce/paprika-chicken-gousto.html",
+    "nutritionStatus": "orientačný prepočet podľa uvedených gramáží",
+    "photo": "Gousto · smoky Spanish chicken with patatas bravas"
   }
 ]
