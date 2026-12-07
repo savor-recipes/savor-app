@@ -26729,5 +26729,313 @@
       "Rozdeľ na 8 kúskov, vytvaruj žemličky a navlhči povrch. Posyp semienkami.",
       "Peč 20–25 minút, kým sú zlatisté a po poklepaní znejú dutšie. Nechaj vychladnúť na mriežke."
     ]
+  },
+  {
+    "id": "savor-rosemary-tomato-light-focaccia",
+    "name": "Tenká focaccia s rozmarínom a cherry paradajkami",
+    "kcal": 188,
+    "p": 6,
+    "c": 31,
+    "f": 5,
+    "time": 150,
+    "tag": "Domáce pečivo",
+    "cats": [
+      "Pečivo",
+      "Talianska kuchyňa",
+      "Prílohy",
+      "Meal prep"
+    ],
+    "desc": "Voňavá, mäkká focaccia s nadýchaným stredom, chrumkavými okrajmi, rozmarínom a šťavnatými cherry paradajkami. Olej je odmeraný, ale cesto zostáva vláčne vďaka vyššej hydratácii a dlhšiemu kysnutiu.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "300 g"
+      ],
+      [
+        "Vlažná voda",
+        "225 ml"
+      ],
+      [
+        "Sušené droždie",
+        "4 g"
+      ],
+      [
+        "Olivový olej",
+        "18 g"
+      ],
+      [
+        "Soľ",
+        "6 g"
+      ],
+      [
+        "Cherry paradajky",
+        "100 g"
+      ],
+      [
+        "Čerstvý rozmarín",
+        "2 vetvičky"
+      ],
+      [
+        "Hrubozrnná soľ",
+        "trochu"
+      ]
+    ],
+    "steps": [
+      [
+        "Vodu zmiešaj s droždím a nechaj 5 minút postáť. Pridaj múku a soľ a premiešaj, kým nevznikne mäkké, lepkavé cesto."
+      ],
+      [
+        "Vmiešaj 8 g olivového oleja. Cesto prikry a nechaj kysnúť 60–75 minút, kým viditeľne zväčší objem."
+      ],
+      [
+        "Menší plech približne 20 × 30 cm vytri zvyšnými 10 g oleja. Cesto opatrne prelož do plechu a nechaj ďalších 25–30 minút podkysnúť."
+      ],
+      [
+        "Prsty namočenými v oleji alebo vode vytlač do cesta typické jamky. Pridaj prekrojené cherry paradajky a rozmarín, jemne posyp hrubozrnnou soľou."
+      ],
+      [
+        "Peč v rúre vyhriatej na 220 °C približne 20–25 minút dozlatista. Pred krájaním nechaj aspoň 10 minút vychladnúť."
+      ]
+    ],
+    "yieldCount": 8,
+    "yieldUnit": "kúskov",
+    "portionGrams": 75,
+    "batchWeight": 600,
+    "source": "SAVOR – ľahšia focaccia s odmeraným množstvom olivového oleja",
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/no-fuss-focaccia-recipe",
+    "nutritionStatus": "Orientačný odhad na 1/8 plechu; výsledok závisí od veľkosti plechu a odparenia vody."
+  },
+  {
+    "id": "savor-protein-cottage-focaccia",
+    "name": "Proteínová cottage focaccia s cesnakom a bylinkami",
+    "kcal": 162,
+    "p": 11,
+    "c": 24,
+    "f": 2,
+    "time": 75,
+    "tag": "Domáce pečivo",
+    "cats": [
+      "Pečivo",
+      "High Protein",
+      "Prílohy",
+      "Meal prep"
+    ],
+    "desc": "Mäkšia, sýta focaccia s cottage syrom rozmixovaným priamo v ceste. Má vyšší obsah bielkovín, cesnakovo-bylinkovú chuť a nepotrebuje veľa oleja.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "200 g"
+      ],
+      [
+        "Cottage cheese",
+        "150 g"
+      ],
+      [
+        "Vlažná voda",
+        "65 ml"
+      ],
+      [
+        "Sušené droždie",
+        "4 g"
+      ],
+      [
+        "Olivový olej",
+        "5 g"
+      ],
+      [
+        "Soľ",
+        "4 g"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Sušené oregano",
+        "1 ČL"
+      ],
+      [
+        "Rozmarín",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      [
+        "Cottage rozmixuj dohladka s vodou. Primiešaj droždie a nechaj 5 minút postáť."
+      ],
+      [
+        "Pridaj múku, soľ a oregano. Vypracuj mäkké cesto; podľa hustoty cottage pridaj ešte 1–2 lyžice vody alebo trochu múky."
+      ],
+      [
+        "Vmiešaj olivový olej a nasekaný cesnak. Cesto prikry a nechaj kysnúť 40–50 minút."
+      ],
+      [
+        "Rozotri ho do menšej formy vystlanej papierom na pečenie. Navlhčenými prstami vytlač jamky a posyp rozmarínom."
+      ],
+      [
+        "Peč pri 200 °C približne 20–23 minút, kým je povrch zlatistý a stred prepečený. Nechaj vychladnúť a rozdeľ na 6 kúskov."
+      ]
+    ],
+    "yieldCount": 6,
+    "yieldUnit": "kúskov",
+    "portionGrams": 65,
+    "batchWeight": 390,
+    "source": "SAVOR – cottage focaccia s vyšším obsahom bielkovín",
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/no-fuss-focaccia-recipe",
+    "nutritionStatus": "Orientačný odhad na 1/6; bielkoviny a kalórie závisia od konkrétneho cottage syra."
+  },
+  {
+    "id": "savor-herb-garlic-grissini",
+    "name": "Tenké talianske grissini s cesnakom a rozmarínom",
+    "kcal": 78,
+    "p": 2,
+    "c": 14,
+    "f": 1,
+    "time": 80,
+    "tag": "Domáce pečivo",
+    "cats": [
+      "Pečivo",
+      "Snacky",
+      "Talianska kuchyňa",
+      "Vegan"
+    ],
+    "desc": "Chrumkavé tenké tyčinky z kysnutého cesta s cesnakom, rozmarínom a trochou olivového oleja. Skvelé k polievke, šalátu alebo jogurtovému dipu.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "180 g"
+      ],
+      [
+        "Vlažná voda",
+        "110 ml"
+      ],
+      [
+        "Sušené droždie",
+        "3 g"
+      ],
+      [
+        "Olivový olej",
+        "8 g"
+      ],
+      [
+        "Soľ",
+        "4 g"
+      ],
+      [
+        "Cesnakový prášok",
+        "1/2 ČL"
+      ],
+      [
+        "Sušený rozmarín",
+        "1 ČL"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      [
+        "Múku zmiešaj s droždím, soľou, cesnakom a rozmarínom. Pridaj vodu a olej a vypracuj hladké pružné cesto."
+      ],
+      [
+        "Prikry a nechaj kysnúť približne 45 minút, kým zväčší objem."
+      ],
+      [
+        "Cesto rozdeľ na 12 kúskov. Každý vyvaľkaj na tenkú tyčinku dlhú približne 20–25 cm."
+      ],
+      [
+        "Ulož na plech s papierom, nechaj 10 minút odpočinúť a peč pri 190 °C približne 15–18 minút dozlatista."
+      ],
+      [
+        "Pre extra chrumkavosť vypni rúru a nechaj tyčinky ešte 5 minút dosušiť pri pootvorených dvierkach. Úplne vychladni na mriežke."
+      ]
+    ],
+    "yieldCount": 12,
+    "yieldUnit": "tyčiniek",
+    "portionGrams": 25,
+    "batchWeight": 300,
+    "source": "SAVOR – domáce talianske grissini",
+    "sourceUrl": "https://www.giallozafferano.com/recipes/Grissini-breadsticks.html",
+    "nutritionStatus": "Orientačný odhad na 1 tyčinku; závisí od hrúbky a dĺžky vyvaľkania."
+  },
+  {
+    "id": "savor-yogurt-parmesan-breadsticks",
+    "name": "Jogurtovo-parmezánové slané tyčinky",
+    "kcal": 88,
+    "p": 5,
+    "c": 12,
+    "f": 2,
+    "time": 35,
+    "tag": "Domáce pečivo",
+    "cats": [
+      "Pečivo",
+      "Snacky",
+      "High Protein",
+      "Vegetariánske"
+    ],
+    "desc": "Rýchle mäkké slané tyčinky s jemne chrumkavým povrchom. Cesto z gréckeho jogurtu a múky dopĺňa parmezán, oregano a cesnak; bez kysnutia.",
+    "ingredients": [
+      [
+        "Hladká špaldová múka",
+        "140 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "140 g"
+      ],
+      [
+        "Strúhaný parmezán",
+        "25 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "5 g"
+      ],
+      [
+        "Olivový olej",
+        "5 g"
+      ],
+      [
+        "Cesnakový prášok",
+        "1/2 ČL"
+      ],
+      [
+        "Oregano",
+        "1 ČL"
+      ],
+      [
+        "Soľ",
+        "2 g"
+      ],
+      [
+        "Vajce na potretie",
+        "trochu"
+      ]
+    ],
+    "steps": [
+      [
+        "Rúru predhrej na 190 °C a plech vystel papierom na pečenie."
+      ],
+      [
+        "Múku zmiešaj s práškom do pečiva, parmezánom, cesnakom, oreganom a soľou."
+      ],
+      [
+        "Pridaj jogurt a olej. Vypracuj mäkké cesto; ak sa príliš lepí, prisyp len trochu múky."
+      ],
+      [
+        "Rozdeľ na 10 kúskov a vyvaľkaj tyčinky. Ulož ich na plech, jemne potri rozšľahaným vajcom."
+      ],
+      [
+        "Peč 15–18 minút dozlatista. Nechaj pár minút vychladnúť, aby sa povrch spevnil."
+      ]
+    ],
+    "yieldCount": 10,
+    "yieldUnit": "tyčiniek",
+    "portionGrams": 32,
+    "batchWeight": 320,
+    "source": "SAVOR – rýchle jogurtovo-parmezánové tyčinky",
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/cheese-straws-recipe",
+    "nutritionStatus": "Orientačný odhad na 1 tyčinku; presná hodnota závisí od múky, jogurtu a parmezánu."
   }
 ]
