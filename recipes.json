@@ -24120,5 +24120,625 @@
     "batchWeight": 0,
     "sourceUrl": "",
     "nutritionStatus": "Orientačný odhad približne 155 kcal na 1 muffin."
+  },
+  {
+    "id": "savor-mini-raspberry-protein-cheesecake-bites",
+    "name": "Mini proteínové cheesecake bites s malinami",
+    "kcal": 105,
+    "p": 8,
+    "c": 10,
+    "f": 3,
+    "time": 35,
+    "tag": "Dezerty",
+    "cats": [
+      "Sladké jedlá",
+      "Dezerty",
+      "Cheesecake",
+      "Mini dezerty",
+      "High Protein"
+    ],
+    "img": "https://poppyskillet.com/assets/images/1772640926564-s4vzyiko.webp",
+    "photo": "Poppy's Skillet · Mini cheesecakes",
+    "sourceUrl": "https://poppyskillet.com/recipes/housewarming-mini-cheesecakes",
+    "desc": "Malé pečené cheesecaky s jemným tvarohovo-jogurtovým krémom, malinami a tenkým kakaovým sušienkovým základom. Sú krémové, svieže a ideálne ku káve.",
+    "ingredients": [
+      [
+        "Sušienky kakaové",
+        "35 g"
+      ],
+      [
+        "Biely grécky jogurt 0–2 %",
+        "120 g"
+      ],
+      [
+        "Polotučný jemný tvaroh",
+        "150 g"
+      ],
+      [
+        "Vanilkový srvátkový proteín",
+        "25 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Erytritol",
+        "25 g"
+      ],
+      [
+        "Maliny",
+        "70 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ],
+      [
+        "Citrónová kôra",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 160 °C. Formu na 8 mini muffinov vylož papierovými košíčkami.",
+      "Sušienky rozdrv najemno a rozdeľ na dno košíčkov; jemne utlač.",
+      "Tvaroh premiešaj s jogurtom, proteínom, vajcom, erytritolom, vanilkou a citrónovou kôrou do hladkého krému.",
+      "Krém rozdeľ do košíčkov a navrch pridaj kúsky malín. Jemne ich zatlač do krému.",
+      "Peč približne 18–22 minút, kým okraje stuhnú a stred sa ešte mierne chveje. Nechaj vychladnúť a aspoň 2 hodiny chlaď."
+    ],
+    "source": "SAVOR – odľahčená proteínová úprava mini cheesecakov",
+    "yieldCount": 8,
+    "yieldUnit": "mini cheesecakov",
+    "portionGrams": 0,
+    "batchWeight": 0,
+    "nutritionStatus": "Orientačný odhad približne 105 kcal na kus; závisí od sušienok a proteínu."
+  },
+  {
+    "id": "savor-mini-fudgy-protein-brownie-bites",
+    "name": "Fudgy mini proteínové brownie bites",
+    "kcal": 95,
+    "p": 7,
+    "c": 11,
+    "f": 3,
+    "time": 22,
+    "tag": "Pečenie",
+    "cats": [
+      "Sladké jedlá",
+      "Pečenie",
+      "Brownies",
+      "Mini dezerty",
+      "High Protein"
+    ],
+    "img": "https://brokenovenbaking.com/wp-content/uploads/2022/02/mini-brownie-bites-12.jpg",
+    "photo": "Broken Oven Baking · Mini Brownie Bites",
+    "sourceUrl": "https://brokenovenbaking.com/mini-brownie-bites/",
+    "desc": "Malé intenzívne čokoládové brownie s vláčnym, takmer fondánovým stredom. Vďaka jogurtu a jablkovému pyré zostávajú mäkké aj po vychladnutí.",
+    "ingredients": [
+      [
+        "Jemné ovsené vločky",
+        "35 g"
+      ],
+      [
+        "Prírodné kakao",
+        "15 g"
+      ],
+      [
+        "Čokoládový srvátkový proteín",
+        "25 g"
+      ],
+      [
+        "Biely grécky jogurt 0–2 %",
+        "70 g"
+      ],
+      [
+        "Jablkové pyré bez cukru",
+        "60 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Erytritol",
+        "20 g"
+      ],
+      [
+        "Horká čokoláda",
+        "10 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 175 °C a formu na 8 mini muffinov vylož košíčkami.",
+      "Ovsené vločky rozmixuj na múku a premiešaj s kakaom, proteínom, erytritolom a práškom do pečiva.",
+      "Pridaj jogurt, jablkové pyré a vajce. Vymiešaj husté cesto a vmiešaj nadrobno nasekanú čokoládu.",
+      "Cesto rozdeľ do 8 košíčkov. Peč 10–13 minút; stred má zostať vláčny, nie tekutý.",
+      "Nechaj vychladnúť vo forme, aby sa brownie bites spevnili."
+    ],
+    "source": "SAVOR – vlastná odľahčená proteínová verzia",
+    "yieldCount": 8,
+    "yieldUnit": "mini brownie bites",
+    "portionGrams": 0,
+    "batchWeight": 0,
+    "nutritionStatus": "Orientačný odhad približne 95 kcal na kus."
+  },
+  {
+    "id": "savor-mini-protein-cinnamon-roll-bites",
+    "name": "Mini proteínové cinnamon roll bites",
+    "kcal": 110,
+    "p": 7,
+    "c": 16,
+    "f": 2,
+    "time": 30,
+    "tag": "Pečenie",
+    "cats": [
+      "Sladké jedlá",
+      "Pečenie",
+      "Škoricové",
+      "Mini dezerty",
+      "High Protein"
+    ],
+    "img": "https://www.cookingclassy.com/wp-content/uploads/2020/09/mini-cinnamon-rolls-21-500x500.jpg",
+    "photo": "Cooking Classy · Mini Cinnamon Rolls",
+    "sourceUrl": "https://www.cookingclassy.com/mini-cinnamon-rolls/",
+    "desc": "Drobné škoricové slimáčiky z mäkkého jogurtového cesta s vanilkovou jogurtovou polevou. Voňajú ako klasické cinnamon rolls, ale sú pripravené v menšej, ľahšej verzii.",
+    "ingredients": [
+      [
+        "Jemná špaldová múka",
+        "100 g"
+      ],
+      [
+        "Vanilkový srvátkový proteín",
+        "30 g"
+      ],
+      [
+        "Biely grécky jogurt 0–2 %",
+        "100 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "4 g"
+      ],
+      [
+        "Erytritol",
+        "25 g"
+      ],
+      [
+        "Škorica",
+        "4 g"
+      ],
+      [
+        "Jablkové pyré bez cukru",
+        "25 g"
+      ],
+      [
+        "Mlieko",
+        "10 ml"
+      ],
+      [
+        "Grécky jogurt na polevu",
+        "40 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C a malý plech vylož papierom na pečenie.",
+      "Zmiešaj múku, proteín, prášok do pečiva a polovicu erytritolu. Pridaj jogurt a vypracuj mäkké cesto.",
+      "Cesto rozvaľkaj medzi dvoma papiermi na tenší obdĺžnik. Potri jablkovým pyré a posyp zvyšným erytritolom zmiešaným so škoricou.",
+      "Zroluj, nakrájaj na 8 malých slimáčikov a ulož na plech.",
+      "Peč približne 12–15 minút, kým sú pevné a jemne zlatisté. Neprepekaj ich.",
+      "Jogurt premiešaj s vanilkou a tenkou vrstvou ozdob mierne vychladnuté slimáčiky."
+    ],
+    "source": "SAVOR – odľahčená proteínová verzia mini slimáčikov",
+    "yieldCount": 8,
+    "yieldUnit": "mini slimáčikov",
+    "portionGrams": 0,
+    "batchWeight": 0,
+    "nutritionStatus": "Orientačný odhad približne 110 kcal na kus."
+  },
+  {
+    "id": "savor-mini-lemon-poppy-protein-muffins",
+    "name": "Citrónovo-makové proteínové mini muffiny",
+    "kcal": 105,
+    "p": 7,
+    "c": 13,
+    "f": 3,
+    "time": 25,
+    "tag": "Pečenie",
+    "cats": [
+      "Sladké jedlá",
+      "Pečenie",
+      "Muffiny",
+      "Mini dezerty",
+      "High Protein"
+    ],
+    "img": "https://www.sidechef.com/recipe/de36fc08-2c57-4840-b90b-401be34b16c1.jpg",
+    "photo": "SideChef · Glazed Lemon Poppyseed Mini Muffins",
+    "sourceUrl": "https://www.sidechef.com/recipes/3836/glazed_lemon_poppyseed_mini_muffins/",
+    "desc": "Nadýchané mini muffiny s citrónovou kôrou, šťavou a makom. Jemná citrónová jogurtová poleva im dodá sviežosť bez toho, aby boli presladené.",
+    "ingredients": [
+      [
+        "Jemná špaldová múka",
+        "70 g"
+      ],
+      [
+        "Vanilkový srvátkový proteín",
+        "25 g"
+      ],
+      [
+        "Biely grécky jogurt 0–2 %",
+        "70 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Mlieko",
+        "25 ml"
+      ],
+      [
+        "Erytritol",
+        "25 g"
+      ],
+      [
+        "Mak",
+        "8 g"
+      ],
+      [
+        "Citrónová šťava",
+        "15 ml"
+      ],
+      [
+        "Citrónová kôra",
+        "z 1/2 citróna"
+      ],
+      [
+        "Prášok do pečiva",
+        "3 g"
+      ],
+      [
+        "Jogurt na polevu",
+        "25 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 175 °C a formu na 8 mini muffinov vylož papierovými košíčkami.",
+      "V miske premiešaj múku, proteín, mak, erytritol a prášok do pečiva.",
+      "Pridaj jogurt, vajce, mlieko, citrónovú šťavu a kôru. Krátko premiešaj, len kým sa suroviny spoja.",
+      "Cesto rozdeľ do košíčkov približne do dvoch tretín. Peč 11–14 minút, kým špajľa vyjde čistá.",
+      "Po vychladnutí ozdob tenkou vrstvou jogurtu premiešaného s trochou citrónovej kôry."
+    ],
+    "source": "SAVOR – vlastná odľahčená proteínová verzia",
+    "yieldCount": 8,
+    "yieldUnit": "mini muffinov",
+    "portionGrams": 0,
+    "batchWeight": 0,
+    "nutritionStatus": "Orientačný odhad približne 105 kcal na mini muffin."
+  },
+  {
+    "id": "savor-mini-protein-tiramisu-cups",
+    "name": "Mini proteínové tiramisu poháriky",
+    "kcal": 110,
+    "p": 9,
+    "c": 13,
+    "f": 2,
+    "time": 20,
+    "tag": "Dezerty",
+    "cats": [
+      "Sladké jedlá",
+      "Dezerty",
+      "Tiramisu",
+      "Mini dezerty",
+      "High Protein",
+      "Bez pečenia"
+    ],
+    "img": "https://www.bakedbyclaire.com/img/Tiramisu%20Dessert%20Cups_hu_b65efc6a9889fe95.png",
+    "photo": "Baked by Claire · Tiramisu Dessert Cups",
+    "sourceUrl": "https://www.bakedbyclaire.com/blog/easy-and-delicious-tiramisu-cups/",
+    "desc": "Malé vrstvené poháriky s kávou nasiaknutými piškótami a ľahkým vanilkovo-tvarohovým krémom, zakončené kakaom. Tiramisu chuť v praktickej mini porcii.",
+    "ingredients": [
+      [
+        "Dlhé piškóty",
+        "24 g"
+      ],
+      [
+        "Silná vychladnutá káva",
+        "50 ml"
+      ],
+      [
+        "Polotučný jemný tvaroh",
+        "100 g"
+      ],
+      [
+        "Biely grécky jogurt 0–2 %",
+        "60 g"
+      ],
+      [
+        "Vanilkový srvátkový proteín",
+        "15 g"
+      ],
+      [
+        "Erytritol alebo stévia",
+        "podľa chuti"
+      ],
+      [
+        "Prírodné kakao",
+        "3 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Tvaroh premiešaj s jogurtom, proteínom, sladidlom a vanilkou do hladkého krému.",
+      "Piškóty nalám na malé kúsky a krátko ich namáčaj vo vychladnutej káve.",
+      "Do 4 malých pohárikov rozdeľ vrstvu piškót, potom krém. Vrstvy zopakuj podľa výšky pohárikov.",
+      "Povrch popráš kakaom a nechaj aspoň 1 hodinu odležať v chladničke."
+    ],
+    "source": "SAVOR – odľahčená proteínová úprava tiramisu",
+    "yieldCount": 4,
+    "yieldUnit": "mini pohárikov",
+    "portionGrams": 0,
+    "batchWeight": 0,
+    "nutritionStatus": "Orientačný odhad približne 110 kcal na pohárik."
+  },
+  {
+    "id": "savor-chicken-stuffed-zucchini-boats",
+    "name": "Kuracie cuketové lodičky s paradajkami a mozzarellou",
+    "kcal": 335,
+    "p": 39,
+    "c": 19,
+    "f": 11,
+    "time": 40,
+    "tag": "Obedy a večere",
+    "cats": [
+      "Slané jedlá",
+      "Obed",
+      "Večera",
+      "High Protein",
+      "Talianska kuchyňa",
+      "Low Carb"
+    ],
+    "img": "https://feelgoodfoodie.net/wp-content/uploads/2022/10/Stuffed-Zucchini-Boats-10-500x500.jpg",
+    "photo": "Feel Good Foodie · Stuffed Zucchini Boats",
+    "sourceUrl": "https://feelgoodfoodie.net/recipe/stuffed-zucchini-boats/",
+    "desc": "Polovice cukety plnené šťavnatým kuracím mäsom v paradajkovej omáčke, zapečené s trochou mozzarelly a parmezánu. Chutia ako ľahšia verzia talianskej zapekanej večere.",
+    "ingredients": [
+      [
+        "Cuketa",
+        "300 g"
+      ],
+      [
+        "Kuracie prsia, surové",
+        "130 g"
+      ],
+      [
+        "Passata",
+        "100 g"
+      ],
+      [
+        "Light mozzarella",
+        "25 g"
+      ],
+      [
+        "Parmezán",
+        "8 g"
+      ],
+      [
+        "Olivový olej",
+        "4 g"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Talianske bylinky",
+        "1 g"
+      ],
+      [
+        "Čerstvá bazalka",
+        "podľa chuti"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 200 °C. Cuketu pozdĺžne rozrež, lyžičkou vydlab časť stredu a vnútro nasekaj.",
+      "Polovice cukety predpeč reznou stranou nahor približne 10–12 minút.",
+      "Kuracie mäso nakrájaj nadrobno. Na panvici zohrej olej, opeč mäso s cesnakom, pridaj nasekaný stred cukety, passatu a bylinky. Krátko podus, kým je mäso hotové.",
+      "Zmes rozdeľ do cuketových lodičiek, posyp mozzarellou a parmezánom.",
+      "Zapeč ďalších 8–10 minút, kým sa syr roztopí. Dokonči čerstvou bazalkou."
+    ],
+    "source": "SAVOR – ľahšia úprava receptu Feel Good Foodie",
+    "yieldCount": 1,
+    "yieldUnit": "porcia (2 plnené polovice)",
+    "portionGrams": 0,
+    "batchWeight": 0,
+    "nutritionStatus": "Orientačný odhad približne 335 kcal na porciu podľa uvedených gramáží."
+  },
+  {
+    "id": "savor-baked-zucchini-feta-fritters-tzatziki",
+    "name": "Pečené cuketovo-fetové placky s mätovým tzatziki",
+    "kcal": 315,
+    "p": 23,
+    "c": 18,
+    "f": 16,
+    "time": 40,
+    "tag": "Obedy a večere",
+    "cats": [
+      "Slané jedlá",
+      "Obed",
+      "Večera",
+      "Vegetariánske",
+      "Grécka kuchyňa",
+      "High Protein"
+    ],
+    "img": "https://dietitianmade.net/images/dietitianmade-zucchini-feta-fritters.jpg",
+    "photo": "Dietitian Made · Baked Zucchini & Feta Fritters",
+    "sourceUrl": "https://dietitianmade.net/recipe-zucchini-feta-fritters",
+    "desc": "Zlatisté placky z cukety, slanej fety, vajíčka a čerstvých byliniek, pečené namiesto vyprážania. Podávajú sa s hustým cesnakovo-mätovým tzatziki a citrónom.",
+    "ingredients": [
+      [
+        "Cuketa, nastrúhaná a vyžmýkaná",
+        "220 g"
+      ],
+      [
+        "Light feta",
+        "45 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Ovsená múka",
+        "20 g"
+      ],
+      [
+        "Cibuľa",
+        "20 g"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Kôpor",
+        "5 g"
+      ],
+      [
+        "Mäta",
+        "3 g"
+      ],
+      [
+        "Grécky jogurt 0–2 %",
+        "100 g"
+      ],
+      [
+        "Uhorka",
+        "50 g"
+      ],
+      [
+        "Cesnak",
+        "1/2 strúčika"
+      ],
+      [
+        "Citrónová šťava",
+        "10 ml"
+      ],
+      [
+        "Soľ a korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 200 °C a plech vylož papierom na pečenie. Nastrúhanú cuketu osoľ, nechaj 10 minút postáť a potom ju dôkladne vyžmýkaj v čistej utierke.",
+      "Cuketu zmiešaj s rozdrobenou fetou, vajcom, ovsenou múkou, cibuľou a nasekanými bylinkami.",
+      "Vytvaruj 6 menších placiek, potri alebo jemne postriekaj olejom a peč 20–24 minút. V polovici ich opatrne otoč.",
+      "Na tzatziki nastrúhaj uhorku a vytlač z nej prebytočnú vodu. Zmiešaj ju s jogurtom, cesnakom, citrónovou šťavou a mätou.",
+      "Podávaj 3 placky na porciu s polovicou pripraveného tzatziki."
+    ],
+    "source": "SAVOR – odľahčená úprava pečených cuketovo-fetových placiek",
+    "yieldCount": 2,
+    "yieldUnit": "porcie",
+    "portionGrams": 0,
+    "batchWeight": 0,
+    "nutritionStatus": "Orientačný odhad približne 315 kcal na porciu (3 placky s tzatziki)."
+  },
+  {
+    "id": "savor-greek-chicken-meatballs-lemon-yogurt",
+    "name": "Grécke kuracie guľky s citrónovým jogurtovým dipom",
+    "kcal": 365,
+    "p": 40,
+    "c": 18,
+    "f": 13,
+    "time": 35,
+    "tag": "Obedy a večere",
+    "cats": [
+      "Slané jedlá",
+      "Obed",
+      "Večera",
+      "High Protein",
+      "Grécka kuchyňa",
+      "Air fryer"
+    ],
+    "img": "https://loveablelemons.com/wp-content/uploads/2026/08/Greek-Chicken-meatballs-6.jpg",
+    "photo": "Loveable Lemons · Greek Chicken Meatballs",
+    "sourceUrl": "https://loveablelemons.com/greek-chicken-meatballs/",
+    "desc": "Šťavnaté kuracie guľky s fetou, citrónovou kôrou, oreganom a petržlenovou vňaťou. Podávajú sa na sviežom cesnakovo-citrónovom jogurtovom dipe; skvelé aj do pity alebo šalátu.",
+    "ingredients": [
+      [
+        "Mleté kuracie mäso",
+        "140 g"
+      ],
+      [
+        "Light feta",
+        "20 g"
+      ],
+      [
+        "Panko strúhanka",
+        "15 g"
+      ],
+      [
+        "Vajce",
+        "20 g"
+      ],
+      [
+        "Citrónová kôra",
+        "1/2 citróna"
+      ],
+      [
+        "Oregano",
+        "1 g"
+      ],
+      [
+        "Petržlenová vňať",
+        "5 g"
+      ],
+      [
+        "Grécky jogurt 0–2 %",
+        "100 g"
+      ],
+      [
+        "Citrónová šťava",
+        "10 ml"
+      ],
+      [
+        "Kôpor",
+        "2 g"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 200 °C. V miske premiešaj vajce, panko, rozdrobenú fetu, citrónovú kôru, oregano a petržlen.",
+      "Pridaj mleté kuracie mäso a premiešaj len krátko, aby guľky zostali jemné. Vytvaruj 6–7 menších guliek.",
+      "Ulož ich na plech, jemne potri olejom a peč 18–22 minút, kým sú úplne prepečené.",
+      "Jogurt premiešaj s citrónovou šťavou, kôprom, soľou a korením.",
+      "Podávaj guľky na jogurtovom dipe s čerstvou zeleninou alebo malou porciou pita chleba."
+    ],
+    "source": "SAVOR – odľahčená úprava gréckych kuracích guliek",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 0,
+    "batchWeight": 0,
+    "nutritionStatus": "Orientačný odhad približne 365 kcal na porciu bez prílohy."
   }
 ]
