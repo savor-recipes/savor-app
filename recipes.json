@@ -25367,7 +25367,7 @@
       "High Protein",
       "Grécka kuchyňa"
     ],
-    "sourceUrl": "https://www.themediterraneandish.com/chicken-souvlaki/",
+    "sourceUrl": "https://www.themediterraneandish.com/chicken-gyro-recipe/",
     "source": "SAVOR – ľahšia gyros pita inšpirovaná gréckym souvlaki",
     "desc": "Korenisté kúsky kuracieho mäsa, svieže tzatziki, paradajka a červená cibuľa v mäkkej domácej pite. Mäso sa opečie do chrumkava na okrajoch.",
     "yieldCount": 2,
@@ -25421,7 +25421,9 @@
       "Jogurt zmiešaj s nastrúhanou a vyžmýkanou uhorkou, cesnakom, citrónom a soľou. Nechaj chvíľu odležať.",
       "Mäso opeč na rozpálenej panvici alebo v teplovzdušnej fritéze pri 190 °C približne 10–12 minút, podľa veľkosti kúskov.",
       "Pitu krátko nahrej, naplň mäsom, tzatziki, paradajkou a cibuľou."
-    ]
+    ],
+    "img": "https://www.themediterraneandish.com/wp-content/uploads/2025/05/TMD-Chicken-Gyro-Leads-01.jpg",
+    "photo": "The Mediterranean Dish · Chicken Gyros, photo Ali Redmond"
   },
   {
     "id": "savor-gochujang-tofu-noodles-light",
@@ -25680,7 +25682,7 @@
       "Air fryer",
       "Low Calorie"
     ],
-    "sourceUrl": "https://www.eatingwell.com/",
+    "sourceUrl": "https://kirbiecravings.com/parmesan-cauliflower-bites/",
     "source": "SAVOR – pečené karfiolové kúsky",
     "desc": "Malé karfiolové ružičky v tenkej parmezánovej kruste, upečené do chrumkava a podávané s cesnakovým jogurtovým dipom.",
     "yieldCount": 2,
@@ -25731,7 +25733,9 @@
       "Ružičky namáčaj vo vajci a obaľ v syrovej zmesi. Rozlož na plech alebo do koša air fryera.",
       "Peč pri 200 °C približne 18–22 minút, v polovici otoč, kým sú okraje zlaté.",
       "Jogurt zmiešaj s citrónom, soľou a cesnakom. Podávaj spolu."
-    ]
+    ],
+    "img": "https://lh3.googleusercontent.com/-pMXWi912npI/VDOKVeG-QWI/AAAAAAAEwlI/SCzmHhoz2As/s800/crispy-parmesan-cauliflower-bites-11.jpg",
+    "photo": "Kirbie's Cravings · Parmesan Cauliflower Bites"
   },
   {
     "id": "savor-mini-cottage-spinach-muffins",
@@ -26963,8 +26967,10 @@
     "portionGrams": 25,
     "batchWeight": 300,
     "source": "SAVOR – domáce talianske grissini",
-    "sourceUrl": "https://www.giallozafferano.com/recipes/Grissini-breadsticks.html",
-    "nutritionStatus": "Orientačný odhad na 1 tyčinku; závisí od hrúbky a dĺžky vyvaľkania."
+    "sourceUrl": "https://www.flourarrangements.org/2016/02/grissini-recipe/",
+    "nutritionStatus": "Orientačný odhad na 1 tyčinku; závisí od hrúbky a dĺžky vyvaľkania.",
+    "img": "https://www.flourarrangements.org/wp-content/uploads/2016/02/Garlic-and-Rosemary-Grissini-20.jpg",
+    "photo": "Flour Arrangements · Garlic and Rosemary Grissini, photo Suzanne Cowden"
   },
   {
     "id": "savor-yogurt-parmesan-breadsticks",
