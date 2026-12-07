@@ -25270,5 +25270,1482 @@
     "sourceUrl": "https://www.rohlik.cz/chef/475-houskovy-knedlik",
     "nutritionStatus": "Orientačný odhad na 100 g hotovej knedle; výsledná hmotnosť a kcal sa môžu mierne líšiť podľa odparenia vody a použitého pečiva.",
     "photo": "Rohlík.cz · tradičný český žemľový knedlík"
+  },
+  {
+    "id": "savor-french-onion-chicken",
+    "name": "Francúzske cibuľové kura s roztopeným syrom",
+    "kcal": 365,
+    "p": 43,
+    "c": 17,
+    "f": 14,
+    "time": 45,
+    "tag": "Comfort food",
+    "cats": [
+      "Obed",
+      "Večera",
+      "High Protein",
+      "Francúzska kuchyňa"
+    ],
+    "img": "https://www.savoryonline.com/app/uploads/recipes/211777/french-onion-chicken.jpg",
+    "photo": "Savory Online · French Onion Chicken",
+    "sourceUrl": "https://www.skinnytaste.com/french-onion-chicken/",
+    "source": "Inšpirované Skinnytaste – French Onion Chicken",
+    "desc": "Šťavnaté kuracie prsia pod vrstvou pomaly karamelizovanej cibule, tymianu a roztopeného syra. Chuť francúzskej cibuľačky v sýtom hlavnom jedle.",
+    "yieldCount": 2,
+    "yieldUnit": "porcie",
+    "portionGrams": 330,
+    "batchWeight": 660,
+    "ingredients": [
+      [
+        "Kuracie prsia",
+        "300 g"
+      ],
+      [
+        "Žltá cibuľa",
+        "300 g"
+      ],
+      [
+        "Olej",
+        "5 g"
+      ],
+      [
+        "Hovädzí vývar",
+        "120 ml"
+      ],
+      [
+        "Balzamikový ocot",
+        "8 ml"
+      ],
+      [
+        "Dijonská horčica",
+        "8 g"
+      ],
+      [
+        "Light mozzarella alebo ementál",
+        "60 g"
+      ],
+      [
+        "Tymián",
+        "1 ČL"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Kukuričný škrob",
+        "5 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Cibuľu nakrájaj na tenké pásiky. Na panvici zohrej olej, pridaj cibuľu a na miernom ohni ju pomaly opekaj 18–22 minút. Ak sa prichytáva, pridávaj po lyžiciach vodu.",
+      "Kuracie prsia osoľ, okoreň a opeč z oboch strán dozlatista. Odlož bokom.",
+      "K cibuli pridaj cesnak, tymian, balzamikový ocot, horčicu a vývar. V troche studenej vody rozmiešaj škrob a vmiešaj do omáčky.",
+      "Vráť kura do panvice, prikry a dovar, kým je úplne prepečené. Posyp syrom a nechaj pod pokrievkou roztopiť.",
+      "Rozdeľ na dve porcie a podávaj so šalátom, zemiakmi alebo domácou pitou."
+    ]
+  },
+  {
+    "id": "savor-crispy-chicken-gyros-pita",
+    "name": "Chrumkavý chicken gyros v domácej pite",
+    "kcal": 395,
+    "p": 39,
+    "c": 39,
+    "f": 9,
+    "time": 35,
+    "tag": "Grécka kuchyňa",
+    "cats": [
+      "Obed",
+      "Večera",
+      "High Protein",
+      "Grécka kuchyňa"
+    ],
+    "img": "https://www.themediterraneandish.com/wp-content/uploads/2023/02/chicken-souvlaki-recipe-8.jpg",
+    "photo": "The Mediterranean Dish · Chicken Souvlaki",
+    "sourceUrl": "https://www.themediterraneandish.com/chicken-souvlaki/",
+    "source": "SAVOR – ľahšia gyros pita inšpirovaná gréckym souvlaki",
+    "desc": "Korenisté kúsky kuracieho mäsa, svieže tzatziki, paradajka a červená cibuľa v mäkkej domácej pite. Mäso sa opečie do chrumkava na okrajoch.",
+    "yieldCount": 2,
+    "yieldUnit": "porcie",
+    "portionGrams": 300,
+    "batchWeight": 600,
+    "ingredients": [
+      [
+        "Kuracie prsia",
+        "260 g"
+      ],
+      [
+        "Domáca proteínová pita",
+        "2 ks (po 60 g)"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "100 g"
+      ],
+      [
+        "Uhorka",
+        "70 g"
+      ],
+      [
+        "Paradajka",
+        "100 g"
+      ],
+      [
+        "Červená cibuľa",
+        "35 g"
+      ],
+      [
+        "Olivový olej",
+        "5 g"
+      ],
+      [
+        "Citrónová šťava",
+        "10 ml"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Oregano, sladká paprika, rímska rasca",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Kuracie mäso nakrájaj na tenké kúsky a premiešaj s olejom, citrónom, oreganom, paprikou, rascou, soľou a cesnakom.",
+      "Jogurt zmiešaj s nastrúhanou a vyžmýkanou uhorkou, cesnakom, citrónom a soľou. Nechaj chvíľu odležať.",
+      "Mäso opeč na rozpálenej panvici alebo v teplovzdušnej fritéze pri 190 °C približne 10–12 minút, podľa veľkosti kúskov.",
+      "Pitu krátko nahrej, naplň mäsom, tzatziki, paradajkou a cibuľou."
+    ]
+  },
+  {
+    "id": "savor-gochujang-tofu-noodles-light",
+    "name": "Pikantné gochujang tofu rezance so zeleninou",
+    "kcal": 390,
+    "p": 25,
+    "c": 48,
+    "f": 11,
+    "time": 30,
+    "tag": "Ázijská kuchyňa",
+    "cats": [
+      "Obed",
+      "Večera",
+      "Vegetariánske",
+      "High Protein",
+      "Ázijská kuchyňa"
+    ],
+    "img": "https://media-public.clove.kitchen/MEBiE6i-Zaw/media_file/RA/BN/v0.webp",
+    "photo": "Clove Kitchen · Tofu Gochujang Noodles",
+    "sourceUrl": "https://clove.kitchen/recipes/tofu-noodles-gochujang-RCBiE9sHXNs",
+    "source": "Upravené podľa Clove Kitchen – Tofu Gochujang Noodles",
+    "desc": "Chrumkavé tofu a rezance obalené v sladko-pikantnej gochujang omáčke. Veľa zeleniny, sezam a jarná cibuľka.",
+    "yieldCount": 2,
+    "yieldUnit": "porcie",
+    "portionGrams": 380,
+    "batchWeight": 760,
+    "ingredients": [
+      [
+        "Pevné tofu",
+        "180 g"
+      ],
+      [
+        "Suché vaječné alebo ryžové rezance",
+        "100 g"
+      ],
+      [
+        "Brokolica",
+        "180 g"
+      ],
+      [
+        "Mrkva",
+        "80 g"
+      ],
+      [
+        "Šampiňóny",
+        "100 g"
+      ],
+      [
+        "Gochujang pasta",
+        "20 g"
+      ],
+      [
+        "Sójová omáčka so zníženým obsahom soli",
+        "15 ml"
+      ],
+      [
+        "Ryžový ocot",
+        "10 ml"
+      ],
+      [
+        "Med",
+        "8 g"
+      ],
+      [
+        "Sezamový olej",
+        "4 g"
+      ],
+      [
+        "Kukuričný škrob",
+        "8 g"
+      ],
+      [
+        "Sezam",
+        "5 g"
+      ],
+      [
+        "Jarná cibuľka",
+        "20 g"
+      ]
+    ],
+    "steps": [
+      "Tofu osušíš, nakrájaj na kocky a obaľ v kukuričnom škrobe. Opeč na nepriľnavej panvici alebo v air fryeri dozlatista.",
+      "Rezance uvar podľa návodu. Brokolicu krátko spar alebo pridaj do vody k rezancom na posledné 2 minúty.",
+      "Zmiešaj gochujang, sójovú omáčku, ocot, med, sezamový olej a 2 lyžice vody.",
+      "Na panvici opeč mrkvu a huby, pridaj brokolicu, tofu a rezance. Zalej omáčkou a premiešaj, kým sa všetko obalí.",
+      "Podávaj s jarnou cibuľkou a sezamom."
+    ]
+  },
+  {
+    "id": "savor-greek-gigantes-feta",
+    "name": "Grécke gigantes v paradajkovej omáčke s fetou",
+    "kcal": 355,
+    "p": 19,
+    "c": 48,
+    "f": 10,
+    "time": 55,
+    "tag": "Grécka kuchyňa",
+    "cats": [
+      "Obed",
+      "Večera",
+      "Vegetariánske",
+      "Grécka kuchyňa"
+    ],
+    "img": "https://cupofyum.com/uploads/images/000/100/646/100646-gigantes-plaki-greek-baked-beans-c9acfbbc6e65238948a74bc71d765134.jpg",
+    "photo": "Cup of Yum · Gigantes Plaki",
+    "sourceUrl": "https://cupofyum.com/recipes/gigantes-plaki-greek-baked-beans",
+    "source": "Inšpirované gréckym jedlom Gigantes Plaki",
+    "desc": "Veľká biela fazuľa pomaly pečená v paradajkovej omáčke s cesnakom, mrkvou, zelerom a oreganom. Na záver feta, petržlen a citrón.",
+    "yieldCount": 2,
+    "yieldUnit": "porcie",
+    "portionGrams": 360,
+    "batchWeight": 720,
+    "ingredients": [
+      [
+        "Uvarená veľká biela fazuľa (gigantes alebo maslová)",
+        "300 g"
+      ],
+      [
+        "Krájané paradajky z konzervy",
+        "250 g"
+      ],
+      [
+        "Červená cibuľa",
+        "70 g"
+      ],
+      [
+        "Mrkva",
+        "60 g"
+      ],
+      [
+        "Zeler",
+        "40 g"
+      ],
+      [
+        "Cesnak",
+        "2 strúčiky"
+      ],
+      [
+        "Olivový olej",
+        "8 g"
+      ],
+      [
+        "Light feta",
+        "50 g"
+      ],
+      [
+        "Zeleninový vývar",
+        "80 ml"
+      ],
+      [
+        "Oregano, bobkový list, chilli",
+        "podľa chuti"
+      ],
+      [
+        "Petržlenová vňať a citrón",
+        "na dokončenie"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 190 °C. Cibuľu, mrkvu a zeler nakrájaj nadrobno a na oleji ich 5 minút restuj.",
+      "Pridaj cesnak, oregano a chilli. Vlej paradajky a vývar, osoľ a nechaj 5 minút prebublať.",
+      "Vmiešaj uvarenú fazuľu, prelož do zapekacej nádoby a peč 25–30 minút, kým omáčka zhustne.",
+      "Rozdeľ na dve porcie, posyp rozdrobenou fetou, petržlenom a trochou citrónovej kôry."
+    ]
+  },
+  {
+    "id": "savor-light-pesto-chicken-gnocchi",
+    "name": "Krémové pesto gnocchi s kuracím mäsom a špenátom",
+    "kcal": 410,
+    "p": 36,
+    "c": 43,
+    "f": 12,
+    "time": 25,
+    "tag": "Talianska kuchyňa",
+    "cats": [
+      "Obed",
+      "Večera",
+      "High Protein",
+      "Talianska kuchyňa"
+    ],
+    "img": "https://hips.hearstapps.com/hmg-prod/images/delish-221129-creamypestobakedgnocchichickenskillet-095-ls-1670270390.jpg?crop=0.6668181818181819xw%3A1xh%3Bcenter%2Ctop",
+    "photo": "Delish · Creamy Pesto Baked Gnocchi & Chicken Skillet",
+    "sourceUrl": "https://www.delish.com/cooking/recipe-ideas/g70485060/gnocchi-recipes/",
+    "source": "SAVOR – ľahšia verzia krémových pesto gnocchi",
+    "desc": "Zemiakové gnocchi v ľahkej bazalkovo-jogurtovej omáčke s kuracím mäsom, špenátom a cherry paradajkami.",
+    "yieldCount": 2,
+    "yieldUnit": "porcie",
+    "portionGrams": 390,
+    "batchWeight": 780,
+    "ingredients": [
+      [
+        "Zemiakové gnocchi",
+        "250 g"
+      ],
+      [
+        "Kuracie prsia",
+        "220 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "100 g"
+      ],
+      [
+        "Bazalkové pesto",
+        "25 g"
+      ],
+      [
+        "Baby špenát",
+        "70 g"
+      ],
+      [
+        "Cherry paradajky",
+        "100 g"
+      ],
+      [
+        "Parmezán",
+        "15 g"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Olivový olej",
+        "4 g"
+      ],
+      [
+        "Voda z varenia gnocchi",
+        "40 ml"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Kuracie mäso nakrájaj na kúsky, osoľ a okoreň. Opeč na oleji dozlatista a odlož bokom.",
+      "Gnocchi uvar podľa návodu alebo opeč na panvici podľa typu. Odlož si trochu vody z varenia.",
+      "V panvici krátko rozvoňaj cesnak, pridaj paradajky a špenát. Keď špenát zvädne, vmiešaj pesto a vodu z gnocchi.",
+      "Stiahni plameň a vmiešaj jogurt, aby sa omáčka nezrazila. Vráť kuracie mäso a gnocchi.",
+      "Posyp parmezánom a podávaj."
+    ]
+  },
+  {
+    "id": "savor-parmesan-cauliflower-bites",
+    "name": "Chrumkavé parmezánové karfiolové kúsky s dipom",
+    "kcal": 145,
+    "p": 9,
+    "c": 14,
+    "f": 6,
+    "time": 35,
+    "tag": "Slané snacky",
+    "cats": [
+      "Snacky",
+      "Vegetariánske",
+      "Air fryer",
+      "Low Calorie"
+    ],
+    "img": "https://www.eatingwell.com/thmb/3XGgJrK0c0Xf9fZrH4wT1w4e0jM=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/parmesan-cauliflower-bites-2000-6a1d3f0c1e8e4c9f9e6d9f9c.jpg",
+    "photo": "Ilustračná fotografia pečeného karfiolu s parmezánom",
+    "sourceUrl": "https://www.eatingwell.com/",
+    "source": "SAVOR – pečené karfiolové kúsky",
+    "desc": "Malé karfiolové ružičky v tenkej parmezánovej kruste, upečené do chrumkava a podávané s cesnakovým jogurtovým dipom.",
+    "yieldCount": 2,
+    "yieldUnit": "porcie",
+    "portionGrams": 180,
+    "batchWeight": 360,
+    "ingredients": [
+      [
+        "Karfiol",
+        "250 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Strúhaný parmezán",
+        "20 g"
+      ],
+      [
+        "Panko strúhanka",
+        "15 g"
+      ],
+      [
+        "Údená paprika",
+        "1/2 ČL"
+      ],
+      [
+        "Cesnakový prášok",
+        "1/2 ČL"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "60 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ],
+      [
+        "Soľ a korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Karfiol rozdeľ na malé ružičky a dôkladne osušíš.",
+      "Vajce rozšľahaj. Panko zmiešaj s parmezánom, paprikou a cesnakom.",
+      "Ružičky namáčaj vo vajci a obaľ v syrovej zmesi. Rozlož na plech alebo do koša air fryera.",
+      "Peč pri 200 °C približne 18–22 minút, v polovici otoč, kým sú okraje zlaté.",
+      "Jogurt zmiešaj s citrónom, soľou a cesnakom. Podávaj spolu."
+    ]
+  },
+  {
+    "id": "savor-mini-cottage-spinach-muffins",
+    "name": "Mini cottage muffiny so špenátom, fetou a paradajkami",
+    "kcal": 92,
+    "p": 8,
+    "c": 6,
+    "f": 4,
+    "time": 30,
+    "tag": "Slané snacky",
+    "cats": [
+      "Snacky",
+      "High Protein",
+      "Meal prep",
+      "Vegetariánske"
+    ],
+    "img": "https://cdn.cookingwells.com/images/featured_image_row_3_6db74b89-09.jpg",
+    "photo": "Cooking Wells · Savory Spinach Feta Muffins",
+    "sourceUrl": "https://cookingwells.com/savory-spinach-feta-muffins-flavorful-and-easy-recipe/",
+    "source": "SAVOR – mini proteínové slané muffiny",
+    "desc": "Vláčne malé muffiny z cottage syra, vajíčka a špenátu so slanou fetou a kúskami sušených paradajok. Výborné aj studené do školy.",
+    "yieldCount": 8,
+    "yieldUnit": "mini muffiny",
+    "portionGrams": 45,
+    "batchWeight": 360,
+    "ingredients": [
+      [
+        "Cottage cheese",
+        "150 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Vaječné bielky",
+        "60 g"
+      ],
+      [
+        "Špaldová múka",
+        "55 g"
+      ],
+      [
+        "Light feta",
+        "35 g"
+      ],
+      [
+        "Baby špenát",
+        "50 g"
+      ],
+      [
+        "Sušené paradajky v oleji, osušené",
+        "20 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "4 g"
+      ],
+      [
+        "Oregano, čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C a priprav 8 mini muffinových košíčkov.",
+      "Cottage rozmixuj s vajcom a bielkami. Primiešaj múku a prášok do pečiva.",
+      "Vmiešaj nasekaný špenát, nadrobno nakrájané sušené paradajky, fetu a oregano.",
+      "Rozdeľ do formičiek a peč 18–22 minút, kým povrch spevnie a zozlatne.",
+      "Nechaj 5 minút vychladnúť. Uchovávaj v chladničke."
+    ]
+  },
+  {
+    "id": "savor-baked-rice-paper-dumplings",
+    "name": "Chrumkavé ryžové taštičky s tofu a zeleninou",
+    "kcal": 165,
+    "p": 10,
+    "c": 20,
+    "f": 5,
+    "time": 35,
+    "tag": "Slané snacky",
+    "cats": [
+      "Snacky",
+      "Ázijská kuchyňa",
+      "Vegetariánske",
+      "Air fryer"
+    ],
+    "img": "https://res.cloudinary.com/dd27yihoo/image/upload/v1714002412/t0wmzn0fopeogvzbawu0.webp",
+    "photo": "drvegan · Baked Rice Paper Dumplings",
+    "sourceUrl": "https://www.provecho.bio/%40drvegan/dumplings-de-papel-de-arroz-horneados-baked-rice-paper-dumplings",
+    "source": "Inšpirované pečenými ryžovými taštičkami",
+    "desc": "Chrumkavé ryžové papieriky plnené tofu, hubami, mrkvou a kapustou. Podávajú sa s pikantným sójovo-limetkovým dipom.",
+    "yieldCount": 4,
+    "yieldUnit": "porcie po 2 taštičky",
+    "portionGrams": 150,
+    "batchWeight": 600,
+    "ingredients": [
+      [
+        "Ryžový papier",
+        "8 plátkov"
+      ],
+      [
+        "Pevné tofu",
+        "120 g"
+      ],
+      [
+        "Kapusta",
+        "100 g"
+      ],
+      [
+        "Mrkva",
+        "60 g"
+      ],
+      [
+        "Šampiňóny",
+        "80 g"
+      ],
+      [
+        "Sójová omáčka",
+        "15 ml"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Zázvor",
+        "5 g"
+      ],
+      [
+        "Sezamový olej",
+        "4 g"
+      ],
+      [
+        "Sladká chilli omáčka",
+        "15 g"
+      ],
+      [
+        "Limeta",
+        "1/2 ks"
+      ]
+    ],
+    "steps": [
+      "Tofu rozdrob a na suchej panvici ho opeč, aby sa odparila voda. Pridaj nadrobno nakrájané huby, kapustu a mrkvu.",
+      "Pridaj cesnak, zázvor a sójovú omáčku. Restuj, kým zelenina zmäkne, potom nechaj plnku vychladnúť.",
+      "Ryžový papier krátko namoč do vlažnej vody. Na každý plátok daj časť plnky a zabaľ do pevnej taštičky; podľa potreby použi dva plátky na jednu taštičku.",
+      "Povrch jemne potri olejom a peč v air fryeri pri 190 °C 8–10 minút alebo v rúre pri 200 °C približne 15 minút, otoč v polovici.",
+      "Chilli omáčku zmiešaj s limetkovou šťavou a trochou vody. Podávaj 2 taštičky na porciu."
+    ]
+  },
+  {
+    "id": "savor-tomato-mozzarella-pesto-pinwheels",
+    "name": "Paradajkovo-mozzarellové slimáky s pestom",
+    "kcal": 118,
+    "p": 5,
+    "c": 13,
+    "f": 5,
+    "time": 30,
+    "tag": "Slané snacky",
+    "cats": [
+      "Snacky",
+      "Talianska kuchyňa",
+      "Vegetariánske"
+    ],
+    "img": "https://bakeplaysmile.com/wp-content/uploads/2022/06/Spinach-Feta-Pinwheels-1-4.jpg",
+    "photo": "Bake Play Smile · slané slimáky z lístkového cesta",
+    "sourceUrl": "https://bakeplaysmile.com/spinach-feta-pinwheels/",
+    "source": "SAVOR – paradajkovo-mozzarellová obmena slaných slimákov",
+    "desc": "Malé chrumkavé slimáky z tenkej vrstvy lístkového cesta s bazalkovým pestom, paradajkami a mozzarellou.",
+    "yieldCount": 10,
+    "yieldUnit": "slimákov",
+    "portionGrams": 35,
+    "batchWeight": 350,
+    "ingredients": [
+      [
+        "Lístkové cesto",
+        "150 g"
+      ],
+      [
+        "Bazalkové pesto",
+        "20 g"
+      ],
+      [
+        "Paradajkový pretlak",
+        "25 g"
+      ],
+      [
+        "Light mozzarella",
+        "70 g"
+      ],
+      [
+        "Cherry paradajky, bez semienok",
+        "50 g"
+      ],
+      [
+        "Sušené oregano",
+        "podľa chuti"
+      ],
+      [
+        "Vajce na potretie",
+        "trochu"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 190 °C. Cesto rozvaľkaj na tenký obdĺžnik.",
+      "Zmiešaj pesto s paradajkovým pretlakom a natri tenkú vrstvu na cesto. Nechaj okraje voľné.",
+      "Posyp nastrúhanou mozzarellou, pridaj nadrobno nakrájané a osušené paradajky a oregano.",
+      "Cesto pevne zroluj, nakrájaj na 10 slimákov a ulož na plech reznou stranou nahor.",
+      "Potri vajcom a peč 15–18 minút dozlatista."
+    ]
+  },
+  {
+    "id": "savor-smoky-roasted-chickpeas",
+    "name": "Chrumkavý cícer s údenou paprikou a cesnakom",
+    "kcal": 135,
+    "p": 7,
+    "c": 20,
+    "f": 3,
+    "time": 40,
+    "tag": "Slané snacky",
+    "cats": [
+      "Snacky",
+      "Vegetariánske",
+      "Vegan",
+      "Low Calorie"
+    ],
+    "img": "https://metrochop.com/assets/images/1768662653821-qn4j5l0e.webp",
+    "photo": "MetroChop · Crispy Roasted Chickpeas",
+    "sourceUrl": "https://metrochop.com/recipes/crispy-chickpea-snack",
+    "source": "Inšpirované pečeným koreneným cícerom",
+    "desc": "Cícer upečený do chrumkava s údenou paprikou, rímskou rascou a cesnakom. Skvelý slaný snack aj chrumkavý topping na šaláty.",
+    "yieldCount": 2,
+    "yieldUnit": "porcie",
+    "portionGrams": 75,
+    "batchWeight": 150,
+    "ingredients": [
+      [
+        "Uvarený cícer, dobre osušený",
+        "240 g"
+      ],
+      [
+        "Olivový olej",
+        "5 g"
+      ],
+      [
+        "Údená paprika",
+        "1 ČL"
+      ],
+      [
+        "Rímska rasca",
+        "1/2 ČL"
+      ],
+      [
+        "Cesnakový prášok",
+        "1/2 ČL"
+      ],
+      [
+        "Kajenské korenie",
+        "štipka"
+      ],
+      [
+        "Soľ",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 200 °C. Cícer sceď, prepláchni a veľmi dôkladne osušíš; odstráň voľné šupky.",
+      "Premiešaj s olejom a koreninami. Rozlož v jednej vrstve na plech.",
+      "Peč 30–35 minút, každých 10 minút premiešaj. Po dopečení nechaj vychladnúť na plechu, aby ešte viac stvrdol.",
+      "Rozdeľ na dve porcie. Najchrumkavejší je v deň prípravy."
+    ]
+  },
+  {
+    "id": "savor-mini-tortilla-pizza-cups",
+    "name": "Mini tortilla pizza košíčky so šunkou a mozzarellou",
+    "kcal": 88,
+    "p": 6,
+    "c": 9,
+    "f": 3,
+    "time": 25,
+    "tag": "Slané snacky",
+    "cats": [
+      "Snacky",
+      "High Protein",
+      "Meal prep"
+    ],
+    "img": "https://www.thehealthymaven.com/wp-content/uploads/2024/10/mini-tortilla-cups-17.jpg",
+    "photo": "The Healthy Maven · Mini Tortilla Pizza Cups",
+    "sourceUrl": "https://www.thehealthymaven.com/mini-tortilla-pizza-cups/",
+    "source": "Upravené podľa The Healthy Maven – Mini Tortilla Pizza Cups",
+    "desc": "Chrumkavé košíčky z tortilly plnené paradajkovou omáčkou, šunkou, mozzarellou a oreganom. Malé porcie, ktoré sa dobre pripravujú aj do zásoby.",
+    "yieldCount": 8,
+    "yieldUnit": "košíčkov",
+    "portionGrams": 35,
+    "batchWeight": 280,
+    "ingredients": [
+      [
+        "Celozrnná tortilla",
+        "1 veľká (60 g)"
+      ],
+      [
+        "Paradajková passata",
+        "70 g"
+      ],
+      [
+        "Kuracia alebo morčacia šunka",
+        "60 g"
+      ],
+      [
+        "Light mozzarella",
+        "45 g"
+      ],
+      [
+        "Kukurica",
+        "25 g"
+      ],
+      [
+        "Oregano",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 190 °C. Tortillu rozdeľ na 8 menších štvorcov alebo kruhov.",
+      "Kúsky vtlač do mini muffinovej formy tak, aby vytvorili košíčky.",
+      "Do každého daj trochu passaty, šunky, kukurice a mozzarelly. Posyp oreganom.",
+      "Peč 10–12 minút, kým okraje stuhnú a syr sa roztopí. Pred vybratím nechaj 2 minúty postáť."
+    ]
+  },
+  {
+    "id": "savor-mini-pistachio-raspberry-cheesecake-bites",
+    "name": "Mini pistáciovo-malinové cheesecake bites",
+    "kcal": 125,
+    "p": 7,
+    "c": 12,
+    "f": 6,
+    "time": 40,
+    "tag": "Mini dezerty",
+    "cats": [
+      "Sladké",
+      "Mini dezerty",
+      "High Protein"
+    ],
+    "img": "https://i.etsystatic.com/57457856/r/il/d71501/6693360171/il_1140xN.6693360171_pjv0.jpg",
+    "photo": "Fotografia pistáciovo-malinových mini cheesecake dezertov",
+    "sourceUrl": "https://www.etsy.com/listing/1860279572/pistachio-raspberry-cheesecake-domes-a",
+    "source": "SAVOR – ľahšie mini cheesecake košíčky",
+    "desc": "Malé krémové cheesecake sústa s malinovým stredom a tenkou pistáciovou vrstvou. Jemne sladké, svieže a porciované po jednom kúsku.",
+    "yieldCount": 8,
+    "yieldUnit": "mini cheesecake kúskov",
+    "portionGrams": 45,
+    "batchWeight": 360,
+    "ingredients": [
+      [
+        "Mleté ovsené vločky",
+        "35 g"
+      ],
+      [
+        "Jablkové pyré bez cukru",
+        "35 g"
+      ],
+      [
+        "Odtučnený tvaroh",
+        "180 g"
+      ],
+      [
+        "Light cream cheese",
+        "70 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Erytritol",
+        "25 g"
+      ],
+      [
+        "Pistáciový krém",
+        "18 g"
+      ],
+      [
+        "Maliny",
+        "70 g"
+      ],
+      [
+        "Kukuričný škrob",
+        "5 g"
+      ],
+      [
+        "Vanilka a citrónová kôra",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 160 °C. Ovsené vločky zmiešaj s jablkovým pyré a rozdeľ na dno 8 mini silikónových formičiek.",
+      "Tvaroh, cream cheese, vajce, erytritol, vanilku a škrob krátko premiešaj do hladkého krému.",
+      "Do stredu každého základu daj pár kúskov malín a zakry tvarohovým krémom.",
+      "Peč približne 18–20 minút, stred môže zostať jemne pružný. Nechaj vychladnúť a aspoň 2 hodiny chladiť.",
+      "Pistáciový krém zrieď kvapkou teplej vody a tenko ním ozdob vrch."
+    ]
+  },
+  {
+    "id": "savor-mini-chocolate-orange-brownie-bites",
+    "name": "Mini čokoládovo-pomarančové brownie bites",
+    "kcal": 105,
+    "p": 5,
+    "c": 13,
+    "f": 4,
+    "time": 30,
+    "tag": "Mini dezerty",
+    "cats": [
+      "Sladké",
+      "Mini dezerty",
+      "Čokoládové"
+    ],
+    "img": "https://brokenovenbaking.com/wp-content/uploads/2022/02/mini-brownie-bites-12.jpg",
+    "photo": "Broken Oven Baking · Mini Brownie Bites",
+    "sourceUrl": "https://brokenovenbaking.com/mini-brownie-bites/",
+    "source": "SAVOR – proteínovejšia verzia mini brownie",
+    "desc": "Vláčne malé čokoládové brownie s pomarančovou kôrou a intenzívnou kakaovou chuťou. Bez suchej, drobivej textúry.",
+    "yieldCount": 8,
+    "yieldUnit": "brownie kúskov",
+    "portionGrams": 35,
+    "batchWeight": 280,
+    "ingredients": [
+      [
+        "Jablkové pyré bez cukru",
+        "70 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Odtučnený tvaroh",
+        "80 g"
+      ],
+      [
+        "Ovsená múka",
+        "45 g"
+      ],
+      [
+        "Kakao",
+        "18 g"
+      ],
+      [
+        "Čokoládový proteín",
+        "20 g"
+      ],
+      [
+        "Erytritol",
+        "25 g"
+      ],
+      [
+        "Horká čokoláda",
+        "15 g"
+      ],
+      [
+        "Pomarančová kôra",
+        "z 1/2 pomaranča"
+      ],
+      [
+        "Prášok do pečiva",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 175 °C a malú formu vystel papierom na pečenie.",
+      "Vajce zmiešaj s pyré, tvarohom a erytritolom. Pridaj ovsenú múku, kakao, proteín a prášok do pečiva.",
+      "Vmiešaj pomarančovú kôru a nasekanú čokoládu. Cesto bude husté.",
+      "Rozotri do formy a peč 14–17 minút. Stred má zostať vláčny, neprepekaj ho.",
+      "Po úplnom vychladnutí nakrájaj na 8 kúskov."
+    ]
+  },
+  {
+    "id": "savor-mini-apple-crisp-cheesecake-bites",
+    "name": "Mini jablkové cheesecake crumble košíčky",
+    "kcal": 132,
+    "p": 6,
+    "c": 18,
+    "f": 4,
+    "time": 45,
+    "tag": "Mini dezerty",
+    "cats": [
+      "Sladké",
+      "Mini dezerty",
+      "Jablkové"
+    ],
+    "img": "https://bakeitgood.com/assets/images/1762612289179-qccypjk2.jpg",
+    "photo": "Bake it Good · Mini Apple Crisp Cheesecake Bites",
+    "sourceUrl": "https://bakeitgood.com/recipes/apple-crisp-cheesecake-bites",
+    "source": "SAVOR – ľahšia mini verzia apple crisp cheesecake",
+    "desc": "Spodná ovsená vrstva, jemný tvarohový cheesecake, škoricové jablká a chrumkavá mrvenička. Malý dezert s chuťou jablkového koláča.",
+    "yieldCount": 8,
+    "yieldUnit": "košíčkov",
+    "portionGrams": 50,
+    "batchWeight": 400,
+    "ingredients": [
+      [
+        "Ovsené vločky",
+        "45 g"
+      ],
+      [
+        "Jablkové pyré bez cukru",
+        "35 g"
+      ],
+      [
+        "Odtučnený tvaroh",
+        "180 g"
+      ],
+      [
+        "Light cream cheese",
+        "50 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Jablko",
+        "130 g"
+      ],
+      [
+        "Erytritol",
+        "25 g"
+      ],
+      [
+        "Škorica",
+        "1 ČL"
+      ],
+      [
+        "Ovsená múka",
+        "20 g"
+      ],
+      [
+        "Javorový sirup",
+        "8 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 170 °C a priprav 8 silikónových muffinových formičiek.",
+      "Vločky zmiešaj s pyré a rozdeľ na dno formičiek, jemne utlač.",
+      "Tvaroh, cream cheese, vajce a polovicu erytritolu vymiešaj dohladka. Rozdeľ na ovsené základy.",
+      "Jablko nakrájaj na malé kocky, premiešaj so škoricou a zvyšným erytritolom a rozlož na krém.",
+      "Ovsenú múku zmiešaj s javorovým sirupom a prstami vytvor drobivú posýpku. Posyp košíčky.",
+      "Peč 22–25 minút. Nechaj vychladnúť a potom aspoň hodinu chladiť."
+    ]
+  },
+  {
+    "id": "savor-mini-lemon-meringue-tartlets",
+    "name": "Mini lemon meringue tartaletky",
+    "kcal": 118,
+    "p": 5,
+    "c": 17,
+    "f": 4,
+    "time": 55,
+    "tag": "Mini dezerty",
+    "cats": [
+      "Sladké",
+      "Mini dezerty",
+      "Citrusové"
+    ],
+    "img": "https://emmaduckworthbakes.com/wp-content/uploads/2020/01/Mini_lemon_meringue_tarts.jpg",
+    "photo": "Emma Duckworth Bakes · Mini Lemon Meringue Tarts",
+    "sourceUrl": "https://emmaduckworthbakes.com/lemon-meringue-tarts/",
+    "source": "SAVOR – odľahčené mini citrónové tartaletky",
+    "desc": "Krehké malé košíčky s výrazným citrónovým krémom a ľahkým snehom z bielkov. Svieži dezert s kontrastom kyslého krému a sladkej pusinky.",
+    "yieldCount": 8,
+    "yieldUnit": "tartaletiek",
+    "portionGrams": 42,
+    "batchWeight": 336,
+    "ingredients": [
+      [
+        "Ovsená múka",
+        "65 g"
+      ],
+      [
+        "Hladká špaldová múka",
+        "25 g"
+      ],
+      [
+        "Light maslo",
+        "20 g"
+      ],
+      [
+        "Vaječný bielok do cesta",
+        "20 g"
+      ],
+      [
+        "Erytritol",
+        "30 g"
+      ],
+      [
+        "Vaječné žĺtky",
+        "2 ks"
+      ],
+      [
+        "Citrónová šťava",
+        "55 ml"
+      ],
+      [
+        "Citrónová kôra",
+        "z 1 citróna"
+      ],
+      [
+        "Kukuričný škrob",
+        "8 g"
+      ],
+      [
+        "Voda",
+        "40 ml"
+      ],
+      [
+        "Vaječné bielky na sneh",
+        "60 g"
+      ],
+      [
+        "Erytritolový prášok",
+        "20 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 175 °C. Ovsenú a špaldovú múku premiešaj s erytritolom, zapracuj studené maslo a bielok.",
+      "Cesto rozdeľ do 8 mini formičiek, pritlač na dno aj boky a popichaj vidličkou. Peč 10–12 minút.",
+      "Žĺtky, citrónovú šťavu, kôru, vodu, škrob a erytritol miešaj na miernom ohni, kým krém zhustne. Nechaj vychladnúť.",
+      "Bielky vyšľahaj do peny, postupne zašľahaj práškový erytritol a vyšľahaj pevný lesklý sneh.",
+      "Košíčky naplň citrónovým krémom, navrch nastriekaj sneh a krátko zapeč pod grilom alebo opáľ flambovacou pištoľou."
+    ]
+  },
+  {
+    "id": "savor-mini-raspberry-white-chocolate-donuts",
+    "name": "Mini malinové donuty s bielou čokoládou",
+    "kcal": 125,
+    "p": 6,
+    "c": 18,
+    "f": 3,
+    "time": 35,
+    "tag": "Mini dezerty",
+    "cats": [
+      "Sladké",
+      "Mini dezerty",
+      "Ovocné",
+      "High Protein"
+    ],
+    "img": "https://www.sidechef.com/recipe/de36fc08-2c57-4840-b90b-401be34b16c1.jpg",
+    "photo": "SideChef · Lemon Poppyseed Mini Muffins – ilustračná fotografia mini pečeného cesta",
+    "sourceUrl": "https://www.sidechef.com/recipes/3836/glazed_lemon_poppyseed_mini_muffins/",
+    "source": "SAVOR – malinové mini donuty",
+    "desc": "Nadýchané pečené mini donuty s malinami a tenkou polevou z bielej čokolády. Jemne kyslasté, vláčne a porciované po jednom kúsku.",
+    "yieldCount": 8,
+    "yieldUnit": "mini donutov",
+    "portionGrams": 40,
+    "batchWeight": 320,
+    "ingredients": [
+      [
+        "Ovsená múka",
+        "55 g"
+      ],
+      [
+        "Špaldová múka",
+        "35 g"
+      ],
+      [
+        "Odtučnený tvaroh",
+        "80 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Vaječné bielky",
+        "40 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "40 g"
+      ],
+      [
+        "Erytritol",
+        "25 g"
+      ],
+      [
+        "Maliny",
+        "65 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "4 g"
+      ],
+      [
+        "Biela čokoláda",
+        "20 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 175 °C a formu na mini donuty jemne vystriekaj olejom.",
+      "Tvaroh, vajce, bielky, jogurt a erytritol premiešaj. Pridaj múky, prášok do pečiva a vanilku.",
+      "Jemne vmiešaj maliny. Cesto naplň do formy približne do 3/4.",
+      "Peč 12–15 minút, nechaj 5 minút vo forme a potom vyklop.",
+      "Bielu čokoládu rozpusti a tenko ňou ozdob vychladnuté donuty."
+    ]
+  },
+  {
+    "id": "savor-mini-hazelnut-filled-protein-cookies",
+    "name": "Mini lieskovoorieškové plnené proteínové cookies",
+    "kcal": 142,
+    "p": 7,
+    "c": 16,
+    "f": 6,
+    "time": 30,
+    "tag": "Mini dezerty",
+    "cats": [
+      "Sladké",
+      "Mini dezerty",
+      "Cookies",
+      "High Protein"
+    ],
+    "img": "https://brokenovenbaking.com/wp-content/uploads/2022/02/mini-brownie-bites-12.jpg",
+    "photo": "Broken Oven Baking · mini čokoládové kúsky, ilustračná fotografia",
+    "sourceUrl": "https://brokenovenbaking.com/mini-brownie-bites/",
+    "source": "SAVOR – plnené proteínové cookies",
+    "desc": "Mäkké mini cookies s vanilkovým cestom a malým lieskovoorieškovým čokoládovým stredom. Najlepšie sú mierne nedopečené a po vychladnutí vláčne.",
+    "yieldCount": 8,
+    "yieldUnit": "cookies",
+    "portionGrams": 38,
+    "batchWeight": 304,
+    "ingredients": [
+      [
+        "Ovsená múka",
+        "65 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "25 g"
+      ],
+      [
+        "Odtučnený tvaroh",
+        "50 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Erytritol",
+        "25 g"
+      ],
+      [
+        "Lieskovoorieškový krém",
+        "24 g"
+      ],
+      [
+        "Horká čokoláda",
+        "10 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "3 g"
+      ],
+      [
+        "Vanilka a štipka soli",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Lieskovoorieškový krém rozdeľ na 8 malých kopčekov na papier na pečenie a daj na 15 minút do mrazničky.",
+      "Tvaroh, vajce a erytritol premiešaj. Pridaj ovsenú múku, proteín, prášok do pečiva, vanilku a soľ.",
+      "Cesto rozdeľ na 8 častí. Každú roztlač, do stredu vlož zmrazený krém a uzavri.",
+      "Ulož na plech, jemne splošti a peč pri 175 °C 9–11 minút. Stred má zostať mäkký.",
+      "Po vytiahnutí nechaj cookies aspoň 10 minút stuhnúť na plechu."
+    ]
+  },
+  {
+    "id": "savor-protein-homemade-pita",
+    "name": "Domáca proteínová pita – mäkká a nadýchaná",
+    "kcal": 147,
+    "p": 9,
+    "c": 25,
+    "f": 1,
+    "time": 60,
+    "tag": "Domáce pečivo",
+    "cats": [
+      "Pečivo",
+      "High Protein",
+      "Prílohy",
+      "Meal prep"
+    ],
+    "img": "https://p19-lemon8-sign-useast5.tiktokcdn-us.com/tos-useast5-v-3931-tx/ocA9EiRCPJ4H94BggkBadcbAAax3CcpFAIiPH~tplv-pyavlv3z7u-text-logo%3AQGNvb2tpbmdrYXRpZWxhZHk%3D%3Aq75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1777744800&x-signature=B293Ll%2B2LmvzzISB72At9iMYP4w%3D",
+    "photo": "Greek yogurt flatbread · Lemon8",
+    "sourceUrl": "https://www.lemon8-app.com/%40cookingkatielady/7538427787137286669",
+    "source": "SAVOR – vlastná proteínovejšia pita",
+    "desc": "Mäkké domáce pita placky s jogurtom a vyšším obsahom bielkovín. Pri správnom rozvaľkaní a prudkom pečení sa v nich vytvorí dutinka na plnenie.",
+    "yieldCount": 5,
+    "yieldUnit": "pít",
+    "portionGrams": 60,
+    "batchWeight": 300,
+    "ingredients": [
+      [
+        "Hladká múka",
+        "150 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "150 g"
+      ],
+      [
+        "Vaječné bielky",
+        "30 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "5 g"
+      ],
+      [
+        "Soľ",
+        "3 g"
+      ],
+      [
+        "Sušený cesnak alebo oregano",
+        "voliteľne"
+      ]
+    ],
+    "steps": [
+      "Múku premiešaj s práškom do pečiva a soľou. Pridaj jogurt a bielky a vypracuj mäkké, nelepivé cesto.",
+      "Podľa potreby pridaj lyžičku múky alebo jogurtu. Prikry a nechaj 15–20 minút odpočívať.",
+      "Rozdeľ na 5 rovnakých kúskov a každý rozvaľkaj na kruh hrubý približne 3–4 mm. Snaž sa zachovať rovnomernú hrúbku.",
+      "Rozohrej suchú panvicu na stredne vysokú až vysokú teplotu. Každú pitu peč približne 1–2 minúty z každej strany, kým sa nafúkne a objavia sa hnedé škvrnky.",
+      "Hotové placky ukladaj pod čistú utierku, aby zostali mäkké. Na dutinku je dôležitá dobre rozohriata panvica a rovnomerne rozvaľkané cesto."
+    ]
+  },
+  {
+    "id": "savor-greek-yogurt-naan",
+    "name": "Rýchly grécky jogurtový naan",
+    "kcal": 141,
+    "p": 7,
+    "c": 27,
+    "f": 1,
+    "time": 25,
+    "tag": "Domáce pečivo",
+    "cats": [
+      "Pečivo",
+      "Prílohy",
+      "High Protein"
+    ],
+    "img": "https://p19-lemon8-sign-useast5.tiktokcdn-us.com/tos-useast5-v-3931-tx/ocA9EiRCPJ4H94BggkBadcbAAax3CcpFAIiPH~tplv-pyavlv3z7u-text-logo%3AQGNvb2tpbmdrYXRpZWxhZHk%3D%3Aq75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1777744800&x-signature=B293Ll%2B2LmvzzISB72At9iMYP4w%3D",
+    "photo": "Greek yogurt naan · Lemon8",
+    "sourceUrl": "https://www.lemon8-app.com/%40cookingkatielady/7538427787137286669",
+    "source": "SAVOR – jednoduchý jogurtový naan",
+    "desc": "Mäkké ploché chlebíky bez droždia, ktoré sa pripravujú na panvici. Skvelé ku kari, dipom aj gréckym jedlám.",
+    "yieldCount": 6,
+    "yieldUnit": "naan chlebíkov",
+    "portionGrams": 58,
+    "batchWeight": 348,
+    "ingredients": [
+      [
+        "Hladká múka",
+        "180 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "180 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "6 g"
+      ],
+      [
+        "Soľ",
+        "3 g"
+      ],
+      [
+        "Cesnakový prášok",
+        "1/2 ČL"
+      ],
+      [
+        "Petržlenová vňať",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Múku premiešaj s práškom do pečiva, soľou a cesnakom.",
+      "Pridaj jogurt a vypracuj mäkké cesto. Rozdeľ na 6 kúskov.",
+      "Každý kúsok rozvaľkaj na ovál hrubý asi 4 mm.",
+      "Opekaj na suchej rozpálenej panvici 1–2 minúty z každej strany, kým sa vytvoria bubliny a hnedé škvrny.",
+      "Po upečení môžeš potrieť trochou vody s cesnakom a posypať petržlenom."
+    ]
+  },
+  {
+    "id": "savor-cottage-cheese-protein-buns",
+    "name": "Nadýchané cottage žemličky s vysokým obsahom bielkovín",
+    "kcal": 128,
+    "p": 10,
+    "c": 17,
+    "f": 2,
+    "time": 35,
+    "tag": "Domáce pečivo",
+    "cats": [
+      "Pečivo",
+      "High Protein",
+      "Meal prep",
+      "Raňajky"
+    ],
+    "img": "https://naomyskitchen.com/?n=mAoASRaU3GAxfvkOKKImaA&seraph_accel_gi=wp-content%2Fuploads%2F2026%2F02%2Fcottage-cheese-sandwich-buns-preparation.png",
+    "photo": "Naomy's Kitchen · Cottage Cheese Sandwich Buns",
+    "sourceUrl": "https://naomyskitchen.com/easy-cottage-cheese-sandwich-buns-high-protein-fluffy/",
+    "source": "Upravené podľa Naomy's Kitchen – Cottage Cheese Sandwich Buns",
+    "desc": "Mäkké malé žemličky z cottage syra, vajíčka a múky. Bez kysnutia, s vyšším obsahom bielkovín a vhodné na slané aj sladké obloženie.",
+    "yieldCount": 6,
+    "yieldUnit": "žemličiek",
+    "portionGrams": 55,
+    "batchWeight": 330,
+    "ingredients": [
+      [
+        "Cottage cheese",
+        "200 g"
+      ],
+      [
+        "Špaldová múka",
+        "150 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Prášok do pečiva",
+        "6 g"
+      ],
+      [
+        "Soľ",
+        "3 g"
+      ],
+      [
+        "Sezam alebo mak",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 190 °C a plech vystel papierom.",
+      "Cottage rozmixuj dohladka. Zmiešaj s vajcom.",
+      "Pridaj múku, prášok do pečiva a soľ. Vypracuj mäkké, mierne lepivé cesto; nechaj 5 minút odpočinúť.",
+      "Mokrými rukami vytvaruj 6 menších žemličiek, polož na plech a posyp sezamom alebo makom.",
+      "Peč 20–24 minút dozlatista. Pred rozkrojením nechaj vychladnúť."
+    ]
+  },
+  {
+    "id": "savor-wholegrain-protein-rolls",
+    "name": "Celozrnné proteínové žemle so semienkami",
+    "kcal": 116,
+    "p": 8,
+    "c": 17,
+    "f": 2,
+    "time": 40,
+    "tag": "Domáce pečivo",
+    "cats": [
+      "Pečivo",
+      "High Protein",
+      "Raňajky",
+      "Meal prep"
+    ],
+    "img": "https://priorpluss.no/cdn/shop/articles/Rundstykker_PRIOR.jpg?crop=center&height=1280&v=1757932685&width=1280",
+    "photo": "Prior Pluss · Protein-Rich Whole Grain Rolls",
+    "sourceUrl": "https://priorpluss.no/blogs/oppskrifter/grove-rundstykker-med-protein",
+    "source": "Inšpirované celozrnnými proteínovými žemľami Prior Pluss",
+    "desc": "Vláčne celozrnné žemličky s cottage syrom a vaječnými bielkami, posypané semienkami. Dobré na raňajky aj do školy.",
+    "yieldCount": 8,
+    "yieldUnit": "menších žemlí",
+    "portionGrams": 48,
+    "batchWeight": 384,
+    "ingredients": [
+      [
+        "Celozrnná pšeničná múka",
+        "180 g"
+      ],
+      [
+        "Cottage cheese",
+        "150 g"
+      ],
+      [
+        "Vaječné bielky",
+        "80 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "7 g"
+      ],
+      [
+        "Tekvicové alebo slnečnicové semienka",
+        "12 g"
+      ],
+      [
+        "Soľ",
+        "4 g"
+      ],
+      [
+        "Biely jogurt podľa potreby",
+        "1–2 PL"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 190 °C a plech vystel papierom.",
+      "Cottage rozmixuj s bielkami. Pridaj múku, prášok do pečiva a soľ.",
+      "Vypracuj mäkké cesto. Ak je príliš suché, pridaj lyžicu jogurtu; ak lepí, trochu múky.",
+      "Rozdeľ na 8 kúskov, vytvaruj žemličky a navlhči povrch. Posyp semienkami.",
+      "Peč 20–25 minút, kým sú zlatisté a po poklepaní znejú dutšie. Nechaj vychladnúť na mriežke."
+    ]
   }
 ]
