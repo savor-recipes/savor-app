@@ -16990,7 +16990,7 @@
       "Light Meal",
       "High Protein"
     ],
-    "img": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/recipe_pics_v2/medium/fresh_summer_rolls.jpg",
+    "img": "https://www.recipetineats.com/tachyon/2014/07/Vietnamese-Rice-Paper-Rolls-7.jpg",
     "desc": "Svieža sladko-slaná kombinácia šťavnatého kuracieho mäsa, manga, uhorky, mrkvy a mäty s ľahkým chilli-limetkovým dipom.",
     "ingredients": [
       [
@@ -17054,9 +17054,9 @@
     "yieldUnit": "porcie (3 závitky)",
     "portionGrams": 320,
     "batchWeight": 320,
-    "sourceUrl": "https://www.jonathangarnier.com/blogs/recettes/rouleaux-de-printemps-au-poulet-et-aux-crevettes",
+    "sourceUrl": "https://www.recipetineats.com/vietnamese-rice-paper-rolls-spring-rolls/",
     "nutritionStatus": "orientačný prepočet podľa gramáží",
-    "photo": "SnapCalorie · fresh summer rolls"
+    "photo": "RecipeTin Eats · Vietnamese rice paper rolls"
   },
   {
     "id": "savor-pear-almond-caramel-pancakes",
@@ -17072,7 +17072,7 @@
       "Sweet",
       "Single Serve"
     ],
-    "img": "https://www.pexels.com/photo/tasty-cottage-cheese-pancakes-with-strawberries-and-sour-cream-sauce-1321882/",
+    "img": "https://images.pexels.com/photos/1321882/pexels-photo-1321882.jpeg?cs=srgb&dl=pexels-valeriya-1321882.jpg&fm=jpg",
     "desc": "Tri tenké mini palacinky s hruškou opečenou so škoricou, chrumkavými mandľami a jemným vanilkovým jogurtovým krémom.",
     "ingredients": [
       [
@@ -17137,7 +17137,7 @@
     "portionGrams": 270,
     "batchWeight": 270,
     "nutritionStatus": "orientačný prepočet podľa gramáží",
-    "photo": "Pexels · cottage cheese pancakes with berries (referenčná fotografia palaciniek)"
+    "photo": "Valeria Boltneva · Pexels · cottage cheese pancakes"
   },
   {
     "id": "savor-blueberry-lemon-pancakes",
@@ -17153,7 +17153,7 @@
       "Sweet",
       "Single Serve"
     ],
-    "img": "https://data.thefeedfeed.com/static/2020/07/15/15948505065f0f7cca8c773.jpg",
+    "img": "https://www.cookingclassy.com/wp-content/uploads/2018/03/lemon-ricotta-pancakes-2.jpg",
     "desc": "Nadýchané citrónové mini palacinky s čučoriedkovým rozvarom a ľahkým ricottovo-jogurtovým krémom.",
     "ingredients": [
       [
@@ -17218,7 +17218,7 @@
     "portionGrams": 250,
     "batchWeight": 250,
     "nutritionStatus": "orientačný prepočet podľa gramáží",
-    "photo": "The Feedfeed · lemon blueberry poppy seed loaf (ovocná chuťová referencia)"
+    "photo": "Cooking Classy · lemon ricotta pancakes"
   },
   {
     "id": "savor-pear-almond-rice-porridge",
@@ -17382,7 +17382,7 @@
       "Vegetarian",
       "Bowl"
     ],
-    "img": "https://proteingarden.gr/assets/sunset-salmon-bowl.webp",
+    "img": "https://media-cdn.tripadvisor.com/media/photo-s/15/8a/81/db/feta-sweetpotato-bowl.jpg",
     "desc": "Farebná miska s korenistým batatom, domácim citrónovým hummusom, uhorkou, granátovým jablkom, fetou a bylinkami. Sladko-slaná kombinácia s chrumkavými semienkami.",
     "ingredients": [
       [
@@ -17455,7 +17455,7 @@
     "portionGrams": 390,
     "batchWeight": 390,
     "nutritionStatus": "orientačný prepočet podľa gramáží",
-    "photo": "Protein Garden · sweet potato and hummus bowl (referenčná fotografia)"
+    "photo": "Lett Klingenberg · sweet potato feta bowl"
   },
   {
     "id": "savor-nori-salmon-rice-bowl",
@@ -17473,7 +17473,7 @@
       "Bowl",
       "High Protein"
     ],
-    "img": "https://proteingarden.gr/assets/sunset-salmon-bowl.webp",
+    "img": "https://www.tablefortwoblog.com/wp-content/uploads/2022/06/easy-salmon-rice-bowls-recipe-photo-tablefortwoblog-1-1022x1536.jpg",
     "desc": "Teplá miska s menšou porciou ryže, glazovaným lososom, edamame, uhorkou, mrkvou, nori a pikantným jogurtovým dressingom.",
     "ingredients": [
       [
@@ -17546,7 +17546,7 @@
     "portionGrams": 380,
     "batchWeight": 380,
     "nutritionStatus": "orientačný prepočet podľa gramáží",
-    "photo": "Protein Garden · salmon bowl with rice and vegetables"
+    "photo": "Table for Two · salmon rice bowl with nori and edamame"
   },
   {
     "id": "savor-cherry-chocolate-loaf",
@@ -17733,7 +17733,7 @@
       "Christmas",
       "Dessert"
     ],
-    "img": "https://kamzakrasou.sk/storage/app/media/articles/07-11/20302/ovocne-chlebiky-1573138967.png",
+    "img": "https://images.squarespace-cdn.com/content/5e5835f0bdb84a74d43cbe92/1635536904365-UC37T349CYEHHXUY184G/orange%2Bcranberry%2Bolive%2Boil%2Bcake.png?content-type=image%2Fpng",
     "desc": "Vianočne voňajúci vláčny chlebíček s pomarančovou kôrou, brusnicami, škoricou, klinčekmi a jemnou jogurtovou striedkou.",
     "ingredients": [
       [
@@ -17807,7 +17807,7 @@
     "portionGrams": 61,
     "batchWeight": 488,
     "nutritionStatus": "orientačný prepočet; hodnoty na 1 plátok",
-    "photo": "KamzaKrasou · fruit loaf reference photograph"
+    "photo": "Grove 45 · cranberry orange loaf cake"
   },
   {
     "id": "savor-hummus-snack-plate",
