@@ -11281,11 +11281,11 @@
     "yieldUnit": "mini misky",
     "portionGrams": 200,
     "batchWeight": 200,
-    "img": "https://www.mikeysmealz.com/cdn/shop/files/ChatGPTImageApr17_2026_06_47_03AM.png?v=1776433637&width=1024",
-    "source": "SAVOR – vlastný mini dezertový recept",
-    "sourceUrl": "",
+    "img": "https://img.chefkoch-cdn.de/rezepte/4329101725367275/bilder/1566529/crop-642x428/high-protein-raspberry-cheesecake-bowl.jpg",
+    "source": "SAVOR – vlastný mini dezert; fotografia reálneho malinového cheesecake bowl z Chefkoch",
+    "sourceUrl": "https://www.chefkoch.de/rezepte/4329101725367275/High-Protein-Raspberry-Cheesecake-Bowl.html",
     "nutritionStatus": "Orientačný odhad podľa gramáže a generických nutričných hodnôt; hodnoty sa líšia podľa značky surovín.",
-    "photo": "Relevantná fotografia podľa typu receptu"
+    "photo": "Chefkoch · High Protein Raspberry Cheesecake Bowl"
   },
   {
     "id": "savor-mini-cinnamon-roll-baked-bowl",
@@ -15435,7 +15435,7 @@
       "Meal Prep",
       "Sweet Treats"
     ],
-    "img": "https://enmicocina.com/api/media/file/granola-casera-con-requeson-y-arandanos.jpg",
+    "img": "https://static.chloeting.com/recipes/6200f5d12e702a81e58059c1/images/1x1/healthier-granola-clusters-1675823251665-1x1.jpeg",
     "desc": "Voňavá granola s veľkými chrumkavými kúskami, ale bez zbytočného množstva oleja a orechov. Jablkové pyré a bielok pomôžu vytvoriť zhluky. Nutričné hodnoty sú na 25 g porciu.",
     "ingredients": [
       [
@@ -15479,14 +15479,14 @@
       "Peč 20–25 minút dozlatista. Nechaj úplne vychladnúť na plechu – až potom granola stvrdne a bude chrumkavá.",
       "Rozlám na kúsky a skladuj vo vzduchotesnej nádobe. Jedna porcia je 25 g."
     ],
-    "source": "SAVOR – vlastná odľahčená úprava",
+    "source": "SAVOR – vlastná granola; fotografia zodpovedajúca samotnej granole s mandľami",
     "yieldCount": 10,
     "yieldUnit": "porcií po 25 g",
     "portionGrams": 25,
     "batchWeight": 250,
-    "sourceUrl": "https://enmicocina.com/recetas/granola-casera-con-requeson-y-arandanos",
+    "sourceUrl": "https://chloeting.com/recipes/healthier-granola-clusters",
     "nutritionStatus": "orientačný výpočet na 25 g porciu; celá dávka má približne 250 g",
-    "photo": "En mi cocina · homemade granola with cottage cheese and blueberries"
+    "photo": "Chloe Ting · homemade almond granola clusters"
   },
   {
     "id": "savor-chicken-piccata-dijon-capers",
