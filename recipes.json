@@ -28156,7 +28156,10 @@
     "portionGrams": 42,
     "batchWeight": 504,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín.",
+    "img": "https://hostessatheart.com/wp-content/uploads/2017/01/Pizza-Knots-3.jpg",
+    "photo": "Hostess At Heart · domáce pizza uzlíky s marinara dipom (foto Julie Menghini)",
+    "sourceUrl": "https://hostessatheart.com/pizza-knots-recipe/"
   },
   {
     "id": "savor-muhammara-walnut-spread",
@@ -28521,7 +28524,10 @@
     "portionGrams": 10,
     "batchWeight": 240,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín.",
+    "img": "https://cdn.shopify.com/s/files/1/0909/6557/3954/files/Lauben_SoMe-W49_Carousel-03_photo_03_1600x1200_0e8fba14-4f73-4b78-87d9-3d4075310200.jpg?v=1764592063",
+    "photo": "Lauben · vanilkové rožky s vlašskými orechmi",
+    "sourceUrl": "https://lauben.com/cs-cz/blogs/lauben-world/christmas-cookies-like-grandma-s-gingerbread-linzer-cookies-and-vanilla-crescents"
   },
   {
     "id": "savor-walnut-rugelach",
@@ -28598,7 +28604,10 @@
     "portionGrams": 19,
     "batchWeight": 456,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín.",
+    "img": "https://heritagedelights.com/cdn/shop/products/Rugelach-13_1500x.jpg?v=1668744123",
+    "photo": "Heritage Delights · orechové rugelach",
+    "sourceUrl": "https://heritagedelights.com/products/polish-walnut-rugelach"
   },
   {
     "id": "savor-mini-gingerbread-cheesecakes",
