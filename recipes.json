@@ -11405,10 +11405,11 @@
     "yieldUnit": "mini misky",
     "portionGrams": 200,
     "batchWeight": 200,
-    "img": "https://images.aktin.cz/recipe-cover/cover-desktop-retina/kinder-bueno-overnight-oats-3.jpeg?v=1672994355",
+    "img": "https://ocdn.eu/pulscms-transforms/1/AjDk9kpTURBXy83YmMyYTgxYTY4Mjc2ZDdlM2U0ZTU0YWU2MTdkODcwMy5qcGeTlQMAzQECzSBAzRIklQLNBLAAw8OTCaZiZTYzYWEG3gABoTAB/dietetyczna-owsianka-a-la-kinder-bueno.jpeg",
     "source": "SAVOR – vlastný mini dezertový recept",
     "sourceUrl": "",
-    "nutritionStatus": "Orientačný odhad podľa gramáže a generických nutričných hodnôt; hodnoty sa líšia podľa značky surovín."
+    "nutritionStatus": "Orientačný odhad podľa gramáže a generických nutričných hodnôt; hodnoty sa líšia podľa značky surovín.",
+    "photo": "Onet Gotowanie · layered Kinder Bueno oatmeal"
   },
   {
     "id": "savor-mini-cookie-dough-bowl",
@@ -12268,7 +12269,7 @@
       "Single Serve",
       "High Protein"
     ],
-    "img": "https://cdn11.bigcommerce.com/s-5ljyj9oebs/images/stencil/600x600/products/17155/44299/P051625171215_1__90183.1767817511.jpg?c=2",
+    "img": "https://cdn.fastpixel.io/fp/ret_img%2Bv_7a6a%2Bw_1098%2Bh_1373%2Bq_glossy%2Bto_webp/cheatdaydesign.com%2Fwp-content%2Fuploads%2F2021%2F06%2FBowl-of-protein-sugar-cookie-dough.jpg",
     "desc": "Nepečené vanilkovo-proteínové cookie dough s bielou čokoládou a farebnou posýpkou. Sladké, krémové a hravé ako narodeninová torta.",
     "ingredients": [
       [
@@ -12322,7 +12323,7 @@
     "portionGrams": 116,
     "batchWeight": 116,
     "nutritionStatus": "Upravený orientačný odhad po miernom znížení niektorých gramáží; skontrolovať podľa konkrétnych značiek a surovín.",
-    "photo": ""
+    "photo": "Cheat Day Design · protein sugar cookie dough"
   },
   {
     "id": "savor-white-chocolate-jam-oats",
@@ -15365,7 +15366,7 @@
       "High Protein",
       "Single Serve"
     ],
-    "img": "https://www.mikeysmealz.com/cdn/shop/files/ChatGPTImageApr17_2026_06_47_03AM.png?v=1776433637&width=1024",
+    "img": "https://assets.lily.fi/sites/lily/files/user/4180/2015/10/vadelmatahinijogurtti2.jpg",
     "desc": "Svieža cheesecake miska s malinami, citrónom a jemným sezamovým tónom tahini. Trocha rozdrveného sušienkového základu dodá dezertnú chrumkavosť.",
     "ingredients": [
       [
@@ -15418,7 +15419,7 @@
     "batchWeight": 299,
     "sourceUrl": "https://www.mikeysmealz.com/products/lemon-raspberry-cheesecake-yogurt-bowl",
     "nutritionStatus": "orientačný výpočet podľa uvedených gramáží; závisí od druhu cottage a sušienok",
-    "photo": "Mikey's Mealz · lemon raspberry cheesecake yogurt bowl"
+    "photo": "Lily · raspberry tahini layered yogurt dessert"
   },
   {
     "id": "savor-crunchy-maple-cinnamon-granola",
