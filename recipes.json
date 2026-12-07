@@ -1332,7 +1332,7 @@
       "Sweet Treats",
       "Breakfast"
     ],
-    "img": "https://img.24sata.hr/FCVNZr-r1Oda9xm8o0KZLinlMKU%3D/1200x800/smart/media/images/2021-08/dreamstime-m-85502738.jpg",
+    "img": "https://www.thevanillabeanblog.com/wp-content/uploads/2023/11/mini-cinnamon-rolls-9.jpg",
     "desc": "Menšie mäkké slimáky s voňavou škoricovou náplňou a ľahkou polevou.",
     "ingredients": [
       [
@@ -1385,12 +1385,13 @@
       "Jogurt zmiešaj s práškovým cukrom a natri na mierne vychladnuté slimáky. Jeden slimák je jedna porcia."
     ],
     "source": "SAVOR photo source · 24sata",
-    "sourceUrl": "https://www.24sata.hr/lifestyle/isprobajte-recept-za-fine-mini-cimet-rolice-gotove-u-15-minuta-794185",
+    "sourceUrl": "https://www.thevanillabeanblog.com/mini-cinnamon-rolls/",
     "yieldCount": 6,
     "yieldUnit": "slimákov",
     "portionGrams": 71,
     "batchWeight": 425,
-    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín"
+    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
+    "photo": "The Vanilla Bean Blog · real mini cinnamon rolls with glaze"
   },
   {
     "id": "lemon-ricotta-pancakes",
@@ -2769,7 +2770,7 @@
       "Everyday Food",
       "High Protein"
     ],
-    "img": "https://thedizzycook.com/wp-content/uploads/2022/03/chicken-poppers-creamy-sauce.jpg",
+    "img": "https://tenina.com/cdn-cgi/image/width%3D1200%2Cquality%3D82%2Cformat%3Dauto%2Cfit%3Dcover/uploads/recipe-images/Thai-Chicken-Cakes-copy.JPG",
     "desc": "Voňavé kuracie placky s citrónovou trávou, limetkou a krémovým arašidovým dipom.",
     "ingredients": [
       [
@@ -2820,12 +2821,13 @@
       "Na dip rozmiešaj jogurt, arašidové maslo a limetkovú šťavu. Podávaj s plackami a čerstvou zeleninou."
     ],
     "source": "SAVOR photo source · The Dizzy Cook",
-    "sourceUrl": "https://thedizzycook.com/chicken-zucchini-poppers-with-creamy-cilantro-sauce/",
+    "sourceUrl": "https://tenina.com/recipes/thai-chicken-cakes",
     "yieldCount": 2,
     "yieldUnit": "porcií (3 placky na porciu)",
     "portionGrams": 252,
     "batchWeight": 505,
-    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín"
+    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
+    "photo": "Tenina · real Thai chicken cakes with lemongrass and chilli"
   },
   {
     "id": "caramelised-carrot-peanut-salad",
@@ -2980,7 +2982,7 @@
       "Everyday Food",
       "High Protein"
     ],
-    "img": "https://itsonly.recipes/images/recipeimages/smoky-chipotle-chicken-enchiladas.webp",
+    "img": "https://www.thefoodblog.net/wp-content/uploads/2016/10/Chipotle-Chicken-Enchiladas-2.jpg",
     "desc": "Šťavnaté enchiladas s údenou chipotle chuťou, paradajkovou omáčkou a sviežim jogurtom.",
     "ingredients": [
       [
@@ -3032,12 +3034,13 @@
       "Podávaj s jogurtom rozmiešaným s limetkovou šťavou."
     ],
     "source": "SAVOR photo source · ItsOnly Recipes",
-    "sourceUrl": "https://itsonly.recipes/view/smoky-chipotle-chicken-enchiladas",
+    "sourceUrl": "https://www.thefoodblog.net/chipotle-chicken-enchiladas/",
     "yieldCount": 2,
     "yieldUnit": "porcií (1 enchilada na porciu)",
     "portionGrams": 367,
     "batchWeight": 734,
-    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín"
+    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
+    "photo": "The Food Blog · real baked chipotle chicken enchiladas"
   },
   {
     "id": "miso-tahini-cookies",
@@ -5887,7 +5890,7 @@
       "High Protein",
       "Single Serve"
     ],
-    "img": "https://tastygusto.com/assets/images/1741611840712-is2bgjmt.webp",
+    "img": "https://whatmollymade.com/wp-content/uploads/2024/09/baked-protein-pancake-bowl-20.jpg",
     "desc": "Nadýchaná palacinka upečená priamo v miske, s cottage syrom a vanilkou. Navrchu grécky jogurt, lesné ovocie a trochu javorového sirupu.",
     "ingredients": [
       [
@@ -5935,12 +5938,13 @@
       "Podávaj s gréckym jogurtom, zvyšným ovocím a trochou javorového sirupu."
     ],
     "source": "Adaptované podľa Tasty Gusto · Baked Protein Pancake Bowl",
-    "sourceUrl": "https://tastygusto.com/recipes/baked-protein-pancake-bowls",
+    "sourceUrl": "https://whatmollymade.com/baked-protein-pancake-bowl/",
     "yieldCount": 1,
     "yieldUnit": "misky",
     "portionGrams": 302,
     "batchWeight": 302,
-    "nutritionStatus": "Orientačný prepočet upravenej jednej porcie; hodnoty závisia od cottage cheese a proteínu."
+    "nutritionStatus": "Orientačný prepočet upravenej jednej porcie; hodnoty závisia od cottage cheese a proteínu.",
+    "photo": "What Molly Made · real baked protein pancake bowl"
   },
   {
     "id": "chocolate-protein-cheesecake-bowl",
