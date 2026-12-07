@@ -25205,5 +25205,70 @@
     "portionGrams": 0,
     "batchWeight": 0,
     "nutritionStatus": "Orientačný odhad približne 205 kcal na porciu pri 6 porciách; skutočná hodnota závisí od použitých syrov a cottage."
+  },
+  {
+    "id": "savor-domaca-zemlova-knedla",
+    "name": "Domáca žemľová knedľa",
+    "kcal": 205,
+    "p": 6.8,
+    "c": 40,
+    "f": 1.5,
+    "time": 95,
+    "tag": "Naše klasiky",
+    "cats": [
+      "Naše klasiky",
+      "Prílohy",
+      "Tradičné",
+      "Meal prep"
+    ],
+    "img": "https://cdn.rohlik.cz/images/meals/large/recipe_475_1778664649810_traditional-czech-bread-dumplings_db4abdb6.jpg",
+    "desc": "Klasická nadýchaná kysnutá žemľová knedľa s kúskami staršieho pečiva. Uvarená v pare, nakrájaná na plátky a ideálna k sviečkovej či perkeltu.",
+    "ingredients": [
+      [
+        "Polohrubá múka",
+        "300 g"
+      ],
+      [
+        "Vlažné polotučné mlieko",
+        "180 ml"
+      ],
+      [
+        "Staršia žemľa alebo rožok",
+        "50 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Čerstvé droždie",
+        "15 g"
+      ],
+      [
+        "Cukor",
+        "4 g"
+      ],
+      [
+        "Soľ",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "Žemľu alebo rožok nakrájaj na malé kocky. Ak je čerstvý, nechaj ho chvíľu preschnúť.",
+      "V časti vlažného mlieka rozmiešaj cukor a droždie. Nechaj 8–10 minút aktivovať.",
+      "Múku zmiešaj so soľou, pridaj vajce, kvások a zvyšné mlieko. Vypracuj mäkké, pružné cesto; podľa potreby pridaj lyžicu múky alebo mlieka.",
+      "Nakoniec jemne zapracuj kocky pečiva. Cesto prikry a nechaj na teplom mieste kysnúť približne 45 minút, kým viditeľne zväčší objem.",
+      "Cesto rozdeľ na dve šišky. Nechaj ich ešte 10–15 minút podkysnúť.",
+      "Var v pare približne 20–22 minút podľa hrúbky. Ak ich varíš vo vode, vlož ich do mierne vriacej osolenej vody a var prikryté približne 18–20 minút, v polovici otoč.",
+      "Hotové knedle hneď popichaj špajdľou, aby unikla para. Nechaj krátko odpočinúť a krájaj niťou alebo ostrým nožom na plátky."
+    ],
+    "source": "SAVOR – domáca verzia tradičnej žemľovej knedle",
+    "yieldCount": 7,
+    "yieldUnit": "porcií po približne 100 g",
+    "portionGrams": 100,
+    "batchWeight": 700,
+    "sourceUrl": "https://www.rohlik.cz/chef/475-houskovy-knedlik",
+    "nutritionStatus": "Orientačný odhad na 100 g hotovej knedle; výsledná hmotnosť a kcal sa môžu mierne líšiť podľa odparenia vody a použitého pečiva.",
+    "photo": "Rohlík.cz · tradičný český žemľový knedlík"
   }
 ]
