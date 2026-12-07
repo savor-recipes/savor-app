@@ -24905,13 +24905,13 @@
     "nutritionStatus": "Orientačný odhad približne 115 kcal na 1 mini quiche; podľa veľkosti vajec a použitej fety."
   },
   {
-    "id": "savor-light-quiche-lorraine-oat-crust",
-    "name": "Ľahká quiche Lorraine s ovseným cestom a morčacou šunkou",
-    "kcal": 235,
-    "p": 16,
-    "c": 22,
-    "f": 9,
-    "time": 65,
+    "id": "savor-light-crustless-quiche-lorraine",
+    "name": "Ľahká quiche Lorraine bez cesta s cottage syrom",
+    "kcal": 160,
+    "p": 18,
+    "c": 8,
+    "f": 7,
+    "time": 55,
     "tag": "Obedy a večere",
     "cats": [
       "Slané jedlá",
@@ -24922,38 +24922,14 @@
       "High Protein",
       "Meal Prep"
     ],
-    "img": "https://assets.afcdn.com/story/20260401/2321688_w1500h1125c1.webp",
-    "photo": "Marmiton · Lightened Quiche Lorraine",
-    "sourceUrl": "https://www.marmiton.org/trucs-et-astuces/plus-jamais-je-ne-racheterai-de-creme-apres-avoir-goute-cette-quiche-lorraine-d-une-legerete-insolente-bluffante-s4129044.html",
-    "desc": "Plnohodnotná slaná quiche s tenkým domácim ovseným korpusom a krémovou plnkou z vajec, cottage syra, morčacej šunky a trošky syra. Má klasickú quiche štruktúru, no namiesto smotany používa cottage a jogurt. Ideálna na viac porcií a chutí aj studená.",
+    "img": "https://v.cdn.ww.com/media/system/wine/59ad05c42661a43154d4646f/df04a7fe-1b81-48ab-990b-830da3f19686/vk3yogyfzn6qpwr78dy1.jpg?auto=webp&fit=crop&format=pjpg&height=800&optimize=medium&width=800",
+    "photo": "WW · Quiche Lorraine Light",
+    "sourceUrl": "https://www.weightwatchers.com/ch-fr/recipe/quiche-lorraine-light/5a0c105f91c8ec4ae3e40484",
+    "desc": "Šťavnatá quiche Lorraine bez cesta, s jemnou vajíčkovo-cottage plnkou, morčacou šunkou, pórom a trochou roztopeného syra. Je pevná na krájanie, chutí teplá aj studená a výborne sa hodí na prípravu vopred.",
     "ingredients": [
       [
-        "Jemná ovsená múka",
-        "100 g"
-      ],
-      [
-        "Hladká špaldová múka",
-        "35 g"
-      ],
-      [
-        "Vajce do cesta",
-        "1 ks"
-      ],
-      [
-        "Biely grécky jogurt 0–2 %",
-        "35 g"
-      ],
-      [
-        "Olivový olej",
-        "8 g"
-      ],
-      [
-        "Studená voda",
-        "15–25 ml"
-      ],
-      [
-        "Vajcia do plnky",
-        "2 ks"
+        "Vajcia",
+        "3 ks"
       ],
       [
         "Vaječné bielky",
@@ -24961,19 +24937,27 @@
       ],
       [
         "Cottage cheese",
-        "180 g"
+        "200 g"
       ],
       [
         "Morčacia šunka",
-        "100 g"
+        "120 g"
       ],
       [
         "Light strúhaný syr",
+        "55 g"
+      ],
+      [
+        "Pór",
+        "100 g"
+      ],
+      [
+        "Ovsená múka",
         "45 g"
       ],
       [
-        "Cibuľa",
-        "70 g"
+        "Grécky jogurt 0–2 %",
+        "40 g"
       ],
       [
         "Dijonská horčica",
@@ -24989,18 +24973,18 @@
       ]
     ],
     "steps": [
-      "Rúru predhrej na 180 °C. Ovsenú a špaldovú múku premiešaj, pridaj vajce, jogurt, olej a najprv 15 ml vody. Vypracuj mäkké cesto; podľa potreby pridaj ešte trochu vody.",
-      "Cesto rozvaľkaj medzi dvoma papiermi na pečenie a prenes do koláčovej formy s priemerom približne 22 cm. Popichaj vidličkou a predpeč 10 minút.",
-      "Cibuľu nakrájaj nadrobno a na nepriľnavej panvici ju zmäkči s lyžicou vody. Šunku nakrájaj na malé kúsky.",
-      "Cottage rozmixuj dohladka s vajcami, bielkami, horčicou, muškátovým orieškom a korením. Primiešaj šunku, cibuľu a väčšinu syra.",
-      "Plnku nalej na predpečený korpus, posyp zvyšným syrom a peč ďalších 30–35 minút, kým je stred pevný a povrch zlatistý.",
-      "Pred krájaním nechaj quiche aspoň 15 minút odpočívať. Rozdeľ na 6 porcií."
+      "Rúru predhrej na 180 °C. Menšiu okrúhlu formu s priemerom približne 20–22 cm jemne vystriekaj olejom alebo vylož papierom na pečenie.",
+      "Pór nakrájaj na tenké kolieska a na nepriľnavej panvici ho krátko podus s lyžicou vody, kým zmäkne. Šunku nakrájaj na malé kúsky.",
+      "Cottage rozmixuj dohladka s vajcami, bielkami, jogurtom, ovsenou múkou a horčicou. Ochuť muškátovým orieškom, korením a trochou soli.",
+      "Primiešaj pór, šunku a približne dve tretiny syra. Zmes nalej do pripravenej formy a povrch posyp zvyšným syrom.",
+      "Peč približne 35–40 minút, kým je stred pevný a povrch zlatistý. Ak sa povrch farbí príliš rýchlo, prikry ho voľne papierom na pečenie.",
+      "Nechaj aspoň 15 minút odpočívať, potom rozdeľ na 6 porcií. Výborná je aj vychladená."
     ],
-    "source": "SAVOR – vlastná ľahšia úprava quiche Lorraine",
+    "source": "SAVOR – ľahšia bezcestová úprava quiche Lorraine inšpirovaná receptom WW",
     "yieldCount": 6,
     "yieldUnit": "porcií",
     "portionGrams": 0,
     "batchWeight": 0,
-    "nutritionStatus": "Orientačný odhad približne 235 kcal na 1/6 quiche podľa uvedených gramáží; presná hodnota závisí od cottage, šunky a syra."
+    "nutritionStatus": "Orientačný odhad približne 160 kcal na 1/6 quiche podľa uvedených gramáží; závisí od cottage, šunky a syra."
   }
 ]
