@@ -415,7 +415,7 @@
       "Creative Meals",
       "Everyday Food"
     ],
-    "img": "https://jolitayri.com/assets/images/1770964463103-cv09v79q.webp",
+    "img": "https://sailorbailey.com/wp-content/uploads/2026/01/buffalo-cauliflower-wraps.jpg",
     "desc": "Pikantný wrap s chrumkavým karfiolom a sviežim jogurtovým dipom.",
     "ingredients": [
       [
@@ -454,8 +454,9 @@
     "yieldUnit": "wrapu",
     "portionGrams": 310,
     "batchWeight": 310,
-    "sourceUrl": "https://jolitayri.com/recipes/vegan-buffalo-cauliflower-wraps",
-    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín"
+    "sourceUrl": "https://sailorbailey.com/blog/buffalo-cauliflower-wraps/",
+    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
+    "photo": "Sailor Bailey · real buffalo cauliflower wraps photograph"
   },
   {
     "id": "pumpkin-coconut-cake",
@@ -1594,7 +1595,7 @@
       "Everyday Food",
       "High Protein"
     ],
-    "img": "https://yummygusto.com/assets/images/1739264368764-bijl2wyg.webp",
+    "img": "https://www.cookedandloved.com/wp-content/uploads/2020/09/low-carb-greek-chicken-bowls-1.jpg",
     "desc": "Grécky korenené kuracie mäso, ryža, zelenina a svieže tzatziki.",
     "ingredients": [
       [
@@ -1642,12 +1643,13 @@
       "Doplň tzatziki a podávaj."
     ],
     "source": "SAVOR photo source · TastyChuck",
-    "sourceUrl": "https://tastychuck.com/recipes/greek-chicken-bowl",
+    "sourceUrl": "https://www.cookedandloved.com/recipes/low-carb-greek-chicken-bowls/",
     "yieldCount": 2,
     "yieldUnit": "porcií",
     "portionGrams": 360,
     "batchWeight": 720,
-    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín"
+    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
+    "photo": "Cooked & Loved · real Greek chicken bowl with tzatziki photograph"
   },
   {
     "id": "korean-beef-bowl",
@@ -1663,7 +1665,7 @@
       "Everyday Food",
       "High Protein"
     ],
-    "img": "https://teresasrecipes.com/images/f4ac5bc3-f86f-4547-814b-c24e46ca82b6.jpg",
+    "img": "https://www.onceuponachef.com/images/2015/03/Beef-and-Broccoli-14-scaled-1200x1622.jpg",
     "desc": "Sladko-slané hovädzie s cesnakom, sójou, brokolicou a ryžou.",
     "ingredients": [
       [
@@ -1706,12 +1708,13 @@
       "Podávaj s ryžou a brokolicou, posyp sezamom. Rozdeľ na dve porcie."
     ],
     "source": "SAVOR photo source · Send a Meal",
-    "sourceUrl": "https://sendameal.com/beef-and-broccoli-bowl/",
+    "sourceUrl": "https://www.onceuponachef.com/recipes/beef-bulgogi.html",
     "yieldCount": 2,
     "yieldUnit": "porcií",
     "portionGrams": 300,
     "batchWeight": 600,
-    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín"
+    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
+    "photo": "Once Upon a Chef · beef and broccoli rice bowl photograph"
   },
   {
     "id": "carrot-ginger-soup",
@@ -1727,7 +1730,7 @@
       "Low Calorie",
       "Vegetarian"
     ],
-    "img": "https://chefkochen.com/assets/images/1747505714047-tauthlrh.webp",
+    "img": "https://images.production.immediate.co.uk/volatile/sites/30/2020/08/carrot-ginger-soup-faeece8.jpg?quality=90&resize=440%2C400",
     "desc": "Jemná sladkastá mrkvová polievka so zázvorom a jogurtom.",
     "ingredients": [
       [
@@ -1771,12 +1774,13 @@
       "Rozdeľ do troch misiek a do každej pridaj lyžicu jogurtu."
     ],
     "source": "SAVOR photo source · Chef Kochen",
-    "sourceUrl": "https://chefkochen.com/recipes/moehren-ingwer-suppe-klassisch",
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/carrot-ginger-soup",
     "yieldCount": 3,
     "yieldUnit": "misiek",
     "portionGrams": 346,
     "batchWeight": 1038,
-    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín"
+    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
+    "photo": "BBC Good Food · carrot and ginger soup photograph"
   },
   {
     "id": "banana-peanut-blondies",
@@ -4192,7 +4196,7 @@
       "Vegetarian",
       "Creative Meals"
     ],
-    "photo": null,
+    "photo": "Julia’s Album · shakshuka with feta photograph",
     "desc": "Vajíčka v paprikovo-paradajkovej omáčke, slaná feta a svieži jogurt s bylinkami.",
     "ingredients": [
       [
@@ -4238,9 +4242,9 @@
     "yieldUnit": "panvičky",
     "portionGrams": 430,
     "batchWeight": 430,
-    "img": "https://jolitighza.com/assets/images/1768401295339-9x3xx8n6.webp",
+    "img": "https://juliasalbum.com/wp-content/uploads/2025/08/Shakshuka-Recipe-1.jpg",
     "source": "SAVOR photo source · Jolita Ghza",
-    "sourceUrl": "https://jolitighza.com/recipes/shakshuka-spicy-tomato-eggs",
+    "sourceUrl": "https://juliasalbum.com/shakshuka/",
     "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť."
   },
   {
@@ -6141,7 +6145,7 @@
       "Single Serve",
       "Light & Fresh"
     ],
-    "img": "https://happytiziri.com/cdn-cgi/image/fit%3Dcontain%2Cwidth%3D768%2Cquality%3D80%2Cformat%3Dauto/assets/images/1770194814299-oo69867f.webp",
+    "img": "https://cdn-aboak.nitrocdn.com/QJsLnWfsWAiuukSIMowyVEHtotvSQZoR/assets/images/optimized/rev-ca18e1d/www.slenderkitchen.com/sites/default/files/styles/featured_1500/public/recipe_images/mexican-street-corn-chicken-bowl.jpg",
     "desc": "Mexická miska s kuracím mäsom, karfiolovou ryžou, kukuricou, salsou a sviežim jogurtovým toppingom. Všetko pripravené ako jedna porcia.",
     "ingredients": [
       [
@@ -6188,13 +6192,13 @@
       "Jogurt premiešaj s limetkou, navrstvi na misku a dokonči fetou a koriandrom."
     ],
     "source": "Adaptované podľa Slender Kitchen · Chicken and Cauliflower Rice Bowls; postup upravený na 1 porciu",
-    "sourceUrl": "https://www.slenderkitchen.com/web-stories/chicken-and-cauliflower-rice-bowls",
+    "sourceUrl": "https://www.slenderkitchen.com/recipe/mexican-street-corn-chicken-bowl",
     "yieldCount": 1,
     "yieldUnit": "veľkej misky",
     "portionGrams": 393,
     "batchWeight": 393,
     "nutritionStatus": "Orientačný prepočet upravenej jednej porcie; kuracie mäso je vážené po tepelnej úprave.",
-    "photo": "Pexels · Ayat Shahin · chicken and rice bowl"
+    "photo": "Slender Kitchen · Mexican street corn chicken bowl photograph"
   },
   {
     "id": "mango-protein-smoothie-bowl",
@@ -10284,7 +10288,7 @@
       "Everyday Food",
       "High Protein"
     ],
-    "img": "https://sonicskillet.com/assets/images/1770148860549-ssjzifvn.webp",
+    "img": "https://www.naapurinmaalaiskana.fi/app/uploads/sites/3/2025/01/Balsamicokanaa-rucolapedilla-3.jpg",
     "desc": "Sladká hruška, výrazný modrý syr a opečené vlašské orechy v šaláte s kuracím mäsom. Jemný balzamikový dressing spája sladké a slané chute.",
     "ingredients": [
       [
@@ -10336,12 +10340,13 @@
       "Rozdrobený modrý syr a orechy rozlož navrch. Podávaj s opečeným celozrnným chlebom a dressingom."
     ],
     "source": "SAVOR Original · inšpirované klasickou kombináciou hrušky, modrého syra a orechov",
-    "sourceUrl": "https://www.bbcgoodfood.com/recipes/pear-chicory-blue-cheese-salad",
+    "sourceUrl": "https://www.naapurinmaalaiskana.fi/2025/03/18/miksi-kotimainen-kana-on-terveellinen-ja-vastuullinen-valinta/",
     "yieldCount": 1,
     "yieldUnit": "veľkého šalátu",
     "portionGrams": 389,
     "batchWeight": 389,
-    "nutritionStatus": "Orientačný odhad podľa gramáže a generických potravín"
+    "nutritionStatus": "Orientačný odhad podľa gramáže a generických potravín",
+    "photo": "Naapurin Maalaiskana · grilled chicken, pear and blue cheese salad photograph"
   },
   {
     "id": "savor-mini-berry-skyr-bowl",
@@ -14457,8 +14462,8 @@
       "High Protein",
       "Single Serve"
     ],
-    "img": "https://teresasrecipes.com/images/9689cc66-369b-421e-b2e9-814bc1cf8f1c.jpg",
-    "photo": "Teresa's Recipes · Indonesian satay chicken wraps with peanut sauce",
+    "img": "https://storefront-prod.nl.picnicinternational.com/static/images/recipes/d15620be93e2ddb18efdbc9ecad1cf409055c73225fde6b9d371e97976dd4dbb/filled-600x600.webp",
+    "photo": "Picnic · chicken wraps with satay dressing photograph",
     "desc": "Inšpirovaný chicken satay: kuracie mäso s cesnakom a zázvorom, svieža zelenina a hustejšia arašidovo-limetková omáčka. Chuť je výrazná, ale porcia zostáva ľahšia.",
     "ingredients": [
       [
@@ -14522,7 +14527,7 @@
     "yieldUnit": "wrapu",
     "portionGrams": 395,
     "batchWeight": 395,
-    "sourceUrl": "",
+    "sourceUrl": "https://picnic.app/nl/recepten/6867d48cad955f2a1d4db649/wraps-met-kip-ketjap-en-satdressing",
     "nutritionStatus": "Orientačný výpočet; kuracie mäso je vážené surové. Hodnoty závisia od značky tortilly a skyru."
   },
   {
