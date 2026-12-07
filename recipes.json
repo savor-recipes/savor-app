@@ -23269,5 +23269,321 @@
     "sourceUrl": "https://www.cooklikeczechs.com/moravian-kolache-moravske-kolace/",
     "nutritionStatus": "orientačný prepočet z gramáží; približne 195 kcal na jeden z 8 koláčikov",
     "photo": "Cook Like Czechs · Moravian kolache with double filling"
+  },
+  {
+    "id": "savor-balsamic-fig-chicken",
+    "name": "Kuracie prsia s balzamikovými figami, tymianom a kuskusom",
+    "kcal": 420,
+    "p": 39,
+    "c": 46,
+    "f": 8,
+    "time": 30,
+    "tag": "Sladko-slané",
+    "cats": [
+      "Obed",
+      "Večera",
+      "High Protein",
+      "Sladko-slané",
+      "Sezónne ovocie"
+    ],
+    "img": "https://www.marthastewart.com/thmb/EIw859S7IFqrLTKd6nM44KiMIBY%3D/1500x0/filters%3Ano_upscale%28%29%3Amax_bytes%28150000%29%3Astrip_icc%28%29%3Aformat%28webp%29/chicken-fig-0696-mla95204_vert-a9d8c5bf0ead43399ab85dcde09cd43b.jpgitok0BrccQhq",
+    "desc": "Šťavnaté kuracie prsia s čerstvými figami, ktoré sa v panvici zmenia na jemne sladkú balzamikovú omáčku. Tymián, kyslosť balzamika a mäkké figy vytvoria výraznú sladko-slanú kombináciu; kuskus zachytí všetku šťavu.",
+    "ingredients": [
+      [
+        "Kuracie prsia",
+        "130 g"
+      ],
+      [
+        "Čerstvé figy",
+        "70 g"
+      ],
+      [
+        "Kuskus, suchý",
+        "35 g"
+      ],
+      [
+        "Šalotka",
+        "30 g"
+      ],
+      [
+        "Balzamikový ocot",
+        "12 g"
+      ],
+      [
+        "Med",
+        "5 g"
+      ],
+      [
+        "Kurací vývar",
+        "40 ml"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Čerstvý tymian",
+        "1–2 vetvičky"
+      ],
+      [
+        "Rukola",
+        "30 g"
+      ],
+      [
+        "Soľ, čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Kuskus zalej horúcou osolenou vodou podľa návodu, prikry a nechaj napučať.",
+      "Kuracie prsia osoľ, okoreň a na oleji opeč z oboch strán dozlatista. Dopeč podľa hrúbky a odlož bokom.",
+      "Do panvice pridaj nadrobno nakrájanú šalotku a krátko ju zmäkni. Pridaj figy nakrájané na štvrtiny.",
+      "Prilej balzamikový ocot, vývar a med, pridaj tymian a 2–3 minúty jemne var, aby vznikla lesklá omáčka.",
+      "Kuracie mäso vráť do panvice a obaľ v omáčke. Podávaj s kuskusom a rukolou."
+    ],
+    "source": "SAVOR – ľahšia inšpirácia balzamikovou figovou omáčkou",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 390,
+    "batchWeight": 390,
+    "sourceUrl": "https://www.marthastewart.com/275229/fig-recipes",
+    "nutritionStatus": "orientačný prepočet z uvedených gramáží",
+    "photo": "Martha Stewart · Balsamic Fig Sauce with chicken"
+  },
+  {
+    "id": "savor-roasted-figs-ricotta",
+    "name": "Pečené figy s pomarančovým tymianom a našľahanou ricottou",
+    "kcal": 235,
+    "p": 18,
+    "c": 25,
+    "f": 7,
+    "time": 25,
+    "tag": "Dezerty",
+    "cats": [
+      "Sladké jedlá",
+      "Dezert",
+      "Ovocné",
+      "High Protein",
+      "Sezónne ovocie"
+    ],
+    "img": "https://www.marthastewart.com/thmb/MQEH7KaxjBDBitCuZidcs2-c_oA%3D/1500x0/filters%3Ano_upscale%28%29%3Amax_bytes%28150000%29%3Astrip_icc%28%29%3Aformat%28webp%29/bs905_0905_figs_vert-b02f6b6b9196402298256011488d4d57.jpgitokttjK9SD9",
+    "desc": "Teplé, mäkké figy upečené s pomarančovou kôrou a tymianom podávané na jemnom kréme z ricotty a skyru. Dezert je sladký hlavne vďaka zrelému ovociu, takže stačí trocha medu.",
+    "ingredients": [
+      [
+        "Čerstvé figy",
+        "130 g"
+      ],
+      [
+        "Ricotta light",
+        "70 g"
+      ],
+      [
+        "Skyr biely",
+        "70 g"
+      ],
+      [
+        "Med",
+        "5 g"
+      ],
+      [
+        "Pomarančová kôra",
+        "podľa chuti"
+      ],
+      [
+        "Pomarančová šťava",
+        "10 ml"
+      ],
+      [
+        "Čerstvý tymian",
+        "1 malá vetvička"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ],
+      [
+        "Pistácie",
+        "4 g"
+      ]
+    ],
+    "steps": [
+      "Figy rozpoľ, poukladaj reznou stranou nahor do malej zapekacej misky.",
+      "Pokvapkaj ich pomarančovou šťavou a medom, pridaj tymian a trochu pomarančovej kôry.",
+      "Peč pri 190 °C približne 12–15 minút, kým figy zmäknú a pustia šťavu.",
+      "Ricottu vyšľahaj so skyrom a vanilkou do hladkého krému.",
+      "Teplé figy aj so šťavou polož na ricottový krém a posyp nasekanými pistáciami."
+    ],
+    "source": "SAVOR – odľahčená verzia inšpirovaná pečenými figami s ricottou",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 300,
+    "batchWeight": 300,
+    "sourceUrl": "https://www.daffodilkitchen.com/warm-roasted-figs-with-fresh-thyme-and-whipped-vanilla-ricotta/",
+    "nutritionStatus": "orientačný prepočet z uvedených gramáží; podľa typu ricotty",
+    "photo": "Daffodil Kitchen · Warm roasted figs with whipped ricotta"
+  },
+  {
+    "id": "savor-lemon-fig-yogurt-cake",
+    "name": "Citrónový jogurtový koláč s čerstvými figami a mandľami",
+    "kcal": 178,
+    "p": 7,
+    "c": 24,
+    "f": 6,
+    "time": 55,
+    "tag": "Pečenie",
+    "cats": [
+      "Sladké jedlá",
+      "Pečenie",
+      "Koláče",
+      "Ovocné",
+      "Erytritol"
+    ],
+    "img": "https://www.marthastewart.com/thmb/KK3KaEVy7nqno6gOSfX40KFtIiw%3D/1500x0/filters%3Ano_upscale%28%29%3Amax_bytes%28150000%29%3Astrip_icc%28%29%3Aformat%28webp%29/mea101361_0605_fig_cake_vert-97e5295e4205409399d84ab206cfb89b.jpg",
+    "desc": "Vláčny citrónový koláč s jogurtom, jemnou mandľovou chuťou a kúskami čerstvých fíg. Erytritol znižuje množstvo pridaného cukru, no citrónová kôra, vanilka a zrelé ovocie dodajú koláču plnú chuť.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "125 g"
+      ],
+      [
+        "Mandľová múka",
+        "20 g"
+      ],
+      [
+        "Čerstvé figy",
+        "150 g"
+      ],
+      [
+        "Biely grécky jogurt 0–2 %",
+        "120 g"
+      ],
+      [
+        "Vajce",
+        "1 ks (55 g)"
+      ],
+      [
+        "Olivový olej jemný",
+        "18 g"
+      ],
+      [
+        "Erytritol",
+        "45 g"
+      ],
+      [
+        "Citrónová šťava",
+        "15 ml"
+      ],
+      [
+        "Citrónová kôra",
+        "z 1 citróna"
+      ],
+      [
+        "Prášok do pečiva",
+        "6 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "štipka"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 175 °C. Menšiu formu s priemerom približne 18 cm vylož papierom na pečenie.",
+      "Vajce vyšľahaj s erytritolom, pridaj jogurt, olej, citrónovú šťavu, kôru a vanilku.",
+      "V druhej miske premiešaj múku, mandľovú múku, prášok do pečiva a soľ. Suché suroviny krátko zapracuj do mokrej zmesi.",
+      "Cesto nalej do formy. Figy nakrájaj na kolieska alebo mesiačiky a jemne ich vtlač na povrch.",
+      "Peč približne 30–38 minút, kým špajľa zapichnutá do stredu nevyjde bez surového cesta. Nechaj vychladnúť a rozdeľ na 8 kúskov."
+    ],
+    "source": "SAVOR – odľahčená jogurtová verzia citrónovo-figového koláča",
+    "yieldCount": 8,
+    "yieldUnit": "kúskov",
+    "portionGrams": 65,
+    "batchWeight": 520,
+    "sourceUrl": "https://www.marthastewart.com/275229/fig-recipes",
+    "nutritionStatus": "orientačný prepočet; približne 178 kcal na 1 z 8 kúskov",
+    "photo": "Martha Stewart · Lemon-Fig Cake"
+  },
+  {
+    "id": "savor-citrus-dried-fig-chicken-salad",
+    "name": "Citrusový šalát s kuracím mäsom, sušenými figami a fetou",
+    "kcal": 345,
+    "p": 32,
+    "c": 34,
+    "f": 10,
+    "time": 20,
+    "tag": "Šaláty",
+    "cats": [
+      "Obed",
+      "Večera",
+      "Šaláty",
+      "High Protein",
+      "Sezónne ovocie"
+    ],
+    "img": "https://valleyfig.com/wp-content/uploads/2019/08/discover-california-figs.pdf",
+    "desc": "Svieži šalát, v ktorom sa stretne šťavnatý pomaranč a grep so sladkými kúskami sušených fíg, slanou fetou a citrónovo-horčicovým dresingom. Kuracie mäso z neho robí plnohodnotný obed.",
+    "ingredients": [
+      [
+        "Kuracie prsia, upečené",
+        "100 g"
+      ],
+      [
+        "Pomaranč",
+        "100 g"
+      ],
+      [
+        "Červený grep",
+        "70 g"
+      ],
+      [
+        "Sušené figy",
+        "15 g"
+      ],
+      [
+        "Mix šalátových listov",
+        "60 g"
+      ],
+      [
+        "Feta light",
+        "25 g"
+      ],
+      [
+        "Vlašské orechy",
+        "5 g"
+      ],
+      [
+        "Olivový olej",
+        "4 g"
+      ],
+      [
+        "Citrónová šťava",
+        "10 ml"
+      ],
+      [
+        "Dijonská horčica",
+        "4 g"
+      ],
+      [
+        "Soľ, čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Kuracie prsia osoľ, okoreň a priprav na panvici alebo v rúre; po krátkom odpočinku ich nakrájaj na plátky.",
+      "Pomaranč a grep zbav šupky aj bielej časti a nakrájaj na kúsky. Sušené figy nakrájaj na tenké pásiky.",
+      "Zmiešaj citrónovú šťavu, horčicu, olivový olej, soľ a korenie.",
+      "Šalátové listy rozlož do misky, pridaj citrusy, figy a kuracie mäso.",
+      "Dokonči rozdrobenou fetou, nasekanými orechmi a dresingom."
+    ],
+    "source": "SAVOR – ľahšia proteínová úprava citrusového šalátu so sušenými figami",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 390,
+    "batchWeight": 390,
+    "sourceUrl": "https://valleyfig.com/wp-content/uploads/2019/08/discover-california-figs.pdf",
+    "nutritionStatus": "orientačný prepočet z uvedených gramáží",
+    "photo": "Valley Fig · Citrus salad with dried figs"
   }
 ]
