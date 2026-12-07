@@ -3389,7 +3389,7 @@
       "Ice Cream & Frozen Desserts",
       "Single Serve"
     ],
-    "img": "https://www.foodrepublic.com/img/gallery/you-only-need-3-ingredients-for-protein-rich-pistachio-ice-cream/intro-1732119824.jpg",
+    "img": "https://sofiayuzu.com/images/pistachio-ice-cream/1.jpg",
     "desc": "Krémová domáca pistáciová zmrzlina bez zmrzlinovača, s malinovým mramorovaním.",
     "ingredients": [
       [
@@ -3421,7 +3421,8 @@
     "yieldUnit": "porcií",
     "portionGrams": 232,
     "batchWeight": 465,
-    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín"
+    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
+    "photo": "Sofia Yuzu · originálna fotografia pistáciovej frozen yogurt s malinovým džemom"
   },
   {
     "id": "pear-blue-cheese-toast",
@@ -5967,7 +5968,6 @@
       "High Protein",
       "Single Serve"
     ],
-    "img": "https://assets.bonappetit.com/photos/6a0b85bcfe4549180e948f10/4%3A3/w_2567%2Ch_1926%2Cc_limit/2-ingredient-chocolate-mousse_RECIPE_V2_050626_4651_VOG_final.jpg",
     "desc": "Hustý čokoládový krém s cheesecake chuťou, jahodami a jemnou kakaovou vrstvou. Bez pečenia a namiešaný presne do jednej misky.",
     "ingredients": [
       [
@@ -6005,13 +6005,11 @@
       "Navrch pridaj nakrájané jahody a rozdrvenú sušienku. Podávaj ako jednu porciu."
     ],
     "source": "SAVOR adaptácia · inšpirácia čokoládovým protein cheesecake bowl a receptami NickKazFit",
-    "sourceUrl": "https://www.bonappetit.com/recipe/2-ingredient-chocolate-mousse",
     "yieldCount": 1,
     "yieldUnit": "dezertnej misky",
     "portionGrams": 278,
     "batchWeight": 278,
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; pri inom cream cheese alebo proteíne sa hodnoty zmenia.",
-    "photo": "Bon Appétit · real chocolate tofu mousse with raspberries"
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; pri inom cream cheese alebo proteíne sa hodnoty zmenia."
   },
   {
     "id": "bakeswitha-chocolate-brownie-mug",
@@ -22910,7 +22908,6 @@
       "Večera",
       "Hlavné jedlá"
     ],
-    "img": "https://www.skinnytaste.com/wp-content/uploads/2019/04/Easy-Tortilla-Thin-Crust-Pizza-4-170x255.jpg",
     "desc": "Chrumkavá tenká pizza s paradajkovým základom, mozzarellou, čerstvými paradajkami a bazalkou. Rýchla domáca verzia s tenkým základom a plnou pizzovou chuťou.",
     "ingredients": [
       [
@@ -22954,9 +22951,7 @@
     "yieldUnit": "pizze",
     "portionGrams": 230,
     "batchWeight": 230,
-    "sourceUrl": "https://www.skinnytaste.com/cast-iron-thin-crust-pizza/",
-    "nutritionStatus": "orientačný prepočet z gramáží; tortilla a mozzarella sa líšia podľa značky",
-    "photo": "Skinnytaste · Thin Tortilla Pizza"
+    "nutritionStatus": "orientačný prepočet z gramáží; tortilla a mozzarella sa líšia podľa značky"
   },
   {
     "id": "savor-italian-tomato-ricotta-pasta",
