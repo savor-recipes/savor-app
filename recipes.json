@@ -23821,7 +23821,7 @@
       "Kysnuté a kysnuté bez droždia",
       "High Protein"
     ],
-    "img": "",
+    "img": "https://www.eatingbirdfood.com/wp-content/uploads/2024/12/protein-cinnamon-rolls-hero.jpg",
     "desc": "Malé mäkké škoricové slimáky s voňavou škoricovou náplňou a sviežou jogurtovou polevou. Rýchle cesto bez kysnutia, ktoré zostáva vláčne vďaka jogurtu.",
     "ingredients": [
       [
@@ -23878,8 +23878,9 @@
     "yieldUnit": "slimákov",
     "portionGrams": 0,
     "batchWeight": 0,
-    "sourceUrl": "",
-    "nutritionStatus": "Orientačný odhad približne 165 kcal na 1 slimák."
+    "sourceUrl": "https://www.eatingbirdfood.com/protein-cinnamon-rolls/",
+    "nutritionStatus": "Orientačný odhad približne 165 kcal na 1 slimák.",
+    "photo": "Eating Bird Food · protein cinnamon rolls with glaze"
   },
   {
     "id": "savor-chocolate-protein-lava-cakes",
@@ -23897,7 +23898,7 @@
       "High Protein",
       "Jedna porcia"
     ],
-    "img": "",
+    "img": "https://www.bakerita.com/wp-content/uploads/2017/09/Paleo-Chocolate-Melting-Cakes-8.jpg",
     "desc": "Dva malé teplé čokoládové koláčiky s jemným, tekutým stredom. Najlepšie chutia čerstvo po upečení, keď sa do nich rozkrojíš lyžičkou.",
     "ingredients": [
       [
@@ -23954,8 +23955,9 @@
     "yieldUnit": "koláčikov",
     "portionGrams": 0,
     "batchWeight": 0,
-    "sourceUrl": "",
-    "nutritionStatus": "Orientačný odhad približne 195 kcal na 1 z 2 koláčikov; tekutý stred závisí od presného času pečenia."
+    "sourceUrl": "https://www.bakerita.com/paleo-chocolate-melting-cakes/",
+    "nutritionStatus": "Orientačný odhad približne 195 kcal na 1 z 2 koláčikov; tekutý stred závisí od presného času pečenia.",
+    "photo": "Bakerita · chocolate melting cakes in ramekins"
   },
   {
     "id": "savor-carrot-cake-baked-oats",
@@ -23973,7 +23975,7 @@
       "High Protein",
       "Mrkvové"
     ],
-    "img": "",
+    "img": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/1946_1460/public/2025-07/2025_carrot-cake-baked-oats_aufmacher.jpg?h=9685b6d7&itok=0OpuozRt",
     "desc": "Vláčny pečený ovsený koláčik s nastrúhanou mrkvou, škoricou a vanilkou, doplnený krémovou tvarohovo-jogurtovou vrstvou. Chutí ako malý carrot cake.",
     "ingredients": [
       [
@@ -24038,8 +24040,9 @@
     "yieldUnit": "porcia",
     "portionGrams": 0,
     "batchWeight": 0,
-    "sourceUrl": "",
-    "nutritionStatus": "Orientačný odhad približne 295 kcal na celú porciu."
+    "sourceUrl": "https://www.einfachbacken.de/rezepte/carrot-cake-baked-oats",
+    "nutritionStatus": "Orientačný odhad približne 295 kcal na celú porciu.",
+    "photo": "Einfach Backen · carrot cake baked oats with cream topping"
   },
   {
     "id": "savor-protein-brookie-muffins",
@@ -26514,7 +26517,7 @@
       "Prílohy",
       "Meal prep"
     ],
-    "sourceUrl": "https://www.lemon8-app.com/%40cookingkatielady/7538427787137286669",
+    "sourceUrl": "https://bluejeanchef.com/recipes/homemade-pita-bread/",
     "source": "SAVOR – vlastná proteínovejšia pita",
     "desc": "Mäkké domáce pita placky s jogurtom a vyšším obsahom bielkovín. Pri správnom rozvaľkaní a prudkom pečení sa v nich vytvorí dutinka na plnenie.",
     "yieldCount": 5,
@@ -26553,7 +26556,9 @@
       "Rozdeľ na 5 rovnakých kúskov a každý rozvaľkaj na kruh hrubý približne 3–4 mm. Snaž sa zachovať rovnomernú hrúbku.",
       "Rozohrej suchú panvicu na stredne vysokú až vysokú teplotu. Každú pitu peč približne 1–2 minúty z každej strany, kým sa nafúkne a objavia sa hnedé škvrnky.",
       "Hotové placky ukladaj pod čistú utierku, aby zostali mäkké. Na dutinku je dôležitá dobre rozohriata panvica a rovnomerne rozvaľkané cesto."
-    ]
+    ],
+    "img": "https://bluejeanchef.com/uploads/2021/03/Pita-Bread-1280-3373.jpg",
+    "photo": "Blue Jean Chef · homemade pita bread"
   },
   {
     "id": "savor-greek-yogurt-naan",
@@ -26802,8 +26807,10 @@
     "portionGrams": 75,
     "batchWeight": 600,
     "source": "SAVOR – ľahšia focaccia s odmeraným množstvom olivového oleja",
-    "sourceUrl": "https://www.kingarthurbaking.com/recipes/no-fuss-focaccia-recipe",
-    "nutritionStatus": "Orientačný odhad na 1/8 plechu; výsledok závisí od veľkosti plechu a odparenia vody."
+    "sourceUrl": "https://www.bremer-gewuerzhandel.de/rezepte/focaccia",
+    "nutritionStatus": "Orientačný odhad na 1/8 plechu; výsledok závisí od veľkosti plechu a odparenia vody.",
+    "img": "https://static.bremer-gewuerzhandel.de/media/2c/f0/c2/1724844759/focaccia-01304-00311-00060.webp",
+    "photo": "Bremer Gewürzhandel · focaccia with cherry tomatoes and rosemary"
   },
   {
     "id": "savor-protein-cottage-focaccia",
@@ -28084,7 +28091,10 @@
     "portionGrams": 480,
     "batchWeight": 480,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín.",
+    "img": "https://www.themediterraneandish.com/wp-content/uploads/2024/07/Pesto-Gnocchi-9.jpg",
+    "photo": "The Mediterranean Dish · pesto gnocchi with vegetables",
+    "sourceUrl": "https://www.themediterraneandish.com/pesto-gnocchi-with-vegetables/"
   },
   {
     "id": "savor-yeast-pizza-knots",
@@ -28280,7 +28290,10 @@
     "portionGrams": 78,
     "batchWeight": 156,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín.",
+    "img": "https://cdn.shopify.com/s/files/1/1515/9256/files/Whipped_Feta_with_Honey_Thyme_at_The_Little_Shop_of_Olive_Oils.jpg?height=900&v=1777580412&width=1600",
+    "photo": "The Little Shop of Olive Oils · whipped feta with honey and thyme",
+    "sourceUrl": "https://www.shopevoo.com/blogs/appetizers/whipped-feta-with-honey-thyme"
   },
   {
     "id": "savor-avocado-cottage-spread",
@@ -28335,7 +28348,10 @@
     "portionGrams": 85,
     "batchWeight": 170,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín.",
+    "img": "https://static.fajnegotowanie.pl/media/przepis/51/5167/main-l_xl.webp",
+    "photo": "Fajne Gotowanie · avocado and cottage cheese spread",
+    "sourceUrl": "https://fajnegotowanie.pl/przepis/pasta-z-awokado-i-twarogiem/"
   },
   {
     "id": "savor-pesto-cottage-spread",
