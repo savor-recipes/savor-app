@@ -75,7 +75,7 @@
       "High Protein",
       "Single Serve"
     ],
-    "img": "https://res.cloudinary.com/solin-fitness/image/upload/c_scale%2Cw_800%2Cq_auto%2Cf_auto/single-meal-images/phmqc3crfga6qlqzwb6s",
+    "img": "https://www.chelseasmessyapron.com/wp-content/uploads/2016/07/Yogurt-Bowl-10.jpg",
     "desc": "Krémová jogurtová miska s ovocím a cheesecake náladou.",
     "ingredients": [
       [
@@ -113,8 +113,9 @@
     "yieldUnit": "misky",
     "portionGrams": 340,
     "batchWeight": 340,
-    "sourceUrl": "https://www.solin.stream/recipes/134536/mixed-berry-greek-yogurt-with-fresh-strawberries-and-crunchy-granola",
-    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín"
+    "sourceUrl": "https://www.chelseasmessyapron.com/top-10-favorite-ways-top-yogurt-bowl/",
+    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
+    "photo": "Chelsea’s Messy Apron · real berry cheesecake yogurt bowl"
   },
   {
     "id": "tofu",
@@ -750,7 +751,7 @@
       "Single Serve",
       "Low Calorie"
     ],
-    "img": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/recipe_pics_v2/medium/easy_baked_custard.jpg",
+    "img": "https://cdn2.egglandsbest.com/assets/images/recipes/_recipeImage/egg-custard-ramekins-998x578.jpg",
     "desc": "Jemný mliečny dezert s vanilkou a tenkou zlatistou kôrkou.",
     "ingredients": [
       [
@@ -787,12 +788,13 @@
       "Nechaj vychladnúť. Jedna miska je jedna porcia."
     ],
     "source": "SAVOR photo source · SnapCalorie",
-    "sourceUrl": "https://www.snapcalorie.com/recipes/easy_baked_custard.html",
+    "sourceUrl": "https://www.egglandsbest.com/recipes/baked-custard-ramekins",
     "yieldCount": 4,
     "yieldUnit": "misiek",
     "portionGrams": 141,
     "batchWeight": 565,
-    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín"
+    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
+    "photo": "Eggland’s Best · real baked custard ramekins"
   },
   {
     "id": "berry-white-choc-muffins",
@@ -3688,7 +3690,7 @@
       "Everyday Food",
       "High Protein"
     ],
-    "img": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/recipe_pics_v2/medium/moroccan_chicken_with_pistachio_couscous.jpg",
+    "img": "https://mincedblog.com/wp-content/uploads/2016/01/dsc_0737.jpg",
     "desc": "Šťavnaté kuracie kúsky v marhuľovo-horčicovej glazúre s citrónovým kuskusom, pistáciami a bylinkami.",
     "ingredients": [
       [
@@ -3739,8 +3741,9 @@
     "yieldUnit": "porcie",
     "portionGrams": 372,
     "batchWeight": 372,
-    "sourceUrl": "https://www.snapcalorie.com/recipes/moroccan_chicken_with_pistachio_couscous.html",
-    "nutritionStatus": "Orientačný prepočet po úprave porcie: kuskus 45 g, džem 10 g a pistácie 5 g; závisí od značky džemu a kuracieho mäsa."
+    "sourceUrl": "https://mincedblog.com/2016/01/20/chicken-apricot-tagine/",
+    "nutritionStatus": "Orientačný prepočet po úprave porcie: kuskus 45 g, džem 10 g a pistácie 5 g; závisí od značky džemu a kuracieho mäsa.",
+    "photo": "Minced · real chicken and apricot tagine"
   },
   {
     "id": "strawberry-balsamic-burrata",
@@ -5952,7 +5955,7 @@
       "High Protein",
       "Single Serve"
     ],
-    "img": "https://res.cloudinary.com/solin-fitness/image/upload/c_scale%2Cw_500%2Cq_auto%2Cf_auto/single-meal-images/iupe9zw5phvqz7ablnid",
+    "img": "https://assets.bonappetit.com/photos/6a0b85bcfe4549180e948f10/4%3A3/w_2567%2Ch_1926%2Cc_limit/2-ingredient-chocolate-mousse_RECIPE_V2_050626_4651_VOG_final.jpg",
     "desc": "Hustý čokoládový krém s cheesecake chuťou, jahodami a jemnou kakaovou vrstvou. Bez pečenia a namiešaný presne do jednej misky.",
     "ingredients": [
       [
@@ -5990,12 +5993,13 @@
       "Navrch pridaj nakrájané jahody a rozdrvenú sušienku. Podávaj ako jednu porciu."
     ],
     "source": "SAVOR adaptácia · inšpirácia čokoládovým protein cheesecake bowl a receptami NickKazFit",
-    "sourceUrl": "https://www.solin.stream/recipes/243007/creamy-chocolate-protein-cheesecake-bowl",
+    "sourceUrl": "https://www.bonappetit.com/recipe/2-ingredient-chocolate-mousse",
     "yieldCount": 1,
     "yieldUnit": "dezertnej misky",
     "portionGrams": 278,
     "batchWeight": 278,
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; pri inom cream cheese alebo proteíne sa hodnoty zmenia."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; pri inom cream cheese alebo proteíne sa hodnoty zmenia.",
+    "photo": "Bon Appétit · real chocolate tofu mousse with raspberries"
   },
   {
     "id": "bakeswitha-chocolate-brownie-mug",
@@ -6011,7 +6015,7 @@
       "High Protein",
       "Single Serve"
     ],
-    "img": "https://res.cloudinary.com/solin-fitness/image/upload/c_scale%2Cw_800%2Cq_auto%2Cf_auto/single-meal-images/jevwppzalkcvhuxbyve6",
+    "img": "https://bakeitgood.com/assets/images/1747573200601-nt1uni1g.webp",
     "desc": "Malý čokoládový koláčik z mikrovlnky s mäkkým brownie stredom. SAVOR verzia je inšpirovaná rýchlymi proteínovými mug cakes od @bakeswith_a.",
     "ingredients": [
       [
@@ -6058,13 +6062,13 @@
       "Mikrovlnkuj 35–55 sekúnd podľa výkonu. Radšej kontroluj po 10 sekundách – stred má zostať vláčny a koláčik sa po odstátí ešte spevní."
     ],
     "source": "SAVOR adaptácia · inšpirácia @bakeswith_a, protein mug cake",
-    "sourceUrl": "https://www.tiktok.com/@bakeswith_a/video/7260199208764902682",
+    "sourceUrl": "https://bakeitgood.com/recipes/brownie-mug-chocolate-easy",
     "yieldCount": 1,
     "yieldUnit": "hrnčeka",
     "portionGrams": 124,
     "batchWeight": 124,
     "nutritionStatus": "Orientačný prepočet SAVOR verzie; pôvodný TikTok recept bol upravený, pridaný proteín a zmenené gramáže.",
-    "photo": "Solin · High-Protein Chocolate Fudge Mug Cake"
+    "photo": "Bake it Good · real single-serve brownie in a mug"
   },
   {
     "id": "spinach-feta-egg-white-bowl",
@@ -6081,7 +6085,7 @@
       "Single Serve",
       "Light & Fresh"
     ],
-    "img": "https://res.cloudinary.com/solin-fitness/image/upload/c_scale%2Cw_500%2Cq_auto%2Cf_auto/single-meal-images/kmgez4extmcffjmvx8gg",
+    "img": "https://images.thefoodfolder.com/spinach-feta-egg-white-breakfast-bowl-step-5.webp",
     "desc": "Slaná raňajková miska s jemnými vajíčkami, špenátom, cottage syrom a fetou. Rýchla, sýta a úplne bez potreby variť viac porcií.",
     "ingredients": [
       [
@@ -6128,12 +6132,13 @@
       "Pridaj prekrojené cherry paradajky a rozdrobenú fetu. Podávaj hneď."
     ],
     "source": "SAVOR adaptácia · inšpirácia egg-white & cottage cheese bowls",
-    "sourceUrl": "https://www.solin.stream/recipes/199565/egg-white-and-cottage-cheese-scramble-with-spinach-and-tomato",
+    "sourceUrl": "https://thefoodfolder.com/recipe/spinach-feta-egg-white-breakfast-bowl/",
     "yieldCount": 1,
     "yieldUnit": "raňajkovej misky",
     "portionGrams": 356,
     "batchWeight": 356,
-    "nutritionStatus": "Orientačný prepočet podľa gramáží; závisí od tučnosti cottage cheese a fety."
+    "nutritionStatus": "Orientačný prepočet podľa gramáží; závisí od tučnosti cottage cheese a fety.",
+    "photo": "The Food Folder · real spinach, egg white and feta breakfast bowl"
   },
   {
     "id": "mexican-street-corn-chicken-bowl",
@@ -10423,7 +10428,7 @@
       "Single Serve",
       "Sweet Treats"
     ],
-    "img": "https://res.cloudinary.com/solin-fitness/image/upload/c_scale%2Cw_800%2Cq_auto%2Cf_auto/single-meal-images/gmvrm9pcxrp2ygxpt5pe",
+    "img": "https://moderatelymessyrd.com/wp-content/uploads/2024/12/Chocolate-Cherry-Yogurt-Bowl-768x1024.webp",
     "desc": "Krémový kakaový cottage, kyslasté maliny a jemná ovsená chrumkavosť.",
     "ingredients": [
       [
@@ -10461,9 +10466,9 @@
     "yieldUnit": "mini bowl",
     "portionGrams": 183,
     "batchWeight": 183,
-    "sourceUrl": "https://www.solin.stream/recipes/257853/high-protein-chocolate-cottage-cheese-swirl-with-toasted-almonds-and-raspberries",
+    "sourceUrl": "https://moderatelymessyrd.com/healthy-yogurt-bowls/",
     "nutritionStatus": "Orientačný prepočet; hodnoty cottage sa líšia podľa značky",
-    "photo": "Solin – chocolate cottage cheese with raspberries"
+    "photo": "Moderately Messy RD · real dark chocolate yogurt bowl with cherries"
   },
   {
     "id": "savor-mini-peach-yogurt-bowl",
@@ -20083,7 +20088,7 @@
       "High Protein",
       "Italian"
     ],
-    "img": "https://res.cloudinary.com/solin-fitness/image/upload/c_scale%2Cw_800%2Cq_auto%2Cf_auto/single-meal-images/bjy4h7dmxelw2sbdr737",
+    "img": "https://img1.wsimg.com/isteam/ip/1ee2b221-c200-499d-abe0-7c5127e8e4b8/slow-cooker-meatballs-with-marinara-sauce-and.jpeg",
     "desc": "Šťavnaté morčacie guľôčky v bohatej paradajkovej omáčke, v ktorej sa sušené slivky rozvaria do jemnej sladkokyslej chuti. Cuketové stužky odľahčia celé jedlo.",
     "ingredients": [
       [
@@ -20147,9 +20152,9 @@
     "yieldUnit": "porcia",
     "portionGrams": 390,
     "batchWeight": 390,
-    "sourceUrl": "https://www.inspiredtaste.net/20529/turkey-meatballs-recipe-with-light-tomato-sauce/",
+    "sourceUrl": "https://myradbody.com/rad-recipes/f/my-rad-body-turkey-meatballs-with-zucchini-spaghetti",
     "nutritionStatus": "orientačný prepočet z uvedených gramáží",
-    "photo": "Solin · turkey meatballs with zucchini noodles"
+    "photo": "My Rad Body · real turkey meatballs with zucchini spaghetti"
   },
   {
     "id": "savor-pumpkin-prune-feta-chickpea-salad",
