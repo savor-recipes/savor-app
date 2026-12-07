@@ -22814,10 +22814,10 @@
   {
     "id": "savor-italian-light-vegetable-lasagna",
     "name": "Talianska zeleninová lasagne s cottage syrom a špenátom",
-    "kcal": 385,
+    "kcal": 425,
     "p": 29,
     "c": 43,
-    "f": 11,
+    "f": 14,
     "time": 75,
     "tag": "Italian",
     "cats": [
@@ -22832,7 +22832,7 @@
     "ingredients": [
       [
         "Suché pláty na lasagne",
-        "45 g"
+        "40 g"
       ],
       [
         "Cottage cheese",
@@ -22840,7 +22840,7 @@
       ],
       [
         "Ricotta light",
-        "35 g"
+        "25 g"
       ],
       [
         "Paradajková passata",
@@ -22860,11 +22860,11 @@
       ],
       [
         "Mozzarella light",
-        "30 g"
+        "25 g"
       ],
       [
         "Parmezán",
-        "8 g"
+        "6 g"
       ],
       [
         "Cesnak",
@@ -22872,7 +22872,7 @@
       ],
       [
         "Olivový olej",
-        "3 g"
+        "2 g"
       ],
       [
         "Bazalka, oregano, soľ, čierne korenie",
@@ -22898,10 +22898,10 @@
   {
     "id": "savor-italian-thin-crust-pizza",
     "name": "Tenká talianska pizza s mozzarellou, paradajkami a bazalkou",
-    "kcal": 295,
-    "p": 18,
-    "c": 39,
-    "f": 8,
+    "kcal": 365,
+    "p": 20,
+    "c": 42,
+    "f": 12,
     "time": 20,
     "tag": "Italian",
     "cats": [
@@ -22961,10 +22961,10 @@
   {
     "id": "savor-italian-tomato-ricotta-pasta",
     "name": "Krémové paradajkovo-ricottové cestoviny so zeleninou",
-    "kcal": 398,
-    "p": 23,
-    "c": 58,
-    "f": 9,
+    "kcal": 425,
+    "p": 22,
+    "c": 59,
+    "f": 11,
     "time": 30,
     "tag": "Italian",
     "cats": [
@@ -22979,11 +22979,11 @@
     "ingredients": [
       [
         "Cestoviny, suché",
-        "75 g"
+        "60 g"
       ],
       [
         "Ricotta light",
-        "65 g"
+        "45 g"
       ],
       [
         "Passata",
@@ -23003,11 +23003,11 @@
       ],
       [
         "Olivový olej",
-        "3 g"
+        "2 g"
       ],
       [
         "Parmezán",
-        "8 g"
+        "5 g"
       ],
       [
         "Cesnak",
@@ -23038,9 +23038,9 @@
     "id": "savor-italian-chicken-mushroom-risotto",
     "name": "Krémové kuracie rizoto so šampiňónmi a parmezánom",
     "kcal": 425,
-    "p": 34,
-    "c": 52,
-    "f": 9,
+    "p": 33,
+    "c": 49,
+    "f": 10,
     "time": 40,
     "tag": "Italian",
     "cats": [
@@ -23055,7 +23055,7 @@
     "ingredients": [
       [
         "Ryža arborio, suchá",
-        "65 g"
+        "55 g"
       ],
       [
         "Kuracie prsia",
@@ -23079,11 +23079,11 @@
       ],
       [
         "Parmezán",
-        "12 g"
+        "10 g"
       ],
       [
         "Olivový olej",
-        "3 g"
+        "2 g"
       ],
       [
         "Petržlenová vňať",
