@@ -247,7 +247,7 @@
       "Sweet Treats",
       "Single Serve"
     ],
-    "img": "https://belappetit.com/assets/images/1741299454612-rnvm4yrq.webp",
+    "img": "https://feelgoodfoodie.net/wp-content/uploads/2024/06/Brownie-Bites-10.jpg",
     "desc": "Malé intenzívne čokoládové kúsky s vláčnym stredom.",
     "ingredients": [
       [
@@ -286,8 +286,9 @@
     "yieldUnit": "porcie (4 malé kúsky)",
     "portionGrams": 132,
     "batchWeight": 132,
-    "sourceUrl": "https://belappetit.com/recipes/bouchees-chocolat-moelleuses",
-    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín"
+    "sourceUrl": "https://feelgoodfoodie.net/recipe/brownie-bites/",
+    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
+    "photo": "Feel Good Foodie · real homemade fudgy brownie bites"
   },
   {
     "id": "salad",
@@ -3120,7 +3121,7 @@
       "Everyday Food",
       "High Protein"
     ],
-    "img": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=900&q=85",
+    "img": "https://img.hellofresh.com/hellofresh_s3/image/HFUSRC_R18266A_Hero_SpicyThaiRedCurryChickenWithJasmineRice_W11_unknown_slot_2026_Web-ea04fa8f.jpg",
     "desc": "Šťavnaté kuracie kúsky s paradajkou, limetkou, zázvorom a jemne kokosovou ryžou.",
     "ingredients": [
       [
@@ -3172,12 +3173,13 @@
       "Podávaj s uvarenou ryžou."
     ],
     "source": "SAVOR Original · inšpirácia Melie's Kitchen",
-    "sourceUrl": "https://www.melieskitchen.com/",
+    "sourceUrl": "https://www.hellofresh.com/recipes/spicy-coconut-red-curry-chicken-694ec77a01054b149ef75779",
     "yieldCount": 2,
     "yieldUnit": "porcií",
     "portionGrams": 332,
     "batchWeight": 665,
-    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín"
+    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
+    "photo": "HelloFresh · real Thai coconut curry chicken with jasmine rice"
   },
   {
     "id": "blueberry-white-choc-muffins",
@@ -3829,7 +3831,7 @@
       "High Protein",
       "Single Serve"
     ],
-    "img": "https://naoq8gawh7kpd7sm.public.blob.vercel-storage.com/Ovsena%20ka%C5%A1a%20s%20jabukom%20i%20cimetom-y867m53yJUbgPhfUIeFeJaCwXos93J.webp",
+    "img": "https://i0.wp.com/nourishingamy.com/wp-content/uploads/2023/12/Sticky-Toffee-Apple-Baked-Oats-05-scaled.jpg?resize=720%2C720&ssl=1",
     "desc": "Jablkové pečené ovsené vločky s jemným slaným miso-karamelovým toppingom a proteínovým jogurtom.",
     "ingredients": [
       [
@@ -3880,8 +3882,9 @@
     "yieldUnit": "zapekacej misky",
     "portionGrams": 318,
     "batchWeight": 318,
-    "sourceUrl": "https://tvojrecept.com/recepti/ovsena-kasa-s-jabukom-i-cimetom",
-    "nutritionStatus": "orientačný výpočet podľa generických potravín; proteínový prášok závisí od značky"
+    "sourceUrl": "https://nourishingamy.com/2024/01/02/sticky-toffee-apple-baked-oats-vegan-high-protein/",
+    "nutritionStatus": "orientačný výpočet podľa generických potravín; proteínový prášok závisí od značky",
+    "photo": "Nourishing Amy · real sticky toffee apple baked oats"
   },
   {
     "id": "dark-chocolate-tahini-dates",
@@ -4342,7 +4345,7 @@
       "High Protein",
       "Single Serve"
     ],
-    "photo": null,
+    "photo": "Eating Bird Food · real cottage cheese chocolate mousse with raspberries",
     "desc": "Hustý čokoládový krém z cottage syra s malinami a čokoládovou posýpkou.",
     "ingredients": [
       [
@@ -4380,9 +4383,9 @@
     "yieldUnit": "pohára",
     "portionGrams": 353,
     "batchWeight": 353,
-    "img": "https://storage.googleapis.com/48877118-7272-4a4d-b302-0465d8aa4548/9a5d425c-3196-4474-b987-7759a2214114/5ba4c7b7-975d-4be3-a1db-daeda1ce9eaf.jpg",
+    "img": "https://www.eatingbirdfood.com/wp-content/uploads/2025/04/cottage-cheese-mousse-hero-new.jpg",
     "source": "SAVOR photo source · Cakey Recipes",
-    "sourceUrl": "https://www.cakeyrecipes.com/cottage-cheese-chocolate-mousse/",
+    "sourceUrl": "https://www.eatingbirdfood.com/cottage-cheese-mousse/",
     "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť."
   },
   {
@@ -10149,7 +10152,7 @@
       "Everyday Food",
       "High Protein"
     ],
-    "img": "https://bowlandbasil.com/assets/images/1775434083022-uvd731jz.webp",
+    "img": "https://plantbaes.com/wp-content/uploads/2026/02/Sweet-and-Spicy-Mediterranean-Bowl-with-Mint-Yogurt-Sauce-6-683x1024.jpg",
     "desc": "Pikantný chrumkavý cícer s pečenou zeleninou a sviežim mätovým jogurtom. Všetko dopĺňa malá porcia kuskusu.",
     "ingredients": [
       [
@@ -10209,12 +10212,13 @@
       "Podávaj s kuskusom a navrch daj mätový jogurt."
     ],
     "source": "SAVOR Original · chuťová inšpirácia harissa, cícer a jogurt",
-    "sourceUrl": "https://bowlandbasil.com/recipes/spicy-harissa-roasted-chickpea-bowl-ultimate",
+    "sourceUrl": "https://plantbaes.com/sweet-and-spicy-mediterranean-bowl-with-mint-yogurt-sauce/",
     "yieldCount": 1,
     "yieldUnit": "misky",
     "portionGrams": 492,
     "batchWeight": 492,
-    "nutritionStatus": "Orientačný odhad podľa gramáže a generických potravín"
+    "nutritionStatus": "Orientačný odhad podľa gramáže a generických potravín",
+    "photo": "Plantbaes · real roasted harissa chickpeas with vegetables and mint yogurt"
   },
   {
     "id": "savor-orange-miso-salmon-broccoli",
