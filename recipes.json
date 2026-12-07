@@ -23522,8 +23522,8 @@
       "High Protein",
       "Sezónne ovocie"
     ],
-    "img": "https://valleyfig.com/wp-content/uploads/2019/08/discover-california-figs.pdf",
-    "desc": "Svieži šalát, v ktorom sa stretne šťavnatý pomaranč a grep so sladkými kúskami sušených fíg, slanou fetou a citrónovo-horčicovým dresingom. Kuracie mäso z neho robí plnohodnotný obed.",
+    "img": "",
+    "desc": "Svieži šalát, v ktorom sa stretne šťavnatý pomaranč a grep so sladkými kúskami sušených fíg, slanou fetou a citrónovo-horčicovým dresingom. Kuracie mäso z neho robí plnohodnotný obed. Fotografia zatiaľ nie je priradená, aby sa nezobrazoval nesúvisiaci obrázok.",
     "ingredients": [
       [
         "Kuracie prsia, upečené",
@@ -23584,6 +23584,6 @@
     "batchWeight": 390,
     "sourceUrl": "https://valleyfig.com/wp-content/uploads/2019/08/discover-california-figs.pdf",
     "nutritionStatus": "orientačný prepočet z uvedených gramáží",
-    "photo": "Valley Fig · Citrus salad with dried figs"
+    "photo": ""
   }
 ]
