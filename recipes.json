@@ -13465,5 +13465,552 @@
     "batchWeight": 600,
     "nutritionStatus": "Orientačný prepočet; závisí od druhu údeného mäsa, kyslej kapusty a smotany.",
     "photo": "Bonviváni · vianočná kapustnica"
+  },
+  {
+    "id": "thai-peanut-chicken",
+    "name": "Thai peanut chicken s čerstvou zeleninou",
+    "kcal": 338,
+    "p": 42,
+    "c": 22,
+    "f": 9,
+    "time": 20,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "Creative Meals",
+      "High Protein"
+    ],
+    "img": "https://images.unsplash.com/photo-1547592180-85f173990554?w=1000&q=85",
+    "desc": "Šťavnaté kuracie kúsky v ľahkej arašidovo-limetkovej omáčke, chrumkavá zelenina a svieže bylinky.",
+    "ingredients": [
+      [
+        "Kuracie prsia",
+        "130 g"
+      ],
+      [
+        "Arašidové maslo",
+        "10 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "40 g"
+      ],
+      [
+        "Sójová omáčka",
+        "10 ml"
+      ],
+      [
+        "Limетková šťava",
+        "10 ml"
+      ],
+      [
+        "Mrkva",
+        "60 g"
+      ],
+      [
+        "Červená kapusta",
+        "60 g"
+      ],
+      [
+        "Uhorka",
+        "60 g"
+      ],
+      [
+        "Koriander alebo jarná cibuľka",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "Kuracie mäso nakrájaj na kúsky, osoľ, okoreň a opeč na nepriľnavej panvici.",
+      "Arašidové maslo rozmiešaj s jogurtom, sójovou omáčkou, limetkovou šťavou a trochou vody.",
+      "Mrkvu, kapustu a uhorku nakrájaj na tenké prúžky.",
+      "Podávaj kuracie mäso so zeleninou a arašidovou omáčkou."
+    ],
+    "source": "SAVOR Original",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 425,
+    "batchWeight": 425,
+    "nutritionStatus": "orientačný výpočet z uvedených gramáží; hodnoty sa líšia podľa značiek"
+  },
+  {
+    "id": "peanut-shrimp-salad",
+    "name": "Krevetový šalát s pikantným arašidovým dressingom",
+    "kcal": 305,
+    "p": 34,
+    "c": 21,
+    "f": 8,
+    "time": 15,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "Creative Meals",
+      "High Protein"
+    ],
+    "img": "https://images.unsplash.com/photo-1553909489-cd47e0ef937f?w=1000&q=85",
+    "desc": "Ľahký svieži šalát s krevetami, uhorkou a mrkvou, doplnený pikantným arašidovo-limetkovým dressingom.",
+    "ingredients": [
+      [
+        "Krevety, lúpané",
+        "150 g"
+      ],
+      [
+        "Arašidové maslo",
+        "10 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "Uhorka",
+        "100 g"
+      ],
+      [
+        "Mrkva",
+        "60 g"
+      ],
+      [
+        "Šalátové listy",
+        "50 g"
+      ],
+      [
+        "Sójová omáčka",
+        "8 ml"
+      ],
+      [
+        "Limetková šťava",
+        "12 ml"
+      ],
+      [
+        "Chilli",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Krevety krátko opeč na rozpálenej panvici, kým zružovejú.",
+      "Arašidové maslo zmiešaj s jogurtom, sójovou omáčkou, limetkou, chilli a trochou vody.",
+      "Zeleninu nakrájaj na tenké prúžky a premiešaj so šalátom.",
+      "Navrch pridaj krevety a dressing."
+    ],
+    "source": "SAVOR Original",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "veľkej misky",
+    "portionGrams": 425,
+    "batchWeight": 425,
+    "nutritionStatus": "orientačný výpočet z uvedených gramáží; hodnoty sa líšia podľa značiek"
+  },
+  {
+    "id": "peanut-turkey-lettuce",
+    "name": "Morčacie lettuce cups s arašidovou omáčkou",
+    "kcal": 312,
+    "p": 39,
+    "c": 19,
+    "f": 8,
+    "time": 20,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "Low Calorie",
+      "High Protein",
+      "Creative Meals"
+    ],
+    "img": "https://images.unsplash.com/photo-1559847844-5315695dadae?w=1000&q=85",
+    "desc": "Voňavá morčacia zmes s cesnakom, zázvorom a sójovou omáčkou zabalená v chrumkavých šalátových listoch.",
+    "ingredients": [
+      [
+        "Morčacie mleté mäso, chudé",
+        "140 g"
+      ],
+      [
+        "Arašidové maslo",
+        "10 g"
+      ],
+      [
+        "Sójová omáčka",
+        "10 ml"
+      ],
+      [
+        "Šalátové listy",
+        "70 g"
+      ],
+      [
+        "Mrkva",
+        "50 g"
+      ],
+      [
+        "Červená paprika",
+        "60 g"
+      ],
+      [
+        "Jarná cibuľka",
+        "10 g"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Zázvor",
+        "3 g"
+      ],
+      [
+        "Limетková šťava",
+        "10 ml"
+      ]
+    ],
+    "steps": [
+      "Morčacie mäso opeč na nepriľnavej panvici.",
+      "Pridaj cesnak, zázvor, mrkvu a papriku a krátko restuj.",
+      "Arašidové maslo rozmiešaj so sójovou omáčkou, limetkou a trochou teplej vody.",
+      "Omáčku vmiešaj do mäsa a zmes rozdeľ do šalátových listov. Posyp jarnou cibuľkou."
+    ],
+    "source": "SAVOR Original",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcie (6 cups)",
+    "portionGrams": 365,
+    "batchWeight": 365,
+    "nutritionStatus": "orientačný výpočet z uvedených gramáží; hodnoty sa líšia podľa značiek"
+  },
+  {
+    "id": "peanut-chicken-slaw-wrap",
+    "name": "Arašidový chicken slaw wrap",
+    "kcal": 348,
+    "p": 40,
+    "c": 31,
+    "f": 8,
+    "time": 18,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "High Protein",
+      "Everyday Food"
+    ],
+    "img": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1000&q=85",
+    "desc": "Veľký wrap plnený kuracím mäsom, chrumkavou kapustou a tenkou vrstvou krémovej arašidovej omáčky.",
+    "ingredients": [
+      [
+        "Celozrnná tortilla, menšia",
+        "45 g"
+      ],
+      [
+        "Kuracie prsia",
+        "120 g"
+      ],
+      [
+        "Arašidové maslo",
+        "8 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "Červená kapusta",
+        "50 g"
+      ],
+      [
+        "Mrkva",
+        "40 g"
+      ],
+      [
+        "Uhorka",
+        "40 g"
+      ],
+      [
+        "Sójová omáčka",
+        "5 ml"
+      ],
+      [
+        "Limetková šťava",
+        "8 ml"
+      ]
+    ],
+    "steps": [
+      "Kuracie mäso okoreň a opeč na panvici alebo v air fryeri.",
+      "Arašidové maslo premiešaj s jogurtom, sójovou omáčkou, limetkou a trochou vody.",
+      "Kapustu, mrkvu a uhorku nakrájaj na tenké pásiky.",
+      "Tortillu potri omáčkou, pridaj zeleninu a kuracie mäso a pevne zabaľ."
+    ],
+    "source": "SAVOR Original",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "wrapu",
+    "portionGrams": 391,
+    "batchWeight": 391,
+    "nutritionStatus": "orientačný výpočet z uvedených gramáží; hodnoty sa líšia podľa značiek"
+  },
+  {
+    "id": "spicy-peanut-beef",
+    "name": "Pikantná hovädzia miska s arašidovou omáčkou",
+    "kcal": 349,
+    "p": 35,
+    "c": 24,
+    "f": 12,
+    "time": 20,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "High Protein",
+      "Creative Meals"
+    ],
+    "img": "https://images.unsplash.com/photo-1569562211093-4ed0d0758f12?w=1000&q=85",
+    "desc": "Ázijsky ladená miska s chudým hovädzím mäsom, kapustou a pikantnou arašidovou omáčkou.",
+    "ingredients": [
+      [
+        "Chudé hovädzie mäso",
+        "120 g"
+      ],
+      [
+        "Arašidové maslo",
+        "8 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "30 g"
+      ],
+      [
+        "Biela kapusta",
+        "100 g"
+      ],
+      [
+        "Mrkva",
+        "50 g"
+      ],
+      [
+        "Sójová omáčka",
+        "10 ml"
+      ],
+      [
+        "Sriracha",
+        "8 g"
+      ],
+      [
+        "Limетková šťava",
+        "10 ml"
+      ],
+      [
+        "Jarná cibuľka",
+        "8 g"
+      ]
+    ],
+    "steps": [
+      "Hovädzie mäso nakrájaj na tenké prúžky a prudko opeč.",
+      "Kapustu a mrkvu krátko opeč alebo nechaj chrumkavé podľa chuti.",
+      "Arašidové maslo zmiešaj s jogurtom, sójovou omáčkou, srirachou, limetkou a trochou vody.",
+      "Mäso podávaj na zelenine s omáčkou a jarnou cibuľkou."
+    ],
+    "source": "SAVOR Original",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 344,
+    "batchWeight": 344,
+    "nutritionStatus": "orientačný výpočet z uvedených gramáží; hodnoty sa líšia podľa značiek"
+  },
+  {
+    "id": "peanut-edamame-tofu",
+    "name": "Chrumkavé tofu s edamame a arašidovo-limetkovým dipom",
+    "kcal": 350,
+    "p": 29,
+    "c": 25,
+    "f": 14,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "High Protein",
+      "Vegetarian",
+      "Creative Meals"
+    ],
+    "img": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1000&q=85",
+    "desc": "Chrumkavé tofu a edamame so sviežou zeleninou a výrazným arašidovo-limetkovým dipom.",
+    "ingredients": [
+      [
+        "Tofu, pevné",
+        "120 g"
+      ],
+      [
+        "Edamame, lúpané",
+        "70 g"
+      ],
+      [
+        "Arašidové maslo",
+        "8 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "Uhorka",
+        "70 g"
+      ],
+      [
+        "Mrkva",
+        "50 g"
+      ],
+      [
+        "Sójová omáčka",
+        "8 ml"
+      ],
+      [
+        "Limetková šťava",
+        "10 ml"
+      ],
+      [
+        "Sezam",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Tofu osušíš, nakrájaš na kocky a opečieš v air fryeri alebo na nepriľnavej panvici.",
+      "Edamame uvar podľa návodu a zeleninu nakrájaj.",
+      "Arašidové maslo zmiešaj s jogurtom, sójovou omáčkou, limetkou a trochou vody.",
+      "Všetko ulož do misky, pridaj dip a posyp sezamom."
+    ],
+    "source": "SAVOR Original",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 373,
+    "batchWeight": 373,
+    "nutritionStatus": "orientačný výpočet z uvedených gramáží; hodnoty sa líšia podľa značiek"
+  },
+  {
+    "id": "thai-chicken-cucumber",
+    "name": "Thajský kurací šalát s uhorkovými rezancami",
+    "kcal": 292,
+    "p": 41,
+    "c": 17,
+    "f": 6,
+    "time": 18,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "Low Calorie",
+      "High Protein"
+    ],
+    "img": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=1000&q=85",
+    "desc": "Ľahký šalát s kuracím mäsom, uhorkovými rezancami, bylinkami a limetkovým dressingom.",
+    "ingredients": [
+      [
+        "Kuracie prsia",
+        "140 g"
+      ],
+      [
+        "Uhorka",
+        "180 g"
+      ],
+      [
+        "Mrkva",
+        "50 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "50 g"
+      ],
+      [
+        "Arašidové maslo",
+        "6 g"
+      ],
+      [
+        "Sójová omáčka",
+        "8 ml"
+      ],
+      [
+        "Limetková šťava",
+        "12 ml"
+      ],
+      [
+        "Mäta alebo koriander",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "Uhorku vytvor škrabkou na dlhé tenké pásiky.",
+      "Kuracie mäso okoreň a opeč dozlatista, potom nakrájaj.",
+      "Jogurt, arašidové maslo, sójovú omáčku a limetku rozmiešaj s trochou vody.",
+      "Zmiešaj uhorku s mrkvou, pridaj kuracie mäso a dressing."
+    ],
+    "source": "SAVOR Original",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 451,
+    "batchWeight": 451,
+    "nutritionStatus": "orientačný výpočet z uvedených gramáží; hodnoty sa líšia podľa značiek"
+  },
+  {
+    "id": "peanut-chicken-cabbage",
+    "name": "Arašidové kuracie stir-fry s kapustou",
+    "kcal": 330,
+    "p": 40,
+    "c": 20,
+    "f": 9,
+    "time": 20,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "High Protein",
+      "Low Calorie",
+      "Everyday Food"
+    ],
+    "img": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=1000&q=85",
+    "desc": "Rýchla panvica s kuracím mäsom, kapustou a paprikou v lesklej sladko-slan ej arašidovej omáčke.",
+    "ingredients": [
+      [
+        "Kuracie prsia",
+        "130 g"
+      ],
+      [
+        "Arašidové maslo",
+        "10 g"
+      ],
+      [
+        "Biela kapusta",
+        "120 g"
+      ],
+      [
+        "Červená paprika",
+        "70 g"
+      ],
+      [
+        "Sójová omáčka",
+        "12 ml"
+      ],
+      [
+        "Ryžový ocot",
+        "8 ml"
+      ],
+      [
+        "Med",
+        "4 g"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Zázvor",
+        "3 g"
+      ]
+    ],
+    "steps": [
+      "Kuracie mäso nakrájaj na tenké prúžky a opeč na panvici.",
+      "Pridaj kapustu a papriku a restuj, aby zelenina zostala mierne chrumkavá.",
+      "Arašidové maslo rozmiešaj so sójovou omáčkou, octom, medom, cesnakom, zázvorom a trochou vody.",
+      "Omáčku vlej do panvice a premiešaj, kým sa všetko obalí."
+    ],
+    "source": "SAVOR Original",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 367,
+    "batchWeight": 367,
+    "nutritionStatus": "orientačný výpočet z uvedených gramáží; hodnoty sa líšia podľa značiek"
   }
 ]
