@@ -15486,5 +15486,181 @@
     "sourceUrl": "https://enmicocina.com/recetas/granola-casera-con-requeson-y-arandanos",
     "nutritionStatus": "orientačný výpočet na 25 g porciu; celá dávka má približne 250 g",
     "photo": "En mi cocina · homemade granola with cottage cheese and blueberries"
+  },
+  {
+    "id": "savor-chicken-piccata-dijon-capers",
+    "name": "Talianske kuracie piccata s kaparami, citrónom a dijonskou horčicou",
+    "kcal": 365,
+    "p": 43.2,
+    "c": 28.4,
+    "f": 8.1,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Creative Meals",
+      "Lunch",
+      "Dinner",
+      "High Protein"
+    ],
+    "img": "https://images.squarespace-cdn.com/content/v1/6a04b292de9ecb2df47aa0b3/527fe4eb-ced0-4177-a1cc-6f3d3bb71ecc/Chicken%2Bpiccata.png",
+    "desc": "Ľahšia talianska inšpirácia chicken piccata: opečené kuracie rezne v citrónovo-kaparovej omáčke s malým množstvom dijonskej horčice. Podávané s opekanými zemiakmi, ktoré výborne zachytia omáčku.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "140 g"
+      ],
+      [
+        "Zemiaky",
+        "160 g"
+      ],
+      [
+        "Kapary, scedené",
+        "12 g"
+      ],
+      [
+        "Dijonská horčica",
+        "6 g"
+      ],
+      [
+        "Citrónová šťava",
+        "15 ml"
+      ],
+      [
+        "Kurací vývar, nízkoslaný",
+        "70 ml"
+      ],
+      [
+        "Biely jogurt 0–2 %",
+        "25 g"
+      ],
+      [
+        "Hladká múka",
+        "8 g"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik"
+      ],
+      [
+        "Petržlenová vňať",
+        "5 g"
+      ],
+      [
+        "Citrónová kôra",
+        "podľa chuti"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Zemiaky nakrájaj na malé mesiačiky, osoľ, okoreň a upeč v teplovzdušnej fritéze alebo rúre pri 200 °C dozlatista. Použi len časť oleja alebo ich upeč nasucho.",
+      "Kuracie prsia pozdĺžne rozrež na tenšie rezne, jemne naklep, osoľ a okoreň. Zľahka ich popráš múkou.",
+      "Na panvici rozohrej olej a kuracie rezne opeč z oboch strán, kým budú prepečené. Odlož ich bokom.",
+      "Do panvice pridaj nasekaný cesnak, kapary, vývar, citrónovú šťavu a dijonskú horčicu. Krátko povar a zoškrab zapečené kúsky zo dna.",
+      "Panvicu stiahni z ohňa a vmiešaj jogurt, aby sa omáčka zjemnila. Nevar ju prudko, aby sa jogurt nezrazil.",
+      "Vráť kuracie mäso do omáčky, posyp petržlenom a citrónovou kôrou. Podávaj s opečenými zemiakmi."
+    ],
+    "source": "SAVOR – odľahčená úprava talianskej chicken piccata",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 490,
+    "batchWeight": 490,
+    "sourceUrl": "https://health.clevelandclinic.org/recipe-piccata-style-chicken-scaloppini",
+    "nutritionStatus": "orientačný výpočet podľa gramáží; výsledok závisí od jogurtu, vývaru a veľkosti zemiakov",
+    "photo": "Wildroot Homestead · chicken piccata with lemon and capers"
+  },
+  {
+    "id": "savor-light-bryndza-podpecnik",
+    "name": "Odľahčený bryndzový podpecník s červenou cibuľou a chrumkavou slaninkou",
+    "kcal": 372,
+    "p": 23.4,
+    "c": 49.1,
+    "f": 9.2,
+    "time": 55,
+    "tag": "Lightened Classic",
+    "cats": [
+      "Creative Meals",
+      "Dinner",
+      "Slovak Classics",
+      "Meal Prep"
+    ],
+    "img": "https://img.aktuality.sk/foto/MHg0Njk6NDkyOHgzMjQxL2ZpdC1pbi85MjB4NTE4L2ltZw%3D%3D/2BW-HlZiSU7Wz1hxQWstnQ.jpg?e=0&st=4NHaganEhn8BqtD87dBCt-PQXntToP80o-92hycegiU&ts=1537448387",
+    "desc": "Slovenská klasika v menšej, ľahšej porcii: mäkké kysnuté cesto s tenšou vrstvou bryndzovo-skyrovej nátierky, červenou cibuľou a trochou chrumkavej slaninky. Recept je na 4 samostatné podpecníky; hodnoty sú na jeden kus.",
+    "ingredients": [
+      [
+        "Hladká špaldová múka",
+        "180 g"
+      ],
+      [
+        "Voda, vlažná",
+        "105 ml"
+      ],
+      [
+        "Sušené droždie",
+        "3 g"
+      ],
+      [
+        "Biely jogurt 0–2 %",
+        "35 g"
+      ],
+      [
+        "Soľ",
+        "3 g"
+      ],
+      [
+        "Cukor",
+        "2 g"
+      ],
+      [
+        "Bryndza",
+        "100 g"
+      ],
+      [
+        "Skyr biely",
+        "120 g"
+      ],
+      [
+        "Červená cibuľa",
+        "100 g"
+      ],
+      [
+        "Slanina, chudšia",
+        "40 g"
+      ],
+      [
+        "Pažítka",
+        "8 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Zmiešaj múku, droždie, cukor a soľ. Pridaj vlažnú vodu a jogurt a vypracuj pružné cesto. Prikry a nechaj kysnúť približne 35–45 minút.",
+      "Cesto rozdeľ na 4 rovnaké časti a vytvaruj menšie oválne placky. Prenes ich na papier na pečenie.",
+      "Bryndzu vymiešaj so skyrom a čiernym korením. Zmes rozdeľ na placky, okraje nechaj voľné.",
+      "Cibuľu nakrájaj na tenké prúžky a slaninu na malé kocky. Rozdeľ ich na vrch podpecníkov.",
+      "Peč v rúre vyhriatej na 220–230 °C približne 10–14 minút, kým okraje zhnednú a cesto sa prepečie.",
+      "Po upečení posyp pažítkou. Jeden podpecník je jedna porcia."
+    ],
+    "source": "SAVOR – odľahčená úprava tradičného slovenského podpecníka",
+    "yieldCount": 4,
+    "yieldUnit": "menších podpecníkov",
+    "portionGrams": 210,
+    "batchWeight": 840,
+    "sourceUrl": "https://www.plnielanu.sk/fotorecept-tradicny-bryndzovy-podplamennik/",
+    "nutritionStatus": "orientačný výpočet na 1 zo 4 kusov; závisí od tuku bryndze a slaniny",
+    "photo": "RECEPTY.sk · traditional Slovak podplamenník"
   }
 ]
