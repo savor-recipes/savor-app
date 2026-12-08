@@ -81,7 +81,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -162,7 +162,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -248,7 +248,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -329,7 +329,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -410,7 +410,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -495,7 +495,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -575,7 +575,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -656,7 +656,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -750,7 +750,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -848,7 +848,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -943,7 +943,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -1029,7 +1029,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -1113,7 +1113,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -1207,7 +1207,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -1298,9 +1298,9 @@
     },
     "dietaryFlags": {
       "vegetarian": true,
-      "vegan": true,
+      "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -1390,7 +1390,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -1480,7 +1480,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -1569,7 +1569,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -1661,7 +1661,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -1750,7 +1750,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -1836,7 +1836,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -1935,7 +1935,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -2024,7 +2024,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -2118,7 +2118,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -2204,7 +2204,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -2299,7 +2299,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -2389,7 +2389,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -2480,7 +2480,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -2568,7 +2568,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -2662,7 +2662,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -2752,7 +2752,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -2838,7 +2838,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -2916,9 +2916,9 @@
     },
     "dietaryFlags": {
       "vegetarian": true,
-      "vegan": true,
+      "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -3007,7 +3007,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -3097,7 +3097,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -3191,7 +3191,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -3282,7 +3282,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -3373,7 +3373,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -3465,7 +3465,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -3561,7 +3561,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -3656,7 +3656,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -3738,7 +3738,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -3831,7 +3831,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -3929,7 +3929,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -4024,7 +4024,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -4116,9 +4116,9 @@
     },
     "dietaryFlags": {
       "vegetarian": true,
-      "vegan": true,
+      "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -4217,7 +4217,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -4306,7 +4306,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -4405,7 +4405,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -4494,7 +4494,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -4582,7 +4582,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -4673,7 +4673,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -4747,7 +4747,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -4832,7 +4832,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -4922,7 +4922,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -5015,7 +5015,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -5104,7 +5104,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -5193,9 +5193,9 @@
     },
     "dietaryFlags": {
       "vegetarian": false,
-      "vegan": true,
+      "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -5285,7 +5285,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -5380,7 +5380,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -5457,7 +5457,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -5551,7 +5551,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -5641,7 +5641,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -5727,7 +5727,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -5813,9 +5813,9 @@
     },
     "dietaryFlags": {
       "vegetarian": true,
-      "vegan": true,
+      "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -5906,7 +5906,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -6000,7 +6000,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -6084,7 +6084,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -6171,7 +6171,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -6250,7 +6250,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -6337,7 +6337,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -6431,7 +6431,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -6517,7 +6517,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -6603,7 +6603,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -6692,7 +6692,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -6790,7 +6790,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -6884,7 +6884,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -6970,7 +6970,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -7052,7 +7052,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -7141,7 +7141,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -7227,7 +7227,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -7319,7 +7319,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -7410,7 +7410,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -7496,7 +7496,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -7591,7 +7591,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -7686,7 +7686,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -7777,7 +7777,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -7871,7 +7871,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -7964,7 +7964,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -8061,7 +8061,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -8155,7 +8155,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -8250,7 +8250,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -8335,7 +8335,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -8429,7 +8429,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -8524,7 +8524,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -8619,7 +8619,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -8704,7 +8704,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -8827,9 +8827,9 @@
     },
     "dietaryFlags": {
       "vegetarian": true,
-      "vegan": true,
+      "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -8945,7 +8945,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -9050,7 +9050,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -9149,7 +9149,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -9234,7 +9234,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -9346,7 +9346,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -9462,7 +9462,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -9532,7 +9532,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -9630,9 +9630,9 @@
     },
     "dietaryFlags": {
       "vegetarian": false,
-      "vegan": true,
+      "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -9744,7 +9744,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -9829,7 +9829,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -9907,7 +9907,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -10011,7 +10011,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -10108,7 +10108,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -10189,7 +10189,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -10284,7 +10284,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -10369,7 +10369,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -10458,7 +10458,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -10552,7 +10552,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -10641,7 +10641,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -10731,7 +10731,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -10821,7 +10821,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -10921,7 +10921,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -11024,7 +11024,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -11119,7 +11119,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -11232,7 +11232,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -11326,7 +11326,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -11425,7 +11425,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -11522,9 +11522,9 @@
     },
     "dietaryFlags": {
       "vegetarian": true,
-      "vegan": true,
+      "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -11619,7 +11619,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -11721,7 +11721,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -11830,9 +11830,9 @@
     },
     "dietaryFlags": {
       "vegetarian": false,
-      "vegan": true,
+      "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -11942,7 +11942,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -12059,7 +12059,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -12168,7 +12168,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -12257,7 +12257,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -12349,7 +12349,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -12456,7 +12456,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -12553,7 +12553,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -12664,7 +12664,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -12765,9 +12765,9 @@
     },
     "dietaryFlags": {
       "vegetarian": false,
-      "vegan": true,
+      "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -12871,7 +12871,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -12970,7 +12970,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -13087,7 +13087,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -13184,7 +13184,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -13271,9 +13271,9 @@
     },
     "dietaryFlags": {
       "vegetarian": true,
-      "vegan": true,
+      "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -13356,9 +13356,9 @@
     },
     "dietaryFlags": {
       "vegetarian": true,
-      "vegan": true,
+      "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -13446,9 +13446,9 @@
     },
     "dietaryFlags": {
       "vegetarian": true,
-      "vegan": true,
+      "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -13545,7 +13545,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -13647,7 +13647,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -13753,7 +13753,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -13852,7 +13852,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -13959,7 +13959,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -14057,7 +14057,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -14156,7 +14156,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -14237,7 +14237,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -14318,7 +14318,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -14398,7 +14398,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -14479,7 +14479,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -14563,7 +14563,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -14658,7 +14658,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -14757,7 +14757,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -14852,7 +14852,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -14941,7 +14941,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -15027,7 +15027,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -15122,7 +15122,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -15217,7 +15217,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -15310,7 +15310,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -15397,7 +15397,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -15484,7 +15484,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -15575,7 +15575,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -15660,7 +15660,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -15745,7 +15745,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -15840,7 +15840,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -15929,7 +15929,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -16018,7 +16018,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -16103,7 +16103,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -16186,7 +16186,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -16274,7 +16274,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -16364,7 +16364,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -16456,7 +16456,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -16540,7 +16540,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -16631,7 +16631,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -16722,7 +16722,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -16829,7 +16829,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -16924,7 +16924,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -17017,7 +17017,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -17112,7 +17112,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -17205,7 +17205,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -17296,7 +17296,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -17418,7 +17418,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": true,
     "isSingleServe": false
@@ -17522,7 +17522,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -17622,7 +17622,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -17727,7 +17727,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -17832,7 +17832,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -17940,7 +17940,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -18040,7 +18040,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -18129,7 +18129,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -18226,7 +18226,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -18323,7 +18323,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -18423,7 +18423,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -18513,7 +18513,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -18607,7 +18607,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -18702,7 +18702,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -18796,7 +18796,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -18886,7 +18886,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -18981,7 +18981,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -19071,7 +19071,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -19166,7 +19166,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -19257,7 +19257,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -19346,7 +19346,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -19454,7 +19454,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -19537,7 +19537,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -19633,7 +19633,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -19737,7 +19737,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -19845,7 +19845,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -19945,7 +19945,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -20053,7 +20053,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -20163,7 +20163,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -20267,7 +20267,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -20380,7 +20380,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -20490,9 +20490,9 @@
     },
     "dietaryFlags": {
       "vegetarian": true,
-      "vegan": true,
+      "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -20600,7 +20600,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -20699,7 +20699,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -20818,9 +20818,9 @@
     },
     "dietaryFlags": {
       "vegetarian": false,
-      "vegan": true,
+      "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -20915,7 +20915,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -21007,7 +21007,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -21099,7 +21099,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": true,
     "isSingleServe": false
@@ -21212,7 +21212,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -21329,7 +21329,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -21441,7 +21441,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -21536,7 +21536,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -21649,7 +21649,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -21762,7 +21762,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -21862,7 +21862,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -21963,7 +21963,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -22076,7 +22076,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -22185,7 +22185,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -22306,7 +22306,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -22427,7 +22427,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -22544,7 +22544,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -22670,7 +22670,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -22774,7 +22774,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -22891,7 +22891,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -23004,7 +23004,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -23108,7 +23108,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -23215,7 +23215,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -23321,7 +23321,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -23419,7 +23419,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -23520,7 +23520,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -23635,7 +23635,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -23747,7 +23747,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -23855,7 +23855,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -23967,7 +23967,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -24083,7 +24083,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -24198,7 +24198,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -24305,7 +24305,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -24392,7 +24392,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -24500,7 +24500,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -24598,7 +24598,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -24689,7 +24689,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -24784,7 +24784,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -24897,7 +24897,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -24995,9 +24995,9 @@
     },
     "dietaryFlags": {
       "vegetarian": true,
-      "vegan": true,
+      "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": true,
     "isSingleServe": false
@@ -25111,7 +25111,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -25215,7 +25215,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -25328,7 +25328,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -25445,7 +25445,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -25562,7 +25562,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -25695,7 +25695,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -25806,7 +25806,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -25905,7 +25905,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -26004,7 +26004,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -26107,7 +26107,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -26228,7 +26228,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -26341,7 +26341,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -26441,7 +26441,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -26540,7 +26540,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -26656,7 +26656,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -26775,9 +26775,9 @@
     },
     "dietaryFlags": {
       "vegetarian": false,
-      "vegan": true,
+      "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -26872,7 +26872,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -26986,9 +26986,9 @@
     },
     "dietaryFlags": {
       "vegetarian": false,
-      "vegan": true,
+      "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -27096,7 +27096,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -27202,7 +27202,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -27305,7 +27305,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -27408,7 +27408,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -27511,7 +27511,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -27601,7 +27601,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -27717,7 +27717,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -27829,7 +27829,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -27945,7 +27945,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -28057,7 +28057,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -28169,7 +28169,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -28282,7 +28282,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -28391,7 +28391,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -28500,7 +28500,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -28609,7 +28609,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -28710,7 +28710,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -28815,7 +28815,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -28924,7 +28924,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -29044,7 +29044,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -29162,7 +29162,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -29283,7 +29283,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -29368,7 +29368,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -29477,7 +29477,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -29586,7 +29586,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -29695,7 +29695,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -29804,7 +29804,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -29919,7 +29919,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -30031,7 +30031,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -30135,7 +30135,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -30236,7 +30236,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -30331,7 +30331,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -30431,7 +30431,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -30527,7 +30527,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -30636,7 +30636,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -30724,7 +30724,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -30825,7 +30825,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -30926,7 +30926,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -31019,7 +31019,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -31132,7 +31132,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -31237,7 +31237,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -31330,7 +31330,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -31439,7 +31439,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -31544,7 +31544,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -31631,7 +31631,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -31732,7 +31732,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": true,
     "isSingleServe": false
@@ -31842,7 +31842,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -31943,7 +31943,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -32045,7 +32045,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -32155,7 +32155,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -32261,7 +32261,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -32354,7 +32354,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -32451,7 +32451,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -32553,7 +32553,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -32658,7 +32658,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -32747,7 +32747,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -32861,7 +32861,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -32967,7 +32967,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -33069,7 +33069,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -33175,7 +33175,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": true,
     "isSingleServe": false
@@ -33282,7 +33282,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": true,
     "isSingleServe": false
@@ -33407,7 +33407,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": true,
     "isSingleServe": false
@@ -33535,7 +33535,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": true,
     "isSingleServe": false
@@ -33659,7 +33659,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": true,
     "isSingleServe": false
@@ -33749,7 +33749,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": true,
     "isSingleServe": false
@@ -33852,7 +33852,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -33950,7 +33950,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -34062,7 +34062,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -34164,7 +34164,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -34267,7 +34267,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -34362,7 +34362,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -34458,7 +34458,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": true,
     "isSingleServe": false
@@ -34555,9 +34555,9 @@
     },
     "dietaryFlags": {
       "vegetarian": true,
-      "vegan": true,
+      "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -34640,7 +34640,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -34724,9 +34724,9 @@
     },
     "dietaryFlags": {
       "vegetarian": true,
-      "vegan": true,
+      "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -34807,7 +34807,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": true,
     "isSingleServe": false
@@ -34906,7 +34906,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -35005,7 +35005,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -35108,7 +35108,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -35214,7 +35214,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -35318,7 +35318,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -35414,7 +35414,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -35497,7 +35497,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": true,
     "isSingleServe": false
@@ -35580,7 +35580,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -35663,7 +35663,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": true,
     "isSingleServe": false
@@ -35750,7 +35750,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": true,
     "isSingleServe": false
@@ -35836,9 +35836,9 @@
     },
     "dietaryFlags": {
       "vegetarian": true,
-      "vegan": true,
+      "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": true,
     "isSingleServe": false
@@ -35934,7 +35934,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": true,
     "isSingleServe": false
@@ -36024,9 +36024,9 @@
     },
     "dietaryFlags": {
       "vegetarian": true,
-      "vegan": true,
+      "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -36118,7 +36118,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -36221,7 +36221,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -36319,7 +36319,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -36405,7 +36405,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -36500,7 +36500,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -36613,7 +36613,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -36726,7 +36726,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -36818,7 +36818,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -36922,7 +36922,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -37037,7 +37037,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -37132,7 +37132,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -37215,7 +37215,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": true,
     "isSingleServe": false
@@ -37302,7 +37302,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -37386,7 +37386,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -37476,7 +37476,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -37571,7 +37571,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -37671,7 +37671,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -37760,9 +37760,9 @@
     },
     "dietaryFlags": {
       "vegetarian": true,
-      "vegan": true,
+      "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -37845,7 +37845,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -37928,7 +37928,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -38007,7 +38007,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -38112,7 +38112,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -38201,7 +38201,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -38306,7 +38306,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -38403,7 +38403,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -38511,7 +38511,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -38623,7 +38623,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -38735,7 +38735,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -38839,7 +38839,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -38943,7 +38943,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -39048,7 +39048,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": true,
     "isSingleServe": false
@@ -39142,9 +39142,9 @@
     },
     "dietaryFlags": {
       "vegetarian": true,
-      "vegan": true,
+      "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": true,
     "isSingleServe": false
@@ -39252,7 +39252,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -39376,7 +39376,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -39483,7 +39483,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -39586,7 +39586,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -39693,7 +39693,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -39792,7 +39792,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -39899,7 +39899,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -40002,7 +40002,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -40105,7 +40105,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -40208,7 +40208,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -40299,7 +40299,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -40390,7 +40390,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -40481,7 +40481,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -40572,7 +40572,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -40663,7 +40663,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": true,
     "isSingleServe": false
@@ -40759,7 +40759,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -40856,7 +40856,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -40951,7 +40951,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -41039,7 +41039,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -41144,7 +41144,7 @@
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -41252,7 +41252,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -41347,7 +41347,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -41442,7 +41442,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -41538,7 +41538,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -41625,7 +41625,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": false
@@ -41712,7 +41712,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -41799,7 +41799,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -41882,7 +41882,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -41969,7 +41969,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -42052,7 +42052,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -42139,7 +42139,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -42226,7 +42226,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -42313,7 +42313,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -42396,7 +42396,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -42483,7 +42483,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -42570,7 +42570,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -42653,7 +42653,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -42736,7 +42736,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -42823,7 +42823,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -42910,7 +42910,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -42997,7 +42997,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -43084,7 +43084,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -43171,7 +43171,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -43262,7 +43262,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
@@ -43349,7 +43349,7 @@
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov ingrediencií; nejde o certifikáciu ani kontrolu výrobných stôp."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true
