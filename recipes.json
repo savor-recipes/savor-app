@@ -23675,7 +23675,7 @@
       "High Protein",
       "Meal Prep"
     ],
-    "img": "https://images.squarespace-cdn.com/content/v1/5c9534c4af4683461d462c6b/1569447863826-LG9V1BP035QJKBZN10PF/cookies1.jpg",
+    "img": "https://tastyfitmacros.com/wp-content/uploads/2024/10/Oatmeal-Cookie-Protein-Bars-Hero-1-scaled.jpg",
     "desc": "Mäkké, jemne žuvacie sušienkové rezy s vanilkou a kúskami čokolády. Sú praktické na prípravu vopred a výborne chutia aj po vychladnutí.",
     "ingredients": [
       [
@@ -23731,9 +23731,9 @@
     "yieldUnit": "rezov",
     "portionGrams": 47,
     "batchWeight": 419,
-    "sourceUrl": "https://www.flolondon.co.uk/all-posts/chocolate-amp-hazelnut-protein-chunk-cookies",
+    "sourceUrl": "https://tastyfitmacros.com/chocolate-chips-oatmeal-cookie-bars/",
     "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 9 rezov.",
-    "photo": "FLO London · Chocolate & Hazelnut Protein Chunk Cookies"
+    "photo": "Tasty Fit Macros · Chocolate chip oatmeal cookie protein bars"
   },
   {
     "id": "savor-protein-cheesecake-brownies",
@@ -23751,7 +23751,7 @@
       "Cheesecake",
       "High Protein"
     ],
-    "img": "",
+    "img": "https://hips.hearstapps.com/hmg-prod/images/high-protein-cottage-cheese-cheesecake-brownies-third-web-0-3-jg-del109925-690910ca30236.jpg",
     "desc": "Dve vrstvy v jednom dezerte: vláčne kakaové brownie a jemná vanilkovo-tvarohová vrstva. Po vychladnutí sa krásne krája na malé kúsky.",
     "ingredients": [
       [
@@ -23816,8 +23816,9 @@
     "yieldUnit": "kúskov",
     "portionGrams": 60,
     "batchWeight": 538,
-    "sourceUrl": "",
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 9 kúskov."
+    "sourceUrl": "https://www.delish.com/cooking/recipe-ideas/a69178515/high-protein-cottage-cheese-cheesecake-brownies-recipe/",
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 9 kúskov.",
+    "photo": "Delish · High-protein cottage cheese cheesecake brownies"
   },
   {
     "id": "savor-protein-cinnamon-rolls",
@@ -26905,8 +26906,10 @@
     "portionGrams": 65,
     "batchWeight": 390,
     "source": "SAVOR – cottage focaccia s vyšším obsahom bielkovín",
-    "sourceUrl": "https://www.kingarthurbaking.com/recipes/no-fuss-focaccia-recipe",
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 zo 6 kúskov."
+    "sourceUrl": "https://www.jutarnji.hr/dobrahrana/recepti/domaci-kruh-sa-zacinskim-biljem-skutom-i-mini-rajcicama-po-receptu-ane-grgic-15062156",
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 zo 6 kúskov.",
+    "img": "https://media.jutarnji.hr/images/slike/2021/03/31/k_10562697_640.jpg",
+    "photo": "Dobra Hrana / Jutarnji · Herb focaccia with cottage cheese and tomatoes"
   },
   {
     "id": "savor-herb-garlic-grissini",
@@ -27323,7 +27326,10 @@
     "portionGrams": 480,
     "batchWeight": 480,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; quinoa je započítaná v suchom stave."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; quinoa je započítaná v suchom stave.",
+    "img": "https://rskrf.ru/upload/medialibrary/ec6/rrhx5mzp4izmrrb26l3foeguc023vfsj.jpg",
+    "photo": "Roskachestvo · Quinoa pudding with cherries",
+    "sourceUrl": "https://rskrf.ru/tips/eksperty-obyasnyayut/gotovim-iz-kinoa-pyat-vkusnykh-i-poleznykh-blyud/"
   },
   {
     "id": "savor-poppy-yeast-rolls",
