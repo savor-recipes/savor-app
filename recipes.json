@@ -28996,11 +28996,11 @@
   },
   {
     "id": "savor-homemade-potato-gnocchi-tomato-basil",
-    "name": "Domáce zemiakové gnocchi s paradajkami, bazalkou a ricottou",
-    "kcal": 486,
-    "p": 18.4,
-    "c": 81,
-    "f": 9,
+    "name": "Domáce zemiakové gnocchi s krémovým pórom a vlašskými orechmi",
+    "kcal": 512,
+    "p": 16.3,
+    "c": 83.9,
+    "f": 12.1,
     "time": 75,
     "tag": "From Scratch",
     "cats": [
@@ -29010,7 +29010,7 @@
       "Vegetarian"
     ],
     "img": "https://www.gzrecipes.com/content/uploads/sites/6/2026/08/nhoque2-7-6a8d4f51d17b73-33555502-833x1024.jpg",
-    "desc": "Mäkké domáce zemiakové gnocchi z varených zemiakov a malého množstva múky, s rýchlou paradajkovou omáčkou a lyžicou ricotty.",
+    "desc": "Mäkké domáce zemiakové gnocchi s jemnou pórovo-smotanovou omáčkou a opečenými vlašskými orechmi. Omáčka je ľahšia, ale stále krémová.",
     "ingredients": [
       [
         "Zemiaky, varný typ C",
@@ -29022,38 +29022,38 @@
       ],
       [
         "Vaječný žĺtok",
-        "1 ks"
+        "1 ks (cca 18 g)"
       ],
       [
         "Soľ",
         "2 g"
       ],
       [
-        "Passata",
-        "250 g"
+        "Pór, očistený",
+        "100 g"
       ],
       [
-        "Cesnak",
-        "4 g"
+        "Smotana na varenie 7 %",
+        "60 ml"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "100 ml"
       ],
       [
         "Olivový olej",
-        "5 g"
+        "4 g"
       ],
       [
-        "Ricotta light",
-        "80 g"
+        "Vlašské orechy",
+        "8 g"
       ],
       [
         "Parmezán",
         "10 g"
       ],
       [
-        "Čerstvá bazalka",
-        "5 g"
-      ],
-      [
-        "Čierne korenie",
+        "Čierne korenie a muškátový oriešok",
         "podľa chuti"
       ]
     ],
@@ -29061,17 +29061,17 @@
       "Zemiaky uvar v šupke domäkka, ešte teplé ošúp a pretlač cez lis na zemiaky. Nechaj odpariť paru a mierne vychladnúť.",
       "Pridaj žĺtok, soľ a múku. Rýchlo spoj do mäkkého cesta; neprepracuj ho, inak budú gnocchi tuhé. Ak sa cesto veľmi lepí, pridaj len trochu múky navyše.",
       "Na pomúčenej doske vytvor valčeky hrubé asi 2 cm, nakrájaj na kúsky a každý jemne pritlač vidličkou alebo doskou na gnocchi.",
-      "Na oleji krátko rozvoňaj cesnak, pridaj passatu, soľ a korenie. Var 10–12 minút a na záver vmiešaj bazalku.",
-      "Gnocchi var v osolenej vriacej vode po dávkach. Keď vyplávajú, povar ešte 30–45 sekúnd a vyber ich. Premiešaj s omáčkou, ricottou a parmezánom."
+      "Pór nakrájaj nadrobno a na oleji ho na miernom ohni pomaly zmäkči 7–8 minút. Prilej mlieko a smotanu, dochuť korením a muškátovým orieškom. Krátko povar a rozmixuj na hladký krém.",
+      "Vlašské orechy nasucho krátko opeč a nasekaj. Gnocchi var v osolenej vriacej vode po dávkach. Keď vyplávajú, povar ešte 30–45 sekúnd, vyber ich a premiešaj s pórovou omáčkou. Dokonči parmezánom a orechmi."
     ],
-    "source": "SAVOR · vlastný recept; postup tvarovania podľa tradičných zemiakových gnocchi",
+    "source": "SAVOR · ľahšia domáca verzia gnocchi s pórovým krémom",
     "yieldCount": 2,
     "yieldUnit": "porcie",
     "portionGrams": 425,
     "batchWeight": 850,
     "sourceUrl": "https://www.gzrecipes.com/pt/cuochinprogress/nhoque-com-creme-de-alho-poro-e-nozes/",
     "nutritionStatus": "orientačný prepočet z gramáží; hmotnosť porcie je približná po uvarení",
-    "photo": "GialloZafferano / Cuochinprogress · potato gnocchi"
+    "photo": "GialloZafferano / Cuochinprogress · gnocchi with leek cream and walnuts"
   },
   {
     "id": "savor-homemade-tagliatelle-peas-lemon-ricotta",
@@ -29248,7 +29248,7 @@
       "Italian",
       "Meal Prep"
     ],
-    "img": "https://thumbnails.scriptwrapper.com/1799/a09c0xsnxxnsxncyt9w5",
+    "img": "https://deliciouslittlebites.com/wp-content/uploads/2018/05/Homemade-Rosemary-Focaccia-Recipe-Image-3-2.jpg",
     "desc": "Vzdušná focaccia s chrumkavými okrajmi, rozmarínom a cesnakom. Cesto kysne pomaly, ale samotná príprava je jednoduchá.",
     "ingredients": [
       [
@@ -29294,7 +29294,7 @@
       "Cesto nechaj vo forme ešte 25–30 minút. Prstami namočenými v oleji urob typické jamky. Zvyšný olej premiešaj s nasekaným cesnakom a rozmarínom a rozotri po povrchu.",
       "Posyp vločkovou soľou a peč pri 220 °C približne 18–22 minút dozlatista. Pred krájaním nechaj aspoň 15 minút vychladnúť. Rozdeľ na 8 kúskov."
     ],
-    "source": "SAVOR · vlastná úprava domácej focaccie",
+    "source": "SAVOR · odľahčená domáca úprava podľa Delicious Little Bites",
     "yieldCount": 8,
     "yieldUnit": "kúskov",
     "portionGrams": 55,
