@@ -138,7 +138,7 @@
     ],
     "steps": [
       "Grécky jogurt daj do misky. Pridaj vanilku a javorový sirup a premiešaj, aby sa sladidlo rovnomerne rozptýlilo.",
-      "Jahody zbav stopiek a nakrájaj na menšie kúsky; čučoriedky opláchni a osušíš. Ak používaš mrazené ovocie, nechaj ho čiastočne rozmraziť a zlej prebytočnú šťavu.",
+      "Jahody zbav stopiek a nakrájaj na menšie kúsky; čučoriedky opláchni a osuší. Ak používaš mrazené ovocie, nechaj ho čiastočne rozmraziť a zlej prebytočnú šťavu.",
       "Jogurt uhlaď do misky a ovocie poukladaj navrch tak, aby bolo rozložené po celej ploche.",
       "Sušienky rozdrv prstami alebo v sáčku na drobné kúsky. Posyp nimi misku až tesne pred podávaním, aby zostali chrumkavé."
     ],
@@ -269,7 +269,7 @@
       "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
-    "isSingleServe": false,
+    "isSingleServe": true,
     "about": "Chrumkavé tofu v sladko-slanom sezamovom glaze so sviežou zeleninou.",
     "difficulty": "Jednoduché",
     "cookTime": null,
@@ -326,7 +326,7 @@
       "V samostatnej miske premiešaj ovsenú múku s práškom do pečiva. Suchú zmes vmiešaj do cottage zmesi stierkou, len kým sa všetko spojí. Cesto nechaj 3–5 minút postáť, aby ovsená múka nasiakla tekutinu.",
       "Rozohrej nepriľnavú panvicu na miernom až stredne miernom ohni. Ak sa cesto lepí, potri panvicu minimálnym množstvom oleja. Na každý lievanec použi približne 1 vrchovatú lyžicu cesta a vytvaruj malé koliesko.",
       "Opekaj približne 2–3 minúty, kým sa na povrchu začnú tvoriť bublinky a okraje spevnejú. Opatrne obráť tenkou obracačkou a opekaj ďalšie 1–2 minúty. Teplotu drž skôr nižšiu, aby sa stred prepiekol bez príliš tmavého povrchu.",
-      "Lesné ovocie opláchni a osušíš; väčšie kúsky nakrájaj. Lievance poukladaj na tanier a podávaj s ovocím."
+      "Lesné ovocie opláchni a osuší; väčšie kúsky nakrájaj. Lievance poukladaj na tanier a podávaj s ovocím."
     ],
     "source": "SAVOR Original",
     "yieldCount": 1,
@@ -359,7 +359,7 @@
       "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
-    "isSingleServe": false,
+    "isSingleServe": true,
     "about": "Nadýchané lievance s cottage syrom a jemnou vanilkovou chuťou.",
     "difficulty": "Jednoduché",
     "cookTime": null,
@@ -506,9 +506,9 @@
       ]
     ],
     "steps": [
-      "Cícer sceď a ak je konzervovaný, krátko ho opláchni. Rozprestri ho na čistú utierku alebo papierové obrúsky a dôkladne osušíš; suchý povrch je dôležitý, aby sa opiekol namiesto dusenia.",
+      "Cícer sceď a ak je konzervovaný, krátko ho opláchni. Rozprestri ho na čistú utierku alebo papierové obrúsky a dôkladne osuší; suchý povrch je dôležitý, aby sa opiekol namiesto dusenia.",
       "Ak používaš rúru, predhrej ju na 200 °C. Cícer rozlož na plech v jednej vrstve a peč približne 18–22 minút, počas pečenia ho raz premiešaj. V air fryeri ho priprav pri 190 °C približne 10–14 minút a košíkom v polovici zatras. Sleduj ho ku koncu, pretože výkon spotrebičov sa líši.",
-      "Uhorku a paradajky nakrájaj na sústa. Šalátové listy opláchni a veľmi dobre osušíš, potom ich natrhaj do veľkej misy. Fetu rozdrob na menšie kúsky.",
+      "Uhorku a paradajky nakrájaj na sústa. Šalátové listy opláchni a veľmi dobre osuší, potom ich natrhaj do veľkej misy. Fetu rozdrob na menšie kúsky.",
       "V malej miske premiešaj olivový olej s citrónovou šťavou, štipkou soli a čiernym korením. Ochutnaj; feta býva slaná, preto so soľou začni opatrne.",
       "Do misy pridaj uhorku a paradajky, polej dresingom a jemne premiešaj. Navrch rozlož teplý cícer a fetu. Podávaj hneď, aby cícer zostal chrumkavý."
     ],
@@ -544,7 +544,7 @@
       "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
-    "isSingleServe": false,
+    "isSingleServe": true,
     "about": "Chrumkavý cícer, svieža zelenina a slaný feta syr.",
     "difficulty": "Jednoduché",
     "cookTime": null,
@@ -633,7 +633,7 @@
       "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
-    "isSingleServe": false,
+    "isSingleServe": true,
     "about": "Raňajky pripravené večer vopred s chuťou škoricového slimáka.",
     "difficulty": "Jednoduché",
     "cookTime": null,
@@ -685,7 +685,7 @@
       ]
     ],
     "steps": [
-      "Karfiol rozdeľ na malé ružičky približne rovnakej veľkosti, aby sa upiekli rovnomerne. Opláchni ich a dôkladne osušíš.",
+      "Karfiol rozdeľ na malé ružičky približne rovnakej veľkosti, aby sa upiekli rovnomerne. Opláchni ich a dôkladne osuší.",
       "V miske premiešaj karfiol s buffalo omáčkou tak, aby bola každá ružička jemne obalená. Prisyp strúhanku a znovu premiešaj; ak sa strúhanka neprichytáva, pridaj ešte trochu omáčky z odmeraného množstva.",
       "Ružičky rozlož v jednej vrstve do košíka air fryera. Peč pri 190 °C približne 12–15 minút a v polovici ich otoč alebo košíkom zatras. Hotové majú byť mäkké vo vnútri a na povrchu zlatisté a chrumkavé; podľa výkonu spotrebiča môže byť potrebných pár minút navyše.",
       "Grécky jogurt premiešaj s trochou soli a korenia. Tortillu krátko zohrej podľa návodu na obale, aby sa dala ľahko zrolovať.",
@@ -723,7 +723,7 @@
       "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
-    "isSingleServe": false,
+    "isSingleServe": true,
     "about": "Pikantný wrap s chrumkavým karfiolom a sviežim jogurtovým dipom.",
     "difficulty": "Jednoduché",
     "cookTime": 14,
@@ -1095,7 +1095,7 @@
       ]
     ],
     "steps": [
-      "Hodvábne tofu vyber z obalu a nechaj odkvapkať. Ak sa na povrchu drží veľa tekutiny, jemne ho osušíš papierovou utierkou; bežné pevné tofu by nevytvorilo rovnako hladkú penu.",
+      "Hodvábne tofu vyber z obalu a nechaj odkvapkať. Ak sa na povrchu drží veľa tekutiny, jemne ho osuší papierovou utierkou; bežné pevné tofu by nevytvorilo rovnako hladkú penu.",
       "Do mixéra vlož tofu, kakao, čokoládový proteín, datľový sirup, vanilku a štipku soli. Mixuj, kým zmes nebude hladká; podľa potreby zastav mixér a zotri krém zo stien nádoby.",
       "Horkú čokoládu nasekaj a rozpusti v krátkych intervaloch v mikrovlnke alebo nad vodným kúpeľom. Medzi intervalmi premiešaj, aby sa nepripálila. Nechaj ju chvíľu vychladnúť, aby nebola horúca.",
       "Za stáleho mixovania vlej rozpustenú čokoládu do tofu krému a krátko premixuj, kým sa rovnomerne zapracuje. Ochutnaj; datľový sirup už dodáva sladkosť, preto ďalšie sladidlo nie je potrebné automaticky pridávať.",
@@ -1132,7 +1132,7 @@
       "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
-    "isSingleServe": true,
+    "isSingleServe": false,
     "about": "Hustý čokoládový krém z tofu, kakaa a trochy čokolády.",
     "difficulty": "Stredné",
     "cookTime": null,
@@ -1490,7 +1490,7 @@
     ],
     "steps": [
       "Ryžu prepláchni v sitku studenou vodou, kým voda nebude takmer číra. Uvar ju podľa návodu na obale a po dovarení ju nechaj 5 minút prikrytú odpočívať.",
-      "Tofu sceď, osušíš papierovou utierkou a nakrájaj na približne 2 cm kocky. Rozohrej nepriľnavú panvicu na stredne vyššom ohni a tofu opeč zo všetkých strán dozlatista; podľa panvice to potrvá približne 6–8 minút.",
+      "Tofu sceď, osuší papierovou utierkou a nakrájaj na približne 2 cm kocky. Rozohrej nepriľnavú panvicu na stredne vyššom ohni a tofu opeč zo všetkých strán dozlatista; podľa panvice to potrvá približne 6–8 minút.",
       "V malej miske rozmiešaj gochujang, sójovú omáčku, med a 20 ml vody. Miešaj, kým sa pasta rovnomerne rozpustí. Ak je gochujang veľmi hustý, najprv ho rozmiešaj s vodou a až potom pridaj ostatné suroviny.",
       "Omáčku nalej k opečenému tofu a premiešavaj 1–2 minúty, kým sa zredukuje na lesklú vrstvu, ktorá obalí kocky. Ak začne príliš rýchlo hustnúť, pridaj lyžicu vody.",
       "Uhorku nakrájaj na tenké plátky a premiešaj s ryžovým octom. Ryžu rozdeľ do misiek, pridaj glazované tofu a uhorkový šalát. Posyp sezamom a podávaj."
@@ -1684,9 +1684,9 @@
       ]
     ],
     "steps": [
-      "Rúru predhrej na 200 °C a plech vylož papierom na pečenie. Baklažán umy, osušíš a nakrájaj na približne 2 cm kocky, aby sa upiekli rovnomerne.",
+      "Rúru predhrej na 200 °C a plech vylož papierom na pečenie. Baklažán umy, osuší a nakrájaj na približne 2 cm kocky, aby sa upiekli rovnomerne.",
       "V mise premiešaj baklažán s olivovým olejom, pretlačeným cesnakom a oreganom. Rozlož ho na plech v jednej vrstve; kúsky by sa nemali prekrývať, inak sa budú skôr dusiť.",
-      "Peč približne 18 minút, kým baklažán začne mäknúť a na okrajoch chytať farbu. Cherry paradajky umy, osušíš a pridaj ich na plech. Jemne premiešaj a peč ďalších približne 10 minút, kým paradajky zmäknú a niektoré popraskajú.",
+      "Peč približne 18 minút, kým baklažán začne mäknúť a na okrajoch chytať farbu. Cherry paradajky umy, osuší a pridaj ich na plech. Jemne premiešaj a peč ďalších približne 10 minút, kým paradajky zmäknú a niektoré popraskajú.",
       "Fetu rozdrob na kúsky a rozlož ju na upečenú zeleninu. Vráť plech do rúry na približne 3 minúty, len aby feta zmäkla a prehriala sa.",
       "Čerstvú mätu nasekaj a posyp ňou hotové jedlo. Rozdeľ na dve porcie a podávaj s celozrnnou pitou."
     ],
@@ -1883,7 +1883,7 @@
     ],
     "steps": [
       "Ryžu prepláchni v sitku a uvar podľa návodu na obale. Po dovarení ju nechaj 5 minút prikrytú odpočívať a potom ju prekypri vidličkou.",
-      "Lososa osušíš a skontroluj, či v ňom nezostali kosti. Nakrájaj ho na dve približne rovnako veľké porcie. V miske premiešaj sójovú omáčku s medom a zmesou potri povrch lososa.",
+      "Lososa osuší a skontroluj, či v ňom nezostali kosti. Nakrájaj ho na dve približne rovnako veľké porcie. V miske premiešaj sójovú omáčku s medom a zmesou potri povrch lososa.",
       "Lososa vlož do košíka air fryera kožou nadol, ak ju má. Peč pri 190 °C približne 7–9 minút podľa hrúbky kúskov. Hrubší kus môže potrebovať viac času; ryba má byť nepriehľadná a ľahko sa oddeľovať vidličkou, prípadne skontroluj bezpečnú vnútornú teplotu.",
       "Uhorku nakrájaj na tenké plátky alebo polmesiačiky a premiešaj s ryžovým octom. Jarnú cibuľku nakrájaj nadrobno.",
       "Ryžu rozdeľ do dvoch misiek, pridaj lososa a uhorku. Posyp sezamom a jarnou cibuľkou a podávaj ihneď."
@@ -1976,7 +1976,7 @@
       ]
     ],
     "steps": [
-      "Baklažán umy, osušíš a nakrájaj na hranolčeky približne rovnakej hrúbky. Rozlož ich na papierovú utierku a jemne osušíš, aby obal lepšie priľnul.",
+      "Baklažán umy, osuší a nakrájaj na hranolčeky približne rovnakej hrúbky. Rozlož ich na papierovú utierku a jemne osuší, aby obal lepšie priľnul.",
       "V jednej miske rozšľahaj vaječný bielok. V druhej premiešaj panko strúhanku, najemno nastrúhaný parmezán a cesnakový prášok.",
       "Každý hranolček najprv namoč do bielka, nechaj odkvapkať prebytok a potom ho obaľ v strúhankovej zmesi. Obalené kúsky ukladaj bokom na čistý tanier; snaž sa, aby boli pokryté zo všetkých strán.",
       "Predhrej air fryer podľa návodu spotrebiča. Hranolčeky vlož do košíka v jednej vrstve, bez preplnenia. Peč pri 190 °C približne 10–13 minút a v polovici ich opatrne otoč alebo košíkom zatras. Hotové majú byť mäkké vo vnútri a chrumkavé na povrchu.",
@@ -2184,7 +2184,7 @@
       "V druhej miske premiešaj hladkú múku s práškom do pečiva a citrónovou kôrou. Suchú zmes nasyp k ricottovej zmesi a jemne premiešaj len dovtedy, kým nezmiznú suché miesta. Cesto nechaj 3 minúty postáť.",
       "Rozohrej nepriľnavú panvicu na miernom až stredne miernom ohni. Ak sa lievance lepia, potri ju minimálnym množstvom oleja. Na panvicu dávkuj menšie kopčeky cesta a nechaj medzi nimi priestor.",
       "Opekaj približne 2–3 minúty, kým okraje spevnejú a na povrchu sa začnú objavovať malé bublinky. Opatrne obráť a dopekaj ďalšiu 1–2 minúty. Ak povrch tmavne príliš rýchlo, zníž teplotu.",
-      "Čučoriedky opláchni a osušíš. Lievance podávaj s čučoriedkami. Celé množstvo je jedna väčšia porcia alebo dve menšie; ak aplikácia uvádza výživové hodnoty za polovicu dávky, tomu musí zodpovedať aj počet porcií."
+      "Čučoriedky opláchni a dôkladne osušíš. Lievance podávaj s čučoriedkami. Celé množstvo cesta rozdeľ na dve rovnaké menšie porcie; uvedené výživové hodnoty sú na jednu z týchto dvoch porcií."
     ],
     "source": "SAVOR photo source · Parade",
     "sourceUrl": "https://parade.com/29446/bobbyflay/lemon-ricotta-pancakes/",
@@ -2480,7 +2480,7 @@
     ],
     "steps": [
       "Ryžu prepláchni v sitku a uvar podľa návodu na obale. Po dovarení ju nechaj 5 minút prikrytú odpočívať a potom ju prekypri vidličkou.",
-      "Kuracie prsia osušíš a nakrájaj na približne rovnako veľké kúsky, aby sa prepiekli naraz. V miske ich premiešaj s olivovým olejom, oreganom, pretlačeným cesnakom, citrónovou šťavou, soľou a korením.",
+      "Kuracie prsia osuší a nakrájaj na približne rovnako veľké kúsky, aby sa prepiekli naraz. V miske ich premiešaj s olivovým olejom, oreganom, pretlačeným cesnakom, citrónovou šťavou, soľou a korením.",
       "Rozohrej panvicu na stredne vyššom ohni. Pridaj kuracie kúsky v jednej vrstve a opekaj približne 6–8 minút, podľa veľkosti, pričom ich priebežne obracaj. Mäso musí byť v strede úplne prepečené; najistejšie je skontrolovať vnútornú teplotu 74 °C.",
       "Uhorku nastrúhaj nahrubo a rukami z nej vytlač prebytočnú vodu. Zmiešaj ju s gréckym jogurtom, trochou pretlačeného cesnaku, štipkou soli a korením. Ak je tzatziki príliš husté, pridaj pár kvapiek citrónovej šťavy.",
       "Paradajku nakrájaj na menšie kúsky. Ryžu rozdeľ do dvoch misiek, pridaj kuracie mäso a paradajku a vedľa alebo navrch daj tzatziki. Podávaj ihneď."
@@ -3068,7 +3068,7 @@
       ]
     ],
     "steps": [
-      "Špenát opláchni a osušíš. Sušené paradajky nechaj odkvapkať a nakrájaj na malé kúsky; fetu rozdrob.",
+      "Špenát opláchni a osuší. Sušené paradajky nechaj odkvapkať a nakrájaj na malé kúsky; fetu rozdrob.",
       "Rozohrej nepriľnavú panvicu na strednom ohni. Pridaj špenát bez ďalšieho tuku a miešaj 1–2 minúty, kým zvädne. Ak sa prichytáva, pridaj lyžičku vody. Špenát prelož na tanier.",
       "Vajce rozšľahaj s vaječnými bielkami a trochou korenia. Nalej ich na panvicu a na miernom ohni miešaj stierkou od okrajov do stredu, kým vznikne mäkká praženica. Odstav ju ešte mierne vláčnu; zvyškovým teplom dôjde.",
       "Jogurt rozotri po strede tortilly. Pridaj špenát, praženicu, rozdrobenú fetu a sušené paradajky. Neplň až po okraje, aby sa wrap dal pevne zabaliť.",
@@ -3106,7 +3106,7 @@
       "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
-    "isSingleServe": false,
+    "isSingleServe": true,
     "about": "Teplý wrap s vajíčkom, špenátom, fetou a jogurtovým dressingom.",
     "difficulty": "Jednoduché",
     "cookTime": null,
