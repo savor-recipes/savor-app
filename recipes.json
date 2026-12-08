@@ -7940,7 +7940,7 @@
       "Cestoviny",
       "High Protein"
     ],
-    "img": "https://d2gtpjxvvd720b.cloudfront.net/system/recipe/image/6584/default_Hungry-Girl-Healthy-Protein-Packed-Chicken-Alfredo-Recipe-20261020-1733-10364-9461.jpg",
+    "img": "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2015/9/15/1/FNK_Chicken-Fettucine-Alfredo_s4x3.jpg.rend.hgtvcom.1280.720.suffix/1442375396342.webp",
     "desc": "Krémové fettuccine Alfredo s kuracím mäsom, parmezánom a jemnou jogurtovou omáčkou bez ťažkej smotany.",
     "ingredients": [
       [
@@ -7993,13 +7993,13 @@
       "Pridaj cestoviny a podľa potreby trochu vody z varenia. Premiešaj, kým sa všetko obalí krémovou omáčkou."
     ],
     "source": "SAVOR jednoporcová adaptácia podľa Healthy Chicken Fettuccini Alfredo · Lark; porovnanie s Protein-Packed Chicken Alfredo · Hungry Girl",
-    "sourceUrl": "https://www.hungry-girl.com/recipe-makeovers/healthy-high-protein-chicken-alfredo-pasta-skillet-recipe",
+    "sourceUrl": "https://www.foodnetwork.com/recipes/food-network-kitchen/chicken-fettuccine-alfredo-3364118.html",
     "yieldCount": 1,
     "yieldUnit": "veľkej porcie",
     "portionGrams": 340,
     "batchWeight": 340,
     "nutritionStatus": "Orientačný prepočet pre 56 g suchých celozrnných cestovín; cícerové cestoviny môžu mať odlišné makrá.",
-    "photo": "Hungry Girl · Protein-Packed Chicken Alfredo"
+    "photo": "Food Network · Lucy Schaeffer · Chicken Fettuccine Alfredo"
   },
   {
     "id": "hayls-chocolate-pb-protein-baked-oats",
