@@ -28737,10 +28737,10 @@
   {
     "id": "savor-spinach-ricotta-homemade-ravioli",
     "name": "Domáce ravioli so špenátom, ricottou a šalviou",
-    "kcal": 590,
-    "p": 29,
-    "c": 77,
-    "f": 17,
+    "kcal": 552,
+    "p": 28.8,
+    "c": 66.6,
+    "f": 18.3,
     "time": 100,
     "tag": "From Scratch",
     "cats": [
@@ -28820,10 +28820,10 @@
   {
     "id": "savor-pumpkin-ricotta-homemade-ravioli",
     "name": "Domáce tekvicovo-ricottové ravioli so šalviou",
-    "kcal": 565,
-    "p": 23,
-    "c": 82,
-    "f": 15,
+    "kcal": 492,
+    "p": 19.7,
+    "c": 72.3,
+    "f": 13.5,
     "time": 100,
     "tag": "From Scratch",
     "cats": [
@@ -28910,10 +28910,10 @@
   {
     "id": "savor-spinach-ricotta-homemade-tortellini",
     "name": "Domáce špenátovo-ricottové tortellini s paradajkovou omáčkou",
-    "kcal": 535,
-    "p": 27,
-    "c": 73,
-    "f": 13,
+    "kcal": 559,
+    "p": 29.3,
+    "c": 69.1,
+    "f": 17.4,
     "time": 110,
     "tag": "From Scratch",
     "cats": [
@@ -28997,10 +28997,10 @@
   {
     "id": "savor-homemade-potato-gnocchi-tomato-basil",
     "name": "Domáce zemiakové gnocchi s paradajkami, bazalkou a ricottou",
-    "kcal": 465,
-    "p": 18,
-    "c": 83,
-    "f": 7,
+    "kcal": 486,
+    "p": 18.4,
+    "c": 81,
+    "f": 9,
     "time": 75,
     "tag": "From Scratch",
     "cats": [
@@ -29076,10 +29076,10 @@
   {
     "id": "savor-homemade-tagliatelle-peas-lemon-ricotta",
     "name": "Domáce tagliatelle s citrónovou ricottou a hráškom",
-    "kcal": 555,
-    "p": 25,
-    "c": 82,
-    "f": 13,
+    "kcal": 537,
+    "p": 26.4,
+    "c": 71.5,
+    "f": 15.2,
     "time": 65,
     "tag": "From Scratch",
     "cats": [
@@ -29155,10 +29155,10 @@
   {
     "id": "savor-oat-crust-spinach-pepper-quiche",
     "name": "Zeleninový quiche s chrumkavým ovseným cestom",
-    "kcal": 215,
-    "p": 14,
-    "c": 22,
-    "f": 8,
+    "kcal": 176,
+    "p": 12.6,
+    "c": 15.1,
+    "f": 7.5,
     "time": 55,
     "tag": "Lightened",
     "cats": [
@@ -29235,10 +29235,10 @@
   {
     "id": "savor-rosemary-garlic-homemade-focaccia",
     "name": "Domáca rozmarínovo-cesnaková focaccia",
-    "kcal": 155,
-    "p": 4.5,
-    "c": 28,
-    "f": 3.2,
+    "kcal": 131,
+    "p": 3.2,
+    "c": 23.8,
+    "f": 2.3,
     "time": 150,
     "tag": "From Scratch",
     "cats": [
@@ -29306,10 +29306,10 @@
   {
     "id": "savor-blueberry-lemon-skyr-loaf",
     "name": "Čučoriedkovo-citrónový skyr loaf s jemnou citrónovou polevou",
-    "kcal": 112,
-    "p": 7.2,
-    "c": 17,
-    "f": 2.1,
+    "kcal": 90,
+    "p": 4.5,
+    "c": 13,
+    "f": 2.2,
     "time": 60,
     "tag": "Low Calorie",
     "cats": [
@@ -29318,7 +29318,7 @@
       "Loaf Cake",
       "Low Calorie"
     ],
-    "img": "https://bakeitgood.com/assets/images/1758640783712-6suxix9k.webp",
+    "img": "https://sallysbakingaddiction.com/wp-content/uploads/2019/02/blueberry-muffin-bread-6.jpg",
     "desc": "Vláčny citrónový chlebíček plný čučoriedok. Skyr udrží striedku mäkkú, malé množstvo oleja dodá vláčnosť a erytritol pomôže udržať energiu nižšie.",
     "ingredients": [
       [
@@ -29384,15 +29384,15 @@
     "batchWeight": 550,
     "sourceUrl": "https://bakeitgood.com/recipes/blueberry-lemon-loaf-cake",
     "nutritionStatus": "orientačný prepočet z gramáží; pri erytritole sa energia môže líšiť podľa značky",
-    "photo": "Bake It Good · blueberry lemon loaf"
+    "photo": "Sally's Baking Addiction · blueberry muffin bread"
   },
   {
     "id": "savor-carrot-cake-skyr-loaf",
     "name": "Mrkvový cake loaf so škoricou a ľahkým cream-cheese krémom",
-    "kcal": 128,
-    "p": 7.5,
-    "c": 18,
-    "f": 3.2,
+    "kcal": 118,
+    "p": 6,
+    "c": 3.9,
+    "f": 14.6,
     "time": 70,
     "tag": "Low Calorie",
     "cats": [
