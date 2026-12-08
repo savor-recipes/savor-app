@@ -152,7 +152,7 @@ function renderPlanner(){
  const start=plannerMonday(plannerWeekOffset),days=Array.from({length:7},(_,i)=>{const d=new Date(start);d.setDate(start.getDate()+i);return d});
  const date=days[plannerSelectedDay]||days[0],key=plannerDateKey(date),items=plannerItems(key),sum=plannerNutrition(items),weekSum=plannerNutrition(days.flatMap(d=>plannerItems(plannerDateKey(d)))),en=currentLanguage==='en';
  const dayNames=en?['Mon','Tue','Wed','Thu','Fri','Sat','Sun']:['Po','Ut','St','Št','Pi','So','Ne'];
- const slots=en?['Breakfast','Morning snack','Lunch','Afternoon snack','Dinner','Other']:['Raňajky','Desiata','Obed','Olovrant','Večera','Iné'];
+ const slots=['Breakfast','Morning Snack','Lunch','Afternoon Snack','Dinner','Other'];
  const slotKeys=['breakfast','morning','lunch','afternoon','dinner','other'];
  const monthFmt=d=>d.toLocaleDateString(en?'en-GB':'sk-SK',{day:'numeric',month:'short'});
  const weekLabel=monthFmt(days[0])+' – '+monthFmt(days[6])+' '+days[6].getFullYear();
