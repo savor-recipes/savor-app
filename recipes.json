@@ -2916,7 +2916,7 @@
     },
     "dietaryFlags": {
       "vegetarian": true,
-      "vegan": false,
+      "vegan": true,
       "verifiedAgainstIngredients": true,
       "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
@@ -11522,7 +11522,7 @@
     },
     "dietaryFlags": {
       "vegetarian": true,
-      "vegan": false,
+      "vegan": true,
       "verifiedAgainstIngredients": true,
       "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
@@ -24995,7 +24995,7 @@
     },
     "dietaryFlags": {
       "vegetarian": true,
-      "vegan": false,
+      "vegan": true,
       "verifiedAgainstIngredients": true,
       "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
@@ -34724,7 +34724,7 @@
     },
     "dietaryFlags": {
       "vegetarian": true,
-      "vegan": false,
+      "vegan": true,
       "verifiedAgainstIngredients": true,
       "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
@@ -35836,7 +35836,7 @@
     },
     "dietaryFlags": {
       "vegetarian": true,
-      "vegan": false,
+      "vegan": true,
       "verifiedAgainstIngredients": true,
       "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
@@ -36024,7 +36024,7 @@
     },
     "dietaryFlags": {
       "vegetarian": true,
-      "vegan": false,
+      "vegan": true,
       "verifiedAgainstIngredients": true,
       "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
@@ -37760,7 +37760,7 @@
     },
     "dietaryFlags": {
       "vegetarian": true,
-      "vegan": false,
+      "vegan": true,
       "verifiedAgainstIngredients": true,
       "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
@@ -39142,7 +39142,7 @@
     },
     "dietaryFlags": {
       "vegetarian": true,
-      "vegan": false,
+      "vegan": true,
       "verifiedAgainstIngredients": true,
       "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
