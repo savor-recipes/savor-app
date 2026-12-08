@@ -31169,5 +31169,1229 @@
     "batchWeight": 162,
     "source": "SAVOR · odľahčená domáca verzia",
     "nutritionStatus": "Orientačný prepočet na 2 porcie po 2 tyčinky vrátane dipu; hmotnosť je odhad podľa surovín."
+  },
+  {
+    "id": "rice-brownie-batter",
+    "name": "Brownie batter instantná ryžová kaša",
+    "kcal": 198,
+    "p": 13.2,
+    "c": 25.8,
+    "f": 5.1,
+    "time": 4,
+    "tag": "Low Calorie",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "Low Calorie",
+      "Instant Rice Porridge"
+    ],
+    "img": "https://feelgoodfoodie.net/wp-content/uploads/2024/06/Brownie-Bites-10.jpg",
+    "desc": "Krémová jednoporcová instantná ryžová kaša s dezertovou príchuťou. Kalórie zahŕňajú aj plnku a topping.",
+    "ingredients": [
+      [
+        "Instantná ryžová kaša",
+        "25 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "60 ml"
+      ],
+      [
+        "Skyr biely",
+        "60 g"
+      ],
+      [
+        "Čokoládový proteín",
+        "5 g"
+      ],
+      [
+        "Kakao",
+        "4 g"
+      ],
+      [
+        "Horká čokoláda",
+        "3 g"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Ryžovú kašu zalej horúcim mliekom a premiešaj do zhustnutia. Vmiešaj kakao, proteín a sladidlo. Navrch daj skyr a nasekanú čokoládu.",
+      "Instantnú ryžovú kašu vždy rozmiešaj postupne s horúcou tekutinou; podľa značky pridaj 1–2 lyžice vody navyše, ak je príliš hustá.",
+      "Nechaj 1 minútu odstáť, aby kaša zhustla, a podávaj hneď."
+    ],
+    "source": "SAVOR Original",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 157,
+    "batchWeight": 157,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa uvedených gramáží; presné hodnoty závisia od značky instantnej kaše, skyru, proteínu a toppingov.",
+    "photo": "Tematická fotografia podobného dezertu; presnú fotografiu tejto instantnej ryžovej kaše treba ešte overiť a doplniť."
+  },
+  {
+    "id": "rice-kinder-bueno",
+    "name": "Kinder Bueno instantná ryžová kaša",
+    "kcal": 207,
+    "p": 13.1,
+    "c": 25.2,
+    "f": 6.1,
+    "time": 4,
+    "tag": "Low Calorie",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "Low Calorie",
+      "Instant Rice Porridge"
+    ],
+    "img": "https://img.chefkoch-cdn.de/rezepte/4427221778572990/bilder/1624701/crop-640x427/high-protein-kinder-bueno-bowl.jpg",
+    "desc": "Krémová jednoporcová instantná ryžová kaša s dezertovou príchuťou. Kalórie zahŕňajú aj plnku a topping.",
+    "ingredients": [
+      [
+        "Instantná ryžová kaša",
+        "25 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "60 ml"
+      ],
+      [
+        "Skyr biely",
+        "55 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "5 g"
+      ],
+      [
+        "Lieskovoorieškové maslo",
+        "4 g"
+      ],
+      [
+        "Kakao",
+        "2 g"
+      ],
+      [
+        "Horká čokoláda",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Kašu priprav s horúcim mliekom. Skyr premiešaj s proteínom a lieskovoorieškovým maslom. Navrstvi na kašu, popráš kakaom a pridaj čokoládu.",
+      "Instantnú ryžovú kašu vždy rozmiešaj postupne s horúcou tekutinou; podľa značky pridaj 1–2 lyžice vody navyše, ak je príliš hustá.",
+      "Nechaj 1 minútu odstáť, aby kaša zhustla, a podávaj hneď."
+    ],
+    "source": "SAVOR Original",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 153,
+    "batchWeight": 153,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa uvedených gramáží; presné hodnoty závisia od značky instantnej kaše, skyru, proteínu a toppingov.",
+    "photo": "Tematická fotografia podobného dezertu; presnú fotografiu tejto instantnej ryžovej kaše treba ešte overiť a doplniť."
+  },
+  {
+    "id": "rice-oreo-cheesecake",
+    "name": "Oreo cheesecake instantná ryžová kaša",
+    "kcal": 205,
+    "p": 13.5,
+    "c": 27.1,
+    "f": 5.1,
+    "time": 4,
+    "tag": "Low Calorie",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "Low Calorie",
+      "Instant Rice Porridge"
+    ],
+    "img": "https://hips.hearstapps.com/hmg-prod/images/cookies-and-cream-cheesecake-bowl-lead-web-307-del099925-6979265feb884.jpg?crop=1xw%3A0.9996419620479771xh%3Bcenter%2Ctop",
+    "desc": "Krémová jednoporcová instantná ryžová kaša s dezertovou príchuťou. Kalórie zahŕňajú aj plnku a topping.",
+    "ingredients": [
+      [
+        "Instantná ryžová kaša",
+        "25 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "60 ml"
+      ],
+      [
+        "Skyr biely",
+        "65 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "5 g"
+      ],
+      [
+        "Oreo sušienka",
+        "5 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Kašu zalej horúcim mliekom a nechaj zhustnúť. Skyr vymiešaj s proteínom a vanilkou, rozotri na vrch a posyp rozdrvenou sušienkou.",
+      "Instantnú ryžovú kašu vždy rozmiešaj postupne s horúcou tekutinou; podľa značky pridaj 1–2 lyžice vody navyše, ak je príliš hustá.",
+      "Nechaj 1 minútu odstáť, aby kaša zhustla, a podávaj hneď."
+    ],
+    "source": "SAVOR Original",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 160,
+    "batchWeight": 160,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa uvedených gramáží; presné hodnoty závisia od značky instantnej kaše, skyru, proteínu a toppingov.",
+    "photo": "Tematická fotografia podobného dezertu; presnú fotografiu tejto instantnej ryžovej kaše treba ešte overiť a doplniť."
+  },
+  {
+    "id": "rice-choc-raspberry",
+    "name": "Čokoládovo-malinová instantná ryžová kaša",
+    "kcal": 190,
+    "p": 12.7,
+    "c": 25.6,
+    "f": 4.4,
+    "time": 4,
+    "tag": "Low Calorie",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "Low Calorie",
+      "Instant Rice Porridge"
+    ],
+    "img": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2125/presentation_376885e0-6b4b-430b-8750-432e0645824e.jpeg",
+    "desc": "Krémová jednoporcová instantná ryžová kaša s dezertovou príchuťou. Kalórie zahŕňajú aj plnku a topping.",
+    "ingredients": [
+      [
+        "Instantná ryžová kaša",
+        "25 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "60 ml"
+      ],
+      [
+        "Skyr biely",
+        "55 g"
+      ],
+      [
+        "Čokoládový proteín",
+        "5 g"
+      ],
+      [
+        "Kakao",
+        "3 g"
+      ],
+      [
+        "Maliny",
+        "35 g"
+      ],
+      [
+        "Horká čokoláda",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Kašu priprav s mliekom, kakaom a proteínom. Maliny krátko roztlač vidličkou na rýchly rozvar. Do stredu kaše daj malinovú vrstvu a zakonči čokoládou.",
+      "Instantnú ryžovú kašu vždy rozmiešaj postupne s horúcou tekutinou; podľa značky pridaj 1–2 lyžice vody navyše, ak je príliš hustá.",
+      "Nechaj 1 minútu odstáť, aby kaša zhustla, a podávaj hneď."
+    ],
+    "source": "SAVOR Original",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 185,
+    "batchWeight": 185,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa uvedených gramáží; presné hodnoty závisia od značky instantnej kaše, skyru, proteínu a toppingov.",
+    "photo": "Tematická fotografia podobného dezertu; presnú fotografiu tejto instantnej ryžovej kaše treba ešte overiť a doplniť."
+  },
+  {
+    "id": "rice-pistachio-cheesecake",
+    "name": "Pistáciový cheesecake instantná ryžová kaša",
+    "kcal": 207,
+    "p": 13.4,
+    "c": 25.1,
+    "f": 6.2,
+    "time": 4,
+    "tag": "Low Calorie",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "Low Calorie",
+      "Instant Rice Porridge"
+    ],
+    "img": "https://moderatelymessyrd.com/wp-content/uploads/2025/10/Dessert-Protein-Overnight-Oats.webp",
+    "desc": "Krémová jednoporcová instantná ryžová kaša s dezertovou príchuťou. Kalórie zahŕňajú aj plnku a topping.",
+    "ingredients": [
+      [
+        "Instantná ryžová kaša",
+        "25 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "60 ml"
+      ],
+      [
+        "Skyr biely",
+        "60 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "5 g"
+      ],
+      [
+        "Pistáciový krém",
+        "5 g"
+      ],
+      [
+        "Maliny",
+        "20 g"
+      ]
+    ],
+    "steps": [
+      "Kašu zalej horúcim mliekom. Skyr spoj s proteínom a pistáciovým krémom. Na kašu daj krém, pridaj maliny a jemne premiešaj len na povrchu.",
+      "Instantnú ryžovú kašu vždy rozmiešaj postupne s horúcou tekutinou; podľa značky pridaj 1–2 lyžice vody navyše, ak je príliš hustá.",
+      "Nechaj 1 minútu odstáť, aby kaša zhustla, a podávaj hneď."
+    ],
+    "source": "SAVOR Original",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 175,
+    "batchWeight": 175,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa uvedených gramáží; presné hodnoty závisia od značky instantnej kaše, skyru, proteínu a toppingov.",
+    "photo": "Tematická fotografia podobného dezertu; presnú fotografiu tejto instantnej ryžovej kaše treba ešte overiť a doplniť."
+  },
+  {
+    "id": "rice-dubai-chocolate",
+    "name": "Dubai chocolate instantná ryžová kaša",
+    "kcal": 210,
+    "p": 12.6,
+    "c": 24.8,
+    "f": 7.1,
+    "time": 4,
+    "tag": "Low Calorie",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "Low Calorie",
+      "Instant Rice Porridge"
+    ],
+    "img": "https://shop.yaoki.co/cdn/shop/files/YAOKI_1500_x_1500_px_-3.png?height=1500&v=1777592163",
+    "desc": "Krémová jednoporcová instantná ryžová kaša s dezertovou príchuťou. Kalórie zahŕňajú aj plnku a topping.",
+    "ingredients": [
+      [
+        "Instantná ryžová kaša",
+        "25 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "60 ml"
+      ],
+      [
+        "Skyr biely",
+        "55 g"
+      ],
+      [
+        "Čokoládový proteín",
+        "5 g"
+      ],
+      [
+        "Pistáciový krém",
+        "5 g"
+      ],
+      [
+        "Kataifi, nasucho opražené",
+        "3 g"
+      ],
+      [
+        "Kakao",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Kašu priprav s mliekom, kakaom a proteínom. Pistáciový krém premiešaj s opraženým kataifi a vlož do stredu. Navrch daj skyr.",
+      "Instantnú ryžovú kašu vždy rozmiešaj postupne s horúcou tekutinou; podľa značky pridaj 1–2 lyžice vody navyše, ak je príliš hustá.",
+      "Nechaj 1 minútu odstáť, aby kaša zhustla, a podávaj hneď."
+    ],
+    "source": "SAVOR Original",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 155,
+    "batchWeight": 155,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa uvedených gramáží; presné hodnoty závisia od značky instantnej kaše, skyru, proteínu a toppingov.",
+    "photo": "Tematická fotografia podobného dezertu; presnú fotografiu tejto instantnej ryžovej kaše treba ešte overiť a doplniť."
+  },
+  {
+    "id": "rice-snickers",
+    "name": "Snickers instantná ryžová kaša",
+    "kcal": 207,
+    "p": 13.1,
+    "c": 25.4,
+    "f": 6.4,
+    "time": 4,
+    "tag": "Low Calorie",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "Low Calorie",
+      "Instant Rice Porridge"
+    ],
+    "img": "https://art.whisk.com/image/upload/fl_progressive%2Ch_560%2Cw_560%2Cc_fill%2Cdpr_2.0/v1763017646/recipe/89d3e6af602d2bf6dad9f484d94c0230.jpg",
+    "desc": "Krémová jednoporcová instantná ryžová kaša s dezertovou príchuťou. Kalórie zahŕňajú aj plnku a topping.",
+    "ingredients": [
+      [
+        "Instantná ryžová kaša",
+        "25 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "60 ml"
+      ],
+      [
+        "Skyr biely",
+        "55 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "5 g"
+      ],
+      [
+        "Arašidové maslo",
+        "5 g"
+      ],
+      [
+        "Karamel bez cukru",
+        "5 g"
+      ],
+      [
+        "Horká čokoláda",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Kašu priprav s horúcim mliekom. Skyr premiešaj s proteínom. Na kašu daj arašidový krém, skyr, karamel a nastrúhanú čokoládu.",
+      "Instantnú ryžovú kašu vždy rozmiešaj postupne s horúcou tekutinou; podľa značky pridaj 1–2 lyžice vody navyše, ak je príliš hustá.",
+      "Nechaj 1 minútu odstáť, aby kaša zhustla, a podávaj hneď."
+    ],
+    "source": "SAVOR Original",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 157,
+    "batchWeight": 157,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa uvedených gramáží; presné hodnoty závisia od značky instantnej kaše, skyru, proteínu a toppingov.",
+    "photo": "Tematická fotografia podobného dezertu; presnú fotografiu tejto instantnej ryžovej kaše treba ešte overiť a doplniť."
+  },
+  {
+    "id": "rice-raffaello",
+    "name": "Raffaello instantná ryžová kaša",
+    "kcal": 201,
+    "p": 12.9,
+    "c": 25.3,
+    "f": 5.6,
+    "time": 4,
+    "tag": "Low Calorie",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "Low Calorie",
+      "Instant Rice Porridge"
+    ],
+    "img": "https://www.cadburydessertscorner.com/hs-fs/hubfs/dc-website-2022/articles/delicious-pistachio-cheesecake-recipes-you-need-to-try/easy-tips-on-the-perfect-cheesecake.webp?height=761&name=easy-tips-on-the-perfect-cheesecake.webp&width=1015",
+    "desc": "Krémová jednoporcová instantná ryžová kaša s dezertovou príchuťou. Kalórie zahŕňajú aj plnku a topping.",
+    "ingredients": [
+      [
+        "Instantná ryžová kaša",
+        "25 g"
+      ],
+      [
+        "Kokosový nápoj light",
+        "70 ml"
+      ],
+      [
+        "Skyr biely",
+        "60 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "5 g"
+      ],
+      [
+        "Strúhaný kokos",
+        "3 g"
+      ],
+      [
+        "Mandle",
+        "3 g"
+      ],
+      [
+        "Biela čokoláda",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Kašu zalej zohriatym kokosovým nápojom. Skyr spoj s proteínom a vanilkou. Navrch daj kokos, nasekanú mandľu a bielu čokoládu.",
+      "Instantnú ryžovú kašu vždy rozmiešaj postupne s horúcou tekutinou; podľa značky pridaj 1–2 lyžice vody navyše, ak je príliš hustá.",
+      "Nechaj 1 minútu odstáť, aby kaša zhustla, a podávaj hneď."
+    ],
+    "source": "SAVOR Original",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 168,
+    "batchWeight": 168,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa uvedených gramáží; presné hodnoty závisia od značky instantnej kaše, skyru, proteínu a toppingov.",
+    "photo": "Tematická fotografia podobného dezertu; presnú fotografiu tejto instantnej ryžovej kaše treba ešte overiť a doplniť."
+  },
+  {
+    "id": "rice-strawberry-cheesecake",
+    "name": "Jahodový cheesecake instantná ryžová kaša",
+    "kcal": 190,
+    "p": 13.4,
+    "c": 27.2,
+    "f": 3.8,
+    "time": 4,
+    "tag": "Low Calorie",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "Low Calorie",
+      "Instant Rice Porridge"
+    ],
+    "img": "https://www.shopflavcity.com/cdn/shop/articles/IMG_1510_2.jpg?v=1770713384",
+    "desc": "Krémová jednoporcová instantná ryžová kaša s dezertovou príchuťou. Kalórie zahŕňajú aj plnku a topping.",
+    "ingredients": [
+      [
+        "Instantná ryžová kaša",
+        "25 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "60 ml"
+      ],
+      [
+        "Skyr biely",
+        "70 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "5 g"
+      ],
+      [
+        "Jahody",
+        "45 g"
+      ],
+      [
+        "Sušienka",
+        "3 g"
+      ]
+    ],
+    "steps": [
+      "Kašu zalej horúcim mliekom. Jahody roztlač na rýchly rozvar. Skyr premiešaj s proteínom, navrstvi na kašu a pridaj jahody aj rozdrvenú sušienku.",
+      "Instantnú ryžovú kašu vždy rozmiešaj postupne s horúcou tekutinou; podľa značky pridaj 1–2 lyžice vody navyše, ak je príliš hustá.",
+      "Nechaj 1 minútu odstáť, aby kaša zhustla, a podávaj hneď."
+    ],
+    "source": "SAVOR Original",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 208,
+    "batchWeight": 208,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa uvedených gramáží; presné hodnoty závisia od značky instantnej kaše, skyru, proteínu a toppingov.",
+    "photo": "Tematická fotografia podobného dezertu; presnú fotografiu tejto instantnej ryžovej kaše treba ešte overiť a doplniť."
+  },
+  {
+    "id": "rice-mango-coconut",
+    "name": "Mango-kokos instantná ryžová kaša",
+    "kcal": 190,
+    "p": 12.4,
+    "c": 29.3,
+    "f": 3.4,
+    "time": 4,
+    "tag": "Low Calorie",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "Low Calorie",
+      "Instant Rice Porridge"
+    ],
+    "img": "https://recetteproteine.fr/desserts/images/bowl-proteine-mangue.webp",
+    "desc": "Krémová jednoporcová instantná ryžová kaša s dezertovou príchuťou. Kalórie zahŕňajú aj plnku a topping.",
+    "ingredients": [
+      [
+        "Instantná ryžová kaša",
+        "25 g"
+      ],
+      [
+        "Kokosový nápoj light",
+        "70 ml"
+      ],
+      [
+        "Skyr biely",
+        "60 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "5 g"
+      ],
+      [
+        "Mango",
+        "45 g"
+      ],
+      [
+        "Limetková šťava",
+        "5 ml"
+      ],
+      [
+        "Kokos",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Kašu zalej horúcim kokosovým nápojom. Mango roztlač s limetkovou šťavou. Pridaj skyr zmiešaný s proteínom, mangovú vrstvu a kokos.",
+      "Instantnú ryžovú kašu vždy rozmiešaj postupne s horúcou tekutinou; podľa značky pridaj 1–2 lyžice vody navyše, ak je príliš hustá.",
+      "Nechaj 1 minútu odstáť, aby kaša zhustla, a podávaj hneď."
+    ],
+    "source": "SAVOR Original",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 212,
+    "batchWeight": 212,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa uvedených gramáží; presné hodnoty závisia od značky instantnej kaše, skyru, proteínu a toppingov.",
+    "photo": "Tematická fotografia podobného dezertu; presnú fotografiu tejto instantnej ryžovej kaše treba ešte overiť a doplniť."
+  },
+  {
+    "id": "rice-peach-crumble",
+    "name": "Peach crumble instantná ryžová kaša",
+    "kcal": 196,
+    "p": 12.6,
+    "c": 29.1,
+    "f": 3.7,
+    "time": 4,
+    "tag": "Low Calorie",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "Low Calorie",
+      "Instant Rice Porridge"
+    ],
+    "img": "https://www.milram-food-service.de/system/files/media/images/recipe/hot-oat-desserts--45860.jpg",
+    "desc": "Krémová jednoporcová instantná ryžová kaša s dezertovou príchuťou. Kalórie zahŕňajú aj plnku a topping.",
+    "ingredients": [
+      [
+        "Instantná ryžová kaša",
+        "25 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "60 ml"
+      ],
+      [
+        "Skyr biely",
+        "60 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "5 g"
+      ],
+      [
+        "Broskyňa",
+        "50 g"
+      ],
+      [
+        "Ovsené vločky",
+        "3 g"
+      ],
+      [
+        "Škorica",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Kašu priprav s mliekom. Broskyňu krátko zohrej so škoricou. Vločky nasucho opeč na panvici a použi ako crumble. Podávaj so skyrom.",
+      "Instantnú ryžovú kašu vždy rozmiešaj postupne s horúcou tekutinou; podľa značky pridaj 1–2 lyžice vody navyše, ak je príliš hustá.",
+      "Nechaj 1 minútu odstáť, aby kaša zhustla, a podávaj hneď."
+    ],
+    "source": "SAVOR Original",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 204,
+    "batchWeight": 204,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa uvedených gramáží; presné hodnoty závisia od značky instantnej kaše, skyru, proteínu a toppingov.",
+    "photo": "Tematická fotografia podobného dezertu; presnú fotografiu tejto instantnej ryžovej kaše treba ešte overiť a doplniť."
+  },
+  {
+    "id": "rice-blueberry-white-choc",
+    "name": "Čučoriedka a biela čokoláda instantná ryžová kaša",
+    "kcal": 194,
+    "p": 13.1,
+    "c": 27.6,
+    "f": 4.1,
+    "time": 4,
+    "tag": "Low Calorie",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "Low Calorie",
+      "Instant Rice Porridge"
+    ],
+    "img": "https://assets.tastemadecdn.net/images/a42e95/ac4d1e43978b97d56d59/c2ef2f.png",
+    "desc": "Krémová jednoporcová instantná ryžová kaša s dezertovou príchuťou. Kalórie zahŕňajú aj plnku a topping.",
+    "ingredients": [
+      [
+        "Instantná ryžová kaša",
+        "25 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "60 ml"
+      ],
+      [
+        "Skyr biely",
+        "65 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "5 g"
+      ],
+      [
+        "Čučoriedky",
+        "40 g"
+      ],
+      [
+        "Biela čokoláda",
+        "3 g"
+      ]
+    ],
+    "steps": [
+      "Kašu zalej horúcim mliekom. Čučoriedky krátko roztlač a zohrej. Skyr spoj s proteínom, navrstvi a dozdob ovocím a bielou čokoládou.",
+      "Instantnú ryžovú kašu vždy rozmiešaj postupne s horúcou tekutinou; podľa značky pridaj 1–2 lyžice vody navyše, ak je príliš hustá.",
+      "Nechaj 1 minútu odstáť, aby kaša zhustla, a podávaj hneď."
+    ],
+    "source": "SAVOR Original",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 198,
+    "batchWeight": 198,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa uvedených gramáží; presné hodnoty závisia od značky instantnej kaše, skyru, proteínu a toppingov.",
+    "photo": "Tematická fotografia podobného dezertu; presnú fotografiu tejto instantnej ryžovej kaše treba ešte overiť a doplniť."
+  },
+  {
+    "id": "rice-cinnamon-roll",
+    "name": "Cinnamon roll instantná ryžová kaša",
+    "kcal": 190,
+    "p": 13.2,
+    "c": 26.8,
+    "f": 3.8,
+    "time": 4,
+    "tag": "Low Calorie",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "Low Calorie",
+      "Instant Rice Porridge"
+    ],
+    "img": "https://chbmkrtsaa.cloudimg.io/_cp_/cinnamon-roll-overnight-oats-2.jpg",
+    "desc": "Krémová jednoporcová instantná ryžová kaša s dezertovou príchuťou. Kalórie zahŕňajú aj plnku a topping.",
+    "ingredients": [
+      [
+        "Instantná ryžová kaša",
+        "25 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "60 ml"
+      ],
+      [
+        "Skyr biely",
+        "70 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "5 g"
+      ],
+      [
+        "Škorica",
+        "2 g"
+      ],
+      [
+        "Javorový sirup",
+        "4 g"
+      ]
+    ],
+    "steps": [
+      "Do kaše pripravenej s mliekom vmiešaj škoricu. Skyr spoj s proteínom a trochou vody do hladkej polevy. Navrch daj sirup a škoricový swirl.",
+      "Instantnú ryžovú kašu vždy rozmiešaj postupne s horúcou tekutinou; podľa značky pridaj 1–2 lyžice vody navyše, ak je príliš hustá.",
+      "Nechaj 1 minútu odstáť, aby kaša zhustla, a podávaj hneď."
+    ],
+    "source": "SAVOR Original",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 166,
+    "batchWeight": 166,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa uvedených gramáží; presné hodnoty závisia od značky instantnej kaše, skyru, proteínu a toppingov.",
+    "photo": "Tematická fotografia podobného dezertu; presnú fotografiu tejto instantnej ryžovej kaše treba ešte overiť a doplniť."
+  },
+  {
+    "id": "rice-tiramisu",
+    "name": "Tiramisu instantná ryžová kaša",
+    "kcal": 199,
+    "p": 13.5,
+    "c": 26.3,
+    "f": 4.7,
+    "time": 4,
+    "tag": "Low Calorie",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "Low Calorie",
+      "Instant Rice Porridge"
+    ],
+    "img": "https://www.mistydayplantpotions.co.nz/cdn/shop/articles/mdpp78_a_photo_of_tiramisu_baked_oats_with_a_cream_top_-_like_t_b12c5cee-def5-43cc-903b-9311bf843905.png?v=1729974760",
+    "desc": "Krémová jednoporcová instantná ryžová kaša s dezertovou príchuťou. Kalórie zahŕňajú aj plnku a topping.",
+    "ingredients": [
+      [
+        "Instantná ryžová kaša",
+        "25 g"
+      ],
+      [
+        "Silná káva",
+        "40 ml"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "30 ml"
+      ],
+      [
+        "Skyr biely",
+        "70 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "5 g"
+      ],
+      [
+        "Kakao",
+        "2 g"
+      ],
+      [
+        "Piškóta",
+        "4 g"
+      ]
+    ],
+    "steps": [
+      "Kašu rozmiešaj v horúcej káve s mliekom. Skyr spoj s proteínom a navrstvi na vychladnutú kašu. Popráš kakaom a pridaj rozdrobenú piškótu.",
+      "Instantnú ryžovú kašu vždy rozmiešaj postupne s horúcou tekutinou; podľa značky pridaj 1–2 lyžice vody navyše, ak je príliš hustá.",
+      "Nechaj 1 minútu odstáť, aby kaša zhustla, a podávaj hneď."
+    ],
+    "source": "SAVOR Original",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 176,
+    "batchWeight": 176,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa uvedených gramáží; presné hodnoty závisia od značky instantnej kaše, skyru, proteínu a toppingov.",
+    "photo": "Tematická fotografia podobného dezertu; presnú fotografiu tejto instantnej ryžovej kaše treba ešte overiť a doplniť."
+  },
+  {
+    "id": "rice-biscoff",
+    "name": "Lotus Biscoff instantná ryžová kaša",
+    "kcal": 207,
+    "p": 12.8,
+    "c": 27.2,
+    "f": 5.7,
+    "time": 4,
+    "tag": "Low Calorie",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "Low Calorie",
+      "Instant Rice Porridge"
+    ],
+    "img": "https://images.deliveryhero.io/image/talabat/MenuItems/Protein_cheese_cake_lotus639058201646596551.jpg",
+    "desc": "Krémová jednoporcová instantná ryžová kaša s dezertovou príchuťou. Kalórie zahŕňajú aj plnku a topping.",
+    "ingredients": [
+      [
+        "Instantná ryžová kaša",
+        "25 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "60 ml"
+      ],
+      [
+        "Skyr biely",
+        "60 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "5 g"
+      ],
+      [
+        "Lotus nátierka",
+        "5 g"
+      ],
+      [
+        "Lotus sušienka",
+        "3 g"
+      ],
+      [
+        "Škorica",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Kašu priprav s mliekom a škoricou. Skyr premiešaj s proteínom. Na vrch daj tenkú vrstvu Lotus nátierky a rozdrvenú sušienku.",
+      "Instantnú ryžovú kašu vždy rozmiešaj postupne s horúcou tekutinou; podľa značky pridaj 1–2 lyžice vody navyše, ak je príliš hustá.",
+      "Nechaj 1 minútu odstáť, aby kaša zhustla, a podávaj hneď."
+    ],
+    "source": "SAVOR Original",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 159,
+    "batchWeight": 159,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa uvedených gramáží; presné hodnoty závisia od značky instantnej kaše, skyru, proteínu a toppingov.",
+    "photo": "Tematická fotografia podobného dezertu; presnú fotografiu tejto instantnej ryžovej kaše treba ešte overiť a doplniť."
+  },
+  {
+    "id": "rice-apple-pie",
+    "name": "Apple pie instantná ryžová kaša",
+    "kcal": 190,
+    "p": 12.8,
+    "c": 28.5,
+    "f": 3.5,
+    "time": 4,
+    "tag": "Low Calorie",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "Low Calorie",
+      "Instant Rice Porridge"
+    ],
+    "img": "https://foodblasts.com/wp-content/uploads/2024/12/Easy-and-Tasty-Cinnamon-Apple-Yogurt-Bowls.jpg",
+    "desc": "Krémová jednoporcová instantná ryžová kaša s dezertovou príchuťou. Kalórie zahŕňajú aj plnku a topping.",
+    "ingredients": [
+      [
+        "Instantná ryžová kaša",
+        "25 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "60 ml"
+      ],
+      [
+        "Skyr biely",
+        "60 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "5 g"
+      ],
+      [
+        "Jablko",
+        "50 g"
+      ],
+      [
+        "Škorica",
+        "2 g"
+      ],
+      [
+        "Javorový sirup",
+        "3 g"
+      ]
+    ],
+    "steps": [
+      "Jablko nakrájaj nadrobno a krátko podus so škoricou a trochou vody. Kašu priprav s mliekom, pridaj skyr s proteínom a navrch jablkovú vrstvu.",
+      "Instantnú ryžovú kašu vždy rozmiešaj postupne s horúcou tekutinou; podľa značky pridaj 1–2 lyžice vody navyše, ak je príliš hustá.",
+      "Nechaj 1 minútu odstáť, aby kaša zhustla, a podávaj hneď."
+    ],
+    "source": "SAVOR Original",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 205,
+    "batchWeight": 205,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa uvedených gramáží; presné hodnoty závisia od značky instantnej kaše, skyru, proteínu a toppingov.",
+    "photo": "Tematická fotografia podobného dezertu; presnú fotografiu tejto instantnej ryžovej kaše treba ešte overiť a doplniť."
+  },
+  {
+    "id": "rice-lemon-blueberry",
+    "name": "Lemon blueberry cake instantná ryžová kaša",
+    "kcal": 190,
+    "p": 13.1,
+    "c": 27.8,
+    "f": 3.7,
+    "time": 4,
+    "tag": "Low Calorie",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "Low Calorie",
+      "Instant Rice Porridge"
+    ],
+    "img": "https://static.wixstatic.com/media/8de338_9d1e6d9865dc40c494530e1ec1a44120~mv2.png/v1/fill/w_1000%2Ch_1000%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01/8de338_9d1e6d9865dc40c494530e1ec1a44120~mv2.png",
+    "desc": "Krémová jednoporcová instantná ryžová kaša s dezertovou príchuťou. Kalórie zahŕňajú aj plnku a topping.",
+    "ingredients": [
+      [
+        "Instantná ryžová kaša",
+        "25 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "60 ml"
+      ],
+      [
+        "Skyr biely",
+        "65 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "5 g"
+      ],
+      [
+        "Čučoriedky",
+        "35 g"
+      ],
+      [
+        "Citrónová kôra",
+        "1 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ]
+    ],
+    "steps": [
+      "Kašu priprav s mliekom a citrónovou kôrou. Čučoriedky krátko zohrej s citrónovou šťavou. Skyr spoj s proteínom a navrstvi na kašu.",
+      "Instantnú ryžovú kašu vždy rozmiešaj postupne s horúcou tekutinou; podľa značky pridaj 1–2 lyžice vody navyše, ak je príliš hustá.",
+      "Nechaj 1 minútu odstáť, aby kaša zhustla, a podávaj hneď."
+    ],
+    "source": "SAVOR Original",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 196,
+    "batchWeight": 196,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa uvedených gramáží; presné hodnoty závisia od značky instantnej kaše, skyru, proteínu a toppingov.",
+    "photo": "Tematická fotografia podobného dezertu; presnú fotografiu tejto instantnej ryžovej kaše treba ešte overiť a doplniť."
+  },
+  {
+    "id": "rice-black-forest",
+    "name": "Black Forest instantná ryžová kaša",
+    "kcal": 198,
+    "p": 13.1,
+    "c": 27.5,
+    "f": 4.7,
+    "time": 4,
+    "tag": "Low Calorie",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "Low Calorie",
+      "Instant Rice Porridge"
+    ],
+    "img": "https://data.thefeedfeed.com/static/2019/07/19/15635446125d31cc246ec12/630x630.png",
+    "desc": "Krémová jednoporcová instantná ryžová kaša s dezertovou príchuťou. Kalórie zahŕňajú aj plnku a topping.",
+    "ingredients": [
+      [
+        "Instantná ryžová kaša",
+        "25 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "60 ml"
+      ],
+      [
+        "Skyr biely",
+        "60 g"
+      ],
+      [
+        "Čokoládový proteín",
+        "5 g"
+      ],
+      [
+        "Kakao",
+        "3 g"
+      ],
+      [
+        "Višne",
+        "35 g"
+      ],
+      [
+        "Horká čokoláda",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Kašu priprav s mliekom, kakaom a proteínom. Višne krátko zohrej a daj do stredu ako ovocnú vrstvu. Navrch nastrúhaj čokoládu.",
+      "Instantnú ryžovú kašu vždy rozmiešaj postupne s horúcou tekutinou; podľa značky pridaj 1–2 lyžice vody navyše, ak je príliš hustá.",
+      "Nechaj 1 minútu odstáť, aby kaša zhustla, a podávaj hneď."
+    ],
+    "source": "SAVOR Original",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 190,
+    "batchWeight": 190,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa uvedených gramáží; presné hodnoty závisia od značky instantnej kaše, skyru, proteínu a toppingov.",
+    "photo": "Tematická fotografia podobného dezertu; presnú fotografiu tejto instantnej ryžovej kaše treba ešte overiť a doplniť."
+  },
+  {
+    "id": "rice-carrot-cake",
+    "name": "Carrot cake instantná ryžová kaša",
+    "kcal": 205,
+    "p": 13.1,
+    "c": 27.1,
+    "f": 5.2,
+    "time": 4,
+    "tag": "Low Calorie",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "Low Calorie",
+      "Instant Rice Porridge"
+    ],
+    "img": "https://www.coopmarket.com/media/wysiwyg/tmp/carrot-cake-blondies-1080x1080.jpg",
+    "desc": "Krémová jednoporcová instantná ryžová kaša s dezertovou príchuťou. Kalórie zahŕňajú aj plnku a topping.",
+    "ingredients": [
+      [
+        "Instantná ryžová kaša",
+        "25 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "60 ml"
+      ],
+      [
+        "Skyr biely",
+        "65 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "5 g"
+      ],
+      [
+        "Mrkva najemno",
+        "25 g"
+      ],
+      [
+        "Vlašské orechy",
+        "3 g"
+      ],
+      [
+        "Škorica",
+        "1 g"
+      ],
+      [
+        "Javorový sirup",
+        "3 g"
+      ]
+    ],
+    "steps": [
+      "Mrkvu krátko podus s lyžicou vody a škoricou. Kašu priprav s mliekom. Skyr spoj s proteínom, navrstvi a posyp orechmi.",
+      "Instantnú ryžovú kašu vždy rozmiešaj postupne s horúcou tekutinou; podľa značky pridaj 1–2 lyžice vody navyše, ak je príliš hustá.",
+      "Nechaj 1 minútu odstáť, aby kaša zhustla, a podávaj hneď."
+    ],
+    "source": "SAVOR Original",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 187,
+    "batchWeight": 187,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa uvedených gramáží; presné hodnoty závisia od značky instantnej kaše, skyru, proteínu a toppingov.",
+    "photo": "Tematická fotografia podobného dezertu; presnú fotografiu tejto instantnej ryžovej kaše treba ešte overiť a doplniť."
+  },
+  {
+    "id": "rice-cookie-dough",
+    "name": "Cookie dough instantná ryžová kaša",
+    "kcal": 205,
+    "p": 13.4,
+    "c": 26.1,
+    "f": 5.6,
+    "time": 4,
+    "tag": "Low Calorie",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "Low Calorie",
+      "Instant Rice Porridge"
+    ],
+    "img": "https://www.haylskitchen.com/wp-content/uploads/2021/06/Triple-Chocolate-Protein-Cookie-Dough-for-One-1-768x1024.jpg",
+    "desc": "Krémová jednoporcová instantná ryžová kaša s dezertovou príchuťou. Kalórie zahŕňajú aj plnku a topping.",
+    "ingredients": [
+      [
+        "Instantná ryžová kaša",
+        "25 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "60 ml"
+      ],
+      [
+        "Skyr biely",
+        "65 g"
+      ],
+      [
+        "Vanilkový proteín",
+        "5 g"
+      ],
+      [
+        "Arašidová múka",
+        "4 g"
+      ],
+      [
+        "Horká čokoláda",
+        "4 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Kašu priprav s mliekom. Skyr premiešaj s proteínom, arašidovou múkou a vanilkou na hustý krém. Navrch pridaj malé kúsky čokolády.",
+      "Instantnú ryžovú kašu vždy rozmiešaj postupne s horúcou tekutinou; podľa značky pridaj 1–2 lyžice vody navyše, ak je príliš hustá.",
+      "Nechaj 1 minútu odstáť, aby kaša zhustla, a podávaj hneď."
+    ],
+    "source": "SAVOR Original",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 163,
+    "batchWeight": 163,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný odhad podľa uvedených gramáží; presné hodnoty závisia od značky instantnej kaše, skyru, proteínu a toppingov.",
+    "photo": "Tematická fotografia podobného dezertu; presnú fotografiu tejto instantnej ryžovej kaše treba ešte overiť a doplniť."
   }
 ]
