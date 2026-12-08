@@ -30125,10 +30125,10 @@
   {
     "id": "savor-crispy-chicken-burger",
     "name": "Crispy chicken burger s jogurtovou omáčkou",
-    "kcal": 421,
-    "p": 38.4,
-    "c": 41.2,
-    "f": 11.1,
+    "kcal": 439,
+    "p": 38.5,
+    "c": 45.6,
+    "f": 11.2,
     "time": 30,
     "tag": "Hlavné jedlá",
     "cats": [
@@ -30149,6 +30149,10 @@
       [
         "Burger žemľa",
         "55 g"
+      ],
+      [
+        "Kukuričný škrob (suchý)",
+        "5 g"
       ],
       [
         "Panko",
@@ -30186,7 +30190,7 @@
     "portionGrams": 300,
     "batchWeight": 300,
     "source": "SAVOR · odľahčená domáca verzia",
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží a počtu porcií; hodnoty sa líšia podľa značiek surovín a úpravy."
+    "nutritionStatus": "Orientačný prepočet po doplnení kukuričného škrobu, ktorý je potrebný na obalenie kuracieho mäsa."
   },
   {
     "id": "savor-homemade-chicken-kebab",
@@ -30269,9 +30273,9 @@
       "Air Fryer",
       "High Protein"
     ],
-    "img": "https://www.einfachkochen.de/sites/einfachkochen.de/files/styles/768_576/public/2023-05/loaded_fries_rezept_3698.jpg?h=24395dc4&itok=4pJVOowC",
-    "sourceUrl": "https://www.einfachkochen.de/rezepte/pommes-der-pfanne-so-knusprig-lecker",
-    "photo": "Einfach Kochen · loaded fries",
+    "img": "https://turntable.kagiso.io/images/Landi_Govender_Peri_Peri_Chicken_Loaded_Fries-.width-800.png",
+    "sourceUrl": "https://www.jacarandafm.com/lifestyle/food/recipe-cheesy-peri-peri-chicken-loaded-fries/",
+    "photo": "The Tocka Blog / Landi Govender · cheesy peri-peri chicken loaded fries",
     "desc": "Chrumkavé zemiaky so syrovou omáčkou, kuracím mäsom, jarnou cibuľkou a jalapeños.",
     "ingredients": [
       [
@@ -30335,9 +30339,9 @@
       "Cestoviny",
       "Vegetariánske"
     ],
-    "img": "https://hips.hearstapps.com/hmg-prod/images/mac-and-cheese-1607378480.png?crop=0.777xw%3A0.889xh%3B0.122xw%2C0",
-    "sourceUrl": "https://www.thepioneerwoman.com/food-cooking/g34992504/best-pioneer-woman-recipes-2020/",
-    "photo": "The Pioneer Woman · baked mac and cheese",
+    "img": "https://cdn.apartmenttherapy.info/image/upload/f_auto%2Cq_auto%3Aeco%2Cw_730/k%2FPhoto%2FRecipes%2F2023-10-classic-baked-mac-and-cheese%2Fclassic-baked-mac-and-cheese-1969-1",
+    "sourceUrl": "https://www.thekitchn.com/homemade-mac-and-cheese-recipe-23593028",
+    "photo": "The Kitchn · Photo Ryan Liebe, food styling Rachel Perlmutter",
     "desc": "Krémové makaróny v skutočnej syrovej omáčke z cheddaru, parmezánu a mlieka.",
     "ingredients": [
       [
@@ -30679,9 +30683,9 @@
       "Air Fryer",
       "Vegetariánske"
     ],
-    "img": "https://www.alexiafoods.com/sites/g/files/qyyrlu521/files/image-gallery/2024-04/ALX-ProdPg-AX047_OR-Module2-Image1_2x.jpg",
-    "sourceUrl": "https://www.alexiafoods.com/creatively-crafted/crispy-onion-rings-panko-breading-sea-salt",
-    "photo": "Alexia Foods · crispy panko onion rings",
+    "img": "https://www.barbarabakes.com/wp-content/uploads/2025/03/air-fryer-onion-rings-recipe-23-of-23.jpg",
+    "sourceUrl": "https://www.barbarabakes.com/air-fryer-onion-ring-recipe/",
+    "photo": "Barbara Bakes · air fryer onion rings",
     "desc": "Hrubšie cibuľové krúžky s dvojitým panko obalom, ktorý dobre drží a po upečení v air fryeri je chrumkavý.",
     "ingredients": [
       [
@@ -30906,7 +30910,7 @@
       "Pečenie",
       "Cheesecake"
     ],
-    "img": "https://cdn.yemek.com/mncrop/940/625/uploads/2022/07/klasik-cheesecake-yemekcom.jpg",
+    "img": "https://sallysbakingaddiction.com/wp-content/uploads/2022/10/classic-cheesecake-recipe.jpg",
     "sourceUrl": "https://sallysbakingaddiction.com/classic-cheesecake/",
     "photo": "Sally's Baking Addiction · classic cheesecake",
     "desc": "Krémový pečený cheesecake s tenkým keksíkovým základom a hladkou vanilkovou náplňou. Nie je to tvarohová pena, ale skutočný cheesecake.",
@@ -30957,10 +30961,10 @@
     ],
     "yieldCount": 10,
     "yieldUnit": "porcií",
-    "portionGrams": 95,
-    "batchWeight": 950,
+    "portionGrams": 73,
+    "batchWeight": 730,
     "source": "SAVOR · odľahčená domáca verzia",
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží a počtu porcií; hodnoty sa líšia podľa značiek surovín a úpravy."
+    "nutritionStatus": "Orientačný prepočet podľa gramáží; približná upečená hmotnosť celého cheesecaku 730 g, 10 porcií po približne 73 g."
   },
   {
     "id": "savor-chewy-chocolate-chip-cookies",
@@ -30977,9 +30981,9 @@
       "Cookies",
       "Čokoládové"
     ],
-    "img": "https://littlespoonfarm.com/wp-content/uploads/2021/10/Chewy-chocolate-chip-cookies-recipe-_.jpg",
-    "sourceUrl": "https://littlespoonfarm.com/chocolate-chip-cookies-recipe/",
-    "photo": "Little Spoon Farm · chewy chocolate chip cookies",
+    "img": "https://sallysbakingaddiction.com/wp-content/uploads/2013/05/stack-of-chocolate-chip-cookies-1.jpg",
+    "sourceUrl": "https://sallysbakingaddiction.com/chewy-chocolate-chip-cookies/",
+    "photo": "Sally's Baking Addiction · chewy chocolate chip cookies",
     "desc": "Mäkké cookies so zlatými okrajmi, vláčnym stredom a kúskami horkej čokolády.",
     "ingredients": [
       [
