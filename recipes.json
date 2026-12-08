@@ -210,13 +210,13 @@
     "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
     "photo": "Cauldron · sticky tofu rice bowl",
     "nutritionExtras": {
-      "fiber": 3.46,
-      "sugars": 8.89,
+      "fiber": 3.47,
+      "sugars": 8.82,
       "saturatedFat": 1.97,
       "salt": 0.55,
       "per100g": {
         "fiber": 1.01,
-        "sugars": 2.58,
+        "sugars": 2.56,
         "saturatedFat": 0.57,
         "salt": 0.16
       },
@@ -662,19 +662,16 @@
     "batchWeight": 723,
     "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
     "nutritionExtras": {
-      "fiber": 1.56,
-      "sugars": 1.7,
-      "saturatedFat": 1.36,
-      "salt": 0.31,
-      "per100g": {
-        "fiber": 13.87,
-        "sugars": 15.12,
-        "saturatedFat": 12.06,
-        "salt": 2.77
-      },
-      "status": "estimated",
-      "coverage": 100,
-      "missingIngredients": [],
+      "fiber": null,
+      "sugars": null,
+      "saturatedFat": null,
+      "salt": null,
+      "per100g": null,
+      "status": "partial",
+      "coverage": 90,
+      "missingIngredients": [
+        "Tekvicové pyré"
+      ],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -751,13 +748,13 @@
     "batchWeight": 763,
     "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
     "nutritionExtras": {
-      "fiber": 1.3,
-      "sugars": 4.46,
+      "fiber": 1.31,
+      "sugars": 4.45,
       "saturatedFat": 0.2,
       "salt": 0.25,
       "per100g": {
-        "fiber": 10.97,
-        "sugars": 37.54,
+        "fiber": 11.05,
+        "sugars": 37.49,
         "saturatedFat": 1.65,
         "salt": 2.13
       },
@@ -989,16 +986,19 @@
     "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
     "photo": "Eggland’s Best · real baked custard ramekins",
     "nutritionExtras": {
-      "fiber": null,
-      "sugars": null,
-      "saturatedFat": null,
-      "salt": null,
-      "per100g": null,
-      "status": "partial",
-      "coverage": 83,
-      "missingIngredients": [
-        "Vaječné žĺtky"
-      ],
+      "fiber": 0.03,
+      "sugars": 4.86,
+      "saturatedFat": 1.85,
+      "salt": 0.11,
+      "per100g": {
+        "fiber": 0.07,
+        "sugars": 13.8,
+        "saturatedFat": 5.26,
+        "salt": 0.31
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -1155,13 +1155,13 @@
       "Voda"
     ],
     "nutritionExtras": {
-      "fiber": 6.99,
-      "sugars": 4.06,
+      "fiber": 7,
+      "sugars": 4.01,
       "saturatedFat": 0.87,
       "salt": 0.3,
       "per100g": {
-        "fiber": 4.92,
-        "sugars": 2.86,
+        "fiber": 4.93,
+        "sugars": 2.82,
         "saturatedFat": 0.61,
         "salt": 0.21
       },
@@ -1317,13 +1317,13 @@
     "batchWeight": 514,
     "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
     "nutritionExtras": {
-      "fiber": 1.93,
-      "sugars": 4.11,
-      "saturatedFat": 2.48,
+      "fiber": 1.82,
+      "sugars": 3.74,
+      "saturatedFat": 2.47,
       "salt": 1.15,
       "per100g": {
-        "fiber": 1.5,
-        "sugars": 3.2,
+        "fiber": 1.42,
+        "sugars": 2.91,
         "saturatedFat": 1.93,
         "salt": 0.89
       },
@@ -1480,13 +1480,13 @@
       "Cestovinová voda"
     ],
     "nutritionExtras": {
-      "fiber": 5.08,
-      "sugars": 5.82,
+      "fiber": 5.12,
+      "sugars": 5.79,
       "saturatedFat": 4.06,
       "salt": 1.15,
       "per100g": {
-        "fiber": 4.3,
-        "sugars": 4.93,
+        "fiber": 4.33,
+        "sugars": 4.91,
         "saturatedFat": 3.44,
         "salt": 0.97
       },
@@ -1561,12 +1561,12 @@
     "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
     "nutritionExtras": {
       "fiber": 2.7,
-      "sugars": 5.18,
+      "sugars": 5.14,
       "saturatedFat": 1.68,
       "salt": 0.9,
       "per100g": {
         "fiber": 1.84,
-        "sugars": 3.52,
+        "sugars": 3.5,
         "saturatedFat": 1.14,
         "salt": 0.61
       },
@@ -1637,12 +1637,12 @@
     "batchWeight": 388,
     "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
     "nutritionExtras": {
-      "fiber": 3.46,
+      "fiber": 3.5,
       "sugars": 5.69,
       "saturatedFat": 0.93,
       "salt": 0.25,
       "per100g": {
-        "fiber": 3.57,
+        "fiber": 3.6,
         "sugars": 5.87,
         "saturatedFat": 0.96,
         "salt": 0.26
@@ -1807,13 +1807,13 @@
     "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
     "photo": "Parade · Bobby Flay’s Lemon Ricotta Pancakes",
     "nutritionExtras": {
-      "fiber": 1.29,
-      "sugars": 7.36,
+      "fiber": 1.37,
+      "sugars": 7.32,
       "saturatedFat": 3.55,
       "salt": 1.15,
       "per100g": {
-        "fiber": 1.7,
-        "sugars": 9.68,
+        "fiber": 1.8,
+        "sugars": 9.63,
         "saturatedFat": 4.67,
         "salt": 1.51
       },
@@ -1969,15 +1969,15 @@
     "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
     "photo": "Healthy Food Guide · real zucchini and cottage cheese fritters",
     "nutritionExtras": {
-      "fiber": 4.13,
-      "sugars": 5.88,
+      "fiber": 4.12,
+      "sugars": 5.84,
       "saturatedFat": 4.28,
       "salt": 0.95,
       "per100g": {
-        "fiber": 3.44,
-        "sugars": 4.9,
+        "fiber": 3.43,
+        "sugars": 4.87,
         "saturatedFat": 3.57,
-        "salt": 0.79
+        "salt": 0.8
       },
       "status": "estimated",
       "coverage": 100,
@@ -2611,13 +2611,13 @@
       "Soľ"
     ],
     "nutritionExtras": {
-      "fiber": 5.64,
+      "fiber": 5.67,
       "sugars": 1.24,
       "saturatedFat": 0.44,
-      "salt": 0.52,
+      "salt": 0.53,
       "per100g": {
-        "fiber": 13.42,
-        "sugars": 2.96,
+        "fiber": 13.5,
+        "sugars": 2.95,
         "saturatedFat": 1.05,
         "salt": 1.25
       },
@@ -2772,14 +2772,14 @@
     "batchWeight": 390,
     "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
     "nutritionExtras": {
-      "fiber": 2.11,
-      "sugars": 3.4,
+      "fiber": 2,
+      "sugars": 3.05,
       "saturatedFat": 1.34,
       "salt": 0.82,
       "per100g": {
-        "fiber": 2.16,
-        "sugars": 3.49,
-        "saturatedFat": 1.38,
+        "fiber": 2.06,
+        "sugars": 3.13,
+        "saturatedFat": 1.37,
         "salt": 0.84
       },
       "status": "estimated",
@@ -2857,13 +2857,13 @@
     "batchWeight": 559,
     "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
     "nutritionExtras": {
-      "fiber": 1.09,
+      "fiber": 1.1,
       "sugars": 2.35,
       "saturatedFat": 1.44,
       "salt": 0.31,
       "per100g": {
-        "fiber": 12.45,
-        "sugars": 26.9,
+        "fiber": 12.56,
+        "sugars": 26.84,
         "saturatedFat": 16.49,
         "salt": 3.5
       },
@@ -2939,13 +2939,13 @@
     "photo": "The Healthy Home Cook · Creamy Dijon Dill Chicken",
     "sourceUrl": "https://www.thehealthyhomecook.com/creamy-dijon-dill-chicken/",
     "nutritionExtras": {
-      "fiber": 1.51,
-      "sugars": 3.87,
+      "fiber": 1.5,
+      "sugars": 3.82,
       "saturatedFat": 2.38,
       "salt": 2.47,
       "per100g": {
         "fiber": 1,
-        "sugars": 2.57,
+        "sugars": 2.54,
         "saturatedFat": 1.58,
         "salt": 1.64
       },
@@ -3021,13 +3021,13 @@
     "batchWeight": 364,
     "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
     "nutritionExtras": {
-      "fiber": 3.24,
-      "sugars": 13.28,
+      "fiber": 3.32,
+      "sugars": 13.24,
       "saturatedFat": 2.28,
       "salt": 0.4,
       "per100g": {
-        "fiber": 0.89,
-        "sugars": 3.65,
+        "fiber": 0.91,
+        "sugars": 3.64,
         "saturatedFat": 0.63,
         "salt": 0.11
       },
@@ -3102,17 +3102,19 @@
     ],
     "photo": "Taste and Adjust · real cottage cheese dill pickle dip with chopped pickles",
     "nutritionExtras": {
-      "fiber": null,
-      "sugars": null,
-      "saturatedFat": null,
-      "salt": null,
-      "per100g": null,
-      "status": "partial",
-      "coverage": 71,
-      "missingIngredients": [
-        "Kyslé uhorky",
-        "Nálev z uhoriek"
-      ],
+      "fiber": 0.44,
+      "sugars": 3.06,
+      "saturatedFat": 3.83,
+      "salt": 1.31,
+      "per100g": {
+        "fiber": 0.69,
+        "sugars": 4.82,
+        "saturatedFat": 6.03,
+        "salt": 2.06
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -3273,14 +3275,14 @@
     "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
     "photo": "Pexels · Saveurs Secretes · spicy chicken and rice bowl",
     "nutritionExtras": {
-      "fiber": 1.94,
-      "sugars": 3.59,
+      "fiber": 1.81,
+      "sugars": 3.21,
       "saturatedFat": 2.31,
       "salt": 1.03,
       "per100g": {
-        "fiber": 1.32,
-        "sugars": 2.44,
-        "saturatedFat": 1.57,
+        "fiber": 1.23,
+        "sugars": 2.18,
+        "saturatedFat": 1.56,
         "salt": 0.7
       },
       "status": "estimated",
@@ -3517,14 +3519,14 @@
     "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
     "photo": "Tenina · real Thai chicken cakes with lemongrass and chilli",
     "nutritionExtras": {
-      "fiber": 2.07,
-      "sugars": 4.46,
-      "saturatedFat": 5.08,
+      "fiber": 1.91,
+      "sugars": 3.91,
+      "saturatedFat": 5.07,
       "salt": 1.29,
       "per100g": {
-        "fiber": 1.64,
-        "sugars": 3.54,
-        "saturatedFat": 4.03,
+        "fiber": 1.52,
+        "sugars": 3.11,
+        "saturatedFat": 4.02,
         "salt": 1.02
       },
       "status": "estimated",
@@ -3603,14 +3605,14 @@
     "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
     "photo": "TopAssiette · roasted carrots with yogurt and nuts",
     "nutritionExtras": {
-      "fiber": 4.54,
-      "sugars": 8.13,
-      "saturatedFat": 2.67,
+      "fiber": 4.42,
+      "sugars": 7.81,
+      "saturatedFat": 2.66,
       "salt": 0.29,
       "per100g": {
-        "fiber": 3.89,
-        "sugars": 6.98,
-        "saturatedFat": 2.29,
+        "fiber": 3.8,
+        "sugars": 6.71,
+        "saturatedFat": 2.28,
         "salt": 0.25
       },
       "status": "estimated",
@@ -3778,13 +3780,13 @@
     "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
     "photo": "The Food Blog · real baked chipotle chicken enchiladas",
     "nutritionExtras": {
-      "fiber": 4.99,
-      "sugars": 7.08,
-      "saturatedFat": 2.85,
+      "fiber": 4.88,
+      "sugars": 6.76,
+      "saturatedFat": 2.84,
       "salt": 1.4,
       "per100g": {
-        "fiber": 2.72,
-        "sugars": 3.86,
+        "fiber": 2.66,
+        "sugars": 3.69,
         "saturatedFat": 1.55,
         "salt": 0.76
       },
@@ -3948,13 +3950,13 @@
     "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
     "photo": "HelloFresh · real Thai coconut curry chicken with jasmine rice",
     "nutritionExtras": {
-      "fiber": 3.04,
-      "sugars": 4.59,
+      "fiber": 3.05,
+      "sugars": 4.54,
       "saturatedFat": 2.45,
       "salt": 1.23,
       "per100g": {
-        "fiber": 1.83,
-        "sugars": 2.77,
+        "fiber": 1.84,
+        "sugars": 2.73,
         "saturatedFat": 1.48,
         "salt": 0.74
       },
@@ -4577,19 +4579,16 @@
     "sourceUrl": "https://www.abelandcole.co.uk/recipes/creamy-miso-mushrooms-on-toast",
     "nutritionStatus": "orientačný výpočet podľa generických potravín",
     "nutritionExtras": {
-      "fiber": 5.44,
-      "sugars": 5.68,
-      "saturatedFat": 3.24,
-      "salt": 0.69,
-      "per100g": {
-        "fiber": 2.2,
-        "sugars": 2.3,
-        "saturatedFat": 1.31,
-        "salt": 0.28
-      },
-      "status": "estimated",
-      "coverage": 100,
-      "missingIngredients": [],
+      "fiber": null,
+      "sugars": null,
+      "saturatedFat": null,
+      "salt": null,
+      "per100g": null,
+      "status": "partial",
+      "coverage": 89,
+      "missingIngredients": [
+        "Sója light"
+      ],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -4663,19 +4662,16 @@
     "nutritionStatus": "Orientačný prepočet po úprave porcie: kuskus 45 g, džem 10 g a pistácie 5 g; závisí od značky džemu a kuracieho mäsa.",
     "photo": "Cuisine at Home · real apricot-glazed chicken breast with couscous",
     "nutritionExtras": {
-      "fiber": 4.15,
-      "sugars": 4.38,
-      "saturatedFat": 2.44,
-      "salt": 1.41,
-      "per100g": {
-        "fiber": 1.12,
-        "sugars": 1.18,
-        "saturatedFat": 0.66,
-        "salt": 0.38
-      },
-      "status": "estimated",
-      "coverage": 100,
-      "missingIngredients": [],
+      "fiber": null,
+      "sugars": null,
+      "saturatedFat": null,
+      "salt": null,
+      "per100g": null,
+      "status": "partial",
+      "coverage": 89,
+      "missingIngredients": [
+        "Sója light"
+      ],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -4901,12 +4897,12 @@
       "fiber": 2.72,
       "sugars": 8.82,
       "saturatedFat": 2.45,
-      "salt": 0.41,
+      "salt": 0.01,
       "per100g": {
         "fiber": 3.88,
         "sugars": 12.6,
         "saturatedFat": 3.5,
-        "salt": 0.59
+        "salt": 0.02
       },
       "status": "estimated",
       "coverage": 100,
@@ -5064,14 +5060,14 @@
     "sourceUrl": "https://www.sizzlefish.com/blogs/shrimp/thai-shrimp-salad",
     "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť.",
     "nutritionExtras": {
-      "fiber": 7.26,
-      "sugars": 17.55,
-      "saturatedFat": 1.89,
+      "fiber": 6.95,
+      "sugars": 16.5,
+      "saturatedFat": 1.88,
       "salt": 0.54,
       "per100g": {
-        "fiber": 1.48,
-        "sugars": 3.58,
-        "saturatedFat": 0.39,
+        "fiber": 1.42,
+        "sugars": 3.37,
+        "saturatedFat": 0.38,
         "salt": 0.11
       },
       "status": "estimated",
@@ -5220,13 +5216,13 @@
     "sourceUrl": "https://www.mindfulchef.com/healthy-recipes/mushroom-tofu-stroganoff-with-courgetti",
     "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť.",
     "nutritionExtras": {
-      "fiber": 9.54,
-      "sugars": 11.72,
+      "fiber": 9.55,
+      "sugars": 11.65,
       "saturatedFat": 2.13,
-      "salt": 0.56,
+      "salt": 0.55,
       "per100g": {
         "fiber": 1.87,
-        "sugars": 2.3,
+        "sugars": 2.28,
         "saturatedFat": 0.42,
         "salt": 0.11
       },
@@ -5387,13 +5383,13 @@
     "sourceUrl": "https://theflavoursofkitchen.com/tomato-white-beans-soup/",
     "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť.",
     "nutritionExtras": {
-      "fiber": 9.6,
-      "sugars": 15.8,
+      "fiber": 9.24,
+      "sugars": 15.32,
       "saturatedFat": 5.4,
-      "salt": 8.7,
+      "salt": 8.72,
       "per100g": {
-        "fiber": 1.48,
-        "sugars": 2.43,
+        "fiber": 1.42,
+        "sugars": 2.36,
         "saturatedFat": 0.83,
         "salt": 1.34
       },
@@ -5608,12 +5604,12 @@
     "sourceUrl": "https://www.airfryer.club/de/rezepte/gruene-bohnen-mit-parmesan.html",
     "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť.",
     "nutritionExtras": {
-      "fiber": 5.29,
-      "sugars": 6.42,
+      "fiber": 5.36,
+      "sugars": 6.41,
       "saturatedFat": 1.15,
-      "salt": 0.27,
+      "salt": 0.28,
       "per100g": {
-        "fiber": 2.34,
+        "fiber": 2.37,
         "sugars": 2.84,
         "saturatedFat": 0.51,
         "salt": 0.12
@@ -5771,13 +5767,13 @@
     "sourceUrl": "https://www.diabeticplate.com/lunch/shrimp-broccoli-stir-fry-cauliflower-rice/",
     "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických hodnôt surovín; konkrétne značky a úprava môžu hodnoty zmeniť.",
     "nutritionExtras": {
-      "fiber": 8.22,
-      "sugars": 6.83,
+      "fiber": 8.23,
+      "sugars": 6.76,
       "saturatedFat": 3.51,
       "salt": 1.11,
       "per100g": {
         "fiber": 1.52,
-        "sugars": 1.26,
+        "sugars": 1.25,
         "saturatedFat": 0.65,
         "salt": 0.21
       },
@@ -6179,13 +6175,13 @@
     "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických hodnôt surovín; konkrétne značky a úprava môžu hodnoty zmeniť.",
     "photo": "Light Orange Bean · Greek yogurt chicken salad with grapes",
     "nutritionExtras": {
-      "fiber": 5.61,
-      "sugars": 14.67,
+      "fiber": 5.25,
+      "sugars": 14.19,
       "saturatedFat": 2.49,
-      "salt": 1.27,
+      "salt": 1.28,
       "per100g": {
-        "fiber": 1.39,
-        "sugars": 3.64,
+        "fiber": 1.3,
+        "sugars": 3.52,
         "saturatedFat": 0.62,
         "salt": 0.32
       },
@@ -6409,13 +6405,13 @@
     "sourceUrl": "https://www.punchfork.com/recipe/Chicken-Zucchini-Fritters-Natashas-Kitchen",
     "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických hodnôt surovín; konkrétne značky a úprava môžu hodnoty zmeniť.",
     "nutritionExtras": {
-      "fiber": 4.28,
-      "sugars": 5.36,
+      "fiber": 4.26,
+      "sugars": 5.3,
       "saturatedFat": 3.47,
       "salt": 1.16,
       "per100g": {
         "fiber": 1.35,
-        "sugars": 1.7,
+        "sugars": 1.68,
         "saturatedFat": 1.1,
         "salt": 0.37
       },
@@ -6567,8 +6563,8 @@
     "sourceUrl": "https://avocadoskillet.com/creamy-zucchini-cottage-cheese-soup/",
     "nutritionStatus": "Orientačný výpočet podľa gramáže a generických hodnôt surovín; konkrétny cottage a vývar môžu hodnoty zmeniť.",
     "nutritionExtras": {
-      "fiber": 10.4,
-      "sugars": 20.08,
+      "fiber": 10.39,
+      "sugars": 20.02,
       "saturatedFat": 6.09,
       "salt": 9.42,
       "per100g": {
@@ -6726,13 +6722,13 @@
     "nutritionStatus": "Orientačný výpočet podľa gramáže a generických hodnôt surovín; krevety sú uvedené v uvarenom stave.",
     "photo": "Downshiftology · Cucumber Shrimp Salad",
     "nutritionExtras": {
-      "fiber": 4.71,
-      "sugars": 10.99,
+      "fiber": 4.69,
+      "sugars": 10.93,
       "saturatedFat": 2.5,
       "salt": 0.61,
       "per100g": {
         "fiber": 1.1,
-        "sugars": 2.58,
+        "sugars": 2.57,
         "saturatedFat": 0.59,
         "salt": 0.14
       },
@@ -6812,13 +6808,13 @@
     "sourceUrl": "https://tastybysophie.com/recipes/egg-roll-in-a-bowl",
     "nutritionStatus": "Orientačný výpočet podľa gramáže a generických hodnôt surovín; závisí od tučnosti mäsa a sójovej omáčky.",
     "nutritionExtras": {
-      "fiber": 1.99,
-      "sugars": 3,
+      "fiber": 2,
+      "sugars": 2.93,
       "saturatedFat": 7.07,
       "salt": 1.92,
       "per100g": {
         "fiber": 0.57,
-        "sugars": 0.86,
+        "sugars": 0.84,
         "saturatedFat": 2.03,
         "salt": 0.55
       },
@@ -6898,12 +6894,12 @@
     "sourceUrl": "https://sheerluxe.com/life/food/recipes/our-favourite-easy-delicious-air-fryer-recipes",
     "nutritionStatus": "Orientačný výpočet podľa gramáže a generických hodnôt surovín; panko a parmezán môžu mať odlišné hodnoty.",
     "nutritionExtras": {
-      "fiber": 5.43,
-      "sugars": 9.29,
+      "fiber": 5.5,
+      "sugars": 9.28,
       "saturatedFat": 2.01,
       "salt": 0.39,
       "per100g": {
-        "fiber": 1.71,
+        "fiber": 1.73,
         "sugars": 2.92,
         "saturatedFat": 0.63,
         "salt": 0.12
@@ -7235,13 +7231,13 @@
     "batchWeight": 298,
     "nutritionStatus": "Orientačný prepočet upravenej verzie s proteínom; závisí od značky proteínu a jogurtu.",
     "nutritionExtras": {
-      "fiber": 4.85,
-      "sugars": 12.22,
-      "saturatedFat": 2.64,
+      "fiber": 4.93,
+      "sugars": 12.18,
+      "saturatedFat": 2.63,
       "salt": 0.86,
       "per100g": {
-        "fiber": 1.63,
-        "sugars": 4.1,
+        "fiber": 1.65,
+        "sugars": 4.09,
         "saturatedFat": 0.88,
         "salt": 0.29
       },
@@ -7653,12 +7649,12 @@
     "nutritionStatus": "Orientačný prepočet podľa gramáží; závisí od tučnosti cottage cheese a fety.",
     "photo": "The Food Folder · real spinach, egg white and feta breakfast bowl",
     "nutritionExtras": {
-      "fiber": 3.27,
-      "sugars": 6.03,
+      "fiber": 3.34,
+      "sugars": 6.02,
       "saturatedFat": 8.75,
       "salt": 1.49,
       "per100g": {
-        "fiber": 0.92,
+        "fiber": 0.94,
         "sugars": 1.69,
         "saturatedFat": 2.46,
         "salt": 0.42
@@ -7739,13 +7735,13 @@
     "nutritionStatus": "Orientačný prepočet upravenej jednej porcie; kuracie mäso je vážené po tepelnej úprave.",
     "photo": "Healthy Fitness Meals · chipotle chicken with corn and cauliflower rice",
     "nutritionExtras": {
-      "fiber": 5.75,
-      "sugars": 5.5,
+      "fiber": 5.76,
+      "sugars": 5.44,
       "saturatedFat": 2.71,
       "salt": 2.35,
       "per100g": {
-        "fiber": 1.46,
-        "sugars": 1.4,
+        "fiber": 1.47,
+        "sugars": 1.38,
         "saturatedFat": 0.69,
         "salt": 0.6
       },
@@ -7931,15 +7927,15 @@
     "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží a bežných nutričných hodnôt; ryžový papier a tofu sa líšia podľa značky.",
     "photo": "MAGGI · real crispy rice-paper dumplings with tofu and vegetables",
     "nutritionExtras": {
-      "fiber": 5.6,
-      "sugars": 4.89,
-      "saturatedFat": 2.56,
-      "salt": 0.71,
+      "fiber": 5.1,
+      "sugars": 4.41,
+      "saturatedFat": 2.47,
+      "salt": 0.67,
       "per100g": {
-        "fiber": 3.49,
-        "sugars": 3.05,
-        "saturatedFat": 1.59,
-        "salt": 0.44
+        "fiber": 3.18,
+        "sugars": 2.75,
+        "saturatedFat": 1.54,
+        "salt": 0.42
       },
       "status": "estimated",
       "coverage": 100,
@@ -8301,13 +8297,13 @@
     "photo": "Power Nutrition · Crème onctueuse spéculoos",
     "nutritionExtras": {
       "fiber": 5.02,
-      "sugars": 7.66,
-      "saturatedFat": 2.1,
+      "sugars": 2.04,
+      "saturatedFat": 1.1,
       "salt": 0.4,
       "per100g": {
         "fiber": 1.39,
-        "sugars": 2.13,
-        "saturatedFat": 0.58,
+        "sugars": 0.57,
+        "saturatedFat": 0.31,
         "salt": 0.11
       },
       "status": "estimated",
@@ -8510,13 +8506,13 @@
     "nutritionStatus": "Makrá a kcal podľa zdroja na porciu; gramáž porcie je orientačný odhad hotového jedla.",
     "photo": "BBC Good Food · krevetová jambalaya",
     "nutritionExtras": {
-      "fiber": 9.71,
-      "sugars": 10.45,
+      "fiber": 9.69,
+      "sugars": 10.24,
       "saturatedFat": 2.22,
       "salt": 0.5,
       "per100g": {
-        "fiber": 4.32,
-        "sugars": 4.64,
+        "fiber": 4.31,
+        "sugars": 4.55,
         "saturatedFat": 0.99,
         "salt": 0.22
       },
@@ -8666,19 +8662,16 @@
     "nutritionStatus": "Kcal a makrá na porciu podľa BBC Good Food. Hmotnosť porcie je orientačný odhad; výsledok závisí od veľkosti kuracích pŕs a scedenia cíceru.",
     "photo": "BBC Good Food Middle East · Chicken with crushed harissa chickpeas",
     "nutritionExtras": {
-      "fiber": 7.81,
-      "sugars": 5.48,
-      "saturatedFat": 3.4,
-      "salt": 1.53,
-      "per100g": {
-        "fiber": 8.93,
-        "sugars": 6.26,
-        "saturatedFat": 3.89,
-        "salt": 1.75
-      },
-      "status": "estimated",
-      "coverage": 100,
-      "missingIngredients": [],
+      "fiber": null,
+      "sugars": null,
+      "saturatedFat": null,
+      "salt": null,
+      "per100g": null,
+      "status": "partial",
+      "coverage": 91,
+      "missingIngredients": [
+        "Za’atar"
+      ],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -8846,13 +8839,13 @@
     "photo": "Hayl’s Kitchen · Single Serve Protein Cookie Dough",
     "nutritionExtras": {
       "fiber": 2.82,
-      "sugars": 5.37,
-      "saturatedFat": 2.21,
+      "sugars": 3.34,
+      "saturatedFat": 1.85,
       "salt": 0.19,
       "per100g": {
         "fiber": 2.77,
-        "sugars": 5.26,
-        "saturatedFat": 2.16,
+        "sugars": 3.27,
+        "saturatedFat": 1.81,
         "salt": 0.18
       },
       "status": "estimated",
@@ -9009,16 +9002,19 @@
     "nutritionStatus": "Výživové hodnoty podľa receptovej karty Hayl’s Kitchen; pôvodné makrá počítajú s konkrétnymi proteínmi a sladidlom. Čas a výsledná hmotnosť sú orientačné.",
     "photo": "Hayl’s Kitchen · Single Serve Protein Cinnamon Roll",
     "nutritionExtras": {
-      "fiber": null,
-      "sugars": null,
-      "saturatedFat": null,
-      "salt": null,
-      "per100g": null,
-      "status": "partial",
-      "coverage": 91,
-      "missingIngredients": [
-        "Mandľový nápoj"
-      ],
+      "fiber": 0.87,
+      "sugars": 4.85,
+      "saturatedFat": 0.51,
+      "salt": 2.74,
+      "per100g": {
+        "fiber": 0.6,
+        "sugars": 3.34,
+        "saturatedFat": 0.35,
+        "salt": 1.89
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -9092,13 +9088,13 @@
     "photo": "Hayl’s Kitchen · Protein Microwave Lava Cake",
     "nutritionExtras": {
       "fiber": 4.09,
-      "sugars": 7.5,
-      "saturatedFat": 4.02,
+      "sugars": 7.2,
+      "saturatedFat": 3.54,
       "salt": 5.33,
       "per100g": {
         "fiber": 2.64,
-        "sugars": 4.84,
-        "saturatedFat": 2.59,
+        "sugars": 4.64,
+        "saturatedFat": 2.29,
         "salt": 3.44
       },
       "status": "estimated",
@@ -9164,12 +9160,12 @@
     "nutritionStatus": "Orientačný prepočet z uvedených gramáží a bežných nutričných hodnôt; výsledok závisí od značky skyru, light cream cheese a proteínu.",
     "nutritionExtras": {
       "fiber": 0.22,
-      "sugars": 9.55,
+      "sugars": 11.95,
       "saturatedFat": 2.72,
       "salt": 0.69,
       "per100g": {
         "fiber": 0.11,
-        "sugars": 4.75,
+        "sugars": 5.95,
         "saturatedFat": 1.35,
         "salt": 0.34
       },
@@ -9250,13 +9246,13 @@
     "nutritionStatus": "Orientačný prepočet po úprave gramáží; hodnoty závisia od konkrétnej značky proteínu, skyru, lieskovoorieškového masla a čokolády.",
     "nutritionExtras": {
       "fiber": 3.03,
-      "sugars": 8.27,
-      "saturatedFat": 4.51,
+      "sugars": 6.02,
+      "saturatedFat": 4.11,
       "salt": 0.21,
       "per100g": {
         "fiber": 1.56,
-        "sugars": 4.26,
-        "saturatedFat": 2.33,
+        "sugars": 3.11,
+        "saturatedFat": 2.12,
         "salt": 0.11
       },
       "status": "estimated",
@@ -9490,14 +9486,14 @@
     "batchWeight": 305,
     "nutritionStatus": "Orientačný prepočet z gramáží; podľa konkrétneho proteínu, skyru a cream cheese sa môže meniť.",
     "nutritionExtras": {
-      "fiber": 4.59,
-      "sugars": 17.33,
-      "saturatedFat": 3.06,
+      "fiber": 5.37,
+      "sugars": 12.88,
+      "saturatedFat": 2.33,
       "salt": 0.53,
       "per100g": {
-        "fiber": 1.51,
-        "sugars": 5.68,
-        "saturatedFat": 1,
+        "fiber": 1.76,
+        "sugars": 4.22,
+        "saturatedFat": 0.76,
         "salt": 0.18
       },
       "status": "estimated",
@@ -10101,16 +10097,19 @@
     "batchWeight": 235,
     "nutritionStatus": "Pôvodná stránka uvádza 227 kcal, 24,2 g bielkovín, 27 g sacharidov a 4 g tuku. Výsledok závisí od použitých proteínov a jogurtu.",
     "nutritionExtras": {
-      "fiber": null,
-      "sugars": null,
-      "saturatedFat": null,
-      "salt": null,
-      "per100g": null,
-      "status": "partial",
-      "coverage": 92,
-      "missingIngredients": [
-        "Černice"
-      ],
+      "fiber": 6.57,
+      "sugars": 14.27,
+      "saturatedFat": 2.17,
+      "salt": 10.23,
+      "per100g": {
+        "fiber": 2.8,
+        "sugars": 6.07,
+        "saturatedFat": 0.92,
+        "salt": 4.35
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -10276,12 +10275,12 @@
       "fiber": 2.59,
       "sugars": 6.38,
       "saturatedFat": 1.24,
-      "salt": 0.53,
+      "salt": 0.13,
       "per100g": {
         "fiber": 2.07,
         "sugars": 5.11,
         "saturatedFat": 0.99,
-        "salt": 0.43
+        "salt": 0.11
       },
       "status": "estimated",
       "coverage": 100,
@@ -10864,9 +10863,8 @@
       "salt": null,
       "per100g": null,
       "status": "partial",
-      "coverage": 88,
+      "coverage": 94,
       "missingIngredients": [
-        "Kuracie stehná s kosťou a kožou",
         "Čerstvý koriander"
       ],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
@@ -10954,13 +10952,13 @@
     "batchWeight": 2080,
     "nutritionStatus": "Orientačný SAVOR výpočet približne 459 kcal, 28,6 g bielkovín, 30,3 g sacharidov a 22,1 g tuku na porciu; nejde o oficiálne nutričné údaje zdroja.",
     "nutritionExtras": {
-      "fiber": 4.58,
-      "sugars": 6.12,
+      "fiber": 4.59,
+      "sugars": 6.06,
       "saturatedFat": 5.57,
       "salt": 4.21,
       "per100g": {
-        "fiber": 3.52,
-        "sugars": 4.7,
+        "fiber": 3.53,
+        "sugars": 4.66,
         "saturatedFat": 4.29,
         "salt": 3.24
       },
@@ -11224,8 +11222,9 @@
       "salt": null,
       "per100g": null,
       "status": "partial",
-      "coverage": 92,
+      "coverage": 85,
       "missingIngredients": [
+        "Majonéza",
         "Čerstvý koriander"
       ],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
@@ -11503,19 +11502,16 @@
     "batchWeight": 1560,
     "nutritionStatus": "Oficiálne hodnoty BBC Good Food na porciu: 366 kcal, 44 g bielkovín, 16 g sacharidov a 12 g tuku.",
     "nutritionExtras": {
-      "fiber": 8.15,
-      "sugars": 5.88,
-      "saturatedFat": 3.51,
-      "salt": 1.51,
-      "per100g": {
-        "fiber": 8.36,
-        "sugars": 6.03,
-        "saturatedFat": 3.6,
-        "salt": 1.55
-      },
-      "status": "estimated",
-      "coverage": 100,
-      "missingIngredients": [],
+      "fiber": null,
+      "sugars": null,
+      "saturatedFat": null,
+      "salt": null,
+      "per100g": null,
+      "status": "partial",
+      "coverage": 92,
+      "missingIngredients": [
+        "Za’atar"
+      ],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -11598,16 +11594,19 @@
     "batchWeight": 840,
     "nutritionStatus": "Oficiálne hodnoty BBC Good Food na porciu: 383 kcal, 29 g bielkovín, 21 g sacharidov a 17 g tuku. Tuniak v oleji a jeho scedenie ovplyvňujú výsledok.",
     "nutritionExtras": {
-      "fiber": null,
-      "sugars": null,
-      "saturatedFat": null,
-      "salt": null,
-      "per100g": null,
-      "status": "partial",
-      "coverage": 92,
-      "missingIngredients": [
-        "Zeler"
-      ],
+      "fiber": 3.47,
+      "sugars": 4.58,
+      "saturatedFat": 76.34,
+      "salt": 0.47,
+      "per100g": {
+        "fiber": 1.65,
+        "sugars": 2.18,
+        "saturatedFat": 36.35,
+        "salt": 0.23
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -12040,12 +12039,12 @@
     "nutritionStatus": "Orientačný prepočet z hodnôt zdroja; ryža je SAVOR doplnenie",
     "nutritionExtras": {
       "fiber": 1.88,
-      "sugars": 3.26,
+      "sugars": 3.23,
       "saturatedFat": 2.1,
       "salt": 1.14,
       "per100g": {
         "fiber": 1.28,
-        "sugars": 2.23,
+        "sugars": 2.2,
         "saturatedFat": 1.43,
         "salt": 0.78
       },
@@ -12208,14 +12207,14 @@
     "batchWeight": 267,
     "nutritionStatus": "Hodnoty prevzaté z receptu Fitrecepty.sk",
     "nutritionExtras": {
-      "fiber": 3.19,
-      "sugars": 5.29,
+      "fiber": 3.18,
+      "sugars": 5.24,
       "saturatedFat": 2.07,
       "salt": 0.24,
       "per100g": {
         "fiber": 1.19,
-        "sugars": 1.98,
-        "saturatedFat": 0.77,
+        "sugars": 1.96,
+        "saturatedFat": 0.78,
         "salt": 0.09
       },
       "status": "estimated",
@@ -12398,13 +12397,13 @@
     "batchWeight": 396,
     "nutritionStatus": "Orientačný odhad podľa gramáže a generických potravín",
     "nutritionExtras": {
-      "fiber": 7.77,
-      "sugars": 13.22,
-      "saturatedFat": 1.47,
+      "fiber": 7.5,
+      "sugars": 12.46,
+      "saturatedFat": 1.46,
       "salt": 0.69,
       "per100g": {
-        "fiber": 1.96,
-        "sugars": 3.34,
+        "fiber": 1.9,
+        "sugars": 3.15,
         "saturatedFat": 0.37,
         "salt": 0.17
       },
@@ -12488,13 +12487,13 @@
     "nutritionStatus": "Orientačný odhad podľa gramáže a generických potravín",
     "photo": "La Maison Hachette Pratique · lentil, beetroot, feta and pistachio salad",
     "nutritionExtras": {
-      "fiber": 11.55,
-      "sugars": 10.41,
+      "fiber": 11.54,
+      "sugars": 10.37,
       "saturatedFat": 1.96,
       "salt": 0.42,
       "per100g": {
         "fiber": 3.17,
-        "sugars": 2.86,
+        "sugars": 2.85,
         "saturatedFat": 0.54,
         "salt": 0.12
       },
@@ -12675,13 +12674,13 @@
     "batchWeight": 344,
     "nutritionStatus": "Orientačný odhad podľa gramáže a generických potravín",
     "nutritionExtras": {
-      "fiber": 4.96,
-      "sugars": 9.28,
-      "saturatedFat": 1.3,
-      "salt": 0.85,
+      "fiber": 4.97,
+      "sugars": 9.22,
+      "saturatedFat": 1.29,
+      "salt": 0.84,
       "per100g": {
         "fiber": 1.44,
-        "sugars": 2.7,
+        "sugars": 2.68,
         "saturatedFat": 0.38,
         "salt": 0.25
       },
@@ -13127,13 +13126,13 @@
     "nutritionStatus": "Orientačný prepočet podľa generických surovín",
     "photo": "Recette Proteine – mango yogurt protein bowl",
     "nutritionExtras": {
-      "fiber": 3.19,
-      "sugars": 9.99,
+      "fiber": 3.08,
+      "sugars": 9.68,
       "saturatedFat": 3.59,
       "salt": 0.35,
       "per100g": {
-        "fiber": 1.63,
-        "sugars": 5.1,
+        "fiber": 1.57,
+        "sugars": 4.94,
         "saturatedFat": 1.83,
         "salt": 0.18
       },
@@ -13547,12 +13546,12 @@
       "fiber": 2.01,
       "sugars": 11.6,
       "saturatedFat": 4.29,
-      "salt": 0.61,
+      "salt": 0.22,
       "per100g": {
         "fiber": 1.14,
         "sugars": 6.59,
         "saturatedFat": 2.44,
-        "salt": 0.35
+        "salt": 0.12
       },
       "status": "estimated",
       "coverage": 100,
@@ -13630,13 +13629,13 @@
     "nutritionStatus": "Orientačný odhad; závisí od konkrétnych mliečnych výrobkov a proteínu.",
     "photo": "Back to the Garden · lemon blueberry baked oats",
     "nutritionExtras": {
-      "fiber": 3.46,
-      "sugars": 10.44,
+      "fiber": 3.54,
+      "sugars": 10.4,
       "saturatedFat": 4.39,
       "salt": 1.14,
       "per100g": {
-        "fiber": 1.23,
-        "sugars": 3.7,
+        "fiber": 1.26,
+        "sugars": 3.69,
         "saturatedFat": 1.56,
         "salt": 0.41
       },
@@ -14185,12 +14184,12 @@
       "fiber": 1.55,
       "sugars": 4.43,
       "saturatedFat": 6.12,
-      "salt": 0.8,
+      "salt": 0.4,
       "per100g": {
         "fiber": 0.78,
         "sugars": 2.21,
         "saturatedFat": 3.06,
-        "salt": 0.4
+        "salt": 0.2
       },
       "status": "estimated",
       "coverage": 100,
@@ -14266,13 +14265,13 @@
     "nutritionStatus": "Orientačný odhad podľa gramáže a generických nutričných hodnôt; hodnoty sa líšia podľa značky surovín.",
     "photo": "Dr Tara’s Sunshine · real blueberry cheesecake baked oats",
     "nutritionExtras": {
-      "fiber": 1.96,
-      "sugars": 4.96,
+      "fiber": 2.04,
+      "sugars": 4.92,
       "saturatedFat": 6.46,
       "salt": 1.3,
       "per100g": {
-        "fiber": 0.98,
-        "sugars": 2.48,
+        "fiber": 1.02,
+        "sugars": 2.46,
         "saturatedFat": 3.23,
         "salt": 0.65
       },
@@ -14430,19 +14429,16 @@
     "nutritionStatus": "Orientačný odhad podľa uvedenej gramáže a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
     "photo": "Fotografia zodpovedajúca receptu",
     "nutritionExtras": {
-      "fiber": 3.1,
-      "sugars": 5.91,
-      "saturatedFat": 3.57,
-      "salt": 0.38,
-      "per100g": {
-        "fiber": 1.86,
-        "sugars": 3.54,
-        "saturatedFat": 2.14,
-        "salt": 0.22
-      },
-      "status": "estimated",
-      "coverage": 100,
-      "missingIngredients": [],
+      "fiber": null,
+      "sugars": null,
+      "saturatedFat": null,
+      "salt": null,
+      "per100g": null,
+      "status": "partial",
+      "coverage": 89,
+      "missingIngredients": [
+        "Hrozienka"
+      ],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -14822,12 +14818,12 @@
       "fiber": 4.54,
       "sugars": 7.07,
       "saturatedFat": 5.74,
-      "salt": 0.8,
+      "salt": 0.4,
       "per100g": {
         "fiber": 2,
         "sugars": 3.12,
         "saturatedFat": 2.53,
-        "salt": 0.35
+        "salt": 0.18
       },
       "status": "estimated",
       "coverage": 100,
@@ -15156,12 +15152,12 @@
     "photo": "Talabat · mini Lotus protein cheesecake",
     "nutritionExtras": {
       "fiber": 0.67,
-      "sugars": 13.87,
+      "sugars": 14.11,
       "saturatedFat": 7.66,
       "salt": 1.73,
       "per100g": {
         "fiber": 0.28,
-        "sugars": 5.83,
+        "sugars": 5.93,
         "saturatedFat": 3.22,
         "salt": 0.73
       },
@@ -15244,12 +15240,12 @@
       "fiber": 2.82,
       "sugars": 4.59,
       "saturatedFat": 1.71,
-      "salt": 0.65,
+      "salt": 0.25,
       "per100g": {
         "fiber": 2.43,
         "sugars": 3.96,
         "saturatedFat": 1.47,
-        "salt": 0.56
+        "salt": 0.21
       },
       "status": "estimated",
       "coverage": 100,
@@ -15410,12 +15406,12 @@
     "photo": "",
     "nutritionExtras": {
       "fiber": 2.11,
-      "sugars": 10.04,
+      "sugars": 10.28,
       "saturatedFat": 3.07,
       "salt": 0.9,
       "per100g": {
         "fiber": 1.35,
-        "sugars": 6.44,
+        "sugars": 6.59,
         "saturatedFat": 1.97,
         "salt": 0.58
       },
@@ -15690,12 +15686,12 @@
     "photo": "PEScience · Oreo protein cake",
     "nutritionExtras": {
       "fiber": 1.73,
-      "sugars": 3.77,
+      "sugars": 3.83,
       "saturatedFat": 1.67,
       "salt": 0.23,
       "per100g": {
         "fiber": 8.34,
-        "sugars": 18.14,
+        "sugars": 18.43,
         "saturatedFat": 8.07,
         "salt": 1.1
       },
@@ -16261,15 +16257,15 @@
     "nutritionStatus": "Orientačný prepočet z gramáží; závisí od cestovín, cottage syra a light mozzarelly.",
     "photo": "Kidney Care UK · Roasted Red Pepper and Chicken Pasta Bake",
     "nutritionExtras": {
-      "fiber": 5.43,
-      "sugars": 6.62,
-      "saturatedFat": 7.77,
-      "salt": 2.44,
+      "fiber": 4.08,
+      "sugars": 5.87,
+      "saturatedFat": 7.62,
+      "salt": 2.29,
       "per100g": {
-        "fiber": 1.13,
-        "sugars": 1.38,
-        "saturatedFat": 1.62,
-        "salt": 0.51
+        "fiber": 0.85,
+        "sugars": 1.22,
+        "saturatedFat": 1.59,
+        "salt": 0.48
       },
       "status": "estimated",
       "coverage": 100,
@@ -16342,12 +16338,12 @@
     "photo": "Štefánka by Pulitzer · bryndzové halušky",
     "nutritionExtras": {
       "fiber": 4.69,
-      "sugars": 5.84,
+      "sugars": 5.81,
       "saturatedFat": 3.65,
       "salt": 1.28,
       "per100g": {
         "fiber": 1.42,
-        "sugars": 1.77,
+        "sugars": 1.76,
         "saturatedFat": 1.11,
         "salt": 0.39
       },
@@ -16775,13 +16771,13 @@
     "nutritionStatus": "orientačný výpočet z uvedených gramáží; hodnoty sa líšia podľa značiek",
     "photo": "FR · crunchy shrimp and peanut salad",
     "nutritionExtras": {
-      "fiber": 5.59,
-      "sugars": 8.9,
-      "saturatedFat": 7.1,
+      "fiber": 5.33,
+      "sugars": 8.14,
+      "saturatedFat": 7.09,
       "salt": 0.91,
       "per100g": {
-        "fiber": 1.32,
-        "sugars": 2.09,
+        "fiber": 1.25,
+        "sugars": 1.92,
         "saturatedFat": 1.67,
         "salt": 0.21
       },
@@ -16947,13 +16943,13 @@
     "nutritionStatus": "orientačný výpočet z uvedených gramáží; hodnoty sa líšia podľa značiek",
     "photo": "Garlic Groove · Thai peanut chicken wraps with crunchy vegetables",
     "nutritionExtras": {
-      "fiber": 4.69,
-      "sugars": 6.77,
-      "saturatedFat": 6.17,
+      "fiber": 4.51,
+      "sugars": 6.26,
+      "saturatedFat": 6.16,
       "salt": 1.39,
       "per100g": {
-        "fiber": 1.2,
-        "sugars": 1.73,
+        "fiber": 1.15,
+        "sugars": 1.6,
         "saturatedFat": 1.58,
         "salt": 0.36
       },
@@ -17115,13 +17111,13 @@
     "nutritionStatus": "orientačný výpočet z uvedených gramáží; hodnoty sa líšia podľa značiek",
     "photo": "Whisk · tofu bowl with peanut sauce and edamame",
     "nutritionExtras": {
-      "fiber": 8.72,
-      "sugars": 7.89,
-      "saturatedFat": 5.8,
+      "fiber": 8.5,
+      "sugars": 7.26,
+      "saturatedFat": 5.79,
       "salt": 0.46,
       "per100g": {
-        "fiber": 2.34,
-        "sugars": 2.12,
+        "fiber": 2.28,
+        "sugars": 1.95,
         "saturatedFat": 1.55,
         "salt": 0.12
       },
@@ -17196,13 +17192,13 @@
     "nutritionStatus": "orientačný výpočet z uvedených gramáží; hodnoty sa líšia podľa značiek",
     "photo": "Nortura Proff · chicken salad with cucumber ribbons and peanut dressing",
     "nutritionExtras": {
-      "fiber": 6.22,
-      "sugars": 10.25,
-      "saturatedFat": 5.41,
+      "fiber": 5.97,
+      "sugars": 9.39,
+      "saturatedFat": 5.39,
       "salt": 1.61,
       "per100g": {
-        "fiber": 1.38,
-        "sugars": 2.27,
+        "fiber": 1.32,
+        "sugars": 2.08,
         "saturatedFat": 1.2,
         "salt": 0.36
       },
@@ -17367,12 +17363,12 @@
       "fiber": 5.4,
       "sugars": 9.43,
       "saturatedFat": 8.24,
-      "salt": 0.79,
+      "salt": 0.39,
       "per100g": {
         "fiber": 2.37,
         "sugars": 4.14,
         "saturatedFat": 3.61,
-        "salt": 0.35
+        "salt": 0.17
       },
       "status": "estimated",
       "coverage": 100,
@@ -17541,13 +17537,13 @@
     "nutritionStatus": "Orientačný výpočet podľa gramáže a generických nutričných hodnôt; kuracie mäso je vážené surové a rezance v suchom stave.",
     "photo": "Yum by Jess · creamy peanut-lime chicken noodles",
     "nutritionExtras": {
-      "fiber": 4.94,
-      "sugars": 9.24,
-      "saturatedFat": 6.06,
+      "fiber": 4.72,
+      "sugars": 8.61,
+      "saturatedFat": 6.05,
       "salt": 1.64,
       "per100g": {
-        "fiber": 1.27,
-        "sugars": 2.37,
+        "fiber": 1.21,
+        "sugars": 2.21,
         "saturatedFat": 1.55,
         "salt": 0.42
       },
@@ -17618,12 +17614,12 @@
       "fiber": 1.2,
       "sugars": 5.62,
       "saturatedFat": 6.41,
-      "salt": 0.44,
+      "salt": 0.04,
       "per100g": {
         "fiber": 3.15,
         "sugars": 14.79,
         "saturatedFat": 16.86,
-        "salt": 1.16
+        "salt": 0.11
       },
       "status": "estimated",
       "coverage": 100,
@@ -17705,12 +17701,12 @@
       "fiber": 3.77,
       "sugars": 1.45,
       "saturatedFat": 9.3,
-      "salt": 1.31,
+      "salt": 0.91,
       "per100g": {
         "fiber": 2.33,
         "sugars": 0.9,
         "saturatedFat": 5.74,
-        "salt": 0.81
+        "salt": 0.56
       },
       "status": "estimated",
       "coverage": 100,
@@ -17797,13 +17793,13 @@
     "sourceUrl": "",
     "nutritionStatus": "Orientačný výpočet; kuracie mäso je vážené surové. Hodnoty závisia od značky tortilly a sweet chilli omáčky.",
     "nutritionExtras": {
-      "fiber": 4.44,
-      "sugars": 5.18,
-      "saturatedFat": 6.51,
+      "fiber": 4.26,
+      "sugars": 4.68,
+      "saturatedFat": 6.5,
       "salt": 1.46,
       "per100g": {
-        "fiber": 1.12,
-        "sugars": 1.31,
+        "fiber": 1.08,
+        "sugars": 1.19,
         "saturatedFat": 1.65,
         "salt": 0.37
       },
@@ -17896,14 +17892,14 @@
     "sourceUrl": "https://picnic.app/nl/recepten/6867d48cad955f2a1d4db649/wraps-met-kip-ketjap-en-satdressing",
     "nutritionStatus": "Orientačný výpočet; kuracie mäso je vážené surové. Hodnoty závisia od značky tortilly a skyru.",
     "nutritionExtras": {
-      "fiber": 4.03,
-      "sugars": 4.82,
-      "saturatedFat": 6.94,
+      "fiber": 3.81,
+      "sugars": 4.19,
+      "saturatedFat": 6.93,
       "salt": 1.55,
       "per100g": {
-        "fiber": 1.02,
-        "sugars": 1.22,
-        "saturatedFat": 1.76,
+        "fiber": 0.96,
+        "sugars": 1.06,
+        "saturatedFat": 1.75,
         "salt": 0.39
       },
       "status": "estimated",
@@ -18088,12 +18084,12 @@
     "nutritionStatus": "Orientačný výpočet; kuracie mäso je vážené surové. Obsah kalórií gochujang a tortilly sa líši podľa značky.",
     "nutritionExtras": {
       "fiber": 4.03,
-      "sugars": 7,
+      "sugars": 6.94,
       "saturatedFat": 5.96,
       "salt": 2.03,
       "per100g": {
         "fiber": 1.01,
-        "sugars": 1.75,
+        "sugars": 1.73,
         "saturatedFat": 1.49,
         "salt": 0.51
       },
@@ -18287,12 +18283,12 @@
       "fiber": 8.45,
       "sugars": 21.59,
       "saturatedFat": 4.73,
-      "salt": 0.82,
+      "salt": 0.42,
       "per100g": {
         "fiber": 2.48,
         "sugars": 6.35,
         "saturatedFat": 1.39,
-        "salt": 0.24
+        "salt": 0.12
       },
       "status": "estimated",
       "coverage": 100,
@@ -18388,13 +18384,13 @@
     "nutritionStatus": "Orientačný vlastný prepočet z uvedených gramáží a generických nutričných hodnôt. Cícer je uvedený po uvarení a scedení; konečná hmotnosť po opečení je odhad približne 420 g. Výsledok závisí najmä od pita chleba, skyru a chipotle pasty.",
     "photo": "BBC Good Food · Chipotle chickpeas with aubergine & pitta",
     "nutritionExtras": {
-      "fiber": 13.57,
-      "sugars": 10.13,
-      "saturatedFat": 3.66,
+      "fiber": 13.25,
+      "sugars": 9.08,
+      "saturatedFat": 3.65,
       "salt": 1.28,
       "per100g": {
-        "fiber": 3.23,
-        "sugars": 2.41,
+        "fiber": 3.15,
+        "sugars": 2.16,
         "saturatedFat": 0.87,
         "salt": 0.3
       },
@@ -18793,15 +18789,15 @@
     "nutritionStatus": "Orientačný odhad pre celú porciu 6 gyoz; prepočet upravený na 60 g suchej múky v domácom ceste. Výsledok závisí od presnej múky a veľkosti taštičiek.",
     "photo": "Rasa Malaysia · real homemade chicken gyoza with dipping sauce",
     "nutritionExtras": {
-      "fiber": 6.79,
-      "sugars": 7.02,
+      "fiber": 6.81,
+      "sugars": 6.94,
       "saturatedFat": 3.69,
       "salt": 2.46,
       "per100g": {
         "fiber": 1.59,
-        "sugars": 1.64,
+        "sugars": 1.62,
         "saturatedFat": 0.86,
-        "salt": 0.58
+        "salt": 0.57
       },
       "status": "estimated",
       "coverage": 100,
@@ -19050,12 +19046,12 @@
       "fiber": 1.86,
       "sugars": 1.76,
       "saturatedFat": 0.37,
-      "salt": 0.06,
+      "salt": 0.02,
       "per100g": {
         "fiber": 74.56,
         "sugars": 70.36,
         "saturatedFat": 14.82,
-        "salt": 2.23
+        "salt": 0.63
       },
       "status": "estimated",
       "coverage": 100,
@@ -19261,12 +19257,12 @@
     "photo": "KamzaKrásou · domáci podpecník",
     "nutritionExtras": {
       "fiber": 1.37,
-      "sugars": 1.78,
+      "sugars": 1.76,
       "saturatedFat": 1.72,
       "salt": 0.95,
       "per100g": {
-        "fiber": 5.47,
-        "sugars": 7.11,
+        "fiber": 5.46,
+        "sugars": 7.05,
         "saturatedFat": 6.87,
         "salt": 3.81
       },
@@ -20158,13 +20154,13 @@
     "nutritionStatus": "orientačný prepočet podľa uvedených gramáží",
     "photo": "Lina Cooks · chicken feta meatballs with lemon orzo",
     "nutritionExtras": {
-      "fiber": 4.55,
-      "sugars": 7.85,
+      "fiber": 4.63,
+      "sugars": 7.81,
       "saturatedFat": 4.66,
       "salt": 6.66,
       "per100g": {
-        "fiber": 1.06,
-        "sugars": 1.83,
+        "fiber": 1.08,
+        "sugars": 1.82,
         "saturatedFat": 1.08,
         "salt": 1.55
       },
@@ -20378,13 +20374,13 @@
     "nutritionStatus": "orientačný prepočet podľa uvedených gramáží",
     "photo": "The Irish Times · Greek chicken pie",
     "nutritionExtras": {
-      "fiber": 4.51,
-      "sugars": 5.67,
+      "fiber": 4.59,
+      "sugars": 5.41,
       "saturatedFat": 6.09,
       "salt": 1.74,
       "per100g": {
-        "fiber": 1.02,
-        "sugars": 1.29,
+        "fiber": 1.04,
+        "sugars": 1.23,
         "saturatedFat": 1.38,
         "salt": 0.4
       },
@@ -20806,19 +20802,16 @@
     "nutritionStatus": "orientačný prepočet podľa gramáží",
     "photo": "My Homemade Recipe · Vietnamese shrimp spring rolls with peanut sauce",
     "nutritionExtras": {
-      "fiber": 4.69,
-      "sugars": 5.11,
-      "saturatedFat": 5.38,
-      "salt": 0.41,
-      "per100g": {
-        "fiber": 1.42,
-        "sugars": 1.55,
-        "saturatedFat": 1.63,
-        "salt": 0.13
-      },
-      "status": "estimated",
-      "coverage": 100,
-      "missingIngredients": [],
+      "fiber": null,
+      "sugars": null,
+      "saturatedFat": null,
+      "salt": null,
+      "per100g": null,
+      "status": "partial",
+      "coverage": 93,
+      "missingIngredients": [
+        "Sója so zníženým obsahom soli"
+      ],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -20905,19 +20898,16 @@
     "nutritionStatus": "orientačný prepočet podľa gramáží",
     "photo": "RecipeTin Eats · Vietnamese rice paper rolls",
     "nutritionExtras": {
-      "fiber": 4.5,
-      "sugars": 7.86,
-      "saturatedFat": 2.65,
-      "salt": 0.97,
-      "per100g": {
-        "fiber": 1.41,
-        "sugars": 2.46,
-        "saturatedFat": 0.83,
-        "salt": 0.3
-      },
-      "status": "estimated",
-      "coverage": 100,
-      "missingIngredients": [],
+      "fiber": null,
+      "sugars": null,
+      "saturatedFat": null,
+      "salt": null,
+      "per100g": null,
+      "status": "partial",
+      "coverage": 92,
+      "missingIngredients": [
+        "Sója"
+      ],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -21003,14 +20993,14 @@
     "photo": "Centr · caramelised pear and almond pancakes photograph",
     "sourceUrl": "https://centr.com/recipe/show/18715/caramelised-pear--almond-pancakes",
     "nutritionExtras": {
-      "fiber": 4.71,
-      "sugars": 14.99,
-      "saturatedFat": 2.92,
+      "fiber": 4.94,
+      "sugars": 15.01,
+      "saturatedFat": 2.86,
       "salt": 0.96,
       "per100g": {
-        "fiber": 1.75,
-        "sugars": 5.55,
-        "saturatedFat": 1.08,
+        "fiber": 1.83,
+        "sugars": 5.56,
+        "saturatedFat": 1.06,
         "salt": 0.35
       },
       "status": "estimated",
@@ -21100,13 +21090,13 @@
     "nutritionStatus": "orientačný prepočet podľa gramáží",
     "photo": "Cooking Classy · lemon ricotta pancakes",
     "nutritionExtras": {
-      "fiber": 4.21,
-      "sugars": 12.07,
+      "fiber": 4.29,
+      "sugars": 12.03,
       "saturatedFat": 4.08,
       "salt": 0.87,
       "per100g": {
-        "fiber": 1.68,
-        "sugars": 4.83,
+        "fiber": 1.72,
+        "sugars": 4.81,
         "saturatedFat": 1.63,
         "salt": 0.35
       },
@@ -21189,14 +21179,14 @@
     "nutritionStatus": "orientačný prepočet podľa gramáží",
     "photo": "Lassie · rice pudding with caramelized pear",
     "nutritionExtras": {
-      "fiber": 2.48,
-      "sugars": 13.46,
-      "saturatedFat": 2.72,
+      "fiber": 2.67,
+      "sugars": 13.48,
+      "saturatedFat": 2.67,
       "salt": 0.66,
       "per100g": {
-        "fiber": 0.71,
+        "fiber": 0.76,
         "sugars": 3.85,
-        "saturatedFat": 0.78,
+        "saturatedFat": 0.76,
         "salt": 0.19
       },
       "status": "estimated",
@@ -21279,13 +21269,13 @@
     "nutritionStatus": "orientačný prepočet podľa gramáží",
     "photo": "Riceland · lemon blueberry rice pudding",
     "nutritionExtras": {
-      "fiber": 2.19,
-      "sugars": 13.74,
+      "fiber": 2.26,
+      "sugars": 13.7,
       "saturatedFat": 3.73,
       "salt": 0.5,
       "per100g": {
-        "fiber": 0.59,
-        "sugars": 3.71,
+        "fiber": 0.61,
+        "sugars": 3.7,
         "saturatedFat": 1.01,
         "salt": 0.13
       },
@@ -21492,19 +21482,16 @@
     "nutritionStatus": "orientačný prepočet podľa gramáží",
     "photo": "Table for Two · salmon rice bowl with nori and edamame",
     "nutritionExtras": {
-      "fiber": 6.23,
-      "sugars": 5.79,
-      "saturatedFat": 2.55,
-      "salt": 0.82,
-      "per100g": {
-        "fiber": 1.64,
-        "sugars": 1.52,
-        "saturatedFat": 0.67,
-        "salt": 0.22
-      },
-      "status": "estimated",
-      "coverage": 100,
-      "missingIngredients": [],
+      "fiber": null,
+      "sugars": null,
+      "saturatedFat": null,
+      "salt": null,
+      "per100g": null,
+      "status": "partial",
+      "coverage": 93,
+      "missingIngredients": [
+        "Sója so zníženým obsahom soli"
+      ],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -21694,14 +21681,14 @@
     "nutritionStatus": "orientačný prepočet; hodnoty na 1 plátok",
     "photo": "The Feedfeed · lemon blueberry poppy seed loaf",
     "nutritionExtras": {
-      "fiber": 1.19,
-      "sugars": 4.17,
+      "fiber": 1.21,
+      "sugars": 4.16,
       "saturatedFat": 0.43,
       "salt": 0.28,
       "per100g": {
-        "fiber": 15.9,
-        "sugars": 55.59,
-        "saturatedFat": 5.74,
+        "fiber": 16.16,
+        "sugars": 55.46,
+        "saturatedFat": 5.73,
         "salt": 3.71
       },
       "status": "estimated",
@@ -21801,13 +21788,13 @@
     "nutritionStatus": "orientačný prepočet; hodnoty na 1 plátok",
     "photo": "Grove 45 · cranberry orange loaf cake",
     "nutritionExtras": {
-      "fiber": 0.86,
-      "sugars": 3.07,
+      "fiber": 0.88,
+      "sugars": 3.06,
       "saturatedFat": 0.34,
       "salt": 0.28,
       "per100g": {
-        "fiber": 11.28,
-        "sugars": 40.33,
+        "fiber": 11.53,
+        "sugars": 40.2,
         "saturatedFat": 4.48,
         "salt": 3.67
       },
@@ -22005,13 +21992,13 @@
     "nutritionStatus": "orientačný prepočet podľa gramáží",
     "photo": "Marley Spoon · cheese ravioli with prosciutto, basil and peas",
     "nutritionExtras": {
-      "fiber": 2.36,
-      "sugars": 7.14,
+      "fiber": 2.44,
+      "sugars": 7.1,
       "saturatedFat": 9.12,
       "salt": 3.63,
       "per100g": {
-        "fiber": 0.71,
-        "sugars": 2.16,
+        "fiber": 0.74,
+        "sugars": 2.15,
         "saturatedFat": 2.76,
         "salt": 1.1
       },
@@ -22182,13 +22169,13 @@
     "nutritionStatus": "orientačný prepočet podľa gramáží",
     "photo": "The Washington Post · savory cottage cheese pancakes",
     "nutritionExtras": {
-      "fiber": 3.14,
-      "sugars": 3.75,
+      "fiber": 3.13,
+      "sugars": 3.71,
       "saturatedFat": 7.42,
       "salt": 1.59,
       "per100g": {
         "fiber": 1.12,
-        "sugars": 1.34,
+        "sugars": 1.32,
         "saturatedFat": 2.65,
         "salt": 0.57
       },
@@ -22271,15 +22258,15 @@
     "batchWeight": 244,
     "nutritionStatus": "orientačne prepočítané z gramáže; hodnoty sa líšia podľa značky mozzarelly a marinády",
     "nutritionExtras": {
-      "fiber": 4.28,
-      "sugars": 5.84,
-      "saturatedFat": 2.63,
-      "salt": 1.01,
+      "fiber": 4.33,
+      "sugars": 6.07,
+      "saturatedFat": 2.66,
+      "salt": 1.04,
       "per100g": {
-        "fiber": 1.75,
-        "sugars": 2.4,
-        "saturatedFat": 1.08,
-        "salt": 0.41
+        "fiber": 1.77,
+        "sugars": 2.49,
+        "saturatedFat": 1.09,
+        "salt": 0.43
       },
       "status": "estimated",
       "coverage": 100,
@@ -22543,13 +22530,13 @@
     "batchWeight": 420,
     "nutritionStatus": "orientačne prepočítané z gramáže; ryža je uvedená v suchej hmotnosti",
     "nutritionExtras": {
-      "fiber": 6.4,
-      "sugars": 11.21,
+      "fiber": 6.48,
+      "sugars": 11.17,
       "saturatedFat": 3.46,
       "salt": 9.38,
       "per100g": {
-        "fiber": 1.52,
-        "sugars": 2.67,
+        "fiber": 1.54,
+        "sugars": 2.66,
         "saturatedFat": 0.82,
         "salt": 2.23
       },
@@ -22743,19 +22730,16 @@
     "batchWeight": 564,
     "nutritionStatus": "orientačne prepočítané z gramáže; bez proteínového prášku, makrá závisia od použitého tvarohu a skyru",
     "nutritionExtras": {
-      "fiber": 0.69,
-      "sugars": 1.66,
-      "saturatedFat": 1.52,
-      "salt": 0.31,
-      "per100g": {
-        "fiber": 17.65,
-        "sugars": 42.49,
-        "saturatedFat": 38.88,
-        "salt": 7.8
-      },
-      "status": "estimated",
-      "coverage": 100,
-      "missingIngredients": [],
+      "fiber": null,
+      "sugars": null,
+      "saturatedFat": null,
+      "salt": null,
+      "per100g": null,
+      "status": "partial",
+      "coverage": 93,
+      "missingIngredients": [
+        "Hrozienka"
+      ],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -23050,14 +23034,14 @@
     "batchWeight": 464,
     "nutritionStatus": "orientačne prepočítané z gramáže; kcal na 1/8 loaf, podľa veľkosti plátkov a množstva polevy",
     "nutritionExtras": {
-      "fiber": 1.21,
-      "sugars": 5.25,
+      "fiber": 1.24,
+      "sugars": 5.23,
       "saturatedFat": 0.93,
       "salt": 0.35,
       "per100g": {
-        "fiber": 16.73,
-        "sugars": 72.41,
-        "saturatedFat": 12.87,
+        "fiber": 17.13,
+        "sugars": 72.2,
+        "saturatedFat": 12.86,
         "salt": 4.85
       },
       "status": "estimated",
@@ -23158,13 +23142,13 @@
     "batchWeight": 585,
     "nutritionStatus": "orientačne prepočítané z gramáže; znížené množstvo čokolády a tuku oproti pôvodnému loaf receptu",
     "nutritionExtras": {
-      "fiber": 1.04,
+      "fiber": 1.05,
       "sugars": 5.46,
       "saturatedFat": 1.28,
       "salt": 0.33,
       "per100g": {
-        "fiber": 14.36,
-        "sugars": 75.61,
+        "fiber": 14.48,
+        "sugars": 75.55,
         "saturatedFat": 17.78,
         "salt": 4.56
       },
@@ -23286,19 +23270,16 @@
     "batchWeight": 594,
     "nutritionStatus": "orientačne prepočítané z gramáže; kcal na plátok vrátane tenkej jogurtovej polevy",
     "nutritionExtras": {
-      "fiber": 1.37,
-      "sugars": 5.42,
-      "saturatedFat": 0.91,
-      "salt": 0.39,
-      "per100g": {
-        "fiber": 18.68,
-        "sugars": 73.89,
-        "saturatedFat": 12.37,
-        "salt": 5.38
-      },
-      "status": "estimated",
-      "coverage": 100,
-      "missingIngredients": [],
+      "fiber": null,
+      "sugars": null,
+      "saturatedFat": null,
+      "salt": null,
+      "per100g": null,
+      "status": "partial",
+      "coverage": 95,
+      "missingIngredients": [
+        "Hrozienka"
+      ],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -23388,13 +23369,13 @@
     "batchWeight": 360,
     "nutritionStatus": "orientačne prepočítané z gramáže; znížené množstvo fety a oleja oproti klasickému mezze",
     "nutritionExtras": {
-      "fiber": 5.07,
-      "sugars": 10.02,
+      "fiber": 5.06,
+      "sugars": 9.98,
       "saturatedFat": 3.72,
       "salt": 0.81,
       "per100g": {
-        "fiber": 1.41,
-        "sugars": 2.78,
+        "fiber": 1.4,
+        "sugars": 2.77,
         "saturatedFat": 1.03,
         "salt": 0.22
       },
@@ -23478,13 +23459,13 @@
     "batchWeight": 343,
     "nutritionStatus": "orientačne prepočítané z gramáže; losos a cream cheese majú rozdielne hodnoty podľa značky",
     "nutritionExtras": {
-      "fiber": 5.5,
-      "sugars": 7.14,
+      "fiber": 5.48,
+      "sugars": 7.08,
       "saturatedFat": 3.49,
-      "salt": 0.88,
+      "salt": 0.89,
       "per100g": {
         "fiber": 1.6,
-        "sugars": 2.08,
+        "sugars": 2.06,
         "saturatedFat": 1.02,
         "salt": 0.26
       },
@@ -23774,14 +23755,14 @@
     "batchWeight": 468,
     "nutritionStatus": "orientačne prepočítané z uvedených surovín; kcal na 1/9 loaf",
     "nutritionExtras": {
-      "fiber": 1.92,
-      "sugars": 3.68,
-      "saturatedFat": 1.28,
+      "fiber": 1.99,
+      "sugars": 3.67,
+      "saturatedFat": 1.26,
       "salt": 0.27,
       "per100g": {
-        "fiber": 33.15,
-        "sugars": 63.64,
-        "saturatedFat": 22.14,
+        "fiber": 34.49,
+        "sugars": 63.57,
+        "saturatedFat": 21.86,
         "salt": 4.71
       },
       "status": "estimated",
@@ -23878,16 +23859,19 @@
     "batchWeight": 495,
     "nutritionStatus": "orientačne prepočítané z gramáže; kcal na plátok",
     "nutritionExtras": {
-      "fiber": null,
-      "sugars": null,
-      "saturatedFat": null,
-      "salt": null,
-      "per100g": null,
-      "status": "partial",
-      "coverage": 92,
-      "missingIngredients": [
-        "Černice čerstvé alebo mrazené"
-      ],
+      "fiber": 1.42,
+      "sugars": 4.39,
+      "saturatedFat": 0.81,
+      "salt": 0.36,
+      "per100g": {
+        "fiber": 23.22,
+        "sugars": 71.87,
+        "saturatedFat": 13.33,
+        "salt": 5.9
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -23969,12 +23953,12 @@
       "fiber": 3.54,
       "sugars": 13.21,
       "saturatedFat": 4.29,
-      "salt": 1.29,
+      "salt": 0.89,
       "per100g": {
         "fiber": 1.46,
         "sugars": 5.46,
         "saturatedFat": 1.77,
-        "salt": 0.53
+        "salt": 0.37
       },
       "status": "estimated",
       "coverage": 100,
@@ -24163,13 +24147,13 @@
     "batchWeight": 460,
     "nutritionStatus": "orientačne prepočítané z gramáže; ryža uvedená v suchej hmotnosti",
     "nutritionExtras": {
-      "fiber": 7.08,
-      "sugars": 16.81,
-      "saturatedFat": 1.95,
+      "fiber": 6.83,
+      "sugars": 15.97,
+      "saturatedFat": 1.94,
       "salt": 0.78,
       "per100g": {
-        "fiber": 1.54,
-        "sugars": 3.66,
+        "fiber": 1.49,
+        "sugars": 3.47,
         "saturatedFat": 0.42,
         "salt": 0.17
       },
@@ -24361,13 +24345,13 @@
     "batchWeight": 264,
     "nutritionStatus": "orientačne prepočítané z gramáže",
     "nutritionExtras": {
-      "fiber": 3.29,
-      "sugars": 11.4,
-      "saturatedFat": 5.5,
+      "fiber": 3.18,
+      "sugars": 11.08,
+      "saturatedFat": 5.49,
       "salt": 0.53,
       "per100g": {
-        "fiber": 1.25,
-        "sugars": 4.32,
+        "fiber": 1.2,
+        "sugars": 4.2,
         "saturatedFat": 2.08,
         "salt": 0.2
       },
@@ -24468,13 +24452,13 @@
     "nutritionStatus": "orientačný prepočet z uvedených gramáží; kuskus uvedený v suchom stave",
     "photo": "Uber Eats · Moroccan chicken tagine with prunes and almonds",
     "nutritionExtras": {
-      "fiber": 4.06,
-      "sugars": 5.75,
+      "fiber": 4.08,
+      "sugars": 5.65,
       "saturatedFat": 2.77,
       "salt": 1.09,
       "per100g": {
-        "fiber": 1.19,
-        "sugars": 1.69,
+        "fiber": 1.2,
+        "sugars": 1.66,
         "saturatedFat": 0.81,
         "salt": 0.32
       },
@@ -24757,12 +24741,12 @@
     "photo": "Gather & Feast · passionfruit yoghurt loaf",
     "nutritionExtras": {
       "fiber": 0.66,
-      "sugars": 1,
+      "sugars": 1.06,
       "saturatedFat": 1.03,
       "salt": 0.28,
       "per100g": {
         "fiber": 12.02,
-        "sugars": 18.13,
+        "sugars": 19.22,
         "saturatedFat": 18.65,
         "salt": 5.01
       },
@@ -24850,14 +24834,14 @@
     "nutritionStatus": "orientačný prepočet z gramáží; 10 bežných plátkov",
     "photo": "Del's Cooking Twist · orange poppy seed yogurt loaf",
     "nutritionExtras": {
-      "fiber": 0.93,
-      "sugars": 1.95,
-      "saturatedFat": 0.97,
+      "fiber": 2.02,
+      "sugars": 1.39,
+      "saturatedFat": 0.96,
       "salt": 0.27,
       "per100g": {
-        "fiber": 17.84,
-        "sugars": 37.57,
-        "saturatedFat": 18.72,
+        "fiber": 38.84,
+        "sugars": 26.8,
+        "saturatedFat": 18.45,
         "salt": 5.21
       },
       "status": "estimated",
@@ -24944,14 +24928,14 @@
     "nutritionStatus": "orientačný prepočet z gramáží; 10 bežných plátkov",
     "photo": "IGA · real cherry and almond loaf cake",
     "nutritionExtras": {
-      "fiber": 0.82,
-      "sugars": 1.55,
+      "fiber": 0.97,
+      "sugars": 1.53,
       "saturatedFat": 0.97,
       "salt": 0.27,
       "per100g": {
-        "fiber": 15.14,
-        "sugars": 28.77,
-        "saturatedFat": 17.94,
+        "fiber": 18.03,
+        "sugars": 28.4,
+        "saturatedFat": 17.9,
         "salt": 5.01
       },
       "status": "estimated",
@@ -25132,16 +25116,19 @@
     "nutritionStatus": "orientačný prepočet z gramáží; čas dusenia závisí od konkrétneho kusa mäsa",
     "photo": "Fort Crimea · beef stewed with prunes",
     "nutritionExtras": {
-      "fiber": null,
-      "sugars": null,
-      "saturatedFat": null,
-      "salt": null,
-      "per100g": null,
-      "status": "partial",
-      "coverage": 93,
-      "missingIngredients": [
-        "Rozmarín"
-      ],
+      "fiber": 7.13,
+      "sugars": 12.89,
+      "saturatedFat": 3,
+      "salt": 5.92,
+      "per100g": {
+        "fiber": 1.62,
+        "sugars": 2.93,
+        "saturatedFat": 0.68,
+        "salt": 1.34
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -25339,16 +25326,19 @@
     "nutritionStatus": "orientačný prepočet z gramáží",
     "photo": "GZ Recipes · tahini and cocoa plumcake",
     "nutritionExtras": {
-      "fiber": null,
-      "sugars": null,
-      "saturatedFat": null,
-      "salt": null,
-      "per100g": null,
-      "status": "partial",
-      "coverage": 93,
-      "missingIngredients": [
-        "Štipka soli"
-      ],
+      "fiber": 1.23,
+      "sugars": 2.44,
+      "saturatedFat": 1.29,
+      "salt": 0.28,
+      "per100g": {
+        "fiber": 25.01,
+        "sugars": 49.7,
+        "saturatedFat": 26.27,
+        "salt": 5.8
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -25443,19 +25433,16 @@
     "nutritionStatus": "orientačný prepočet z gramáží",
     "photo": "GZ Recipes · marbled pumpkin and chocolate loaf",
     "nutritionExtras": {
-      "fiber": 1.84,
-      "sugars": 2.61,
-      "saturatedFat": 1.09,
-      "salt": 0.25,
-      "per100g": {
-        "fiber": 33.41,
-        "sugars": 47.47,
-        "saturatedFat": 19.73,
-        "salt": 4.63
-      },
-      "status": "estimated",
-      "coverage": 100,
-      "missingIngredients": [],
+      "fiber": null,
+      "sugars": null,
+      "saturatedFat": null,
+      "salt": null,
+      "per100g": null,
+      "status": "partial",
+      "coverage": 93,
+      "missingIngredients": [
+        "Tekvicové pyré bez cukru"
+      ],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -25650,16 +25637,19 @@
     "nutritionStatus": "orientačný prepočet z gramáží; hodnoty sa líšia podľa tvarohu a pistáciovej pasty",
     "photo": "Dish by Rish · real pistachio cheesecake slice with rose petals",
     "nutritionExtras": {
-      "fiber": null,
-      "sugars": null,
-      "saturatedFat": null,
-      "salt": null,
-      "per100g": null,
-      "status": "partial",
-      "coverage": 92,
-      "missingIngredients": [
-        "Sušené jedlé ružové lupienky"
-      ],
+      "fiber": 0.15,
+      "sugars": 2.27,
+      "saturatedFat": 6,
+      "salt": 0.28,
+      "per100g": {
+        "fiber": 1.09,
+        "sugars": 16.37,
+        "saturatedFat": 43.28,
+        "salt": 2.01
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -26051,7 +26041,7 @@
       "status": "partial",
       "coverage": 91,
       "missingIngredients": [
-        "Pečené gaštany"
+        "Nesladené gaštanové pyré"
       ],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
@@ -26456,13 +26446,13 @@
     "nutritionStatus": "orientačný prepočet z gramáží; paneer light sa líši podľa značky",
     "photo": "Anna Ekambaram · homemade palak paneer with methi roti · Wikimedia Commons CC BY-SA 4.0",
     "nutritionExtras": {
-      "fiber": 7.98,
-      "sugars": 11.85,
+      "fiber": 7.99,
+      "sugars": 11.74,
       "saturatedFat": 5.91,
       "salt": 1.66,
       "per100g": {
         "fiber": 1.9,
-        "sugars": 2.82,
+        "sugars": 2.8,
         "saturatedFat": 1.41,
         "salt": 0.39
       },
@@ -26568,13 +26558,13 @@
     "nutritionStatus": "orientačný prepočet z gramáží; cícer je vážený po uvarení a scedení",
     "photo": "Upbeet Anisha · real chana masala with naan in the background",
     "nutritionExtras": {
-      "fiber": 13.99,
-      "sugars": 9.58,
+      "fiber": 14.03,
+      "sugars": 9.26,
       "saturatedFat": 0.92,
       "salt": 0.52,
       "per100g": {
-        "fiber": 3.33,
-        "sugars": 2.28,
+        "fiber": 3.34,
+        "sugars": 2.2,
         "saturatedFat": 0.22,
         "salt": 0.12
       },
@@ -26654,10 +26644,9 @@
       "salt": null,
       "per100g": null,
       "status": "partial",
-      "coverage": 71,
+      "coverage": 86,
       "missingIngredients": [
-        "Erytritol alebo stévia vhodná na pečenie",
-        "Citrónová kôra"
+        "Erytritol alebo stévia vhodná na pečenie"
       ],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
@@ -26746,14 +26735,14 @@
     "nutritionStatus": "orientačný prepočet z uvedených gramáží; hodnoty sa líšia podľa skyru a múky",
     "photo": "Tesco Real Food · Plum and Almond Loaf",
     "nutritionExtras": {
-      "fiber": 1.29,
-      "sugars": 2.91,
+      "fiber": 1.36,
+      "sugars": 2.87,
       "saturatedFat": 1.22,
       "salt": 0.28,
       "per100g": {
-        "fiber": 15.68,
-        "sugars": 35.46,
-        "saturatedFat": 14.87,
+        "fiber": 16.63,
+        "sugars": 34.98,
+        "saturatedFat": 14.85,
         "salt": 3.43
       },
       "status": "estimated",
@@ -26946,14 +26935,14 @@
     "nutritionStatus": "orientačný prepočet z gramáží",
     "photo": "Annalena’s Heart(h)beat · Apple Yogurt Cake",
     "nutritionExtras": {
-      "fiber": 1.22,
-      "sugars": 3.26,
-      "saturatedFat": 0.3,
+      "fiber": 1.3,
+      "sugars": 3.22,
+      "saturatedFat": 0.29,
       "salt": 0.24,
       "per100g": {
-        "fiber": 16.23,
-        "sugars": 43.51,
-        "saturatedFat": 3.93,
+        "fiber": 17.27,
+        "sugars": 42.97,
+        "saturatedFat": 3.92,
         "salt": 3.23
       },
       "status": "estimated",
@@ -27046,16 +27035,19 @@
     "nutritionStatus": "orientačný prepočet z gramáží; použitý erytritol a 70 % čokoláda",
     "photo": "Eetse · Orange olive oil cake",
     "nutritionExtras": {
-      "fiber": null,
-      "sugars": null,
-      "saturatedFat": null,
-      "salt": null,
-      "per100g": null,
-      "status": "partial",
-      "coverage": 92,
-      "missingIngredients": [
-        "Pomarančová kôra"
-      ],
+      "fiber": 0.63,
+      "sugars": 1.16,
+      "saturatedFat": 0.92,
+      "salt": 0.25,
+      "per100g": {
+        "fiber": 8.1,
+        "sugars": 14.87,
+        "saturatedFat": 11.84,
+        "salt": 3.26
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -27149,16 +27141,19 @@
     "nutritionStatus": "orientačný prepočet z gramáží; použi jemný nízkotučný tvaroh a erytritol",
     "photo": "Dr. Oetker · Strouhaný koláč s tvarohem",
     "nutritionExtras": {
-      "fiber": null,
-      "sugars": null,
-      "saturatedFat": null,
-      "salt": null,
-      "per100g": null,
-      "status": "partial",
-      "coverage": 92,
-      "missingIngredients": [
-        "Citrónová kôra"
-      ],
+      "fiber": 0.85,
+      "sugars": 1.6,
+      "saturatedFat": 1.7,
+      "salt": 0.22,
+      "per100g": {
+        "fiber": 11.02,
+        "sugars": 20.91,
+        "saturatedFat": 22.2,
+        "salt": 2.83
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -27249,13 +27244,13 @@
     "nutritionStatus": "orientačný prepočet z uvedených gramáží; závisí od mäsa a knedle",
     "photo": "Jacek Halicki / Wikimedia Commons · svíčková s houskovým knedlíkem (CC BY-SA)",
     "nutritionExtras": {
-      "fiber": 9.39,
-      "sugars": 12.87,
-      "saturatedFat": 4.8,
-      "salt": 6.48,
+      "fiber": 9.07,
+      "sugars": 12.45,
+      "saturatedFat": 4.79,
+      "salt": 6.49,
       "per100g": {
-        "fiber": 1.44,
-        "sugars": 1.98,
+        "fiber": 1.4,
+        "sugars": 1.91,
         "saturatedFat": 0.74,
         "salt": 1
       },
@@ -27346,13 +27341,13 @@
     "nutritionExtras": {
       "fiber": 2.97,
       "sugars": 3.85,
-      "saturatedFat": 5.62,
-      "salt": 1.33,
+      "saturatedFat": 8.87,
+      "salt": 0.67,
       "per100g": {
         "fiber": 0.76,
         "sugars": 0.99,
-        "saturatedFat": 1.44,
-        "salt": 0.34
+        "saturatedFat": 2.27,
+        "salt": 0.17
       },
       "status": "estimated",
       "coverage": 100,
@@ -27613,12 +27608,12 @@
     "nutritionStatus": "orientačný prepočet; výsledok závisí od množstva lekváru a skutočnej veľkosti buchiet",
     "photo": "Receptovna.cz · steamed yeast buns filled with plum jam and poppy seeds",
     "nutritionExtras": {
-      "fiber": 3.85,
-      "sugars": 7.2,
+      "fiber": 3.88,
+      "sugars": 7.19,
       "saturatedFat": 5.29,
       "salt": 0.38,
       "per100g": {
-        "fiber": 1.28,
+        "fiber": 1.29,
         "sugars": 2.4,
         "saturatedFat": 1.76,
         "salt": 0.13
@@ -28442,10 +28437,9 @@
       "salt": null,
       "per100g": null,
       "status": "partial",
-      "coverage": 78,
+      "coverage": 89,
       "missingIngredients": [
-        "Pomarančová kôra",
-        "Čerstvý tymian"
+        "Pomarančová kôra"
       ],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
@@ -28534,16 +28528,19 @@
     "nutritionStatus": "orientačný prepočet; približne 178 kcal na 1 z 8 kúskov",
     "photo": "Martha Stewart · Lemon-Fig Cake",
     "nutritionExtras": {
-      "fiber": null,
-      "sugars": null,
-      "saturatedFat": null,
-      "salt": null,
-      "per100g": null,
-      "status": "partial",
-      "coverage": 92,
-      "missingIngredients": [
-        "Citrónová kôra"
-      ],
+      "fiber": 1.02,
+      "sugars": 2.04,
+      "saturatedFat": 1.07,
+      "salt": 0.37,
+      "per100g": {
+        "fiber": 12.53,
+        "sugars": 25.1,
+        "saturatedFat": 13.15,
+        "salt": 4.53
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -29643,16 +29640,19 @@
     "batchWeight": 316,
     "nutritionStatus": "Orientačný odhad približne 105 kcal na mini muffin.",
     "nutritionExtras": {
-      "fiber": null,
-      "sugars": null,
-      "saturatedFat": null,
-      "salt": null,
-      "per100g": null,
-      "status": "partial",
-      "coverage": 91,
-      "missingIngredients": [
-        "Citrónová kôra"
-      ],
+      "fiber": 0.39,
+      "sugars": 0.73,
+      "saturatedFat": 0.63,
+      "salt": 0.19,
+      "per100g": {
+        "fiber": 7.9,
+        "sugars": 14.67,
+        "saturatedFat": 12.55,
+        "salt": 3.89
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -29826,13 +29826,13 @@
     "batchWeight": 526,
     "nutritionStatus": "Orientačný odhad približne 315 kcal na porciu (3 placky s tzatziki).",
     "nutritionExtras": {
-      "fiber": 4.97,
-      "sugars": 7.61,
+      "fiber": 4.96,
+      "sugars": 7.56,
       "saturatedFat": 2.41,
       "salt": 0.49,
       "per100g": {
-        "fiber": 3.78,
-        "sugars": 5.79,
+        "fiber": 3.77,
+        "sugars": 5.75,
         "saturatedFat": 1.83,
         "salt": 0.37
       },
@@ -30018,14 +30018,14 @@
     "nutritionStatus": "Orientačný odhad približne 125 kcal na 1 slimák; závisí najmä od konkrétneho lístkového cesta.",
     "nutritionExtras": {
       "fiber": 1.22,
-      "sugars": 1.12,
+      "sugars": 1.1,
       "saturatedFat": 0.61,
       "salt": 0.21,
       "per100g": {
-        "fiber": 17.41,
-        "sugars": 16.05,
-        "saturatedFat": 8.7,
-        "salt": 2.94
+        "fiber": 17.45,
+        "sugars": 15.7,
+        "saturatedFat": 8.69,
+        "salt": 2.93
       },
       "status": "estimated",
       "coverage": 100,
@@ -30119,10 +30119,10 @@
       "saturatedFat": 0.47,
       "salt": 0.29,
       "per100g": {
-        "fiber": 20.6,
-        "sugars": 20.1,
+        "fiber": 20.81,
+        "sugars": 20.06,
         "saturatedFat": 24.36,
-        "salt": 15
+        "salt": 15.01
       },
       "status": "estimated",
       "coverage": 100,
@@ -30929,13 +30929,13 @@
       "Podávaj s jarnou cibuľkou a sezamom."
     ],
     "nutritionExtras": {
-      "fiber": 6.69,
-      "sugars": 9.87,
+      "fiber": 6.7,
+      "sugars": 9.79,
       "saturatedFat": 1.63,
-      "salt": 1.03,
+      "salt": 1.02,
       "per100g": {
-        "fiber": 3.52,
-        "sugars": 5.19,
+        "fiber": 3.53,
+        "sugars": 5.16,
         "saturatedFat": 0.86,
         "salt": 0.54
       },
@@ -31022,16 +31022,19 @@
       "Rozdeľ na dve porcie, posyp rozdrobenou fetou, petržlenom a trochou citrónovej kôry."
     ],
     "nutritionExtras": {
-      "fiber": null,
-      "sugars": null,
-      "saturatedFat": null,
-      "salt": null,
-      "per100g": null,
-      "status": "partial",
-      "coverage": 91,
-      "missingIngredients": [
-        "Petržlenová vňať a citrón"
-      ],
+      "fiber": 5.55,
+      "sugars": 7.85,
+      "saturatedFat": 78.49,
+      "salt": 2.01,
+      "per100g": {
+        "fiber": 3.08,
+        "sugars": 4.36,
+        "saturatedFat": 43.61,
+        "salt": 1.12
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -31199,15 +31202,15 @@
     "img": "https://lh3.googleusercontent.com/-pMXWi912npI/VDOKVeG-QWI/AAAAAAAEwlI/SCzmHhoz2As/s800/crispy-parmesan-cauliflower-bites-11.jpg",
     "photo": "Kirbie's Cravings · Parmesan Cauliflower Bites",
     "nutritionExtras": {
-      "fiber": 3.63,
-      "sugars": 5.86,
+      "fiber": 3.96,
+      "sugars": 5.81,
       "saturatedFat": 1.43,
-      "salt": 0.33,
+      "salt": 0.34,
       "per100g": {
-        "fiber": 4.04,
-        "sugars": 6.51,
+        "fiber": 4.4,
+        "sugars": 6.46,
         "saturatedFat": 1.59,
-        "salt": 0.36
+        "salt": 0.37
       },
       "status": "estimated",
       "coverage": 100,
@@ -31529,15 +31532,15 @@
       "Rozdeľ na dve porcie. Najchrumkavejší je v deň prípravy."
     ],
     "nutritionExtras": {
-      "fiber": 8.59,
-      "sugars": 2.02,
-      "saturatedFat": 0.59,
-      "salt": 0.24,
+      "fiber": 8.91,
+      "sugars": 1.98,
+      "saturatedFat": 0.6,
+      "salt": 0.25,
       "per100g": {
-        "fiber": 22.9,
-        "sugars": 5.4,
-        "saturatedFat": 1.58,
-        "salt": 0.64
+        "fiber": 23.77,
+        "sugars": 5.27,
+        "saturatedFat": 1.59,
+        "salt": 0.66
       },
       "status": "estimated",
       "coverage": 100,
@@ -31781,16 +31784,19 @@
     "photo": "Inoeda · Chocolate-orange brownies",
     "sourceUrl": "https://inoeda.com/6148-shokoladno-apelsinovyj-brauni.html",
     "nutritionExtras": {
-      "fiber": null,
-      "sugars": null,
-      "saturatedFat": null,
-      "salt": null,
-      "per100g": null,
-      "status": "partial",
-      "coverage": 90,
-      "missingIngredients": [
-        "Pomarančová kôra"
-      ],
+      "fiber": 1.7,
+      "sugars": 2.13,
+      "saturatedFat": 0.85,
+      "salt": 0.11,
+      "per100g": {
+        "fiber": 38.86,
+        "sugars": 48.7,
+        "saturatedFat": 19.37,
+        "salt": 2.52
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -31969,17 +31975,19 @@
       "Košíčky naplň citrónovým krémom, navrch nastriekaj sneh a krátko zapeč pod grilom alebo opáľ flambovacou pištoľou."
     ],
     "nutritionExtras": {
-      "fiber": null,
-      "sugars": null,
-      "saturatedFat": null,
-      "salt": null,
-      "per100g": null,
-      "status": "partial",
-      "coverage": 83,
-      "missingIngredients": [
-        "Vaječné žĺtky",
-        "Citrónová kôra"
-      ],
+      "fiber": 1.17,
+      "sugars": 0.78,
+      "saturatedFat": 2.13,
+      "salt": 0.05,
+      "per100g": {
+        "fiber": 22.32,
+        "sugars": 14.76,
+        "saturatedFat": 40.5,
+        "salt": 0.97
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -32152,12 +32160,12 @@
       "fiber": 1.19,
       "sugars": 1.1,
       "saturatedFat": 0.73,
-      "salt": 0.19,
+      "salt": 0.14,
       "per100g": {
         "fiber": 25.03,
         "sugars": 23.18,
         "saturatedFat": 15.28,
-        "salt": 4.02
+        "salt": 2.97
       },
       "status": "estimated",
       "coverage": 100,
@@ -32297,15 +32305,15 @@
     "img": "https://s3.us-east-2.amazonaws.com/pfimg1/013/ec/74/ec74c0d1069c331a20f45ce694d61298_500x500.jpg",
     "photo": "Slimming Eats / Punchfork · Garlic Greek yoghurt naan",
     "nutritionExtras": {
-      "fiber": 0.85,
-      "sugars": 1.7,
+      "fiber": 0.96,
+      "sugars": 1.68,
       "saturatedFat": 0.15,
       "salt": 0.87,
       "per100g": {
-        "fiber": 8.81,
-        "sugars": 17.59,
-        "saturatedFat": 1.56,
-        "salt": 9.01
+        "fiber": 9.93,
+        "sugars": 17.41,
+        "saturatedFat": 1.57,
+        "salt": 9.03
       },
       "status": "estimated",
       "coverage": 100,
@@ -32532,19 +32540,16 @@
     "img": "https://static.bremer-gewuerzhandel.de/media/2c/f0/c2/1724844759/focaccia-01304-00311-00060.webp",
     "photo": "Bremer Gewürzhandel · focaccia with cherry tomatoes and rosemary",
     "nutritionExtras": {
-      "fiber": 1.32,
-      "sugars": 0.94,
-      "saturatedFat": 0.43,
-      "salt": 0.92,
-      "per100g": {
-        "fiber": 14.13,
-        "sugars": 10,
-        "saturatedFat": 4.63,
-        "salt": 9.8
-      },
-      "status": "estimated",
-      "coverage": 100,
-      "missingIngredients": [],
+      "fiber": null,
+      "sugars": null,
+      "saturatedFat": null,
+      "salt": null,
+      "per100g": null,
+      "status": "partial",
+      "coverage": 88,
+      "missingIngredients": [
+        "Hrubozrnná soľ"
+      ],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -32702,15 +32707,15 @@
     "img": "https://www.flourarrangements.org/wp-content/uploads/2016/02/Garlic-and-Rosemary-Grissini-20.jpg",
     "photo": "Flour Arrangements · Garlic and Rosemary Grissini, photo Suzanne Cowden",
     "nutritionExtras": {
-      "fiber": 0.43,
-      "sugars": 0.25,
+      "fiber": 0.48,
+      "sugars": 0.24,
       "saturatedFat": 0.14,
       "salt": 0.38,
       "per100g": {
-        "fiber": 20.44,
-        "sugars": 12,
-        "saturatedFat": 6.66,
-        "salt": 18.18
+        "fiber": 23.04,
+        "sugars": 11.6,
+        "saturatedFat": 6.68,
+        "salt": 18.24
       },
       "status": "estimated",
       "coverage": 100,
@@ -33047,12 +33052,12 @@
     "sourceUrl": "https://www.lecker.de/superkraeftigendes-quinoa-porridge-80301.html",
     "nutritionExtras": {
       "fiber": 2.88,
-      "sugars": 17.02,
+      "sugars": 17.38,
       "saturatedFat": 1.83,
       "salt": 0.24,
       "per100g": {
         "fiber": 0.61,
-        "sugars": 3.62,
+        "sugars": 3.7,
         "saturatedFat": 0.39,
         "salt": 0.05
       },
@@ -33133,12 +33138,12 @@
     "sourceUrl": "https://fitshaker.sk/stavnaty-quinoa-nakyp-s-ceresnami-tip-na-sladky-obed-ci-dezert",
     "nutritionExtras": {
       "fiber": 4.27,
-      "sugars": 19.64,
+      "sugars": 19.88,
       "saturatedFat": 2.6,
       "salt": 0.24,
       "per100g": {
         "fiber": 0.89,
-        "sugars": 4.09,
+        "sugars": 4.14,
         "saturatedFat": 0.54,
         "salt": 0.05
       },
@@ -33236,14 +33241,14 @@
     "photo": "Zucker, Zimt und Liebe · domáce makové kysnuté slimáky",
     "sourceUrl": "https://www.zuckerzimtundliebe.de/2021/08/liebstes-mohnschnecken-rezept/",
     "nutritionExtras": {
-      "fiber": 1.19,
+      "fiber": 1.2,
       "sugars": 2.44,
       "saturatedFat": 1.69,
       "salt": 0.11,
       "per100g": {
-        "fiber": 22.23,
-        "sugars": 45.8,
-        "saturatedFat": 31.68,
+        "fiber": 22.47,
+        "sugars": 45.67,
+        "saturatedFat": 31.67,
         "salt": 2.1
       },
       "status": "estimated",
@@ -33518,17 +33523,19 @@
     "photo": "Einfach Backen · švédska mandľová torta",
     "sourceUrl": "https://www.einfachbacken.de/rezepte/schwedische-mandeltorte-schmeckt-nach-sommer-bullerbue",
     "nutritionExtras": {
-      "fiber": null,
-      "sugars": null,
-      "saturatedFat": null,
-      "salt": null,
-      "per100g": null,
-      "status": "partial",
-      "coverage": 82,
-      "missingIngredients": [
-        "Vaječné žĺtky",
-        "Plátky mandlí"
-      ],
+      "fiber": 1.09,
+      "sugars": 1.72,
+      "saturatedFat": 3.19,
+      "salt": 0.12,
+      "per100g": {
+        "fiber": 11.6,
+        "sugars": 18.38,
+        "saturatedFat": 34.07,
+        "salt": 1.25
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -33708,14 +33715,14 @@
     "photo": "ClickPoftaBuna · losos s pečenými zemiakmi a kôprovým jogurtovým dipom",
     "sourceUrl": "https://clickpoftabuna.ro/retete/somon-cu-cartofi-la-cuptor-490937.html",
     "nutritionExtras": {
-      "fiber": 7.44,
-      "sugars": 12.76,
-      "saturatedFat": 2.52,
-      "salt": 0.8,
+      "fiber": 7.42,
+      "sugars": 12.66,
+      "saturatedFat": 2.53,
+      "salt": 0.81,
       "per100g": {
         "fiber": 1.46,
-        "sugars": 2.5,
-        "saturatedFat": 0.49,
+        "sugars": 2.48,
+        "saturatedFat": 0.5,
         "salt": 0.16
       },
       "status": "estimated",
@@ -33860,13 +33867,13 @@
     "photo": "Recipes by Leticia · Smoked salmon and dill bagel sandwich",
     "sourceUrl": "https://recipesbyleticia.com/recipes/smoked-salmon-dill-bagel",
     "nutritionExtras": {
-      "fiber": 1.54,
-      "sugars": 4.81,
+      "fiber": 1.53,
+      "sugars": 4.77,
       "saturatedFat": 7.44,
-      "salt": 1.81,
+      "salt": 1.82,
       "per100g": {
         "fiber": 0.61,
-        "sugars": 1.91,
+        "sugars": 1.89,
         "saturatedFat": 2.95,
         "salt": 0.72
       },
@@ -34102,13 +34109,13 @@
     "photo": "The Mediterranean Dish · pesto gnocchi with zucchini and vegetables (photo by Ali Redmond)",
     "sourceUrl": "https://www.themediterraneandish.com/pesto-gnocchi-with-vegetables/",
     "nutritionExtras": {
-      "fiber": 10.25,
-      "sugars": 8.38,
+      "fiber": 10.32,
+      "sugars": 8.34,
       "saturatedFat": 3.71,
       "salt": 1.49,
       "per100g": {
-        "fiber": 2.13,
-        "sugars": 1.75,
+        "fiber": 2.15,
+        "sugars": 1.74,
         "saturatedFat": 0.77,
         "salt": 0.31
       },
@@ -34349,13 +34356,13 @@
     "photo": "The Little Shop of Olive Oils · whipped feta with honey and thyme",
     "sourceUrl": "https://www.shopevoo.com/blogs/appetizers/whipped-feta-with-honey-thyme",
     "nutritionExtras": {
-      "fiber": 0.07,
-      "sugars": 5.04,
+      "fiber": 0.11,
+      "sugars": 5.02,
       "saturatedFat": 1.58,
       "salt": 0.4,
       "per100g": {
-        "fiber": 0.17,
-        "sugars": 12.92,
+        "fiber": 0.27,
+        "sugars": 12.87,
         "saturatedFat": 4.06,
         "salt": 1.03
       },
@@ -34423,14 +34430,14 @@
     "photo": "Premium Fit Store · Avocado cottage cheese dip",
     "sourceUrl": "https://premiumfitstore.nl/blogs/heerlijke-gezonde-recepten/avocado-cottage-cheese-dip",
     "nutritionExtras": {
-      "fiber": 0.75,
-      "sugars": 3.31,
-      "saturatedFat": 2.53,
+      "fiber": 0.67,
+      "sugars": 3,
+      "saturatedFat": 2.52,
       "salt": 0.6,
       "per100g": {
-        "fiber": 1.75,
-        "sugars": 7.8,
-        "saturatedFat": 5.95,
+        "fiber": 1.57,
+        "sugars": 7.05,
+        "saturatedFat": 5.94,
         "salt": 1.42
       },
       "status": "estimated",
@@ -34589,14 +34596,14 @@
     "photo": "Papanie.sk · makové linecké koláčiky s džemom",
     "sourceUrl": "https://papanie.sk/recept/makove-linecke-kolaciky",
     "nutritionExtras": {
-      "fiber": 0.56,
-      "sugars": 2.3,
+      "fiber": 0.57,
+      "sugars": 2.29,
       "saturatedFat": 1.72,
       "salt": 0.04,
       "per100g": {
-        "fiber": 35.58,
-        "sugars": 147.17,
-        "saturatedFat": 110,
+        "fiber": 36.2,
+        "sugars": 146.85,
+        "saturatedFat": 109.99,
         "salt": 2.49
       },
       "status": "estimated",
@@ -34952,16 +34959,19 @@
     "nutritionStatus": "orientačný prepočet z uvedených gramáží; 1 porcia = polovica dávky vrátane masla a parmezánu",
     "photo": "The Mediterranean Dish · Ali Redmond · spinach ricotta ravioli",
     "nutritionExtras": {
-      "fiber": null,
-      "sugars": null,
-      "saturatedFat": null,
-      "salt": null,
-      "per100g": null,
-      "status": "partial",
-      "coverage": 92,
-      "missingIngredients": [
-        "Čerstvá šalvia"
-      ],
+      "fiber": 4.07,
+      "sugars": 4.97,
+      "saturatedFat": 7.27,
+      "salt": 1.75,
+      "per100g": {
+        "fiber": 2.81,
+        "sugars": 3.43,
+        "saturatedFat": 5.02,
+        "salt": 1.21
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -35061,9 +35071,10 @@
       "salt": null,
       "per100g": null,
       "status": "partial",
-      "coverage": 93,
+      "coverage": 86,
       "missingIngredients": [
-        "Šalvia"
+        "Tekvicové pyré do cesta, husté",
+        "Tekvicové pyré do plnky, husté"
       ],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
@@ -35156,14 +35167,14 @@
     "photo": "FOODBOOM · homemade spinach ricotta tortellini",
     "nutritionExtras": {
       "fiber": 6.76,
-      "sugars": 8.04,
-      "saturatedFat": 4.13,
-      "salt": 1.58,
+      "sugars": 8.02,
+      "saturatedFat": 4.01,
+      "salt": 1.56,
       "per100g": {
         "fiber": 4.1,
-        "sugars": 4.87,
-        "saturatedFat": 2.51,
-        "salt": 0.96
+        "sugars": 4.86,
+        "saturatedFat": 2.43,
+        "salt": 0.95
       },
       "status": "estimated",
       "coverage": 100,
@@ -35345,16 +35356,19 @@
     "nutritionStatus": "orientačný prepočet z gramáží; cestoviny sú uvedené v suchom stave pred varením",
     "photo": "Foodie.no · homemade tagliatelle",
     "nutritionExtras": {
-      "fiber": null,
-      "sugars": null,
-      "saturatedFat": null,
-      "salt": null,
-      "per100g": null,
-      "status": "partial",
-      "coverage": 91,
-      "missingIngredients": [
-        "Voda z cestovín"
-      ],
+      "fiber": 3.68,
+      "sugars": 4.58,
+      "saturatedFat": 3.93,
+      "salt": 1.52,
+      "per100g": {
+        "fiber": 2.45,
+        "sugars": 3.05,
+        "saturatedFat": 2.62,
+        "salt": 1.01
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -35624,13 +35638,13 @@
     "nutritionStatus": "orientačný prepočet z gramáží; pri erytritole sa energia môže líšiť podľa značky",
     "photo": "Sally's Baking Addiction · blueberry muffin bread",
     "nutritionExtras": {
-      "fiber": 0.74,
-      "sugars": 1.69,
+      "fiber": 0.77,
+      "sugars": 1.68,
       "saturatedFat": 0.75,
       "salt": 0.35,
       "per100g": {
-        "fiber": 13.5,
-        "sugars": 30.75,
+        "fiber": 13.93,
+        "sugars": 30.53,
         "saturatedFat": 13.72,
         "salt": 6.4
       },
@@ -36029,14 +36043,14 @@
     "source": "SAVOR Original · upravený vláčny loaf",
     "nutritionStatus": "Orientačný prepočet z uvedených gramáží na 10 plátkov; hmotnosť hotového loafu je odhad po upečení a môže sa mierne líšiť.",
     "nutritionExtras": {
-      "fiber": 0.51,
-      "sugars": 1.1,
+      "fiber": 0.54,
+      "sugars": 1.08,
       "saturatedFat": 0.46,
       "salt": 0.2,
       "per100g": {
-        "fiber": 11.88,
-        "sugars": 25.56,
-        "saturatedFat": 10.65,
+        "fiber": 12.6,
+        "sugars": 25.19,
+        "saturatedFat": 10.64,
         "salt": 4.66
       },
       "status": "estimated",
@@ -36409,19 +36423,16 @@
     "source": "SAVOR Original · upravený vláčny loaf",
     "nutritionStatus": "Orientačný prepočet z uvedených gramáží na 10 plátkov; hmotnosť hotového loafu je odhad po upečení a môže sa mierne líšiť.",
     "nutritionExtras": {
-      "fiber": 0.75,
-      "sugars": 1.26,
-      "saturatedFat": 0.67,
-      "salt": 0.26,
-      "per100g": {
-        "fiber": 14.23,
-        "sugars": 23.98,
-        "saturatedFat": 12.67,
-        "salt": 5.04
-      },
-      "status": "estimated",
-      "coverage": 100,
-      "missingIngredients": [],
+      "fiber": null,
+      "sugars": null,
+      "saturatedFat": null,
+      "salt": null,
+      "per100g": null,
+      "status": "partial",
+      "coverage": 92,
+      "missingIngredients": [
+        "Tekvicové pyré"
+      ],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -36503,14 +36514,14 @@
     "source": "SAVOR Original · upravený vláčny loaf",
     "nutritionStatus": "Orientačný prepočet z uvedených gramáží na 10 plátkov; hmotnosť hotového loafu je odhad po upečení a môže sa mierne líšiť.",
     "nutritionExtras": {
-      "fiber": 0.64,
-      "sugars": 1.92,
+      "fiber": 0.67,
+      "sugars": 1.91,
       "saturatedFat": 0.41,
       "salt": 0.2,
       "per100g": {
-        "fiber": 12.87,
-        "sugars": 38.47,
-        "saturatedFat": 8.15,
+        "fiber": 13.49,
+        "sugars": 38.15,
+        "saturatedFat": 8.14,
         "salt": 3.97
       },
       "status": "estimated",
@@ -36589,19 +36600,16 @@
     "source": "SAVOR · odľahčená domáca verzia",
     "nutritionStatus": "Orientačný prepočet po doplnení kukuričného škrobu, ktorý je potrebný na obalenie kuracieho mäsa.",
     "nutritionExtras": {
-      "fiber": 3.61,
-      "sugars": 4.66,
-      "saturatedFat": 3.3,
-      "salt": 1.3,
-      "per100g": {
-        "fiber": 1.2,
-        "sugars": 1.55,
-        "saturatedFat": 1.1,
-        "salt": 0.43
-      },
-      "status": "estimated",
-      "coverage": 100,
-      "missingIngredients": [],
+      "fiber": null,
+      "sugars": null,
+      "saturatedFat": null,
+      "salt": null,
+      "per100g": null,
+      "status": "partial",
+      "coverage": 89,
+      "missingIngredients": [
+        "Light majonéza"
+      ],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -36753,13 +36761,13 @@
     "source": "SAVOR · odľahčená domáca verzia",
     "nutritionStatus": "Orientačný prepočet z uvedených gramáží a počtu porcií; hodnoty sa líšia podľa značiek surovín a úpravy.",
     "nutritionExtras": {
-      "fiber": 5.8,
-      "sugars": 10.77,
+      "fiber": 5.82,
+      "sugars": 10.64,
       "saturatedFat": 3.51,
-      "salt": 2.47,
+      "salt": 2.46,
       "per100g": {
         "fiber": 1.35,
-        "sugars": 2.5,
+        "sugars": 2.48,
         "saturatedFat": 0.82,
         "salt": 0.57
       },
@@ -36917,16 +36925,19 @@
     "source": "SAVOR · odľahčená domáca verzia",
     "nutritionStatus": "Orientačný prepočet z uvedených gramáží a počtu porcií; hodnoty sa líšia podľa značiek surovín a úpravy.",
     "nutritionExtras": {
-      "fiber": null,
-      "sugars": null,
-      "saturatedFat": null,
-      "salt": null,
-      "per100g": null,
-      "status": "partial",
-      "coverage": 88,
-      "missingIngredients": [
-        "Lasagne pláty, suché"
-      ],
+      "fiber": 6.5,
+      "sugars": 8.96,
+      "saturatedFat": 5.71,
+      "salt": 1.67,
+      "per100g": {
+        "fiber": 1.71,
+        "sugars": 2.36,
+        "saturatedFat": 1.5,
+        "salt": 0.44
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
     }
   },
@@ -37173,13 +37184,13 @@
     "source": "SAVOR · odľahčená domáca verzia",
     "nutritionStatus": "Orientačný prepočet zahŕňa dve kukuričné tortilly (50 g spolu); hodnoty sa líšia podľa značky tortíl a surovín.",
     "nutritionExtras": {
-      "fiber": 2.08,
-      "sugars": 4.73,
+      "fiber": 1.97,
+      "sugars": 4.42,
       "saturatedFat": 3.86,
       "salt": 2.67,
       "per100g": {
-        "fiber": 0.72,
-        "sugars": 1.63,
+        "fiber": 0.68,
+        "sugars": 1.52,
         "saturatedFat": 1.33,
         "salt": 0.92
       },
@@ -37357,8 +37368,9 @@
       "salt": null,
       "per100g": null,
       "status": "partial",
-      "coverage": 92,
+      "coverage": 83,
       "missingIngredients": [
+        "Light majonéza",
         "Nori"
       ],
       "method": "Odhad z uvedených gramáží a generických nutričných hodnôt; koreniny, značky a nepresné množstvá môžu výsledok ovplyvniť."
@@ -38552,14 +38564,14 @@
     "nutritionStatus": "Orientačný odhad podľa uvedených gramáží; presné hodnoty závisia od značky instantnej kaše, skyru, proteínu a toppingov.",
     "photo": "Tematická fotografia podobného dezertu; presnú fotografiu tejto instantnej ryžovej kaše treba ešte overiť a doplniť.",
     "nutritionExtras": {
-      "fiber": 1.89,
-      "sugars": 7.91,
-      "saturatedFat": 2.84,
+      "fiber": 1.78,
+      "sugars": 7.59,
+      "saturatedFat": 2.83,
       "salt": 0.31,
       "per100g": {
-        "fiber": 0.89,
-        "sugars": 3.73,
-        "saturatedFat": 1.34,
+        "fiber": 0.84,
+        "sugars": 3.58,
+        "saturatedFat": 1.33,
         "salt": 0.15
       },
       "status": "estimated",
@@ -39090,13 +39102,13 @@
     "nutritionStatus": "Orientačný odhad podľa uvedených gramáží; presné hodnoty závisia od značky instantnej kaše, skyru, proteínu a toppingov.",
     "photo": "Tematická fotografia podobného dezertu; presnú fotografiu tejto instantnej ryžovej kaše treba ešte overiť a doplniť.",
     "nutritionExtras": {
-      "fiber": 1.53,
-      "sugars": 6.64,
+      "fiber": 1.61,
+      "sugars": 6.6,
       "saturatedFat": 2.78,
       "salt": 0.32,
       "per100g": {
-        "fiber": 0.78,
-        "sugars": 3.39,
+        "fiber": 0.82,
+        "sugars": 3.37,
         "saturatedFat": 1.42,
         "salt": 0.16
       },
