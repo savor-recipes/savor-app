@@ -28733,5 +28733,756 @@
     "img": "https://cdn2.egglandsbest.com/assets/images/recipes/_recipeImage/spiced_gingerbread_mini_cheesecakes_998x578.jpg",
     "photo": "Eggland’s Best · mini gingerbread cheesecakes",
     "sourceUrl": "https://www.egglandsbest.com/recipes/mini-gingerbread-cheesecakes"
+  },
+  {
+    "id": "savor-spinach-ricotta-homemade-ravioli",
+    "name": "Domáce ravioli so špenátom, ricottou a šalviou",
+    "kcal": 590,
+    "p": 29,
+    "c": 77,
+    "f": 17,
+    "time": 100,
+    "tag": "From Scratch",
+    "cats": [
+      "Main Meals",
+      "From Scratch",
+      "Italian",
+      "Vegetarian"
+    ],
+    "img": "https://www.themediterraneandish.com/wp-content/uploads/2026/11/TMD-Spinach-Ravioli-Leads-04-Overhead.jpg",
+    "desc": "Jemné domáce vaječné ravioli s ricottovo-špenátovou plnkou, dokončené malým množstvom šalviového masla a parmezánu.",
+    "ingredients": [
+      [
+        "Hladká múka alebo múka 00 (suchá)",
+        "160 g"
+      ],
+      [
+        "Vajcia do cesta",
+        "2 ks (cca 100 g bez škrupiny)"
+      ],
+      [
+        "Soľ do cesta",
+        "1 g"
+      ],
+      [
+        "Čerstvý špenát",
+        "150 g"
+      ],
+      [
+        "Ricotta light, dobre odkvapkaná",
+        "100 g"
+      ],
+      [
+        "Parmezán, najemno",
+        "20 g"
+      ],
+      [
+        "Vaječný žĺtok do plnky",
+        "1 ks"
+      ],
+      [
+        "Muškátový oriešok",
+        "štipka"
+      ],
+      [
+        "Maslo",
+        "8 g"
+      ],
+      [
+        "Čerstvá šalvia",
+        "5 lístkov"
+      ],
+      [
+        "Parmezán na dokončenie",
+        "10 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Múku vysyp na dosku, uprostred vytvor jamku a pridaj vajcia so soľou. Vidličkou postupne zapracuj múku, potom mies rukami 8–10 minút, kým vznikne hladké pružné cesto. Ak je veľmi suché, navlhči si ruky a pokračuj v miesení.",
+      "Cesto zabaľ a nechaj odpočívať 30 minút pri izbovej teplote. Špenát krátko podus bez vody, nechaj vychladnúť a veľmi dôkladne z neho vytlač tekutinu. Nasekaj ho najemno.",
+      "Zmiešaj špenát, ricottu, 20 g parmezánu, žĺtok, muškátový oriešok a korenie. Plnka musí byť hustá, nie vodnatá; ak je ricotta vlhká, nechaj ju predtým odkvapkať.",
+      "Cesto rozdeľ na 4 časti. Každú rozvaľkaj na tenký plát (na strojčeku približne stupeň 6–7). Na jeden plát dávkuj malé kopčeky plnky, okraje potri vodou, prikry druhým plátom, vytlač vzduch okolo plnky a nakrájaj na ravioli. Okraje pevne pritlač.",
+      "Ravioli var po dávkach v mierne vriacej osolenej vode 3–4 minúty, podľa hrúbky cesta. Na panvici rozpusti maslo so šalviou, pridaj lyžicu vody z cestovín a krátko v nej ravioli obaľ. Dokonči 10 g parmezánu."
+    ],
+    "source": "SAVOR · vlastná odľahčená úprava klasických ricotta-spinach ravioli",
+    "yieldCount": 2,
+    "yieldUnit": "porcie (cca 24 ravioli)",
+    "portionGrams": 290,
+    "batchWeight": 580,
+    "sourceUrl": "https://www.themediterraneandish.com/spinach-ricotta-cheese-ravioli/",
+    "nutritionStatus": "orientačný prepočet z uvedených gramáží; 1 porcia = polovica dávky vrátane masla a parmezánu",
+    "photo": "The Mediterranean Dish · Ali Redmond · spinach ricotta ravioli"
+  },
+  {
+    "id": "savor-pumpkin-ricotta-homemade-ravioli",
+    "name": "Domáce tekvicovo-ricottové ravioli so šalviou",
+    "kcal": 565,
+    "p": 23,
+    "c": 82,
+    "f": 15,
+    "time": 100,
+    "tag": "From Scratch",
+    "cats": [
+      "Main Meals",
+      "From Scratch",
+      "Italian",
+      "Vegetarian"
+    ],
+    "img": "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2023/6/1/FNK_Pumpkin-Ravioli_s4x3.jpg.rend.hgtvcom.1280.720.suffix/1685716943449.webp",
+    "desc": "Jemné domáce cestoviny s tekvicou priamo v ceste aj v plnke. Sladkastú tekvicu vyvažuje parmezán, šalvia a citrónová kôra.",
+    "ingredients": [
+      [
+        "Hladká múka alebo múka 00 (suchá)",
+        "150 g"
+      ],
+      [
+        "Tekvicové pyré do cesta, husté",
+        "80 g"
+      ],
+      [
+        "Vaječný žĺtok do cesta",
+        "1 ks"
+      ],
+      [
+        "Soľ do cesta",
+        "1 g"
+      ],
+      [
+        "Tekvicové pyré do plnky, husté",
+        "180 g"
+      ],
+      [
+        "Ricotta light",
+        "80 g"
+      ],
+      [
+        "Parmezán",
+        "20 g"
+      ],
+      [
+        "Šalotka",
+        "25 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Vaječný žĺtok do plnky",
+        "1 ks"
+      ],
+      [
+        "Maslo",
+        "8 g"
+      ],
+      [
+        "Šalvia",
+        "5 lístkov"
+      ],
+      [
+        "Čierne korenie a muškátový oriešok",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Tekvicové pyré na plnku daj na panvicu so šalotkou, cesnakom a olejom. Na miernom ohni ho 5–7 minút odparuj, aby bolo husté. Nechaj vychladnúť a vmiešaj ricottu, parmezán, žĺtok, korenie a muškátový oriešok.",
+      "Na cesto premiešaj múku, tekvicové pyré, žĺtok a soľ. Mies 8–10 minút; ak je cesto príliš mäkké, pridaj najviac 5–10 g múky. Zabaľ a nechaj 30 minút odpočívať.",
+      "Cesto rozdeľ na 4 časti a rozvaľkaj na tenké pláty. Na plát ukladaj malé porcie vychladnutej plnky, okraje navlhči, prikry druhým plátom a vytlač vzduch. Nakrájaj na približne 24 ravioli a okraje dôkladne uzavri.",
+      "Ravioli var v osolenej vode 3–4 minúty. Maslo rozpusti so šalviou, pridaj trochu vody z varenia a ravioli v omáčke krátko premiešaj."
+    ],
+    "source": "SAVOR · upravené podľa Food Network Pumpkin Ravioli",
+    "yieldCount": 2,
+    "yieldUnit": "porcie (cca 24 ravioli)",
+    "portionGrams": 285,
+    "batchWeight": 570,
+    "sourceUrl": "https://www.foodnetwork.com/recipes/food-network-kitchen/pumpkin-ravioli-16410934",
+    "nutritionStatus": "orientačný prepočet z gramáží; použité husté tekvicové pyré a light ricotta",
+    "photo": "Food Network · Teri Lyn Fisher · Pumpkin Ravioli"
+  },
+  {
+    "id": "savor-spinach-ricotta-homemade-tortellini",
+    "name": "Domáce špenátovo-ricottové tortellini s paradajkovou omáčkou",
+    "kcal": 535,
+    "p": 27,
+    "c": 73,
+    "f": 13,
+    "time": 110,
+    "tag": "From Scratch",
+    "cats": [
+      "Main Meals",
+      "From Scratch",
+      "Italian",
+      "Vegetarian"
+    ],
+    "img": "https://images.foodboom.de/cdn-cgi/image/f%3Dauto%2Cg%3Dauto%2Cfit%3Dcover%2Cw%3D1200%2Ch%3D960/meye7thtda7gsfu65scsxfwcjzcl",
+    "desc": "Malé ručne skladané tortellini z čerstvého vaječného cesta, plnené špenátom a ricottou, podávané s jednoduchou domácou paradajkovou omáčkou.",
+    "ingredients": [
+      [
+        "Hladká múka alebo múka 00 (suchá)",
+        "150 g"
+      ],
+      [
+        "Vajcia do cesta",
+        "2 ks"
+      ],
+      [
+        "Soľ do cesta",
+        "1 g"
+      ],
+      [
+        "Čerstvý špenát",
+        "120 g"
+      ],
+      [
+        "Ricotta light",
+        "90 g"
+      ],
+      [
+        "Parmezán",
+        "15 g"
+      ],
+      [
+        "Vaječný žĺtok",
+        "1 ks"
+      ],
+      [
+        "Muškátový oriešok",
+        "štipka"
+      ],
+      [
+        "Passata",
+        "250 g"
+      ],
+      [
+        "Cesnak",
+        "4 g"
+      ],
+      [
+        "Olivový olej",
+        "5 g"
+      ],
+      [
+        "Bazalka",
+        "5 g"
+      ],
+      [
+        "Parmezán na dokončenie",
+        "10 g"
+      ]
+    ],
+    "steps": [
+      "Z múky, vajec a soli vypracuj hladké cesto. Mies 8–10 minút, zabaľ a nechaj 30 minút odpočívať.",
+      "Špenát krátko podus, nechaj vychladnúť a dôkladne vytlač vodu. Nasekaj ho a zmiešaj s ricottou, parmezánom, žĺtkom a muškátovým orieškom. Plnka má byť pevná.",
+      "Cesto rozvaľkaj na tenký plát a nakrájaj na štvorce približne 5 × 5 cm. Do stredu daj malé množstvo plnky, prelož do trojuholníka, vytlač vzduch a spoj dva spodné rohy okolo prsta do tvaru tortellini.",
+      "Na omáčke krátko opeč cesnak na oleji, pridaj passatu, bazalku a soľ. Var 12–15 minút, kým zhustne.",
+      "Tortellini var po dávkach 3–4 minúty, kým vyplávajú a cesto je mäkké. Premiešaj s omáčkou a rozdeľ na dve porcie, posyp parmezánom."
+    ],
+    "source": "SAVOR · domáca verzia tortellini inšpirovaná FOODBOOM",
+    "yieldCount": 2,
+    "yieldUnit": "porcie (cca 30 tortellini)",
+    "portionGrams": 330,
+    "batchWeight": 660,
+    "sourceUrl": "https://www.foodboom.de/rezept/tortellini-selbstgemacht-mit-spinat-ricotta-fuellung",
+    "nutritionStatus": "orientačný prepočet z uvedených gramáží; omáčka je započítaná",
+    "photo": "FOODBOOM · homemade spinach ricotta tortellini"
+  },
+  {
+    "id": "savor-homemade-potato-gnocchi-tomato-basil",
+    "name": "Domáce zemiakové gnocchi s paradajkami, bazalkou a ricottou",
+    "kcal": 465,
+    "p": 18,
+    "c": 83,
+    "f": 7,
+    "time": 75,
+    "tag": "From Scratch",
+    "cats": [
+      "Main Meals",
+      "From Scratch",
+      "Italian",
+      "Vegetarian"
+    ],
+    "img": "https://www.gzrecipes.com/content/uploads/sites/6/2026/08/nhoque2-7-6a8d4f51d17b73-33555502-833x1024.jpg",
+    "desc": "Mäkké domáce zemiakové gnocchi z varených zemiakov a malého množstva múky, s rýchlou paradajkovou omáčkou a lyžicou ricotty.",
+    "ingredients": [
+      [
+        "Zemiaky, varný typ C",
+        "400 g"
+      ],
+      [
+        "Hladká múka (suchá)",
+        "100 g"
+      ],
+      [
+        "Vaječný žĺtok",
+        "1 ks"
+      ],
+      [
+        "Soľ",
+        "2 g"
+      ],
+      [
+        "Passata",
+        "250 g"
+      ],
+      [
+        "Cesnak",
+        "4 g"
+      ],
+      [
+        "Olivový olej",
+        "5 g"
+      ],
+      [
+        "Ricotta light",
+        "80 g"
+      ],
+      [
+        "Parmezán",
+        "10 g"
+      ],
+      [
+        "Čerstvá bazalka",
+        "5 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Zemiaky uvar v šupke domäkka, ešte teplé ošúp a pretlač cez lis na zemiaky. Nechaj odpariť paru a mierne vychladnúť.",
+      "Pridaj žĺtok, soľ a múku. Rýchlo spoj do mäkkého cesta; neprepracuj ho, inak budú gnocchi tuhé. Ak sa cesto veľmi lepí, pridaj len trochu múky navyše.",
+      "Na pomúčenej doske vytvor valčeky hrubé asi 2 cm, nakrájaj na kúsky a každý jemne pritlač vidličkou alebo doskou na gnocchi.",
+      "Na oleji krátko rozvoňaj cesnak, pridaj passatu, soľ a korenie. Var 10–12 minút a na záver vmiešaj bazalku.",
+      "Gnocchi var v osolenej vriacej vode po dávkach. Keď vyplávajú, povar ešte 30–45 sekúnd a vyber ich. Premiešaj s omáčkou, ricottou a parmezánom."
+    ],
+    "source": "SAVOR · vlastný recept; postup tvarovania podľa tradičných zemiakových gnocchi",
+    "yieldCount": 2,
+    "yieldUnit": "porcie",
+    "portionGrams": 425,
+    "batchWeight": 850,
+    "sourceUrl": "https://www.gzrecipes.com/pt/cuochinprogress/nhoque-com-creme-de-alho-poro-e-nozes/",
+    "nutritionStatus": "orientačný prepočet z gramáží; hmotnosť porcie je približná po uvarení",
+    "photo": "GialloZafferano / Cuochinprogress · potato gnocchi"
+  },
+  {
+    "id": "savor-homemade-tagliatelle-peas-lemon-ricotta",
+    "name": "Domáce tagliatelle s citrónovou ricottou a hráškom",
+    "kcal": 555,
+    "p": 25,
+    "c": 82,
+    "f": 13,
+    "time": 65,
+    "tag": "From Scratch",
+    "cats": [
+      "Main Meals",
+      "From Scratch",
+      "Italian",
+      "Vegetarian"
+    ],
+    "img": "https://static.wixstatic.com/media/95b729_6a252bf790284c69b37a92215a07f940~mv2.jpg",
+    "desc": "Čerstvé vaječné tagliatelle pripravené od nuly, obalené ľahkou citrónovou ricottovou omáčkou s hráškom a parmezánom.",
+    "ingredients": [
+      [
+        "Hladká múka alebo múka 00 (suchá)",
+        "160 g"
+      ],
+      [
+        "Vajcia do cesta",
+        "2 ks"
+      ],
+      [
+        "Soľ do cesta",
+        "1 g"
+      ],
+      [
+        "Ricotta light",
+        "100 g"
+      ],
+      [
+        "Hrášok, mrazený",
+        "100 g"
+      ],
+      [
+        "Citrónová šťava",
+        "15 ml"
+      ],
+      [
+        "Citrónová kôra",
+        "2 g"
+      ],
+      [
+        "Parmezán",
+        "20 g"
+      ],
+      [
+        "Olivový olej",
+        "5 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ],
+      [
+        "Voda z cestovín",
+        "podľa potreby"
+      ]
+    ],
+    "steps": [
+      "Múku vysyp na dosku, pridaj vajcia a soľ. Vypracuj hladké pevné cesto približne 8 minút, zabaľ a nechaj 30 minút odpočívať.",
+      "Cesto rozdeľ na 4 časti, rozvaľkaj na tenké pláty a nechaj 5 minút preschnúť. Zľahka pomúč, zroluj a nakrájaj na pásiky široké približne 7 mm. Rozprestri ich, aby sa nezlepili.",
+      "Ricottu premiešaj s citrónovou šťavou, kôrou, korením a polovicou parmezánu. Hrášok krátko povar 3–4 minúty.",
+      "Tagliatelle var v osolenej vode 2–3 minúty podľa hrúbky. Pred scedením odlož aspoň 100 ml vody z cestovín.",
+      "Ricottu zrieď po lyžiciach horúcou vodou z cestovín, vmiešaj olej a hrášok. Pridaj tagliatelle a jemne premiešaj. Dokonči zvyšným parmezánom."
+    ],
+    "source": "SAVOR · vlastná variácia na domáce vaječné tagliatelle",
+    "yieldCount": 2,
+    "yieldUnit": "porcie",
+    "portionGrams": 300,
+    "batchWeight": 600,
+    "sourceUrl": "https://www.foodie.no/oppskrifter/hjemmelaget-tagliatelle",
+    "nutritionStatus": "orientačný prepočet z gramáží; cestoviny sú uvedené v suchom stave pred varením",
+    "photo": "Foodie.no · homemade tagliatelle"
+  },
+  {
+    "id": "savor-oat-crust-spinach-pepper-quiche",
+    "name": "Zeleninový quiche s chrumkavým ovseným cestom",
+    "kcal": 215,
+    "p": 14,
+    "c": 22,
+    "f": 8,
+    "time": 55,
+    "tag": "Lightened",
+    "cats": [
+      "Main Meals",
+      "From Scratch",
+      "Vegetarian",
+      "Quiche",
+      "Meal Prep"
+    ],
+    "img": "https://img-global-jp.cpcdn.com/steps/34959969/400x400cq80/photo.jpg",
+    "desc": "Slaný quiche s domácim ovseným korpusom, špenátom, paprikou, cottage syrom a mozzarellou. Korpus sa najprv predpečie, aby neostal mokrý.",
+    "ingredients": [
+      [
+        "Ovsené vločky, suché",
+        "70 g"
+      ],
+      [
+        "Voda do cesta",
+        "60 ml"
+      ],
+      [
+        "Olivový olej do cesta",
+        "10 g"
+      ],
+      [
+        "Soľ do cesta",
+        "1 g"
+      ],
+      [
+        "Špenát",
+        "100 g"
+      ],
+      [
+        "Červená paprika",
+        "100 g"
+      ],
+      [
+        "Vajcia",
+        "2 ks"
+      ],
+      [
+        "Cottage cheese",
+        "100 g"
+      ],
+      [
+        "Mozzarella light",
+        "40 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ],
+      [
+        "Muškátový oriešok",
+        "štipka"
+      ]
+    ],
+    "steps": [
+      "Ovsené vločky rozmixuj na hrubšiu múku. Zmiešaj s vodou, olejom a soľou a nechaj 5 minút napučať. Zmes natlač na dno a boky formy s priemerom 18 cm.",
+      "Korpus predpeč pri 180 °C približne 12–15 minút, kým povrch spevnie. Ak sa nafúkne, jemne ho pritlač lyžicou.",
+      "Špenát nechaj zvädnúť na suchej panvici a vytlač prebytočnú tekutinu. Papriku nakrájaj nadrobno. Vajcia rozšľahaj s cottage syrom, korením a muškátovým orieškom.",
+      "Na predpečený korpus rozlož špenát a papriku, zalej vaječnou zmesou a posyp nastrúhanou mozzarellou.",
+      "Peč pri 180 °C 22–28 minút, kým stred stuhne. Pred krájaním nechaj 10 minút odpočívať. Rozdeľ na 4 porcie."
+    ],
+    "source": "SAVOR · upravené podľa Cookpad oatmeal quiche; znížené množstvo syra a pridaný cottage",
+    "yieldCount": 4,
+    "yieldUnit": "porcie",
+    "portionGrams": 115,
+    "batchWeight": 460,
+    "sourceUrl": "https://cookpad.com/jp/recipes/21070549",
+    "nutritionStatus": "orientačný prepočet z gramáží; 1 porcia = 1/4 quiche",
+    "photo": "Cookpad · oatmeal vegetable quiche"
+  },
+  {
+    "id": "savor-rosemary-garlic-homemade-focaccia",
+    "name": "Domáca rozmarínovo-cesnaková focaccia",
+    "kcal": 155,
+    "p": 4.5,
+    "c": 28,
+    "f": 3.2,
+    "time": 150,
+    "tag": "From Scratch",
+    "cats": [
+      "Baking",
+      "From Scratch",
+      "Bread",
+      "Italian",
+      "Meal Prep"
+    ],
+    "img": "https://thumbnails.scriptwrapper.com/1799/a09c0xsnxxnsxncyt9w5",
+    "desc": "Vzdušná focaccia s chrumkavými okrajmi, rozmarínom a cesnakom. Cesto kysne pomaly, ale samotná príprava je jednoduchá.",
+    "ingredients": [
+      [
+        "Hladká múka (suchá)",
+        "250 g"
+      ],
+      [
+        "Voda",
+        "180 ml"
+      ],
+      [
+        "Sušené droždie",
+        "4 g"
+      ],
+      [
+        "Soľ",
+        "5 g"
+      ],
+      [
+        "Olivový olej do cesta",
+        "8 g"
+      ],
+      [
+        "Olivový olej na povrch",
+        "8 g"
+      ],
+      [
+        "Čerstvý rozmarín",
+        "3 g"
+      ],
+      [
+        "Cesnak",
+        "4 g"
+      ],
+      [
+        "Vločková soľ",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Múku premiešaj s droždím a soľou. Prilej vodu a 8 g oleja a miešaj, kým vznikne veľmi mäkké, lepkavé cesto. Hneť 5–7 minút alebo ho niekoľkokrát prelož mokrou rukou.",
+      "Misku prikry a nechaj kysnúť 60–90 minút, kým cesto viditeľne zväčší objem. Potom ho prelož do malej formy približne 20 × 20 cm vytretej papierom a trochou oleja.",
+      "Cesto nechaj vo forme ešte 25–30 minút. Prstami namočenými v oleji urob typické jamky. Zvyšný olej premiešaj s nasekaným cesnakom a rozmarínom a rozotri po povrchu.",
+      "Posyp vločkovou soľou a peč pri 220 °C približne 18–22 minút dozlatista. Pred krájaním nechaj aspoň 15 minút vychladnúť. Rozdeľ na 8 kúskov."
+    ],
+    "source": "SAVOR · vlastná úprava domácej focaccie",
+    "yieldCount": 8,
+    "yieldUnit": "kúskov",
+    "portionGrams": 55,
+    "batchWeight": 440,
+    "sourceUrl": "https://deliciouslittlebites.com/homemade-rosemary-focaccia/",
+    "nutritionStatus": "orientačný prepočet z gramáží; 1 kúsok = 1/8 plechu",
+    "photo": "Delicious Little Bites · rosemary focaccia"
+  },
+  {
+    "id": "savor-blueberry-lemon-skyr-loaf",
+    "name": "Čučoriedkovo-citrónový skyr loaf s jemnou citrónovou polevou",
+    "kcal": 112,
+    "p": 7.2,
+    "c": 17,
+    "f": 2.1,
+    "time": 60,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sweet Treats",
+      "Baking",
+      "Loaf Cake",
+      "Low Calorie"
+    ],
+    "img": "https://bakeitgood.com/assets/images/1758640783712-6suxix9k.webp",
+    "desc": "Vláčny citrónový chlebíček plný čučoriedok. Skyr udrží striedku mäkkú, malé množstvo oleja dodá vláčnosť a erytritol pomôže udržať energiu nižšie.",
+    "ingredients": [
+      [
+        "Hladká múka (suchá)",
+        "130 g"
+      ],
+      [
+        "Skyr biely",
+        "160 g"
+      ],
+      [
+        "Vajcia",
+        "2 ks"
+      ],
+      [
+        "Čučoriedky",
+        "150 g"
+      ],
+      [
+        "Erytritol",
+        "45 g"
+      ],
+      [
+        "Olivový alebo repkový olej",
+        "10 g"
+      ],
+      [
+        "Citrónová šťava",
+        "20 ml"
+      ],
+      [
+        "Citrónová kôra",
+        "3 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "6 g"
+      ],
+      [
+        "Soľ",
+        "1 g"
+      ],
+      [
+        "Práškový erytritol na polevu",
+        "10 g"
+      ],
+      [
+        "Citrónová šťava na polevu",
+        "5 ml"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 170 °C. Menšiu chlebíčkovú formu približne 20 × 9 cm vylož papierom.",
+      "Vajcia vyšľahaj s erytritolom. Primiešaj skyr, olej, citrónovú šťavu a kôru.",
+      "Múku premiešaj s práškom do pečiva a soľou. Suchú zmes krátko vmiešaj do mokrej, len kým sa spojí. Čučoriedky jemne obaľ v lyžičke múky odobratej z odváženého množstva a opatrne ich zapracuj.",
+      "Cesto prelož do formy a peč 38–45 minút. Ak vrch tmavne príliš rýchlo, prikry ho papierom. Špajľa má vyjsť bez surového cesta, ale stred môže zostať vláčny.",
+      "Nechaj 15 minút vo forme, potom úplne vychladnúť. Zmiešaj práškový erytritol s citrónovou šťavou a tenko pokvapkaj vrch. Rozdeľ na 10 plátkov."
+    ],
+    "source": "SAVOR Original · odľahčený ovocný loaf",
+    "yieldCount": 10,
+    "yieldUnit": "plátkov",
+    "portionGrams": 55,
+    "batchWeight": 550,
+    "sourceUrl": "https://bakeitgood.com/recipes/blueberry-lemon-loaf-cake",
+    "nutritionStatus": "orientačný prepočet z gramáží; pri erytritole sa energia môže líšiť podľa značky",
+    "photo": "Bake It Good · blueberry lemon loaf"
+  },
+  {
+    "id": "savor-carrot-cake-skyr-loaf",
+    "name": "Mrkvový cake loaf so škoricou a ľahkým cream-cheese krémom",
+    "kcal": 128,
+    "p": 7.5,
+    "c": 18,
+    "f": 3.2,
+    "time": 70,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sweet Treats",
+      "Baking",
+      "Loaf Cake",
+      "Low Calorie"
+    ],
+    "img": "https://www.foodsco.net/content/v2/binary/image/recipe/images/carrot-cake-loaf-with-cream-cheese-frosting-5a8f179f84aee1f93240d1fd--11_carrot-cake-loaf-with-cream-cheese-frosting_easter_p_21-tkc-0264_b.jpg",
+    "desc": "Mrkvový loaf s vláčnou striedkou, škoricou a tenkou vrstvou krémovej polevy zo skyru a light cream cheese. Chuťou pripomína carrot cake, nie suchý proteínový chlebík.",
+    "ingredients": [
+      [
+        "Hladká múka (suchá)",
+        "110 g"
+      ],
+      [
+        "Mrkva, najemno nastrúhaná",
+        "160 g"
+      ],
+      [
+        "Skyr biely",
+        "120 g"
+      ],
+      [
+        "Vajcia",
+        "2 ks"
+      ],
+      [
+        "Jablkové pyré bez cukru",
+        "60 g"
+      ],
+      [
+        "Erytritol",
+        "45 g"
+      ],
+      [
+        "Olej",
+        "8 g"
+      ],
+      [
+        "Vlašské orechy, nasekané",
+        "10 g"
+      ],
+      [
+        "Škorica",
+        "2 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "5 g"
+      ],
+      [
+        "Jedlá sóda",
+        "1 g"
+      ],
+      [
+        "Soľ",
+        "1 g"
+      ],
+      [
+        "Light cream cheese",
+        "45 g"
+      ],
+      [
+        "Skyr do krému",
+        "35 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ],
+      [
+        "Práškový erytritol do krému",
+        "8 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 170 °C. Menšiu chlebíčkovú formu vylož papierom. Mrkvu nastrúhaj najemno a ak pustí veľa šťavy, len ju zľahka vyžmýkaj.",
+      "Vajcia vyšľahaj s erytritolom, primiešaj skyr, jablkové pyré a olej. V druhej miske premiešaj múku, škoricu, prášok do pečiva, sódu a soľ.",
+      "Suché suroviny vmiešaj do mokrých len do spojenia. Zapracuj mrkvu a nasekané orechy. Cesto má byť husté a vlhké.",
+      "Peč 40–48 minút, podľa potreby prikry vrch. Nechaj 15 minút vo forme a potom úplne vychladnúť.",
+      "Na krém premiešaj light cream cheese so skyrom, vanilkou a práškovým erytritolom. Rozotri tenkú vrstvu na vychladnutý loaf a rozdeľ na 8 plátkov."
+    ],
+    "source": "SAVOR Original · odľahčená inšpirácia carrot cake loaf",
+    "yieldCount": 8,
+    "yieldUnit": "plátkov",
+    "portionGrams": 78,
+    "batchWeight": 624,
+    "sourceUrl": "https://www.foodsco.net/r/carrot-cake-loaf-with-cream-cheese-frosting-recipe/5a8f179f84aee1f93240d1fd",
+    "nutritionStatus": "orientačný prepočet z gramáží; vrátane tenkej vrstvy krému",
+    "photo": "FoodsCo · carrot cake loaf with cream cheese frosting"
   }
 ]
