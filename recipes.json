@@ -7928,10 +7928,10 @@
   {
     "id": "savor-protein-chicken-alfredo-pasta",
     "name": "Chicken Alfredo s kuracím mäsom",
-    "kcal": 390,
-    "p": 32,
-    "c": 38,
-    "f": 12,
+    "kcal": 449,
+    "p": 36.7,
+    "c": 51,
+    "f": 10.9,
     "time": 30,
     "tag": "Hlavné jedlá",
     "cats": [
@@ -7998,7 +7998,7 @@
     "yieldUnit": "veľkej porcie",
     "portionGrams": 340,
     "batchWeight": 340,
-    "nutritionStatus": "Orientačné hodnoty pre jednoporcovú adaptáciu. Pôvodný recept Lark uvádza na porciu 390 kcal, 32 g bielkovín; Hungry Girl uvádza 380 kcal a 41,5 g bielkovín pri inom pomere cestovín, kuracieho mäsa a cottage omáčky.",
+    "nutritionStatus": "Orientačný prepočet pre 56 g suchých celozrnných cestovín; cícerové cestoviny môžu mať odlišné makrá.",
     "photo": "Hungry Girl · Protein-Packed Chicken Alfredo"
   },
   {
@@ -29564,10 +29564,10 @@
     ],
     "yieldCount": 10,
     "yieldUnit": "plátkov",
-    "portionGrams": 58,
-    "batchWeight": 580,
+    "portionGrams": 65,
+    "batchWeight": 650,
     "source": "SAVOR Original · upravený vláčny loaf",
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží na 10 plátkov; erytritol má zanedbateľnú energiu. Skutočná hodnota závisí od značiek a hmotnosti po upečení."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží na 10 plátkov; hmotnosť hotového loafu je odhad po upečení a môže sa mierne líšiť."
   },
   {
     "id": "savor-apple-cinnamon-crumble-loaf",
@@ -29642,10 +29642,10 @@
     ],
     "yieldCount": 10,
     "yieldUnit": "plátkov",
-    "portionGrams": 58,
-    "batchWeight": 580,
+    "portionGrams": 53,
+    "batchWeight": 530,
     "source": "SAVOR Original · upravený vláčny loaf",
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží na 10 plátkov; erytritol má zanedbateľnú energiu. Skutočná hodnota závisí od značiek a hmotnosti po upečení."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží na 10 plátkov; hmotnosť hotového loafu je odhad po upečení a môže sa mierne líšiť."
   },
   {
     "id": "savor-lemon-poppy-loaf",
@@ -29724,10 +29724,10 @@
     ],
     "yieldCount": 10,
     "yieldUnit": "plátkov",
-    "portionGrams": 58,
-    "batchWeight": 580,
+    "portionGrams": 43,
+    "batchWeight": 430,
     "source": "SAVOR Original · upravený vláčny loaf",
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží na 10 plátkov; erytritol má zanedbateľnú energiu. Skutočná hodnota závisí od značiek a hmotnosti po upečení."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží na 10 plátkov; hmotnosť hotového loafu je odhad po upečení a môže sa mierne líšiť."
   },
   {
     "id": "savor-raspberry-white-chocolate-loaf-cake",
@@ -29798,10 +29798,10 @@
     ],
     "yieldCount": 10,
     "yieldUnit": "plátkov",
-    "portionGrams": 58,
-    "batchWeight": 580,
+    "portionGrams": 53,
+    "batchWeight": 530,
     "source": "SAVOR Original · upravený vláčny loaf",
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží na 10 plátkov; erytritol má zanedbateľnú energiu. Skutočná hodnota závisí od značiek a hmotnosti po upečení."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží na 10 plátkov; hmotnosť hotového loafu je odhad po upečení a môže sa mierne líšiť."
   },
   {
     "id": "savor-carrot-pineapple-loaf",
@@ -29880,10 +29880,10 @@
     ],
     "yieldCount": 10,
     "yieldUnit": "plátkov",
-    "portionGrams": 58,
-    "batchWeight": 580,
+    "portionGrams": 54.5,
+    "batchWeight": 545,
     "source": "SAVOR Original · upravený vláčny loaf",
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží na 10 plátkov; erytritol má zanedbateľnú energiu. Skutočná hodnota závisí od značiek a hmotnosti po upečení."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží na 10 plátkov; hmotnosť hotového loafu je odhad po upečení a môže sa mierne líšiť."
   },
   {
     "id": "savor-chocolate-hazelnut-swirl-loaf",
@@ -29958,10 +29958,10 @@
     ],
     "yieldCount": 10,
     "yieldUnit": "plátkov",
-    "portionGrams": 58,
-    "batchWeight": 580,
+    "portionGrams": 41,
+    "batchWeight": 410,
     "source": "SAVOR Original · upravený vláčny loaf",
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží na 10 plátkov; erytritol má zanedbateľnú energiu. Skutočná hodnota závisí od značiek a hmotnosti po upečení."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží na 10 plátkov; hmotnosť hotového loafu je odhad po upečení a môže sa mierne líšiť."
   },
   {
     "id": "savor-pumpkin-cheesecake-loaf",
@@ -30040,10 +30040,10 @@
     ],
     "yieldCount": 10,
     "yieldUnit": "plátkov",
-    "portionGrams": 58,
-    "batchWeight": 580,
+    "portionGrams": 52.5,
+    "batchWeight": 525,
     "source": "SAVOR Original · upravený vláčny loaf",
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží na 10 plátkov; erytritol má zanedbateľnú energiu. Skutočná hodnota závisí od značiek a hmotnosti po upečení."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží na 10 plátkov; hmotnosť hotového loafu je odhad po upečení a môže sa mierne líšiť."
   },
   {
     "id": "savor-orange-cranberry-loaf",
@@ -30118,10 +30118,10 @@
     ],
     "yieldCount": 10,
     "yieldUnit": "plátkov",
-    "portionGrams": 58,
-    "batchWeight": 580,
+    "portionGrams": 50,
+    "batchWeight": 500,
     "source": "SAVOR Original · upravený vláčny loaf",
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží na 10 plátkov; erytritol má zanedbateľnú energiu. Skutočná hodnota závisí od značiek a hmotnosti po upečení."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží na 10 plátkov; hmotnosť hotového loafu je odhad po upečení a môže sa mierne líšiť."
   },
   {
     "id": "savor-crispy-chicken-burger",
@@ -30593,10 +30593,10 @@
     ],
     "yieldCount": 1,
     "yieldUnit": "pizza",
-    "portionGrams": 250,
-    "batchWeight": 250,
+    "portionGrams": 220,
+    "batchWeight": 220,
     "source": "SAVOR · odľahčená domáca verzia",
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží a počtu porcií; hodnoty sa líšia podľa značiek surovín a úpravy."
+    "nutritionStatus": "Orientačný prepočet na jednu tenšiu pizzu; hmotnosť po upečení je približná."
   },
   {
     "id": "savor-crispy-chicken-tacos",
@@ -30726,10 +30726,10 @@
     ],
     "yieldCount": 1,
     "yieldUnit": "porcia",
-    "portionGrams": 190,
-    "batchWeight": 190,
+    "portionGrams": 155,
+    "batchWeight": 155,
     "source": "SAVOR · odľahčená domáca verzia",
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží a počtu porcií; hodnoty sa líšia podľa značiek surovín a úpravy."
+    "nutritionStatus": "Orientačný prepočet na porciu po upečení vrátane jogurtového dipu; hmotnosť je približná."
   },
   {
     "id": "savor-salmon-sushi-bake",
@@ -31032,10 +31032,10 @@
     ],
     "yieldCount": 8,
     "yieldUnit": "cookies",
-    "portionGrams": 38,
-    "batchWeight": 304,
+    "portionGrams": 32,
+    "batchWeight": 256,
     "source": "SAVOR · odľahčená domáca verzia",
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží a počtu porcií; hodnoty sa líšia podľa značiek surovín a úpravy."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží na 8 menších cookies; hmotnosť po upečení je približná."
   },
   {
     "id": "savor-homemade-donuts",
@@ -31165,9 +31165,9 @@
     ],
     "yieldCount": 2,
     "yieldUnit": "porcie (2 sticks na porciu)",
-    "portionGrams": 95,
-    "batchWeight": 190,
+    "portionGrams": 81,
+    "batchWeight": 162,
     "source": "SAVOR · odľahčená domáca verzia",
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží a počtu porcií; hodnoty sa líšia podľa značiek surovín a úpravy."
+    "nutritionStatus": "Orientačný prepočet na 2 porcie po 2 tyčinky vrátane dipu; hmotnosť je odhad podľa surovín."
   }
 ]
