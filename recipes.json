@@ -1347,8 +1347,7 @@
     "tag": "Creative",
     "cats": [
       "Creative Meals",
-      "Everyday Food",
-      "High Protein"
+      "Everyday Food"
     ],
     "img": "https://media.riverford.co.uk/images/photo-1500x1500-59852c6678fcf7c20eb53f610709bb7f.jpg",
     "desc": "Umami ryža s hubami, edamame a jemným miso dressingom.",
@@ -9518,8 +9517,7 @@
     "cats": [
       "Creative Meals",
       "Everyday Food",
-      "Vegetarian",
-      "High Protein"
+      "Vegetarian"
     ],
     "img": "https://images.aws.nestle.recipes/resized/c138462a5d5385e9de461b6cc01a273e_qb_184695_reispapier_dumplings_16x9_944_531.jpg",
     "desc": "Zlatisté, na povrchu chrumkavé a vo vnútri šťavnaté taštičky z ryžového papiera plnené tofu, hubami a zeleninou. Podávajú sa s malou porciou edamame ryže, uhorkou a ostrým chilli-limetkovým dipom – teda ako kompletný obed, nie iba snack.",
@@ -27176,12 +27174,11 @@
     "c": 19.1,
     "f": 2.6,
     "time": 150,
-    "tag": "High Protein",
+    "tag": "Sweet Treat",
     "cats": [
       "Sweet Treats",
       "Baking",
-      "Christmas",
-      "High Protein"
+      "Christmas"
     ],
     "img": "https://www.protein.sk/imgs/2203.jpg",
     "photo": "Protein.sk · braided Christmas vánočka",
@@ -39945,7 +39942,6 @@
     "cats": [
       "Koláče",
       "Dezert",
-      "High Protein",
       "Vianoce"
     ],
     "desc": "Mandľový korpus s jemným vanilkovým krémom v ľahšej verzii, inšpirovaný švédskou mandľovou tortou.",
