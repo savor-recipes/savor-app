@@ -2361,7 +2361,10 @@
     "yieldUnit": "porcií",
     "portionGrams": 301,
     "batchWeight": 602,
-    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín"
+    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
+    "img": "https://www.thehealthyhomecook.com/wp-content/uploads/2024/01/Creamy-Dijon-Dill-Chicken-6.jpg",
+    "photo": "The Healthy Home Cook · Creamy Dijon Dill Chicken",
+    "sourceUrl": "https://www.thehealthyhomecook.com/creamy-dijon-dill-chicken/"
   },
   {
     "id": "raspberry-protein-cheesecake",
@@ -23530,7 +23533,7 @@
       "High Protein",
       "Sezónne ovocie"
     ],
-    "img": "",
+    "img": "https://s3.us-east-2.amazonaws.com/pfimg1/012/d8/74/d874e39ccbefc2a7cec32b12b5168f07_500x500.jpg",
     "desc": "Svieži šalát, v ktorom sa stretne šťavnatý pomaranč a grep so sladkými kúskami sušených fíg, slanou fetou a citrónovo-horčicovým dresingom. Kuracie mäso z neho robí plnohodnotný obed. Fotografia zatiaľ nie je priradená, aby sa nezobrazoval nesúvisiaci obrázok.",
     "ingredients": [
       [
@@ -23590,9 +23593,9 @@
     "yieldUnit": "porcia",
     "portionGrams": 390,
     "batchWeight": 390,
-    "sourceUrl": "https://valleyfig.com/wp-content/uploads/2019/08/discover-california-figs.pdf",
+    "sourceUrl": "https://www.punchfork.com/recipe/Greek-Style-Chicken-Spinach-Salad-with-Dried-Figs-and-Feta-The-Mediterranean-Dish",
     "nutritionStatus": "orientačný prepočet z uvedených gramáží",
-    "photo": ""
+    "photo": "The Mediterranean Dish / Punchfork · Greek-style chicken salad with dried figs and feta"
   },
   {
     "id": "savor-protein-brookies-zero-drink",
@@ -23611,7 +23614,7 @@
       "Low Calorie",
       "Bez pridaného cukru"
     ],
-    "img": "",
+    "img": "https://pescience.ca/cdn/shop/articles/chocolate-chip-protein-brookie-488230.jpg?v=1696544035&width=1100",
     "desc": "Vláčne čokoládové proteínové brookies s chrumkavou sušienkou na povrchu. Uvedené makrá zahŕňajú aj jednu sušienku na každý kúsok; výsledok závisí od zvoleného typu sušienok.",
     "ingredients": [
       [
@@ -23652,8 +23655,9 @@
     "yieldUnit": "kúskov",
     "portionGrams": 56,
     "batchWeight": 504,
-    "sourceUrl": "",
-    "nutritionStatus": "Orientačný odhad na 1/9 dávky vrátane jednej sušienky; hodnoty sa líšia podľa značky proteínu a sušienok."
+    "sourceUrl": "https://pescience.ca/blogs/recipes/chocolate-chip-protein-brookie",
+    "nutritionStatus": "Orientačný odhad na 1/9 dávky vrátane jednej sušienky; hodnoty sa líšia podľa značky proteínu a sušienok.",
+    "photo": "PEScience · Chocolate Chip Protein Brookie"
   },
   {
     "id": "savor-protein-cookie-bars-chocolate",
@@ -23671,7 +23675,7 @@
       "High Protein",
       "Meal Prep"
     ],
-    "img": "",
+    "img": "https://images.squarespace-cdn.com/content/v1/5c9534c4af4683461d462c6b/1569447863826-LG9V1BP035QJKBZN10PF/cookies1.jpg",
     "desc": "Mäkké, jemne žuvacie sušienkové rezy s vanilkou a kúskami čokolády. Sú praktické na prípravu vopred a výborne chutia aj po vychladnutí.",
     "ingredients": [
       [
@@ -23727,8 +23731,9 @@
     "yieldUnit": "rezov",
     "portionGrams": 47,
     "batchWeight": 419,
-    "sourceUrl": "",
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 9 rezov."
+    "sourceUrl": "https://www.flolondon.co.uk/all-posts/chocolate-amp-hazelnut-protein-chunk-cookies",
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 9 rezov.",
+    "photo": "FLO London · Chocolate & Hazelnut Protein Chunk Cookies"
   },
   {
     "id": "savor-protein-cheesecake-brownies",
@@ -24068,7 +24073,7 @@
       "Brownies",
       "High Protein"
     ],
-    "img": "",
+    "img": "https://piovariations.cdn.podravka.net/b19f9ae8-483c-11f0-84c9-82076369bdb4/v/f2b1f6a6-64bc-11eb-b6c2-0242ac130010/1024x768-f2b21802-64bc-11eb-a115-0242ac130010.webp",
     "desc": "Muffiny, ktoré spájajú vláčny kakaový brownie základ s mäkkou vanilkovou cookie vrstvou a kúskami čokolády. Dva obľúbené dezerty v jednom malom koláčiku.",
     "ingredients": [
       [
@@ -24129,8 +24134,9 @@
     "yieldUnit": "muffinov",
     "portionGrams": 55,
     "batchWeight": 328,
-    "sourceUrl": "",
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 zo 6 muffinov."
+    "sourceUrl": "https://web.coolinarika.com/recept/brookie-muffins-0d682004-4822-11f0-8211-7eb1a9a343e3",
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 zo 6 muffinov.",
+    "photo": "Coolinarika · Brookie muffins"
   },
   {
     "id": "savor-mini-raspberry-protein-cheesecake-bites",
@@ -24199,7 +24205,10 @@
     "yieldUnit": "mini cheesecakov",
     "portionGrams": 59,
     "batchWeight": 475,
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 8 mini cheesecakov."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 8 mini cheesecakov.",
+    "img": "https://goodnessavenue.com/wp-content/uploads/2023/02/mini-protein-cheesecakes-crop.jpg",
+    "photo": "Goodness Avenue · Mini Protein Cheesecakes",
+    "sourceUrl": "https://goodnessavenue.com/mini-protein-cheesecakes/"
   },
   {
     "id": "savor-mini-fudgy-protein-brownie-bites",
@@ -24907,7 +24916,10 @@
     "yieldUnit": "mini quiche",
     "portionGrams": 79,
     "batchWeight": 475,
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 zo 6 mini quiche."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 zo 6 mini quiche.",
+    "img": "https://recettox.com/cdn-cgi/image/fit%3Dcontain%2Cwidth%3D768%2Cquality%3D80%2Cformat%3Dauto/assets/images/1756133208081-94l1eh95.jpg",
+    "photo": "Recettox · Mini crustless spinach and feta quiches",
+    "sourceUrl": "https://recettox.com/recipes/mini-quiches-epinards-feta"
   },
   {
     "id": "savor-light-quiche-lorraine-oat-crust",
@@ -25004,7 +25016,10 @@
     "yieldUnit": "porcií",
     "portionGrams": 134,
     "batchWeight": 804,
-    "nutritionStatus": "Orientačný odhad približne 215 kcal na 1/6 quiche pri použití nízkotučného cottage, light syra a uvedených gramáží. Skutočná hodnota závisí od značiek surovín."
+    "nutritionStatus": "Orientačný odhad približne 215 kcal na 1/6 quiche pri použití nízkotučného cottage, light syra a uvedených gramáží. Skutočná hodnota závisí od značiek surovín.",
+    "img": "https://img-3.journaldesfemmes.fr/i5FE0yd5GEvPNlqDC0VEl1p3HNY%3D/1500x/smart/264ea70f0d47406ca8fb2d0648fc07f2/ccmcms-jdf/40082566.jpg",
+    "photo": "Journal des Femmes · Quiche Lorraine",
+    "sourceUrl": "https://cuisine.journaldesfemmes.fr/gastronomie/3266273-moins-calorique-et-riche-en-proteines-cette-variante-de-la-quiche-lorraine-remplace-la-creme-fraiche-par/"
   },
   {
     "id": "savor-spinach-feta-sundried-tomato-quiche",
@@ -25751,7 +25766,7 @@
       "Meal prep",
       "Vegetariánske"
     ],
-    "sourceUrl": "https://cookingwells.com/savory-spinach-feta-muffins-flavorful-and-easy-recipe/",
+    "sourceUrl": "https://saltsomsocker.se/spenat-aggmuffins-med-fetaost-soltorkade-tomater/",
     "source": "SAVOR – mini proteínové slané muffiny",
     "desc": "Vláčne malé muffiny z cottage syra, vajíčka a špenátu so slanou fetou a kúskami sušených paradajok. Výborné aj studené do školy.",
     "yieldCount": 8,
@@ -25803,7 +25818,9 @@
       "Rozdeľ do formičiek a peč 18–22 minút, kým povrch spevnie a zozlatne.",
       "Nechaj 5 minút vychladnúť. Uchovávaj v chladničke."
     ],
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 8 mini muffinov."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 8 mini muffinov.",
+    "img": "https://saltsomsocker.se/app/uploads/sites/9/2021/01/DSC_6306-saltsomsocker-1367x2048.jpg",
+    "photo": "Salt som Socker · Spinach and egg muffins with feta and sun-dried tomatoes"
   },
   {
     "id": "savor-baked-rice-paper-dumplings",
@@ -25897,7 +25914,7 @@
       "Talianska kuchyňa",
       "Vegetariánske"
     ],
-    "sourceUrl": "",
+    "sourceUrl": "https://picnic.app/fr/recettes/67c56b68dcfa7e47823ff8ab/escargots-pesto-mozzarella-tomates-sches",
     "source": "SAVOR – paradajkovo-mozzarellová obmena slaných slimákov",
     "desc": "Malé chrumkavé slimáky z tenkej vrstvy lístkového cesta s bazalkovým pestom, paradajkami a mozzarellou.",
     "yieldCount": 10,
@@ -25941,7 +25958,9 @@
       "Cesto pevne zroluj, nakrájaj na 10 slimákov a ulož na plech reznou stranou nahor.",
       "Potri vajcom a peč 15–18 minút dozlatista."
     ],
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 10 slimákov."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 10 slimákov.",
+    "img": "https://storefront-prod.fr.picnicinternational.com/static/images/recipes/be60acc3c14dcbbe98f7b1981fde80048636e8c54ef4e859dee3d294e1ac21ba/filled-600x600.webp",
+    "photo": "Picnic · Pesto, mozzarella and sun-dried tomato pinwheels"
   },
   {
     "id": "savor-smoky-roasted-chickpeas",
@@ -26074,7 +26093,7 @@
       "Mini dezerty",
       "High Protein"
     ],
-    "sourceUrl": "https://www.etsy.com/listing/1860279572/pistachio-raspberry-cheesecake-domes-a",
+    "sourceUrl": "https://www.sainsburysmagazine.co.uk/recipes/desserts/raspberry-and-ricotta-baked-cheesecakes-with-pistachios-and-honey",
     "source": "SAVOR – ľahšie mini cheesecake košíčky",
     "desc": "Malé krémové cheesecake sústa s malinovým stredom a tenkou pistáciovou vrstvou. Jemne sladké, svieže a porciované po jednom kúsku.",
     "yieldCount": 8,
@@ -26130,7 +26149,9 @@
       "Peč približne 18–20 minút, stred môže zostať jemne pružný. Nechaj vychladnúť a aspoň 2 hodiny chladiť.",
       "Pistáciový krém zrieď kvapkou teplej vody a tenko ním ozdob vrch."
     ],
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 8 kúskov."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 8 kúskov.",
+    "img": "https://www.sainsburysmagazine.co.uk/uploads/media/1080x1155/00/5180-Raspberry-ricotta-cheesecakes1120.jpg?v=1-0",
+    "photo": "Sainsbury's Magazine · Raspberry and ricotta mini cheesecakes with pistachios"
   },
   {
     "id": "savor-mini-chocolate-orange-brownie-bites",
@@ -26201,7 +26222,10 @@
       "Rozotri do formy a peč 14–17 minút. Stred má zostať vláčny, neprepekaj ho.",
       "Po úplnom vychladnutí nakrájaj na 8 kúskov."
     ],
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 8 kúskov."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 8 kúskov.",
+    "img": "https://inoeda.com/uploads/posts/2020-10/1601679017_screenshot_43.jpg",
+    "photo": "Inoeda · Chocolate-orange brownies",
+    "sourceUrl": "https://inoeda.com/6148-shokoladno-apelsinovyj-brauni.html"
   },
   {
     "id": "savor-mini-apple-crisp-cheesecake-bites",
@@ -26377,7 +26401,7 @@
       "Ovocné",
       "High Protein"
     ],
-    "sourceUrl": "",
+    "sourceUrl": "https://delight-fuel.com/2022/06/05/raspberry-white-chocolate-donuts/",
     "source": "SAVOR – malinové mini donuty",
     "desc": "Nadýchané pečené mini donuty s malinami a tenkou polevou z bielej čokolády. Jemne kyslasté, vláčne a porciované po jednom kúsku.",
     "yieldCount": 8,
@@ -26437,7 +26461,9 @@
       "Peč 12–15 minút, nechaj 5 minút vo forme a potom vyklop.",
       "Bielu čokoládu rozpusti a tenko ňou ozdob vychladnuté donuty."
     ],
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 8 mini donutov."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 8 mini donutov.",
+    "img": "https://images.getrecipekit.com/20221103171418-white_chocolate_raspberry_donuts_recipe_delightfuel_web.jpg?aspect_ratio=4%3A3&quality=90",
+    "photo": "Delight Fuel · White chocolate raspberry donuts"
   },
   {
     "id": "savor-mini-hazelnut-filled-protein-cookies",
@@ -26454,7 +26480,7 @@
       "Cookies",
       "High Protein"
     ],
-    "sourceUrl": "",
+    "sourceUrl": "https://cookieman.com.au/products/chunky-choc-chip-loaded-with-choc-hazelnut-100g-protein-cookies",
     "source": "SAVOR – plnené proteínové cookies",
     "desc": "Mäkké mini cookies s vanilkovým cestom a malým lieskovoorieškovým čokoládovým stredom. Najlepšie sú mierne nedopečené a po vychladnutí vláčne.",
     "yieldCount": 8,
@@ -26506,7 +26532,9 @@
       "Ulož na plech, jemne splošti a peč pri 175 °C 9–11 minút. Stred má zostať mäkký.",
       "Po vytiahnutí nechaj cookies aspoň 10 minút stuhnúť na plechu."
     ],
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 8 cookies."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 8 cookies.",
+    "img": "https://cookieman.com.au/cdn/shop/files/0018_Chunky_Choc_Chip_with_Choc_Hazelnut_Filling_2.jpg?v=1763594358",
+    "photo": "Cookie Man · Chocolate-hazelnut filled cookies"
   },
   {
     "id": "savor-protein-homemade-pita",
@@ -26580,7 +26608,7 @@
       "Prílohy",
       "High Protein"
     ],
-    "sourceUrl": "https://www.lemon8-app.com/%40cookingkatielady/7538427787137286669",
+    "sourceUrl": "https://www.punchfork.com/recipe/Garlic-Greek-Yoghurt-Naan-Bread-Slimming-Eats",
     "source": "SAVOR – jednoduchý jogurtový naan",
     "desc": "Mäkké ploché chlebíky bez droždia, ktoré sa pripravujú na panvici. Skvelé ku kari, dipom aj gréckym jedlám.",
     "yieldCount": 6,
@@ -26620,7 +26648,9 @@
       "Opekaj na suchej rozpálenej panvici 1–2 minúty z každej strany, kým sa vytvoria bubliny a hnedé škvrny.",
       "Po upečení môžeš potrieť trochou vody s cesnakom a posypať petržlenom."
     ],
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 zo 6 naan chlebíkov."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 zo 6 naan chlebíkov.",
+    "img": "https://s3.us-east-2.amazonaws.com/pfimg1/013/ec/74/ec74c0d1069c331a20f45ce694d61298_500x500.jpg",
+    "photo": "Slimming Eats / Punchfork · Garlic Greek yoghurt naan"
   },
   {
     "id": "savor-cottage-cheese-protein-buns",
@@ -27011,8 +27041,10 @@
     "portionGrams": 32,
     "batchWeight": 320,
     "source": "SAVOR – rýchle jogurtovo-parmezánové tyčinky",
-    "sourceUrl": "",
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 10 tyčiniek."
+    "sourceUrl": "https://pekdom.ru/recepty/hleb/6525-hlebnye-palochki-s-nulja.html",
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 10 tyčiniek.",
+    "img": "https://pekdom.ru/uploads/posts/2023-08/1692278537_13.jpg",
+    "photo": "Pekdom · Homemade Parmesan garlic breadsticks"
   },
   {
     "id": "savor-poppy-syrniki-sour-cherry",
@@ -27087,7 +27119,10 @@
     "portionGrams": 465,
     "batchWeight": 465,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; jedna porcia vrátane vanilkového krému a višňového rozvaru."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; jedna porcia vrátane vanilkového krému a višňového rozvaru.",
+    "img": "https://www.makfa.ru/upload/iblock/fe3/njfxzx2ps0falfmzfrw1bcr8fkuy9klj.jpg",
+    "photo": "MAKFA · Poppy seed syrniki with jam",
+    "sourceUrl": "https://www.makfa.ru/recipes/syrniki-s-makom/"
   },
   {
     "id": "savor-pistachio-syrniki-raspberry",
@@ -27157,7 +27192,10 @@
     "portionGrams": 455,
     "batchWeight": 455,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; jedna porcia vrátane jogurtového krému a malinového rozvaru."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; jedna porcia vrátane jogurtového krému a malinového rozvaru.",
+    "img": "https://imageproxy.wolt.com/menu/menu-images/67f91046951e2b1d57d472d4/35e7379a-14eb-11f1-8bdd-1611f9fa0271_syrniki_with_poppy_seeds_condensed_milk_and_fresh_raspberry.jpeg_v_202602282319",
+    "photo": "Wolt · Syrniki with raspberries and pistachios",
+    "sourceUrl": "https://wolt.com/en/cyp/limassol/restaurant/pushkin-restaurant"
   },
   {
     "id": "savor-vanilla-quinoa-raspberry-pudding",
@@ -27525,7 +27563,10 @@
     "portionGrams": 65,
     "batchWeight": 520,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 8 mochi."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; približne na 1 z 8 mochi.",
+    "img": "https://asset.tokyo-recipes.com/upload/save_image/86/86994024733765d0dc87e8d892244397.jpg?h=648&impolicy=crop&w=754",
+    "photo": "Tokyo Recipes by Nadia · Strawberry fruit daifuku mochi",
+    "sourceUrl": "https://tokyo-recipes.com/en/user/356/recipe/330"
   },
   {
     "id": "savor-light-swedish-almond-cake",
@@ -27691,7 +27732,10 @@
     "portionGrams": 650,
     "batchWeight": 650,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; jedna kompletná porcia vrátane pyré, omáčky a brusnicového džemu."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; jedna kompletná porcia vrátane pyré, omáčky a brusnicového džemu.",
+    "img": "https://www.ikea.com/gb/en/images/products/meatballs-swedish-15-piece__0527872_PE645563_S5.JPG?f=xxxl",
+    "photo": "IKEA · Swedish meatballs with mashed potatoes and lingonberry",
+    "sourceUrl": "https://www.ikea.com/gb/en/p/meatballs-meatballs-swedish-15-piece-60331035/"
   },
   {
     "id": "savor-salmon-dill-potatoes",
@@ -27878,7 +27922,10 @@
     "portionGrams": 252,
     "batchWeight": 252,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný prepočet; závisí najmä od veľkosti a zloženia bagelu a údeného lososa."
+    "nutritionStatus": "Orientačný prepočet; závisí najmä od veľkosti a zloženia bagelu a údeného lososa.",
+    "img": "https://recipesbyleticia.com/assets/images/1763664450679-C65CTTI3.webp",
+    "photo": "Recipes by Leticia · Smoked salmon and dill bagel sandwich",
+    "sourceUrl": "https://recipesbyleticia.com/recipes/smoked-salmon-dill-bagel"
   },
   {
     "id": "savor-pesto-mozzarella-bagel",
@@ -27934,7 +27981,10 @@
     "portionGrams": 272,
     "batchWeight": 272,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný prepočet; závisí najmä od veľkosti bagelu, pesta a konkrétnej light mozzarelly."
+    "nutritionStatus": "Orientačný prepočet; závisí najmä od veľkosti bagelu, pesta a konkrétnej light mozzarelly.",
+    "img": "https://www.putka.pl/app/uploads/2025/09/bajgle_04.jpg",
+    "photo": "Putka · Sesame bagel with mozzarella and pesto",
+    "sourceUrl": "https://www.putka.pl/ksiega-inspiracji/bajgiel-z-czym-to-sie-je-pomysly-na-bajgle/"
   },
   {
     "id": "savor-chicken-karicka-stuffed",
@@ -27996,7 +28046,10 @@
     "portionGrams": 265,
     "batchWeight": 265,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín.",
+    "img": "https://recipescdn.b-cdn.net/scraper/4recipe.com/stuffed-chicken-breast-with-cream-cheese-feta-spinach-and-sun-dried-tomatoes_dfbe56b43c81_f.webp",
+    "photo": "Mia Dishes · Creamy Tuscan stuffed chicken roll-ups",
+    "sourceUrl": "https://miadishes.com/creamy-tuscan-chicken-roll-ups-recipe/"
   },
   {
     "id": "savor-pesto-gnocchi-ricotta",
@@ -28374,7 +28427,10 @@
     "portionGrams": 80,
     "batchWeight": 160,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín."
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín.",
+    "img": "https://www.stonehouseoliveoil.com/cdn/shop/articles/pesto_whipped_cottage_cheese_dip_591209a7-8819-4c02-83cc-4b9cb9e2b922_500x.jpg?v=1781813969",
+    "photo": "Stonehouse Olive Oil · Pesto whipped cottage cheese dip",
+    "sourceUrl": "https://www.stonehouseoliveoil.com/blogs/stonehouse-recipes/walnut-lemon-pesto-whipped-cottage-cheese-dip"
   },
   {
     "id": "savor-poppy-linzer-cookies",
