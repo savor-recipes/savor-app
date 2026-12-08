@@ -7927,16 +7927,17 @@
   },
   {
     "id": "savor-protein-chicken-alfredo-pasta",
-    "name": "Creamy protein chicken Alfredo pasta",
+    "name": "Chicken Alfredo s kuracím mäsom",
     "kcal": 390,
     "p": 32,
     "c": 38,
     "f": 12,
     "time": 30,
-    "tag": "High Protein",
+    "tag": "Hlavné jedlá",
     "cats": [
-      "Creative Meals",
-      "Everyday Food",
+      "Hlavné jedlá",
+      "Slané jedlá",
+      "Cestoviny",
       "High Protein"
     ],
     "img": "https://d2gtpjxvvd720b.cloudfront.net/system/recipe/image/6584/default_Hungry-Girl-Healthy-Protein-Packed-Chicken-Alfredo-Recipe-20261020-1733-10364-9461.jpg",
@@ -30120,5 +30121,687 @@
     "batchWeight": 580,
     "source": "SAVOR Original · upravený vláčny loaf",
     "nutritionStatus": "Orientačný prepočet z uvedených gramáží na 10 plátkov; erytritol má zanedbateľnú energiu. Skutočná hodnota závisí od značiek a hmotnosti po upečení."
+  },
+  {
+    "id": "savor-crispy-chicken-burger",
+    "name": "Crispy chicken burger s jogurtovou omáčkou",
+    "kcal": 418,
+    "p": 35,
+    "c": 43,
+    "f": 12,
+    "time": 30,
+    "tag": "Hlavné jedlá",
+    "cats": [
+      "Hlavné jedlá",
+      "Slané jedlá",
+      "High Protein",
+      "Air Fryer"
+    ],
+    "img": "https://www.recipetineats.com/tachyon/2023/09/Crispy-fried-chicken-burgers_4.jpg?resize=900%2C1125&zoom=0.86",
+    "sourceUrl": "https://www.recipetineats.com/crispy-fried-chicken-burger/",
+    "photo": "RecipeTin Eats · crispy chicken burger",
+    "desc": "Chrumkavý kurací burger v mäkkej žemli s kyslou uhorkou, šalátom a cesnakovou jogurtovou omáčkou.",
+    "ingredients": [
+      [
+        "Kuracie prsia",
+        "110 g"
+      ],
+      [
+        "Burger žemľa",
+        "55 g"
+      ],
+      [
+        "Panko",
+        "14 g"
+      ],
+      [
+        "Vajce",
+        "18 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "Light majonéza",
+        "5 g"
+      ],
+      [
+        "Šalát, paradajka, uhorka",
+        "70 g"
+      ],
+      [
+        "Olej v spreji",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Kuracie prsia naklep, osoľ a okoreň paprikou.",
+      "Obaľ v škrobe, vajci a panko. Jemne postriekaj olejom.",
+      "V air fryeri peč pri 190 °C 10–14 minút; mäso musí byť úplne prepečené.",
+      "Jogurt zmiešaj s light majonézou, cesnakom a citrónom. Zostav burger."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "burger",
+    "portionGrams": 300,
+    "batchWeight": 300,
+    "source": "SAVOR · odľahčená domáca verzia",
+    "nutritionStatus": "Orientačný prepočet podľa gramáží na jednu porciu; hodnoty sa líšia podľa značiek surovín a prípravy."
+  },
+  {
+    "id": "savor-homemade-chicken-kebab",
+    "name": "Domáci chicken kebab v pite",
+    "kcal": 405,
+    "p": 36,
+    "c": 45,
+    "f": 9,
+    "time": 35,
+    "tag": "Hlavné jedlá",
+    "cats": [
+      "Hlavné jedlá",
+      "Slané jedlá",
+      "High Protein",
+      "Stredomorská kuchyňa"
+    ],
+    "img": "https://bsstatic.mrjack.es/wp-content/uploads/2020/10/kebab-pollo_4.jpg",
+    "sourceUrl": "https://bake-street.com/en/chicken-kebab/",
+    "photo": "Bake-Street · chicken kebab pita",
+    "desc": "Šťavnaté korenené kuracie mäso v pite so zeleninou a cesnakovým jogurtovým dresingom.",
+    "ingredients": [
+      [
+        "Kuracie prsia",
+        "120 g"
+      ],
+      [
+        "Pita chlieb",
+        "60 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "55 g"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Uhorka, paradajka, cibuľa, šalát",
+        "130 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ],
+      [
+        "Rasca, paprika, oregano",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Mäso nakrájaj na prúžky a premiešaj s olejom a koreninami.",
+      "Opekaj na panvici 6–8 minút, kým je úplne prepečené.",
+      "Jogurt zmiešaj s cesnakom, citrónom a soľou.",
+      "Pitu nahrej, naplň zeleninou a mäsom, pridaj dresing."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "veľká pita",
+    "portionGrams": 390,
+    "batchWeight": 390,
+    "source": "SAVOR · odľahčená domáca verzia",
+    "nutritionStatus": "Orientačný prepočet podľa gramáží na jednu porciu; hodnoty sa líšia podľa značiek surovín a prípravy."
+  },
+  {
+    "id": "savor-loaded-fries",
+    "name": "Loaded fries s kuracím mäsom a syrovou omáčkou",
+    "kcal": 438,
+    "p": 29,
+    "c": 48,
+    "f": 14,
+    "time": 35,
+    "tag": "Hlavné jedlá",
+    "cats": [
+      "Hlavné jedlá",
+      "Slané jedlá",
+      "Air Fryer",
+      "High Protein"
+    ],
+    "img": "https://www.einfachkochen.de/sites/einfachkochen.de/files/styles/768_576/public/2023-05/loaded_fries_rezept_3698.jpg?h=24395dc4&itok=4pJVOowC",
+    "sourceUrl": "https://www.einfachkochen.de/rezepte/pommes-der-pfanne-so-knusprig-lecker",
+    "photo": "Einfach Kochen · loaded fries",
+    "desc": "Chrumkavé zemiaky so syrovou omáčkou, kuracím mäsom, jarnou cibuľkou a jalapeños.",
+    "ingredients": [
+      [
+        "Zemiaky",
+        "200 g"
+      ],
+      [
+        "Kuracie prsia",
+        "75 g"
+      ],
+      [
+        "Cheddar light",
+        "25 g"
+      ],
+      [
+        "Nízkotučné mlieko",
+        "35 ml"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "25 g"
+      ],
+      [
+        "Salsa",
+        "35 g"
+      ],
+      [
+        "Jalapeños a jarná cibuľka",
+        "18 g"
+      ],
+      [
+        "Olivový olej",
+        "4 g"
+      ]
+    ],
+    "steps": [
+      "Zemiaky nakrájaj na hranolčeky, osuší a premiešaj s olejom a paprikou.",
+      "Peč v air fryeri pri 200 °C 18–22 minút.",
+      "Kuracie mäso okoreň a opeč do úplného prepečenia.",
+      "Mlieko zohrej, pridaj cheddar a miešaj do hladka; stiahni z ohňa a vmiešaj jogurt. Nalož na hranolčeky s ostatnými prílohami."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "veľká porcia",
+    "portionGrams": 430,
+    "batchWeight": 430,
+    "source": "SAVOR · odľahčená domáca verzia",
+    "nutritionStatus": "Orientačný prepočet podľa gramáží na jednu porciu; hodnoty sa líšia podľa značiek surovín a prípravy."
+  },
+  {
+    "id": "savor-light-mac-and-cheese",
+    "name": "Krémové mac and cheese",
+    "kcal": 405,
+    "p": 22,
+    "c": 48,
+    "f": 13,
+    "time": 30,
+    "tag": "Hlavné jedlá",
+    "cats": [
+      "Hlavné jedlá",
+      "Slané jedlá",
+      "Cestoviny",
+      "Vegetariánske"
+    ],
+    "img": "https://hips.hearstapps.com/hmg-prod/images/mac-and-cheese-1607378480.png?crop=0.777xw%3A0.889xh%3B0.122xw%2C0",
+    "sourceUrl": "https://www.thepioneerwoman.com/food-cooking/g34992504/best-pioneer-woman-recipes-2020/",
+    "photo": "The Pioneer Woman · baked mac and cheese",
+    "desc": "Krémové makaróny v skutočnej syrovej omáčke z cheddaru, parmezánu a mlieka.",
+    "ingredients": [
+      [
+        "Makaróny, suché",
+        "55 g"
+      ],
+      [
+        "Cheddar light",
+        "25 g"
+      ],
+      [
+        "Parmezán",
+        "8 g"
+      ],
+      [
+        "Nízkotučné mlieko",
+        "100 ml"
+      ],
+      [
+        "Light cream cheese",
+        "20 g"
+      ],
+      [
+        "Hladká múka (suchá)",
+        "5 g"
+      ],
+      [
+        "Maslo",
+        "3 g"
+      ],
+      [
+        "Dijonská horčica",
+        "3 g"
+      ]
+    ],
+    "steps": [
+      "Makaróny uvar na skus a odlož trochu vody z varenia.",
+      "Maslo rozpusti, vmiešaj múku a postupne prilievaj mlieko; miešaj do zhustnutia.",
+      "Pridaj syry a horčicu, miešaj do hladkej omáčky.",
+      "Vmiešaj makaróny a podľa potreby vodu z varenia. Podávaj hneď alebo krátko zapeč."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "veľká porcia",
+    "portionGrams": 300,
+    "batchWeight": 300,
+    "source": "SAVOR · odľahčená domáca verzia",
+    "nutritionStatus": "Orientačný prepočet podľa gramáží na jednu porciu; hodnoty sa líšia podľa značiek surovín a prípravy."
+  },
+  {
+    "id": "savor-light-lasagne-beef",
+    "name": "Ľahšia hovädzia lasagne",
+    "kcal": 428,
+    "p": 31,
+    "c": 43,
+    "f": 14,
+    "time": 65,
+    "tag": "Hlavné jedlá",
+    "cats": [
+      "Hlavné jedlá",
+      "Slané jedlá",
+      "Talianska kuchyňa",
+      "Meal Prep"
+    ],
+    "img": "https://thecozycook.com/wp-content/uploads/2022/04/Lasagna-Recipe-F5.jpg",
+    "sourceUrl": "https://thecozycook.com/easy-lasagna-recipe/",
+    "photo": "The Cozy Cook · homemade lasagna",
+    "desc": "Vrstvená lasagne s paradajkovo-hovädzou omáčkou, cottage bešamelom a roztopenou mozzarellou.",
+    "ingredients": [
+      [
+        "Lasagne pláty, suché",
+        "45 g"
+      ],
+      [
+        "Mleté hovädzie 5 %",
+        "75 g"
+      ],
+      [
+        "Passata",
+        "120 g"
+      ],
+      [
+        "Cottage cheese light",
+        "70 g"
+      ],
+      [
+        "Mozzarella light",
+        "25 g"
+      ],
+      [
+        "Parmezán",
+        "5 g"
+      ],
+      [
+        "Cuketa",
+        "70 g"
+      ],
+      [
+        "Cibuľa a cesnak",
+        "22 g"
+      ]
+    ],
+    "steps": [
+      "Mäso a cibuľu opeč, pridaj cesnak a passatu. Dus 8–10 minút.",
+      "Cottage rozmixuj dohladka s trochou vody, soľou a korením.",
+      "V malej nádobe vrstvite omáčku, suché pláty, cottage krém a cuketu.",
+      "Navrch daj syry. Zakry a peč pri 190 °C 25 minút, odkry a dopeč 10–15 minút. Nechaj 10 minút odpočívať."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "veľká porcia",
+    "portionGrams": 380,
+    "batchWeight": 380,
+    "source": "SAVOR · odľahčená domáca verzia",
+    "nutritionStatus": "Orientačný prepočet podľa gramáží na jednu porciu; hodnoty sa líšia podľa značiek surovín a prípravy."
+  },
+  {
+    "id": "savor-air-fryer-chicken-tenders",
+    "name": "Chrumkavé chicken tenders z air fryera",
+    "kcal": 372,
+    "p": 38,
+    "c": 31,
+    "f": 10,
+    "time": 25,
+    "tag": "Hlavné jedlá",
+    "cats": [
+      "Hlavné jedlá",
+      "Slané jedlá",
+      "Air Fryer",
+      "High Protein"
+    ],
+    "img": "https://static.wixstatic.com/media/2ff504_3229f5a314c647609fe7180a45547e62~mv2.png/v1/fill/w_1000%2Ch_892%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01/2ff504_3229f5a314c647609fe7180a45547e62~mv2.png",
+    "sourceUrl": "https://www.hungrypoodle.com/air-fryer-chicken-tenders",
+    "photo": "Hungry Poodle · air fryer chicken tenders",
+    "desc": "Šťavnaté kuracie stripsy s chrumkavým panko-parmezánovým obalom.",
+    "ingredients": [
+      [
+        "Kuracie prsia",
+        "130 g"
+      ],
+      [
+        "Panko strúhanka",
+        "18 g"
+      ],
+      [
+        "Vajce",
+        "20 g"
+      ],
+      [
+        "Parmezán",
+        "5 g"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "Dijonská horčica",
+        "5 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ]
+    ],
+    "steps": [
+      "Kuracie mäso nakrájaj na pásiky a okoreň.",
+      "Obaľ vo vajci a panko zmiešanom s parmezánom.",
+      "Jemne postriekaj olejom a peč v air fryeri pri 195 °C 10–13 minút, v polovici otoč.",
+      "Jogurt zmiešaj s horčicou a citrónom. Podávaj s čerstvou zeleninou."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "porcia (4–5 stripsov)",
+    "portionGrams": 260,
+    "batchWeight": 260,
+    "source": "SAVOR · odľahčená domáca verzia",
+    "nutritionStatus": "Orientačný prepočet podľa gramáží na jednu porciu; hodnoty sa líšia podľa značiek surovín a prípravy."
+  },
+  {
+    "id": "savor-homemade-pizza",
+    "name": "Domáca pizza Margherita",
+    "kcal": 398,
+    "p": 19,
+    "c": 55,
+    "f": 11,
+    "time": 100,
+    "tag": "Hlavné jedlá",
+    "cats": [
+      "Hlavné jedlá",
+      "Slané jedlá",
+      "Talianska kuchyňa",
+      "From Scratch"
+    ],
+    "img": "https://www.cookingclassy.com/wp-content/uploads/2017/08/margherita-pizza-2.jpg",
+    "sourceUrl": "https://www.cookingclassy.com/margherita-pizza/",
+    "photo": "Cooking Classy · Margherita pizza",
+    "desc": "Domáca tenšia pizza s pružným cestom, paradajkovou omáčkou, mozzarellou a bazalkou. Múka je uvedená v suchej gramáži.",
+    "ingredients": [
+      [
+        "Hladká múka alebo múka 00 (suchá)",
+        "75 g"
+      ],
+      [
+        "Voda",
+        "48 ml"
+      ],
+      [
+        "Sušené droždie",
+        "1 g"
+      ],
+      [
+        "Soľ",
+        "1.5 g"
+      ],
+      [
+        "Passata",
+        "55 g"
+      ],
+      [
+        "Mozzarella light",
+        "45 g"
+      ],
+      [
+        "Parmezán",
+        "4 g"
+      ],
+      [
+        "Olivový olej",
+        "2 g"
+      ],
+      [
+        "Bazalka",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Múku zmiešaj s droždím a soľou, pridaj vodu a vypracuj pružné cesto. Nechaj kysnúť 60–75 minút.",
+      "Rúru a plech predhrej na 240–250 °C.",
+      "Cesto roztiahni na tenký kruh, potri passatou a pridaj syry a olej.",
+      "Peč 8–12 minút. Dokonči bazalkou."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "pizza",
+    "portionGrams": 250,
+    "batchWeight": 250,
+    "source": "SAVOR · odľahčená domáca verzia",
+    "nutritionStatus": "Orientačný prepočet podľa gramáží na jednu porciu; hodnoty sa líšia podľa značiek surovín a prípravy."
+  },
+  {
+    "id": "savor-crispy-chicken-tacos",
+    "name": "Crispy chicken tacos",
+    "kcal": 399,
+    "p": 30,
+    "c": 44,
+    "f": 11,
+    "time": 35,
+    "tag": "Hlavné jedlá",
+    "cats": [
+      "Hlavné jedlá",
+      "Slané jedlá",
+      "Mexická kuchyňa",
+      "High Protein"
+    ],
+    "img": "https://www.hosteleriasalamanca.es/fotos/1774869110.8507.jpg",
+    "sourceUrl": "https://www.hosteleriasalamanca.es/comer/comer/dia-mundial-del-taco-5-recetas-que-no-vas-a-poder-dejar-de-hacer.php",
+    "photo": "Hostelería Salamanca · crispy chicken tacos",
+    "desc": "Dve chrumkavé kuracie tacos s kapustovým šalátom, salsou a limetkovým jogurtovým dresingom.",
+    "ingredients": [
+      [
+        "Kuracie prsia",
+        "95 g"
+      ],
+      [
+        "Malé kukuričné tortilly",
+        "2 ks (50 g)"
+      ],
+      [
+        "Panko",
+        "12 g"
+      ],
+      [
+        "Vajce",
+        "18 g"
+      ],
+      [
+        "Biela kapusta",
+        "45 g"
+      ],
+      [
+        "Paradajková salsa",
+        "40 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "30 g"
+      ],
+      [
+        "Olivový olej",
+        "2 g"
+      ],
+      [
+        "Limetková šťava",
+        "5 ml"
+      ]
+    ],
+    "steps": [
+      "Kuracie mäso nakrájaj na kúsky a okoreň.",
+      "Obaľ vo vajci a panko. Jemne potri olejom a upeč v air fryeri pri 195 °C 9–12 minút.",
+      "Kapustu premiešaj s limetkovou šťavou. Jogurt zmiešaj s trochou salsy.",
+      "Tortilly nahrej a naplň kapustou, kuracím mäsom, salsou a dresingom."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "2 tacos",
+    "portionGrams": 290,
+    "batchWeight": 290,
+    "source": "SAVOR · odľahčená domáca verzia",
+    "nutritionStatus": "Orientačný prepočet podľa gramáží na jednu porciu; hodnoty sa líšia podľa značiek surovín a prípravy."
+  },
+  {
+    "id": "savor-air-fryer-onion-rings",
+    "name": "Chrumkavé onion rings z air fryera",
+    "kcal": 218,
+    "p": 7,
+    "c": 34,
+    "f": 6,
+    "time": 25,
+    "tag": "Hlavné jedlá",
+    "cats": [
+      "Hlavné jedlá",
+      "Slané jedlá",
+      "Slané snacky",
+      "Air Fryer",
+      "Vegetariánske"
+    ],
+    "img": "https://www.alexiafoods.com/sites/g/files/qyyrlu521/files/image-gallery/2024-04/ALX-ProdPg-AX047_OR-Module2-Image1_2x.jpg",
+    "sourceUrl": "https://www.alexiafoods.com/creatively-crafted/crispy-onion-rings-panko-breading-sea-salt",
+    "photo": "Alexia Foods · crispy panko onion rings",
+    "desc": "Hrubšie cibuľové krúžky s dvojitým panko obalom, ktorý dobre drží a po upečení v air fryeri je chrumkavý.",
+    "ingredients": [
+      [
+        "Cibuľa",
+        "100 g"
+      ],
+      [
+        "Hladká múka (suchá)",
+        "12 g"
+      ],
+      [
+        "Vajce",
+        "20 g"
+      ],
+      [
+        "Panko",
+        "18 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "30 g"
+      ],
+      [
+        "Sriracha",
+        "5 g"
+      ],
+      [
+        "Olej v spreji",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Cibuľu nakrájaj na hrubšie kolieska a oddeľ krúžky.",
+      "Obaľ v múke, vajci a panko; pri väčších krúžkoch zopakuj vajce a panko.",
+      "Povrch jemne postriekaj olejom. V air fryeri peč pri 190 °C 8–11 minút, v polovici otoč.",
+      "Jogurt zmiešaj so srirachou a štipkou soli. Podávaj ihneď."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 190,
+    "batchWeight": 190,
+    "source": "SAVOR · odľahčená domáca verzia",
+    "nutritionStatus": "Orientačný prepočet podľa gramáží na jednu porciu; hodnoty sa líšia podľa značiek surovín a prípravy."
+  },
+  {
+    "id": "savor-salmon-sushi-bake",
+    "name": "Pikantný salmon sushi bake",
+    "kcal": 405,
+    "p": 26,
+    "c": 43,
+    "f": 14,
+    "time": 45,
+    "tag": "Hlavné jedlá",
+    "cats": [
+      "Hlavné jedlá",
+      "Slané jedlá",
+      "Ázijská kuchyňa",
+      "Seafood"
+    ],
+    "img": "https://www.mashed.com/img/gallery/spicy-salmon-sushi-bake-recipe/intro-1703802716.jpg",
+    "sourceUrl": "https://www.mashed.com/1480780/spicy-salmon-sushi-bake-recipe/",
+    "photo": "Mashed · spicy salmon sushi bake",
+    "desc": "Teplý sushi bake s ochutenou ryžou, lososom a krémovou pikantnou vrstvou so srirachou, jogurtom a light majonézou.",
+    "ingredients": [
+      [
+        "Ryža na sushi, suchá",
+        "45 g"
+      ],
+      [
+        "Losos bez kože",
+        "80 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "Light majonéza",
+        "8 g"
+      ],
+      [
+        "Light cream cheese",
+        "12 g"
+      ],
+      [
+        "Sriracha",
+        "8 g"
+      ],
+      [
+        "Sójová omáčka",
+        "5 ml"
+      ],
+      [
+        "Ryžový ocot",
+        "8 ml"
+      ],
+      [
+        "Uhorka",
+        "50 g"
+      ],
+      [
+        "Avokádo",
+        "15 g"
+      ],
+      [
+        "Nori",
+        "1/2 plátka"
+      ],
+      [
+        "Sezam",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Ryžu prepláchni a uvar. Ešte teplú premiešaj s ryžovým octom a soľou.",
+      "Lososa upeč pri 190 °C 10–12 minút a rozdeľ vidličkou.",
+      "Zmiešaj jogurt, majonézu, cream cheese, srirachu a sójovú omáčku. Vmiešaj lososa.",
+      "Do malej nádoby utlač ryžu, navrch rozotri lososovú vrstvu a zapeč 8–10 minút pri 200 °C.",
+      "Podávaj s uhorkou, avokádom, sezamom a nori."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "veľká porcia",
+    "portionGrams": 350,
+    "batchWeight": 350,
+    "source": "SAVOR · odľahčená domáca verzia",
+    "nutritionStatus": "Orientačný prepočet podľa gramáží na jednu porciu; hodnoty sa líšia podľa značiek surovín a prípravy."
   }
 ]
