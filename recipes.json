@@ -29484,5 +29484,641 @@
     "sourceUrl": "https://www.foodsco.net/r/carrot-cake-loaf-with-cream-cheese-frosting-recipe/5a8f179f84aee1f93240d1fd",
     "nutritionStatus": "orientačný prepočet z gramáží; vrátane tenkej vrstvy krému",
     "photo": "FoodsCo · carrot cake loaf with cream cheese frosting"
+  },
+  {
+    "id": "savor-chocolate-zucchini-loaf",
+    "name": "Čokoládovo-cuketový vláčny loaf",
+    "kcal": 94,
+    "p": 5,
+    "c": 14,
+    "f": 2.8,
+    "time": 65,
+    "tag": "Loaf Cakes",
+    "cats": [
+      "Sladké",
+      "Pečenie",
+      "Loaf Cakes"
+    ],
+    "img": "https://bakeitgood.com/assets/images/1754859622761-g1scbgoj.jpg",
+    "sourceUrl": "https://bakeitgood.com/recipes/zucchini-chocolate-loaf",
+    "photo": "Bake it Good · chocolate zucchini loaf",
+    "desc": "Intenzívne čokoládový, mäkký koláčový loaf. Cuketa sa chuťovo stratí v kakau, no pomáha udržať šťavnatú striedku.",
+    "ingredients": [
+      [
+        "Hladká múka (suchá)",
+        "120 g"
+      ],
+      [
+        "Kakao",
+        "22 g"
+      ],
+      [
+        "Cuketa, nastrúhaná",
+        "200 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Vaječné bielky",
+        "2 ks"
+      ],
+      [
+        "Grécky jogurt 2 %",
+        "120 g"
+      ],
+      [
+        "Jablkové pyré bez cukru",
+        "80 g"
+      ],
+      [
+        "Repkový olej",
+        "12 g"
+      ],
+      [
+        "Erytritol",
+        "45 g"
+      ],
+      [
+        "Horká čokoláda",
+        "18 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "5 g"
+      ],
+      [
+        "Jedlá sóda",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 170 °C a formu 20 × 9 cm vylož papierom.",
+      "Cuketu nastrúhaj najemno; nevyžmýkaj ju úplne, iba odstráň prebytočnú vodu.",
+      "Vajce a bielky vyšľahaj s erytritolom, pridaj jogurt, pyré a olej.",
+      "Múku, kakao, prášok do pečiva a sódu premiešaj zvlášť. Krátko spoj s mokrou zmesou, vmiešaj cuketu a čokoládu.",
+      "Peč 42–48 minút. Nechaj vychladnúť a rozdeľ na 10 plátkov."
+    ],
+    "yieldCount": 10,
+    "yieldUnit": "plátkov",
+    "portionGrams": 58,
+    "batchWeight": 580,
+    "source": "SAVOR Original · upravený vláčny loaf",
+    "nutritionStatus": "Orientačný prepočet podľa gramáží a 10 porcií; výsledok sa môže líšiť podľa značiek surovín a hmotnosti po upečení."
+  },
+  {
+    "id": "savor-apple-cinnamon-crumble-loaf",
+    "name": "Jablkovo-škoricový crumble loaf",
+    "kcal": 101,
+    "p": 4.2,
+    "c": 17,
+    "f": 2.7,
+    "time": 65,
+    "tag": "Loaf Cakes",
+    "cats": [
+      "Sladké",
+      "Pečenie",
+      "Loaf Cakes"
+    ],
+    "img": "https://cdn11.bigcommerce.com/s-vm6doh2w4n/images/stencil/1920w/products/8788/21371/kgapertag7xg3oediwaa__52938.1677143636.jpg?c=1",
+    "sourceUrl": "https://www.wilton.com/fall-apple-cinnamon-loaf/wlrecip-8667/",
+    "photo": "Wilton · apple cinnamon streusel loaf",
+    "desc": "Mäkký jogurtový loaf s kúskami škoricových jabĺk a samostatnou chrumkavou ovsenou mrveničkou navrchu.",
+    "ingredients": [
+      [
+        "Hladká múka (suchá)",
+        "125 g"
+      ],
+      [
+        "Jablko",
+        "170 g"
+      ],
+      [
+        "Grécky jogurt 2 %",
+        "150 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Repkový olej",
+        "10 g"
+      ],
+      [
+        "Hnedý cukor",
+        "18 g"
+      ],
+      [
+        "Erytritol",
+        "30 g"
+      ],
+      [
+        "Ovsené vločky, suché",
+        "15 g"
+      ],
+      [
+        "Maslo do crumble",
+        "7 g"
+      ],
+      [
+        "Škorica",
+        "4 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 170 °C a formu vylož papierom.",
+      "Jablko nakrájaj na malé kocky a premiešaj so škoricou. Jogurt vyšľahaj s vajcom, olejom a sladidlom.",
+      "Vmiešaj múku s práškom do pečiva a jablká.",
+      "Vločky, maslo a hnedý cukor spoj na hrudkovitú mrveničku a nasyp navrch.",
+      "Peč 45–55 minút. Pred krájaním nechaj úplne vychladnúť."
+    ],
+    "yieldCount": 10,
+    "yieldUnit": "plátkov",
+    "portionGrams": 58,
+    "batchWeight": 580,
+    "source": "SAVOR Original · upravený vláčny loaf",
+    "nutritionStatus": "Orientačný prepočet podľa gramáží a 10 porcií; výsledok sa môže líšiť podľa značiek surovín a hmotnosti po upečení."
+  },
+  {
+    "id": "savor-lemon-poppy-loaf",
+    "name": "Citrónovo-makový vláčny loaf",
+    "kcal": 98,
+    "p": 4.1,
+    "c": 15,
+    "f": 2.6,
+    "time": 65,
+    "tag": "Loaf Cakes",
+    "cats": [
+      "Sladké",
+      "Pečenie",
+      "Loaf Cakes"
+    ],
+    "img": "https://www.onceuponachef.com/images/2018/12/lemon-poppy-seed-cake-2-1200x943.jpg",
+    "sourceUrl": "https://www.onceuponachef.com/recipes/glazed-lemon-poppy-seed-cake.html",
+    "photo": "Once Upon a Chef · lemon poppy seed loaf",
+    "desc": "Jemný citrónový koláč s makom a tenkou kyslastou polevou. Jogurt a malé množstvo oleja udržia striedku vláčnu.",
+    "ingredients": [
+      [
+        "Hladká múka (suchá)",
+        "130 g"
+      ],
+      [
+        "Grécky jogurt 2 %",
+        "150 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Vaječný bielok",
+        "1 ks"
+      ],
+      [
+        "Repkový olej",
+        "10 g"
+      ],
+      [
+        "Mletý mak",
+        "12 g"
+      ],
+      [
+        "Erytritol",
+        "35 g"
+      ],
+      [
+        "Cukor",
+        "12 g"
+      ],
+      [
+        "Citrónová šťava",
+        "25 ml"
+      ],
+      [
+        "Citrónová kôra",
+        "4 g"
+      ],
+      [
+        "Práškový erytritol",
+        "12 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 170 °C a formu vylož papierom.",
+      "Vajce, bielok a sladidlá vyšľahaj. Primiešaj jogurt, olej, citrónovú šťavu a kôru.",
+      "Múku, mak a prášok do pečiva premiešaj a krátko zapracuj.",
+      "Peč 40–45 minút a nechaj vychladnúť.",
+      "Práškový erytritol rozmiešaj s trochou citrónovej šťavy, urob tenkú polevu a nakrájaj na 10 plátkov."
+    ],
+    "yieldCount": 10,
+    "yieldUnit": "plátkov",
+    "portionGrams": 58,
+    "batchWeight": 580,
+    "source": "SAVOR Original · upravený vláčny loaf",
+    "nutritionStatus": "Orientačný prepočet podľa gramáží a 10 porcií; výsledok sa môže líšiť podľa značiek surovín a hmotnosti po upečení."
+  },
+  {
+    "id": "savor-raspberry-white-chocolate-loaf-cake",
+    "name": "Malinovo-bieločokoládový loaf",
+    "kcal": 105,
+    "p": 4,
+    "c": 16,
+    "f": 3.2,
+    "time": 65,
+    "tag": "Loaf Cakes",
+    "cats": [
+      "Sladké",
+      "Pečenie",
+      "Loaf Cakes"
+    ],
+    "img": "https://bonpourtoi.ca/app/uploads/2021/05/Pain-aux-framboises-chocolat-blanc-1178px-tinyjpg-785x441.jpg",
+    "sourceUrl": "https://bonpourtoi.ca/recettes/pain-framboises-et-chocolat-blanc/",
+    "photo": "Bon pour toi · raspberry white chocolate loaf",
+    "desc": "Mäkký vanilkovo-jogurtový loaf s kyslastými malinami a kúskami bielej čokolády.",
+    "ingredients": [
+      [
+        "Hladká múka (suchá)",
+        "130 g"
+      ],
+      [
+        "Grécky jogurt 2 %",
+        "150 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Vaječné bielky",
+        "2 ks"
+      ],
+      [
+        "Repkový olej",
+        "8 g"
+      ],
+      [
+        "Maliny",
+        "120 g"
+      ],
+      [
+        "Biela čokoláda",
+        "18 g"
+      ],
+      [
+        "Erytritol",
+        "35 g"
+      ],
+      [
+        "Cukor",
+        "10 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 170 °C a formu vylož papierom.",
+      "Vajce, bielky a sladidlá vyšľahaj, primiešaj jogurt, olej a vanilku.",
+      "Múku a prášok do pečiva vmiešaj krátko; maliny a čokoládu zapracuj stierkou.",
+      "Peč 45–55 minút; ak vrch tmavne, prikry ho papierom.",
+      "Nechaj vychladnúť a rozdeľ na 10 plátkov."
+    ],
+    "yieldCount": 10,
+    "yieldUnit": "plátkov",
+    "portionGrams": 58,
+    "batchWeight": 580,
+    "source": "SAVOR Original · upravený vláčny loaf",
+    "nutritionStatus": "Orientačný prepočet podľa gramáží a 10 porcií; výsledok sa môže líšiť podľa značiek surovín a hmotnosti po upečení."
+  },
+  {
+    "id": "savor-carrot-pineapple-loaf",
+    "name": "Mrkvovo-ananásový loaf",
+    "kcal": 99,
+    "p": 3.8,
+    "c": 16,
+    "f": 2.8,
+    "time": 65,
+    "tag": "Loaf Cakes",
+    "cats": [
+      "Sladké",
+      "Pečenie",
+      "Loaf Cakes"
+    ],
+    "img": "https://cdn.sanity.io/images/5dqbssss/production-v3/a2d89a1e2376ddbd7d85e51b562a8d36818bcbe7-1356x1576.jpg",
+    "sourceUrl": "https://www.organicvalley.coop/recipes/carrot-cake-bread",
+    "photo": "Organic Valley · carrot cake bread with pineapple",
+    "desc": "Vláčny mrkvový koláč s ananásom a škoricou, s tenkou vrstvou light cream cheese.",
+    "ingredients": [
+      [
+        "Hladká múka (suchá)",
+        "120 g"
+      ],
+      [
+        "Mrkva",
+        "100 g"
+      ],
+      [
+        "Ananás odkvapkaný",
+        "100 g"
+      ],
+      [
+        "Grécky jogurt 2 %",
+        "120 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Vaječný bielok",
+        "1 ks"
+      ],
+      [
+        "Repkový olej",
+        "10 g"
+      ],
+      [
+        "Erytritol",
+        "35 g"
+      ],
+      [
+        "Vlašské orechy",
+        "8 g"
+      ],
+      [
+        "Light cream cheese",
+        "25 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "5 g"
+      ],
+      [
+        "Škorica",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 170 °C a formu vylož papierom.",
+      "Mrkvu nastrúhaj najemno a ananás nechaj odkvapkať.",
+      "Vajce a bielok vyšľahaj s erytritolom, pridaj jogurt a olej.",
+      "Vmiešaj múku, prášok do pečiva a škoricu, potom mrkvu, ananás a orechy.",
+      "Peč 45–55 minút. Po vychladnutí natri tenkú vrstvu cream cheese."
+    ],
+    "yieldCount": 10,
+    "yieldUnit": "plátkov",
+    "portionGrams": 58,
+    "batchWeight": 580,
+    "source": "SAVOR Original · upravený vláčny loaf",
+    "nutritionStatus": "Orientačný prepočet podľa gramáží a 10 porcií; výsledok sa môže líšiť podľa značiek surovín a hmotnosti po upečení."
+  },
+  {
+    "id": "savor-chocolate-hazelnut-swirl-loaf",
+    "name": "Čokoládovo-orieškový swirl loaf",
+    "kcal": 108,
+    "p": 4.2,
+    "c": 15,
+    "f": 3.7,
+    "time": 65,
+    "tag": "Loaf Cakes",
+    "cats": [
+      "Sladké",
+      "Pečenie",
+      "Loaf Cakes"
+    ],
+    "img": "https://m1.quebecormedia.com/emp/cl_prod/b3afc7faf8643a44649e50fb92fdf5de2abcbd07/C-1119-CL-pain-marbre-1.jpg",
+    "sourceUrl": "https://www.canadianliving.com/recipe/marble-loaf-with-chocolate-hazelnut-glaze-181674187",
+    "photo": "Canadian Living · chocolate hazelnut marble loaf",
+    "desc": "Vláčny vanilkovo-kakaový mramorový loaf s lieskovoorieškovým swirlom.",
+    "ingredients": [
+      [
+        "Hladká múka (suchá)",
+        "125 g"
+      ],
+      [
+        "Grécky jogurt 2 %",
+        "150 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Vaječný bielok",
+        "1 ks"
+      ],
+      [
+        "Repkový olej",
+        "10 g"
+      ],
+      [
+        "Kakao",
+        "12 g"
+      ],
+      [
+        "Mleté lieskovce",
+        "10 g"
+      ],
+      [
+        "Horká čokoláda",
+        "12 g"
+      ],
+      [
+        "Erytritol",
+        "35 g"
+      ],
+      [
+        "Hnedý cukor",
+        "10 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 170 °C a formu vylož papierom.",
+      "Vajce a bielok vyšľahaj so sladidlom, pridaj jogurt a olej. Vmiešaj múku s práškom do pečiva.",
+      "Polovicu cesta odober a premiešaj s kakaom, lieskovcami a čokoládou.",
+      "Do formy striedaj svetlé a tmavé cesto, špajľou vytvor jemné vlny.",
+      "Peč 45–50 minút a nechaj úplne vychladnúť."
+    ],
+    "yieldCount": 10,
+    "yieldUnit": "plátkov",
+    "portionGrams": 58,
+    "batchWeight": 580,
+    "source": "SAVOR Original · upravený vláčny loaf",
+    "nutritionStatus": "Orientačný prepočet podľa gramáží a 10 porcií; výsledok sa môže líšiť podľa značiek surovín a hmotnosti po upečení."
+  },
+  {
+    "id": "savor-pumpkin-cheesecake-loaf",
+    "name": "Pumpkin cheesecake loaf",
+    "kcal": 112,
+    "p": 5.1,
+    "c": 15,
+    "f": 3.3,
+    "time": 65,
+    "tag": "Loaf Cakes",
+    "cats": [
+      "Sladké",
+      "Pečenie",
+      "Loaf Cakes"
+    ],
+    "img": "https://www.bakedbyclaire.com/img/Cheesecake%20filled%20pumpkin%20loaf%20Large.jpeg",
+    "sourceUrl": "https://www.bakedbyclaire.com/blog/cheesecake-filled-pumpkin-loaf-with-brown-sugar-crumble/",
+    "photo": "Baked by Claire · pumpkin cheesecake loaf",
+    "desc": "Jemne korenený tekvicový loaf s tenkou cheesecake stredovou vrstvou. Tekvicové pyré a olej udržia cesto mäkké.",
+    "ingredients": [
+      [
+        "Hladká múka (suchá)",
+        "110 g"
+      ],
+      [
+        "Tekvicové pyré",
+        "180 g"
+      ],
+      [
+        "Grécky jogurt 2 %",
+        "80 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Vaječný bielok",
+        "1 ks"
+      ],
+      [
+        "Repkový olej",
+        "8 g"
+      ],
+      [
+        "Light cream cheese",
+        "60 g"
+      ],
+      [
+        "Erytritol",
+        "40 g"
+      ],
+      [
+        "Hnedý cukor",
+        "12 g"
+      ],
+      [
+        "Kukuričný škrob",
+        "5 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "5 g"
+      ],
+      [
+        "Škorica a zázvor",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 165 °C a formu vylož papierom.",
+      "Cream cheese premiešaj s trochou erytritolu, škrobom a lyžicou jogurtu.",
+      "Vajce a bielok vyšľahaj so zvyšným sladidlom, pridaj tekvicové pyré, jogurt a olej.",
+      "Vmiešaj múku, prášok do pečiva a koreniny. Polovicu cesta daj do formy, pridaj krém a zakry zvyšným cestom.",
+      "Peč 55–65 minút, nechaj vychladnúť a pred krájaním aspoň hodinu schladiť."
+    ],
+    "yieldCount": 10,
+    "yieldUnit": "plátkov",
+    "portionGrams": 58,
+    "batchWeight": 580,
+    "source": "SAVOR Original · upravený vláčny loaf",
+    "nutritionStatus": "Orientačný prepočet podľa gramáží a 10 porcií; výsledok sa môže líšiť podľa značiek surovín a hmotnosti po upečení."
+  },
+  {
+    "id": "savor-orange-cranberry-loaf",
+    "name": "Pomarančovo-brusnicový loaf",
+    "kcal": 103,
+    "p": 3.9,
+    "c": 17,
+    "f": 2.8,
+    "time": 65,
+    "tag": "Loaf Cakes",
+    "cats": [
+      "Sladké",
+      "Pečenie",
+      "Loaf Cakes"
+    ],
+    "img": "https://www.thereciperebel.com/wp-content/uploads/2015/11/cranberry-orange-bread-TRR-1200-12-of-24-1024x1536.jpg",
+    "sourceUrl": "https://www.thereciperebel.com/orange-cranberry-bread/",
+    "photo": "The Recipe Rebel · orange cranberry bread",
+    "desc": "Mäkký citrusový loaf s brusnicami a tenkou pomarančovou polevou. Vláčnosť zabezpečí jogurt, šťava a malé množstvo oleja.",
+    "ingredients": [
+      [
+        "Hladká múka (suchá)",
+        "125 g"
+      ],
+      [
+        "Grécky jogurt 2 %",
+        "150 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Vaječný bielok",
+        "1 ks"
+      ],
+      [
+        "Repkový olej",
+        "10 g"
+      ],
+      [
+        "Brusnice",
+        "100 g"
+      ],
+      [
+        "Pomarančová šťava",
+        "35 ml"
+      ],
+      [
+        "Pomarančová kôra",
+        "4 g"
+      ],
+      [
+        "Erytritol",
+        "35 g"
+      ],
+      [
+        "Cukor",
+        "12 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 170 °C a formu vylož papierom.",
+      "Vajce a bielok vyšľahaj s erytritolom a cukrom. Primiešaj jogurt, olej, šťavu a kôru.",
+      "Múku premiešaj s práškom do pečiva a krátko zapracuj.",
+      "Jemne vmiešaj brusnice. Peč 45–55 minút; podľa potreby prikry vrch papierom.",
+      "Nechaj vychladnúť, potri tenkou polevou z práškového erytritolu a pomarančovej šťavy."
+    ],
+    "yieldCount": 10,
+    "yieldUnit": "plátkov",
+    "portionGrams": 58,
+    "batchWeight": 580,
+    "source": "SAVOR Original · upravený vláčny loaf",
+    "nutritionStatus": "Orientačný prepočet podľa gramáží a 10 porcií; výsledok sa môže líšiť podľa značiek surovín a hmotnosti po upečení."
   }
 ]
