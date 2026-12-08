@@ -837,7 +837,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "",
     "variations": "Chuť môžeš obmeniť vanilkou, škoricou, citrusovou kôrou alebo iným ovocím; pri výmene mliečnych surovín sa môže zmeniť konzistencia.",
-    "storage": ""
+    "storage": "",
+    "photo": "photo source · Ambitious Kitchen"
   },
   {
     "id": "apple-yogurt-cake",
@@ -1046,7 +1047,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "",
     "variations": "Chuť môžeš obmeniť vanilkou, škoricou, citrusovou kôrou alebo iným ovocím; pri výmene mliečnych surovín sa môže zmeniť konzistencia.",
-    "storage": ""
+    "storage": "",
+    "photo": "photo source · Co-op Market"
   },
   {
     "id": "chocolate-tofu-mousse",
@@ -1140,7 +1142,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "Tofu alebo strukoviny pred opekaním dobre osušíš a dochucuj postupne, aby sa na povrchu vytvorila výrazná chuť.",
     "variations": "Zeleninu môžeš obmeniť podľa sezóny a dochutenie posunúť citrónom, chilli alebo čerstvými bylinkami.",
-    "storage": "Po vychladnutí ulož do uzavretej nádoby v chladničke a spotrebuj do 2 dní; pri dlhšom skladovaní porcie zamraz."
+    "storage": "Po vychladnutí ulož do uzavretej nádoby v chladničke a spotrebuj do 2 dní; pri dlhšom skladovaní porcie zamraz.",
+    "photo": "photo source · Bon Appétit"
   },
   {
     "id": "baked-milk-custard",
@@ -1334,7 +1337,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "",
     "variations": "Ovocnú časť môžeš obmeniť za sezónne ovocie v podobnom množstve; pri sladkosti dolaď sladidlo podľa chuti.",
-    "storage": ""
+    "storage": "",
+    "photo": "photo source · Forked Food Lab"
   },
   {
     "id": "miso-mushroom-edamame",
@@ -1435,7 +1439,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "",
     "variations": "Zeleninu môžeš obmeniť podľa sezóny a dochutenie posunúť citrónom, chilli alebo čerstvými bylinkami.",
-    "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote."
+    "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote.",
+    "photo": "photo source · Riverford"
   },
   {
     "id": "gochujang-tofu",
@@ -1533,7 +1538,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "",
     "variations": "Zeleninu môžeš obmeniť podľa sezóny a dochutenie posunúť citrónom, chilli alebo čerstvými bylinkami.",
-    "storage": ""
+    "storage": "",
+    "photo": "photo source · Feasting at Home"
   },
   {
     "id": "courgette-chicken-patties",
@@ -1631,7 +1637,8 @@
     "timeSplitStatus": "odhad rozdelený podľa času uvedeného v postupe",
     "tips": "Panvicu alebo rúru dobre predhrej, suroviny neprepĺňaj a mäso po tepelnej úprave nechaj krátko odpočinúť.",
     "variations": "Podľa chuti môžeš použiť inú chudú bielkovinovú surovinu; pri zámene mäsa za tofu alebo strukoviny uprav čas tepelnej úpravy.",
-    "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote."
+    "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote.",
+    "photo": "photo source · Koolinar"
   },
   {
     "id": "eggplant-feta-saganaki",
@@ -1728,7 +1735,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "",
     "variations": "Zeleninu a bylinky môžeš prispôsobiť sezóne; zachovaj približne rovnaké množstvo surovín, aby sa nezmenila konzistencia.",
-    "storage": "Po vychladnutí ulož do uzavretej nádoby v chladničke a spotrebuj do 2 dní; pri dlhšom skladovaní porcie zamraz."
+    "storage": "Po vychladnutí ulož do uzavretej nádoby v chladničke a spotrebuj do 2 dní; pri dlhšom skladovaní porcie zamraz.",
+    "photo": "photo source · Lrytas"
   },
   {
     "id": "leek-pea-pasta",
@@ -1828,7 +1836,8 @@
     "timeSplitStatus": "odhad rozdelený podľa času uvedeného v postupe",
     "tips": "",
     "variations": "Zeleninu a bylinky môžeš prispôsobiť sezóne; zachovaj približne rovnaké množstvo surovín, aby sa nezmenila konzistencia.",
-    "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote."
+    "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote.",
+    "photo": "food photo · Unsplash"
   },
   {
     "id": "sesame-salmon-bowl",
@@ -1926,7 +1935,8 @@
     "timeSplitStatus": "odhad rozdelený podľa času uvedeného v postupe",
     "tips": "Suroviny rozlož do jednej vrstvy a v polovici prípravy ich otoč alebo pretrep, aby sa prepiekli rovnomerne.",
     "variations": "Podľa chuti môžeš použiť inú chudú bielkovinovú surovinu; pri zámene mäsa za tofu alebo strukoviny uprav čas tepelnej úpravy.",
-    "storage": ""
+    "storage": "",
+    "photo": "photo source · EveryPlate"
   },
   {
     "id": "airfryer-eggplant",
@@ -2020,7 +2030,8 @@
     "timeSplitStatus": "odhad rozdelený podľa času uvedeného v postupe",
     "tips": "Suroviny rozlož do jednej vrstvy a v polovici prípravy ich otoč alebo pretrep, aby sa prepiekli rovnomerne.",
     "variations": "Zeleninu a bylinky môžeš prispôsobiť sezóne; zachovaj približne rovnaké množstvo surovín, aby sa nezmenila konzistencia.",
-    "storage": "Po vychladnutí ulož do uzavretej nádoby v chladničke a spotrebuj do 2 dní; pri dlhšom skladovaní porcie zamraz."
+    "storage": "Po vychladnutí ulož do uzavretej nádoby v chladničke a spotrebuj do 2 dní; pri dlhšom skladovaní porcie zamraz.",
+    "photo": "photo source · Baked Bree"
   },
   {
     "id": "mini-cinnamon-rolls",
@@ -2327,7 +2338,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "",
     "variations": "Chuť môžeš obmeniť vanilkou, škoricou, citrusovou kôrou alebo iným ovocím; pri výmene mliečnych surovín sa môže zmeniť konzistencia.",
-    "storage": ""
+    "storage": "",
+    "photo": "photo source · evoVital"
   },
   {
     "id": "zucchini-cottage-fritters",
@@ -2817,7 +2829,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "",
     "variations": "Zeleninu môžeš obmeniť podľa sezóny a dochutenie posunúť citrónom, chilli alebo čerstvými bylinkami.",
-    "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote."
+    "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote.",
+    "photo": "photo source · Iswari"
   },
   {
     "id": "choc-cherry-cookies",
@@ -3018,7 +3031,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "",
     "variations": "Ovocnú časť môžeš obmeniť za sezónne ovocie v podobnom množstve; pri sladkosti dolaď sladidlo podľa chuti.",
-    "storage": ""
+    "storage": "",
+    "photo": "photo source · EatSmarter"
   },
   {
     "id": "spinach-feta-wrap",
@@ -3201,7 +3215,8 @@
     "timeSplitStatus": "odhad rozdelený podľa času uvedeného v postupe",
     "tips": "Suroviny rozlož do jednej vrstvy a v polovici prípravy ich otoč alebo pretrep, aby sa prepiekli rovnomerne.",
     "variations": "Zeleninu môžeš obmeniť podľa sezóny a dochutenie posunúť citrónom, chilli alebo čerstvými bylinkami.",
-    "storage": "Po vychladnutí ulož do uzavretej nádoby v chladničke a spotrebuj do 2 dní; pri dlhšom skladovaní porcie zamraz."
+    "storage": "Po vychladnutí ulož do uzavretej nádoby v chladničke a spotrebuj do 2 dní; pri dlhšom skladovaní porcie zamraz.",
+    "photo": "photo source · ItsOnly Recipes"
   },
   {
     "id": "raspberry-choc-tart",
@@ -3298,7 +3313,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "",
     "variations": "Ovocnú časť môžeš obmeniť za sezónne ovocie v podobnom množstve; pri sladkosti dolaď sladidlo podľa chuti.",
-    "storage": ""
+    "storage": "",
+    "photo": "photo source · Guy Demarle"
   },
   {
     "id": "miso-salmon-noodles",
@@ -3396,7 +3412,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "Panvicu alebo rúru dobre predhrej, suroviny neprepĺňaj a mäso po tepelnej úprave nechaj krátko odpočinúť.",
     "variations": "Podľa chuti môžeš použiť inú chudú bielkovinovú surovinu; pri zámene mäsa za tofu alebo strukoviny uprav čas tepelnej úpravy.",
-    "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote."
+    "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote.",
+    "photo": "photo source · My Food Bag"
   },
   {
     "id": "cherry-cottage-tart",
@@ -3498,7 +3515,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "",
     "variations": "Chuť môžeš obmeniť vanilkou, škoricou, citrusovou kôrou alebo iným ovocím; pri výmene mliečnych surovín sa môže zmeniť konzistencia.",
-    "storage": ""
+    "storage": "",
+    "photo": "photo source · Povar.ru"
   },
   {
     "id": "creamy-chicken-mustard",
@@ -3696,7 +3714,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "",
     "variations": "Ovocnú časť môžeš obmeniť za sezónne ovocie v podobnom množstve; pri sladkosti dolaď sladidlo podľa chuti.",
-    "storage": ""
+    "storage": "",
+    "photo": "photo source · SELF"
   },
   {
     "id": "pickle-cottage-dip",
@@ -4093,7 +4112,8 @@
     "timeSplitStatus": "odhad rozdelený podľa času uvedeného v postupe",
     "tips": "",
     "variations": "Zeleninu a bylinky môžeš prispôsobiť sezóne; zachovaj približne rovnaké množstvo surovín, aby sa nezmenila konzistencia.",
-    "storage": "Po vychladnutí ulož do uzavretej nádoby v chladničke a spotrebuj do 2 dní; pri dlhšom skladovaní porcie zamraz."
+    "storage": "Po vychladnutí ulož do uzavretej nádoby v chladničke a spotrebuj do 2 dní; pri dlhšom skladovaní porcie zamraz.",
+    "photo": "photo source · AniaGotuje"
   },
   {
     "id": "sofia-cherry-tart",
@@ -4709,7 +4729,8 @@
     "timeSplitStatus": "odhad rozdelený podľa času uvedeného v postupe",
     "tips": "",
     "variations": "Chuť môžeš obmeniť vanilkou, škoricou, citrusovou kôrou alebo iným ovocím; pri výmene mliečnych surovín sa môže zmeniť konzistencia.",
-    "storage": ""
+    "storage": "",
+    "photo": "photo source · Soom Foods"
   },
   {
     "id": "lemongrass-tomato-chicken",
@@ -4913,7 +4934,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "",
     "variations": "Ovocnú časť môžeš obmeniť za sezónne ovocie v podobnom množstve; pri sladkosti dolaď sladidlo podľa chuti.",
-    "storage": ""
+    "storage": "",
+    "photo": "photo source · Harris Teeter"
   },
   {
     "id": "sofia-strawberry-cheesecake-bake",
@@ -5009,7 +5031,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "",
     "variations": "Ovocnú časť môžeš obmeniť za sezónne ovocie v podobnom množstve; pri sladkosti dolaď sladidlo podľa chuti.",
-    "storage": "Ulož do uzavretej nádoby v mrazničke. Pred podávaním nechaj krátko povoliť."
+    "storage": "Ulož do uzavretej nádoby v mrazničke. Pred podávaním nechaj krátko povoliť.",
+    "photo": "photo source · Food.ru"
   },
   {
     "id": "sofia-banana-peanut-blondies",
@@ -5108,7 +5131,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "",
     "variations": "Chuť môžeš obmeniť vanilkou, škoricou, citrusovou kôrou alebo iným ovocím; pri výmene mliečnych surovín sa môže zmeniť konzistencia.",
-    "storage": ""
+    "storage": "",
+    "photo": "photo source · Midwestern HomeLife"
   },
   {
     "id": "sofia-pistachio-icecream",
@@ -5283,7 +5307,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "",
     "variations": "Ovocnú časť môžeš obmeniť za sezónne ovocie v podobnom množstve; pri sladkosti dolaď sladidlo podľa chuti.",
-    "storage": ""
+    "storage": "",
+    "photo": "photo source · Slimming Violet"
   },
   {
     "id": "roasted-grape-feta-toast",
@@ -5482,7 +5507,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "",
     "variations": "Ovocnú časť môžeš obmeniť za sezónne ovocie v podobnom množstve; pri sladkosti dolaď sladidlo podľa chuti.",
-    "storage": ""
+    "storage": "",
+    "photo": "photo source · Buch der Rezepte"
   },
   {
     "id": "miso-mushroom-egg-toast",
@@ -5583,7 +5609,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "",
     "variations": "Chuť môžeš obmeniť vanilkou, škoricou, citrusovou kôrou alebo iným ovocím; pri výmene mliečnych surovín sa môže zmeniť konzistencia.",
-    "storage": ""
+    "storage": "",
+    "photo": "photo source · Abel & Cole"
   },
   {
     "id": "apricot-pistachio-chicken",
@@ -5968,7 +5995,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "",
     "variations": "Chuť môžeš obmeniť vanilkou, škoricou, citrusovou kôrou alebo iným ovocím; pri výmene mliečnych surovín sa môže zmeniť konzistencia.",
-    "storage": "Po vychladnutí ulož do uzavretej nádoby v chladničke a spotrebuj do 2 dní; pri dlhšom skladovaní porcie zamraz."
+    "storage": "Po vychladnutí ulož do uzavretej nádoby v chladničke a spotrebuj do 2 dní; pri dlhšom skladovaní porcie zamraz.",
+    "photo": "photo source · Samsung Food"
   },
   {
     "id": "lemon-chicken-tzatziki",
@@ -5984,7 +6012,7 @@
       "High Protein",
       "Everyday Food"
     ],
-    "photo": null,
+    "photo": "photo source · HelloFresh",
     "desc": "Šťavnaté citrónovo-oregánové kuracie, domáce tzatziki a svieža zelenina.",
     "ingredients": [
       [
@@ -6086,7 +6114,7 @@
       "High Protein",
       "Creative Meals"
     ],
-    "photo": null,
+    "photo": "photo source · Sizzlefish",
     "desc": "Krevety, sladké mango, kapusta a limetkový jogurtový dressing s chilli.",
     "ingredients": [
       [
@@ -6184,7 +6212,7 @@
       "High Protein",
       "Everyday Food"
     ],
-    "photo": null,
+    "photo": "photo source · Cashew Kitchen",
     "desc": "Vrstvy cukety, jemného cottage krému, paradajkovej omáčky a mozzarelly.",
     "ingredients": [
       [
@@ -6279,7 +6307,7 @@
       "Vegetarian",
       "Creative Meals"
     ],
-    "photo": null,
+    "photo": "photo source · Mindful Chef",
     "desc": "Umami miso glazúra, opečené tofu a veľká porcia zeleniny so sezamom.",
     "ingredients": [
       [
@@ -6473,7 +6501,7 @@
       "Vegetarian",
       "Everyday Food"
     ],
-    "photo": null,
+    "photo": "photo source · The Flavours of Kitchen",
     "desc": "Taliansky ladená polievka s bielou fazuľou, paradajkami, cesnakom a parmezánom.",
     "ingredients": [
       [
@@ -6668,7 +6696,7 @@
       "High Protein",
       "Single Serve"
     ],
-    "photo": null,
+    "photo": "photo source · Sprinkled with Balance",
     "desc": "Vláčne ovsené cesto s malinami, citrónovou kôrou a vanilkovým jogurtovým krémom.",
     "ingredients": [
       [
@@ -6763,7 +6791,7 @@
       "Vegetarian",
       "Everyday Food"
     ],
-    "photo": null,
+    "photo": "photo source · Air Fryer Club",
     "desc": "Zelené fazuľky s cesnakom, parmezánom a chrumkavou citrónovou strúhankou.",
     "ingredients": [
       [
@@ -7030,7 +7058,8 @@
     "timeSplitStatus": "odhad rozdelený podľa času uvedeného v postupe",
     "tips": "",
     "variations": "Podľa chuti môžeš použiť inú chudú bielkovinovú surovinu; pri zámene mäsa za tofu alebo strukoviny uprav čas tepelnej úpravy.",
-    "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote."
+    "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote.",
+    "photo": "photo source · EatingWell"
   },
   {
     "id": "cod-fish-tacos",
@@ -7124,7 +7153,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "Panvicu alebo rúru dobre predhrej, suroviny neprepĺňaj a mäso po tepelnej úprave nechaj krátko odpočinúť.",
     "variations": "Podľa chuti môžeš použiť inú chudú bielkovinovú surovinu; pri zámene mäsa za tofu alebo strukoviny uprav čas tepelnej úpravy.",
-    "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote."
+    "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote.",
+    "photo": "photo source · Delish"
   },
   {
     "id": "turkey-zucchini-boats",
@@ -7218,7 +7248,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "Panvicu alebo rúru dobre predhrej, suroviny neprepĺňaj a mäso po tepelnej úprave nechaj krátko odpočinúť.",
     "variations": "Podľa chuti môžeš použiť inú chudú bielkovinovú surovinu; pri zámene mäsa za tofu alebo strukoviny uprav čas tepelnej úpravy.",
-    "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote."
+    "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote.",
+    "photo": "photo source · Rohlik Chef"
   },
   {
     "id": "tuna-white-bean-salad",
@@ -7315,7 +7346,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "",
     "variations": "Podľa chuti môžeš použiť inú chudú bielkovinovú surovinu; pri zámene mäsa za tofu alebo strukoviny uprav čas tepelnej úpravy.",
-    "storage": ""
+    "storage": "",
+    "photo": "photo source · The Mediterranean Dish"
   },
   {
     "id": "chicken-satay-salad",
@@ -7617,7 +7649,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "",
     "variations": "Podľa chuti môžeš použiť inú chudú bielkovinovú surovinu; pri zámene mäsa za tofu alebo strukoviny uprav čas tepelnej úpravy.",
-    "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote."
+    "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote.",
+    "photo": "photo source · Fitgirlcode"
   },
   {
     "id": "cottage-egg-white-frittata",
@@ -7707,7 +7740,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "",
     "variations": "Zeleninu a bylinky môžeš prispôsobiť sezóne; zachovaj približne rovnaké množstvo surovín, aby sa nezmenila konzistencia.",
-    "storage": "Po vychladnutí ulož do uzavretej nádoby v chladničke a spotrebuj do 2 dní; pri dlhšom skladovaní porcie zamraz."
+    "storage": "Po vychladnutí ulož do uzavretej nádoby v chladničke a spotrebuj do 2 dní; pri dlhšom skladovaní porcie zamraz.",
+    "photo": "photo source · Vilgain"
   },
   {
     "id": "chicken-zucchini-patties",
@@ -7804,7 +7838,8 @@
     "timeSplitStatus": "odhad rozdelený podľa času uvedeného v postupe",
     "tips": "",
     "variations": "Podľa chuti môžeš použiť inú chudú bielkovinovú surovinu; pri zámene mäsa za tofu alebo strukoviny uprav čas tepelnej úpravy.",
-    "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote."
+    "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote.",
+    "photo": "photo source · Natasha's Kitchen via Punchfork"
   },
   {
     "id": "eggplant-feta-chickpeas",
@@ -7898,7 +7933,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "Tofu alebo strukoviny pred opekaním dobre osušíš a dochucuj postupne, aby sa na povrchu vytvorila výrazná chuť.",
     "variations": "Zeleninu môžeš obmeniť podľa sezóny a dochutenie posunúť citrónom, chilli alebo čerstvými bylinkami.",
-    "storage": "Po vychladnutí ulož do uzavretej nádoby v chladničke a spotrebuj do 2 dní; pri dlhšom skladovaní porcie zamraz."
+    "storage": "Po vychladnutí ulož do uzavretej nádoby v chladničke a spotrebuj do 2 dní; pri dlhšom skladovaní porcie zamraz.",
+    "photo": "photo source · Tidningen Hälsa"
   },
   {
     "id": "zucchini-cottage-soup",
