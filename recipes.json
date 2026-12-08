@@ -30803,5 +30803,361 @@
     "batchWeight": 350,
     "source": "SAVOR · odľahčená domáca verzia",
     "nutritionStatus": "Orientačný prepočet podľa gramáží na jednu porciu; hodnoty sa líšia podľa značiek surovín a prípravy."
+  },
+  {
+    "id": "savor-cinnamon-rolls",
+    "name": "Vláčne cinnamon rolls s cream cheese polevou",
+    "kcal": 160,
+    "p": 5,
+    "c": 27,
+    "f": 4.5,
+    "time": 150,
+    "tag": "Sladké",
+    "cats": [
+      "Sladké",
+      "Pečenie",
+      "Kysnuté",
+      "Škoricové"
+    ],
+    "img": "https://www.cookingclassy.com/wp-content/uploads/2017/12/cinnabon-cinnamon-rolls-2.jpg",
+    "sourceUrl": "https://www.cookingclassy.com/better-than-cinnabon-cinnamon-rolls/",
+    "photo": "Cooking Classy · cinnamon rolls",
+    "desc": "Mäkké kysnuté škoricové slimáky s vláčnym stredom a tenkou cream cheese polevou.",
+    "ingredients": [
+      [
+        "Hladká múka (suchá)",
+        "220 g"
+      ],
+      [
+        "Polotučné mlieko",
+        "130 ml"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Maslo do cesta",
+        "15 g"
+      ],
+      [
+        "Sušené droždie",
+        "4 g"
+      ],
+      [
+        "Cukor do cesta",
+        "15 g"
+      ],
+      [
+        "Erytritol",
+        "15 g"
+      ],
+      [
+        "Maslo do plnky",
+        "18 g"
+      ],
+      [
+        "Hnedý cukor do plnky",
+        "22 g"
+      ],
+      [
+        "Škorica",
+        "7 g"
+      ],
+      [
+        "Light cream cheese",
+        "35 g"
+      ],
+      [
+        "Práškový erytritol",
+        "12 g"
+      ]
+    ],
+    "steps": [
+      "Mlieko zohrej na vlažné, rozmiešaj v ňom droždie a cukor a nechaj 5–10 minút aktivovať.",
+      "Pridaj múku, vajce, mäkké maslo a erytritol. Vypracuj pružné cesto a nechaj kysnúť približne 60 minút.",
+      "Cesto rozvaľkaj, potri maslom, posyp hnedým cukrom a škoricou. Zroluj a nakrájaj na 8 kusov.",
+      "Slimáky nechaj podkysnúť 20 minút a peč pri 180 °C 18–22 minút.",
+      "Cream cheese vyšľahaj s práškovým erytritolom a tenko natri na mierne teplé slimáky."
+    ],
+    "yieldCount": 8,
+    "yieldUnit": "slimákov",
+    "portionGrams": 62,
+    "batchWeight": 496,
+    "source": "SAVOR · odľahčená domáca verzia",
+    "nutritionStatus": "Orientačný prepočet podľa gramáží a počtu porcií; výsledok závisí od značiek surovín a hmotnosti po upečení."
+  },
+  {
+    "id": "savor-light-classic-cheesecake",
+    "name": "Ľahší vanilkový cheesecake",
+    "kcal": 168,
+    "p": 9,
+    "c": 17,
+    "f": 7,
+    "time": 90,
+    "tag": "Sladké",
+    "cats": [
+      "Sladké",
+      "Pečenie",
+      "Cheesecake"
+    ],
+    "img": "https://cdn.yemek.com/mncrop/940/625/uploads/2022/07/klasik-cheesecake-yemekcom.jpg",
+    "sourceUrl": "https://sallysbakingaddiction.com/classic-cheesecake/",
+    "photo": "Sally's Baking Addiction · classic cheesecake",
+    "desc": "Krémový pečený cheesecake s tenkým keksíkovým základom a hladkou vanilkovou náplňou. Nie je to tvarohová pena, ale skutočný cheesecake.",
+    "ingredients": [
+      [
+        "Maslové sušienky",
+        "90 g"
+      ],
+      [
+        "Maslo",
+        "22 g"
+      ],
+      [
+        "Light cream cheese",
+        "300 g"
+      ],
+      [
+        "Skyr biely",
+        "180 g"
+      ],
+      [
+        "Vajcia",
+        "2 ks"
+      ],
+      [
+        "Kukuričný škrob",
+        "12 g"
+      ],
+      [
+        "Erytritol",
+        "55 g"
+      ],
+      [
+        "Cukor",
+        "15 g"
+      ],
+      [
+        "Vanilka a citrónová kôra",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 160 °C. Dno 18 cm formy vylož papierom.",
+      "Sušienky rozdrv, zmiešaj s roztopeným maslom a utlač na dno. Predpeč 8 minút.",
+      "Cream cheese premiešaj so skyrom, sladidlami a vanilkou. Zašľahaj vajcia a škrob.",
+      "Náplň nalej na základ. Peč vo vodnom kúpeli približne 45–55 minút; stred sa má ešte jemne chvieť.",
+      "Nechaj pomaly vychladnúť a chlaď aspoň 6 hodín. Rozdeľ na 10 kúskov."
+    ],
+    "yieldCount": 10,
+    "yieldUnit": "porcií",
+    "portionGrams": 95,
+    "batchWeight": 950,
+    "source": "SAVOR · odľahčená domáca verzia",
+    "nutritionStatus": "Orientačný prepočet podľa gramáží a počtu porcií; výsledok závisí od značiek surovín a hmotnosti po upečení."
+  },
+  {
+    "id": "savor-chewy-chocolate-chip-cookies",
+    "name": "Mäkké chocolate chip cookies",
+    "kcal": 157,
+    "p": 3,
+    "c": 22,
+    "f": 7,
+    "time": 30,
+    "tag": "Sladké",
+    "cats": [
+      "Sladké",
+      "Pečenie",
+      "Cookies",
+      "Čokoládové"
+    ],
+    "img": "https://littlespoonfarm.com/wp-content/uploads/2021/10/Chewy-chocolate-chip-cookies-recipe-_.jpg",
+    "sourceUrl": "https://littlespoonfarm.com/chocolate-chip-cookies-recipe/",
+    "photo": "Little Spoon Farm · chewy chocolate chip cookies",
+    "desc": "Mäkké cookies so zlatými okrajmi, vláčnym stredom a kúskami horkej čokolády.",
+    "ingredients": [
+      [
+        "Hladká múka (suchá)",
+        "120 g"
+      ],
+      [
+        "Ovsené vločky, suché",
+        "20 g"
+      ],
+      [
+        "Maslo",
+        "40 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Horká čokoláda",
+        "50 g"
+      ],
+      [
+        "Hnedý cukor",
+        "28 g"
+      ],
+      [
+        "Erytritol",
+        "25 g"
+      ],
+      [
+        "Jedlá sóda",
+        "2 g"
+      ],
+      [
+        "Vanilka a soľ",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Maslo vyšľahaj s hnedým cukrom a erytritolom. Zašľahaj vajce a vanilku.",
+      "Múku, vločky a sódu premiešaj a krátko zapracuj do mokrej zmesi.",
+      "Vmiešaj nasekanú čokoládu a cesto daj aspoň na 20 minút schladiť.",
+      "Rozdeľ na 8 kopčekov a peč pri 175 °C 9–11 minút. Stred nechaj mäkký; cookies spevnejú pri chladnutí."
+    ],
+    "yieldCount": 8,
+    "yieldUnit": "cookies",
+    "portionGrams": 38,
+    "batchWeight": 304,
+    "source": "SAVOR · odľahčená domáca verzia",
+    "nutritionStatus": "Orientačný prepočet podľa gramáží a počtu porcií; výsledok závisí od značiek surovín a hmotnosti po upečení."
+  },
+  {
+    "id": "savor-homemade-donuts",
+    "name": "Domáce kysnuté šišky",
+    "kcal": 155,
+    "p": 4.5,
+    "c": 26,
+    "f": 4,
+    "time": 150,
+    "tag": "Sladké",
+    "cats": [
+      "Sladké",
+      "Pečenie",
+      "Kysnuté",
+      "Dezerty"
+    ],
+    "img": "https://d15j9y5wlusr11.cloudfront.net/filehub/image/bf6bad51-753a-4235-863e-48a7146547b0/7391173909757693/recipeimaeg.png.1296x1296_q80_crop-smart_upscale.jpg",
+    "sourceUrl": "https://altacucina.co/recipes/ciambelle-soffici-fritte-2",
+    "photo": "Al.ta Cucina · homemade doughnuts",
+    "desc": "Mäkké kysnuté šišky s nadýchaným stredom. Pečená/air-fryer verzia s jemným potretím olejom a škoricovým erytritolom.",
+    "ingredients": [
+      [
+        "Hladká múka (suchá)",
+        "230 g"
+      ],
+      [
+        "Polotučné mlieko",
+        "130 ml"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Maslo",
+        "18 g"
+      ],
+      [
+        "Sušené droždie",
+        "5 g"
+      ],
+      [
+        "Cukor",
+        "18 g"
+      ],
+      [
+        "Erytritol",
+        "18 g"
+      ],
+      [
+        "Olej v spreji",
+        "3 g"
+      ],
+      [
+        "Škoricový práškový erytritol",
+        "15 g"
+      ]
+    ],
+    "steps": [
+      "Mlieko zohrej na vlažné, rozmiešaj v ňom droždie a cukor a nechaj aktivovať.",
+      "Pridaj múku, vajce, mäkké maslo a erytritol. Vypracuj cesto a nechaj kysnúť 60–75 minút.",
+      "Cesto rozvaľkaj na 1,5 cm a vykroj 8 šišiek. Nechaj podkysnúť 20–25 minút.",
+      "Peč pri 180 °C 10–13 minút alebo v air fryeri pri 175 °C 7–9 minút; jemne postriekaj olejom.",
+      "Ešte teplé obaľ v škoricovom práškovom erytritole."
+    ],
+    "yieldCount": 8,
+    "yieldUnit": "šišiek",
+    "portionGrams": 55,
+    "batchWeight": 440,
+    "source": "SAVOR · odľahčená domáca verzia",
+    "nutritionStatus": "Orientačný prepočet podľa gramáží a počtu porcií; výsledok závisí od značiek surovín a hmotnosti po upečení."
+  },
+  {
+    "id": "savor-mozzarella-sticks",
+    "name": "Chrumkavé mozzarella sticks s ťahavým syrom",
+    "kcal": 190,
+    "p": 13,
+    "c": 18,
+    "f": 8,
+    "time": 25,
+    "tag": "Slané snacky",
+    "cats": [
+      "Slané snacky",
+      "Air Fryer",
+      "Vegetariánske"
+    ],
+    "img": "https://eurorich.ph/cdn/shop/articles/IMG_7628.jpg?v=1665024167",
+    "sourceUrl": "https://eurorich.ph/blogs/easy-european-recipes/fried-mozzarella-cheese-sticks",
+    "photo": "EuroRich · mozzarella sticks cheese pull",
+    "desc": "Chrumkavý dvojitý obal a mäkká, ťahavá mozzarella vo vnútri. Tyčinky sa pred pečením zmrazia, aby syr pri tepelnej úprave nevytiekol.",
+    "ingredients": [
+      [
+        "Mozzarella light",
+        "80 g"
+      ],
+      [
+        "Hladká múka (suchá)",
+        "10 g"
+      ],
+      [
+        "Vajce",
+        "20 g"
+      ],
+      [
+        "Panko strúhanka",
+        "20 g"
+      ],
+      [
+        "Oregano a cesnakový prášok",
+        "podľa chuti"
+      ],
+      [
+        "Olej v spreji",
+        "2 g"
+      ],
+      [
+        "Marinara dip",
+        "30 g"
+      ]
+    ],
+    "steps": [
+      "Mozzarellu nakrájaj na 4 tyčinky a osušíš papierovou utierkou.",
+      "Obaľ v múke, vajci a panko. Potom zopakuj vajce a panko, aby vznikol pevný dvojitý obal.",
+      "Tyčinky zmraz aspoň na 60 minút, aby syr pri pečení nevytiekol.",
+      "Ulož do air fryera, jemne postriekaj olejom a peč pri 190 °C 5–7 minút.",
+      "Podávaj okamžite s paradajkovým dipom, kým je syr vo vnútri ťahavý."
+    ],
+    "yieldCount": 2,
+    "yieldUnit": "porcie (2 sticks na porciu)",
+    "portionGrams": 95,
+    "batchWeight": 190,
+    "source": "SAVOR · odľahčená domáca verzia",
+    "nutritionStatus": "Orientačný prepočet podľa gramáží a počtu porcií; výsledok závisí od značiek surovín a hmotnosti po upečení."
   }
 ]
