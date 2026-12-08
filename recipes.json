@@ -47010,5 +47010,241 @@
     "tips": "Tekutinu pridávaj postupne a nechaj jedlo krátko odstáť; konzistencia sa po chvíli ešte zahustí.",
     "variations": "Chuť môžeš obmeniť vanilkou, škoricou, citrusovou kôrou alebo iným ovocím; pri výmene mliečnych surovín sa môže zmeniť konzistencia.",
     "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote."
+  },
+  {
+    "id": "peanut-tofu-air-fryer-tacos",
+    "name": "Chrumkavé peanut tofu tacos s limetkovou kapustou",
+    "kcal": 505,
+    "p": 33.5,
+    "c": 51.2,
+    "f": 21.7,
+    "time": 27,
+    "tag": "High Protein",
+    "cats": [
+      "Creative Meals",
+      "Air Fryer",
+      "High Protein",
+      "Everyday Food"
+    ],
+    "img": "https://mani-life.com/cdn/shop/articles/Untitled_design-22_8d3b87b8-a245-44ad-8582-1d4064e53ef0.png?v=1746783491",
+    "desc": "Tri malé tacos s chrumkavým koreneným tofu, kyslastou kapustovou slaw a krémovou arašidovo-limetkovou omáčkou. Plnohodnotné jedlo v jednej porcii.",
+    "ingredients": [
+      [
+        "Pevné tofu, osušené",
+        "120 g"
+      ],
+      [
+        "Mini pšeničné tortilly",
+        "60 g (3 ks)"
+      ],
+      [
+        "Červená kapusta",
+        "70 g"
+      ],
+      [
+        "Mrkva",
+        "50 g"
+      ],
+      [
+        "Arašidové maslo",
+        "8 g"
+      ],
+      [
+        "Skyr biely",
+        "30 g"
+      ],
+      [
+        "Sójová omáčka",
+        "8 g"
+      ],
+      [
+        "Limetková šťava",
+        "10 ml"
+      ],
+      [
+        "Sezamový olej",
+        "2 g"
+      ],
+      [
+        "Sriracha",
+        "8 g"
+      ],
+      [
+        "Ryžový ocot",
+        "5 ml"
+      ],
+      [
+        "Javorový sirup",
+        "2 g"
+      ],
+      [
+        "Jarná cibuľka",
+        "8 g"
+      ],
+      [
+        "Koriander",
+        "4 g"
+      ],
+      [
+        "Údená paprika, cesnak a rímska rasca",
+        "3 g"
+      ]
+    ],
+    "steps": [
+      "Tofu osušíš, nakrájaš na malé kocky a premiešaš s údenou paprikou, cesnakom, rascou a polovicou sójovej omáčky.",
+      "Vlož do košíka air fryera v jednej vrstve a peč pri 200 °C približne 12–14 minút. V polovici premiešaj; hotové tofu má mať zlaté chrumkavé okraje.",
+      "Kapustu nakrájaj najemno, mrkvu nastrúhaj a premiešaj s ryžovým octom, polovicou limetkovej šťavy a jarnou cibuľkou.",
+      "Arašidové maslo rozmiešaj so skyrom, srirachou, zvyšnou sójovou omáčkou, sezamovým olejom, javorovým sirupom a trochou vody na hladkú omáčku. Dokysli limetkou.",
+      "Tortilly krátko zohrej podľa obalu. Naplň ich kapustovou slaw, chrumkavým tofu a arašidovou omáčkou; zakonči koriandrom."
+    ],
+    "source": "Adaptované podľa ManiLife – Peanut Tofu Tacos (Shannon Skinner); vlastné gramáže a doplnená bielkovinová omáčka.",
+    "yieldCount": 1,
+    "yieldUnit": "porcie (3 mini tacos)",
+    "portionGrams": 388,
+    "batchWeight": 388,
+    "sourceUrl": "https://mani-life.com/blogs/recipes/peanut-tofu-tacos",
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt surovín; najviac sa môže meniť podľa značky tofu, tortíl a arašidového masla.",
+    "photo": "Originálna fotografia ManiLife z receptu Peanut Tofu Tacos; zobrazuje tofu tacos s arašidovou omáčkou.",
+    "nutritionExtras": {
+      "fiber": 8.17,
+      "sugars": 8,
+      "saturatedFat": 4.4,
+      "salt": 1.4,
+      "per100g": {
+        "fiber": 2.11,
+        "sugars": 2.06,
+        "saturatedFat": 1.13,
+        "salt": 0.36
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z uvedených gramáží a priemerných výživových hodnôt generických potravín; tortilly, tofu, sójová omáčka a omáčky sa líšia podľa značky.",
+      "reviewFlags": [
+        "Hodnoty omáčok a tortíl sú značkovo závislé."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje tofu a mliečny skyr; skontroluj etikety tortíl, omáčok a dochucovadiel."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Tri malé tacos s chrumkavým koreneným tofu, kyslastou kapustovou slaw a krémovou arašidovo-limetkovou omáčkou.",
+    "difficulty": "Jednoduché",
+    "cookTime": 14,
+    "prepTime": 13,
+    "timeSplitStatus": "Príprava približne 13 minút, air fryer 12–14 minút.",
+    "tips": "Tortilly ohrievaj až tesne pred plnením. Ak je arašidová omáčka hustá, rozrieď ju po lyžičkách vodou.",
+    "variations": "Namiesto srirachy použi chilli crisp bez kúskov alebo jemnú chilli omáčku; pri alergii na arašidy zvoľ tahini a skontroluj ostatné alergény.",
+    "storage": "Najlepšie čerstvé. Tofu, slaw a omáčku môžeš uložiť oddelene do chladničky na 1–2 dni; tortilly naplň až pred jedlom."
+  },
+  {
+    "id": "caramel-apple-cottage-cheesecake-cup",
+    "name": "Jablkovo-karamelový cheesecake pohár s cottage krémom",
+    "kcal": 376,
+    "p": 24.6,
+    "c": 41.9,
+    "f": 13.4,
+    "time": 15,
+    "tag": "Sweet Treat",
+    "cats": [
+      "Sweet Treats",
+      "Single Serve",
+      "High Protein",
+      "No Bake"
+    ],
+    "img": "https://i0.wp.com/heathershomebakery.com/wp-content/uploads/2026/10/IMG_3132-2.jpg?resize=683%2C1024&ssl=1",
+    "desc": "Vrstvený pohár s hladkým cottage-cheesecake krémom, škoricovým jablkom, chrumkavou sušienkovou vrstvou a tenkým karamelovým zakončením.",
+    "ingredients": [
+      [
+        "Cottage cheese",
+        "120 g"
+      ],
+      [
+        "Light cream cheese",
+        "20 g"
+      ],
+      [
+        "Skyr biely",
+        "60 g"
+      ],
+      [
+        "Jablko",
+        "90 g"
+      ],
+      [
+        "Graham alebo celozrnné sušienky, rozdrvené",
+        "18 g"
+      ],
+      [
+        "Maslo",
+        "3 g"
+      ],
+      [
+        "Javorový sirup",
+        "5 g"
+      ],
+      [
+        "Karamelová omáčka",
+        "8 g"
+      ],
+      [
+        "Škorica a vanilka",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Cottage cheese, light cream cheese, skyr, javorový sirup a vanilku rozmixuj do úplne hladkého krému.",
+      "Jablko nakrájaj na malé kocky a na panvici ho s lyžicou vody a škoricou krátko podus, približne 4–5 minút, aby zmäklo, ale nerozpadlo sa. Nechaj vychladnúť.",
+      "Rozdrvené sušienky premiešaj s rozpusteným maslom.",
+      "Do pohára navrstvi polovicu krému, jablko a sušienkovú zmes. Pridaj zvyšný krém a navrch tenko rozotri karamel.",
+      "Podávaj hneď alebo nechaj 20–30 minút vychladiť, aby sa vrstvy spojili."
+    ],
+    "source": "Vlastná ľahšia adaptácia inšpirovaná Heathers Home Bakery – Whipped Cottage Cheese Caramel Apple Cheesecake Cups.",
+    "yieldCount": 1,
+    "yieldUnit": "veľkého dezertného pohára",
+    "portionGrams": 324,
+    "batchWeight": 324,
+    "sourceUrl": "https://heathershomebakery.com/2026/10/17/whipped-cottage-cheese-caramel-apple-cheesecake-cups/",
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt; výsledok závisí najmä od cottage cheese, light cream cheese, sušienok a karamelovej omáčky.",
+    "photo": "Originálna fotografia Heathers Home Bakery z receptu Whipped Cottage Cheese Caramel Apple Cheesecake Cups; zobrazuje vrstvený jablkovo-karamelový dezert v pohári.",
+    "nutritionExtras": {
+      "fiber": 2.52,
+      "sugars": 26,
+      "saturatedFat": 6.5,
+      "salt": 0.7,
+      "per100g": {
+        "fiber": 0.78,
+        "sugars": 8.02,
+        "saturatedFat": 2.01,
+        "salt": 0.22
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z gramáží a priemerných výživových hodnôt generických potravín. Značky light syra, sušienok a karamelu môžu hodnoty citeľne zmeniť.",
+      "reviewFlags": [
+        "Karamelová omáčka a sušienky sa výrazne líšia podľa značky."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mliečne výrobky, sušienky a karamel; skontroluj alergény na obale."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Vrstvený pohár s hladkým cottage-cheesecake krémom, škoricovým jablkom, chrumkavou sušienkovou vrstvou a tenkým karamelovým zakončením.",
+    "difficulty": "Jednoduché",
+    "cookTime": 5,
+    "prepTime": 10,
+    "timeSplitStatus": "Príprava približne 10 minút, jablko sa dusí 4–5 minút; chladenie je voliteľné.",
+    "tips": "Cottage krém mixuj dostatočne dlho, aby v ňom nezostali zrnká. Jablko nechaj vychladnúť pred vrstvením.",
+    "variations": "Jablko môžeš vymeniť za hrušku a pridať štipku kardamómu; sušienkovú vrstvu možno pripraviť z ovsených sušienok.",
+    "storage": "Zakry a uchovávaj v chladničke, najlepšie spotrebuj do 24 hodín. Sušienková vrstva časom zmäkne."
   }
 ]
