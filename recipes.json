@@ -29488,10 +29488,10 @@
   {
     "id": "savor-chocolate-zucchini-loaf",
     "name": "Čokoládovo-cuketový vláčny loaf",
-    "kcal": 94,
-    "p": 5,
-    "c": 14,
-    "f": 2.8,
+    "kcal": 97,
+    "p": 4.6,
+    "c": 13.5,
+    "f": 3.2,
     "time": 65,
     "tag": "Loaf Cakes",
     "cats": [
@@ -29565,15 +29565,15 @@
     "portionGrams": 58,
     "batchWeight": 580,
     "source": "SAVOR Original · upravený vláčny loaf",
-    "nutritionStatus": "Orientačný prepočet podľa gramáží a 10 porcií; výsledok sa môže líšiť podľa značiek surovín a hmotnosti po upečení."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží na 10 plátkov; erytritol má zanedbateľnú energiu. Skutočná hodnota závisí od značiek a hmotnosti po upečení."
   },
   {
     "id": "savor-apple-cinnamon-crumble-loaf",
     "name": "Jablkovo-škoricový crumble loaf",
-    "kcal": 101,
-    "p": 4.2,
-    "c": 17,
-    "f": 2.7,
+    "kcal": 99,
+    "p": 3.7,
+    "c": 15.3,
+    "f": 2.6,
     "time": 65,
     "tag": "Loaf Cakes",
     "cats": [
@@ -29643,15 +29643,15 @@
     "portionGrams": 58,
     "batchWeight": 580,
     "source": "SAVOR Original · upravený vláčny loaf",
-    "nutritionStatus": "Orientačný prepočet podľa gramáží a 10 porcií; výsledok sa môže líšiť podľa značiek surovín a hmotnosti po upečení."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží na 10 plátkov; erytritol má zanedbateľnú energiu. Skutočná hodnota závisí od značiek a hmotnosti po upečení."
   },
   {
     "id": "savor-lemon-poppy-loaf",
     "name": "Citrónovo-makový vláčny loaf",
-    "kcal": 98,
-    "p": 4.1,
-    "c": 15,
-    "f": 2.6,
+    "kcal": 87,
+    "p": 4,
+    "c": 12.1,
+    "f": 2.4,
     "time": 65,
     "tag": "Loaf Cakes",
     "cats": [
@@ -29725,15 +29725,15 @@
     "portionGrams": 58,
     "batchWeight": 580,
     "source": "SAVOR Original · upravený vláčny loaf",
-    "nutritionStatus": "Orientačný prepočet podľa gramáží a 10 porcií; výsledok sa môže líšiť podľa značiek surovín a hmotnosti po upečení."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží na 10 plátkov; erytritol má zanedbateľnú energiu. Skutočná hodnota závisí od značiek a hmotnosti po upečení."
   },
   {
     "id": "savor-raspberry-white-chocolate-loaf-cake",
     "name": "Malinovo-bieločokoládový loaf",
-    "kcal": 105,
-    "p": 4,
-    "c": 16,
-    "f": 3.2,
+    "kcal": 96,
+    "p": 4.4,
+    "c": 14,
+    "f": 2.4,
     "time": 65,
     "tag": "Loaf Cakes",
     "cats": [
@@ -29799,14 +29799,14 @@
     "portionGrams": 58,
     "batchWeight": 580,
     "source": "SAVOR Original · upravený vláčny loaf",
-    "nutritionStatus": "Orientačný prepočet podľa gramáží a 10 porcií; výsledok sa môže líšiť podľa značiek surovín a hmotnosti po upečení."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží na 10 plátkov; erytritol má zanedbateľnú energiu. Skutočná hodnota závisí od značiek a hmotnosti po upečení."
   },
   {
     "id": "savor-carrot-pineapple-loaf",
     "name": "Mrkvovo-ananásový loaf",
-    "kcal": 99,
+    "kcal": 90,
     "p": 3.8,
-    "c": 16,
+    "c": 12.2,
     "f": 2.8,
     "time": 65,
     "tag": "Loaf Cakes",
@@ -29881,15 +29881,15 @@
     "portionGrams": 58,
     "batchWeight": 580,
     "source": "SAVOR Original · upravený vláčny loaf",
-    "nutritionStatus": "Orientačný prepočet podľa gramáží a 10 porcií; výsledok sa môže líšiť podľa značiek surovín a hmotnosti po upečení."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží na 10 plátkov; erytritol má zanedbateľnú energiu. Skutočná hodnota závisí od značiek a hmotnosti po upečení."
   },
   {
     "id": "savor-chocolate-hazelnut-swirl-loaf",
     "name": "Čokoládovo-orieškový swirl loaf",
-    "kcal": 108,
+    "kcal": 94,
     "p": 4.2,
-    "c": 15,
-    "f": 3.7,
+    "c": 12.5,
+    "f": 3.2,
     "time": 65,
     "tag": "Loaf Cakes",
     "cats": [
@@ -29959,15 +29959,15 @@
     "portionGrams": 58,
     "batchWeight": 580,
     "source": "SAVOR Original · upravený vláčny loaf",
-    "nutritionStatus": "Orientačný prepočet podľa gramáží a 10 porcií; výsledok sa môže líšiť podľa značiek surovín a hmotnosti po upečení."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží na 10 plátkov; erytritol má zanedbateľnú energiu. Skutočná hodnota závisí od značiek a hmotnosti po upečení."
   },
   {
     "id": "savor-pumpkin-cheesecake-loaf",
     "name": "Pumpkin cheesecake loaf",
-    "kcal": 112,
-    "p": 5.1,
-    "c": 15,
-    "f": 3.3,
+    "kcal": 86,
+    "p": 3.5,
+    "c": 12,
+    "f": 2.6,
     "time": 65,
     "tag": "Loaf Cakes",
     "cats": [
@@ -30041,15 +30041,15 @@
     "portionGrams": 58,
     "batchWeight": 580,
     "source": "SAVOR Original · upravený vláčny loaf",
-    "nutritionStatus": "Orientačný prepočet podľa gramáží a 10 porcií; výsledok sa môže líšiť podľa značiek surovín a hmotnosti po upečení."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží na 10 plátkov; erytritol má zanedbateľnú energiu. Skutočná hodnota závisí od značiek a hmotnosti po upečení."
   },
   {
     "id": "savor-orange-cranberry-loaf",
     "name": "Pomarančovo-brusnicový loaf",
-    "kcal": 103,
-    "p": 3.9,
-    "c": 17,
-    "f": 2.8,
+    "kcal": 85,
+    "p": 3.8,
+    "c": 12.9,
+    "f": 1.9,
     "time": 65,
     "tag": "Loaf Cakes",
     "cats": [
@@ -30119,6 +30119,6 @@
     "portionGrams": 58,
     "batchWeight": 580,
     "source": "SAVOR Original · upravený vláčny loaf",
-    "nutritionStatus": "Orientačný prepočet podľa gramáží a 10 porcií; výsledok sa môže líšiť podľa značiek surovín a hmotnosti po upečení."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží na 10 plátkov; erytritol má zanedbateľnú energiu. Skutočná hodnota závisí od značiek a hmotnosti po upečení."
   }
 ]
