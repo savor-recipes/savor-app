@@ -30125,10 +30125,10 @@
   {
     "id": "savor-crispy-chicken-burger",
     "name": "Crispy chicken burger s jogurtovou omáčkou",
-    "kcal": 418,
-    "p": 35,
-    "c": 43,
-    "f": 12,
+    "kcal": 421,
+    "p": 38.4,
+    "c": 41.2,
+    "f": 11.1,
     "time": 30,
     "tag": "Hlavné jedlá",
     "cats": [
@@ -30186,15 +30186,15 @@
     "portionGrams": 300,
     "batchWeight": 300,
     "source": "SAVOR · odľahčená domáca verzia",
-    "nutritionStatus": "Orientačný prepočet podľa gramáží na jednu porciu; hodnoty sa líšia podľa značiek surovín a prípravy."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží a počtu porcií; hodnoty sa líšia podľa značiek surovín a úpravy."
   },
   {
     "id": "savor-homemade-chicken-kebab",
     "name": "Domáci chicken kebab v pite",
-    "kcal": 405,
-    "p": 36,
-    "c": 45,
-    "f": 9,
+    "kcal": 384,
+    "p": 39.7,
+    "c": 40.5,
+    "f": 7.4,
     "time": 35,
     "tag": "Hlavné jedlá",
     "cats": [
@@ -30252,15 +30252,15 @@
     "portionGrams": 390,
     "batchWeight": 390,
     "source": "SAVOR · odľahčená domáca verzia",
-    "nutritionStatus": "Orientačný prepočet podľa gramáží na jednu porciu; hodnoty sa líšia podľa značiek surovín a prípravy."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží a počtu porcií; hodnoty sa líšia podľa značiek surovín a úpravy."
   },
   {
     "id": "savor-loaded-fries",
     "name": "Loaded fries s kuracím mäsom a syrovou omáčkou",
-    "kcal": 438,
-    "p": 29,
-    "c": 48,
-    "f": 14,
+    "kcal": 394,
+    "p": 33,
+    "c": 40.5,
+    "f": 11.1,
     "time": 35,
     "tag": "Hlavné jedlá",
     "cats": [
@@ -30318,15 +30318,15 @@
     "portionGrams": 430,
     "batchWeight": 430,
     "source": "SAVOR · odľahčená domáca verzia",
-    "nutritionStatus": "Orientačný prepočet podľa gramáží na jednu porciu; hodnoty sa líšia podľa značiek surovín a prípravy."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží a počtu porcií; hodnoty sa líšia podľa značiek surovín a úpravy."
   },
   {
     "id": "savor-light-mac-and-cheese",
     "name": "Krémové mac and cheese",
-    "kcal": 405,
-    "p": 22,
-    "c": 48,
-    "f": 13,
+    "kcal": 425,
+    "p": 22.5,
+    "c": 50,
+    "f": 14.8,
     "time": 30,
     "tag": "Hlavné jedlá",
     "cats": [
@@ -30384,15 +30384,15 @@
     "portionGrams": 300,
     "batchWeight": 300,
     "source": "SAVOR · odľahčená domáca verzia",
-    "nutritionStatus": "Orientačný prepočet podľa gramáží na jednu porciu; hodnoty sa líšia podľa značiek surovín a prípravy."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží a počtu porcií; hodnoty sa líšia podľa značiek surovín a úpravy."
   },
   {
     "id": "savor-light-lasagne-beef",
     "name": "Ľahšia hovädzia lasagne",
-    "kcal": 428,
-    "p": 31,
-    "c": 43,
-    "f": 14,
+    "kcal": 397,
+    "p": 35.4,
+    "c": 41.2,
+    "f": 9.7,
     "time": 65,
     "tag": "Hlavné jedlá",
     "cats": [
@@ -30408,11 +30408,11 @@
     "ingredients": [
       [
         "Lasagne pláty, suché",
-        "45 g"
+        "40 g"
       ],
       [
         "Mleté hovädzie 5 %",
-        "75 g"
+        "60 g"
       ],
       [
         "Passata",
@@ -30420,11 +30420,11 @@
       ],
       [
         "Cottage cheese light",
-        "70 g"
+        "65 g"
       ],
       [
         "Mozzarella light",
-        "25 g"
+        "20 g"
       ],
       [
         "Parmezán",
@@ -30450,15 +30450,15 @@
     "portionGrams": 380,
     "batchWeight": 380,
     "source": "SAVOR · odľahčená domáca verzia",
-    "nutritionStatus": "Orientačný prepočet podľa gramáží na jednu porciu; hodnoty sa líšia podľa značiek surovín a prípravy."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží a počtu porcií; hodnoty sa líšia podľa značiek surovín a úpravy."
   },
   {
     "id": "savor-air-fryer-chicken-tenders",
     "name": "Chrumkavé chicken tenders z air fryera",
-    "kcal": 372,
-    "p": 38,
-    "c": 31,
-    "f": 10,
+    "kcal": 408,
+    "p": 42.4,
+    "c": 34.6,
+    "f": 10.5,
     "time": 25,
     "tag": "Hlavné jedlá",
     "cats": [
@@ -30503,28 +30503,33 @@
       [
         "Citrónová šťava",
         "5 ml"
+      ],
+      [
+        "Zemiaky na pečené wedges",
+        "120 g"
       ]
     ],
     "steps": [
       "Kuracie mäso nakrájaj na pásiky a okoreň.",
       "Obaľ vo vajci a panko zmiešanom s parmezánom.",
       "Jemne postriekaj olejom a peč v air fryeri pri 195 °C 10–13 minút, v polovici otoč.",
-      "Jogurt zmiešaj s horčicou a citrónom. Podávaj s čerstvou zeleninou."
+      "Jogurt zmiešaj s horčicou a citrónom. Podávaj s čerstvou zeleninou.",
+      "Ako prílohu nakrájaj zemiaky na wedges, okoreň a upeč spolu v air fryeri do chrumkava."
     ],
     "yieldCount": 1,
     "yieldUnit": "porcia (4–5 stripsov)",
-    "portionGrams": 260,
-    "batchWeight": 260,
+    "portionGrams": 380,
+    "batchWeight": 380,
     "source": "SAVOR · odľahčená domáca verzia",
-    "nutritionStatus": "Orientačný prepočet podľa gramáží na jednu porciu; hodnoty sa líšia podľa značiek surovín a prípravy."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží a počtu porcií; hodnoty sa líšia podľa značiek surovín a úpravy."
   },
   {
     "id": "savor-homemade-pizza",
     "name": "Domáca pizza Margherita",
-    "kcal": 398,
-    "p": 19,
-    "c": 55,
-    "f": 11,
+    "kcal": 427,
+    "p": 22.4,
+    "c": 61.1,
+    "f": 9.4,
     "time": 100,
     "tag": "Hlavné jedlá",
     "cats": [
@@ -30586,15 +30591,15 @@
     "portionGrams": 250,
     "batchWeight": 250,
     "source": "SAVOR · odľahčená domáca verzia",
-    "nutritionStatus": "Orientačný prepočet podľa gramáží na jednu porciu; hodnoty sa líšia podľa značiek surovín a prípravy."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží a počtu porcií; hodnoty sa líšia podľa značiek surovín a úpravy."
   },
   {
     "id": "savor-crispy-chicken-tacos",
     "name": "Crispy chicken tacos",
-    "kcal": 399,
-    "p": 30,
-    "c": 44,
-    "f": 11,
+    "kcal": 357,
+    "p": 32.5,
+    "c": 38.7,
+    "f": 8.7,
     "time": 35,
     "tag": "Hlavné jedlá",
     "cats": [
@@ -30656,15 +30661,15 @@
     "portionGrams": 290,
     "batchWeight": 290,
     "source": "SAVOR · odľahčená domáca verzia",
-    "nutritionStatus": "Orientačný prepočet podľa gramáží na jednu porciu; hodnoty sa líšia podľa značiek surovín a prípravy."
+    "nutritionStatus": "Orientačný prepočet zahŕňa dve kukuričné tortilly (50 g spolu); hodnoty sa líšia podľa značky tortíl a surovín."
   },
   {
     "id": "savor-air-fryer-onion-rings",
     "name": "Chrumkavé onion rings z air fryera",
-    "kcal": 218,
-    "p": 7,
-    "c": 34,
-    "f": 6,
+    "kcal": 211,
+    "p": 10,
+    "c": 32.2,
+    "f": 4.8,
     "time": 25,
     "tag": "Hlavné jedlá",
     "cats": [
@@ -30719,15 +30724,15 @@
     "portionGrams": 190,
     "batchWeight": 190,
     "source": "SAVOR · odľahčená domáca verzia",
-    "nutritionStatus": "Orientačný prepočet podľa gramáží na jednu porciu; hodnoty sa líšia podľa značiek surovín a prípravy."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží a počtu porcií; hodnoty sa líšia podľa značiek surovín a úpravy."
   },
   {
     "id": "savor-salmon-sushi-bake",
     "name": "Pikantný salmon sushi bake",
-    "kcal": 405,
-    "p": 26,
-    "c": 43,
-    "f": 14,
+    "kcal": 441,
+    "p": 24.7,
+    "c": 43.3,
+    "f": 17.8,
     "time": 45,
     "tag": "Hlavné jedlá",
     "cats": [
@@ -30802,15 +30807,15 @@
     "portionGrams": 350,
     "batchWeight": 350,
     "source": "SAVOR · odľahčená domáca verzia",
-    "nutritionStatus": "Orientačný prepočet podľa gramáží na jednu porciu; hodnoty sa líšia podľa značiek surovín a prípravy."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží a počtu porcií; hodnoty sa líšia podľa značiek surovín a úpravy."
   },
   {
     "id": "savor-cinnamon-rolls",
     "name": "Vláčne cinnamon rolls s cream cheese polevou",
-    "kcal": 160,
-    "p": 5,
-    "c": 27,
-    "f": 4.5,
+    "kcal": 173,
+    "p": 4.4,
+    "c": 26.6,
+    "f": 5.2,
     "time": 150,
     "tag": "Sladké",
     "cats": [
@@ -30885,15 +30890,15 @@
     "portionGrams": 62,
     "batchWeight": 496,
     "source": "SAVOR · odľahčená domáca verzia",
-    "nutritionStatus": "Orientačný prepočet podľa gramáží a počtu porcií; výsledok závisí od značiek surovín a hmotnosti po upečení."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží a počtu porcií; hodnoty sa líšia podľa značiek surovín a úpravy."
   },
   {
     "id": "savor-light-classic-cheesecake",
     "name": "Ľahší vanilkový cheesecake",
-    "kcal": 168,
-    "p": 9,
-    "c": 17,
-    "f": 7,
+    "kcal": 156,
+    "p": 5.7,
+    "c": 11.2,
+    "f": 10,
     "time": 90,
     "tag": "Sladké",
     "cats": [
@@ -30955,15 +30960,15 @@
     "portionGrams": 95,
     "batchWeight": 950,
     "source": "SAVOR · odľahčená domáca verzia",
-    "nutritionStatus": "Orientačný prepočet podľa gramáží a počtu porcií; výsledok závisí od značiek surovín a hmotnosti po upečení."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží a počtu porcií; hodnoty sa líšia podľa značiek surovín a úpravy."
   },
   {
     "id": "savor-chewy-chocolate-chip-cookies",
     "name": "Mäkké chocolate chip cookies",
-    "kcal": 157,
-    "p": 3,
-    "c": 22,
-    "f": 7,
+    "kcal": 160,
+    "p": 3.2,
+    "c": 19.4,
+    "f": 7.7,
     "time": 30,
     "tag": "Sladké",
     "cats": [
@@ -31025,15 +31030,15 @@
     "portionGrams": 38,
     "batchWeight": 304,
     "source": "SAVOR · odľahčená domáca verzia",
-    "nutritionStatus": "Orientačný prepočet podľa gramáží a počtu porcií; výsledok závisí od značiek surovín a hmotnosti po upečení."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží a počtu porcií; hodnoty sa líšia podľa značiek surovín a úpravy."
   },
   {
     "id": "savor-homemade-donuts",
     "name": "Domáce kysnuté šišky",
-    "kcal": 155,
-    "p": 4.5,
-    "c": 26,
-    "f": 4,
+    "kcal": 146,
+    "p": 4.2,
+    "c": 24.9,
+    "f": 3,
     "time": 150,
     "tag": "Sladké",
     "cats": [
@@ -31096,15 +31101,15 @@
     "portionGrams": 55,
     "batchWeight": 440,
     "source": "SAVOR · odľahčená domáca verzia",
-    "nutritionStatus": "Orientačný prepočet podľa gramáží a počtu porcií; výsledok závisí od značiek surovín a hmotnosti po upečení."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží a počtu porcií; hodnoty sa líšia podľa značiek surovín a úpravy."
   },
   {
     "id": "savor-mozzarella-sticks",
     "name": "Chrumkavé mozzarella sticks s ťahavým syrom",
-    "kcal": 190,
-    "p": 13,
-    "c": 18,
-    "f": 8,
+    "kcal": 174,
+    "p": 14.4,
+    "c": 12.7,
+    "f": 7.2,
     "time": 25,
     "tag": "Slané snacky",
     "cats": [
@@ -31158,6 +31163,6 @@
     "portionGrams": 95,
     "batchWeight": 190,
     "source": "SAVOR · odľahčená domáca verzia",
-    "nutritionStatus": "Orientačný prepočet podľa gramáží a počtu porcií; výsledok závisí od značiek surovín a hmotnosti po upečení."
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží a počtu porcií; hodnoty sa líšia podľa značiek surovín a úpravy."
   }
 ]
