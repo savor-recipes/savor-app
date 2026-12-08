@@ -27203,9 +27203,9 @@
   {
     "id": "savor-vanilla-quinoa-raspberry-pudding",
     "name": "Vanilkový quinoa pudding s malinami",
-    "kcal": 285,
-    "p": 15,
-    "c": 43,
+    "kcal": 325,
+    "p": 20,
+    "c": 49,
     "f": 5,
     "time": 25,
     "tag": "High Protein",
@@ -27256,7 +27256,7 @@
     "portionGrams": 470,
     "batchWeight": 470,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín.",
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; quinoa je započítaná v suchom stave a maliny aj jogurt sú zahrnuté.",
     "img": "https://images.lecker.de/superkraftigendes-quinoa-porridge,id=abe60b05,b=lecker,w=1200,rm=sk.jpeg",
     "photo": "LECKER · quinoa porridge s malinami a vanilkou (fotografia House of Food / Bauer Food Experts)",
     "sourceUrl": "https://www.lecker.de/superkraeftigendes-quinoa-porridge-80301.html"
@@ -27264,10 +27264,10 @@
   {
     "id": "savor-poppy-cherry-quinoa-pudding",
     "name": "Makovo-višňový quinoa pudding",
-    "kcal": 380,
-    "p": 15,
-    "c": 55,
-    "f": 10,
+    "kcal": 375,
+    "p": 18,
+    "c": 50,
+    "f": 11,
     "time": 25,
     "tag": "Raňajky",
     "cats": [
@@ -27326,7 +27326,7 @@
     "portionGrams": 480,
     "batchWeight": 480,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; quinoa je započítaná v suchom stave.",
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží; quinoa je započítaná v suchom stave a mak aj višne sú zahrnuté.",
     "img": "https://rskrf.ru/upload/medialibrary/ec6/rrhx5mzp4izmrrb26l3foeguc023vfsj.jpg",
     "photo": "Roskachestvo · Quinoa pudding with cherries",
     "sourceUrl": "https://rskrf.ru/tips/eksperty-obyasnyayut/gotovim-iz-kinoa-pyat-vkusnykh-i-poleznykh-blyud/"
@@ -27334,10 +27334,10 @@
   {
     "id": "savor-poppy-yeast-rolls",
     "name": "Makové kysnuté slimáky s vláčnou plnkou",
-    "kcal": 185,
-    "p": 6,
-    "c": 30,
-    "f": 4,
+    "kcal": 155,
+    "p": 5,
+    "c": 20,
+    "f": 5,
     "time": 145,
     "tag": "Pečenie",
     "cats": [
@@ -27414,7 +27414,7 @@
     "portionGrams": 64,
     "batchWeight": 770,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín.",
+    "nutritionStatus": "Orientačný prepočet na 1 slimák z 12 kusov; múka a mak sú započítané v suchom stave, výsledok závisí od veľkosti kusov.",
     "img": "https://www.zuckerzimtundliebe.de/wp-content/uploads/2021/08/Mohnschnecken-4-500x500.jpg",
     "photo": "Zucker, Zimt und Liebe · domáce makové kysnuté slimáky",
     "sourceUrl": "https://www.zuckerzimtundliebe.de/2021/08/liebstes-mohnschnecken-rezept/"
@@ -27422,10 +27422,10 @@
   {
     "id": "savor-mini-walnut-yeast-buns",
     "name": "Mini orechové buchtičky s vláčnou vlašskou plnkou",
-    "kcal": 165,
-    "p": 6,
-    "c": 25,
-    "f": 5,
+    "kcal": 145,
+    "p": 4.5,
+    "c": 18,
+    "f": 5.5,
     "time": 150,
     "tag": "Pečenie",
     "cats": [
@@ -27502,7 +27502,7 @@
     "portionGrams": 50,
     "batchWeight": 600,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín.",
+    "nutritionStatus": "Orientačný prepočet na 1 buchtičku z 12 kusov; orechová plnka je započítaná vrátane mlieka, pyré a medu.",
     "img": "https://img.iamcook.ru/2023/upl/recipes/cat/u-eceae0301b3ad6ef4d2e6bf77464dff1.jpg",
     "photo": "IamCook · kysnuté buchtičky s orechovou plnkou",
     "sourceUrl": "https://www.iamcook.ru/showrecipe/31054"
@@ -27577,9 +27577,9 @@
   {
     "id": "savor-light-swedish-almond-cake",
     "name": "Ľahšia švédska mandľová IKEA torta",
-    "kcal": 235,
-    "p": 13,
-    "c": 22,
+    "kcal": 152,
+    "p": 7,
+    "c": 7,
     "f": 11,
     "time": 65,
     "tag": "Dezert",
@@ -27648,7 +27648,7 @@
     "portionGrams": 75,
     "batchWeight": 600,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín.",
+    "nutritionStatus": "Orientačný prepočet na 1 z 8 rezov podľa uvedených surovín; erytritol sa započítava ako sladidlo bez využiteľnej energie.",
     "img": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/1_1/public/2024-10/schwedische_mandeltorte_1.jpg?h=40d362f1&itok=iJltCeDq",
     "photo": "Einfach Backen · švédska mandľová torta",
     "sourceUrl": "https://www.einfachbacken.de/rezepte/schwedische-mandeltorte-schmeckt-nach-sommer-bullerbue"
@@ -27746,10 +27746,10 @@
   {
     "id": "savor-salmon-dill-potatoes",
     "name": "Losos s kôprovým dipom a pečenými zemiakmi",
-    "kcal": 440,
+    "kcal": 520,
     "p": 35,
     "c": 39,
-    "f": 16,
+    "f": 22,
     "time": 35,
     "tag": "High Protein",
     "cats": [
@@ -27808,7 +27808,7 @@
     "portionGrams": 510,
     "batchWeight": 510,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín.",
+    "nutritionStatus": "Orientačný prepočet podľa surového lososa, surových zemiakov a celého uvedeného oleja; skutočná hodnota závisí od tučnosti lososa.",
     "img": "https://cdn.adh.reperio.news/image-f/f144f023-ca49-41f5-bb5d-77cf6dc93907/index.jpeg?p=f%3Djpeg%26w%3D1400%26r%3Dcontain",
     "photo": "ClickPoftaBuna · losos s pečenými zemiakmi a kôprovým jogurtovým dipom",
     "sourceUrl": "https://clickpoftabuna.ro/retete/somon-cu-cartofi-la-cuptor-490937.html"
@@ -27816,10 +27816,10 @@
   {
     "id": "savor-cottage-bagels",
     "name": "Domáce cottage bagely",
-    "kcal": 185,
-    "p": 12,
-    "c": 29,
-    "f": 2,
+    "kcal": 210,
+    "p": 13,
+    "c": 33,
+    "f": 4,
     "time": 40,
     "tag": "High Protein",
     "cats": [
@@ -27866,7 +27866,7 @@
     "portionGrams": 100,
     "batchWeight": 400,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín.",
+    "nutritionStatus": "Orientačný prepočet na 1 zo 4 bagelov vrátane vajíčka na potretie a sezamu alebo maku.",
     "img": "https://assets.meillakotona.fi/elvis/file/8pDcrdZB4WU8ndUg7utIQ4/%2A/raejuustobagel_1770182637537_5jIPE.jpg?q=75&w=3840",
     "photo": "Meillä Kotona · cottage bagely, fotograf Antti Raatikainen",
     "sourceUrl": "https://www.meillakotona.fi/artikkelit/leivo-raejuustosta"
@@ -28130,9 +28130,9 @@
   {
     "id": "savor-yeast-pizza-knots",
     "name": "Kysnuté slané pizza uzlíky",
-    "kcal": 105,
-    "p": 5,
-    "c": 16,
+    "kcal": 90,
+    "p": 3.5,
+    "c": 14,
     "f": 2,
     "time": 115,
     "tag": "Slané snacky",
@@ -28197,7 +28197,7 @@
     "portionGrams": 42,
     "batchWeight": 504,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín.",
+    "nutritionStatus": "Orientačný prepočet na 1 z 12 uzlíkov; hodnota zahŕňa cesto, mozzarellu, passatu aj vajce na potretie.",
     "img": "https://hostessatheart.com/wp-content/uploads/2017/01/Pizza-Knots-3.jpg",
     "photo": "Hostess At Heart · domáce pizza uzlíky s marinara dipom (foto Julie Menghini)",
     "sourceUrl": "https://hostessatheart.com/pizza-knots-recipe/"
@@ -28380,9 +28380,9 @@
     "batchWeight": 170,
     "source": "SAVOR – vlastný recept",
     "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín.",
-    "img": "https://static.fajnegotowanie.pl/media/przepis/51/5167/main-l_xl.webp",
-    "photo": "Fajne Gotowanie · avocado and cottage cheese spread",
-    "sourceUrl": "https://fajnegotowanie.pl/przepis/pasta-z-awokado-i-twarogiem/"
+    "img": "https://premiumfitstore.nl/cdn/shop/articles/Avocado_Cottage_Cheese_Dip_800x.png?v=1735927069",
+    "photo": "Premium Fit Store · Avocado cottage cheese dip",
+    "sourceUrl": "https://premiumfitstore.nl/blogs/heerlijke-gezonde-recepten/avocado-cottage-cheese-dip"
   },
   {
     "id": "savor-pesto-cottage-spread",
@@ -28441,9 +28441,9 @@
   {
     "id": "savor-poppy-linzer-cookies",
     "name": "Makové linecké koláčiky s vláčnou višňovou plnkou",
-    "kcal": 105,
-    "p": 3,
-    "c": 15,
+    "kcal": 90,
+    "p": 2.5,
+    "c": 13,
     "f": 4,
     "time": 75,
     "tag": "Vianočné pečenie",
@@ -28513,7 +28513,7 @@
     "portionGrams": 25,
     "batchWeight": 400,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín.",
+    "nutritionStatus": "Orientačný prepočet na 1 z 16 zlepených koláčikov vrátane makovej plnky; výsledok závisí od konkrétneho lekváru.",
     "img": "https://papanie.sk/uploads/2026/03/makove-linecke-kolaciky-cover-20260311-084500.webp",
     "photo": "Papanie.sk · makové linecké koláčiky s džemom",
     "sourceUrl": "https://papanie.sk/recept/makove-linecke-kolaciky"
@@ -28521,10 +28521,10 @@
   {
     "id": "savor-light-vanilla-walnut-crescents",
     "name": "Ľahšie vanilkové rožky",
-    "kcal": 75,
-    "p": 2,
-    "c": 8,
-    "f": 4,
+    "kcal": 43,
+    "p": 1,
+    "c": 3.5,
+    "f": 2.8,
     "time": 55,
     "tag": "Vianočné pečenie",
     "cats": [
@@ -28577,7 +28577,7 @@
     "portionGrams": 10,
     "batchWeight": 240,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín.",
+    "nutritionStatus": "Orientačný prepočet na 1 z 24 malých rožkov vrátane obaľovacieho sladidla; erytritol má zanedbateľnú energiu.",
     "img": "https://cdn.shopify.com/s/files/1/0909/6557/3954/files/Lauben_SoMe-W49_Carousel-03_photo_03_1600x1200_0e8fba14-4f73-4b78-87d9-3d4075310200.jpg?v=1764592063",
     "photo": "Lauben · vanilkové rožky s vlašskými orechmi",
     "sourceUrl": "https://lauben.com/cs-cz/blogs/lauben-world/christmas-cookies-like-grandma-s-gingerbread-linzer-cookies-and-vanilla-crescents"
@@ -28585,10 +28585,10 @@
   {
     "id": "savor-walnut-rugelach",
     "name": "Orechové rugelach s kakaom a škoricou",
-    "kcal": 115,
-    "p": 3,
-    "c": 13,
-    "f": 6,
+    "kcal": 60,
+    "p": 2,
+    "c": 6,
+    "f": 3.5,
     "time": 80,
     "tag": "Vianočné pečenie",
     "cats": [
@@ -28657,7 +28657,7 @@
     "portionGrams": 19,
     "batchWeight": 456,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín.",
+    "nutritionStatus": "Orientačný prepočet na 1 z 24 kusov podľa uvedených surovín; plnka obsahuje orechy, mlieko, kakao a lekvár.",
     "img": "https://heritagedelights.com/cdn/shop/products/Rugelach-13_1500x.jpg?v=1668744123",
     "photo": "Heritage Delights · orechové rugelach",
     "sourceUrl": "https://heritagedelights.com/products/polish-walnut-rugelach"
@@ -28665,10 +28665,10 @@
   {
     "id": "savor-mini-gingerbread-cheesecakes",
     "name": "Mini perníkové cheesecakes",
-    "kcal": 125,
-    "p": 8,
-    "c": 13,
-    "f": 5,
+    "kcal": 70,
+    "p": 5.5,
+    "c": 4.5,
+    "f": 3.5,
     "time": 45,
     "tag": "Vianočné pečenie",
     "cats": [
@@ -28729,7 +28729,7 @@
     "portionGrams": 55,
     "batchWeight": 440,
     "source": "SAVOR – vlastný recept",
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží; hodnoty sa líšia podľa značiek surovín.",
+    "nutritionStatus": "Orientačný prepočet na 1 z 8 mini cheesecakov podľa uvedených gramáží; hodnoty závisia najmä od značky tvarohu a light cream cheese.",
     "img": "https://cdn2.egglandsbest.com/assets/images/recipes/_recipeImage/spiced_gingerbread_mini_cheesecakes_998x578.jpg",
     "photo": "Eggland’s Best · mini gingerbread cheesecakes",
     "sourceUrl": "https://www.egglandsbest.com/recipes/mini-gingerbread-cheesecakes"
