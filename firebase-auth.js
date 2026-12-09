@@ -58,49 +58,99 @@ function editorMarkup() {
   return `
     <div style="border-top:1px solid var(--line,#eadfda);margin-top:20px;padding-top:18px">
       <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
-        <div><h3 style="margin:0;font-family:Georgia,serif;font-weight:500;font-size:23px">Author Mode</h3><p style="margin:4px 0 0;font-size:13px;color:var(--muted,#887b75)">Manage the SAVOR recipe library. Changes are saved to the protected database.</p></div>
-        <span style="font-size:11px;padding:6px 10px;border-radius:99px;background:rgba(105,145,111,.13);color:#527d59">ADMIN VERIFIED</span>
+        <div><h3 style="margin:0;font-family:Georgia,serif;font-weight:500;font-size:23px">SAVOR · Administrácia receptov</h3><p style="margin:4px 0 0;font-size:13px;color:var(--muted,#887b75)">Úpravy sa ukladajú do chránenej databázy a zobrazia sa v aplikácii.</p></div>
+        <span style="font-size:11px;padding:6px 10px;border-radius:99px;background:rgba(105,145,111,.13);color:#527d59">ADMIN OVERENÝ</span>
       </div>
       <div style="display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;margin-top:16px">
-        <select id="savorRecipeSelect" style="min-width:0;padding:11px;border:1px solid var(--line,#eadfda);border-radius:12px;background:var(--card,#fff);color:inherit"><option value="">Choose a recipe to edit…</option>${recipeOptions()}</select>
-        <button id="savorLoadRecipe" style="padding:10px 14px;border:1px solid var(--line,#eadfda);border-radius:99px;background:transparent;color:inherit;cursor:pointer">Load</button>
-        <button id="savorNewRecipe" style="padding:10px 14px;border:0;border-radius:99px;background:var(--accent,#c98f91);color:white;cursor:pointer">＋ New</button>
+        <select id="savorRecipeSelect" style="min-width:0;padding:11px;border:1px solid var(--line,#eadfda);border-radius:12px;background:var(--card,#fff);color:inherit"><option value="">Vyber recept na úpravu…</option>${recipeOptions()}</select>
+        <button id="savorLoadRecipe" style="padding:10px 14px;border:1px solid var(--line,#eadfda);border-radius:99px;background:transparent;color:inherit;cursor:pointer">Otvoriť</button>
+        <button id="savorNewRecipe" style="padding:10px 14px;border:0;border-radius:99px;background:var(--accent,#c98f91);color:white;cursor:pointer">＋ Nový</button>
       </div>
       <div id="savorEditorForm" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px">
-        <label style="font-size:12px;color:var(--muted,#887b75)">Recipe ID<input id="savorRecipeId" placeholder="e.g. creamy-tofu-bowl" style="${inputStyle}"></label>
-        <label style="font-size:12px;color:var(--muted,#887b75)">Recipe name<input id="savorRecipeName" style="${inputStyle}"></label>
-        <label style="font-size:12px;color:var(--muted,#887b75);grid-column:1/-1">Short description<textarea id="savorRecipeDesc" rows="2" style="${inputStyle}"></textarea></label>
-        <label style="font-size:12px;color:var(--muted,#887b75)">Calories (kcal)<input id="savorRecipeKcal" type="number" min="0" step="1" style="${inputStyle}"></label>
-        <label style="font-size:12px;color:var(--muted,#887b75)">Protein (g)<input id="savorRecipeProtein" type="number" min="0" step="0.1" style="${inputStyle}"></label>
-        <label style="font-size:12px;color:var(--muted,#887b75)">Carbs (g)<input id="savorRecipeCarbs" type="number" min="0" step="0.1" style="${inputStyle}"></label>
-        <label style="font-size:12px;color:var(--muted,#887b75)">Fat (g)<input id="savorRecipeFat" type="number" min="0" step="0.1" style="${inputStyle}"></label>
-        <label style="font-size:12px;color:var(--muted,#887b75)">Time (minutes)<input id="savorRecipeTime" type="number" min="0" step="1" style="${inputStyle}"></label>
-        <label style="font-size:12px;color:var(--muted,#887b75)">Photo URL<input id="savorRecipeImage" type="url" placeholder="https://…" style="${inputStyle}"></label>
-        <label style="font-size:12px;color:var(--muted,#887b75);grid-column:1/-1">Categories (comma separated)<input id="savorRecipeCats" placeholder="Breakfast, High Protein, Single Serve" style="${inputStyle}"></label>
-        <label style="font-size:12px;color:var(--muted,#887b75);grid-column:1/-1">Ingredients — one per line: name | amount | kcal/100g | protein/100g | carbs/100g | fat/100g<textarea id="savorRecipeIngredients" rows="6" placeholder="Greek yogurt | 200 g | 73 | 10 | 3.6 | 2&#10;Strawberries | 80 g | 32 | 0.7 | 7.7 | 0.3" style="${inputStyle}"></textarea><small style="display:block;margin-top:5px">Pri vyplnených údajoch na 100 g pri každej surovine sa výživové hodnoty automaticky spočítajú z množstiev. Staršie recepty bez údajov zostávajú zachované.</small></label>
-        <label style="font-size:12px;color:var(--muted,#887b75);grid-column:1/-1">Method — one step per line<textarea id="savorRecipeSteps" rows="5" style="${inputStyle}"></textarea></label>
+        <label style="font-size:12px;color:var(--muted,#887b75)">ID receptu<input id="savorRecipeId" placeholder="napr. creamy-tofu-bowl" style="${inputStyle}"></label>
+        <label style="font-size:12px;color:var(--muted,#887b75)">Názov<input id="savorRecipeName" style="${inputStyle}"></label>
+        <label style="font-size:12px;color:var(--muted,#887b75);grid-column:1/-1">Popis<textarea id="savorRecipeDesc" rows="2" style="${inputStyle}"></textarea></label>
+        <label style="font-size:12px;color:var(--muted,#887b75)">Počet porcií / kusov<input id="savorRecipeYield" type="number" min="1" step="1" style="${inputStyle}"></label>
+        <label style="font-size:12px;color:var(--muted,#887b75)">Jednotka porcie<input id="savorRecipeYieldUnit" placeholder="porcií" style="${inputStyle}"></label>
+        <label style="font-size:12px;color:var(--muted,#887b75)">Čas (min)<input id="savorRecipeTime" type="number" min="0" step="1" style="${inputStyle}"></label>
+        <label style="font-size:12px;color:var(--muted,#887b75)">Fotografia – URL<input id="savorRecipeImage" type="url" placeholder="https://…" style="${inputStyle}"></label>
+        <label style="font-size:12px;color:var(--muted,#887b75);grid-column:1/-1">Kategórie a štítky (oddeľ čiarkou)<input id="savorRecipeCats" placeholder="Breakfast, High Protein, Single Serve" style="${inputStyle}"></label>
+        <label style="font-size:12px;color:var(--muted,#887b75);grid-column:1/-1">Ingrediencie – jeden riadok na surovinu:<br><b>názov | množstvo | kcal/100 g | bielkoviny/100 g | sacharidy/100 g | tuky/100 g</b><textarea id="savorRecipeIngredients" rows="8" placeholder="Grécky jogurt | 200 g | 73 | 10 | 3,6 | 2&#10;Jahody | 80 g | 32 | 0,7 | 7,7 | 0,3" style="${inputStyle}"></textarea><small style="display:block;margin-top:5px">Ak doplníš výživové hodnoty ku každej surovine a množstvo v g alebo kg, makrá celého receptu sa automaticky spočítajú a rozdelia podľa počtu porcií. Pri neúplných údajoch sa zachovajú doterajšie hodnoty a zobrazí sa upozornenie.</small></label>
+        <div style="grid-column:1/-1;padding:12px;border:1px solid var(--line,#eadfda);border-radius:12px;background:var(--paper,#fffdf9)">
+          <b style="font-size:13px">Aktuálne hodnoty na 1 porciu</b>
+          <div id="savorNutritionPreview" style="font-size:13px;color:var(--muted,#887b75);margin-top:6px">Po vyplnení všetkých výživových údajov sa zobrazí automatický prepočet.</div>
+        </div>
+        <label style="font-size:12px;color:var(--muted,#887b75);grid-column:1/-1">Postup – jeden krok na riadok<textarea id="savorRecipeSteps" rows="6" style="${inputStyle}"></textarea></label>
       </div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px">
-        <button id="savorSaveRecipe" style="padding:12px 18px;border:0;border-radius:99px;background:var(--accent,#c98f91);color:white;font:inherit;font-weight:600;cursor:pointer">Save recipe</button>
-        <button id="savorDeleteRecipe" style="padding:12px 18px;border:1px solid #d6aaa6;border-radius:99px;background:transparent;color:#a65d58;font:inherit;cursor:pointer">Remove from library</button>
+        <button id="savorSaveRecipe" style="padding:12px 18px;border:0;border-radius:99px;background:var(--accent,#c98f91);color:white;font:inherit;font-weight:600;cursor:pointer">Uložiť zmeny</button>
+        <button id="savorDeleteRecipe" style="padding:12px 18px;border:1px solid #d6aaa6;border-radius:99px;background:transparent;color:#a65d58;font:inherit;cursor:pointer">Skryť recept z knižnice</button>
       </div>
-      <p id="savorEditorStatus" role="status" aria-live="polite" style="font-size:13px;color:var(--muted,#887b75);margin:10px 0 0">Choose an existing recipe or create a new one.</p>
+      <p id="savorEditorStatus" role="status" aria-live="polite" style="font-size:13px;color:var(--muted,#887b75);margin:10px 0 0">Vyber existujúci recept alebo vytvor nový.</p>
     </div>`;
 }
 const inputStyle = "display:block;width:100%;box-sizing:border-box;margin-top:5px;padding:10px 11px;border:1px solid var(--line,#eadfda);border-radius:10px;background:var(--card,#fff);color:inherit;font:inherit;font-size:14px";
+function formatNutritionForEditor(value) {
+  if (!value || typeof value !== "object") return "";
+  return [value.kcal,value.p,value.c,value.f].map(x => Number.isFinite(Number(x)) ? String(x).replace(".",",") : "").join(" | ");
+}
 function fillEditor(recipe) {
   const root = panel.querySelector("#savorAuthContent");
+  const nutrition = Array.isArray(recipe?.ingredientNutrition) ? recipe.ingredientNutrition : [];
   const values = {
     savorRecipeId: recipe?.id || "", savorRecipeName: recipe?.name || "",
-    savorRecipeDesc: recipe?.desc || recipe?.about || "", savorRecipeKcal: recipe?.kcal ?? "",
-    savorRecipeProtein: recipe?.p ?? "", savorRecipeCarbs: recipe?.c ?? "",
-    savorRecipeFat: recipe?.f ?? "", savorRecipeTime: recipe?.time ?? "",
-    savorRecipeImage: recipe?.img || "", savorRecipeCats: (recipe?.cats || []).join(", "),
-    savorRecipeIngredients: (recipe?.ingredients || []).map(x => `${x[0] || ""} | ${x[1] || ""}`).join("\n"),
+    savorRecipeDesc: recipe?.desc || recipe?.about || "",
+    savorRecipeYield: recipe?.yieldCount ?? 1, savorRecipeYieldUnit: recipe?.yieldUnit || "porcií",
+    savorRecipeTime: recipe?.time ?? "", savorRecipeImage: recipe?.img || "",
+    savorRecipeCats: (recipe?.cats || []).join(", "),
+    savorRecipeIngredients: (recipe?.ingredients || []).map((x,i) => {
+      const n = nutrition[i];
+      return [x[0] || "",x[1] || "",...(n ? [formatNutritionForEditor(n)] : [])].filter(Boolean).join(" | ");
+    }).join("\n"),
     savorRecipeSteps: (recipe?.steps || []).join("\n")
   };
   Object.entries(values).forEach(([id,value]) => { const el=root.querySelector("#"+id); if(el)el.value=value; });
-  root.querySelector("#savorEditorStatus").textContent = recipe ? "Loaded: " + recipe.name : "Ready for a new recipe.";
+  updateNutritionPreview();
+  root.querySelector("#savorEditorStatus").textContent = recipe ? "Načítaný recept: " + recipe.name : "Pripravený nový recept.";
+}
+function parseAmountInGrams(amount) {
+  const match=String(amount||"").trim().match(/^(\d+(?:[.,]\d+)?|\d+\s*\/\s*\d+)\s*(g|kg)$/i);
+  if(!match)return null;
+  const raw=match[1].includes("/") ? (()=>{const [a,b]=match[1].split("/").map(Number);return b?a/b:NaN})() : Number(match[1].replace(",","."));
+  return Number.isFinite(raw)&&raw>=0 ? raw*(match[2].toLowerCase()==="kg"?1000:1) : null;
+}
+function readIngredientRows() {
+  const root=panel.querySelector("#savorAuthContent");
+  return root.querySelector("#savorRecipeIngredients").value.split("\n").map(line=>line.trim()).filter(Boolean).map(line=>{
+    const parts=line.split("|").map(x=>x.trim());
+    if(parts.length<2 || !parts[0] || !parts[1]) throw new Error("Každá surovina musí mať názov a množstvo.");
+    let nutrition=null;
+    if(parts.length>2) {
+      if(parts.length!==6 || parts.slice(2).some(x=>x==="")) throw new Error("Pri výživových údajoch vyplň všetky štyri hodnoty: kcal, bielkoviny, sacharidy a tuky na 100 g.");
+      const nums=parts.slice(2).map(x=>Number(x.replace(",",".")));
+      if(nums.some(x=>!Number.isFinite(x)||x<0)) throw new Error("Výživové hodnoty musia byť nezáporné čísla.");
+      nutrition={kcal:nums[0],p:nums[1],c:nums[2],f:nums[3]};
+    }
+    return {name:parts[0],amount:parts[1],grams:parseAmountInGrams(parts[1]),nutrition};
+  });
+}
+function calculateIngredientNutrition(rows, servings) {
+  if(!rows.length || rows.some(x=>!x.nutrition || x.grams===null)) return null;
+  const total={kcal:0,p:0,c:0,f:0};
+  rows.forEach(row=>Object.keys(total).forEach(key=>total[key]+=row.grams*row.nutrition[key]/100));
+  const n=Math.max(1,servings);
+  return {kcal:Math.round(total.kcal/n),p:Math.round(total.p/n*10)/10,c:Math.round(total.c/n*10)/10,f:Math.round(total.f/n*10)/10};
+}
+function updateNutritionPreview() {
+  const root=panel?.querySelector("#savorAuthContent");
+  if(!root || !root.querySelector("#savorNutritionPreview"))return;
+  const box=root.querySelector("#savorNutritionPreview");
+  try {
+    const rows=readIngredientRows();
+    const servings=Math.max(1,Number(root.querySelector("#savorRecipeYield").value)||1);
+    const n=calculateIngredientNutrition(rows,servings);
+    box.textContent=n ? `${n.kcal} kcal · B ${n.p} g · S ${n.c} g · T ${n.f} g / porcia` : "Pre automatický výpočet doplň výživové údaje ku každej surovine a množstvo v g alebo kg. Inak zostanú zachované doterajšie hodnoty.";
+  } catch(error) { box.textContent=error.message; }
 }
 function bindEditor() {
   const root = panel.querySelector("#savorAuthContent");
@@ -110,49 +160,38 @@ function bindEditor() {
     if(recipe)fillEditor(recipe);
   });
   root.querySelector("#savorNewRecipe").addEventListener("click", () => {
-    fillEditor({id:"",name:"",desc:"",kcal:"",p:"",c:"",f:"",time:"",img:"",cats:[],ingredients:[],steps:[]});
+    fillEditor({id:"",name:"",desc:"",time:"",img:"",cats:[],ingredients:[],ingredientNutrition:[],steps:[],yieldCount:1,yieldUnit:"porcií"});
     root.querySelector("#savorRecipeId").focus();
   });
   root.querySelector("#savorSaveRecipe").addEventListener("click", saveRecipe);
   root.querySelector("#savorDeleteRecipe").addEventListener("click", deleteRecipe);
+  ["savorRecipeIngredients","savorRecipeYield"].forEach(id=>root.querySelector("#"+id).addEventListener("input",updateNutritionPreview));
 }
 function getEditorRecipe() {
   const root=panel.querySelector("#savorAuthContent");
   const val=id=>root.querySelector("#"+id).value.trim();
   const id=val("savorRecipeId").toLowerCase().replace(/[^a-z0-9-]+/g,"-").replace(/^-+|-+$/g,"");
   const name=val("savorRecipeName");
-  if(!id || !name) throw new Error("Please enter both a recipe ID and a recipe name.");
+  if(!id || !name) throw new Error("Vyplň ID aj názov receptu.");
   const existing=getRecipes().find(item=>item.id===id) || {};
-  const ingredientRows=val("savorRecipeIngredients").split("\n").map(line=>line.trim()).filter(Boolean).map(line=>{
-    const parts=line.split("|").map(x=>x.trim());
-    if(parts.length<2 || !parts[0] || !parts[1]) throw new Error("Každá surovina musí mať názov a množstvo.");
-    if(parts.length>2 && (parts.length!==6 || parts.slice(2).some(x=>x==="" || !Number.isFinite(Number(x)) || Number(x)<0))) throw new Error("Výživové údaje zadaj v poradí: kcal | bielkoviny | sacharidy | tuky na 100 g.");
-    return {name:parts[0],amount:parts[1],nutrition:parts.length===6?{kcal:Number(parts[2]),p:Number(parts[3]),c:Number(parts[4]),f:Number(parts[5])}:null};
-  });
-  const ingredients=ingredientRows.map(x=>[x.name,x.amount]);
-  const measurable=ingredientRows.length>0 && ingredientRows.every(x=>x.nutrition && /^(\d+(?:[.,]\d+)?|\d+\/\d+)\s*(g|kg)$/i.test(x.amount));
-  let calculated=null;
-  if(measurable){
-    const totals={kcal:0,p:0,c:0,f:0};
-    ingredientRows.forEach(x=>{
-      const m=x.amount.match(/^(\d+(?:[.,]\d+)?|\d+\/\d+)\s*(g|kg)$/i);
-      const raw=m[1].includes("/")?m[1].split("/").reduce((a,v,i)=>i===0?Number(v):a/Number(v),0):Number(m[1].replace(",",".")); 
-      const grams=raw*(/^(kg|l)$/i.test(m[2])?1000:1);
-      Object.keys(totals).forEach(k=>totals[k]+=grams*x.nutrition[k]/100);
-    });
-    const portions=Math.max(1,Number(existing.yieldCount)||1);
-    calculated={kcal:Math.round(totals.kcal/portions),p:Math.round(totals.p/portions*10)/10,c:Math.round(totals.c/portions*10)/10,f:Math.round(totals.f/portions*10)/10};
-  }
+  const rows=readIngredientRows();
+  const ingredients=rows.map(x=>[x.name,x.amount]);
+  const ingredientNutrition=rows.map(x=>x.nutrition);
+  const yieldCount=Math.max(1,Math.floor(Number(val("savorRecipeYield"))||1));
+  const calculated=calculateIngredientNutrition(rows,yieldCount);
   const steps=val("savorRecipeSteps").split("\n").map(x=>x.trim()).filter(Boolean);
-  if(!ingredients.length || !steps.length) throw new Error("Add at least one ingredient and one method step.");
+  if(!ingredients.length || !steps.length) throw new Error("Pridaj aspoň jednu surovinu a jeden krok postupu.");
+  const manual={kcal:Number(existing.kcal)||0,p:Number(existing.p)||0,c:Number(existing.c)||0,f:Number(existing.f)||0};
+  const nutritionComplete=!!calculated;
   return {
-    ...existing, id, name, desc:val("savorRecipeDesc"), about:val("savorRecipeDesc"),
-    kcal:calculated?.kcal ?? (Number(val("savorRecipeKcal"))||0), p:calculated?.p ?? (Number(val("savorRecipeProtein"))||0),
-    c:calculated?.c ?? (Number(val("savorRecipeCarbs"))||0), f:calculated?.f ?? (Number(val("savorRecipeFat"))||0),
-    time:Number(val("savorRecipeTime"))||0, img:val("savorRecipeImage"),
+    ...existing,id,name,desc:val("savorRecipeDesc"),about:val("savorRecipeDesc"),
+    kcal:calculated?.kcal ?? manual.kcal,p:calculated?.p ?? manual.p,
+    c:calculated?.c ?? manual.c,f:calculated?.f ?? manual.f,
+    time:Math.max(0,Number(val("savorRecipeTime"))||0),img:val("savorRecipeImage"),
     cats:val("savorRecipeCats").split(",").map(x=>x.trim()).filter(Boolean),
-    ingredients, steps, yieldCount:Math.max(1,Number(existing.yieldCount)||1),
-    source:existing.source||"SAVOR Author Mode", nutritionStatus:calculated?"Automaticky vypočítané z výživových údajov surovín.":"Výživové hodnoty treba overiť podľa konkrétnych surovín.",
+    ingredients,ingredientNutrition,steps,yieldCount,yieldUnit:val("savorRecipeYieldUnit")||"porcií",
+    source:existing.source||"SAVOR Author Mode",
+    nutritionStatus:nutritionComplete?"Automaticky vypočítané z výživových údajov všetkých surovín.":"Makrá neboli automaticky prepočítané – chýbajú overené údaje pri niektorej surovine alebo gramáž.",
     nutritionExtras:existing.nutritionExtras||{fiber:null,sugars:null,saturatedFat:null,salt:null,status:"review",coverage:0,missingIngredients:[],reviewFlags:["Výživové hodnoty treba overiť."],method:"Manuálne zadané hodnoty – pred publikovaním overiť."}
   };
 }
@@ -168,7 +207,7 @@ async function saveRecipe() {
     const select=panel.querySelector("#savorRecipeSelect");
     select.innerHTML='<option value="">Choose a recipe to edit…</option>'+recipeOptions();
     select.value=recipe.id;
-    status.textContent="Saved. The published recipe feed will now use this version.";
+    status.textContent=recipe.nutritionStatus+" Recept bol uložený.";
   } catch(error) { status.textContent=error?.message||"Could not save recipe."; }
 }
 async function deleteRecipe() {
