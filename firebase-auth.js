@@ -54,7 +54,17 @@ async function loadStaticRecipes() {
 }
 
 function normalizeCloudRecipe(data) {
-  const recipe={...data};
+  // New documents keep the complete recipe as JSON text. This safely preserves
+  // nested ingredient/variation arrays that Firestore cannot store directly.
+  let source=data;
+  if(typeof data?.payload==="string") {
+    try { source=JSON.parse(data.payload); }
+    catch(error) { console.error("SAVOR recipe payload is invalid JSON:",data.id,error); source={}; }
+  }
+  const recipe={...(source||{}),id:data?.id||source?.id||""};
+  if(data?.deleted===true) recipe.deleted=true;
+  if(data?.updatedAt) recipe.updatedAt=data.updatedAt;
+  if(data?.updatedBy) recipe.updatedBy=data.updatedBy;
   if(Array.isArray(recipe.ingredients)) {
     recipe.ingredients=recipe.ingredients.map(item=>{
       if(Array.isArray(item))return item;
@@ -65,14 +75,9 @@ function normalizeCloudRecipe(data) {
   return recipe;
 }
 function serializeRecipeForFirestore(recipe) {
-  const data={...recipe};
-  if(Array.isArray(data.ingredients)) {
-    data.ingredients=data.ingredients.map(item=>({
-      name:String(Array.isArray(item)?item[0]??"":item?.name??""),
-      amount:String(Array.isArray(item)?item[1]??"":item?.amount??"")
-    }));
-  }
-  return data;
+  // Firestore forbids arrays nested inside arrays. A JSON string avoids that
+  // limitation for every field, not just the ingredients list.
+  return JSON.stringify(recipe);
 }
 async function loadCloudRecipes() {
   if (!db) return;
@@ -363,7 +368,13 @@ async function saveRecipe() {
     buttons.forEach(button=>{button.disabled=true;button.textContent="Ukladám…";});
     setEditorStatus("Ukladám zmeny do databázy SAVOR…");
     const recipeRef=doc(db,"recipes",recipe.id);
-    const payload={...serializeRecipeForFirestore(recipe),deleted:false,updatedAt:new Date().toISOString(),updatedBy:currentUser.uid};
+    const payload={
+      id:recipe.id,
+      payload:serializeRecipeForFirestore(recipe),
+      deleted:false,
+      updatedAt:new Date().toISOString(),
+      updatedBy:currentUser.uid
+    };
     await setDoc(recipeRef,payload);
     const verification=await getDoc(recipeRef);
     if(!verification.exists()) throw new Error("Zápis prebehol bez chyby, ale kontrolné načítanie dokument nenašlo.");
