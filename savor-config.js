@@ -1,5 +1,6 @@
 // SAVOR public configuration. Firebase web config is public by design; access is enforced by Authentication and Firestore Rules.
 window.SAVOR_AI_ENDPOINT = "";
+window.SAVOR_FIREBASE_READY = new Promise(resolve => { window.SAVOR_FIREBASE_READY_RESOLVE = resolve; });
 window.SAVOR_FIREBASE_CONFIG = {
   apiKey: "AIzaSyAVJOPzGDLpyMc9_XZ7rvD7uCjA7sWf6dk",
   authDomain: "savor-70083.firebaseapp.com",
