@@ -488,7 +488,7 @@ if (config) {
     auth=getAuth(app); db=getFirestore(app); storage=getStorage(app);
     await loadCloudRecipes();
     onAuthStateChanged(auth,async user=>{
-      currentUser=user; isAdmin=false; adminCheckError=null; window.SAVOR_SYNC_USER_DATA=null; window.SAVOR_PERSONAL_SYNC_READY=false; window.SAVOR_PERSONAL_SYNC_ERROR=null;
+      currentUser=user; isAdmin=false; adminCheckError=null; window.SAVOR_SYNC_USER_DATA=null; window.SAVOR_PERSONAL_SYNC_READY=false; window.SAVOR_PERSONAL_SYNC_ERROR=null; window.SAVOR_RENDER_PERSONAL_SYNC_STATUS?.();
       if(user) {
         try { const adminDoc=await getDoc(doc(db,"admins",user.uid)); isAdmin=adminDoc.exists()&&adminDoc.data()?.role==="admin"; }
         catch(error) {
