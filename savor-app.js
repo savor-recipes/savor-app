@@ -76,11 +76,30 @@ window.SAVOR_RESTORE_PERSONAL_DATA=data=>{
 
 window.SAVOR_GET_RECIPES = () => recipes;
 window.SAVOR_MERGE_CLOUD_RECIPES = base => {
+  const published = Array.isArray(base) ? base : [];
   const cloud = Array.isArray(window.SAVOR_CLOUD_RECIPES) ? window.SAVOR_CLOUD_RECIPES : [];
-  const byId = new Map(cloud.map(r => [r.id, r]));
-  const merged = (base || []).filter(r => !byId.get(r.id)?.deleted).map(r => byId.has(r.id) ? {...r, ...byId.get(r.id)} : r);
-  const known = new Set(merged.map(r => r.id));
-  cloud.forEach(r => { if (!r.deleted && !known.has(r.id)) merged.push(r); });
+  const byId = new Map(cloud.map(r => [String(r.id), r]));
+  const hiddenCount = published.filter(r => byId.get(String(r.id))?.deleted).length;
+  // A bulk tombstone must never blank the published recipe library. Individual
+  // admin deletions still work; a suspicious mass deletion is ignored safely.
+  const bulkDeleteSuspected = published.length >= 100 && hiddenCount >= Math.max(10, Math.ceil(published.length * 0.15));
+  window.SAVOR_CLOUD_RECIPE_WARNING = bulkDeleteSuspected
+    ? 'Bulk cloud deletion was blocked: ' + hiddenCount + ' published recipes were marked deleted.'
+    : null;
+  if (bulkDeleteSuspected) console.error('SAVOR: blocked suspicious bulk recipe deletion from Firestore.', {hiddenCount, publishedCount:published.length});
+  const merged = published
+    .filter(r => bulkDeleteSuspected || !byId.get(String(r.id))?.deleted)
+    .map(r => {
+      const cloudRecipe = byId.get(String(r.id));
+      return cloudRecipe && !cloudRecipe.deleted ? {...r, ...cloudRecipe} : r;
+    });
+  const known = new Set(merged.map(r => String(r.id)));
+  cloud.forEach(r => {
+    if (!r.deleted && r.id && !known.has(String(r.id))) {
+      merged.push(r);
+      known.add(String(r.id));
+    }
+  });
   return merged;
 };
 window.SAVOR_APPLY_CLOUD_RECIPES = () => {
