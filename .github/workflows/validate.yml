@@ -1,0 +1,77 @@
+name: SAVOR validation
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Validate recipe library
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          path = Path("recipes.json")
+          recipes = json.loads(path.read_text(encoding="utf-8"))
+          assert isinstance(recipes, list), "recipes.json must contain an array"
+          assert len(recipes) >= 446, f"Expected at least 446 recipes, found {len(recipes)}"
+          ids = [r.get("id") for r in recipes]
+          assert all(ids), "Every recipe must have an ID"
+          assert len(ids) == len(set(ids)), "Recipe IDs must be unique"
+          assert all(r.get("name") for r in recipes), "Every recipe must have a name"
+          print(f"Validated {len(recipes)} recipes with unique IDs.")
+          PY
+
+      - name: Check JavaScript syntax
+        run: |
+          node --check firebase-auth.js
+          python - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+
+          class Scripts(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.inline = []
+                  self.current = None
+                  self.external = False
+              def handle_starttag(self, tag, attrs):
+                  if tag.lower() == "script":
+                      self.external = any(k.lower() == "src" for k, _ in attrs)
+                      self.current = "" if not self.external else None
+              def handle_data(self, data):
+                  if self.current is not None:
+                      self.current += data
+              def handle_endtag(self, tag):
+                  if tag.lower() == "script":
+                      if self.current is not None and self.current.strip():
+                          self.inline.append(self.current)
+                      self.current = None
+                      self.external = False
+
+          parser = Scripts()
+          parser.feed(Path("index.html").read_text(encoding="utf-8"))
+          for i, script in enumerate(parser.inline):
+              Path(f"/tmp/savor-inline-{i}.js").write_text(script, encoding="utf-8")
+          print(f"Extracted {len(parser.inline)} inline script(s) for syntax checks.")
+          PY
+          for file in /tmp/savor-inline-*.js; do
+            [ -f "$file" ] || continue
+            node --check "$file"
+          done
