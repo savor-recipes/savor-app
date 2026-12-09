@@ -362,17 +362,22 @@ async function saveRecipe() {
     const recipe=getEditorRecipe();
     buttons.forEach(button=>{button.disabled=true;button.textContent="Ukladám…";});
     setEditorStatus("Ukladám zmeny do databázy SAVOR…");
-    await setDoc(doc(db,"recipes",recipe.id),{...serializeRecipeForFirestore(recipe),deleted:false,updatedAt:new Date().toISOString(),updatedBy:currentUser.uid});
-    await loadCloudRecipes();
+    const recipeRef=doc(db,"recipes",recipe.id);
+    const payload={...serializeRecipeForFirestore(recipe),deleted:false,updatedAt:new Date().toISOString(),updatedBy:currentUser.uid};
+    await setDoc(recipeRef,payload);
+    const verification=await getDoc(recipeRef);
+    if(!verification.exists()) throw new Error("Zápis prebehol bez chyby, ale kontrolné načítanie dokument nenašlo.");
+    const saved=normalizeCloudRecipe({id:verification.id,...verification.data()});
+    cloudRecipes=cloudRecipes.filter(item=>String(item.id)!==String(recipe.id)).concat(saved);
+    window.SAVOR_CLOUD_RECIPES=cloudRecipes;
     if(window.SAVOR_APPLY_CLOUD_RECIPES)window.SAVOR_APPLY_CLOUD_RECIPES();
     selectedRecipeId=String(recipe.id);
-    const saved=cloudRecipes.find(item=>String(item.id)===String(recipe.id));
-    if(saved)fillEditor(saved);
+    fillEditor(saved);
     refreshRecipeSelect(panel.querySelector("#savorRecipeSearch")?.value||"");
-    setEditorStatus("✓ Zmeny sú uložené v databáze a recept bol obnovený v knižnici. "+recipe.nutritionStatus);
+    setEditorStatus("✓ Potvrdené: zmeny sú zapísané vo Firestore a načítané späť. "+recipe.nutritionStatus);
   } catch(error) {
     console.error("SAVOR recipe save failed:",error);
-    setEditorStatus("Chyba pri ukladaní: "+(error?.message||"Neznáma chyba."),true);
+    setEditorStatus("Chyba pri ukladaní"+(error?.code?" ["+error.code+"]":"")+": "+(error?.message||"Neznáma chyba."),true);
   } finally {
     buttons.forEach(button=>{button.disabled=false;button.textContent="Uložiť zmeny";});
   }
