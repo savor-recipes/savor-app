@@ -79,7 +79,7 @@ function renderRecipeFeedError(){
 }
 async function refreshRecipeFeed(){
   try{
-    const response=await fetch('./recipes.json?v='+Date.now(),{cache:'no-store'});
+    const response=await fetch('./recipes.json',{cache:'no-cache'});
     if(!response.ok)throw new Error('Recipe library HTTP '+response.status);
     const remote=await response.json();
     if(!Array.isArray(remote)||!remote.length)throw new Error('Recipe library is empty or invalid.');
