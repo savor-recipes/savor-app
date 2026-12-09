@@ -46,6 +46,7 @@ jobs:
         run: |
           node --check firebase-auth.js
           node --check savor-app.js
+          node --check worker/worker.js
           python - <<'PY'
           from html.parser import HTMLParser
           from pathlib import Path
@@ -85,6 +86,10 @@ jobs:
           assert len(ids.values) == len(set(ids.values)), "Static HTML contains duplicate IDs"
           assert 'savor-app.js' in html, "The main app runtime is not linked from index.html"
           assert Path("savor-app.js").is_file(), "The extracted app runtime file is missing"
+          app = Path("savor-app.js").read_text(encoding="utf-8")
+          rules = Path("firestore.rules").read_text(encoding="utf-8")
+          assert "SAVOR_EXPORT_PERSONAL_DATA" in app and "SAVOR_RESTORE_PERSONAL_DATA" in app, "Personal data export/restore hooks are missing"
+          assert "userData/{userId}" in rules and "request.auth.uid == userId" in rules, "User data must be restricted to its owner"
           for i, script in enumerate(parser.inline):
               Path(f"/tmp/savor-inline-{i}.js").write_text(script, encoding="utf-8")
           print(f"Extracted {len(parser.inline)} inline script(s) for syntax checks.")

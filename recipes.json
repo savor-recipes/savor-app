@@ -47305,7 +47305,7 @@
       "Breakfast",
       "High Protein"
     ],
-    "img": "https://images.openai.com/static-rsc-4/FWvM5u60rTOJbXPljDQ1bYwfWKBZBIyZvndXROHwQME8SElF28D_mrd9_-DMih0cR8aUF4gmuba484_ct2jWePRrVbIjNd_FiQsts-NDkGyQGYWtIlCiVITuct5PG6fKOZVrOrW3NSb6wNJ2QRsyFeTh6ksK_moueL5KdWiXnn8?purpose=inline",
+    "img": "https://static.wixstatic.com/media/e6418f_d432e55ec35e4b83b60357b4f7ebcaf5~mv2.jpg/v1/fill/w_1000%2Ch_667%2Cal_c%2Cq_85/e6418f_d432e55ec35e4b83b60357b4f7ebcaf5~mv2.jpg",
     "desc": "Voňavý francúzsky toast s teplým škoricovým hurmikaki a jemným vanilkovým tvarohovým krémom.",
     "ingredients": [
       [
@@ -47413,7 +47413,7 @@
     "yieldUnit": "porcie",
     "portionGrams": 290,
     "batchWeight": 290,
-    "photo": "Fotografia dodaná používateľkou; priradená ku konkrétnemu receptu podľa jej výberu.",
+    "photo": "Reálna fotografia francúzskeho toastu s pečeným persimónom a ricottou; foto: Semla Studio.",
     "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických výživových hodnôt surovín; pred označením za overené treba skontrolovať konkrétne značky a etikety.",
     "nutritionExtras": {
       "fiber": null,
@@ -47439,7 +47439,8 @@
       "vegan": false,
       "verifiedAgainstIngredients": false,
       "note": "Zloženie závisí od použitých značiek a prípadných náhrad."
-    }
+    },
+    "photoUrl": "https://www.semlastudio.com/recipe/roast-persimmon-french-toast-with-nuts-and-ricotta"
   },
   {
     "id": "persimmon-cheesecake-jar",
@@ -47457,7 +47458,7 @@
       "Dessert",
       "High Protein"
     ],
-    "img": "https://images.openai.com/static-rsc-4/vENVbuaLTm9H5ZHqHDqOipf0sIaxiPPci30Ww_7GKj6Dg1-lUNNcIqkGtM-N1vWALKsfUn-qwQdpQL-_2W6FGlD-P661S2GxA0Pw-Fzx9QflDu7LUG1lB9yxF4tIy9dKIs2JHkktU327gL9WpveCpJmaihIKxbL3XLo_SDk138?purpose=inline",
+    "img": "https://cookingwithdarlene.com/assets/images/1773940451342-3ksuznuh.webp",
     "desc": "Vrstvený pohár s ľahkým tvarohovo-jogurtovým krémom, ovocným hurmikaki pyré a jemným sušienkovým crumble.",
     "ingredients": [
       [
@@ -47545,7 +47546,7 @@
     "yieldUnit": "porcie",
     "portionGrams": 273,
     "batchWeight": 273,
-    "photo": "Fotografia dodaná používateľkou; priradená ku konkrétnemu receptu podľa jej výberu.",
+    "photo": "Reálna fotografia vrstveného persimónového cheesecake dezertu v pohári; foto: Cooking with Darlene.",
     "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických výživových hodnôt surovín; pred označením za overené treba skontrolovať konkrétne značky a etikety.",
     "nutritionExtras": {
       "fiber": null,
@@ -47571,7 +47572,8 @@
       "vegan": false,
       "verifiedAgainstIngredients": false,
       "note": "Zloženie závisí od použitých značiek a prípadných náhrad."
-    }
+    },
+    "photoUrl": "https://cookingwithdarlene.com/recipes/persimmon-cheesecake-glass"
   },
   {
     "id": "baked-persimmon-oats",
@@ -47588,7 +47590,7 @@
       "Breakfast",
       "High Protein"
     ],
-    "img": "https://images.openai.com/static-rsc-4/ovsgcxNl1W7W7u70MmDYr1yh2bCOuU0ccUz4oEGflyVBXWDCGZL7wyYAU0PjkDPoFOIg7OZyZfzyFXdo9GiSj2xiO7wNUYRFzJCGwFNbRuBImxixOvnUk7uUQn_kI9vzlI4jRd0JnsOyJBDcV93kg8QfNyAKHIGMBhZdDW9HYsU?purpose=inline",
+    "img": "https://5aday.co.nz/assets/site/recipes/_articleHero/baked-persimmon-oats3.jpg",
     "desc": "Malá porcia pečenej ovsenej kaše s hurmikaki, škoricou a jemnou jogurtovou vrstvou.",
     "ingredients": [
       [
@@ -47696,7 +47698,7 @@
     "yieldUnit": "porcie",
     "portionGrams": 237,
     "batchWeight": 237,
-    "photo": "Fotografia dodaná používateľkou; priradená ku konkrétnemu receptu podľa jej výberu.",
+    "photo": "Reálna fotografia zapekaných ovsených vločiek s persimónom; foto: 5+ A Day.",
     "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických výživových hodnôt surovín; pred označením za overené treba skontrolovať konkrétne značky a etikety.",
     "nutritionExtras": {
       "fiber": null,
@@ -47722,7 +47724,8 @@
       "vegan": false,
       "verifiedAgainstIngredients": false,
       "note": "Zloženie závisí od použitých značiek a prípadných náhrad."
-    }
+    },
+    "photoUrl": "https://5aday.co.nz/recipes/baked-persimmon-oats"
   },
   {
     "id": "chocolate-persimmon-mousse",
@@ -47739,7 +47742,7 @@
       "Dessert",
       "High Protein"
     ],
-    "img": "https://images.openai.com/static-rsc-4/IAsZkpo2-sZk08s6uJ1F7CyJx7XybIIpvIQ_eo63RGU2h3thywNmgv0l1rnry6RX6TKlFrXp5-hR8_xcufblhXzYu5HxcLhcc27fRY-c7_XXVqFOiVofHWGupOsRTcG52jRjIiJjjLjKGT_24W0HPrtVgA1k2OODJitA8TlHBzr8Owlc7au1xQ3M08oaVtuJ?purpose=inline",
+    "img": "https://cdn3.myrealfood.app/recipes%2FSFChUQs6g1nO5sEG2GTI%2Fmain.jpg?alt=media&token=a5820703-f627-4bb9-bd0f-46b3a2a981cb",
     "desc": "Rýchly čokoládový mousse z dozretého hurmikaki a kakaa s malou porciou tvarohu pre krémovejšiu textúru.",
     "ingredients": [
       [
@@ -47827,7 +47830,7 @@
     "yieldUnit": "porcie",
     "portionGrams": 222,
     "batchWeight": 222,
-    "photo": "Fotografia dodaná používateľkou; priradená ku konkrétnemu receptu podľa jej výberu.",
+    "photo": "Reálna fotografia čokoládovej persimónovej peny s lieskovcami; foto: MyRealFood / healthyeve.",
     "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických výživových hodnôt surovín; pred označením za overené treba skontrolovať konkrétne značky a etikety.",
     "nutritionExtras": {
       "fiber": null,
@@ -47853,7 +47856,8 @@
       "vegan": false,
       "verifiedAgainstIngredients": false,
       "note": "Zloženie závisí od použitých značiek a prípadných náhrad."
-    }
+    },
+    "photoUrl": "https://www.myrealfood.app/en/recipe/SFChUQs6g1nO5sEG2GTI"
   },
   {
     "id": "persimmon-cheesecake-crepes",
@@ -47871,7 +47875,7 @@
       "Dessert",
       "High Protein"
     ],
-    "img": "https://images.openai.com/static-rsc-4/fMR90KKesgJiBlK2Mv26rY_lZP8OS0mr6q9SeJp3RPJ9Rzvw0GPSL2ET3iWRfM0a8pUKcqxKGaXyMXBHc3-NK6FZDd4XANTfLDdlK04qJi6BmKyLfFp8pl_acUZ9quTWHG93OqyWCFxQ_udEnXMpSFsUx333lYG9i7kfoSKDjDg?purpose=inline",
+    "img": "https://static.gazetametro.ru/media/20230217180212/57df6782bce6c0ee74f2879e2fc851b460b3f0c62d1f3ed398bc4181a9b0a675.jpg",
     "desc": "Tenké palacinky plnené ľahkým vanilkovým cheesecake krémom a teplým hurmikaki rozvarom.",
     "ingredients": [
       [
@@ -47959,7 +47963,7 @@
     "yieldUnit": "porcie",
     "portionGrams": 309,
     "batchWeight": 309,
-    "photo": "Fotografia dodaná používateľkou; priradená ku konkrétnemu receptu podľa jej výberu.",
+    "photo": "Reálna fotografia tenkých palaciniek s persimónom a krémovým syrom; ilustruje podobné servírovanie, nie presne cheesecake náplň.",
     "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických výživových hodnôt surovín; pred označením za overené treba skontrolovať konkrétne značky a etikety.",
     "nutritionExtras": {
       "fiber": null,
@@ -47985,7 +47989,8 @@
       "vegan": false,
       "verifiedAgainstIngredients": false,
       "note": "Zloženie závisí od použitých značiek a prípadných náhrad."
-    }
+    },
+    "photoUrl": "https://www.gazetametro.ru/articles/top-3-retsepta-sladkikh-blinov-kotorye-pomogut-sdelat-maslenitsu-vkusnoj-18-02-2023"
   },
   {
     "id": "pistachio-persimmon-bowl",
@@ -48002,7 +48007,7 @@
       "Breakfast",
       "High Protein"
     ],
-    "img": "https://images.openai.com/static-rsc-4/ZXAvL6aE4VWA9xO7sAISGYvphDpo-41T-Igkg7P7RzcNcMSfEK4rIgCyx02Vi6I5VcB7H4sQ78Zav5OJBHPJ5x0gjA5Eitaj_M_V9ksf8SXcsUhh3sCCsvrNhMNUeMMLFAsKp5Sib5MKK89-O_NYEGQw5jNEOuZAyEkuYVA0ZEs?purpose=inline",
+    "img": "https://5aday.co.nz/assets/site/heroes/_articleHero/persimmon-breakfast-bowl-landscape.jpg",
     "desc": "Krémová vanilkovo-tvarohová miska s hurmikaki a malým množstvom pistácií pre výraznú orieškovú chuť.",
     "ingredients": [
       [
@@ -48079,7 +48084,7 @@
     "yieldUnit": "porcie",
     "portionGrams": 259,
     "batchWeight": 259,
-    "photo": "Fotografia dodaná používateľkou; priradená ku konkrétnemu receptu podľa jej výberu.",
+    "photo": "Reálna fotografia raňajkovej misky s pečeným persimónom, jogurtom a pistáciami; foto: 5+ A Day.",
     "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických výživových hodnôt surovín; pred označením za overené treba skontrolovať konkrétne značky a etikety.",
     "nutritionExtras": {
       "fiber": null,
@@ -48105,7 +48110,8 @@
       "vegan": false,
       "verifiedAgainstIngredients": false,
       "note": "Zloženie závisí od použitých značiek a prípadných náhrad."
-    }
+    },
+    "photoUrl": "https://5aday.co.nz/recipes/roast-persimmon-breakfast-bowls/"
   },
   {
     "id": "mini-upside-down-persimmon-cake",
@@ -48122,7 +48128,7 @@
       "Breakfast",
       "Dessert"
     ],
-    "img": "https://images.openai.com/static-rsc-4/e0X-QGYYVzxSFZzG3mewo4RoLeLA7RPTlF31cULL9Y-6y-P9Zt2M1JyKyqy2a2Whf_iKlPxfaWDXuTnrNs5wicd8i7PJRasZU8GsUH-iny5o8-xoH8SEtCtA6-n2mqO4i9Aalq7pr8UInMaGJ_lNOmvrsLfhz5zP4AjrILRMxas?purpose=inline",
+    "img": "https://aem.lcbo.com/content/dam/lcbo/Recipes/food-drink/2024/holiday/F202406047.jpg.thumb.1024.1024.jpg",
     "desc": "Malý obrátený koláčik s mäkkým vanilkovým cestom a vrstvou škoricového hurmikaki.",
     "ingredients": [
       [
@@ -48230,7 +48236,7 @@
     "yieldUnit": "porcie",
     "portionGrams": 207,
     "batchWeight": 207,
-    "photo": "Fotografia dodaná používateľkou; priradená ku konkrétnemu receptu podľa jej výberu.",
+    "photo": "Reálna fotografia jednotlivých obrátených persimónových Tatin koláčikov; foto: LCBO.",
     "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických výživových hodnôt surovín; pred označením za overené treba skontrolovať konkrétne značky a etikety.",
     "nutritionExtras": {
       "fiber": null,
@@ -48256,7 +48262,8 @@
       "vegan": false,
       "verifiedAgainstIngredients": false,
       "note": "Zloženie závisí od použitých značiek a prípadných náhrad."
-    }
+    },
+    "photoUrl": "https://www.lcbo.com/en/recipe/persimmon-tatin-cakes/F202406047"
   },
   {
     "id": "vanilla-persimmon-chia-pudding",
@@ -48273,7 +48280,7 @@
       "Breakfast",
       "Dessert"
     ],
-    "img": "https://images.openai.com/static-rsc-4/v66NSEXNo8UxT2uANvugtfjjUJVwp1esDvLa0fGgYAyQS8VWwxksgGgE6bY6VhJjyOmUtJpd27146YSV_tSU8SVWd8F7WlXtLSpRVwWHk46egTV5MgzE8dhweSLKHOQtxyqQZpzy6hnEHn70MrShPPzYdLNtAOkpoHotbSuMCvSCn1uTTs56UEQt3R9QgkgG?purpose=inline",
+    "img": "https://persimmonsaustralia.com.au/wp-content/uploads/2026/04/Chia-Pudding-scaled.jpg",
     "desc": "Jemný vanilkový chia puding s ovocným hurmikaki pyré; ideálny pripraviť večer vopred.",
     "ingredients": [
       [
@@ -48350,7 +48357,7 @@
     "yieldUnit": "porcie",
     "portionGrams": 246,
     "batchWeight": 246,
-    "photo": "Fotografia dodaná používateľkou; priradená ku konkrétnemu receptu podľa jej výberu.",
+    "photo": "Reálna fotografia chia pudingu s persimónovou vrstvou a kokosom; foto: Persimmons Australia.",
     "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických výživových hodnôt surovín; pred označením za overené treba skontrolovať konkrétne značky a etikety.",
     "nutritionExtras": {
       "fiber": null,
@@ -48376,7 +48383,8 @@
       "vegan": false,
       "verifiedAgainstIngredients": false,
       "note": "Zloženie závisí od použitých značiek a prípadných náhrad."
-    }
+    },
+    "photoUrl": "https://persimmonsaustralia.com.au/persimmon-coconut-chia-pudding-pots/"
   },
   {
     "id": "savor-pistachio-vanilla-stuffed-syrniki",
@@ -48460,8 +48468,8 @@
     "batchWeight": 209,
     "source": "SAVOR – vlastný recept",
     "nutritionStatus": "Orientačný výpočet z uvedených gramáží; zahŕňa náplň, jogurtový krém aj pistácie. Hodnoty sa môžu líšiť podľa značky tvarohu, jogurtu a pistáciovej pasty.",
-    "img": "https://images.openai.com/static-rsc-4/f_8lgHC2hKSr3GVbHlai1KJc-KOfpwRfd-a_oMgrcEmh_oBvZxSzPhLk6ISBhIT1ZtdEqnYpMC5y64yCG3zarTAzPWHsInqS8cNS8suo9Ylkdntz9aDvU-tqyZEyezStg2kYhcS0XlV6lzfa3-qpQiWHaOWOY5DdY_rumnq2noRwEOCjNStb-lEtjvaASgUQ?purpose=inline",
-    "photo": "Fotografia dodaná používateľkou; zobrazuje syrniky s krémom na tanieri.",
+    "img": "https://static.sobaka.ru/images/image/01/79/08/78/_normal.jpg?v=1709716195",
+    "photo": "Reálna fotografia syrnikov s vanilkovým krémom, pistáciami a ovocnou omáčkou; foto: Sobaka.ru. Nezobrazuje vnútornú plnku.",
     "sourceUrl": "",
     "nutritionExtras": {
       "fiber": 1.1,
@@ -48497,7 +48505,8 @@
     "timeSplitStatus": "odhad podľa postupu",
     "tips": "Cesto nepreplňuj, inak sa pri otáčaní môže otvoriť. Opekaj pomaly a vždy najprv polož syrnik spojom nadol.",
     "variations": "Pistáciovú pastu nezvyšuj bez nového prepočtu kalórií; je energeticky koncentrovaná.",
-    "storage": "Najlepšie chutia čerstvé. Zvyšné vychladnuté syrniky uchovaj v uzavretej nádobe v chladničke do 2 dní."
+    "storage": "Najlepšie chutia čerstvé. Zvyšné vychladnuté syrniky uchovaj v uzavretej nádobe v chladničke do 2 dní.",
+    "photoUrl": "https://www.sobaka.ru/bars/recipes/179189"
   },
   {
     "id": "savor-chocolate-hazelnut-stuffed-syrniki",

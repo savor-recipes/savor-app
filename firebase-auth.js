@@ -159,7 +159,7 @@ function editorMarkup() {
         <label style="font-size:12px;color:var(--muted,#887b75)">Čas (min)<input id="savorRecipeTime" type="number" min="0" step="1" style="${inputStyle}"></label>
         <label style="font-size:12px;color:var(--muted,#887b75);grid-column:1/-1">Fotografia – URL<input id="savorRecipeImage" type="url" placeholder="https://…" style="${inputStyle}"><small style="display:block;margin-top:5px">Alebo nahraj fotografiu priamo z počítača (JPG, PNG, WebP; max. 8 MB).</small><input id="savorRecipeImageFile" type="file" accept="image/jpeg,image/png,image/webp" style="${inputStyle};padding:8px"><div id="savorRecipeImagePreview" style="margin-top:8px"></div><button type="button" id="savorUploadRecipeImage" style="margin-top:8px;padding:9px 14px;border:1px solid var(--line,#eadfda);border-radius:99px;background:transparent;color:inherit;cursor:pointer">Nahrať vybranú fotografiu</button></label>
         <label style="font-size:12px;color:var(--muted,#887b75);grid-column:1/-1">Kategórie a štítky (oddeľ čiarkou)<input id="savorRecipeCats" placeholder="Breakfast, High Protein, Single Serve" style="${inputStyle}"></label>
-        <label style="font-size:12px;color:var(--muted,#887b75);grid-column:1/-1">Ingrediencie – jeden riadok na surovinu:<br><b>názov | množstvo | kcal/100 g | bielkoviny/100 g | sacharidy/100 g | tuky/100 g</b><textarea id="savorRecipeIngredients" rows="8" placeholder="Grécky jogurt | 200 g | 73 | 10 | 3,6 | 2&#10;Jahody | 80 g | 32 | 0,7 | 7,7 | 0,3" style="${inputStyle}"></textarea><small style="display:block;margin-top:5px">Ak doplníš výživové hodnoty ku každej surovine a množstvo v g alebo kg, makrá celého receptu sa automaticky spočítajú a rozdelia podľa počtu porcií. Pri neúplných údajoch sa zachovajú doterajšie hodnoty a zobrazí sa upozornenie.</small></label>
+        <label style="font-size:12px;color:var(--muted,#887b75);grid-column:1/-1">Ingrediencie – jeden riadok na surovinu:<br><b>názov | množstvo | kcal/100 g | bielkoviny/100 g | sacharidy/100 g | tuky/100 g</b><textarea id="savorRecipeIngredients" rows="8" placeholder="Grécky jogurt | 200 g | 73 | 10 | 3,6 | 2&#10;Jahody | 80 g | 32 | 0,7 | 7,7 | 0,3" style="${inputStyle}"></textarea><small style="display:block;margin-top:5px">Ak doplníš výživové hodnoty ku každej surovine a množstvo v g alebo kg, makrá celého receptu sa automaticky spočítajú a rozdelia podľa počtu porcií. Ak meníš ingrediencie alebo počet porcií, musia mať všetky suroviny množstvo v g/kg a overené makrá na 100 g. Inak sa uloženie zablokuje, aby sa nezobrazovali zastarané hodnoty.</small></label>
         <div style="grid-column:1/-1;padding:12px;border:1px solid var(--line,#eadfda);border-radius:12px;background:var(--paper,#fffdf9)">
           <b style="font-size:13px">Aktuálne hodnoty na 1 porciu</b>
           <div id="savorNutritionPreview" style="font-size:13px;color:var(--muted,#887b75);margin-top:6px">Po vyplnení všetkých výživových údajov sa zobrazí automatický prepočet.</div>
@@ -285,7 +285,7 @@ function updateNutritionPreview() {
     const rows=readIngredientRows();
     const servings=Math.max(1,Number(root.querySelector("#savorRecipeYield").value)||1);
     const n=calculateIngredientNutrition(rows,servings);
-    box.textContent=n ? `${n.kcal} kcal · B ${n.p} g · S ${n.c} g · T ${n.f} g / porcia` : "Pre automatický výpočet doplň výživové údaje ku každej surovine a množstvo v g alebo kg. Inak zostanú zachované doterajšie hodnoty.";
+    box.textContent=n ? `${n.kcal} kcal · B ${n.p} g · S ${n.c} g · T ${n.f} g / porcia` : "Pri zmene ingrediencií alebo počtu porcií doplň výživové údaje každej suroviny a množstvo v g alebo kg. Bez toho sa zmena zablokuje, aby nezostali zastarané makrá.";
   } catch(error) { box.textContent=error.message; }
 }
 async function bindEditor() {
@@ -341,6 +341,9 @@ function getEditorRecipe() {
   const ingredientNutrition=rows.map(x=>x.nutrition);
   const yieldCount=Math.max(1,Math.floor(Number(val("savorRecipeYield"))||1));
   const calculated=calculateIngredientNutrition(rows,yieldCount);
+  const ingredientsChanged=JSON.stringify(ingredients)!==JSON.stringify(existing.ingredients||[]);
+  const servingsChanged=Number(existing.yieldCount||1)!==yieldCount;
+  if((ingredientsChanged||servingsChanged)&&!calculated) throw new Error("Ingrediencie alebo počet porcií sa zmenili, ale makrá sa nedajú bezpečne prepočítať. Ku každej surovine doplň množstvo v g/kg a kcal, bielkoviny, sacharidy a tuky na 100 g.");
   const steps=val("savorRecipeSteps").split("\n").map(x=>x.trim()).filter(Boolean);
   if(!ingredients.length || !steps.length) throw new Error("Pridaj aspoň jednu surovinu a jeden krok postupu.");
   const manual={kcal:Number(existing.kcal)||0,p:Number(existing.p)||0,c:Number(existing.c)||0,f:Number(existing.f)||0};
@@ -457,18 +460,51 @@ function renderPanel() {
   bindEditor();
 }
 
+
+async function initializePersonalDataSync(user) {
+  const userDataRef=doc(db,"userData",user.uid);
+  const snapshot=await getDoc(userDataRef);
+  if(currentUser?.uid!==user.uid)return;
+  if(snapshot.exists()) {
+    const raw=snapshot.data()?.payload;
+    const saved=typeof raw==="string"?JSON.parse(raw):null;
+    if(!saved||typeof saved!=="object")throw new Error("Personal SAVOR data in Firestore is invalid.");
+    if(typeof window.SAVOR_RESTORE_PERSONAL_DATA==="function")window.SAVOR_RESTORE_PERSONAL_DATA(saved);
+  } else {
+    const local=window.SAVOR_EXPORT_PERSONAL_DATA?.();
+    if(!local)throw new Error("SAVOR personal data module is not ready.");
+    await setDoc(userDataRef,{payload:JSON.stringify(local),schemaVersion:1,updatedAt:new Date().toISOString()});
+  }
+  if(currentUser?.uid!==user.uid)return;
+  window.SAVOR_SYNC_USER_DATA=async data=>{
+    if(!currentUser||currentUser.uid!==user.uid)return;
+    await setDoc(userDataRef,{payload:JSON.stringify(data),schemaVersion:1,updatedAt:new Date().toISOString()});
+  };
+  window.SAVOR_PERSONAL_SYNC_ERROR=null;
+  window.SAVOR_PERSONAL_SYNC_READY=true;
+  window.SAVOR_RENDER_PERSONAL_SYNC_STATUS?.();
+}
+
 if (config) {
   try {
     const app=getApps().length?getApp():initializeApp(config);
     auth=getAuth(app); db=getFirestore(app); storage=getStorage(app);
     await loadCloudRecipes();
     onAuthStateChanged(auth,async user=>{
-      currentUser=user; isAdmin=false; adminCheckError=null;
+      currentUser=user; isAdmin=false; adminCheckError=null; window.SAVOR_SYNC_USER_DATA=null; window.SAVOR_PERSONAL_SYNC_READY=false; window.SAVOR_PERSONAL_SYNC_ERROR=null; window.SAVOR_RENDER_PERSONAL_SYNC_STATUS?.();
       if(user) {
         try { const adminDoc=await getDoc(doc(db,"admins",user.uid)); isAdmin=adminDoc.exists()&&adminDoc.data()?.role==="admin"; }
         catch(error) {
           adminCheckError=error?.code ? `${error.code}: ${error.message||"Unable to read admin record"}` : (error?.message||"Unable to read admin record");
           console.error("SAVOR admin verification failed:",error);
+        }
+      }
+      if(user) {
+        try { await initializePersonalDataSync(user); }
+        catch(error) {
+          window.SAVOR_PERSONAL_SYNC_ERROR=error?.message||"Personal data sync unavailable";
+          window.SAVOR_RENDER_PERSONAL_SYNC_STATUS?.();
+          console.error("SAVOR personal data sync initialization failed:",error);
         }
       }
       await loadCloudRecipes();

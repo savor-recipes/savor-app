@@ -24,7 +24,7 @@ Never expose passwords or service-account credentials in this repository. The Fi
 
 Open Firebase Console → Firestore Database → Rules. Replace the rules with the complete contents of `firestore.rules`, then click **Publish**.
 
-These rules allow public reads of published recipe documents, but only the verified admin to create, update, or delete them. The `admins` collection cannot be changed by a client. All other collections remain denied by default.
+These rules allow public reads of published recipe documents, but only the verified admin to create, update, or delete them. The `admins` collection cannot be changed by a client. Each signed-in user can read and write only their own `userData/{uid}` document, which stores private favorites, planner entries, shopping lists, notes, pantry, test recipes, and language preference. All other collections remain denied by default.
 
 ## App behavior
 

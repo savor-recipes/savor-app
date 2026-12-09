@@ -57,7 +57,7 @@ function json(data, status, origin) {
     headers: {
       "Content-Type": "application/json; charset=utf-8",
       "Access-Control-Allow-Origin": origin,
-      "Access-Control-Allow-Methods": "POST, OPTIONS",
+      "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
       "Access-Control-Allow-Headers": "Content-Type",
       "Vary": "Origin"
     }
@@ -77,16 +77,18 @@ function extractText(data) {
 export default {
   async fetch(request, env) {
     const origin = request.headers.get("Origin") || "";
-    if (origin !== ALLOWED_ORIGIN) return new Response("Forbidden", { status: 403 });
+    const isHealthCheck = request.method === "GET" && new URL(request.url).pathname.endsWith("/health");
+    if (origin !== ALLOWED_ORIGIN && !(isHealthCheck && !origin)) return new Response("Forbidden", { status: 403 });
     if (request.method === "OPTIONS") return new Response(null, {
       status: 204,
       headers: {
         "Access-Control-Allow-Origin": ALLOWED_ORIGIN,
-        "Access-Control-Allow-Methods": "POST, OPTIONS",
+        "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
         "Access-Control-Allow-Headers": "Content-Type",
         "Vary": "Origin"
       }
     });
+    if (request.method === "GET" && new URL(request.url).pathname.endsWith("/health")) return json({ ok: true, configured: !!env.OPENAI_API_KEY }, 200, ALLOWED_ORIGIN);
     if (request.method !== "POST") return json({ error: "Method not allowed" }, 405, ALLOWED_ORIGIN);
     if (!env.OPENAI_API_KEY) return json({ error: "AI server is not configured yet." }, 503, ALLOWED_ORIGIN);
 
@@ -103,7 +105,7 @@ export default {
       content: String(m.content || "").slice(0, 1200)
     }));
 
-    const instructions = `Si SAVOR, slovenský kuchársky asistent. Odpovedaj prirodzene po slovensky, stručne a užitočne. Najprv uprednostni recepty z poskytnutej knižnice; ak používateľ žiada nový recept alebo úpravu, vytvor recipeDraft. Rešpektuj uvedené suroviny, alergény a obmedzenia. Pri receptoch uveď presné gramáže, počet porcií, čas prípravy a varenia, kroky, tipy a skladovanie. Výživové hodnoty odhaduj z gramáží a označ ich ako orientačné; nevydávaj ich za laboratórne presné. Ak nepoznáš značku výrobku, povedz, že sa hodnoty môžu líšiť. Recepty majú byť chutné, kreatívne, s plnou chuťou, často s vyšším obsahom bielkovín a rozumnou energetickou hodnotou; neobetuj chuť len kvôli číslam. recipeDraft vyplň iba keď používateľ chce nový konkrétny recept alebo jasne žiada vytvoriť/upraviť recept, inak nastav null. Nikdy netvrď, že recept bol pridaný do knižnice; aplikácia ho uloží iba do Na vyskúšanie. Ak chýbajú dôležité informácie, polož jednu krátku otázku.`;
+    const instructions = `Si SAVOR, slovenský kuchársky asistent. Odpovedaj prirodzene po slovensky, stručne a užitočne. Najprv uprednostni recepty z poskytnutej knižnice; ak používateľ žiada nový recept alebo úpravu, vytvor recipeDraft. Rešpektuj uvedené suroviny, alergény a obmedzenia. Pri receptoch uveď presné gramáže, počet porcií, čas prípravy a varenia, kroky, tipy a skladovanie. Výživové hodnoty odhaduj z gramáží a označ ich ako orientačné; nevydávaj ich za laboratórne presné. Ak nepoznáš značku výrobku, povedz, že sa hodnoty môžu líšiť. Recepty majú byť chutné, kreatívne, s plnou chuťou a často s vyšším obsahom bielkovín. Rešpektuj filozofiu SAVOR: raňajky cieli približne na 200–250 kcal na porciu, obedy a hlavné jedlá väčšinou na 300–400 kcal na porciu; nad 450 kcal choď len pri jedlách, kde to dáva zmysel, a vždy to transparentne vysvetli. Neponúkaj bežný obed s 500–600 kcal ako ľahký recept. Proteínový prášok nepoužívaj, pokiaľ si ho používateľ výslovne nepýta alebo nie je nevyhnutný. Neobetuj chuť len kvôli číslam. recipeDraft vyplň iba keď používateľ chce nový konkrétny recept alebo jasne žiada vytvoriť/upraviť recept, inak nastav null. Nikdy netvrď, že recept bol pridaný do knižnice; aplikácia ho uloží iba do Na vyskúšanie. Ak chýbajú dôležité informácie, polož jednu krátku otázku.`;
 
     const input = [
       { role: "developer", content: [{ type: "input_text", text: instructions + "\n\nDostupné recepty SAVOR:\n" + recipeContext }] },
