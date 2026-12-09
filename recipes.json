@@ -48585,8 +48585,8 @@
     "batchWeight": 210,
     "source": "SAVOR – vlastný recept",
     "nutritionStatus": "Orientačný odhad; hodnoty treba overiť podľa konkrétneho tvarohu, jogurtu a lieskovoorieškového masla. Zahŕňa náplň aj jogurtový krém.",
-    "img": "https://images.pexels.com/photos/7758254/pexels-photo-7758254.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "photo": "Pexels · ilustračná fotografia čokoládových palaciniek; pred publikovaním vizuálne overiť zhodu s plnenými syrnikmi.",
+    "img": "https://raw.githubusercontent.com/savor-recipes/savor-app/main/assets/recipes/chocolate-hazelnut-stuffed-syrniki.jpg",
+    "photo": "Originálna fotografia dodaná používateľkou; zobrazuje rozkrojené syrniky s čokoládovou náplňou.",
     "sourceUrl": "",
     "nutritionExtras": {
       "fiber": 2.2,
@@ -48604,8 +48604,7 @@
       "missingIngredients": [],
       "method": "Orientačný odhad z gramáží a generických hodnôt surovín; pred označením za overené prepočítať podľa etikiet.",
       "reviewFlags": [
-        "Kalórie a makrá sú predbežné odhady.",
-        "Fotografiu treba pred publikovaním overiť, či skutočne zobrazuje plnené syrniky s jogurtovým krémom."
+        "Kalórie a makrá sú predbežné odhady."
       ]
     },
     "dietaryFlags": {
