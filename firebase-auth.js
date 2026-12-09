@@ -134,6 +134,10 @@ function editorMarkup() {
         <div><h3 style="margin:0;font-family:Georgia,serif;font-weight:500;font-size:23px">SAVOR · Administrácia receptov</h3><p style="margin:4px 0 0;font-size:13px;color:var(--muted,#887b75)">Po uložení sa recept zverejní v knižnici SAVOR. Čítať ho môže každý; upravovať ho môže iba administrátor.</p></div>
         <span style="font-size:11px;padding:6px 10px;border-radius:99px;background:rgba(105,145,111,.13);color:#527d59">ADMIN OVERENÝ</span>
       </div>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:14px;padding:10px 12px;border:1px solid var(--line,#eadfda);border-radius:14px;background:var(--paper,#fffdf9)">
+        <button id="savorSaveRecipeTop" type="button" style="padding:12px 20px;border:0;border-radius:99px;background:var(--accent,#c98f91);color:white;font:inherit;font-weight:700;cursor:pointer">Uložiť zmeny</button>
+        <span id="savorEditorTopStatus" role="status" aria-live="polite" style="font-size:13px;color:var(--muted,#887b75)">Po úprave receptu ulož zmeny.</span>
+      </div>
       <div style="display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;margin-top:16px">
         <input id="savorRecipeSearch" type="search" placeholder="Hľadaj recept podľa názvu…" autocomplete="off" style="min-width:0;padding:11px;border:1px solid var(--line,#eadfda);border-radius:12px;background:var(--card,#fff);color:inherit">
         <button id="savorLoadRecipe" style="padding:10px 14px;border:1px solid var(--line,#eadfda);border-radius:99px;background:transparent;color:inherit;cursor:pointer">Otvoriť</button>
@@ -307,6 +311,7 @@ async function bindEditor() {
     root.querySelector("#savorRecipeId").focus();
   });
   root.querySelector("#savorSaveRecipe").addEventListener("click", saveRecipe);
+  root.querySelector("#savorSaveRecipeTop").addEventListener("click", saveRecipe);
   root.querySelector("#savorUploadRecipeImage").addEventListener("click", uploadRecipeImage);
   root.querySelector("#savorRecipeImage").addEventListener("input", updateImagePreview);
   root.querySelector("#savorRecipeImageFile").addEventListener("change", updateSelectedImagePreview);
@@ -344,19 +349,33 @@ function getEditorRecipe() {
     nutritionExtras:existing.nutritionExtras||{fiber:null,sugars:null,saturatedFat:null,salt:null,status:"review",coverage:0,missingIngredients:[],reviewFlags:["Výživové hodnoty treba overiť."],method:"Manuálne zadané hodnoty – pred publikovaním overiť."}
   };
 }
+function setEditorStatus(message,isError=false) {
+  ["#savorEditorStatus","#savorEditorTopStatus"].forEach(selector=>{
+    const el=panel?.querySelector(selector);
+    if(el){el.textContent=message;el.style.color=isError?"#b4534b":"var(--muted,#887b75)";}
+  });
+}
 async function saveRecipe() {
-  const status=panel.querySelector("#savorEditorStatus");
+  const buttons=["#savorSaveRecipe","#savorSaveRecipeTop"].map(selector=>panel?.querySelector(selector)).filter(Boolean);
   try {
-    if(!isAdmin || !currentUser) throw new Error("Administrator access is required.");
+    if(!isAdmin || !currentUser) throw new Error("Administrátorský prístup nie je aktívny. Prihlás sa znova.");
     const recipe=getEditorRecipe();
-    status.textContent="Saving recipe…";
+    buttons.forEach(button=>{button.disabled=true;button.textContent="Ukladám…";});
+    setEditorStatus("Ukladám zmeny do databázy SAVOR…");
     await setDoc(doc(db,"recipes",recipe.id),{...serializeRecipeForFirestore(recipe),deleted:false,updatedAt:new Date().toISOString(),updatedBy:currentUser.uid});
     await loadCloudRecipes();
     if(window.SAVOR_APPLY_CLOUD_RECIPES)window.SAVOR_APPLY_CLOUD_RECIPES();
     selectedRecipeId=String(recipe.id);
+    const saved=cloudRecipes.find(item=>String(item.id)===String(recipe.id));
+    if(saved)fillEditor(saved);
     refreshRecipeSelect(panel.querySelector("#savorRecipeSearch")?.value||"");
-    status.textContent=recipe.nutritionStatus+" Recept bol uložený.";
-  } catch(error) { status.textContent=error?.message||"Could not save recipe."; }
+    setEditorStatus("✓ Zmeny sú uložené v databáze a recept bol obnovený v knižnici. "+recipe.nutritionStatus);
+  } catch(error) {
+    console.error("SAVOR recipe save failed:",error);
+    setEditorStatus("Chyba pri ukladaní: "+(error?.message||"Neznáma chyba."),true);
+  } finally {
+    buttons.forEach(button=>{button.disabled=false;button.textContent="Uložiť zmeny";});
+  }
 }
 async function deleteRecipe() {
   const status=panel.querySelector("#savorEditorStatus");
