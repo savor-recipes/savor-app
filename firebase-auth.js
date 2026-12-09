@@ -1,4 +1,7 @@
-import { initializeApp, getApps, getApp } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js";
+import { initializeApp, getApps, getApp, setLogLevel } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js";
+
+// TEMPORARY AUTH DIAGNOSTICS: remove after the sign-in issue is identified.
+setLogLevel("debug");
 import { getAuth, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js";
 import { getFirestore, doc, getDoc, getDocs, collection, setDoc } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js";
 
@@ -179,7 +182,16 @@ function renderPanel() {
     root.querySelector("#savorGoogleSignIn").addEventListener("click", async () => {
       const status=root.querySelector("#savorAuthStatus"); status.textContent="Opening Google sign-in…";
       try { const provider=new GoogleAuthProvider(); provider.setCustomParameters({prompt:"select_account"}); await signInWithPopup(auth,provider); }
-      catch(error) { status.textContent=error?.message||"Google sign-in failed."; }
+      catch(error) {
+        console.error("SAVOR Google sign-in diagnostic:", {
+          name: error?.name || null,
+          code: error?.code || null,
+          message: error?.message || null,
+          customData: error?.customData || null
+        });
+        const details = error?.customData ? JSON.stringify(error.customData) : "";
+        status.textContent = `${error?.code || "auth/unknown"}: ${error?.message || "Google sign-in failed."}${details ? " | " + details : ""}`;
+      }
     });
     return;
   }
