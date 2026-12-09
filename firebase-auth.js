@@ -478,6 +478,8 @@ async function initializePersonalDataSync(user) {
     await setDoc(userDataRef,{payload:JSON.stringify(data),schemaVersion:1,updatedAt:new Date().toISOString()});
   };
   window.SAVOR_PERSONAL_SYNC_ERROR=null;
+  window.SAVOR_PERSONAL_SYNC_READY=true;
+  window.SAVOR_RENDER_PERSONAL_SYNC_STATUS?.();
 }
 
 if (config) {
@@ -486,7 +488,7 @@ if (config) {
     auth=getAuth(app); db=getFirestore(app); storage=getStorage(app);
     await loadCloudRecipes();
     onAuthStateChanged(auth,async user=>{
-      currentUser=user; isAdmin=false; adminCheckError=null; window.SAVOR_SYNC_USER_DATA=null;
+      currentUser=user; isAdmin=false; adminCheckError=null; window.SAVOR_SYNC_USER_DATA=null; window.SAVOR_PERSONAL_SYNC_READY=false; window.SAVOR_PERSONAL_SYNC_ERROR=null;
       if(user) {
         try { const adminDoc=await getDoc(doc(db,"admins",user.uid)); isAdmin=adminDoc.exists()&&adminDoc.data()?.role==="admin"; }
         catch(error) {
@@ -498,6 +500,7 @@ if (config) {
         try { await initializePersonalDataSync(user); }
         catch(error) {
           window.SAVOR_PERSONAL_SYNC_ERROR=error?.message||"Personal data sync unavailable";
+          window.SAVOR_RENDER_PERSONAL_SYNC_STATUS?.();
           console.error("SAVOR personal data sync initialization failed:",error);
         }
       }
