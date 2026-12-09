@@ -62,7 +62,7 @@ function getAvailableRecipes() {
   return [...byId.values()].sort((a,b)=>String(a.name||a.id).localeCompare(String(b.name||b.id),"sk"));
 }
 function normalizeRecipeSearch(value) {
-  return String(value||"").toLocaleLowerCase("sk").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").replace(/[^a-z0-9]+/g," ").trim().replace(/\\s+/g," ");
+  return String(value||"").toLocaleLowerCase("sk").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g," ").trim().replace(/\s+/g," ");
 }
 function recipeOptions(filter="") {
   const q=normalizeRecipeSearch(filter);
