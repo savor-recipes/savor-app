@@ -47440,7 +47440,7 @@
       "verifiedAgainstIngredients": false,
       "note": "Zloženie závisí od použitých značiek a prípadných náhrad."
     },
-    "sourceUrl": "https://www.semlastudio.com/recipe/roast-persimmon-french-toast-with-nuts-and-ricotta"
+    "photoUrl": "https://www.semlastudio.com/recipe/roast-persimmon-french-toast-with-nuts-and-ricotta"
   },
   {
     "id": "persimmon-cheesecake-jar",
@@ -47573,7 +47573,7 @@
       "verifiedAgainstIngredients": false,
       "note": "Zloženie závisí od použitých značiek a prípadných náhrad."
     },
-    "sourceUrl": "https://cookingwithdarlene.com/recipes/persimmon-cheesecake-glass"
+    "photoUrl": "https://cookingwithdarlene.com/recipes/persimmon-cheesecake-glass"
   },
   {
     "id": "baked-persimmon-oats",
@@ -47725,7 +47725,7 @@
       "verifiedAgainstIngredients": false,
       "note": "Zloženie závisí od použitých značiek a prípadných náhrad."
     },
-    "sourceUrl": "https://5aday.co.nz/recipes/baked-persimmon-oats"
+    "photoUrl": "https://5aday.co.nz/recipes/baked-persimmon-oats"
   },
   {
     "id": "chocolate-persimmon-mousse",
@@ -47857,7 +47857,7 @@
       "verifiedAgainstIngredients": false,
       "note": "Zloženie závisí od použitých značiek a prípadných náhrad."
     },
-    "sourceUrl": "https://www.myrealfood.app/en/recipe/SFChUQs6g1nO5sEG2GTI"
+    "photoUrl": "https://www.myrealfood.app/en/recipe/SFChUQs6g1nO5sEG2GTI"
   },
   {
     "id": "persimmon-cheesecake-crepes",
@@ -47990,7 +47990,7 @@
       "verifiedAgainstIngredients": false,
       "note": "Zloženie závisí od použitých značiek a prípadných náhrad."
     },
-    "sourceUrl": "https://www.gazetametro.ru/articles/top-3-retsepta-sladkikh-blinov-kotorye-pomogut-sdelat-maslenitsu-vkusnoj-18-02-2023"
+    "photoUrl": "https://www.gazetametro.ru/articles/top-3-retsepta-sladkikh-blinov-kotorye-pomogut-sdelat-maslenitsu-vkusnoj-18-02-2023"
   },
   {
     "id": "pistachio-persimmon-bowl",
@@ -48111,7 +48111,7 @@
       "verifiedAgainstIngredients": false,
       "note": "Zloženie závisí od použitých značiek a prípadných náhrad."
     },
-    "sourceUrl": "https://5aday.co.nz/recipes/roast-persimmon-breakfast-bowls/"
+    "photoUrl": "https://5aday.co.nz/recipes/roast-persimmon-breakfast-bowls/"
   },
   {
     "id": "mini-upside-down-persimmon-cake",
@@ -48263,7 +48263,7 @@
       "verifiedAgainstIngredients": false,
       "note": "Zloženie závisí od použitých značiek a prípadných náhrad."
     },
-    "sourceUrl": "https://www.lcbo.com/en/recipe/persimmon-tatin-cakes/F202406047"
+    "photoUrl": "https://www.lcbo.com/en/recipe/persimmon-tatin-cakes/F202406047"
   },
   {
     "id": "vanilla-persimmon-chia-pudding",
@@ -48384,7 +48384,7 @@
       "verifiedAgainstIngredients": false,
       "note": "Zloženie závisí od použitých značiek a prípadných náhrad."
     },
-    "sourceUrl": "https://persimmonsaustralia.com.au/persimmon-coconut-chia-pudding-pots/"
+    "photoUrl": "https://persimmonsaustralia.com.au/persimmon-coconut-chia-pudding-pots/"
   },
   {
     "id": "savor-pistachio-vanilla-stuffed-syrniki",
@@ -48470,7 +48470,7 @@
     "nutritionStatus": "Orientačný výpočet z uvedených gramáží; zahŕňa náplň, jogurtový krém aj pistácie. Hodnoty sa môžu líšiť podľa značky tvarohu, jogurtu a pistáciovej pasty.",
     "img": "https://images.pexels.com/photos/1321882/pexels-photo-1321882.jpeg?cs=srgb&dl=pexels-valeriya-1321882.jpg&fm=jpg",
     "photo": "Reálna fotografia syrnikov s krémom a ovocím; foto: Valeria Boltneva / Pexels. Fotografia nezobrazuje pistáciovú plnku.",
-    "sourceUrl": "https://www.pexels.com/photo/tasty-cottage-cheese-pancakes-with-strawberries-and-sour-cream-sauce-1321882/",
+    "sourceUrl": "",
     "nutritionExtras": {
       "fiber": 1.1,
       "sugars": 4.5,
@@ -48505,7 +48505,8 @@
     "timeSplitStatus": "odhad podľa postupu",
     "tips": "Cesto nepreplňuj, inak sa pri otáčaní môže otvoriť. Opekaj pomaly a vždy najprv polož syrnik spojom nadol.",
     "variations": "Pistáciovú pastu nezvyšuj bez nového prepočtu kalórií; je energeticky koncentrovaná.",
-    "storage": "Najlepšie chutia čerstvé. Zvyšné vychladnuté syrniky uchovaj v uzavretej nádobe v chladničke do 2 dní."
+    "storage": "Najlepšie chutia čerstvé. Zvyšné vychladnuté syrniky uchovaj v uzavretej nádobe v chladničke do 2 dní.",
+    "photoUrl": "https://www.pexels.com/photo/tasty-cottage-cheese-pancakes-with-strawberries-and-sour-cream-sauce-1321882/"
   },
   {
     "id": "savor-chocolate-hazelnut-stuffed-syrniki",
