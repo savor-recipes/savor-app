@@ -96,6 +96,7 @@ jobs:
           app = Path("savor-app.js").read_text(encoding="utf-8")
           rules = Path("firestore.rules").read_text(encoding="utf-8")
           assert "SAVOR_EXPORT_PERSONAL_DATA" in app and "SAVOR_RESTORE_PERSONAL_DATA" in app, "Personal data export/restore hooks are missing"
+          assert "bulkDeleteSuspected" in app and "blocked suspicious bulk recipe deletion" in app, "Published recipe bulk-delete protection is missing"
           assert "userData/{userId}" in rules and "request.auth.uid == userId" in rules, "User data must be restricted to its owner"
           for i, script in enumerate(parser.inline):
               Path(f"/tmp/savor-inline-{i}.js").write_text(script, encoding="utf-8")
