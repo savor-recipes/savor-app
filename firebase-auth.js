@@ -457,18 +457,48 @@ function renderPanel() {
   bindEditor();
 }
 
+
+async function initializePersonalDataSync(user) {
+  const userDataRef=doc(db,"userData",user.uid);
+  const snapshot=await getDoc(userDataRef);
+  if(currentUser?.uid!==user.uid)return;
+  if(snapshot.exists()) {
+    const raw=snapshot.data()?.payload;
+    const saved=typeof raw==="string"?JSON.parse(raw):null;
+    if(!saved||typeof saved!=="object")throw new Error("Personal SAVOR data in Firestore is invalid.");
+    if(typeof window.SAVOR_RESTORE_PERSONAL_DATA==="function")window.SAVOR_RESTORE_PERSONAL_DATA(saved);
+  } else {
+    const local=window.SAVOR_EXPORT_PERSONAL_DATA?.();
+    if(!local)throw new Error("SAVOR personal data module is not ready.");
+    await setDoc(userDataRef,{payload:JSON.stringify(local),schemaVersion:1,updatedAt:new Date().toISOString()});
+  }
+  if(currentUser?.uid!==user.uid)return;
+  window.SAVOR_SYNC_USER_DATA=async data=>{
+    if(!currentUser||currentUser.uid!==user.uid)return;
+    await setDoc(userDataRef,{payload:JSON.stringify(data),schemaVersion:1,updatedAt:new Date().toISOString()});
+  };
+  window.SAVOR_PERSONAL_SYNC_ERROR=null;
+}
+
 if (config) {
   try {
     const app=getApps().length?getApp():initializeApp(config);
     auth=getAuth(app); db=getFirestore(app); storage=getStorage(app);
     await loadCloudRecipes();
     onAuthStateChanged(auth,async user=>{
-      currentUser=user; isAdmin=false; adminCheckError=null;
+      currentUser=user; isAdmin=false; adminCheckError=null; window.SAVOR_SYNC_USER_DATA=null;
       if(user) {
         try { const adminDoc=await getDoc(doc(db,"admins",user.uid)); isAdmin=adminDoc.exists()&&adminDoc.data()?.role==="admin"; }
         catch(error) {
           adminCheckError=error?.code ? `${error.code}: ${error.message||"Unable to read admin record"}` : (error?.message||"Unable to read admin record");
           console.error("SAVOR admin verification failed:",error);
+        }
+      }
+      if(user) {
+        try { await initializePersonalDataSync(user); }
+        catch(error) {
+          window.SAVOR_PERSONAL_SYNC_ERROR=error?.message||"Personal data sync unavailable";
+          console.error("SAVOR personal data sync initialization failed:",error);
         }
       }
       await loadCloudRecipes();
