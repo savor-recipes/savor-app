@@ -35,7 +35,11 @@ jobs:
           assert all(ids), "Every recipe must have an ID"
           assert len(ids) == len(set(ids)), "Recipe IDs must be unique"
           assert all(r.get("name") for r in recipes), "Every recipe must have a name"
-          print(f"Validated {len(recipes)} recipes with unique IDs.")
+          assert all(r.get("img") for r in recipes), "Every published recipe must have an image URL"
+          assert all(r.get("ingredients") and r.get("steps") for r in recipes), "Every recipe needs ingredients and steps"
+          assert all(r.get("yieldCount") and r.get("yieldUnit") for r in recipes), "Every recipe needs serving information"
+          assert all(all(isinstance(v, (int, float)) and v >= 0 for v in (r.get("kcal"), r.get("p"), r.get("c"), r.get("f"))) for r in recipes), "Every recipe needs non-negative numeric macros"
+          print(f"Validated {len(recipes)} recipes with unique IDs, images, ingredients, steps, servings, and numeric macros.")
           PY
 
       - name: Check JavaScript syntax
@@ -66,8 +70,21 @@ jobs:
                       self.current = None
                       self.external = False
 
+          class IDs(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.values = []
+              def handle_starttag(self, tag, attrs):
+                  self.values.extend(value for key, value in attrs if key.lower() == "id" and value)
+
+          html = Path("index.html").read_text(encoding="utf-8")
           parser = Scripts()
-          parser.feed(Path("index.html").read_text(encoding="utf-8"))
+          parser.feed(html)
+          ids = IDs()
+          ids.feed(html)
+          assert len(ids.values) == len(set(ids.values)), "Static HTML contains duplicate IDs"
+          assert 'savor-app.js' in html, "The main app runtime is not linked from index.html"
+          assert Path("savor-app.js").is_file(), "The extracted app runtime file is missing"
           for i, script in enumerate(parser.inline):
               Path(f"/tmp/savor-inline-{i}.js").write_text(script, encoding="utf-8")
           print(f"Extracted {len(parser.inline)} inline script(s) for syntax checks.")
