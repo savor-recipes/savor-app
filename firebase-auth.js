@@ -11,7 +11,8 @@ let currentUser = null;
 let isAdmin = false;
 let adminCheckError = null;
 let panel = null;
-let cloudRecipes = [];\nlet selectedRecipeId = null;
+let cloudRecipes = [];
+let selectedRecipeId = null;
 
 const escapeHtml = value => String(value ?? "").replace(/[&<>"']/g, ch => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[ch]));
 const getRecipes = () => typeof window.SAVOR_GET_RECIPES === "function" ? window.SAVOR_GET_RECIPES() : [];
