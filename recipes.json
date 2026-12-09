@@ -47289,1094 +47289,1093 @@
     "tips": "Cottage krém mixuj dostatočne dlho, aby v ňom nezostali zrnká. Jablko nechaj vychladnúť pred vrstvením.",
     "variations": "Jablko môžeš vymeniť za hrušku a pridať štipku kardamómu; sušienkovú vrstvu možno pripraviť z ovsených sušienok.",
     "storage": "Zakry a uchovávaj v chladničke, najlepšie spotrebuj do 24 hodín. Sušienková vrstva časom zmäkne."
-  }
-,
-{
-  "id": "persimmon-french-toast",
-  "name": "Cinnamon Persimmon French Toast",
-  "kcal": 309,
-  "p": 24.4,
-  "c": 37.8,
-  "f": 6.6,
-  "time": 12,
-  "tag": "Low Calorie",
-  "cats": [
-    "Sweet Treats",
-    "Single Serve",
-    "Breakfast",
-    "High Protein"
-  ],
-  "img": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 600 700%22%3E%3Crect width=%22600%22 height=%22700%22 fill=%22%23eee5da%22/%3E%3Ctext x=%22300%22 y=%22335%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2223%22 font-family=%22Georgia%22%3EFotografia sa doplni%3C/text%3E%3Ctext x=%22300%22 y=%22370%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2216%22 font-family=%22Arial%22%3Epo overeni realnej fotografie%3C/text%3E%3C/svg%3E",
-  "desc": "Voňavý francúzsky toast s teplým škoricovým hurmikaki a jemným vanilkovým tvarohovým krémom.",
-  "ingredients": [
-    [
-      "Toastový chlieb",
-      "35 g"
-    ],
-    [
-      "Vajce",
-      "1 ks (50 g)"
-    ],
-    [
-      "Vaječný bielok",
-      "40 g"
-    ],
-    [
-      "Mlieko 1,5 %",
-      "20 ml"
-    ],
-    [
-      "Hurmikaki",
-      "80 g"
-    ],
-    [
-      "Odtučnený tvaroh",
-      "80 g"
-    ],
-    [
-      "Škorica",
-      "1 g"
-    ],
-    [
-      "Erytritol",
-      "3 g"
-    ],
-    [
-      "Vanilka",
-      "1 g"
-    ]
-  ],
-  "ingredientNutrition": [
-    {
-      "kcal": 265,
-      "p": 8.5,
-      "c": 49,
-      "f": 3.2
-    },
-    {
-      "kcal": 143,
-      "p": 12.6,
-      "c": 0.7,
-      "f": 9.5
-    },
-    {
-      "kcal": 52,
-      "p": 10.9,
-      "c": 0.7,
-      "f": 0.2
-    },
-    {
-      "kcal": 47,
-      "p": 3.4,
-      "c": 4.8,
-      "f": 1.5
-    },
-    {
-      "kcal": 70,
-      "p": 0.6,
-      "c": 18.6,
-      "f": 0.2
-    },
-    {
-      "kcal": 67,
-      "p": 12,
-      "c": 4,
-      "f": 0.2
-    },
-    {
-      "kcal": 247,
-      "p": 4,
-      "c": 81,
-      "f": 1.2
-    },
-    {
-      "kcal": 0,
-      "p": 0,
-      "c": 0,
-      "f": 0
-    },
-    {
-      "kcal": 288,
-      "p": 0.1,
-      "c": 12.7,
-      "f": 0.1
-    }
-  ],
-  "steps": [
-    "Tvaroh premiešaj s vanilkou a trochou erytritolu. Odlož ho bokom ako krém.",
-    "Vajce, bielok a mlieko rozšľahaj v plytkom tanieri. Chlieb krátko namoč z oboch strán, aby nasiakol, ale nerozpadol sa.",
-    "Nepriľnavú panvicu rozohrej na strednom ohni. Toast opeč nasucho približne 2–3 minúty z každej strany, kým bude zlatistý a stred prepečený.",
-    "Hurmikaki nakrájaj na tenké mesiačiky. Na panvici ho krátko zohrej so škoricou a zvyškom erytritolu; ak sa prichytáva, pridaj lyžicu vody.",
-    "Toast podávaj s tvarohovým krémom a teplým škoricovým hurmikaki."
-  ],
-  "source": "SAVOR · vlastný recept",
-  "yieldCount": 1,
-  "yieldUnit": "porcie",
-  "portionGrams": 310,
-  "batchWeight": 310,
-  "photo": "Zatiaľ bez fotografie jedla. Doplní sa až po overení reálnej fotografie, ktorá zodpovedá receptu.",
-  "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických výživových hodnôt surovín; pred označením za overené treba skontrolovať konkrétne značky a etikety.",
-  "nutritionExtras": {
-    "fiber": null,
-    "sugars": null,
-    "saturatedFat": null,
-    "salt": null,
-    "per100g": null,
-    "status": "estimated",
-    "coverage": 100,
-    "missingIngredients": [],
-    "reviewFlags": [
-      "Makrá sú orientačné; overiť podľa použitých značiek surovín."
-    ],
-    "method": "Výpočet z gramáží a generických hodnôt na 100 g; bez konkrétnych etikiet značiek."
   },
-  "isMealPrep": false,
-  "isSingleServe": true,
-  "about": "Voňavý francúzsky toast s teplým škoricovým hurmikaki a jemným vanilkovým tvarohovým krémom.",
-  "difficulty": "Jednoduché",
-  "tips": "",
-  "dietaryFlags": {
-    "vegetarian": true,
-    "vegan": false,
-    "verifiedAgainstIngredients": false,
-    "note": "Zloženie závisí od použitých značiek a prípadných náhrad."
-  }
-},
-{
-  "id": "persimmon-cheesecake-jar",
-  "name": "Hurmikaki Cheesecake Jar",
-  "kcal": 214,
-  "p": 20.7,
-  "c": 29.9,
-  "f": 1.8,
-  "time": 5,
-  "tag": "Low Calorie",
-  "cats": [
-    "Sweet Treats",
-    "Single Serve",
-    "Breakfast",
-    "Dessert",
-    "High Protein"
-  ],
-  "img": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 600 700%22%3E%3Crect width=%22600%22 height=%22700%22 fill=%22%23eee5da%22/%3E%3Ctext x=%22300%22 y=%22335%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2223%22 font-family=%22Georgia%22%3EFotografia sa doplni%3C/text%3E%3Ctext x=%22300%22 y=%22370%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2216%22 font-family=%22Arial%22%3Epo overeni realnej fotografie%3C/text%3E%3C/svg%3E",
-  "desc": "Vrstvený pohár s ľahkým tvarohovo-jogurtovým krémom, ovocným hurmikaki pyré a jemným sušienkovým crumble.",
-  "ingredients": [
-    [
-      "Odtučnený tvaroh",
-      "120 g"
+  {
+    "id": "persimmon-french-toast",
+    "name": "Cinnamon Persimmon French Toast",
+    "kcal": 280,
+    "p": 22.6,
+    "c": 35,
+    "f": 5.4,
+    "time": 12,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sweet Treats",
+      "Single Serve",
+      "Breakfast",
+      "High Protein"
     ],
-    [
-      "Grécky jogurt 0 %",
-      "50 g"
+    "img": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 600 700%22%3E%3Crect width=%22600%22 height=%22700%22 fill=%22%23eee5da%22/%3E%3Ctext x=%22300%22 y=%22335%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2223%22 font-family=%22Georgia%22%3EFotografia sa doplni%3C/text%3E%3Ctext x=%22300%22 y=%22370%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2216%22 font-family=%22Arial%22%3Epo overeni realnej fotografie%3C/text%3E%3C/svg%3E",
+    "desc": "Voňavý francúzsky toast s teplým škoricovým hurmikaki a jemným vanilkovým tvarohovým krémom.",
+    "ingredients": [
+      [
+        "Toastový chlieb",
+        "30 g"
+      ],
+      [
+        "Vajce",
+        "40 g"
+      ],
+      [
+        "Vaječný bielok",
+        "40 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "15 ml"
+      ],
+      [
+        "Hurmikaki",
+        "80 g"
+      ],
+      [
+        "Odtučnený tvaroh",
+        "80 g"
+      ],
+      [
+        "Škorica",
+        "1 g"
+      ],
+      [
+        "Erytritol",
+        "3 g"
+      ],
+      [
+        "Vanilka",
+        "1 g"
+      ]
     ],
-    [
-      "Hurmikaki",
-      "90 g"
+    "ingredientNutrition": [
+      {
+        "kcal": 265,
+        "p": 8.5,
+        "c": 49,
+        "f": 3.2
+      },
+      {
+        "kcal": 143,
+        "p": 12.6,
+        "c": 0.7,
+        "f": 9.5
+      },
+      {
+        "kcal": 52,
+        "p": 10.9,
+        "c": 0.7,
+        "f": 0.2
+      },
+      {
+        "kcal": 47,
+        "p": 3.4,
+        "c": 4.8,
+        "f": 1.5
+      },
+      {
+        "kcal": 70,
+        "p": 0.6,
+        "c": 18.6,
+        "f": 0.2
+      },
+      {
+        "kcal": 67,
+        "p": 12,
+        "c": 4,
+        "f": 0.2
+      },
+      {
+        "kcal": 247,
+        "p": 4,
+        "c": 81,
+        "f": 1.2
+      },
+      {
+        "kcal": 0,
+        "p": 0,
+        "c": 0,
+        "f": 0
+      },
+      {
+        "kcal": 288,
+        "p": 0.1,
+        "c": 12.7,
+        "f": 0.1
+      }
     ],
-    [
-      "Maslová sušienka",
-      "8 g"
+    "steps": [
+      "Tvaroh premiešaj s vanilkou a trochou erytritolu. Odlož ho bokom ako krém.",
+      "Vajce, bielok a mlieko rozšľahaj v plytkom tanieri. Chlieb krátko namoč z oboch strán, aby nasiakol, ale nerozpadol sa.",
+      "Nepriľnavú panvicu rozohrej na strednom ohni. Toast opeč nasucho približne 2–3 minúty z každej strany, kým bude zlatistý a stred prepečený.",
+      "Hurmikaki nakrájaj na tenké mesiačiky. Na panvici ho krátko zohrej so škoricou a zvyškom erytritolu; ak sa prichytáva, pridaj lyžicu vody.",
+      "Toast podávaj s tvarohovým krémom a teplým škoricovým hurmikaki."
     ],
-    [
-      "Škorica",
-      "1 g"
-    ],
-    [
-      "Erytritol",
-      "3 g"
-    ],
-    [
-      "Vanilka",
-      "1 g"
-    ]
-  ],
-  "ingredientNutrition": [
-    {
-      "kcal": 67,
-      "p": 12,
-      "c": 4,
-      "f": 0.2
+    "source": "SAVOR · vlastný recept",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 290,
+    "batchWeight": 290,
+    "photo": "Zatiaľ bez fotografie jedla. Doplní sa až po overení reálnej fotografie, ktorá zodpovedá receptu.",
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických výživových hodnôt surovín; pred označením za overené treba skontrolovať konkrétne značky a etikety.",
+    "nutritionExtras": {
+      "fiber": null,
+      "sugars": null,
+      "saturatedFat": null,
+      "salt": null,
+      "per100g": null,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "reviewFlags": [
+        "Makrá sú orientačné; overiť podľa použitých značiek surovín."
+      ],
+      "method": "Výpočet z gramáží a generických hodnôt na 100 g; bez konkrétnych etikiet značiek."
     },
-    {
-      "kcal": 59,
-      "p": 10.3,
-      "c": 3.6,
-      "f": 0.4
-    },
-    {
-      "kcal": 70,
-      "p": 0.6,
-      "c": 18.6,
-      "f": 0.2
-    },
-    {
-      "kcal": 450,
-      "p": 6.5,
-      "c": 70,
-      "f": 15
-    },
-    {
-      "kcal": 247,
-      "p": 4,
-      "c": 81,
-      "f": 1.2
-    },
-    {
-      "kcal": 0,
-      "p": 0,
-      "c": 0,
-      "f": 0
-    },
-    {
-      "kcal": 288,
-      "p": 0.1,
-      "c": 12.7,
-      "f": 0.1
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Voňavý francúzsky toast s teplým škoricovým hurmikaki a jemným vanilkovým tvarohovým krémom.",
+    "difficulty": "Jednoduché",
+    "tips": "",
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": false,
+      "note": "Zloženie závisí od použitých značiek a prípadných náhrad."
     }
-  ],
-  "steps": [
-    "Tvaroh premiešaj s gréckym jogurtom, vanilkou a polovicou erytritolu do hladkého krému.",
-    "Hurmikaki ošúp podľa potreby, nakrájaj a rozmixuj na pyré. Ak je veľmi husté, pridaj lyžičku vody.",
-    "Sušienku rozdrv na malé kúsky a premiešaj so škoricou.",
-    "Do pohára navrstvi polovicu krému, hurmikaki pyré a zvyšný krém. Navrch daj sušienkové crumble.",
-    "Podávaj hneď, alebo nechaj aspoň 20 minút vychladiť. Crumble bude najchrumkavejšie tesne pred podávaním."
-  ],
-  "source": "SAVOR · vlastný recept",
-  "yieldCount": 1,
-  "yieldUnit": "porcie",
-  "portionGrams": 273,
-  "batchWeight": 273,
-  "photo": "Zatiaľ bez fotografie jedla. Doplní sa až po overení reálnej fotografie, ktorá zodpovedá receptu.",
-  "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických výživových hodnôt surovín; pred označením za overené treba skontrolovať konkrétne značky a etikety.",
-  "nutritionExtras": {
-    "fiber": null,
-    "sugars": null,
-    "saturatedFat": null,
-    "salt": null,
-    "per100g": null,
-    "status": "estimated",
-    "coverage": 100,
-    "missingIngredients": [],
-    "reviewFlags": [
-      "Makrá sú orientačné; overiť podľa použitých značiek surovín."
-    ],
-    "method": "Výpočet z gramáží a generických hodnôt na 100 g; bez konkrétnych etikiet značiek."
   },
-  "isMealPrep": false,
-  "isSingleServe": true,
-  "about": "Vrstvený pohár s ľahkým tvarohovo-jogurtovým krémom, ovocným hurmikaki pyré a jemným sušienkovým crumble.",
-  "difficulty": "Jednoduché",
-  "tips": "",
-  "dietaryFlags": {
-    "vegetarian": true,
-    "vegan": false,
-    "verifiedAgainstIngredients": false,
-    "note": "Zloženie závisí od použitých značiek a prípadných náhrad."
-  }
-},
-{
-  "id": "baked-persimmon-oats",
-  "name": "Baked Persimmon Oats",
-  "kcal": 227,
-  "p": 15.8,
-  "c": 36.8,
-  "f": 2.7,
-  "time": 25,
-  "tag": "Low Calorie",
-  "cats": [
-    "Sweet Treats",
-    "Single Serve",
-    "Breakfast",
-    "High Protein"
-  ],
-  "img": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 600 700%22%3E%3Crect width=%22600%22 height=%22700%22 fill=%22%23eee5da%22/%3E%3Ctext x=%22300%22 y=%22335%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2223%22 font-family=%22Georgia%22%3EFotografia sa doplni%3C/text%3E%3Ctext x=%22300%22 y=%22370%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2216%22 font-family=%22Arial%22%3Epo overeni realnej fotografie%3C/text%3E%3C/svg%3E",
-  "desc": "Malá porcia pečenej ovsenej kaše s hurmikaki, škoricou a jemnou jogurtovou vrstvou.",
-  "ingredients": [
-    [
-      "Ovsené vločky",
-      "25 g"
+  {
+    "id": "persimmon-cheesecake-jar",
+    "name": "Hurmikaki Cheesecake Jar",
+    "kcal": 214,
+    "p": 20.7,
+    "c": 29.9,
+    "f": 1.8,
+    "time": 5,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sweet Treats",
+      "Single Serve",
+      "Breakfast",
+      "Dessert",
+      "High Protein"
     ],
-    [
-      "Hurmikaki",
-      "80 g"
+    "img": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 600 700%22%3E%3Crect width=%22600%22 height=%22700%22 fill=%22%23eee5da%22/%3E%3Ctext x=%22300%22 y=%22335%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2223%22 font-family=%22Georgia%22%3EFotografia sa doplni%3C/text%3E%3Ctext x=%22300%22 y=%22370%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2216%22 font-family=%22Arial%22%3Epo overeni realnej fotografie%3C/text%3E%3C/svg%3E",
+    "desc": "Vrstvený pohár s ľahkým tvarohovo-jogurtovým krémom, ovocným hurmikaki pyré a jemným sušienkovým crumble.",
+    "ingredients": [
+      [
+        "Odtučnený tvaroh",
+        "120 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "50 g"
+      ],
+      [
+        "Hurmikaki",
+        "90 g"
+      ],
+      [
+        "Maslová sušienka",
+        "8 g"
+      ],
+      [
+        "Škorica",
+        "1 g"
+      ],
+      [
+        "Erytritol",
+        "3 g"
+      ],
+      [
+        "Vanilka",
+        "1 g"
+      ]
     ],
-    [
-      "Vaječný bielok",
-      "35 g"
+    "ingredientNutrition": [
+      {
+        "kcal": 67,
+        "p": 12,
+        "c": 4,
+        "f": 0.2
+      },
+      {
+        "kcal": 59,
+        "p": 10.3,
+        "c": 3.6,
+        "f": 0.4
+      },
+      {
+        "kcal": 70,
+        "p": 0.6,
+        "c": 18.6,
+        "f": 0.2
+      },
+      {
+        "kcal": 450,
+        "p": 6.5,
+        "c": 70,
+        "f": 15
+      },
+      {
+        "kcal": 247,
+        "p": 4,
+        "c": 81,
+        "f": 1.2
+      },
+      {
+        "kcal": 0,
+        "p": 0,
+        "c": 0,
+        "f": 0
+      },
+      {
+        "kcal": 288,
+        "p": 0.1,
+        "c": 12.7,
+        "f": 0.1
+      }
     ],
-    [
-      "Grécky jogurt 0 %",
-      "60 g"
+    "steps": [
+      "Tvaroh premiešaj s gréckym jogurtom, vanilkou a polovicou erytritolu do hladkého krému.",
+      "Hurmikaki ošúp podľa potreby, nakrájaj a rozmixuj na pyré. Ak je veľmi husté, pridaj lyžičku vody.",
+      "Sušienku rozdrv na malé kúsky a premiešaj so škoricou.",
+      "Do pohára navrstvi polovicu krému, hurmikaki pyré a zvyšný krém. Navrch daj sušienkové crumble.",
+      "Podávaj hneď, alebo nechaj aspoň 20 minút vychladiť. Crumble bude najchrumkavejšie tesne pred podávaním."
     ],
-    [
-      "Mlieko 1,5 %",
-      "30 ml"
-    ],
-    [
-      "Prášok do pečiva",
-      "2 g"
-    ],
-    [
-      "Škorica",
-      "1 g"
-    ],
-    [
-      "Erytritol",
-      "3 g"
-    ],
-    [
-      "Vanilka",
-      "1 g"
-    ]
-  ],
-  "ingredientNutrition": [
-    {
-      "kcal": 389,
-      "p": 16.9,
-      "c": 66.3,
-      "f": 6.9
+    "source": "SAVOR · vlastný recept",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 273,
+    "batchWeight": 273,
+    "photo": "Zatiaľ bez fotografie jedla. Doplní sa až po overení reálnej fotografie, ktorá zodpovedá receptu.",
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických výživových hodnôt surovín; pred označením za overené treba skontrolovať konkrétne značky a etikety.",
+    "nutritionExtras": {
+      "fiber": null,
+      "sugars": null,
+      "saturatedFat": null,
+      "salt": null,
+      "per100g": null,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "reviewFlags": [
+        "Makrá sú orientačné; overiť podľa použitých značiek surovín."
+      ],
+      "method": "Výpočet z gramáží a generických hodnôt na 100 g; bez konkrétnych etikiet značiek."
     },
-    {
-      "kcal": 70,
-      "p": 0.6,
-      "c": 18.6,
-      "f": 0.2
-    },
-    {
-      "kcal": 52,
-      "p": 10.9,
-      "c": 0.7,
-      "f": 0.2
-    },
-    {
-      "kcal": 59,
-      "p": 10.3,
-      "c": 3.6,
-      "f": 0.4
-    },
-    {
-      "kcal": 47,
-      "p": 3.4,
-      "c": 4.8,
-      "f": 1.5
-    },
-    {
-      "kcal": 53,
-      "p": 0,
-      "c": 28,
-      "f": 0
-    },
-    {
-      "kcal": 247,
-      "p": 4,
-      "c": 81,
-      "f": 1.2
-    },
-    {
-      "kcal": 0,
-      "p": 0,
-      "c": 0,
-      "f": 0
-    },
-    {
-      "kcal": 288,
-      "p": 0.1,
-      "c": 12.7,
-      "f": 0.1
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Vrstvený pohár s ľahkým tvarohovo-jogurtovým krémom, ovocným hurmikaki pyré a jemným sušienkovým crumble.",
+    "difficulty": "Jednoduché",
+    "tips": "",
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": false,
+      "note": "Zloženie závisí od použitých značiek a prípadných náhrad."
     }
-  ],
-  "steps": [
-    "Rúru predhrej na 180 °C. Menšiu zapekaciu nádobku zľahka vystriekaj vodou alebo použi nepriľnavú formu.",
-    "Hurmikaki roztlač vidličkou na pyré. Zmiešaj ho s ovsenými vločkami, bielkom, mliekom, práškom do pečiva, škoricou a polovicou erytritolu.",
-    "Zmes prelož do formy a peč približne 18–22 minút, kým povrch spevnie a stred už nebude tekutý.",
-    "Jogurt premiešaj s vanilkou a zvyšným erytritolom.",
-    "Kašu nechaj 3–5 minút postáť a podávaj s jogurtovým krémom navrchu."
-  ],
-  "source": "SAVOR · vlastný recept",
-  "yieldCount": 1,
-  "yieldUnit": "porcie",
-  "portionGrams": 237,
-  "batchWeight": 237,
-  "photo": "Zatiaľ bez fotografie jedla. Doplní sa až po overení reálnej fotografie, ktorá zodpovedá receptu.",
-  "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických výživových hodnôt surovín; pred označením za overené treba skontrolovať konkrétne značky a etikety.",
-  "nutritionExtras": {
-    "fiber": null,
-    "sugars": null,
-    "saturatedFat": null,
-    "salt": null,
-    "per100g": null,
-    "status": "estimated",
-    "coverage": 100,
-    "missingIngredients": [],
-    "reviewFlags": [
-      "Makrá sú orientačné; overiť podľa použitých značiek surovín."
-    ],
-    "method": "Výpočet z gramáží a generických hodnôt na 100 g; bez konkrétnych etikiet značiek."
   },
-  "isMealPrep": false,
-  "isSingleServe": true,
-  "about": "Malá porcia pečenej ovsenej kaše s hurmikaki, škoricou a jemnou jogurtovou vrstvou.",
-  "difficulty": "Jednoduché",
-  "tips": "",
-  "dietaryFlags": {
-    "vegetarian": true,
-    "vegan": false,
-    "verifiedAgainstIngredients": false,
-    "note": "Zloženie závisí od použitých značiek a prípadných náhrad."
-  }
-},
-{
-  "id": "chocolate-persimmon-mousse",
-  "name": "Chocolate Persimmon Mousse",
-  "kcal": 162,
-  "p": 9.8,
-  "c": 33.5,
-  "f": 1.2,
-  "time": 5,
-  "tag": "Low Calorie",
-  "cats": [
-    "Sweet Treats",
-    "Single Serve",
-    "Dessert",
-    "High Protein"
-  ],
-  "img": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 600 700%22%3E%3Crect width=%22600%22 height=%22700%22 fill=%22%23eee5da%22/%3E%3Ctext x=%22300%22 y=%22335%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2223%22 font-family=%22Georgia%22%3EFotografia sa doplni%3C/text%3E%3Ctext x=%22300%22 y=%22370%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2216%22 font-family=%22Arial%22%3Epo overeni realnej fotografie%3C/text%3E%3C/svg%3E",
-  "desc": "Rýchly čokoládový mousse z dozretého hurmikaki a kakaa s malou porciou tvarohu pre krémovejšiu textúru.",
-  "ingredients": [
-    [
-      "Zrelé hurmikaki",
-      "150 g"
+  {
+    "id": "baked-persimmon-oats",
+    "name": "Baked Persimmon Oats",
+    "kcal": 227,
+    "p": 15.8,
+    "c": 36.8,
+    "f": 2.7,
+    "time": 25,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sweet Treats",
+      "Single Serve",
+      "Breakfast",
+      "High Protein"
     ],
-    [
-      "Odtučnený tvaroh",
-      "50 g"
+    "img": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 600 700%22%3E%3Crect width=%22600%22 height=%22700%22 fill=%22%23eee5da%22/%3E%3Ctext x=%22300%22 y=%22335%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2223%22 font-family=%22Georgia%22%3EFotografia sa doplni%3C/text%3E%3Ctext x=%22300%22 y=%22370%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2216%22 font-family=%22Arial%22%3Epo overeni realnej fotografie%3C/text%3E%3C/svg%3E",
+    "desc": "Malá porcia pečenej ovsenej kaše s hurmikaki, škoricou a jemnou jogurtovou vrstvou.",
+    "ingredients": [
+      [
+        "Ovsené vločky",
+        "25 g"
+      ],
+      [
+        "Hurmikaki",
+        "80 g"
+      ],
+      [
+        "Vaječný bielok",
+        "35 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "60 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "30 ml"
+      ],
+      [
+        "Prášok do pečiva",
+        "2 g"
+      ],
+      [
+        "Škorica",
+        "1 g"
+      ],
+      [
+        "Erytritol",
+        "3 g"
+      ],
+      [
+        "Vanilka",
+        "1 g"
+      ]
     ],
-    [
-      "Nesladené kakao",
-      "6 g"
+    "ingredientNutrition": [
+      {
+        "kcal": 389,
+        "p": 16.9,
+        "c": 66.3,
+        "f": 6.9
+      },
+      {
+        "kcal": 70,
+        "p": 0.6,
+        "c": 18.6,
+        "f": 0.2
+      },
+      {
+        "kcal": 52,
+        "p": 10.9,
+        "c": 0.7,
+        "f": 0.2
+      },
+      {
+        "kcal": 59,
+        "p": 10.3,
+        "c": 3.6,
+        "f": 0.4
+      },
+      {
+        "kcal": 47,
+        "p": 3.4,
+        "c": 4.8,
+        "f": 1.5
+      },
+      {
+        "kcal": 53,
+        "p": 0,
+        "c": 28,
+        "f": 0
+      },
+      {
+        "kcal": 247,
+        "p": 4,
+        "c": 81,
+        "f": 1.2
+      },
+      {
+        "kcal": 0,
+        "p": 0,
+        "c": 0,
+        "f": 0
+      },
+      {
+        "kcal": 288,
+        "p": 0.1,
+        "c": 12.7,
+        "f": 0.1
+      }
     ],
-    [
-      "Želatína",
-      "2 g"
+    "steps": [
+      "Rúru predhrej na 180 °C. Menšiu zapekaciu nádobku zľahka vystriekaj vodou alebo použi nepriľnavú formu.",
+      "Hurmikaki roztlač vidličkou na pyré. Zmiešaj ho s ovsenými vločkami, bielkom, mliekom, práškom do pečiva, škoricou a polovicou erytritolu.",
+      "Zmes prelož do formy a peč približne 18–22 minút, kým povrch spevnie a stred už nebude tekutý.",
+      "Jogurt premiešaj s vanilkou a zvyšným erytritolom.",
+      "Kašu nechaj 3–5 minút postáť a podávaj s jogurtovým krémom navrchu."
     ],
-    [
-      "Voda",
-      "10 ml"
-    ],
-    [
-      "Erytritol",
-      "3 g"
-    ],
-    [
-      "Vanilka",
-      "1 g"
-    ]
-  ],
-  "ingredientNutrition": [
-    {
-      "kcal": 70,
-      "p": 0.6,
-      "c": 18.6,
-      "f": 0.2
+    "source": "SAVOR · vlastný recept",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 237,
+    "batchWeight": 237,
+    "photo": "Zatiaľ bez fotografie jedla. Doplní sa až po overení reálnej fotografie, ktorá zodpovedá receptu.",
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických výživových hodnôt surovín; pred označením za overené treba skontrolovať konkrétne značky a etikety.",
+    "nutritionExtras": {
+      "fiber": null,
+      "sugars": null,
+      "saturatedFat": null,
+      "salt": null,
+      "per100g": null,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "reviewFlags": [
+        "Makrá sú orientačné; overiť podľa použitých značiek surovín."
+      ],
+      "method": "Výpočet z gramáží a generických hodnôt na 100 g; bez konkrétnych etikiet značiek."
     },
-    {
-      "kcal": 67,
-      "p": 12,
-      "c": 4,
-      "f": 0.2
-    },
-    {
-      "kcal": 228,
-      "p": 19.6,
-      "c": 57.9,
-      "f": 13.7
-    },
-    {
-      "kcal": 335,
-      "p": 85,
-      "c": 0,
-      "f": 0
-    },
-    {
-      "kcal": 0,
-      "p": 0,
-      "c": 0,
-      "f": 0
-    },
-    {
-      "kcal": 0,
-      "p": 0,
-      "c": 0,
-      "f": 0
-    },
-    {
-      "kcal": 288,
-      "p": 0.1,
-      "c": 12.7,
-      "f": 0.1
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Malá porcia pečenej ovsenej kaše s hurmikaki, škoricou a jemnou jogurtovou vrstvou.",
+    "difficulty": "Jednoduché",
+    "tips": "",
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": false,
+      "note": "Zloženie závisí od použitých značiek a prípadných náhrad."
     }
-  ],
-  "steps": [
-    "Želatínu nasyp do 10 ml studenej vody a nechaj ju napučať podľa návodu na obale.",
-    "Hurmikaki rozmixuj s tvarohom, kakaom, erytritolom a vanilkou na úplne hladký krém.",
-    "Napučanú želatínu jemne zohrej, kým sa rozpustí; nevar ju. Primiešaj k nej lyžicu mousse a potom ju za stáleho miešania vlej späť do zvyšku krému.",
-    "Mousse prelož do pohára a nechaj v chladničke aspoň 2 hodiny stuhnúť.",
-    "Pred podávaním povrch uhlaď lyžičkou. Recept neobsahuje ďalší topping, aby zostali uvedené makrá kompletné."
-  ],
-  "source": "SAVOR · vlastný recept",
-  "yieldCount": 1,
-  "yieldUnit": "porcie",
-  "portionGrams": 222,
-  "batchWeight": 222,
-  "photo": "Zatiaľ bez fotografie jedla. Doplní sa až po overení reálnej fotografie, ktorá zodpovedá receptu.",
-  "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických výživových hodnôt surovín; pred označením za overené treba skontrolovať konkrétne značky a etikety.",
-  "nutritionExtras": {
-    "fiber": null,
-    "sugars": null,
-    "saturatedFat": null,
-    "salt": null,
-    "per100g": null,
-    "status": "estimated",
-    "coverage": 100,
-    "missingIngredients": [],
-    "reviewFlags": [
-      "Makrá sú orientačné; overiť podľa použitých značiek surovín."
-    ],
-    "method": "Výpočet z gramáží a generických hodnôt na 100 g; bez konkrétnych etikiet značiek."
   },
-  "isMealPrep": false,
-  "isSingleServe": true,
-  "about": "Rýchly čokoládový mousse z dozretého hurmikaki a kakaa s malou porciou tvarohu pre krémovejšiu textúru.",
-  "difficulty": "Jednoduché",
-  "tips": "",
-  "dietaryFlags": {
-    "vegetarian": true,
-    "vegan": false,
-    "verifiedAgainstIngredients": false,
-    "note": "Zloženie závisí od použitých značiek a prípadných náhrad."
-  }
-},
-{
-  "id": "persimmon-cheesecake-crepes",
-  "name": "Persimmon Cheesecake Crêpes",
-  "kcal": 265,
-  "p": 23.2,
-  "c": 39,
-  "f": 1.5,
-  "time": 15,
-  "tag": "Low Calorie",
-  "cats": [
-    "Sweet Treats",
-    "Single Serve",
-    "Breakfast",
-    "Dessert",
-    "High Protein"
-  ],
-  "img": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 600 700%22%3E%3Crect width=%22600%22 height=%22700%22 fill=%22%23eee5da%22/%3E%3Ctext x=%22300%22 y=%22335%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2223%22 font-family=%22Georgia%22%3EFotografia sa doplni%3C/text%3E%3Ctext x=%22300%22 y=%22370%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2216%22 font-family=%22Arial%22%3Epo overeni realnej fotografie%3C/text%3E%3C/svg%3E",
-  "desc": "Tenké palacinky plnené ľahkým vanilkovým cheesecake krémom a teplým hurmikaki rozvarom.",
-  "ingredients": [
-    [
-      "Hladká múka",
-      "25 g"
+  {
+    "id": "chocolate-persimmon-mousse",
+    "name": "Chocolate Persimmon Mousse",
+    "kcal": 162,
+    "p": 9.8,
+    "c": 33.5,
+    "f": 1.2,
+    "time": 5,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sweet Treats",
+      "Single Serve",
+      "Dessert",
+      "High Protein"
     ],
-    [
-      "Vaječný bielok",
-      "60 g"
+    "img": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 600 700%22%3E%3Crect width=%22600%22 height=%22700%22 fill=%22%23eee5da%22/%3E%3Ctext x=%22300%22 y=%22335%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2223%22 font-family=%22Georgia%22%3EFotografia sa doplni%3C/text%3E%3Ctext x=%22300%22 y=%22370%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2216%22 font-family=%22Arial%22%3Epo overeni realnej fotografie%3C/text%3E%3C/svg%3E",
+    "desc": "Rýchly čokoládový mousse z dozretého hurmikaki a kakaa s malou porciou tvarohu pre krémovejšiu textúru.",
+    "ingredients": [
+      [
+        "Zrelé hurmikaki",
+        "150 g"
+      ],
+      [
+        "Odtučnený tvaroh",
+        "50 g"
+      ],
+      [
+        "Nesladené kakao",
+        "6 g"
+      ],
+      [
+        "Želatína",
+        "2 g"
+      ],
+      [
+        "Voda",
+        "10 ml"
+      ],
+      [
+        "Erytritol",
+        "3 g"
+      ],
+      [
+        "Vanilka",
+        "1 g"
+      ]
     ],
-    [
-      "Mlieko 1,5 %",
-      "50 ml"
+    "ingredientNutrition": [
+      {
+        "kcal": 70,
+        "p": 0.6,
+        "c": 18.6,
+        "f": 0.2
+      },
+      {
+        "kcal": 67,
+        "p": 12,
+        "c": 4,
+        "f": 0.2
+      },
+      {
+        "kcal": 228,
+        "p": 19.6,
+        "c": 57.9,
+        "f": 13.7
+      },
+      {
+        "kcal": 335,
+        "p": 85,
+        "c": 0,
+        "f": 0
+      },
+      {
+        "kcal": 0,
+        "p": 0,
+        "c": 0,
+        "f": 0
+      },
+      {
+        "kcal": 0,
+        "p": 0,
+        "c": 0,
+        "f": 0
+      },
+      {
+        "kcal": 288,
+        "p": 0.1,
+        "c": 12.7,
+        "f": 0.1
+      }
     ],
-    [
-      "Odtučnený tvaroh",
-      "100 g"
+    "steps": [
+      "Želatínu nasyp do 10 ml studenej vody a nechaj ju napučať podľa návodu na obale.",
+      "Hurmikaki rozmixuj s tvarohom, kakaom, erytritolom a vanilkou na úplne hladký krém.",
+      "Napučanú želatínu jemne zohrej, kým sa rozpustí; nevar ju. Primiešaj k nej lyžicu mousse a potom ju za stáleho miešania vlej späť do zvyšku krému.",
+      "Mousse prelož do pohára a nechaj v chladničke aspoň 2 hodiny stuhnúť.",
+      "Pred podávaním povrch uhlaď lyžičkou. Recept neobsahuje ďalší topping, aby zostali uvedené makrá kompletné."
     ],
-    [
-      "Hurmikaki",
-      "70 g"
-    ],
-    [
-      "Erytritol",
-      "3 g"
-    ],
-    [
-      "Vanilka",
-      "1 g"
-    ]
-  ],
-  "ingredientNutrition": [
-    {
-      "kcal": 364,
-      "p": 10,
-      "c": 76,
-      "f": 1
+    "source": "SAVOR · vlastný recept",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 222,
+    "batchWeight": 222,
+    "photo": "Zatiaľ bez fotografie jedla. Doplní sa až po overení reálnej fotografie, ktorá zodpovedá receptu.",
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických výživových hodnôt surovín; pred označením za overené treba skontrolovať konkrétne značky a etikety.",
+    "nutritionExtras": {
+      "fiber": null,
+      "sugars": null,
+      "saturatedFat": null,
+      "salt": null,
+      "per100g": null,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "reviewFlags": [
+        "Makrá sú orientačné; overiť podľa použitých značiek surovín."
+      ],
+      "method": "Výpočet z gramáží a generických hodnôt na 100 g; bez konkrétnych etikiet značiek."
     },
-    {
-      "kcal": 52,
-      "p": 10.9,
-      "c": 0.7,
-      "f": 0.2
-    },
-    {
-      "kcal": 47,
-      "p": 3.4,
-      "c": 4.8,
-      "f": 1.5
-    },
-    {
-      "kcal": 67,
-      "p": 12,
-      "c": 4,
-      "f": 0.2
-    },
-    {
-      "kcal": 70,
-      "p": 0.6,
-      "c": 18.6,
-      "f": 0.2
-    },
-    {
-      "kcal": 0,
-      "p": 0,
-      "c": 0,
-      "f": 0
-    },
-    {
-      "kcal": 288,
-      "p": 0.1,
-      "c": 12.7,
-      "f": 0.1
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Rýchly čokoládový mousse z dozretého hurmikaki a kakaa s malou porciou tvarohu pre krémovejšiu textúru.",
+    "difficulty": "Jednoduché",
+    "tips": "",
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": false,
+      "note": "Zloženie závisí od použitých značiek a prípadných náhrad."
     }
-  ],
-  "steps": [
-    "Múku, vaječný bielok a mlieko vyšľahaj na hladké redšie cesto. Nechaj ho 2 minúty postáť.",
-    "Nepriľnavú panvicu rozohrej na strednom ohni. Cesto rozlej v tenkej vrstve a opeč jednu palacinku z oboch strán; tuk nie je zahrnutý, preto použi kvalitnú nepriľnavú panvicu.",
-    "Tvaroh premiešaj s vanilkou a polovicou erytritolu.",
-    "Hurmikaki nakrájaj na malé kocky a krátko podus na panvici s lyžicou vody a zvyšným erytritolom, kým zmäkne a vytvorí hustejší rozvar.",
-    "Palacinku naplň tvarohovým krémom, prelož a podávaj s hurmikaki rozvarom."
-  ],
-  "source": "SAVOR · vlastný recept",
-  "yieldCount": 1,
-  "yieldUnit": "porcie",
-  "portionGrams": 309,
-  "batchWeight": 309,
-  "photo": "Zatiaľ bez fotografie jedla. Doplní sa až po overení reálnej fotografie, ktorá zodpovedá receptu.",
-  "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických výživových hodnôt surovín; pred označením za overené treba skontrolovať konkrétne značky a etikety.",
-  "nutritionExtras": {
-    "fiber": null,
-    "sugars": null,
-    "saturatedFat": null,
-    "salt": null,
-    "per100g": null,
-    "status": "estimated",
-    "coverage": 100,
-    "missingIngredients": [],
-    "reviewFlags": [
-      "Makrá sú orientačné; overiť podľa použitých značiek surovín."
-    ],
-    "method": "Výpočet z gramáží a generických hodnôt na 100 g; bez konkrétnych etikiet značiek."
   },
-  "isMealPrep": false,
-  "isSingleServe": true,
-  "about": "Tenké palacinky plnené ľahkým vanilkovým cheesecake krémom a teplým hurmikaki rozvarom.",
-  "difficulty": "Jednoduché",
-  "tips": "",
-  "dietaryFlags": {
-    "vegetarian": true,
-    "vegan": false,
-    "verifiedAgainstIngredients": false,
-    "note": "Zloženie závisí od použitých značiek a prípadných náhrad."
-  }
-},
-{
-  "id": "pistachio-persimmon-bowl",
-  "name": "Pistachio Persimmon Bowl",
-  "kcal": 197,
-  "p": 21,
-  "c": 23,
-  "f": 2.9,
-  "time": 5,
-  "tag": "Low Calorie",
-  "cats": [
-    "Sweet Treats",
-    "Single Serve",
-    "Breakfast",
-    "High Protein"
-  ],
-  "img": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 600 700%22%3E%3Crect width=%22600%22 height=%22700%22 fill=%22%23eee5da%22/%3E%3Ctext x=%22300%22 y=%22335%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2223%22 font-family=%22Georgia%22%3EFotografia sa doplni%3C/text%3E%3Ctext x=%22300%22 y=%22370%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2216%22 font-family=%22Arial%22%3Epo overeni realnej fotografie%3C/text%3E%3C/svg%3E",
-  "desc": "Krémová vanilkovo-tvarohová miska s hurmikaki a malým množstvom pistácií pre výraznú orieškovú chuť.",
-  "ingredients": [
-    [
-      "Odtučnený tvaroh",
-      "120 g"
+  {
+    "id": "persimmon-cheesecake-crepes",
+    "name": "Persimmon Cheesecake Crêpes",
+    "kcal": 265,
+    "p": 23.2,
+    "c": 39,
+    "f": 1.5,
+    "time": 15,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sweet Treats",
+      "Single Serve",
+      "Breakfast",
+      "Dessert",
+      "High Protein"
     ],
-    [
-      "Grécky jogurt 0 %",
-      "50 g"
+    "img": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 600 700%22%3E%3Crect width=%22600%22 height=%22700%22 fill=%22%23eee5da%22/%3E%3Ctext x=%22300%22 y=%22335%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2223%22 font-family=%22Georgia%22%3EFotografia sa doplni%3C/text%3E%3Ctext x=%22300%22 y=%22370%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2216%22 font-family=%22Arial%22%3Epo overeni realnej fotografie%3C/text%3E%3C/svg%3E",
+    "desc": "Tenké palacinky plnené ľahkým vanilkovým cheesecake krémom a teplým hurmikaki rozvarom.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "25 g"
+      ],
+      [
+        "Vaječný bielok",
+        "60 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "50 ml"
+      ],
+      [
+        "Odtučnený tvaroh",
+        "100 g"
+      ],
+      [
+        "Hurmikaki",
+        "70 g"
+      ],
+      [
+        "Erytritol",
+        "3 g"
+      ],
+      [
+        "Vanilka",
+        "1 g"
+      ]
     ],
-    [
-      "Hurmikaki",
-      "80 g"
+    "ingredientNutrition": [
+      {
+        "kcal": 364,
+        "p": 10,
+        "c": 76,
+        "f": 1
+      },
+      {
+        "kcal": 52,
+        "p": 10.9,
+        "c": 0.7,
+        "f": 0.2
+      },
+      {
+        "kcal": 47,
+        "p": 3.4,
+        "c": 4.8,
+        "f": 1.5
+      },
+      {
+        "kcal": 67,
+        "p": 12,
+        "c": 4,
+        "f": 0.2
+      },
+      {
+        "kcal": 70,
+        "p": 0.6,
+        "c": 18.6,
+        "f": 0.2
+      },
+      {
+        "kcal": 0,
+        "p": 0,
+        "c": 0,
+        "f": 0
+      },
+      {
+        "kcal": 288,
+        "p": 0.1,
+        "c": 12.7,
+        "f": 0.1
+      }
     ],
-    [
-      "Pistácie",
-      "5 g"
+    "steps": [
+      "Múku, vaječný bielok a mlieko vyšľahaj na hladké redšie cesto. Nechaj ho 2 minúty postáť.",
+      "Nepriľnavú panvicu rozohrej na strednom ohni. Cesto rozlej v tenkej vrstve a opeč jednu palacinku z oboch strán; tuk nie je zahrnutý, preto použi kvalitnú nepriľnavú panvicu.",
+      "Tvaroh premiešaj s vanilkou a polovicou erytritolu.",
+      "Hurmikaki nakrájaj na malé kocky a krátko podus na panvici s lyžicou vody a zvyšným erytritolom, kým zmäkne a vytvorí hustejší rozvar.",
+      "Palacinku naplň tvarohovým krémom, prelož a podávaj s hurmikaki rozvarom."
     ],
-    [
-      "Erytritol",
-      "3 g"
-    ],
-    [
-      "Vanilka",
-      "1 g"
-    ]
-  ],
-  "ingredientNutrition": [
-    {
-      "kcal": 67,
-      "p": 12,
-      "c": 4,
-      "f": 0.2
+    "source": "SAVOR · vlastný recept",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 309,
+    "batchWeight": 309,
+    "photo": "Zatiaľ bez fotografie jedla. Doplní sa až po overení reálnej fotografie, ktorá zodpovedá receptu.",
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických výživových hodnôt surovín; pred označením za overené treba skontrolovať konkrétne značky a etikety.",
+    "nutritionExtras": {
+      "fiber": null,
+      "sugars": null,
+      "saturatedFat": null,
+      "salt": null,
+      "per100g": null,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "reviewFlags": [
+        "Makrá sú orientačné; overiť podľa použitých značiek surovín."
+      ],
+      "method": "Výpočet z gramáží a generických hodnôt na 100 g; bez konkrétnych etikiet značiek."
     },
-    {
-      "kcal": 59,
-      "p": 10.3,
-      "c": 3.6,
-      "f": 0.4
-    },
-    {
-      "kcal": 70,
-      "p": 0.6,
-      "c": 18.6,
-      "f": 0.2
-    },
-    {
-      "kcal": 562,
-      "p": 20.2,
-      "c": 27.2,
-      "f": 45.3
-    },
-    {
-      "kcal": 0,
-      "p": 0,
-      "c": 0,
-      "f": 0
-    },
-    {
-      "kcal": 288,
-      "p": 0.1,
-      "c": 12.7,
-      "f": 0.1
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Tenké palacinky plnené ľahkým vanilkovým cheesecake krémom a teplým hurmikaki rozvarom.",
+    "difficulty": "Jednoduché",
+    "tips": "",
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": false,
+      "note": "Zloženie závisí od použitých značiek a prípadných náhrad."
     }
-  ],
-  "steps": [
-    "Tvaroh premiešaj s jogurtom, vanilkou a erytritolom do jemného krému.",
-    "Hurmikaki nakrájaj na malé kocky alebo tenké plátky.",
-    "Pistácie nasekaj nadrobno, aby sa ich chuť rozložila v každom súste.",
-    "Do misky daj tvarohový základ, pridaj hurmikaki a posyp pistáciami."
-  ],
-  "source": "SAVOR · vlastný recept",
-  "yieldCount": 1,
-  "yieldUnit": "porcie",
-  "portionGrams": 259,
-  "batchWeight": 259,
-  "photo": "Zatiaľ bez fotografie jedla. Doplní sa až po overení reálnej fotografie, ktorá zodpovedá receptu.",
-  "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických výživových hodnôt surovín; pred označením za overené treba skontrolovať konkrétne značky a etikety.",
-  "nutritionExtras": {
-    "fiber": null,
-    "sugars": null,
-    "saturatedFat": null,
-    "salt": null,
-    "per100g": null,
-    "status": "estimated",
-    "coverage": 100,
-    "missingIngredients": [],
-    "reviewFlags": [
-      "Makrá sú orientačné; overiť podľa použitých značiek surovín."
-    ],
-    "method": "Výpočet z gramáží a generických hodnôt na 100 g; bez konkrétnych etikiet značiek."
   },
-  "isMealPrep": false,
-  "isSingleServe": true,
-  "about": "Krémová vanilkovo-tvarohová miska s hurmikaki a malým množstvom pistácií pre výraznú orieškovú chuť.",
-  "difficulty": "Jednoduché",
-  "tips": "",
-  "dietaryFlags": {
-    "vegetarian": true,
-    "vegan": false,
-    "verifiedAgainstIngredients": false,
-    "note": "Zloženie závisí od použitých značiek a prípadných náhrad."
-  }
-},
-{
-  "id": "mini-upside-down-persimmon-cake",
-  "name": "Mini Upside-Down Persimmon Cake",
-  "kcal": 189,
-  "p": 11.7,
-  "c": 34.3,
-  "f": 0.9,
-  "time": 25,
-  "tag": "Low Calorie",
-  "cats": [
-    "Sweet Treats",
-    "Single Serve",
-    "Breakfast",
-    "Dessert"
-  ],
-  "img": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 600 700%22%3E%3Crect width=%22600%22 height=%22700%22 fill=%22%23eee5da%22/%3E%3Ctext x=%22300%22 y=%22335%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2223%22 font-family=%22Georgia%22%3EFotografia sa doplni%3C/text%3E%3Ctext x=%22300%22 y=%22370%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2216%22 font-family=%22Arial%22%3Epo overeni realnej fotografie%3C/text%3E%3C/svg%3E",
-  "desc": "Malý obrátený koláčik s mäkkým vanilkovým cestom a vrstvou škoricového hurmikaki.",
-  "ingredients": [
-    [
-      "Hurmikaki",
-      "80 g"
+  {
+    "id": "pistachio-persimmon-bowl",
+    "name": "Pistachio Persimmon Bowl",
+    "kcal": 197,
+    "p": 21,
+    "c": 23,
+    "f": 2.9,
+    "time": 5,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sweet Treats",
+      "Single Serve",
+      "Breakfast",
+      "High Protein"
     ],
-    [
-      "Hladká múka",
-      "20 g"
+    "img": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 600 700%22%3E%3Crect width=%22600%22 height=%22700%22 fill=%22%23eee5da%22/%3E%3Ctext x=%22300%22 y=%22335%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2223%22 font-family=%22Georgia%22%3EFotografia sa doplni%3C/text%3E%3Ctext x=%22300%22 y=%22370%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2216%22 font-family=%22Arial%22%3Epo overeni realnej fotografie%3C/text%3E%3C/svg%3E",
+    "desc": "Krémová vanilkovo-tvarohová miska s hurmikaki a malým množstvom pistácií pre výraznú orieškovú chuť.",
+    "ingredients": [
+      [
+        "Odtučnený tvaroh",
+        "120 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "50 g"
+      ],
+      [
+        "Hurmikaki",
+        "80 g"
+      ],
+      [
+        "Pistácie",
+        "5 g"
+      ],
+      [
+        "Erytritol",
+        "3 g"
+      ],
+      [
+        "Vanilka",
+        "1 g"
+      ]
     ],
-    [
-      "Vaječný bielok",
-      "40 g"
+    "ingredientNutrition": [
+      {
+        "kcal": 67,
+        "p": 12,
+        "c": 4,
+        "f": 0.2
+      },
+      {
+        "kcal": 59,
+        "p": 10.3,
+        "c": 3.6,
+        "f": 0.4
+      },
+      {
+        "kcal": 70,
+        "p": 0.6,
+        "c": 18.6,
+        "f": 0.2
+      },
+      {
+        "kcal": 562,
+        "p": 20.2,
+        "c": 27.2,
+        "f": 45.3
+      },
+      {
+        "kcal": 0,
+        "p": 0,
+        "c": 0,
+        "f": 0
+      },
+      {
+        "kcal": 288,
+        "p": 0.1,
+        "c": 12.7,
+        "f": 0.1
+      }
     ],
-    [
-      "Grécky jogurt 0 %",
-      "40 g"
+    "steps": [
+      "Tvaroh premiešaj s jogurtom, vanilkou a erytritolom do jemného krému.",
+      "Hurmikaki nakrájaj na malé kocky alebo tenké plátky.",
+      "Pistácie nasekaj nadrobno, aby sa ich chuť rozložila v každom súste.",
+      "Do misky daj tvarohový základ, pridaj hurmikaki a posyp pistáciami."
     ],
-    [
-      "Mlieko 1,5 %",
-      "20 ml"
-    ],
-    [
-      "Prášok do pečiva",
-      "2 g"
-    ],
-    [
-      "Škorica",
-      "1 g"
-    ],
-    [
-      "Erytritol",
-      "3 g"
-    ],
-    [
-      "Vanilka",
-      "1 g"
-    ]
-  ],
-  "ingredientNutrition": [
-    {
-      "kcal": 70,
-      "p": 0.6,
-      "c": 18.6,
-      "f": 0.2
+    "source": "SAVOR · vlastný recept",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 259,
+    "batchWeight": 259,
+    "photo": "Zatiaľ bez fotografie jedla. Doplní sa až po overení reálnej fotografie, ktorá zodpovedá receptu.",
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických výživových hodnôt surovín; pred označením za overené treba skontrolovať konkrétne značky a etikety.",
+    "nutritionExtras": {
+      "fiber": null,
+      "sugars": null,
+      "saturatedFat": null,
+      "salt": null,
+      "per100g": null,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "reviewFlags": [
+        "Makrá sú orientačné; overiť podľa použitých značiek surovín."
+      ],
+      "method": "Výpočet z gramáží a generických hodnôt na 100 g; bez konkrétnych etikiet značiek."
     },
-    {
-      "kcal": 364,
-      "p": 10,
-      "c": 76,
-      "f": 1
-    },
-    {
-      "kcal": 52,
-      "p": 10.9,
-      "c": 0.7,
-      "f": 0.2
-    },
-    {
-      "kcal": 59,
-      "p": 10.3,
-      "c": 3.6,
-      "f": 0.4
-    },
-    {
-      "kcal": 47,
-      "p": 3.4,
-      "c": 4.8,
-      "f": 1.5
-    },
-    {
-      "kcal": 53,
-      "p": 0,
-      "c": 28,
-      "f": 0
-    },
-    {
-      "kcal": 247,
-      "p": 4,
-      "c": 81,
-      "f": 1.2
-    },
-    {
-      "kcal": 0,
-      "p": 0,
-      "c": 0,
-      "f": 0
-    },
-    {
-      "kcal": 288,
-      "p": 0.1,
-      "c": 12.7,
-      "f": 0.1
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Krémová vanilkovo-tvarohová miska s hurmikaki a malým množstvom pistácií pre výraznú orieškovú chuť.",
+    "difficulty": "Jednoduché",
+    "tips": "",
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": false,
+      "note": "Zloženie závisí od použitých značiek a prípadných náhrad."
     }
-  ],
-  "steps": [
-    "Rúru predhrej na 180 °C. Malú jednoporcovú zapekaciu formičku vylož papierom na pečenie.",
-    "Hurmikaki nakrájaj na tenké plátky a poukladaj na dno formičky. Posyp škoricou a trochou erytritolu.",
-    "Múku zmiešaj s práškom do pečiva. Pridaj bielok, jogurt, mlieko, vanilku a zvyšný erytritol; premiešaj len do spojenia.",
-    "Cesto opatrne rozotri na hurmikaki. Peč približne 16–20 minút, kým špajdľa zapichnutá do stredu vyjde bez surového cesta.",
-    "Nechaj 5 minút vychladnúť, uvoľni okraje a opatrne preklop na tanier tak, aby bolo hurmikaki navrchu."
-  ],
-  "source": "SAVOR · vlastný recept",
-  "yieldCount": 1,
-  "yieldUnit": "porcie",
-  "portionGrams": 207,
-  "batchWeight": 207,
-  "photo": "Zatiaľ bez fotografie jedla. Doplní sa až po overení reálnej fotografie, ktorá zodpovedá receptu.",
-  "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických výživových hodnôt surovín; pred označením za overené treba skontrolovať konkrétne značky a etikety.",
-  "nutritionExtras": {
-    "fiber": null,
-    "sugars": null,
-    "saturatedFat": null,
-    "salt": null,
-    "per100g": null,
-    "status": "estimated",
-    "coverage": 100,
-    "missingIngredients": [],
-    "reviewFlags": [
-      "Makrá sú orientačné; overiť podľa použitých značiek surovín."
-    ],
-    "method": "Výpočet z gramáží a generických hodnôt na 100 g; bez konkrétnych etikiet značiek."
   },
-  "isMealPrep": false,
-  "isSingleServe": true,
-  "about": "Malý obrátený koláčik s mäkkým vanilkovým cestom a vrstvou škoricového hurmikaki.",
-  "difficulty": "Jednoduché",
-  "tips": "",
-  "dietaryFlags": {
-    "vegetarian": true,
-    "vegan": false,
-    "verifiedAgainstIngredients": false,
-    "note": "Zloženie závisí od použitých značiek a prípadných náhrad."
-  }
-},
-{
-  "id": "vanilla-persimmon-chia-pudding",
-  "name": "Vanilla Persimmon Chia Pudding",
-  "kcal": 194,
-  "p": 11,
-  "c": 26.7,
-  "f": 5.5,
-  "time": 5,
-  "tag": "Low Calorie",
-  "cats": [
-    "Sweet Treats",
-    "Single Serve",
-    "Breakfast",
-    "Dessert"
-  ],
-  "img": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 600 700%22%3E%3Crect width=%22600%22 height=%22700%22 fill=%22%23eee5da%22/%3E%3Ctext x=%22300%22 y=%22335%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2223%22 font-family=%22Georgia%22%3EFotografia sa doplni%3C/text%3E%3Ctext x=%22300%22 y=%22370%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2216%22 font-family=%22Arial%22%3Epo overeni realnej fotografie%3C/text%3E%3C/svg%3E",
-  "desc": "Jemný vanilkový chia puding s ovocným hurmikaki pyré; ideálny pripraviť večer vopred.",
-  "ingredients": [
-    [
-      "Chia semienka",
-      "12 g"
+  {
+    "id": "mini-upside-down-persimmon-cake",
+    "name": "Mini Upside-Down Persimmon Cake",
+    "kcal": 189,
+    "p": 11.7,
+    "c": 34.3,
+    "f": 0.9,
+    "time": 25,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sweet Treats",
+      "Single Serve",
+      "Breakfast",
+      "Dessert"
     ],
-    [
-      "Mlieko 1,5 %",
-      "100 ml"
+    "img": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 600 700%22%3E%3Crect width=%22600%22 height=%22700%22 fill=%22%23eee5da%22/%3E%3Ctext x=%22300%22 y=%22335%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2223%22 font-family=%22Georgia%22%3EFotografia sa doplni%3C/text%3E%3Ctext x=%22300%22 y=%22370%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2216%22 font-family=%22Arial%22%3Epo overeni realnej fotografie%3C/text%3E%3C/svg%3E",
+    "desc": "Malý obrátený koláčik s mäkkým vanilkovým cestom a vrstvou škoricového hurmikaki.",
+    "ingredients": [
+      [
+        "Hurmikaki",
+        "80 g"
+      ],
+      [
+        "Hladká múka",
+        "20 g"
+      ],
+      [
+        "Vaječný bielok",
+        "40 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "40 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "20 ml"
+      ],
+      [
+        "Prášok do pečiva",
+        "2 g"
+      ],
+      [
+        "Škorica",
+        "1 g"
+      ],
+      [
+        "Erytritol",
+        "3 g"
+      ],
+      [
+        "Vanilka",
+        "1 g"
+      ]
     ],
-    [
-      "Grécky jogurt 0 %",
-      "50 g"
+    "ingredientNutrition": [
+      {
+        "kcal": 70,
+        "p": 0.6,
+        "c": 18.6,
+        "f": 0.2
+      },
+      {
+        "kcal": 364,
+        "p": 10,
+        "c": 76,
+        "f": 1
+      },
+      {
+        "kcal": 52,
+        "p": 10.9,
+        "c": 0.7,
+        "f": 0.2
+      },
+      {
+        "kcal": 59,
+        "p": 10.3,
+        "c": 3.6,
+        "f": 0.4
+      },
+      {
+        "kcal": 47,
+        "p": 3.4,
+        "c": 4.8,
+        "f": 1.5
+      },
+      {
+        "kcal": 53,
+        "p": 0,
+        "c": 28,
+        "f": 0
+      },
+      {
+        "kcal": 247,
+        "p": 4,
+        "c": 81,
+        "f": 1.2
+      },
+      {
+        "kcal": 0,
+        "p": 0,
+        "c": 0,
+        "f": 0
+      },
+      {
+        "kcal": 288,
+        "p": 0.1,
+        "c": 12.7,
+        "f": 0.1
+      }
     ],
-    [
-      "Hurmikaki",
-      "80 g"
+    "steps": [
+      "Rúru predhrej na 180 °C. Malú jednoporcovú zapekaciu formičku vylož papierom na pečenie.",
+      "Hurmikaki nakrájaj na tenké plátky a poukladaj na dno formičky. Posyp škoricou a trochou erytritolu.",
+      "Múku zmiešaj s práškom do pečiva. Pridaj bielok, jogurt, mlieko, vanilku a zvyšný erytritol; premiešaj len do spojenia.",
+      "Cesto opatrne rozotri na hurmikaki. Peč približne 16–20 minút, kým špajdľa zapichnutá do stredu vyjde bez surového cesta.",
+      "Nechaj 5 minút vychladnúť, uvoľni okraje a opatrne preklop na tanier tak, aby bolo hurmikaki navrchu."
     ],
-    [
-      "Erytritol",
-      "3 g"
-    ],
-    [
-      "Vanilka",
-      "1 g"
-    ]
-  ],
-  "ingredientNutrition": [
-    {
-      "kcal": 486,
-      "p": 16.5,
-      "c": 42.1,
-      "f": 30.7
+    "source": "SAVOR · vlastný recept",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 207,
+    "batchWeight": 207,
+    "photo": "Zatiaľ bez fotografie jedla. Doplní sa až po overení reálnej fotografie, ktorá zodpovedá receptu.",
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických výživových hodnôt surovín; pred označením za overené treba skontrolovať konkrétne značky a etikety.",
+    "nutritionExtras": {
+      "fiber": null,
+      "sugars": null,
+      "saturatedFat": null,
+      "salt": null,
+      "per100g": null,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "reviewFlags": [
+        "Makrá sú orientačné; overiť podľa použitých značiek surovín."
+      ],
+      "method": "Výpočet z gramáží a generických hodnôt na 100 g; bez konkrétnych etikiet značiek."
     },
-    {
-      "kcal": 47,
-      "p": 3.4,
-      "c": 4.8,
-      "f": 1.5
-    },
-    {
-      "kcal": 59,
-      "p": 10.3,
-      "c": 3.6,
-      "f": 0.4
-    },
-    {
-      "kcal": 70,
-      "p": 0.6,
-      "c": 18.6,
-      "f": 0.2
-    },
-    {
-      "kcal": 0,
-      "p": 0,
-      "c": 0,
-      "f": 0
-    },
-    {
-      "kcal": 288,
-      "p": 0.1,
-      "c": 12.7,
-      "f": 0.1
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Malý obrátený koláčik s mäkkým vanilkovým cestom a vrstvou škoricového hurmikaki.",
+    "difficulty": "Jednoduché",
+    "tips": "",
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": false,
+      "note": "Zloženie závisí od použitých značiek a prípadných náhrad."
     }
-  ],
-  "steps": [
-    "Chia semienka premiešaj s mliekom, vanilkou a erytritolom. Po 5 minútach zmes znovu premiešaj, aby sa semienka nezlepili do hrudiek.",
-    "Pohár prikry a nechaj v chladničke aspoň 3 hodiny, ideálne cez noc. Puding má byť hustý; ak je po odstátí príliš tuhý, premiešaj ho s lyžicou vody.",
-    "Hurmikaki rozmixuj na hladké pyré.",
-    "Do pohára navrstvi chia puding, grécky jogurt a hurmikaki pyré. Podávaj vychladené."
-  ],
-  "source": "SAVOR · vlastný recept",
-  "yieldCount": 1,
-  "yieldUnit": "porcie",
-  "portionGrams": 246,
-  "batchWeight": 246,
-  "photo": "Zatiaľ bez fotografie jedla. Doplní sa až po overení reálnej fotografie, ktorá zodpovedá receptu.",
-  "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických výživových hodnôt surovín; pred označením za overené treba skontrolovať konkrétne značky a etikety.",
-  "nutritionExtras": {
-    "fiber": null,
-    "sugars": null,
-    "saturatedFat": null,
-    "salt": null,
-    "per100g": null,
-    "status": "estimated",
-    "coverage": 100,
-    "missingIngredients": [],
-    "reviewFlags": [
-      "Makrá sú orientačné; overiť podľa použitých značiek surovín."
-    ],
-    "method": "Výpočet z gramáží a generických hodnôt na 100 g; bez konkrétnych etikiet značiek."
   },
-  "isMealPrep": false,
-  "isSingleServe": true,
-  "about": "Jemný vanilkový chia puding s ovocným hurmikaki pyré; ideálny pripraviť večer vopred.",
-  "difficulty": "Jednoduché",
-  "tips": "",
-  "dietaryFlags": {
-    "vegetarian": true,
-    "vegan": false,
-    "verifiedAgainstIngredients": false,
-    "note": "Zloženie závisí od použitých značiek a prípadných náhrad."
+  {
+    "id": "vanilla-persimmon-chia-pudding",
+    "name": "Vanilla Persimmon Chia Pudding",
+    "kcal": 194,
+    "p": 11,
+    "c": 26.7,
+    "f": 5.5,
+    "time": 5,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sweet Treats",
+      "Single Serve",
+      "Breakfast",
+      "Dessert"
+    ],
+    "img": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 600 700%22%3E%3Crect width=%22600%22 height=%22700%22 fill=%22%23eee5da%22/%3E%3Ctext x=%22300%22 y=%22335%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2223%22 font-family=%22Georgia%22%3EFotografia sa doplni%3C/text%3E%3Ctext x=%22300%22 y=%22370%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2216%22 font-family=%22Arial%22%3Epo overeni realnej fotografie%3C/text%3E%3C/svg%3E",
+    "desc": "Jemný vanilkový chia puding s ovocným hurmikaki pyré; ideálny pripraviť večer vopred.",
+    "ingredients": [
+      [
+        "Chia semienka",
+        "12 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "100 ml"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "50 g"
+      ],
+      [
+        "Hurmikaki",
+        "80 g"
+      ],
+      [
+        "Erytritol",
+        "3 g"
+      ],
+      [
+        "Vanilka",
+        "1 g"
+      ]
+    ],
+    "ingredientNutrition": [
+      {
+        "kcal": 486,
+        "p": 16.5,
+        "c": 42.1,
+        "f": 30.7
+      },
+      {
+        "kcal": 47,
+        "p": 3.4,
+        "c": 4.8,
+        "f": 1.5
+      },
+      {
+        "kcal": 59,
+        "p": 10.3,
+        "c": 3.6,
+        "f": 0.4
+      },
+      {
+        "kcal": 70,
+        "p": 0.6,
+        "c": 18.6,
+        "f": 0.2
+      },
+      {
+        "kcal": 0,
+        "p": 0,
+        "c": 0,
+        "f": 0
+      },
+      {
+        "kcal": 288,
+        "p": 0.1,
+        "c": 12.7,
+        "f": 0.1
+      }
+    ],
+    "steps": [
+      "Chia semienka premiešaj s mliekom, vanilkou a erytritolom. Po 5 minútach zmes znovu premiešaj, aby sa semienka nezlepili do hrudiek.",
+      "Pohár prikry a nechaj v chladničke aspoň 3 hodiny, ideálne cez noc. Puding má byť hustý; ak je po odstátí príliš tuhý, premiešaj ho s lyžicou vody.",
+      "Hurmikaki rozmixuj na hladké pyré.",
+      "Do pohára navrstvi chia puding, grécky jogurt a hurmikaki pyré. Podávaj vychladené."
+    ],
+    "source": "SAVOR · vlastný recept",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 246,
+    "batchWeight": 246,
+    "photo": "Zatiaľ bez fotografie jedla. Doplní sa až po overení reálnej fotografie, ktorá zodpovedá receptu.",
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických výživových hodnôt surovín; pred označením za overené treba skontrolovať konkrétne značky a etikety.",
+    "nutritionExtras": {
+      "fiber": null,
+      "sugars": null,
+      "saturatedFat": null,
+      "salt": null,
+      "per100g": null,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "reviewFlags": [
+        "Makrá sú orientačné; overiť podľa použitých značiek surovín."
+      ],
+      "method": "Výpočet z gramáží a generických hodnôt na 100 g; bez konkrétnych etikiet značiek."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Jemný vanilkový chia puding s ovocným hurmikaki pyré; ideálny pripraviť večer vopred.",
+    "difficulty": "Jednoduché",
+    "tips": "",
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": false,
+      "note": "Zloženie závisí od použitých značiek a prípadných náhrad."
+    }
   }
-}
 ]
