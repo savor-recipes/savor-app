@@ -127,9 +127,9 @@ function getEditorRecipe() {
     if(parts.length<2 || !parts[0].trim() || !parts.slice(1).join("|").trim()) throw new Error("Each ingredient must use: name | amount");
     return [parts[0].trim(),parts.slice(1).join("|").trim()];
   });
+  const existing=getRecipes().find(item=>item.id===id) || {};
   const steps=val("savorRecipeSteps").split("\n").map(x=>x.trim()).filter(Boolean);
   if(!ingredients.length || !steps.length) throw new Error("Add at least one ingredient and one method step.");
-  const existing=getRecipes().find(item=>item.id===id) || {};
   return {
     ...existing, id, name, desc:val("savorRecipeDesc"), about:val("savorRecipeDesc"),
     kcal:Number(val("savorRecipeKcal"))||0, p:Number(val("savorRecipeProtein"))||0,
