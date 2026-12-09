@@ -9,6 +9,7 @@ let db = null;
 let storage = null;
 let currentUser = null;
 let isAdmin = false;
+let adminCheckError = null;
 let panel = null;
 let cloudRecipes = [];
 
@@ -308,7 +309,11 @@ function renderPanel() {
   }
   const account=escapeHtml(currentUser.email||"Google account");
   if (!isAdmin) {
-    root.innerHTML=`<p style="margin:0;color:var(--muted,#887b75);font-size:13px">Signed in as</p><p style="font-weight:600;overflow-wrap:anywhere">${account}</p><div style="padding:14px;border-radius:16px;background:rgba(190,130,90,.12)"><b>Admin access not granted</b><p style="margin:6px 0 0;font-size:13px">This account is signed in, but it is not listed as a SAVOR administrator.</p></div><button id="savorGoogleSignOut" style="margin-top:18px;padding:12px 18px;border:1px solid var(--line,#eadfda);border-radius:999px;background:transparent;color:inherit;cursor:pointer">Sign out</button>`;
+    const uid=escapeHtml(currentUser.uid||"Unavailable");
+    const diagnostic=adminCheckError
+      ? `Firestore verification error: ${escapeHtml(adminCheckError)}. Check the Firestore rules for read access to this user's own admins document.`
+      : `No admin record with role="admin" was found at admins/${uid} in project ${escapeHtml(config.projectId)} (default Firestore database).`;
+    root.innerHTML=`<p style="margin:0;color:var(--muted,#887b75);font-size:13px">Signed in as</p><p style="font-weight:600;overflow-wrap:anywhere">${account}</p><div style="padding:14px;border-radius:16px;background:rgba(190,130,90,.12)"><b>Admin access not granted</b><p style="margin:6px 0 0;font-size:13px">${diagnostic}</p><p style="margin:8px 0 0;font-size:12px;overflow-wrap:anywhere">Firebase UID: ${uid}</p></div><button id="savorGoogleSignOut" style="margin-top:18px;padding:12px 18px;border:1px solid var(--line,#eadfda);border-radius:999px;background:transparent;color:inherit;cursor:pointer">Sign out</button>`;
     root.querySelector("#savorGoogleSignOut").addEventListener("click",()=>signOut(auth));
     return;
   }
@@ -322,10 +327,13 @@ if (config) {
     auth=getAuth(app); db=getFirestore(app); storage=getStorage(app);
     await loadCloudRecipes();
     onAuthStateChanged(auth,async user=>{
-      currentUser=user; isAdmin=false;
+      currentUser=user; isAdmin=false; adminCheckError=null;
       if(user) {
         try { const adminDoc=await getDoc(doc(db,"admins",user.uid)); isAdmin=adminDoc.exists()&&adminDoc.data()?.role==="admin"; }
-        catch(error) { console.error("SAVOR admin verification failed:",error); }
+        catch(error) {
+          adminCheckError=error?.code ? `${error.code}: ${error.message||"Unable to read admin record"}` : (error?.message||"Unable to read admin record");
+          console.error("SAVOR admin verification failed:",error);
+        }
       }
       await loadCloudRecipes();
       window.SAVOR_AUTH_STATE={signedIn:!!currentUser,isAdmin,email:currentUser?.email||null};
