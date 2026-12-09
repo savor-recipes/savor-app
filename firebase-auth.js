@@ -12,6 +12,7 @@ let isAdmin = false;
 let adminCheckError = null;
 let panel = null;
 let cloudRecipes = [];
+let staticRecipes = [];
 let selectedRecipeId = null;
 
 const escapeHtml = value => String(value ?? "").replace(/[&<>"']/g, ch => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[ch]));
@@ -40,6 +41,18 @@ function ensurePanel() {
 function closePanel() { if (panel) panel.style.display = "none"; }
 function showPanel() { ensurePanel().style.display = "flex"; renderPanel(); }
 
+async function loadStaticRecipes() {
+  try {
+    const response=await fetch("./recipes.json?admin="+Date.now(),{cache:"no-store"});
+    if(!response.ok) throw new Error("Recipe library HTTP "+response.status);
+    const data=await response.json();
+    if(Array.isArray(data)) staticRecipes=data;
+  } catch(error) {
+    console.error("SAVOR static recipe library could not be loaded:",error);
+    staticRecipes=Array.isArray(getRecipes())?getRecipes():[];
+  }
+}
+
 async function loadCloudRecipes() {
   if (!db) return;
   try {
@@ -53,7 +66,7 @@ async function loadCloudRecipes() {
 }
 
 function getAvailableRecipes() {
-  const combined=[...getRecipes(),...cloudRecipes];
+  const combined=[...getRecipes(),...staticRecipes,...cloudRecipes];
   const byId=new Map();
   combined.forEach(recipe=>{
     if(!recipe?.id || recipe.deleted)return;
@@ -242,17 +255,20 @@ function updateNutritionPreview() {
     box.textContent=n ? `${n.kcal} kcal · B ${n.p} g · S ${n.c} g · T ${n.f} g / porcia` : "Pre automatický výpočet doplň výživové údaje ku každej surovine a množstvo v g alebo kg. Inak zostanú zachované doterajšie hodnoty.";
   } catch(error) { box.textContent=error.message; }
 }
-function bindEditor() {
+async function bindEditor() {
   const root = panel.querySelector("#savorAuthContent");
   const search=root.querySelector("#savorRecipeSearch");
   const results=root.querySelector("#savorRecipeResults");
-  refreshRecipeSelect();
   search.addEventListener("input",()=>refreshRecipeSelect(search.value));
+  await loadStaticRecipes();
+  refreshRecipeSelect(search.value);
   results.addEventListener("click",event=>{
     const button=event.target.closest("[data-recipe-id]");
     if(button)loadRecipeIntoEditor(button.dataset.recipeId);
   });
-  root.querySelector("#savorLoadRecipe").addEventListener("click",()=>{
+  root.querySelector("#savorLoadRecipe").addEventListener("click",async()=>{
+    await loadStaticRecipes();
+    await loadCloudRecipes();
     const query=search.value.trim();
     const matches=recipeOptions(query);
     if(selectedRecipeId && (!query || matches.some(item=>String(item.id)===String(selectedRecipeId)))) {
