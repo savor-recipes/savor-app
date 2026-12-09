@@ -48377,5 +48377,126 @@
       "verifiedAgainstIngredients": false,
       "note": "Zloženie závisí od použitých značiek a prípadných náhrad."
     }
+  },
+  {
+    "id": "savor-pistachio-vanilla-stuffed-syrniki",
+    "name": "Plnené pistáciovo-vanilkové syrniki s jemným krémom",
+    "kcal": 250,
+    "p": 21,
+    "c": 26,
+    "f": 6,
+    "time": 30,
+    "tag": "Low Calorie",
+    "cats": [
+      "Raňajky",
+      "Sladké",
+      "Low Calorie",
+      "High Protein",
+      "Single Serve",
+      "Syrniki"
+    ],
+    "desc": "Tri jemné tvarohové syrniky s pistáciovo-vanilkovou náplňou, podávané na ľahkom vanilkovom kréme.",
+    "ingredients": [
+      [
+        "Nízkotučný jemný tvaroh",
+        "100 g"
+      ],
+      [
+        "Vaječný bielok",
+        "30 g"
+      ],
+      [
+        "Hladká múka",
+        "20 g"
+      ],
+      [
+        "Krupica",
+        "5 g"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "malá štipka"
+      ],
+      [
+        "Nízkotučný jemný tvaroh – do náplne",
+        "25 g"
+      ],
+      [
+        "100 % pistáciová pasta – do náplne",
+        "5 g"
+      ],
+      [
+        "Grécky jogurt 0 % – na krém",
+        "20 g"
+      ],
+      [
+        "100 % pistáciová pasta – na krém",
+        "1 g"
+      ],
+      [
+        "Nasekané pistácie",
+        "3 g"
+      ]
+    ],
+    "steps": [
+      "Najprv priprav cesto. V miske premiešaj 100 g tvarohu s vaječným bielkom, sladidlom, vanilkou a štipkou soli. Prisyp múku a krupicu a miešaj, kým vznikne husté, mierne lepkavé cesto. Nechaj ho 10–15 minút odpočívať, aby krupica nasiakla vlhkosť.",
+      "Priprav náplň: 25 g tvarohu vymiešaj s 5 g pistáciovej pasty a trochou sladidla. Má byť hustá a držať tvar. Ak je riedka, odlož ju na 10 minút do chladničky.",
+      "Cesto rozdeľ na tri rovnaké časti. Ruky si jemne navlhči vodou. Každú časť roztlač na dlani na hrubšiu placku. Do stredu daj tretinu náplne, okraje cesta vytiahni nahor a dôkladne ich spoj nad náplňou, aby nikde nepresakovala. Otoč spojom nadol a jemne vytvaruj syrnik.",
+      "Rozohrej kvalitnú nepriľnavú panvicu na nízkej až stredne nízkej teplote. Syrniky polož spojom nadol a opekaj približne 3–4 minúty. Opatrne ich otoč širokou obracačkou a opekaj ďalšie 3–4 minúty. Panvicu prikry pokrievkou a nechaj ich ešte 2–3 minúty dôjsť, aby sa prepieklo aj cesto okolo náplne. Ak rýchlo tmavnú, zníž teplotu.",
+      "Na servírovací krém premiešaj 20 g gréckeho jogurtu 0 % s 1 g pistáciovej pasty, vanilkou a sladidlom. Krém rozotri na tanieri.",
+      "Na krém polož tri teplé syrniky. Posyp ich 3 g nasekaných pistácií. Jeden syrnik rozkroj, aby bola viditeľná pistáciovo-vanilková náplň."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "porcia (3 plnené syrniky)",
+    "portionGrams": 209,
+    "batchWeight": 209,
+    "source": "SAVOR – vlastný recept",
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží; zahŕňa náplň, jogurtový krém aj pistácie. Hodnoty sa môžu líšiť podľa značky tvarohu, jogurtu a pistáciovej pasty.",
+    "img": "https://images.openai.com/static-rsc-4/f_8lgHC2hKSr3GVbHlai1KJc-KOfpwRfd-a_oMgrcEmh_oBvZxSzPhLk6ISBhIT1ZtdEqnYpMC5y64yCG3zarTAzPWHsInqS8cNS8suo9Ylkdntz9aDvU-tqyZEyezStg2kYhcS0XlV6lzfa3-qpQiWHaOWOY5DdY_rumnq2noRwEOCjNStb-lEtjvaASgUQ?purpose=inline",
+    "photo": "Fotografia dodaná používateľkou; zobrazuje syrniky s krémom na tanieri.",
+    "sourceUrl": "",
+    "nutritionExtras": {
+      "fiber": 1.1,
+      "sugars": 4.5,
+      "saturatedFat": 1.8,
+      "salt": 0.45,
+      "per100g": {
+        "fiber": 0.53,
+        "sugars": 2.15,
+        "saturatedFat": 0.86,
+        "salt": 0.22
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z gramáží a generických hodnôt surovín; skontrolovať podľa konkrétnych etikiet.",
+      "reviewFlags": [
+        "Výživové hodnoty treba pred finálnym označením overiť podľa konkrétneho tvarohu, jogurtu a pistáciovej pasty."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Automatická kontrola názvov ingrediencií; overiť etikety použitých výrobkov."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Tri jemné tvarohové syrniky s pistáciovo-vanilkovou náplňou a ľahkým krémom na servírovanie.",
+    "difficulty": "Stredné",
+    "cookTime": 10,
+    "prepTime": 20,
+    "timeSplitStatus": "odhad podľa postupu",
+    "tips": "Cesto nepreplňuj, inak sa pri otáčaní môže otvoriť. Opekaj pomaly a vždy najprv polož syrnik spojom nadol.",
+    "variations": "Pistáciovú pastu nezvyšuj bez nového prepočtu kalórií; je energeticky koncentrovaná.",
+    "storage": "Najlepšie chutia čerstvé. Zvyšné vychladnuté syrniky uchovaj v uzavretej nádobe v chladničke do 2 dní."
   }
 ]
