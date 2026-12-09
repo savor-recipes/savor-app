@@ -204,6 +204,8 @@ if (config) {
         try { const adminDoc=await getDoc(doc(db,"admins",user.uid)); isAdmin=adminDoc.exists()&&adminDoc.data()?.role==="admin"; }
         catch(error) { console.error("SAVOR admin verification failed:",error); }
       }
+      await loadCloudRecipes();
+      if(window.SAVOR_APPLY_CLOUD_RECIPES)window.SAVOR_APPLY_CLOUD_RECIPES();
       window.SAVOR_AUTH_STATE={signedIn:!!currentUser,isAdmin,email:currentUser?.email||null};
       const profile=document.querySelector("#profileBtn");
       if(profile){profile.textContent=isAdmin?"✧":"♡";profile.setAttribute("aria-label",isAdmin?"Author Mode":"Profile");}
