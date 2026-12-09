@@ -110,6 +110,9 @@ function fillEditor(recipe) {
     savorRecipeSteps: (recipe?.steps || []).join("\n")
   };
   Object.entries(values).forEach(([id,value]) => { const el=root.querySelector("#"+id); if(el)el.value=value; });
+  const idField=root.querySelector("#savorRecipeId");
+  idField.readOnly=!!recipe?.id;
+  idField.title=recipe?.id ? "ID existujúceho receptu je uzamknuté, aby sa omylom nevytvorila jeho kópia." : "";
   updateNutritionPreview();
   root.querySelector("#savorEditorStatus").textContent = recipe ? "Načítaný recept: " + recipe.name : "Pripravený nový recept.";
 }
@@ -173,7 +176,10 @@ function getEditorRecipe() {
   const id=val("savorRecipeId").toLowerCase().replace(/[^a-z0-9-]+/g,"-").replace(/^-+|-+$/g,"");
   const name=val("savorRecipeName");
   if(!id || !name) throw new Error("Vyplň ID aj názov receptu.");
-  const existing=getRecipes().find(item=>item.id===id) || {};
+  const idField=root.querySelector("#savorRecipeId");
+  const originalId=idField.readOnly ? idField.value.trim() : id;
+  if(idField.readOnly && id!==originalId) throw new Error("ID existujúceho receptu sa nedá meniť. Vytvor nový recept, ak potrebuješ nové ID.");
+  const existing=getRecipes().find(item=>item.id===originalId) || {};
   const rows=readIngredientRows();
   const ingredients=rows.map(x=>[x.name,x.amount]);
   const ingredientNutrition=rows.map(x=>x.nutrition);
