@@ -47305,7 +47305,7 @@
       "Breakfast",
       "High Protein"
     ],
-    "img": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 600 700%22%3E%3Crect width=%22600%22 height=%22700%22 fill=%22%23eee5da%22/%3E%3Ctext x=%22300%22 y=%22335%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2223%22 font-family=%22Georgia%22%3EFotografia sa doplni%3C/text%3E%3Ctext x=%22300%22 y=%22370%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2216%22 font-family=%22Arial%22%3Epo overeni realnej fotografie%3C/text%3E%3C/svg%3E",
+    "img": "https://images.openai.com/static-rsc-4/FWvM5u60rTOJbXPljDQ1bYwfWKBZBIyZvndXROHwQME8SElF28D_mrd9_-DMih0cR8aUF4gmuba484_ct2jWePRrVbIjNd_FiQsts-NDkGyQGYWtIlCiVITuct5PG6fKOZVrOrW3NSb6wNJ2QRsyFeTh6ksK_moueL5KdWiXnn8?purpose=inline",
     "desc": "Voňavý francúzsky toast s teplým škoricovým hurmikaki a jemným vanilkovým tvarohovým krémom.",
     "ingredients": [
       [
@@ -47413,7 +47413,7 @@
     "yieldUnit": "porcie",
     "portionGrams": 290,
     "batchWeight": 290,
-    "photo": "Zatiaľ bez fotografie jedla. Doplní sa až po overení reálnej fotografie, ktorá zodpovedá receptu.",
+    "photo": "Fotografia dodaná používateľkou; priradená ku konkrétnemu receptu podľa jej výberu.",
     "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických výživových hodnôt surovín; pred označením za overené treba skontrolovať konkrétne značky a etikety.",
     "nutritionExtras": {
       "fiber": null,
@@ -47457,7 +47457,7 @@
       "Dessert",
       "High Protein"
     ],
-    "img": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 600 700%22%3E%3Crect width=%22600%22 height=%22700%22 fill=%22%23eee5da%22/%3E%3Ctext x=%22300%22 y=%22335%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2223%22 font-family=%22Georgia%22%3EFotografia sa doplni%3C/text%3E%3Ctext x=%22300%22 y=%22370%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2216%22 font-family=%22Arial%22%3Epo overeni realnej fotografie%3C/text%3E%3C/svg%3E",
+    "img": "https://images.openai.com/static-rsc-4/vENVbuaLTm9H5ZHqHDqOipf0sIaxiPPci30Ww_7GKj6Dg1-lUNNcIqkGtM-N1vWALKsfUn-qwQdpQL-_2W6FGlD-P661S2GxA0Pw-Fzx9QflDu7LUG1lB9yxF4tIy9dKIs2JHkktU327gL9WpveCpJmaihIKxbL3XLo_SDk138?purpose=inline",
     "desc": "Vrstvený pohár s ľahkým tvarohovo-jogurtovým krémom, ovocným hurmikaki pyré a jemným sušienkovým crumble.",
     "ingredients": [
       [
@@ -47545,7 +47545,7 @@
     "yieldUnit": "porcie",
     "portionGrams": 273,
     "batchWeight": 273,
-    "photo": "Zatiaľ bez fotografie jedla. Doplní sa až po overení reálnej fotografie, ktorá zodpovedá receptu.",
+    "photo": "Fotografia dodaná používateľkou; priradená ku konkrétnemu receptu podľa jej výberu.",
     "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických výživových hodnôt surovín; pred označením za overené treba skontrolovať konkrétne značky a etikety.",
     "nutritionExtras": {
       "fiber": null,
@@ -47588,7 +47588,7 @@
       "Breakfast",
       "High Protein"
     ],
-    "img": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 600 700%22%3E%3Crect width=%22600%22 height=%22700%22 fill=%22%23eee5da%22/%3E%3Ctext x=%22300%22 y=%22335%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2223%22 font-family=%22Georgia%22%3EFotografia sa doplni%3C/text%3E%3Ctext x=%22300%22 y=%22370%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2216%22 font-family=%22Arial%22%3Epo overeni realnej fotografie%3C/text%3E%3C/svg%3E",
+    "img": "https://images.openai.com/static-rsc-4/ovsgcxNl1W7W7u70MmDYr1yh2bCOuU0ccUz4oEGflyVBXWDCGZL7wyYAU0PjkDPoFOIg7OZyZfzyFXdo9GiSj2xiO7wNUYRFzJCGwFNbRuBImxixOvnUk7uUQn_kI9vzlI4jRd0JnsOyJBDcV93kg8QfNyAKHIGMBhZdDW9HYsU?purpose=inline",
     "desc": "Malá porcia pečenej ovsenej kaše s hurmikaki, škoricou a jemnou jogurtovou vrstvou.",
     "ingredients": [
       [
@@ -47696,7 +47696,7 @@
     "yieldUnit": "porcie",
     "portionGrams": 237,
     "batchWeight": 237,
-    "photo": "Zatiaľ bez fotografie jedla. Doplní sa až po overení reálnej fotografie, ktorá zodpovedá receptu.",
+    "photo": "Fotografia dodaná používateľkou; priradená ku konkrétnemu receptu podľa jej výberu.",
     "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických výživových hodnôt surovín; pred označením za overené treba skontrolovať konkrétne značky a etikety.",
     "nutritionExtras": {
       "fiber": null,
@@ -47739,7 +47739,7 @@
       "Dessert",
       "High Protein"
     ],
-    "img": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 600 700%22%3E%3Crect width=%22600%22 height=%22700%22 fill=%22%23eee5da%22/%3E%3Ctext x=%22300%22 y=%22335%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2223%22 font-family=%22Georgia%22%3EFotografia sa doplni%3C/text%3E%3Ctext x=%22300%22 y=%22370%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2216%22 font-family=%22Arial%22%3Epo overeni realnej fotografie%3C/text%3E%3C/svg%3E",
+    "img": "https://images.openai.com/static-rsc-4/IAsZkpo2-sZk08s6uJ1F7CyJx7XybIIpvIQ_eo63RGU2h3thywNmgv0l1rnry6RX6TKlFrXp5-hR8_xcufblhXzYu5HxcLhcc27fRY-c7_XXVqFOiVofHWGupOsRTcG52jRjIiJjjLjKGT_24W0HPrtVgA1k2OODJitA8TlHBzr8Owlc7au1xQ3M08oaVtuJ?purpose=inline",
     "desc": "Rýchly čokoládový mousse z dozretého hurmikaki a kakaa s malou porciou tvarohu pre krémovejšiu textúru.",
     "ingredients": [
       [
@@ -47827,7 +47827,7 @@
     "yieldUnit": "porcie",
     "portionGrams": 222,
     "batchWeight": 222,
-    "photo": "Zatiaľ bez fotografie jedla. Doplní sa až po overení reálnej fotografie, ktorá zodpovedá receptu.",
+    "photo": "Fotografia dodaná používateľkou; priradená ku konkrétnemu receptu podľa jej výberu.",
     "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických výživových hodnôt surovín; pred označením za overené treba skontrolovať konkrétne značky a etikety.",
     "nutritionExtras": {
       "fiber": null,
@@ -47871,7 +47871,7 @@
       "Dessert",
       "High Protein"
     ],
-    "img": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 600 700%22%3E%3Crect width=%22600%22 height=%22700%22 fill=%22%23eee5da%22/%3E%3Ctext x=%22300%22 y=%22335%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2223%22 font-family=%22Georgia%22%3EFotografia sa doplni%3C/text%3E%3Ctext x=%22300%22 y=%22370%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2216%22 font-family=%22Arial%22%3Epo overeni realnej fotografie%3C/text%3E%3C/svg%3E",
+    "img": "https://images.openai.com/static-rsc-4/fMR90KKesgJiBlK2Mv26rY_lZP8OS0mr6q9SeJp3RPJ9Rzvw0GPSL2ET3iWRfM0a8pUKcqxKGaXyMXBHc3-NK6FZDd4XANTfLDdlK04qJi6BmKyLfFp8pl_acUZ9quTWHG93OqyWCFxQ_udEnXMpSFsUx333lYG9i7kfoSKDjDg?purpose=inline",
     "desc": "Tenké palacinky plnené ľahkým vanilkovým cheesecake krémom a teplým hurmikaki rozvarom.",
     "ingredients": [
       [
@@ -47959,7 +47959,7 @@
     "yieldUnit": "porcie",
     "portionGrams": 309,
     "batchWeight": 309,
-    "photo": "Zatiaľ bez fotografie jedla. Doplní sa až po overení reálnej fotografie, ktorá zodpovedá receptu.",
+    "photo": "Fotografia dodaná používateľkou; priradená ku konkrétnemu receptu podľa jej výberu.",
     "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických výživových hodnôt surovín; pred označením za overené treba skontrolovať konkrétne značky a etikety.",
     "nutritionExtras": {
       "fiber": null,
@@ -48002,7 +48002,7 @@
       "Breakfast",
       "High Protein"
     ],
-    "img": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 600 700%22%3E%3Crect width=%22600%22 height=%22700%22 fill=%22%23eee5da%22/%3E%3Ctext x=%22300%22 y=%22335%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2223%22 font-family=%22Georgia%22%3EFotografia sa doplni%3C/text%3E%3Ctext x=%22300%22 y=%22370%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2216%22 font-family=%22Arial%22%3Epo overeni realnej fotografie%3C/text%3E%3C/svg%3E",
+    "img": "https://images.openai.com/static-rsc-4/ZXAvL6aE4VWA9xO7sAISGYvphDpo-41T-Igkg7P7RzcNcMSfEK4rIgCyx02Vi6I5VcB7H4sQ78Zav5OJBHPJ5x0gjA5Eitaj_M_V9ksf8SXcsUhh3sCCsvrNhMNUeMMLFAsKp5Sib5MKK89-O_NYEGQw5jNEOuZAyEkuYVA0ZEs?purpose=inline",
     "desc": "Krémová vanilkovo-tvarohová miska s hurmikaki a malým množstvom pistácií pre výraznú orieškovú chuť.",
     "ingredients": [
       [
@@ -48079,7 +48079,7 @@
     "yieldUnit": "porcie",
     "portionGrams": 259,
     "batchWeight": 259,
-    "photo": "Zatiaľ bez fotografie jedla. Doplní sa až po overení reálnej fotografie, ktorá zodpovedá receptu.",
+    "photo": "Fotografia dodaná používateľkou; priradená ku konkrétnemu receptu podľa jej výberu.",
     "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických výživových hodnôt surovín; pred označením za overené treba skontrolovať konkrétne značky a etikety.",
     "nutritionExtras": {
       "fiber": null,
@@ -48122,7 +48122,7 @@
       "Breakfast",
       "Dessert"
     ],
-    "img": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 600 700%22%3E%3Crect width=%22600%22 height=%22700%22 fill=%22%23eee5da%22/%3E%3Ctext x=%22300%22 y=%22335%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2223%22 font-family=%22Georgia%22%3EFotografia sa doplni%3C/text%3E%3Ctext x=%22300%22 y=%22370%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2216%22 font-family=%22Arial%22%3Epo overeni realnej fotografie%3C/text%3E%3C/svg%3E",
+    "img": "https://images.openai.com/static-rsc-4/e0X-QGYYVzxSFZzG3mewo4RoLeLA7RPTlF31cULL9Y-6y-P9Zt2M1JyKyqy2a2Whf_iKlPxfaWDXuTnrNs5wicd8i7PJRasZU8GsUH-iny5o8-xoH8SEtCtA6-n2mqO4i9Aalq7pr8UInMaGJ_lNOmvrsLfhz5zP4AjrILRMxas?purpose=inline",
     "desc": "Malý obrátený koláčik s mäkkým vanilkovým cestom a vrstvou škoricového hurmikaki.",
     "ingredients": [
       [
@@ -48230,7 +48230,7 @@
     "yieldUnit": "porcie",
     "portionGrams": 207,
     "batchWeight": 207,
-    "photo": "Zatiaľ bez fotografie jedla. Doplní sa až po overení reálnej fotografie, ktorá zodpovedá receptu.",
+    "photo": "Fotografia dodaná používateľkou; priradená ku konkrétnemu receptu podľa jej výberu.",
     "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických výživových hodnôt surovín; pred označením za overené treba skontrolovať konkrétne značky a etikety.",
     "nutritionExtras": {
       "fiber": null,
@@ -48273,7 +48273,7 @@
       "Breakfast",
       "Dessert"
     ],
-    "img": "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 600 700%22%3E%3Crect width=%22600%22 height=%22700%22 fill=%22%23eee5da%22/%3E%3Ctext x=%22300%22 y=%22335%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2223%22 font-family=%22Georgia%22%3EFotografia sa doplni%3C/text%3E%3Ctext x=%22300%22 y=%22370%22 text-anchor=%22middle%22 fill=%22%238b8178%22 font-size=%2216%22 font-family=%22Arial%22%3Epo overeni realnej fotografie%3C/text%3E%3C/svg%3E",
+    "img": "https://images.openai.com/static-rsc-4/v66NSEXNo8UxT2uANvugtfjjUJVwp1esDvLa0fGgYAyQS8VWwxksgGgE6bY6VhJjyOmUtJpd27146YSV_tSU8SVWd8F7WlXtLSpRVwWHk46egTV5MgzE8dhweSLKHOQtxyqQZpzy6hnEHn70MrShPPzYdLNtAOkpoHotbSuMCvSCn1uTTs56UEQt3R9QgkgG?purpose=inline",
     "desc": "Jemný vanilkový chia puding s ovocným hurmikaki pyré; ideálny pripraviť večer vopred.",
     "ingredients": [
       [
@@ -48350,7 +48350,7 @@
     "yieldUnit": "porcie",
     "portionGrams": 246,
     "batchWeight": 246,
-    "photo": "Zatiaľ bez fotografie jedla. Doplní sa až po overení reálnej fotografie, ktorá zodpovedá receptu.",
+    "photo": "Fotografia dodaná používateľkou; priradená ku konkrétnemu receptu podľa jej výberu.",
     "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických výživových hodnôt surovín; pred označením za overené treba skontrolovať konkrétne značky a etikety.",
     "nutritionExtras": {
       "fiber": null,
