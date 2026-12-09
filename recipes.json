@@ -48498,5 +48498,131 @@
     "tips": "Cesto nepreplňuj, inak sa pri otáčaní môže otvoriť. Opekaj pomaly a vždy najprv polož syrnik spojom nadol.",
     "variations": "Pistáciovú pastu nezvyšuj bez nového prepočtu kalórií; je energeticky koncentrovaná.",
     "storage": "Najlepšie chutia čerstvé. Zvyšné vychladnuté syrniky uchovaj v uzavretej nádobe v chladničke do 2 dní."
+  },
+  {
+    "id": "savor-chocolate-hazelnut-stuffed-syrniki",
+    "name": "Plnené čokoládovo-lieskovoorieškové syrniki",
+    "kcal": 250,
+    "p": 22,
+    "c": 25,
+    "f": 7,
+    "time": 30,
+    "tag": "Low Calorie",
+    "cats": [
+      "Raňajky",
+      "Sladké",
+      "Low Calorie",
+      "High Protein",
+      "Single Serve",
+      "Syrniki"
+    ],
+    "desc": "Kakaové tvarohové syrniky s jemným lieskovoorieškovým stredom a ľahkým jogurtovým krémom.",
+    "ingredients": [
+      [
+        "Nízkotučný jemný tvaroh",
+        "100 g"
+      ],
+      [
+        "Vaječný bielok",
+        "30 g"
+      ],
+      [
+        "Hladká múka",
+        "18 g"
+      ],
+      [
+        "Kakao",
+        "4 g"
+      ],
+      [
+        "Krupica",
+        "4 g"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "malá štipka"
+      ],
+      [
+        "Nízkotučný jemný tvaroh – do náplne",
+        "25 g"
+      ],
+      [
+        "100 % lieskovoorieškové maslo",
+        "3 g"
+      ],
+      [
+        "Kakao – do náplne",
+        "2 g"
+      ],
+      [
+        "Grécky jogurt 0 % – na servírovanie",
+        "20 g"
+      ],
+      [
+        "Nasekané lieskovce",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "V miske premiešaj 100 g nízkotučného tvarohu s bielkom, sladidlom, vanilkou a štipkou soli. Pridaj múku, 4 g kakaa a krupicu. Vymiešaj husté, mierne lepkavé cesto a nechaj ho 10–15 minút odpočívať, aby krupica nasiakla vlhkosť.",
+      "Na náplň vymiešaj 25 g tvarohu s 3 g lieskovoorieškového masla, 2 g kakaa a sladidlom. Má vzniknúť hustá pasta. Ak je príliš mäkká, daj ju na 10 minút do chladničky.",
+      "Cesto rozdeľ na tri rovnaké časti. Ruky si jemne navlhči vodou. Každú časť roztlač na dlani na hrubšiu placku. Do stredu daj tretinu náplne, okraje cesta vytiahni nahor a dôkladne ich spoj nad náplňou. Skontroluj, či nikde nepresvitá, otoč spojom nadol a jemne vytvaruj.",
+      "Rozohrej nepriľnavú panvicu na nízkej až stredne nízkej teplote. Syrniky opekaj približne 3–4 minúty z každej strany. Otoč ich širokou obracačkou, prikry panvicu pokrievkou a nechaj ešte 2–3 minúty dôjsť, aby sa prepieklo aj cesto okolo náplne. Kakaové cesto sa môže rýchlejšie zafarbiť, preto teplotu drž nižšie a nenechaj povrch prihorieť.",
+      "Grécky jogurt premiešaj s trochou sladidla a vanilkou. Rozotri ho na servírovací tanier.",
+      "Na jogurtový krém polož tri syrniky a posyp ich nasekanými lieskovcami. Jeden syrnik rozkroj, aby bolo vidieť čokoládovo-orieškový stred."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "porcia (3 plnené syrniky)",
+    "portionGrams": 210,
+    "batchWeight": 210,
+    "source": "SAVOR – vlastný recept",
+    "nutritionStatus": "Orientačný odhad; hodnoty treba overiť podľa konkrétneho tvarohu, jogurtu a lieskovoorieškového masla. Zahŕňa náplň aj jogurtový krém.",
+    "img": "https://images.pexels.com/photos/7758254/pexels-photo-7758254.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "photo": "Pexels · ilustračná fotografia čokoládových palaciniek; pred publikovaním vizuálne overiť zhodu s plnenými syrnikmi.",
+    "sourceUrl": "",
+    "nutritionExtras": {
+      "fiber": 2.2,
+      "sugars": 4.2,
+      "saturatedFat": 2.1,
+      "salt": 0.45,
+      "per100g": {
+        "fiber": 1.05,
+        "sugars": 2,
+        "saturatedFat": 1,
+        "salt": 0.21
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný odhad z gramáží a generických hodnôt surovín; pred označením za overené prepočítať podľa etikiet.",
+      "reviewFlags": [
+        "Kalórie a makrá sú predbežné odhady.",
+        "Fotografiu treba pred publikovaním overiť, či skutočne zobrazuje plnené syrniky s jogurtovým krémom."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Automatická kontrola názvov ingrediencií; overiť etikety použitých výrobkov."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Tri kakaové tvarohové syrniky s lieskovoorieškovou náplňou a ľahkým jogurtovým krémom.",
+    "difficulty": "Stredné",
+    "cookTime": 10,
+    "prepTime": 20,
+    "timeSplitStatus": "odhad podľa postupu",
+    "tips": "Náplň musí byť hustá a syrniky dôkladne uzavreté. Kakaové cesto opekaj pomaly, aby sa povrch nespálil skôr, než sa prehreje stred.",
+    "variations": "Ak zmeníš množstvo lieskovoorieškového masla, kakaa alebo jogurtu, treba znovu prepočítať výživové hodnoty.",
+    "storage": "Najlepšie chutia čerstvé. Vychladnuté zvyšky uchovaj v uzavretej nádobe v chladničke do 2 dní."
   }
 ]
