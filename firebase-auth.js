@@ -218,31 +218,34 @@ function updateSelectedImagePreview() {
   const localUrl=URL.createObjectURL(file);
   box.innerHTML=`<img src="${localUrl}" alt="Vybraná fotografia receptu" style="display:block;max-width:220px;max-height:160px;object-fit:cover;border-radius:12px;border:1px solid var(--line,#eadfda)">`;
 }
-async function uploadRecipeImage() {
+async function uploadSelectedRecipeImage() {
   const root=panel.querySelector("#savorAuthContent");
-  const status=root.querySelector("#savorEditorStatus");
   const file=root.querySelector("#savorRecipeImageFile")?.files?.[0];
+  if(!file)return root.querySelector("#savorRecipeImage")?.value.trim()||"";
+  if(!isAdmin || !currentUser) throw new Error("Nahrávať fotografie môže iba administrátor.");
+  if(!storage) throw new Error("Firebase Storage nie je inicializované.");
+  if(!["image/jpeg","image/png","image/webp"].includes(file.type)) throw new Error("Podporované sú iba JPG, PNG a WebP fotografie.");
+  if(file.size>8*1024*1024) throw new Error("Fotografia môže mať najviac 8 MB.");
+  const recipeId=root.querySelector("#savorRecipeId").value.trim().toLowerCase().replace(/[^a-z0-9-]+/g,"-").replace(/^-+|-+$/g,"") || "new-recipe";
+  const extension=file.type==="image/png"?"png":file.type==="image/webp"?"webp":"jpg";
+  const safeName=`${Date.now()}-${file.name.replace(/[^a-zA-Z0-9._-]/g,"-").slice(-70)}`;
+  const path=`recipe-images/${recipeId}/${safeName.endsWith("."+extension)?safeName:safeName+"."+extension}`;
+  setEditorStatus("Nahrávam fotografiu do úložiska…");
+  const target=storageRef(storage,path);
+  await uploadBytes(target,file,{contentType:file.type,cacheControl:"public,max-age=31536000"});
+  const url=await getDownloadURL(target);
+  root.querySelector("#savorRecipeImage").value=url;
+  root.querySelector("#savorRecipeImageFile").value="";
+  updateImagePreview();
+  return url;
+}
+async function uploadRecipeImage() {
   try {
-    if(!isAdmin || !currentUser) throw new Error("Nahrávať fotografie môže iba administrátor.");
-    if(!storage) throw new Error("Firebase Storage nie je inicializované.");
-    if(!file) throw new Error("Najprv vyber fotografiu z počítača.");
-    if(!["image/jpeg","image/png","image/webp"].includes(file.type)) throw new Error("Podporované sú iba JPG, PNG a WebP fotografie.");
-    if(file.size>8*1024*1024) throw new Error("Fotografia môže mať najviac 8 MB.");
-    const recipeId=root.querySelector("#savorRecipeId").value.trim().toLowerCase().replace(/[^a-z0-9-]+/g,"-").replace(/^-+|-+$/g,"") || "new-recipe";
-    const extension=file.type==="image/png"?"png":file.type==="image/webp"?"webp":"jpg";
-    const safeName=`${Date.now()}-${file.name.replace(/[^a-zA-Z0-9._-]/g,"-").slice(-70)}`;
-    const path=`recipe-images/${recipeId}/${safeName.endsWith("."+extension)?safeName:safeName+"."+extension}`;
-    status.textContent="Nahrávam fotografiu…";
-    const target=storageRef(storage,path);
-    await uploadBytes(target,file,{contentType:file.type,cacheControl:"public,max-age=31536000"});
-    const url=await getDownloadURL(target);
-    root.querySelector("#savorRecipeImage").value=url;
-    root.querySelector("#savorRecipeImageFile").value="";
-    updateImagePreview();
-    status.textContent="Fotografia je nahraná. Teraz klikni na „Uložiť zmeny“, aby sa priradila k receptu.";
+    await uploadSelectedRecipeImage();
+    setEditorStatus("Fotografia je nahraná. Teraz môžeš uložiť zmeny receptu.");
   } catch(error) {
     console.error("SAVOR image upload failed:",error);
-    status.textContent=error?.code==="storage/unauthorized" ? "Nahrávanie zablokovali pravidlá Firebase Storage. Najprv treba povoliť zápis iba prihlásenému adminovi." : (error?.message||"Fotografiu sa nepodarilo nahrať.");
+    setEditorStatus(error?.code==="storage/unauthorized" ? "Nahrávanie zablokovali pravidlá Firebase Storage." : (error?.message||"Fotografiu sa nepodarilo nahrať."),true);
   }
 }
 
@@ -364,9 +367,14 @@ async function saveRecipe() {
   const buttons=["#savorSaveRecipe","#savorSaveRecipeTop"].map(selector=>panel?.querySelector(selector)).filter(Boolean);
   try {
     if(!isAdmin || !currentUser) throw new Error("Administrátorský prístup nie je aktívny. Prihlás sa znova.");
-    const recipe=getEditorRecipe();
     buttons.forEach(button=>{button.disabled=true;button.textContent="Ukladám…";});
-    setEditorStatus("Ukladám zmeny do databázy SAVOR…");
+    const selectedFile=panel.querySelector("#savorRecipeImageFile")?.files?.[0];
+    if(selectedFile) {
+      setEditorStatus("Najprv nahrávam vybranú fotografiu…");
+      await uploadSelectedRecipeImage();
+    }
+    const recipe=getEditorRecipe();
+    setEditorStatus("Ukladám zmeny receptu aj fotografie do databázy SAVOR…");
     const recipeRef=doc(db,"recipes",recipe.id);
     const payload={
       id:recipe.id,
