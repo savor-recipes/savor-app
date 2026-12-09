@@ -29537,21 +29537,19 @@
     "nutritionExtras": {
       "fiber": 7.86,
       "sugars": 5.74,
-      "saturatedFat": 94.59,
+      "saturatedFat": 2.8,
       "salt": 1.32,
       "per100g": {
         "fiber": 1.96,
         "sugars": 1.44,
-        "saturatedFat": 23.65,
+        "saturatedFat": 0.7,
         "salt": 0.33
       },
-      "status": "review",
+      "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
       "method": "Orientačný výpočet z gramáží a generických hodnôt surovín. Vývar, omáčky, značky a nepresné množstvá môžu výsledok ovplyvniť.",
-      "reviewFlags": [
-        "Nasýtené tuky presahujú celkové tuky – ručná kontrola"
-      ]
+      "reviewFlags": []
     },
     "dietaryFlags": {
       "vegetarian": true,
