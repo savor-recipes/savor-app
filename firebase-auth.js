@@ -51,8 +51,29 @@ async function loadCloudRecipes() {
   }
 }
 
-function recipeOptions() {
-  return getRecipes().map(recipe => `<option value="${escapeHtml(recipe.id)}">${escapeHtml(recipe.name || recipe.id)}</option>`).join("");
+function getAvailableRecipes() {
+  const combined=[...getRecipes(),...cloudRecipes];
+  const byId=new Map();
+  combined.forEach(recipe=>{
+    if(!recipe?.id || recipe.deleted)return;
+    byId.set(String(recipe.id),{...(byId.get(String(recipe.id))||{}),...recipe});
+  });
+  return [...byId.values()].sort((a,b)=>String(a.name||a.id).localeCompare(String(b.name||b.id),"sk"));
+}
+function recipeOptions(filter="") {
+  const q=String(filter||"").trim().toLocaleLowerCase("sk");
+  return getAvailableRecipes()
+    .filter(recipe=>!q || String(recipe.name||"").toLocaleLowerCase("sk").includes(q) || String(recipe.id).toLowerCase().includes(q))
+    .map(recipe => `<option value="${escapeHtml(recipe.id)}">${escapeHtml(recipe.name || recipe.id)}</option>`).join("");
+}
+function refreshRecipeSelect(filter="") {
+  const select=panel?.querySelector("#savorRecipeSelect");
+  if(!select)return;
+  const previous=select.value;
+  select.innerHTML='<option value="">Vyber recept na úpravu…</option>'+recipeOptions(filter);
+  if([...select.options].some(option=>option.value===previous))select.value=previous;
+  const count=panel.querySelector("#savorRecipeCount");
+  if(count)count.textContent=`Nájdených receptov: ${select.options.length-1}`;
 }
 function editorMarkup() {
   return `
@@ -62,10 +83,12 @@ function editorMarkup() {
         <span style="font-size:11px;padding:6px 10px;border-radius:99px;background:rgba(105,145,111,.13);color:#527d59">ADMIN OVERENÝ</span>
       </div>
       <div style="display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;margin-top:16px">
-        <select id="savorRecipeSelect" style="min-width:0;padding:11px;border:1px solid var(--line,#eadfda);border-radius:12px;background:var(--card,#fff);color:inherit"><option value="">Vyber recept na úpravu…</option>${recipeOptions()}</select>
+        <input id="savorRecipeSearch" type="search" placeholder="Hľadaj recept podľa názvu…" autocomplete="off" style="min-width:0;padding:11px;border:1px solid var(--line,#eadfda);border-radius:12px;background:var(--card,#fff);color:inherit">
         <button id="savorLoadRecipe" style="padding:10px 14px;border:1px solid var(--line,#eadfda);border-radius:99px;background:transparent;color:inherit;cursor:pointer">Otvoriť</button>
         <button id="savorNewRecipe" style="padding:10px 14px;border:0;border-radius:99px;background:var(--accent,#c98f91);color:white;cursor:pointer">＋ Nový</button>
       </div>
+      <select id="savorRecipeSelect" size="7" aria-label="Výsledky receptov" style="display:block;width:100%;margin-top:8px;padding:8px;border:1px solid var(--line,#eadfda);border-radius:12px;background:var(--card,#fff);color:inherit;max-height:190px;overflow:auto"><option value="">Vyber recept zo zoznamu nižšie…</option>${recipeOptions()}</select>
+      <p id="savorRecipeCount" style="font-size:12px;color:var(--muted,#887b75);margin:5px 0 0">Nájdených receptov: ${getAvailableRecipes().length}</p>
       <div id="savorEditorForm" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px">
         <label style="font-size:12px;color:var(--muted,#887b75)">ID receptu<input id="savorRecipeId" placeholder="napr. creamy-tofu-bowl" style="${inputStyle}"></label>
         <label style="font-size:12px;color:var(--muted,#887b75)">Názov<input id="savorRecipeName" style="${inputStyle}"></label>
@@ -203,10 +226,16 @@ function updateNutritionPreview() {
 }
 function bindEditor() {
   const root = panel.querySelector("#savorAuthContent");
+  const search=root.querySelector("#savorRecipeSearch");
+  const select=root.querySelector("#savorRecipeSelect");
+  refreshRecipeSelect();
+  search.addEventListener("input",()=>refreshRecipeSelect(search.value));
+  select.addEventListener("dblclick",()=>root.querySelector("#savorLoadRecipe").click());
   root.querySelector("#savorLoadRecipe").addEventListener("click", () => {
-    const id=root.querySelector("#savorRecipeSelect").value;
-    const recipe=getRecipes().find(item=>item.id===id);
+    const id=select.value;
+    const recipe=getAvailableRecipes().find(item=>String(item.id)===String(id));
     if(recipe)fillEditor(recipe);
+    else root.querySelector("#savorEditorStatus").textContent="Najprv vyhľadaj a vyber recept zo zoznamu.";
   });
   root.querySelector("#savorNewRecipe").addEventListener("click", () => {
     fillEditor({id:"",name:"",desc:"",time:"",img:"",cats:[],ingredients:[],ingredientNutrition:[],steps:[],yieldCount:1,yieldUnit:"porcií"});
@@ -260,7 +289,7 @@ async function saveRecipe() {
     await loadCloudRecipes();
     if(window.SAVOR_APPLY_CLOUD_RECIPES)window.SAVOR_APPLY_CLOUD_RECIPES();
     const select=panel.querySelector("#savorRecipeSelect");
-    select.innerHTML='<option value="">Choose a recipe to edit…</option>'+recipeOptions();
+    refreshRecipeSelect();
     select.value=recipe.id;
     status.textContent=recipe.nutritionStatus+" Recept bol uložený.";
   } catch(error) { status.textContent=error?.message||"Could not save recipe."; }
@@ -353,13 +382,11 @@ if (config) {
           if(message)message.textContent="Na úpravu receptov sa prihlás ako administrátor.";
           return;
         }
-        let recipe=getRecipes().find(item=>String(item.id)===String(id))
-          ||cloudRecipes.find(item=>String(item.id)===String(id));
+        let recipe=getAvailableRecipes().find(item=>String(item.id)===String(id));
         if(!recipe){
           await loadCloudRecipes();
           if(window.SAVOR_APPLY_CLOUD_RECIPES)window.SAVOR_APPLY_CLOUD_RECIPES();
-          recipe=getRecipes().find(item=>String(item.id)===String(id))
-            ||cloudRecipes.find(item=>String(item.id)===String(id));
+          recipe=getAvailableRecipes().find(item=>String(item.id)===String(id));
         }
         if(!recipe){
           const status=root?.querySelector("#savorEditorStatus");
