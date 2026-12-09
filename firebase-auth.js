@@ -342,7 +342,7 @@ if (config) {
       if(profile){profile.textContent=isAdmin?"✧":"♡";profile.setAttribute("aria-label",isAdmin?"Author Mode":"Profile");}
       if(panel?.style.display==="flex")renderPanel();
     });
-    window.SAVOR_AUTH={openPanel:showPanel,closePanel,editRecipe:(id)=>{showPanel();const recipe=getRecipes().find(item=>item.id===id);if(recipe){const root=ensurePanel().querySelector("#savorAuthContent");const select=root.querySelector("#savorRecipeSelect");if(select)select.value=id;fillEditor(recipe);}}};
+    window.SAVOR_AUTH={openPanel:showPanel,closePanel,editRecipe:(id)=>{showPanel();const recipe=getRecipes().find(item=>String(item.id)===String(id))||cloudRecipes.find(item=>String(item.id)===String(id));const root=ensurePanel().querySelector("#savorAuthContent");if(!recipe){const status=root?.querySelector("#savorEditorStatus");if(status)status.textContent="Recept sa nenašiel. Obnov knižnicu a skús ho otvoriť znova.";return;}const select=root?.querySelector("#savorRecipeSelect");if(select)select.value=String(id);fillEditor(recipe);const form=root?.querySelector("#savorEditorForm");if(form)form.scrollIntoView({behavior:"smooth",block:"start"});}};
   } catch(error) {
     console.error("SAVOR Firebase initialization failed:",error);
     window.SAVOR_AUTH={openPanel:showPanel,closePanel};
