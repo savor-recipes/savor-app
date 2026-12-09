@@ -319,7 +319,7 @@ function renderPanel() {
 if (config) {
   try {
     const app=getApps().length?getApp():initializeApp(config);
-    auth=getAuth(app); db=getFirestore(app);
+    auth=getAuth(app); db=getFirestore(app); storage=getStorage(app);
     await loadCloudRecipes();
     onAuthStateChanged(auth,async user=>{
       currentUser=user; isAdmin=false;
