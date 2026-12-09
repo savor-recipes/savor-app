@@ -77,7 +77,8 @@ function extractText(data) {
 export default {
   async fetch(request, env) {
     const origin = request.headers.get("Origin") || "";
-    if (origin !== ALLOWED_ORIGIN) return new Response("Forbidden", { status: 403 });
+    const isHealthCheck = request.method === "GET" && new URL(request.url).pathname.endsWith("/health");
+    if (origin !== ALLOWED_ORIGIN && !(isHealthCheck && !origin)) return new Response("Forbidden", { status: 403 });
     if (request.method === "OPTIONS") return new Response(null, {
       status: 204,
       headers: {
