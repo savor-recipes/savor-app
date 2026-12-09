@@ -57,7 +57,7 @@ function json(data, status, origin) {
     headers: {
       "Content-Type": "application/json; charset=utf-8",
       "Access-Control-Allow-Origin": origin,
-      "Access-Control-Allow-Methods": "POST, OPTIONS",
+      "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
       "Access-Control-Allow-Headers": "Content-Type",
       "Vary": "Origin"
     }
@@ -82,11 +82,12 @@ export default {
       status: 204,
       headers: {
         "Access-Control-Allow-Origin": ALLOWED_ORIGIN,
-        "Access-Control-Allow-Methods": "POST, OPTIONS",
+        "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
         "Access-Control-Allow-Headers": "Content-Type",
         "Vary": "Origin"
       }
     });
+    if (request.method === "GET" && new URL(request.url).pathname.endsWith("/health")) return json({ ok: true, configured: !!env.OPENAI_API_KEY }, 200, ALLOWED_ORIGIN);
     if (request.method !== "POST") return json({ error: "Method not allowed" }, 405, ALLOWED_ORIGIN);
     if (!env.OPENAI_API_KEY) return json({ error: "AI server is not configured yet." }, 503, ALLOWED_ORIGIN);
 
