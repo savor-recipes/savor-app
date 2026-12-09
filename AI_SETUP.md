@@ -9,7 +9,7 @@ SAVOR beží ako statická stránka na GitHub Pages. API kľúč OpenAI sa preto
 3. Skopíruj obsah súboru `worker.js` do editora Workeru a nasaď ho.
 4. V nastaveniach Workeru otvor **Settings → Variables and Secrets**.
 5. Pridaj secret `OPENAI_API_KEY` s vlastným API kľúčom.
-6. Voliteľne pridaj premennú `OPENAI_MODEL` s hodnotou `gpt-6-luna`.
+6. Voliteľne pridaj premennú `OPENAI_MODEL` s hodnotou `gpt-6-luna` (predvolený model Workeru).
 7. Worker endpoint bude mať tvar `https://savor-ai.<tvoj-subdomain>.workers.dev`.
 
 ## 2. Pripoj endpoint k SAVOR
