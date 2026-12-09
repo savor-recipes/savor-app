@@ -53,11 +53,32 @@ async function loadStaticRecipes() {
   }
 }
 
+function normalizeCloudRecipe(data) {
+  const recipe={...data};
+  if(Array.isArray(recipe.ingredients)) {
+    recipe.ingredients=recipe.ingredients.map(item=>{
+      if(Array.isArray(item))return item;
+      if(item&&typeof item==="object")return [item.name??item.ingredient??"",item.amount??item.quantity??""];
+      return [String(item??""),""];
+    });
+  }
+  return recipe;
+}
+function serializeRecipeForFirestore(recipe) {
+  const data={...recipe};
+  if(Array.isArray(data.ingredients)) {
+    data.ingredients=data.ingredients.map(item=>({
+      name:String(Array.isArray(item)?item[0]??"":item?.name??""),
+      amount:String(Array.isArray(item)?item[1]??"":item?.amount??"")
+    }));
+  }
+  return data;
+}
 async function loadCloudRecipes() {
   if (!db) return;
   try {
     const snapshot = await getDocs(collection(db, "recipes"));
-    cloudRecipes = snapshot.docs.map(item => ({ id: item.id, ...item.data() }));
+    cloudRecipes = snapshot.docs.map(item => normalizeCloudRecipe({ id: item.id, ...item.data() }));
     window.SAVOR_CLOUD_RECIPES = cloudRecipes;
   } catch (error) {
     console.error("SAVOR cloud recipes could not be loaded:", error);
@@ -329,7 +350,7 @@ async function saveRecipe() {
     if(!isAdmin || !currentUser) throw new Error("Administrator access is required.");
     const recipe=getEditorRecipe();
     status.textContent="Saving recipe…";
-    await setDoc(doc(db,"recipes",recipe.id),{...recipe,deleted:false,updatedAt:new Date().toISOString(),updatedBy:currentUser.uid});
+    await setDoc(doc(db,"recipes",recipe.id),{...serializeRecipeForFirestore(recipe),deleted:false,updatedAt:new Date().toISOString(),updatedBy:currentUser.uid});
     await loadCloudRecipes();
     if(window.SAVOR_APPLY_CLOUD_RECIPES)window.SAVOR_APPLY_CLOUD_RECIPES();
     selectedRecipeId=String(recipe.id);
