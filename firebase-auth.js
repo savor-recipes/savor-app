@@ -130,12 +130,12 @@ function getEditorRecipe() {
     return {name:parts[0],amount:parts[1],nutrition:parts.length===6?{kcal:Number(parts[2]),p:Number(parts[3]),c:Number(parts[4]),f:Number(parts[5])}:null};
   });
   const ingredients=ingredientRows.map(x=>[x.name,x.amount]);
-  const measurable=ingredientRows.length>0 && ingredientRows.every(x=>x.nutrition && /^(\d+(?:[.,]\d+)?|\d+\/\d+)\s*(g|kg|ml|l)$/i.test(x.amount));
+  const measurable=ingredientRows.length>0 && ingredientRows.every(x=>x.nutrition && /^(\d+(?:[.,]\d+)?|\d+\/\d+)\s*(g|kg)$/i.test(x.amount));
   let calculated=null;
   if(measurable){
     const totals={kcal:0,p:0,c:0,f:0};
     ingredientRows.forEach(x=>{
-      const m=x.amount.match(/^(\d+(?:[.,]\d+)?|\d+\/\d+)\s*(g|kg|ml|l)$/i);
+      const m=x.amount.match(/^(\d+(?:[.,]\d+)?|\d+\/\d+)\s*(g|kg)$/i);
       const raw=m[1].includes("/")?m[1].split("/").reduce((a,v,i)=>i===0?Number(v):a/Number(v),0):Number(m[1].replace(",",".")); 
       const grams=raw*(/^(kg|l)$/i.test(m[2])?1000:1);
       Object.keys(totals).forEach(k=>totals[k]+=grams*x.nutrition[k]/100);
@@ -232,8 +232,8 @@ if (config) {
         catch(error) { console.error("SAVOR admin verification failed:",error); }
       }
       await loadCloudRecipes();
-      if(window.SAVOR_APPLY_CLOUD_RECIPES)window.SAVOR_APPLY_CLOUD_RECIPES();
       window.SAVOR_AUTH_STATE={signedIn:!!currentUser,isAdmin,email:currentUser?.email||null};
+      if(window.SAVOR_APPLY_CLOUD_RECIPES)window.SAVOR_APPLY_CLOUD_RECIPES();
       const profile=document.querySelector("#profileBtn");
       if(profile){profile.textContent=isAdmin?"✧":"♡";profile.setAttribute("aria-label",isAdmin?"Author Mode":"Profile");}
       if(panel?.style.display==="flex")renderPanel();
