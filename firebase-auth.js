@@ -1,10 +1,12 @@
 import { initializeApp, getApps, getApp } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js";
 import { getAuth, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js";
 import { getFirestore, doc, getDoc, getDocs, collection, setDoc } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js";
+import { getStorage, ref as storageRef, uploadBytes, getDownloadURL } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-storage.js";
 
 const config = window.SAVOR_FIREBASE_CONFIG;
 let auth = null;
 let db = null;
+let storage = null;
 let currentUser = null;
 let isAdmin = false;
 let panel = null;
@@ -70,7 +72,7 @@ function editorMarkup() {
         <label style="font-size:12px;color:var(--muted,#887b75)">Počet porcií / kusov<input id="savorRecipeYield" type="number" min="1" step="1" style="${inputStyle}"></label>
         <label style="font-size:12px;color:var(--muted,#887b75)">Jednotka porcie<input id="savorRecipeYieldUnit" placeholder="porcií" style="${inputStyle}"></label>
         <label style="font-size:12px;color:var(--muted,#887b75)">Čas (min)<input id="savorRecipeTime" type="number" min="0" step="1" style="${inputStyle}"></label>
-        <label style="font-size:12px;color:var(--muted,#887b75)">Fotografia – URL<input id="savorRecipeImage" type="url" placeholder="https://…" style="${inputStyle}"></label>
+        <label style="font-size:12px;color:var(--muted,#887b75);grid-column:1/-1">Fotografia – URL<input id="savorRecipeImage" type="url" placeholder="https://…" style="${inputStyle}"><small style="display:block;margin-top:5px">Alebo nahraj fotografiu priamo z počítača (JPG, PNG, WebP; max. 8 MB).</small><input id="savorRecipeImageFile" type="file" accept="image/jpeg,image/png,image/webp" style="${inputStyle};padding:8px"><div id="savorRecipeImagePreview" style="margin-top:8px"></div><button type="button" id="savorUploadRecipeImage" style="margin-top:8px;padding:9px 14px;border:1px solid var(--line,#eadfda);border-radius:99px;background:transparent;color:inherit;cursor:pointer">Nahrať vybranú fotografiu</button></label>
         <label style="font-size:12px;color:var(--muted,#887b75);grid-column:1/-1">Kategórie a štítky (oddeľ čiarkou)<input id="savorRecipeCats" placeholder="Breakfast, High Protein, Single Serve" style="${inputStyle}"></label>
         <label style="font-size:12px;color:var(--muted,#887b75);grid-column:1/-1">Ingrediencie – jeden riadok na surovinu:<br><b>názov | množstvo | kcal/100 g | bielkoviny/100 g | sacharidy/100 g | tuky/100 g</b><textarea id="savorRecipeIngredients" rows="8" placeholder="Grécky jogurt | 200 g | 73 | 10 | 3,6 | 2&#10;Jahody | 80 g | 32 | 0,7 | 7,7 | 0,3" style="${inputStyle}"></textarea><small style="display:block;margin-top:5px">Ak doplníš výživové hodnoty ku každej surovine a množstvo v g alebo kg, makrá celého receptu sa automaticky spočítajú a rozdelia podľa počtu porcií. Pri neúplných údajoch sa zachovajú doterajšie hodnoty a zobrazí sa upozornenie.</small></label>
         <div style="grid-column:1/-1;padding:12px;border:1px solid var(--line,#eadfda);border-radius:12px;background:var(--paper,#fffdf9)">
@@ -113,6 +115,52 @@ function fillEditor(recipe) {
   updateNutritionPreview();
   root.querySelector("#savorEditorStatus").textContent = recipe ? "Načítaný recept: " + recipe.name : "Pripravený nový recept.";
 }
+
+function updateImagePreview() {
+  const root=panel?.querySelector("#savorAuthContent");
+  if(!root)return;
+  const box=root.querySelector("#savorRecipeImagePreview");
+  const url=root.querySelector("#savorRecipeImage")?.value.trim();
+  if(!box)return;
+  box.innerHTML=url ? `<img src="${escapeHtml(url)}" alt="Náhľad fotografie receptu" style="display:block;max-width:220px;max-height:160px;object-fit:cover;border-radius:12px;border:1px solid var(--line,#eadfda)" onerror="this.style.display='none'">` : '<span style="font-size:12px;color:var(--muted,#887b75)">Zatiaľ bez fotografie.</span>';
+}
+function updateSelectedImagePreview() {
+  const root=panel?.querySelector("#savorAuthContent");
+  const file=root?.querySelector("#savorRecipeImageFile")?.files?.[0];
+  const box=root?.querySelector("#savorRecipeImagePreview");
+  if(!box)return;
+  if(!file){updateImagePreview();return;}
+  const localUrl=URL.createObjectURL(file);
+  box.innerHTML=`<img src="${localUrl}" alt="Vybraná fotografia receptu" style="display:block;max-width:220px;max-height:160px;object-fit:cover;border-radius:12px;border:1px solid var(--line,#eadfda)">`;
+}
+async function uploadRecipeImage() {
+  const root=panel.querySelector("#savorAuthContent");
+  const status=root.querySelector("#savorEditorStatus");
+  const file=root.querySelector("#savorRecipeImageFile")?.files?.[0];
+  try {
+    if(!isAdmin || !currentUser) throw new Error("Nahrávať fotografie môže iba administrátor.");
+    if(!storage) throw new Error("Firebase Storage nie je inicializované.");
+    if(!file) throw new Error("Najprv vyber fotografiu z počítača.");
+    if(!["image/jpeg","image/png","image/webp"].includes(file.type)) throw new Error("Podporované sú iba JPG, PNG a WebP fotografie.");
+    if(file.size>8*1024*1024) throw new Error("Fotografia môže mať najviac 8 MB.");
+    const recipeId=root.querySelector("#savorRecipeId").value.trim().toLowerCase().replace(/[^a-z0-9-]+/g,"-").replace(/^-+|-+$/g,"") || "new-recipe";
+    const extension=file.type==="image/png"?"png":file.type==="image/webp"?"webp":"jpg";
+    const safeName=`${Date.now()}-${file.name.replace(/[^a-zA-Z0-9._-]/g,"-").slice(-70)}`;
+    const path=`recipe-images/${recipeId}/${safeName.endsWith("."+extension)?safeName:safeName+"."+extension}`;
+    status.textContent="Nahrávam fotografiu…";
+    const target=storageRef(storage,path);
+    await uploadBytes(target,file,{contentType:file.type,cacheControl:"public,max-age=31536000"});
+    const url=await getDownloadURL(target);
+    root.querySelector("#savorRecipeImage").value=url;
+    root.querySelector("#savorRecipeImageFile").value="";
+    updateImagePreview();
+    status.textContent="Fotografia je nahraná. Teraz klikni na „Uložiť zmeny“, aby sa priradila k receptu.";
+  } catch(error) {
+    console.error("SAVOR image upload failed:",error);
+    status.textContent=error?.code==="storage/unauthorized" ? "Nahrávanie zablokovali pravidlá Firebase Storage. Najprv treba povoliť zápis iba prihlásenému adminovi." : (error?.message||"Fotografiu sa nepodarilo nahrať.");
+  }
+}
+
 function parseAmountInGrams(amount) {
   const match=String(amount||"").trim().match(/^(\d+(?:[.,]\d+)?|\d+\s*\/\s*\d+)\s*(g|kg)$/i);
   if(!match)return null;
@@ -164,6 +212,9 @@ function bindEditor() {
     root.querySelector("#savorRecipeId").focus();
   });
   root.querySelector("#savorSaveRecipe").addEventListener("click", saveRecipe);
+  root.querySelector("#savorUploadRecipeImage").addEventListener("click", uploadRecipeImage);
+  root.querySelector("#savorRecipeImage").addEventListener("input", updateImagePreview);
+  root.querySelector("#savorRecipeImageFile").addEventListener("change", updateSelectedImagePreview);
   root.querySelector("#savorDeleteRecipe").addEventListener("click", deleteRecipe);
   ["savorRecipeIngredients","savorRecipeYield"].forEach(id=>root.querySelector("#"+id).addEventListener("input",updateNutritionPreview));
 }
