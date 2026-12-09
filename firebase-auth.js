@@ -1,7 +1,4 @@
-import { initializeApp, getApps, getApp, setLogLevel } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js";
-
-// TEMPORARY AUTH DIAGNOSTICS: remove after the sign-in issue is identified.
-setLogLevel("debug");
+import { initializeApp, getApps, getApp } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js";
 import { getAuth, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js";
 import { getFirestore, doc, getDoc, getDocs, collection, setDoc } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js";
 
@@ -223,7 +220,10 @@ async function deleteRecipe() {
   if(!window.confirm("Remove this recipe from the public SAVOR library?"))return;
   try {
     if(!isAdmin || !currentUser) throw new Error("Administrator access is required.");
-    await setDoc(doc(db,"recipes",id),{id,deleted:true,updatedAt:new Date().toISOString(),updatedBy:currentUser.uid});
+    const recipeRef=doc(db,"recipes",id);
+    const existingSnapshot=await getDoc(recipeRef);
+    const existingData=existingSnapshot.exists()?existingSnapshot.data():{};
+    await setDoc(recipeRef,{...existingData,id,deleted:true,updatedAt:new Date().toISOString(),updatedBy:currentUser.uid});
     await loadCloudRecipes();
     if(window.SAVOR_APPLY_CLOUD_RECIPES)window.SAVOR_APPLY_CLOUD_RECIPES();
     status.textContent="Recipe removed from the public library.";
