@@ -55,7 +55,7 @@ function editorMarkup() {
   return `
     <div style="border-top:1px solid var(--line,#eadfda);margin-top:20px;padding-top:18px">
       <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
-        <div><h3 style="margin:0;font-family:Georgia,serif;font-weight:500;font-size:23px">SAVOR · Administrácia receptov</h3><p style="margin:4px 0 0;font-size:13px;color:var(--muted,#887b75)">Úpravy sa ukladajú do chránenej databázy a zobrazia sa v aplikácii.</p></div>
+        <div><h3 style="margin:0;font-family:Georgia,serif;font-weight:500;font-size:23px">SAVOR · Administrácia receptov</h3><p style="margin:4px 0 0;font-size:13px;color:var(--muted,#887b75)">Po uložení sa recept zverejní v knižnici SAVOR. Čítať ho môže každý; upravovať ho môže iba administrátor.</p></div>
         <span style="font-size:11px;padding:6px 10px;border-radius:99px;background:rgba(105,145,111,.13);color:#527d59">ADMIN OVERENÝ</span>
       </div>
       <div style="display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;margin-top:16px">
