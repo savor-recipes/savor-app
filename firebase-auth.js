@@ -251,6 +251,8 @@ function bindEditor() {
     else root.querySelector("#savorEditorStatus").textContent="Klikni priamo na recept v zozname.";
   });
   root.querySelector("#savorNewRecipe").addEventListener("click", () => {
+    selectedRecipeId=null;
+    refreshRecipeSelect(search.value);
     fillEditor({id:"",name:"",desc:"",time:"",img:"",cats:[],ingredients:[],ingredientNutrition:[],steps:[],yieldCount:1,yieldUnit:"porcií"});
     root.querySelector("#savorRecipeId").focus();
   });
@@ -301,9 +303,8 @@ async function saveRecipe() {
     await setDoc(doc(db,"recipes",recipe.id),{...recipe,deleted:false,updatedAt:new Date().toISOString(),updatedBy:currentUser.uid});
     await loadCloudRecipes();
     if(window.SAVOR_APPLY_CLOUD_RECIPES)window.SAVOR_APPLY_CLOUD_RECIPES();
-    const select=panel.querySelector("#savorRecipeSelect");
-    refreshRecipeSelect();
-    select.value=recipe.id;
+    selectedRecipeId=String(recipe.id);
+    refreshRecipeSelect(panel.querySelector("#savorRecipeSearch")?.value||"");
     status.textContent=recipe.nutritionStatus+" Recept bol uložený.";
   } catch(error) { status.textContent=error?.message||"Could not save recipe."; }
 }
