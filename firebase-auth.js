@@ -61,10 +61,13 @@ function getAvailableRecipes() {
   });
   return [...byId.values()].sort((a,b)=>String(a.name||a.id).localeCompare(String(b.name||b.id),"sk"));
 }
+function normalizeRecipeSearch(value) {
+  return String(value||"").toLocaleLowerCase("sk").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").replace(/[^a-z0-9]+/g," ").trim().replace(/\\s+/g," ");
+}
 function recipeOptions(filter="") {
-  const q=String(filter||"").trim().toLocaleLowerCase("sk");
+  const q=normalizeRecipeSearch(filter);
   return getAvailableRecipes()
-    .filter(recipe=>!q || String(recipe.name||"").toLocaleLowerCase("sk").includes(q) || String(recipe.id).toLowerCase().includes(q));
+    .filter(recipe=>!q || normalizeRecipeSearch(recipe.name).includes(q) || normalizeRecipeSearch(recipe.id).includes(q));
 }
 function refreshRecipeSelect(filter="") {
   const results=panel?.querySelector("#savorRecipeResults");
@@ -75,14 +78,16 @@ function refreshRecipeSelect(filter="") {
   if(count)count.textContent=`Nájdených receptov: ${items.length}`;
 }
 function loadRecipeIntoEditor(id) {
-  const recipe=getAvailableRecipes().find(item=>String(item.id)===String(id));
+  const available=getAvailableRecipes();
+  const recipe=available.find(item=>String(item.id)===String(id)) ||
+    available.find(item=>normalizeRecipeSearch(item.name)===normalizeRecipeSearch(id));
   const root=panel?.querySelector("#savorAuthContent");
   if(!recipe) {
     const status=root?.querySelector("#savorEditorStatus");
     if(status)status.textContent="Recept sa nenašiel. Skús obnoviť knižnicu.";
     return;
   }
-  selectedRecipeId=String(id);
+  selectedRecipeId=String(recipe.id);
   fillEditor(recipe);
   refreshRecipeSelect(root?.querySelector("#savorRecipeSearch")?.value||"");
   const status=root?.querySelector("#savorEditorStatus");
@@ -248,8 +253,15 @@ function bindEditor() {
     if(button)loadRecipeIntoEditor(button.dataset.recipeId);
   });
   root.querySelector("#savorLoadRecipe").addEventListener("click",()=>{
-    if(selectedRecipeId)loadRecipeIntoEditor(selectedRecipeId);
-    else root.querySelector("#savorEditorStatus").textContent="Klikni priamo na recept v zozname.";
+    const query=search.value.trim();
+    const matches=recipeOptions(query);
+    if(selectedRecipeId && (!query || matches.some(item=>String(item.id)===String(selectedRecipeId)))) {
+      loadRecipeIntoEditor(selectedRecipeId);
+    } else if(matches.length) {
+      loadRecipeIntoEditor(matches[0].id);
+    } else {
+      root.querySelector("#savorEditorStatus").textContent="Nenašiel sa recept podľa tohto názvu. Skús kratšiu časť názvu alebo vymaž diakritiku.";
+    }
   });
   root.querySelector("#savorNewRecipe").addEventListener("click", () => {
     selectedRecipeId=null;
