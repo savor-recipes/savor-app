@@ -342,7 +342,41 @@ if (config) {
       if(profile){profile.textContent=isAdmin?"✧":"♡";profile.setAttribute("aria-label",isAdmin?"Author Mode":"Profile");}
       if(panel?.style.display==="flex")renderPanel();
     });
-    window.SAVOR_AUTH={openPanel:showPanel,closePanel,editRecipe:(id)=>{showPanel();const recipe=getRecipes().find(item=>String(item.id)===String(id))||cloudRecipes.find(item=>String(item.id)===String(id));const root=ensurePanel().querySelector("#savorAuthContent");if(!recipe){const status=root?.querySelector("#savorEditorStatus");if(status)status.textContent="Recept sa nenašiel. Obnov knižnicu a skús ho otvoriť znova.";return;}const select=root?.querySelector("#savorRecipeSelect");if(select)select.value=String(id);fillEditor(recipe);const form=root?.querySelector("#savorEditorForm");if(form)form.scrollIntoView({behavior:"smooth",block:"start"});}};
+    window.SAVOR_AUTH={
+      openPanel:showPanel,
+      closePanel,
+      editRecipe:async(id)=>{
+        showPanel();
+        const root=ensurePanel().querySelector("#savorAuthContent");
+        if(!currentUser||!isAdmin){
+          const message=root?.querySelector("#savorAuthStatus");
+          if(message)message.textContent="Na úpravu receptov sa prihlás ako administrátor.";
+          return;
+        }
+        let recipe=getRecipes().find(item=>String(item.id)===String(id))
+          ||cloudRecipes.find(item=>String(item.id)===String(id));
+        if(!recipe){
+          await loadCloudRecipes();
+          if(window.SAVOR_APPLY_CLOUD_RECIPES)window.SAVOR_APPLY_CLOUD_RECIPES();
+          recipe=getRecipes().find(item=>String(item.id)===String(id))
+            ||cloudRecipes.find(item=>String(item.id)===String(id));
+        }
+        if(!recipe){
+          const status=root?.querySelector("#savorEditorStatus");
+          if(status)status.textContent="Recept sa nenašiel. Obnov knižnicu a skús ho otvoriť znova.";
+          return;
+        }
+        if(!root?.querySelector("#savorRecipeId"))renderPanel();
+        const editorRoot=ensurePanel().querySelector("#savorAuthContent");
+        const select=editorRoot?.querySelector("#savorRecipeSelect");
+        if(select)select.value=String(id);
+        fillEditor(recipe);
+        const status=editorRoot?.querySelector("#savorEditorStatus");
+        if(status)status.textContent="Načítaný recept: "+(recipe.name||recipe.id)+" — teraz môžeš upraviť jeho údaje a uložiť zmeny.";
+        const form=editorRoot?.querySelector("#savorEditorForm");
+        if(form)form.scrollIntoView({behavior:"smooth",block:"start"});
+      }
+    };
   } catch(error) {
     console.error("SAVOR Firebase initialization failed:",error);
     window.SAVOR_AUTH={openPanel:showPanel,closePanel};
