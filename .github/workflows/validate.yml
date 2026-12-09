@@ -85,6 +85,13 @@ jobs:
           ids.feed(html)
           assert len(ids.values) == len(set(ids.values)), "Static HTML contains duplicate IDs"
           assert 'savor-app.js' in html, "The main app runtime is not linked from index.html"
+
+          required = ['id="homeGrid"', 'id="exploreGrid"', 'id="plannerContent"', 'id="kitchenContent"', 'id="recipeModal"', 'savor-config.js', 'savor-app.js', 'firebase-auth.js']
+          for item in required:
+              assert item in html, f"Required app shell element or script missing: {item}"
+          assert html.index('id="plannerContent"') < html.index('id="recipeModal"') < html.index('savor-config.js') < html.index('savor-app.js') < html.index('firebase-auth.js'), "App shell sections and scripts are out of order"
+          assert '<b>Recent<script' not in html, "A script tag was injected inside the kitchen navigation markup"
+          assert html.rstrip().endswith('</body></html>'), "index.html is truncated or missing closing document tags"
           assert Path("savor-app.js").is_file(), "The extracted app runtime file is missing"
           app = Path("savor-app.js").read_text(encoding="utf-8")
           rules = Path("firestore.rules").read_text(encoding="utf-8")
