@@ -58388,5 +58388,397 @@ window.SAVOR_RECIPE_DATA = [
     "tips": "Vyberaj chudší rez a mäso po opečení nechaj odpočívať; hrúbka steaku mení čas prípravy.",
     "variations": "Ak chceš ešte ľahšie pyré, zemiak nahraď ďalšími 60 g karfiolu; zmení sa konzistencia aj výživové hodnoty.",
     "storage": "Najlepšie čerstvé; zvyšok uchovaj v chladničke do 1 dňa."
+  },
+  {
+    "id": "banana-caramel-french-toast-skyr",
+    "name": "French toast s karamelizovaným banánom a vanilkovým skyrom",
+    "kcal": 302,
+    "p": 19.6,
+    "c": 39.7,
+    "f": 7,
+    "time": 15,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "Sweet",
+      "High Protein",
+      "Low Calorie",
+      "Single Serve"
+    ],
+    "img": "https://lenaskitchenblog.com/wp-content/uploads/2020/07/banana-french-toast_Pin2.png",
+    "desc": "Zlatistý francúzsky toast s teplým škoricovým banánom a porciou vanilkového skyru. Banán získa karamelovú chuť opečením na nepriľnavej panvici bez pridania cukru.",
+    "ingredients": [
+      [
+        "Toastový chlieb",
+        "50 g"
+      ],
+      [
+        "Vajce",
+        "1 ks (cca 50 g bez škrupiny)"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "20 ml"
+      ],
+      [
+        "Banán, pevnejší a zrelý",
+        "50 g"
+      ],
+      [
+        "Skyr natural",
+        "70 g"
+      ],
+      [
+        "Mletá škorica",
+        "1/4 ČL"
+      ],
+      [
+        "Vanilkový extrakt alebo vanilka",
+        "pár kvapiek"
+      ],
+      [
+        "Soľ",
+        "malá štipka"
+      ]
+    ],
+    "steps": [
+      "Vajce rozšľahaj s mliekom, štipkou soli a trochou škorice v plytkom tanieri. Chlieb ponor z oboch strán, ale nenechávaj ho dlho nasiaknuť, aby sa nerozpadol.",
+      "Rozohrej kvalitnú nepriľnavú panvicu na stredne nízkej teplote. Toast opeč nasucho približne 2–3 minúty z každej strany, kým bude povrch zlatistý a vnútro prepečené. Ak sa prichytáva, použi krátky streknutý olejový sprej a jeho množstvo započítaj.",
+      "Banán pozdĺžne rozrež alebo nakrájaj na hrubšie šikmé plátky. Polož ho na čistú nepriľnavú panvicu a opekaj na stredne nízkej teplote približne 1 minútu z každej strany. Prirodzené cukry na povrchu zhnednú; nepridávaj cukor ani med.",
+      "Skyr premiešaj s vanilkou a zvyškom škorice. Ak je príliš hustý, zjemni ho 1 čajovou lyžičkou vody, nie ďalším mliekom.",
+      "Toast podávaj teplý s opečeným banánom a vanilkovým skyrom."
+    ],
+    "source": "SAVOR · vlastná odľahčená adaptácia",
+    "sourceUrl": "https://lenaskitchenblog.com/easy-french-toast-with-caramelized-bananas/",
+    "photo": "Lena's Kitchen · skutočná fotografia french toastu s karamelizovaným banánom. Fotografia je vizuálnou referenciou; na zábere je bohatšia pôvodná verzia s maslom a cukrom, nie presná odľahčená SAVOR úprava.",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 240,
+    "batchWeight": 240,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt surovín; konkrétny chlieb a skyr môžu výsledok mierne zmeniť.",
+    "nutritionExtras": {
+      "fiber": 2.7,
+      "sugars": 10.4,
+      "saturatedFat": 2.2,
+      "salt": 0.72,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z gramáží; vajce je počítané ako 50 g jedlej časti a banán bez šupky.",
+      "reviewFlags": [
+        "Fotografia zobrazuje bohatšiu verziu s maslom/cukrom; SAVOR postup karamelizuje banán nasucho."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje lepok, vajce a mlieko."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Sladké raňajky s približne 20 g bielkovín bez proteínového prášku. Banán sa opečie nasucho, nie v cukrovom karameli.",
+    "difficulty": "Jednoduché",
+    "prepTime": 5,
+    "cookTime": 10,
+    "timeSplitStatus": "Toast a banán sa pripravujú na panvici; skyr sa mieša počas opekania.",
+    "tips": "Použi deň starý toastový chlieb. Ak je veľmi mäkký, namáčaj ho len krátko, inak sa môže roztrhnúť.",
+    "variations": "Škoricu môžeš doplniť kardamómom. Ak použiješ sladený skyr, výživové hodnoty sa zmenia.",
+    "storage": "Najlepšie čerstvé; toast po odležaní mäkne a banán stráca opečenú textúru."
+  },
+  {
+    "id": "apple-pie-thin-crepes-skyr",
+    "name": "Tenké apple pie palacinky s vanilkovým skyrom",
+    "kcal": 300,
+    "p": 21.9,
+    "c": 39.3,
+    "f": 6.2,
+    "time": 20,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "Sweet",
+      "High Protein",
+      "Low Calorie",
+      "Single Serve"
+    ],
+    "img": "https://savaskitchen.com/wp-content/uploads/2025/08/apple-cinnamon-crepes-1.jpg",
+    "desc": "Dve tenké palacinky plnené mäkkými jablkami so škoricou a podávané s vanilkovým skyrom. Chuť klasického apple pie v ľahkej raňajkovej porcii.",
+    "ingredients": [
+      [
+        "Pšeničná hladká múka",
+        "25 g"
+      ],
+      [
+        "Vajce",
+        "1 ks (cca 50 g bez škrupiny)"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "50 ml"
+      ],
+      [
+        "Jablko, očistené od jadrovníka",
+        "100 g"
+      ],
+      [
+        "Skyr natural",
+        "100 g"
+      ],
+      [
+        "Mletá škorica",
+        "1/3 ČL"
+      ],
+      [
+        "Vanilkový extrakt",
+        "pár kvapiek"
+      ],
+      [
+        "Voda na dusenie jabĺk",
+        "15–30 ml"
+      ],
+      [
+        "Soľ",
+        "malá štipka"
+      ],
+      [
+        "Olejový sprej na panvicu",
+        "minimálne množstvo"
+      ]
+    ],
+    "steps": [
+      "Vajce rozšľahaj s mliekom a štipkou soli. Prisyp múku a metličkou vymiešaj hladké riedke cesto bez hrudiek. Nechaj ho 5–10 minút odpočívať, aby múka nasiakla tekutinu.",
+      "Jablko nakrájaj na malé kocky. Daj ho do malej panvice s 15–30 ml vody a škoricou. Prikry a duste 4–6 minút, kým zmäkne, ale nerozpadne sa na kašu. Podľa potreby pridaj po lyžičke vodu.",
+      "Rozohrej nepriľnavú palacinkovú panvicu a použi len minimálne množstvo olejového spreja. Polovicu cesta rozlej v tenkej vrstve a krúživým pohybom rozprestri. Opekaj približne 45–60 sekúnd, otoč a krátko dopeč. Rovnako priprav druhú palacinku.",
+      "Skyr premiešaj s vanilkou. Ak je príliš hustý, pridaj 1–2 čajové lyžičky vody, aby sa dal ľahko rozotrieť.",
+      "Palacinky naplň teplými jablkami, zroluj alebo prelož na štvrtiny a podávaj s vanilkovým skyrom."
+    ],
+    "source": "SAVOR · vlastná odľahčená adaptácia",
+    "sourceUrl": "https://savaskitchen.com/apple-cinnamon-crepes-made-with-fresh-apples-in-the-batter/",
+    "photo": "Savas Kitchen · skutočná fotografia tenkých jablkovo-škoricových crepes. Fotografia ukazuje rolované jablkové palacinky; SAVOR verzia má jablkovú náplň a skyr bokom.",
+    "yieldCount": 1,
+    "yieldUnit": "porcie (2 tenké palacinky)",
+    "portionGrams": 325,
+    "batchWeight": 325,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt surovín; závisí od múky, mlieka a skyru.",
+    "nutritionExtras": {
+      "fiber": 3,
+      "sugars": 13,
+      "saturatedFat": 1.8,
+      "salt": 0.55,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z gramáží; jablko je vážené bez jadrovníka a skyr je natural bez pridaného cukru.",
+      "reviewFlags": [
+        "Fotografia zobrazuje podobné jablkovo-škoricové palacinky, nie presne túto verziu s oddelenou jablkovou náplňou a skyrom."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje lepok, vajce a mlieko."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Dve skutočne tenké palacinky s výraznou jablkovou náplňou a skyrom, ktorý pridáva bielkoviny bez proteínového prášku.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 10,
+    "timeSplitStatus": "Cesto odpočíva počas dusenia jabĺk; palacinky sa pečú krátko.",
+    "tips": "Ak je cesto po odpočinutí príliš husté, pridaj 5–10 ml vody. Panvicu neprehrievaj, aby sa tenké palacinky netrhali.",
+    "variations": "Do jabĺk môžeš pridať štipku muškátového orieška alebo kardamómu. Med ani cukor nie sú potrebné.",
+    "storage": "Palacinky a náplň skladuj oddelene v chladničke do 1 dňa; skyr pridaj až pri podávaní."
+  },
+  {
+    "id": "baked-apple-quark-oat-walnut",
+    "name": "Pečené jablko s tvarohovou, ovsenou a orechovou náplňou",
+    "kcal": 224,
+    "p": 19,
+    "c": 32,
+    "f": 3.5,
+    "time": 30,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "Sweet",
+      "Dessert",
+      "High Protein",
+      "Low Calorie",
+      "Single Serve"
+    ],
+    "img": "https://femhub.decorexpro.com/wp-content/uploads/2019/06/%D1%8F%D0%B1%D0%BB%D0%BE%D0%BA%D0%B8-%D0%B7%D0%B0%D0%BF%D0%B5%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D1%81-%D1%82%D0%B2%D0%BE%D1%80%D0%BE%D0%B3%D0%BE%D0%BC-8.jpg",
+    "desc": "Mäkké pečené jablko plnené jemným tvarohom, ovsenými vločkami, škoricou a trochou vlašských orechov. Teplý dezert, ktorý chutí ako jablkový koláč bez cesta.",
+    "ingredients": [
+      [
+        "Jablko, celé",
+        "160 g"
+      ],
+      [
+        "Jemný nízkotučný tvaroh (približne 0,5–1 % tuku)",
+        "125 g"
+      ],
+      [
+        "Ovsené vločky",
+        "8 g"
+      ],
+      [
+        "Vlašské orechy",
+        "3 g"
+      ],
+      [
+        "Mletá škorica",
+        "1/4 ČL"
+      ],
+      [
+        "Vanilkový extrakt alebo vanilka",
+        "pár kvapiek"
+      ],
+      [
+        "Citrónová šťava",
+        "3 ml"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C. Jablko umy a osušíš. Opatrne vykroj jadrovník tak, aby si neprepichla spodok a zostalo dno, ktoré udrží náplň. Ak je otvor úzky, mierne ho rozšír lyžičkou.",
+      "Tvaroh premiešaj s ovsenými vločkami, škoricou, vanilkou a citrónovou šťavou. Nechaj 3–5 minút postáť, aby vločky trochu nasiakli. Ak je tvaroh veľmi suchý, pridaj 1 čajovú lyžičku vody.",
+      "Jablko polož do malej zapekacej misky. Naplň ho tvarohovou zmesou; zvyšok môžeš navŕšiť na vrch. Misku podlej 1–2 lyžicami vody, aby sa jablko nevysušilo.",
+      "Peč približne 20–25 minút podľa odrody a veľkosti jablka, kým dužina zmäkne, ale jablko stále drží tvar. Ak vrch náplne príliš rýchlo tmavne, voľne ho prikry alobalom.",
+      "Vlašské orechy nasekaj nadrobno a nasucho krátko opeč na panvici. Posyp nimi hotové jablko až po upečení, aby zostali chrumkavé."
+    ],
+    "source": "SAVOR · vlastná odľahčená adaptácia",
+    "sourceUrl": "https://femhub.decorexpro.com/en/recipes/yabloki-zapechennye-s-tvorogom/",
+    "photo": "Femhub · skutočná fotografia pečených jabĺk s tvarohovou náplňou. Zobrazuje rovnaký typ dezertu, ale inú veľkosť porcie a sladšiu pôvodnú úpravu.",
+    "yieldCount": 1,
+    "yieldUnit": "plnené jablko",
+    "portionGrams": 296,
+    "batchWeight": 296,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt; počíta s nízkotučným tvarohom. Pri tučnejšom tvarohu budú kcal aj tuky vyššie.",
+    "nutritionExtras": {
+      "fiber": 4.1,
+      "sugars": 17.2,
+      "saturatedFat": 0.7,
+      "salt": 0.15,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z gramáží; jablko je vážené celé, jedlá časť po odstránení jadrovníka je o niečo nižšia.",
+      "reviewFlags": [
+        "Použiť nízkotučný tvaroh; bežný 5–9 % tvaroh výrazne zvýši energiu a tuky.",
+        "Orechy sú len malá chrumkavá posýpka, nie sú súčasťou náplne."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a vlašské orechy."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Jedno plnené jablko s veľkým podielom nízkotučného tvarohu. Orechy sú ponechané v malej dávke, aby dodali chuť bez výrazného navýšenia energie.",
+    "difficulty": "Jednoduché",
+    "prepTime": 8,
+    "cookTime": 22,
+    "timeSplitStatus": "Čas pečenia závisí od odrody a veľkosti jablka.",
+    "tips": "Použi pevnejšie jablko a pri vykrajovaní neprepichni spodok. Mäkké odrody sa môžu po 20 minútach rozpadávať.",
+    "variations": "Pre výraznejšiu chuť pridaj citrónovú kôru alebo štipku kardamómu. Ak použiješ tvaroh s vyšším obsahom tuku, prepočítaj výživové hodnoty.",
+    "storage": "Najlepšie teplé. V chladničke vydrží do 1 dňa; orechy pridaj až po opätovnom ohriatí."
+  },
+  {
+    "id": "banana-chocolate-skyr-baked-custard",
+    "name": "Banánovo-čokoládový baked custard so skyrom",
+    "kcal": 214,
+    "p": 19,
+    "c": 24.2,
+    "f": 5.9,
+    "time": 35,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "Sweet",
+      "Dessert",
+      "High Protein",
+      "Low Calorie",
+      "Single Serve"
+    ],
+    "img": "https://digitalcontent.api.tesco.com/v2/media/realfood/7f780015-7512-4f28-ac0e-f7143750c813/Tesco%2BOnline%2BBananaChocolateCustardPots%2B3492%2B%28LH%29.jpeg",
+    "desc": "Jemný čokoládový banánový krém upečený vo vodnom kúpeli. Po vychladnutí drží tvar ako mäkký puding a vďaka skyru má viac bielkovín než klasický custard.",
+    "ingredients": [
+      [
+        "Banán, zrelý a bez šupky",
+        "60 g"
+      ],
+      [
+        "Vajce",
+        "1 ks (cca 50 g bez škrupiny)"
+      ],
+      [
+        "Skyr natural",
+        "100 g"
+      ],
+      [
+        "Nesladené kakao",
+        "5 g"
+      ],
+      [
+        "Kukuričný škrob",
+        "4 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "pár kvapiek"
+      ],
+      [
+        "Soľ",
+        "malá štipka"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 160 °C. Priprav jednu menšiu teplovzdornú zapekaciu misku alebo ramekin s objemom približne 180–220 ml.",
+      "Banán roztlač alebo rozmixuj dohladka. Pridaj vajce, skyr, kakao, kukuričný škrob, vanilku a štipku soli. Mixuj len krátko, kým vznikne hladká zmes bez hrudiek; zbytočne do nej nezašľahávaj veľa vzduchu.",
+      "Zmes nalej do ramekinu. Ramekin vlož do menšej hlbšej zapekacej nádoby a opatrne do nej nalej horúcu vodu tak, aby siahala približne do polovice výšky ramekinu.",
+      "Peč vo vodnom kúpeli približne 25–30 minút. Okraje majú byť pevné a stred sa má pri jemnom pohybe ešte mierne triasť, nie však byť tekutý. Pri použití kuchynského teplomera má stred dosiahnuť aspoň 71 °C.",
+      "Ramekin opatrne vyber z vodného kúpeľa a nechaj 15 minút chladnúť. Potom ho daj aspoň na 1 hodinu do chladničky, kde custard ešte spevnie. Podávaj priamo v miske."
+    ],
+    "source": "SAVOR · vlastná odľahčená adaptácia",
+    "sourceUrl": "https://www.tesco.com/recipes/en-GB/recipe/banana-and-chocolate-custard-pots/ingredients",
+    "photo": "Tesco Real Food · skutočná fotografia banánovo-čokoládových custard pohárikov. Zobrazuje varenú vrstvenú verziu s čokoládovou vrstvou, nie presne tento jednoporciový pečený skyr custard; ide o chuťovo a surovinovo blízku referenciu.",
+    "yieldCount": 1,
+    "yieldUnit": "ramekin",
+    "portionGrams": 219,
+    "batchWeight": 219,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt; závisí od zrelosti banánu a konkrétneho skyru.",
+    "nutritionExtras": {
+      "fiber": 2.7,
+      "sugars": 14.4,
+      "saturatedFat": 2.1,
+      "salt": 0.18,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z gramáží; vajce je počítané ako 50 g jedlej časti.",
+      "reviewFlags": [
+        "Fotografia zobrazuje vrstvený banánovo-čokoládový custard varený na sporáku, nie pečený skyr custard.",
+        "Pri vodnom kúpeli kontrolovať stred; samotné trasenie nie je náhradou bezpečnej teploty vajca."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje vajce a mlieko."
+    },
+    "isMealPrep": true,
+    "isSingleServe": true,
+    "about": "Malý pečený dezert s konzistenciou medzi jemným pudingom a custardom. Banán prirodzene sladí, kakao dodá čokoládovú chuť a skyr zvýši obsah bielkovín.",
+    "difficulty": "Jednoduché",
+    "prepTime": 5,
+    "cookTime": 30,
+    "timeSplitStatus": "Čas zahŕňa pečenie vo vodnom kúpeli; chladenie minimálne 1 hodinu nie je započítané.",
+    "tips": "Použi menší ramekin a nelej doň vriacu vodu priamo. Ak je stred po 30 minútach tekutý, pokračuj po 3 minútach; neprepeč ho, inak bude gumový.",
+    "variations": "Pre intenzívnejšiu čokoládovú chuť môžeš zvýšiť kakao na 7 g, čím sa mierne zmenia výživové hodnoty. Sladidlo nie je potrebné pri zrelom banáne.",
+    "storage": "Po upečení rýchlo schlaď a uchovaj prikryté v chladničke do 2 dní. Nenechávaj dlho pri izbovej teplote."
   }
 ];
