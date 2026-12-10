@@ -31016,6 +31016,10 @@
       [
         "Vaječné bielky",
         "66 g"
+      ],
+      [
+        "Voda na rozpustenie kávy",
+        "10 ml"
       ]
     ],
     "steps": [
@@ -31049,7 +31053,7 @@
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Orientačný výpočet z gramáží a generických hodnôt; karamelová omáčka a sušienky sa líšia podľa značky.",
+      "method": "Orientačný výpočet z gramáží a generických hodnôt; 10 ml vody na espresso neovplyvňuje energetickú hodnotu. Karamelová omáčka a sušienky sa líšia podľa značky.",
       "reviewFlags": []
     },
     "dietaryFlags": {
@@ -56089,6 +56093,10 @@
       [
         "Soľ a čierne korenie",
         "podľa chuti"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
       ]
     ],
     "steps": [
@@ -56343,6 +56351,10 @@
       [
         "Čierne korenie",
         "podľa chuti"
+      ],
+      [
+        "Voda na namočenie sušených húb",
+        "80 ml"
       ]
     ],
     "steps": [
@@ -56357,8 +56369,8 @@
     "sourceUrl": "https://health.clevelandclinic.org/recipe-three-mushroom-barley-soup",
     "yieldCount": 1,
     "yieldUnit": "veľkej misky",
-    "portionGrams": 620,
-    "batchWeight": 620,
+    "portionGrams": 700,
+    "batchWeight": 700,
     "nutritionStatus": "Odhad podľa gramáže surovín; krúpy sú vážené v suchom stave.",
     "photo": "Cleveland Clinic · 3-Mushroom Barley Soup; fotografia zobrazuje hubovú polievku s krúpami.",
     "nutritionExtras": {
@@ -56375,7 +56387,7 @@
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Orientačný výpočet z gramáží; skutočné hodnoty závisia od druhu krúp, húb a vývaru.",
+      "method": "Orientačný výpočet z gramáží; 80 ml vody z namáčania húb je zahrnutých v hmotnosti porcie a nemení energetickú hodnotu. Skutočné hodnoty závisia od druhu krúp, húb a vývaru.",
       "reviewFlags": []
     },
     "dietaryFlags": {
@@ -56839,6 +56851,10 @@
       [
         "Čerstvý koriander",
         "4 g"
+      ],
+      [
+        "Soľ",
+        "podľa chuti"
       ]
     ],
     "steps": [
