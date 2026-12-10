@@ -139,7 +139,7 @@ window.SAVOR_TRY_RECIPES = [
 {
   "id": "xmas-pear-cardamom-tartlets",
   "name": "Hruškové tartaletky s ľahšou mandľovou frangipane a kardamómom",
-  "kcal": 186,
+  "kcal": 189,
   "p": 4.7,
   "c": 22.5,
   "f": 8.9,
