@@ -84,7 +84,7 @@ jobs:
           ids = IDs()
           ids.feed(html)
           assert len(ids.values) == len(set(ids.values)), "Static HTML contains duplicate IDs"
-          assert 'savor-app.js?v=20261210-0818' in html, "The main app runtime must use the current cache-busting version"
+          assert 'savor-app.js?v=20261210-0930' in html, "The main app runtime must use the current cache-busting version"
 
           required = ['id="homeGrid"', 'id="exploreGrid"', 'id="plannerContent"', 'id="kitchenContent"', 'id="recipeModal"', 'savor-config.js', 'savor-app.js', 'firebase-auth.js']
           for item in required:
@@ -96,7 +96,7 @@ jobs:
           assert html.lower().count("<div") == html.lower().count("</div>"), "HTML div elements must be balanced"
           assert "savorEmergencyRecipeRecovery" in html, "Emergency recipe recovery renderer is missing"
           assert Path("savor-app.js").is_file(), "The extracted app runtime file is missing"
-          assert "recipes.json?v=20261210-0818" in Path("savor-app.js").read_text(encoding="utf-8"), "Recipe feed URL must use the current cache-busting version"
+          assert "recipes.json?v=20261210-0930" in Path("savor-app.js").read_text(encoding="utf-8"), "Recipe feed URL must use the current cache-busting version"
           app = Path("savor-app.js").read_text(encoding="utf-8")
           rules = Path("firestore.rules").read_text(encoding="utf-8")
           assert "SAVOR_EXPORT_PERSONAL_DATA" in app and "SAVOR_RESTORE_PERSONAL_DATA" in app, "Personal data export/restore hooks are missing"
