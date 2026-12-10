@@ -119,19 +119,22 @@ function renderRecipeFeedError(){
   ['homeGrid','sweetGrid','exploreGrid'].forEach(id=>{const el=document.getElementById(id);if(el){el.removeAttribute('aria-busy');el.innerHTML=markup;}});
 }
 async function refreshRecipeFeed(){
+  window.SAVOR_RECIPE_FEED_STATUS={state:'loading',startedAt:new Date().toISOString()};
   try{
-    const response=await fetch('./recipes.json',{cache:'no-cache'});
+    const response=await fetch('./recipes.json?v=20261210-0727',{cache:'no-store'});
     if(!response.ok)throw new Error('Recipe library HTTP '+response.status);
     const remote=await response.json();
     if(!Array.isArray(remote)||!remote.length)throw new Error('Recipe library is empty or invalid.');
+    window.SAVOR_RECIPE_FEED_STATUS={state:'loaded',count:remote.length,loadedAt:new Date().toISOString()};
     const published=window.SAVOR_MERGE_CLOUD_RECIPES?window.SAVOR_MERGE_CLOUD_RECIPES(remote):remote;
     recipes=published.concat(aiGenerated.filter(x=>!published.some(r=>r.id===x.id)));
     enrichRecipeMeta();homeSelections={};renderHome();renderExplore();renderSearch();renderSaved();
     ['homeGrid','sweetGrid','exploreGrid'].forEach(id=>document.getElementById(id)?.removeAttribute('aria-busy'));
     if(document.querySelector('#recipeModal.open'))closeRecipe();
   }catch(error){
+    window.SAVOR_RECIPE_FEED_STATUS={state:'error',message:error?.message||String(error),failedAt:new Date().toISOString()};
     console.error('SAVOR recipe library failed to load:',error);
-    if(!recipes.length)renderRecipeFeedError();
+    renderRecipeFeedError();
   }
 }
 refreshRecipeFeed();
