@@ -35,7 +35,7 @@ const recipeSchema = {
         tips: { type: "string" },
         storage: { type: "string" }
       },
-      required: ["name", "description", "servings", "prepTime", "cookTime", "difficulty", "ingredients", "steps", "kcal", "protein", "carbs", "fat", "fiber", "sugars", "saturatedFat", "salt", "portionGrams", "tips", "storage"]
+      required: ["id", "name", "description", "servings", "prepTime", "cookTime", "difficulty", "ingredients", "steps", "kcal", "protein", "carbs", "fat", "fiber", "sugars", "saturatedFat", "salt", "portionGrams", "tips", "storage"]
     }
   ]
 };
