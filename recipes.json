@@ -48646,5 +48646,263 @@
     "tips": "Náplň musí byť hustá a syrniky dôkladne uzavreté. Kakaové cesto opekaj pomaly, aby sa povrch nespálil skôr, než sa prehreje stred.",
     "variations": "Ak zmeníš množstvo lieskovoorieškového masla, kakaa alebo jogurtu, treba znovu prepočítať výživové hodnoty.",
     "storage": "Najlepšie chutia čerstvé. Vychladnuté zvyšky uchovaj v uzavretej nádobe v chladničke do 2 dní."
+  },
+  {
+    "id": "savor-gochujang-turkey-stuffed-sweet-potato",
+    "name": "Gochujang morčacie plnené bataty s limetkou",
+    "kcal": 485,
+    "p": 34,
+    "c": 58,
+    "f": 12,
+    "time": 55,
+    "tag": "High Protein",
+    "cats": [
+      "Creative Meals",
+      "Lunch",
+      "Dinner",
+      "High Protein"
+    ],
+    "img": "https://assets.bonappetit.com/photos/68d2e9bbd647c88810262610/1%3A1/w_2560%2Cc_limit/20250814_BA-25-07-14-WEB_03_FGFP%2520Gochujang%2520Sweet%2520Potatoes_059_FINAL_WEB.jpg",
+    "desc": "Mäkký pečený batat naplnený šťavnatým morčacím ragú s gochujangom, paradajkou a sezamom; limetka a jarná cibuľka vyvážia sladko-pikantnú glazúru.",
+    "ingredients": [
+      [
+        "Batat, stredný",
+        "200 g"
+      ],
+      [
+        "Mleté morčacie mäso, chudé",
+        "125 g"
+      ],
+      [
+        "Cibuľa",
+        "40 g"
+      ],
+      [
+        "Zelená paprika",
+        "50 g"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik (5 g)"
+      ],
+      [
+        "Paradajkový pretlak",
+        "20 g"
+      ],
+      [
+        "Gochujang pasta",
+        "15 g"
+      ],
+      [
+        "Sójová omáčka",
+        "8 ml"
+      ],
+      [
+        "Sezamový olej",
+        "4 g"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Med",
+        "5 g"
+      ],
+      [
+        "Jarná cibuľka",
+        "10 g"
+      ],
+      [
+        "Čerstvý koriander",
+        "5 g"
+      ],
+      [
+        "Limetková šťava",
+        "10 ml"
+      ],
+      [
+        "Voda",
+        "40 ml"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 200 °C. Batat umy, osušíš, niekoľkokrát popichaj vidličkou a polož na plech s papierom na pečenie. Peč približne 40–50 minút podľa hrúbky, kým sa dá ľahko prepichnúť nožom.",
+      "Kým sa batat pečie, na panvici zohrej olivový olej. Pridaj nadrobno nakrájanú cibuľu a papriku a opekaj 5–6 minút, aby zmäkli.",
+      "Pridaj cesnak a morčacie mäso. Rozdeľ ho vareškou na malé kúsky a opekaj 5–7 minút, kým už nie je ružové a je dôkladne tepelne upravené.",
+      "Vmiešaj paradajkový pretlak, gochujang, sójovú omáčku, sezamový olej, med a vodu. Na miernom ohni povar 3–4 minúty, kým vznikne hustá lesklá omáčka. Ak je príliš hustá, pridaj lyžicu vody.",
+      "Upečený batat pozdĺžne narež, ale nerozdeľ ho úplne. Dužinu vo vnútri zľahka roztlač vidličkou, naplň morčacou zmesou a posyp jarnou cibuľkou a koriandrom. Podávaj s limetkovou šťavou."
+    ],
+    "source": "Vlastná SAVOR adaptácia inšpirovaná Gochujang Turkey Sweet Potatoes · Bon Appétit (Millie Peartree)",
+    "sourceUrl": "https://www.bonappetit.com/recipe/gochujang-turkey-sweet-potatoes",
+    "yieldCount": 1,
+    "yieldUnit": "plneného batatu",
+    "portionGrams": 535,
+    "batchWeight": 535,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt surovín; obsah tuku v mletom morčacom mäse a slanosť gochujangu sa líšia podľa značky.",
+    "photo": "Bon Appétit · Gochujang Turkey Sweet Potatoes; fotografia pôvodného jedla",
+    "nutritionExtras": {
+      "fiber": 8.2,
+      "sugars": 18.4,
+      "saturatedFat": 2.8,
+      "salt": 2.1,
+      "per100g": {
+        "fiber": 1.53,
+        "sugars": 3.44,
+        "saturatedFat": 0.52,
+        "salt": 0.39
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný prepočet z uvedených gramáží a generických nutričných hodnôt; hodnoty sa môžu líšiť podľa značiek a tuku v mäse.",
+      "reviewFlags": [],
+      "kcalPer100g": 90.7,
+      "proteinPer100g": 6.4,
+      "carbsPer100g": 10.8,
+      "fatPer100g": 2.2
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje morčacie mäso, sóju a sezam; pri alergiách skontroluj etiketu gochujangu a sójovej omáčky."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Kompletné sýte jedlo: pečený batat ako príloha aj základ, morčacie mäso s pikantnou gochujang glazúrou a čerstvé bylinky.",
+    "difficulty": "Stredné",
+    "prepTime": 10,
+    "cookTime": 45,
+    "timeSplitStatus": "Časy sú orientačné; batat sa pečie súbežne s prípravou mäsovej zmesi.",
+    "tips": "Ak má batat väčší priemer, predĺž pečenie; hotový je vtedy, keď nôž prejde stredom bez odporu.",
+    "variations": "Pálivosť uprav množstvom gochujangu. Koriander môžeš vymeniť za petržlenovú vňať.",
+    "storage": "Morčaciu zmes skladuj oddelene od batatu v uzavretej nádobe v chladničke a spotrebuj do 2 dní."
+  },
+  {
+    "id": "savor-miso-aubergine-edamame-rice",
+    "name": "Miso baklažán s hnedou ryžou, edamame a limetkovou uhorkou",
+    "kcal": 455,
+    "p": 23,
+    "c": 76,
+    "f": 10,
+    "time": 40,
+    "tag": "Vegetarian",
+    "cats": [
+      "Creative Meals",
+      "Lunch",
+      "Dinner",
+      "Vegetarian",
+      "High Protein"
+    ],
+    "img": "https://digitalcontent.api.tesco.com/v2/media/realfood/d25e192c-3f38-4215-b50d-72a30af88863/RFO%2B1400x919%2BMiso%2Baubergine%2B%26%2Bbrown%2Brice%2Bbowls.jpeg",
+    "desc": "Lepkavý pečený baklažán s bielym misom a javorom, hnedá ryža a edamame; svieža uhorka, limetka a chilli dodajú kontrast.",
+    "ingredients": [
+      [
+        "Baklažán",
+        "250 g"
+      ],
+      [
+        "Hnedá ryža, suchá",
+        "50 g"
+      ],
+      [
+        "Edamame, lúpané",
+        "100 g"
+      ],
+      [
+        "Biela miso pasta",
+        "15 g"
+      ],
+      [
+        "Sójová omáčka so zníženým obsahom soli",
+        "5 ml"
+      ],
+      [
+        "Javorový sirup",
+        "5 g"
+      ],
+      [
+        "Olivový olej",
+        "5 g"
+      ],
+      [
+        "Uhorka",
+        "80 g"
+      ],
+      [
+        "Jarná cibuľka",
+        "15 g"
+      ],
+      [
+        "Červené chilli",
+        "5 g"
+      ],
+      [
+        "Limetková šťava a kôra",
+        "15 g"
+      ],
+      [
+        "Čerstvý koriander",
+        "5 g"
+      ],
+      [
+        "Voda",
+        "10 ml"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 200 °C (teplovzdušnú na 180 °C). Hnedú ryžu prepláchni a uvar podľa návodu; počítaj približne 30–35 minút, podľa druhu ryže.",
+      "Baklažán pozdĺžne rozštvrť a nakrájaj na dlhšie kusy. Na dužine urob plytké zárezy do mriežky, aby sa glazúra lepšie zachytila.",
+      "V miske rozmiešaj miso, sójovú omáčku, javorový sirup, olivový olej a vodu. Baklažán potri zmesou zo všetkých strán a ulož na plech reznou stranou nahor.",
+      "Peč 25–30 minút, v polovici otoč alebo prelej výpekom. Hotový baklažán má byť mäkký v strede a na okrajoch mierne skaramelizovaný.",
+      "Edamame uvar podľa návodu 3–5 minút. Uhorku nakrájaj na tenké plátky a premiešaj s limetkovou šťavou, kôrou a časťou chilli.",
+      "Do misky daj ryžu, edamame a glazovaný baklažán. Pridaj uhorku, jarnú cibuľku, zvyšné chilli a koriander. Na záver prelej zvyšnou glazúrou z plechu."
+    ],
+    "source": "Vlastná SAVOR adaptácia inšpirovaná Miso Aubergine and Brown Rice Bowls · Tesco Real Food",
+    "sourceUrl": "https://www.tesco.com/recipes/en-GB/recipe/miso-aubergine-and-brown-rice-bowls",
+    "yieldCount": 1,
+    "yieldUnit": "veľkej misky",
+    "portionGrams": 540,
+    "batchWeight": 540,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží; hodnoty závisia najmä od typu hnedej ryže, edamame a slanosti miso pasty.",
+    "photo": "Tesco Real Food · Miso aubergine and brown rice bowls; fotografia pôvodného jedla",
+    "nutritionExtras": {
+      "fiber": 13.1,
+      "sugars": 13.4,
+      "saturatedFat": 1.7,
+      "salt": 1.6,
+      "per100g": {
+        "fiber": 2.43,
+        "sugars": 2.48,
+        "saturatedFat": 0.31,
+        "salt": 0.3
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný prepočet z uvedených gramáží a generických nutričných hodnôt; údaje o omáčkach sa môžu líšiť podľa značky.",
+      "reviewFlags": [],
+      "kcalPer100g": 84.3,
+      "proteinPer100g": 4.3,
+      "carbsPer100g": 14.1,
+      "fatPer100g": 1.9
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": true,
+      "verifiedAgainstIngredients": true,
+      "note": "Vegánske pri použití vegánskeho miso a javorového sirupu; obsahuje sóju."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Kompletné rastlinné jedlo s hnedou ryžou, edamame a pečeným baklažánom; edamame dopĺňa bielkoviny a vlákninu.",
+    "difficulty": "Stredné",
+    "prepTime": 10,
+    "cookTime": 30,
+    "timeSplitStatus": "Ryža sa varí súbežne s pečením baklažánu.",
+    "tips": "Baklažán nekrájaj na príliš tenké plátky, aby sa pri pečení nevysušil.",
+    "variations": "Ak nemáš edamame, môžeš použiť podobné množstvo uvarených bôbov; výživové hodnoty sa zmenia.",
+    "storage": "Ryžu a baklažán skladuj v uzavretej nádobe v chladničke a spotrebuj do 2 dní."
   }
 ]
