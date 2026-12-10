@@ -54567,5 +54567,120 @@
     "variations": "Jahody možno nahradiť malinami alebo zmesou lesného ovocia. Pre cheesecake tón pridaj trochu citrónovej kôry.",
     "storage": "Najlepšia čerstvá; kašu a tvarohový krém možno skladovať oddelene v chladničke do 24 hodín.",
     "isPublic": true
+  },
+  {
+    "id": "grilled-chicken-rocket-wrap",
+    "name": "Grilovaný chicken & rocket wrap",
+    "kcal": 365,
+    "p": 31,
+    "c": 39,
+    "f": 10,
+    "time": 20,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Single Serve",
+      "High Protein"
+    ],
+    "img": "https://eu.tastescdn.net/thumbor/URB4Yi-582HnO3sYOCHVDv7LS0g%3D/1050x1050/filters%3Aquality%2865%29%3Abrightness%282%29%3Acontrast%282%29%3Argb%282%2C-2%2C0%29%3Asharpen%280.2%2C0.2%2Ctrue%29/couk/recipe/lLUkRDbxYV4xXuYdUqHr/13497f3e6d274fed3897786783def4.jpeg",
+    "desc": "Šťavnaté grilované kuracie mäso, rukola, paradajka a avokádový jogurtový dressing v mäkkej tortille.",
+    "ingredients": [
+      [
+        "Celozrnná tortilla",
+        "60 g"
+      ],
+      [
+        "Kuracie prsia, surové",
+        "100 g"
+      ],
+      [
+        "Rukola",
+        "25 g"
+      ],
+      [
+        "Paradajka",
+        "50 g"
+      ],
+      [
+        "Avokádo",
+        "25 g"
+      ],
+      [
+        "Biely grécky jogurt 2 %",
+        "30 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ],
+      [
+        "Parmezán",
+        "5 g"
+      ],
+      [
+        "Olivový olej",
+        "3 ml"
+      ],
+      [
+        "Cesnakový prášok",
+        "1 g"
+      ],
+      [
+        "Údená paprika",
+        "1 g"
+      ],
+      [
+        "Soľ",
+        "1 g"
+      ],
+      [
+        "Čierne korenie",
+        "1 štipka"
+      ]
+    ],
+    "steps": [
+      "Kuracie prsia osušíš papierovou utierkou a pozdĺžne rozrež na tenší plátok, aby sa prepiekli rovnomerne. Osoľ, okoreň a potri cesnakovým práškom, údenou paprikou a odmeraným olejom.",
+      "Rozohrej grilovaciu alebo nepriľnavú panvicu na stredne vysokú teplotu. Kuracie mäso opekaj približne 3–4 minúty z každej strany podľa hrúbky. Vnútorná teplota v najhrubšej časti má dosiahnuť 74 °C; potom mäso nechaj 3 minúty odpočívať.",
+      "Avokádo roztlač vidličkou a premiešaj s jogurtom, citrónovou šťavou a štipkou soli.",
+      "Paradajku nakrájaj na tenké plátky a rukolu opláchni a dôkladne osušíš. Kuracie mäso nakrájaj naprieč vláknami na pásiky.",
+      "Tortillu krátko zohrej na suchej panvici, aby zmäkla. Natri ju avokádovým dressingom, pridaj rukolu, paradajku a kuracie pásiky.",
+      "Posyp parmezánom, okraje zahň dovnútra a pevne zroluj. Wrap prekroj šikmo a podávaj ihneď."
+    ],
+    "source": "SAVOR – vlastná vysokoproteínová adaptácia kuracieho wrapu s rukolou; fotografia zodpovedá grilovanému kuraciemu wrapu so zeleninou.",
+    "yieldCount": 1,
+    "yieldUnit": "wrapu",
+    "portionGrams": 305,
+    "batchWeight": 305,
+    "sourceUrl": "https://www.tastelist.co.uk/recipe/homemade-stuffed-tortillas/lLUkRDbxYV4xXuYdUqHr",
+    "nutritionStatus": "Orientačný výpočet z gramáží; tortilla, jogurt a avokádo sa líšia podľa značky a zrelosti.",
+    "photo": "Tastelist – fotografia wrapu s grilovaným kuracím mäsom, rukolou a zeleninou.",
+    "nutritionExtras": {
+      "fiber": 6.5,
+      "sugars": 4.2,
+      "saturatedFat": 2.1,
+      "salt": 1.4,
+      "per100g": {},
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z kuracích pŕs, celozrnnej tortilly, avokáda, jogurtu a zeleniny."
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje lepok a mlieko."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Wrap kombinuje sýte kuracie mäso s rukolou a ľahkým avokádovo-jogurtovým dressingom. Grilovaná verzia zodpovedá použitej fotografii.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 10,
+    "tips": "Kuracie mäso neprepekaj; po dosiahnutí 74 °C ho nechaj odpočívať a až potom krájaj. Rukolu osušíš, aby tortilla nezvlhla.",
+    "variations": "Avokádo vymeň za cottage cheese rozmixovaný s jogurtom. Pre chrumkavú verziu je potrebné zmeniť aj fotografiu na skutočne chrumkavé kurča.",
+    "storage": "Najlepšie čerstvý. Uvarené kuracie mäso možno uchovať v chladničke do 2 dní; wrap zostav až pred podávaním.",
+    "isPublic": true
   }
 ]
