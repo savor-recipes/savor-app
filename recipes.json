@@ -54651,10 +54651,10 @@
   {
     "id": "sweet-potato-red-lentil-soup",
     "name": "Krémová batatovo-šošovicová polievka s limetkou",
-    "kcal": 335,
-    "p": 14,
-    "c": 49,
-    "f": 8,
+    "kcal": 297,
+    "p": 9,
+    "c": 42,
+    "f": 9,
     "time": 35,
     "tag": "SAVOR",
     "cats": [
@@ -54665,35 +54665,35 @@
       "High Fibre"
     ],
     "img": "https://images.production.immediate.co.uk/volatile/sites/30/2020/08/recipe-image-legacy-id-424727_12-793eaac.jpg?quality=90&resize=440%2C400",
-    "desc": "Hustá oranžová polievka z batatov a červenej šošovice s kari, zázvorom, limetkou a koriandrom.",
+    "desc": "Hladká batatovo-šošovicová polievka s jablkom, kari, zázvorom, mliekom a limetkou. Fotografia je z pôvodného receptu, nie z iného typu polievky.",
     "ingredients": [
       [
-        "Batat",
-        "180 g"
+        "Batat, očistený",
+        "133 g"
       ],
       [
         "Červená šošovica, suchá",
-        "35 g"
+        "17 g"
       ],
       [
         "Cibuľa",
-        "35 g"
+        "37 g"
       ],
       [
         "Jablko",
-        "35 g"
+        "30 g"
       ],
       [
         "Cesnak",
-        "4 g"
+        "2 g"
       ],
       [
-        "Zázvor",
+        "Čerstvý zázvor",
         "5 g"
       ],
       [
         "Zeleninový vývar",
-        "250 ml"
+        "200 ml"
       ],
       [
         "Polotučné mlieko",
@@ -54701,48 +54701,47 @@
       ],
       [
         "Olivový olej",
-        "4 ml"
+        "7.5 ml"
       ],
       [
         "Kari korenie",
-        "2 g"
+        "1 g"
       ],
       [
         "Limeta, šťava",
-        "8 ml"
+        "5 ml"
       ],
       [
-        "Koriander",
-        "4 g"
+        "Koriandrové stonky a listy",
+        "5 g"
       ]
     ],
     "steps": [
-      "Šošovicu prepláchni. Batat nakrájaj na malé kocky, cibuľu nasekaj, jablko nastrúhaj a cesnak so zázvorom nasekaj najemno.",
-      "V hrnci krátko rozvoňaj kari korenie, pridaj olej, cibuľu a jablko. Restuj 4 minúty na miernom ohni.",
-      "Vmiešaj cesnak a zázvor, po 30 sekundách pridaj batat a šošovicu. Zalej vývarom a priveď do varu.",
-      "Prikry a var 18–22 minút, kým batat zmäkne a šošovica sa rozvarí. Občas premiešaj, aby sa nič neprichytilo.",
-      "Prilej mlieko a rozmixuj tyčovým mixérom do hladka. Ak je polievka príliš hustá, pridaj trochu horúcej vody.",
-      "Odstav, vmiešaj limetkovú šťavu a podávaj s nasekaným koriandrom."
+      "V hrnci nasucho krátko opeč kari korenie približne 1–2 minúty, kým sa rozvonia. Pridaj olivový olej.",
+      "Cibuľu a jablko nastrúhaj alebo nasekaj nadrobno. Pridaj ich do hrnca spolu s cesnakom, zázvorom a nasekanými stonkami koriandra. Restuj 5 minút na miernom ohni.",
+      "Batat ošúp a nahrubo nastrúhaj. Pridaj ho do hrnca spolu s prepláchnutou červenou šošovicou, vývarom a mliekom.",
+      "Priveď do mierneho varu, prikry a var približne 20 minút, kým batat zmäkne a šošovica sa uvarí.",
+      "Polievku rozmixuj tyčovým mixérom dohladka. Ak je príliš hustá, pridaj trochu horúcej vody.",
+      "Vmiešaj limetkovú šťavu, ochutnaj a podávaj s nasekanými listami koriandra."
     ],
     "source": "SAVOR – jednoporcová adaptácia; podklady a fotografia z uvedeného zdroja.",
     "yieldCount": 1,
-    "yieldUnit": "porcie",
-    "portionGrams": 610,
-    "batchWeight": 610,
+    "yieldUnit": "misky",
+    "portionGrams": 460,
+    "batchWeight": 460,
     "sourceUrl": "https://www.bbcgoodfood.com/recipes/sweet-potato-lentil-soup",
-    "nutritionStatus": "Revidovaný orientačný odhad na porciu. Pred publikovaním boli skontrolované gramáže a počet porcií; hodnoty sa môžu líšiť podľa značiek a vývaru.",
-    "photo": "BBC Good Food – hladká oranžová batatovo-šošovicová polievka s koriandrovou ozdobou.",
+    "nutritionStatus": "Nutričné hodnoty podľa uvedeného zdrojového receptu na jednu porciu. Pri použití iných značiek vývaru či mlieka sa môžu mierne líšiť.",
+    "photo": "BBC Good Food – originálna fotografia hladkej batatovo-šošovicovej polievky s koriandrom; zdrojový recept obsahuje batat, šošovicu, jablko, mlieko a limetu.",
     "nutritionExtras": {
       "fiber": 8,
-      "sugars": 7,
+      "sugars": 15,
       "saturatedFat": 2,
-      "salt": 1,
+      "salt": 0.71,
       "per100g": {},
-      "status": "reviewed_estimate",
+      "status": "source_per_serving",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Ručne prepočítaný orientačný odhad podľa gramáží receptu; nie laboratórne meranie.",
-      "reviewFlags": []
+      "method": "Nutričné hodnoty sú prevzaté z pôvodného receptu na jednu porciu; gramáže boli upravené na jednu porciu."
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -54763,10 +54762,10 @@
   {
     "id": "winter-vegetable-lentil-soup",
     "name": "Zeleninová polievka s červenou šošovicou a tymianom",
-    "kcal": 315,
+    "kcal": 264,
     "p": 16,
-    "c": 49,
-    "f": 4,
+    "c": 37,
+    "f": 3,
     "time": 40,
     "tag": "SAVOR",
     "cats": [
@@ -54777,15 +54776,15 @@
       "High Fibre"
     ],
     "img": "https://images.production.immediate.co.uk/volatile/sites/30/2020/08/winter-soup-65c837b.jpg?quality=90&resize=440%2C400",
-    "desc": "Rustikálna paradajkovo-zeleninová polievka s červenou šošovicou, mrkvou, pórom, zelerom a tymianom.",
+    "desc": "Rustikálna zeleninová polievka s červenou šošovicou, pórom, mrkvou a zelerom. Zostáva kúsková, presne ako na zdrojovej fotografii.",
     "ingredients": [
       [
         "Červená šošovica, suchá",
-        "45 g"
+        "42.5 g"
       ],
       [
         "Mrkva",
-        "80 g"
+        "60 g"
       ],
       [
         "Zelerová stopka",
@@ -54793,64 +54792,59 @@
       ],
       [
         "Pór",
-        "60 g"
+        "75 g"
       ],
       [
         "Paradajkový pretlak",
-        "12 g"
+        "15 g"
+      ],
+      [
+        "Čerstvý tymian",
+        "2 g"
       ],
       [
         "Cesnak",
         "4 g"
       ],
       [
-        "Zeleninový vývar",
-        "350 ml"
-      ],
-      [
-        "Tymian",
-        "1 g"
+        "Zeleninový bujón",
+        "5 g"
       ],
       [
         "Mletý koriander",
         "1 g"
       ],
       [
-        "Olivový olej",
-        "3 ml"
-      ],
-      [
-        "Petržlenová vňať",
-        "3 g"
+        "Voda",
+        "750 ml"
       ]
     ],
     "steps": [
-      "Šošovicu prepláchni. Mrkvu nakrájaj na malé kocky, zeler na plátky a pór na polkolieska; pór dôkladne prepláchni.",
-      "V hrnci zohrej olej a 4–5 minút restuj mrkvu, zeler a pór, aby mierne zmäkli.",
-      "Pridaj nasekaný cesnak, pretlak, tymian a mletý koriander. Miešaj približne 30 sekúnd.",
-      "Prisyp šošovicu, zalej vývarom a priveď do varu. Stíš plameň, prikry a var 22–27 minút, kým je šošovica mäkká.",
-      "Pre hustejšiu textúru rozmixuj iba malú časť polievky a vráť ju späť; zvyšok nechaj s viditeľnými kúskami zeleniny.",
-      "Dochuť podľa potreby a podávaj s nasekanou petržlenovou vňaťou."
+      "Mrkvu nakrájaj na štvrtiny pozdĺžne a potom na malé kúsky. Zeler nakrájaj na plátky a pór na kolieska.",
+      "Šošovicu prepláchni pod studenou vodou. Cesnak nasekaj a z tymianu stiahni lístky.",
+      "Všetky pripravené suroviny vlož do menšieho hrnca: šošovicu, zeleninu, pretlak, tymian, cesnak, bujón a koriander.",
+      "Zalej 750 ml vriacej vody a dobre premiešaj, aby sa pretlak a bujón rozpustili.",
+      "Prikry a nechaj mierne bublať približne 30 minút, kým zelenina aj šošovica úplne nezmäknú.",
+      "Podávaj s kúskami zeleniny a šošovice. Ak chceš hustejšiu konzistenciu, rozmixuj približne tretinu polievky a vmiešaj späť."
     ],
     "source": "SAVOR – jednoporcová adaptácia; podklady a fotografia z uvedeného zdroja.",
     "yieldCount": 1,
-    "yieldUnit": "porcie",
+    "yieldUnit": "misky",
     "portionGrams": 650,
     "batchWeight": 650,
     "sourceUrl": "https://www.bbcgoodfood.com/recipes/winter-vegetable-lentil-soup",
-    "nutritionStatus": "Revidovaný orientačný odhad na porciu. Pred publikovaním boli skontrolované gramáže a počet porcií; hodnoty sa môžu líšiť podľa značiek a vývaru.",
-    "photo": "BBC Good Food – červená zeleninová polievka s viditeľnou šošovicou, pórom a kúskami zeleniny.",
+    "nutritionStatus": "Nutričné hodnoty podľa uvedeného zdrojového receptu na jednu porciu. Pri použití iných značiek vývaru či mlieka sa môžu mierne líšiť.",
+    "photo": "BBC Good Food – originálna fotografia zimnej zeleninovej polievky s červenou šošovicou, pórom a kúskami mrkvy.",
     "nutritionExtras": {
-      "fiber": 8,
-      "sugars": 7,
-      "saturatedFat": 2,
-      "salt": 1,
+      "fiber": 13,
+      "sugars": 11,
+      "saturatedFat": 1,
+      "salt": 0.4,
       "per100g": {},
-      "status": "reviewed_estimate",
+      "status": "source_per_serving",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Ručne prepočítaný orientačný odhad podľa gramáží receptu; nie laboratórne meranie.",
-      "reviewFlags": []
+      "method": "Nutričné hodnoty sú prevzaté z pôvodného receptu na jednu porciu; gramáže boli upravené na jednu porciu."
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -54871,10 +54865,10 @@
   {
     "id": "carrot-leek-red-lentil-soup",
     "name": "Mrkvovo-pórová polievka s červenou šošovicou",
-    "kcal": 285,
-    "p": 15,
-    "c": 45,
-    "f": 3,
+    "kcal": 228,
+    "p": 12,
+    "c": 34,
+    "f": 2,
     "time": 40,
     "tag": "SAVOR",
     "cats": [
@@ -54885,31 +54879,23 @@
       "High Fibre"
     ],
     "img": "https://images.production.immediate.co.uk/volatile/sites/30/2020/08/lentil_soup-c6fa61c.jpg?quality=90&resize=500%2C454",
-    "desc": "Ľahká sýta polievka s červenou šošovicou, mrkvou a pórom v zeleninovom vývare.",
+    "desc": "Jednoduchá hustejšia šošovicová polievka s mrkvou a pórom. Fotografia aj hlavné suroviny zodpovedajú zdrojovému receptu.",
     "ingredients": [
       [
         "Červená šošovica, suchá",
-        "40 g"
+        "37.5 g"
       ],
       [
         "Mrkva",
-        "120 g"
+        "90 g"
       ],
       [
         "Pór",
-        "80 g"
+        "75 g"
       ],
       [
         "Zeleninový vývar",
-        "400 ml"
-      ],
-      [
-        "Cesnak",
-        "2 g"
-      ],
-      [
-        "Bobkový list",
-        "1 ks"
+        "500 ml"
       ],
       [
         "Petržlenová vňať",
@@ -54918,35 +54904,38 @@
       [
         "Čierne korenie",
         "1 štipka"
+      ],
+      [
+        "Soľ",
+        "podľa slanosti vývaru"
       ]
     ],
     "steps": [
-      "Šošovicu prepláchni. Mrkvu nakrájaj na malé kocky a pór na tenké kolieska; pór rozober a dôkladne umy.",
-      "V hrnci zohrej 2–3 lyžice vývaru, pridaj mrkvu a pór a na miernom ohni zmäkčuj 4 minúty.",
-      "Pridaj nasekaný cesnak, šošovicu, bobkový list a zvyšný vývar. Priveď do varu.",
-      "Prikry a var 25–30 minút, občas premiešaj. Ak sa tekutina príliš odparí, pridaj trochu horúcej vody.",
-      "Vyber bobkový list. Časť polievky jemne rozpuči vareškou, ale väčšinu kúskov zeleniny a šošovice ponechaj celú.",
-      "Dochuť korením a podľa potreby soľou. Podávaj s nasekanou petržlenovou vňaťou."
+      "Zeleninový vývar nalej do hrnca, pridaj prepláchnutú červenú šošovicu a priveď do varu.",
+      "Šošovicu nechaj niekoľko minút variť, aby začala mäknúť.",
+      "Mrkvu nakrájaj nadrobno a pór na tenké kolieska. Pór dôkladne prepláchni medzi vrstvami.",
+      "Pridaj mrkvu a pór do hrnca. Osoľ len vtedy, ak je vývar málo slaný, a okoreň.",
+      "Prikry a var na miernom ohni 45–60 minút, kým sa šošovica rozpadne a zelenina zmäkne. Občas premiešaj.",
+      "Podávaj s nasekanou petržlenovou vňaťou. Ak chceš, pridaj kúsok opečeného chleba, ale ten nie je započítaný vo výživových hodnotách."
     ],
     "source": "SAVOR – jednoporcová adaptácia; podklady a fotografia z uvedeného zdroja.",
     "yieldCount": 1,
-    "yieldUnit": "porcie",
-    "portionGrams": 640,
-    "batchWeight": 640,
+    "yieldUnit": "misky",
+    "portionGrams": 650,
+    "batchWeight": 650,
     "sourceUrl": "https://www.bbcgoodfood.com/recipes/lentil-soup",
-    "nutritionStatus": "Revidovaný orientačný odhad na porciu. Pred publikovaním boli skontrolované gramáže a počet porcií; hodnoty sa môžu líšiť podľa značiek a vývaru.",
-    "photo": "BBC Good Food – fotografia čírejšej šošovicovej polievky s kúskami mrkvy a zeleniny.",
+    "nutritionStatus": "Nutričné hodnoty podľa uvedeného zdrojového receptu na jednu porciu. Pri použití iných značiek vývaru či mlieka sa môžu mierne líšiť.",
+    "photo": "BBC Good Food – originálna fotografia šošovicovej polievky s mrkvou a pórom; zdrojový recept používa červenú šošovicu, mrkvu a pór.",
     "nutritionExtras": {
-      "fiber": 8,
-      "sugars": 7,
-      "saturatedFat": 2,
-      "salt": 1,
+      "fiber": 10,
+      "sugars": 12,
+      "saturatedFat": 0.3,
+      "salt": 1.4,
       "per100g": {},
-      "status": "reviewed_estimate",
+      "status": "source_per_serving",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Ručne prepočítaný orientačný odhad podľa gramáží receptu; nie laboratórne meranie.",
-      "reviewFlags": []
+      "method": "Nutričné hodnoty sú prevzaté z pôvodného receptu na jednu porciu; gramáže boli upravené na jednu porciu."
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -55531,6 +55520,482 @@
     "tips": "Cícer musí byť pred pečením úplne suchý. Omáčku rozdeľ na časť na pečenie a časť na záverečné preliatie.",
     "variations": "Dochutenie uprav podľa chuti; pri zmene hlavnej suroviny treba zmeniť aj fotografiu.",
     "storage": "V chladničke uchovaj najviac 2 dni; ryžu a čerstvé prílohy skladuj oddelene.",
+    "isPublic": true
+  },
+  {
+    "id": "carrot-coriander-light-soup",
+    "name": "Mrkvová polievka s koriandrom",
+    "kcal": 147,
+    "p": 8,
+    "c": 16,
+    "f": 4,
+    "time": 35,
+    "tag": "Light Soup",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Single Serve",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "img": "https://images.immediate.co.uk/production/volatile/sites/30/2010/12/carrot-and-coriander-soup-recipe-e71fd8f.jpg?quality=90&resize=500%2C454",
+    "desc": "Hladká mrkvová polievka so zemiakom, mletým koriandrom a čerstvým koriandrom.",
+    "ingredients": [
+      [
+        "Mrkva",
+        "112.5 g"
+      ],
+      [
+        "Zemiak",
+        "38 g"
+      ],
+      [
+        "Cibuľa",
+        "38 g"
+      ],
+      [
+        "Zeleninový vývar",
+        "300 ml"
+      ],
+      [
+        "Olivový olej",
+        "3.75 ml"
+      ],
+      [
+        "Mletý koriander",
+        "0.5 g"
+      ],
+      [
+        "Čerstvý koriander",
+        "8 g"
+      ]
+    ],
+    "steps": [
+      "Cibuľu nakrájaj nadrobno. V malom hrnci zohrej olej a cibuľu restuj približne 5 minút, kým zmäkne.",
+      "Pridaj mletý koriander a zemiak nakrájaný na malé kocky. Premiešaj a krátko opeč.",
+      "Mrkvu ošúp, nakrájaj a pridaj do hrnca. Zalej zeleninovým vývarom.",
+      "Priveď do varu, stíš plameň, prikry a var približne 20 minút, kým mrkva aj zemiak úplne zmäknú.",
+      "Pridaj čerstvý koriander a rozmixuj dohladka. Ak je polievka príliš hustá, prilej trochu horúcej vody.",
+      "Ochutnaj, podľa potreby dosoľ a podávaj s trochou čerstvého koriandra."
+    ],
+    "source": "Jednoporcová adaptácia zdrojového receptu BBC Good Food; výživové hodnoty podľa originálneho údaja na porciu.",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 420,
+    "batchWeight": 420,
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/carrot-coriander-soup",
+    "nutritionStatus": "Nutričné hodnoty podľa uvedeného zdrojového receptu na jednu porciu. Pri zmene značky vývaru, mlieka či veľkosti zeleniny sa môžu mierne líšiť.",
+    "photo": "BBC Good Food – originálna fotografia mrkvovo-koriandrovej polievky.",
+    "nutritionExtras": {
+      "fiber": 6,
+      "sugars": 8,
+      "saturatedFat": 1,
+      "salt": 1.7,
+      "per100g": {},
+      "status": "source_per_serving",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Nutričné hodnoty sú prevzaté z pôvodného receptu na jednu porciu; gramáže boli upravené na jednu porciu."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": true,
+      "note": "Skontroluj zloženie vývaru a bujónu."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Jemná a ľahká polievka, v ktorej zemiak prirodzene zahustí mrkvový základ. Výživové údaje vychádzajú zo zdrojovej jednej porcie.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 25,
+    "tips": "Mrkvu krájaj na podobne veľké kúsky, aby sa uvarila rovnomerne.",
+    "variations": "Ak zmeníš hlavnú zeleninu alebo topping, uprav aj fotografiu a nutričné hodnoty.",
+    "storage": "V uzavretej nádobe v chladničke do 2 dní.",
+    "isPublic": true
+  },
+  {
+    "id": "celery-potato-light-soup",
+    "name": "Jemná zelerová polievka so zemiakom",
+    "kcal": 163,
+    "p": 3,
+    "c": 15,
+    "f": 9,
+    "time": 45,
+    "tag": "Light Soup",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Single Serve",
+      "Vegetarian"
+    ],
+    "img": "https://images.immediate.co.uk/production/volatile/sites/30/2020/08/celery-soup-037d05d.jpg?quality=90&resize=500%2C454",
+    "desc": "Jemná krémová polievka z čerstvého zeleru, zemiakov, cesnaku a mlieka.",
+    "ingredients": [
+      [
+        "Zelerová stopka",
+        "100 g"
+      ],
+      [
+        "Zemiaky",
+        "67 g"
+      ],
+      [
+        "Cesnak",
+        "1 g"
+      ],
+      [
+        "Zeleninový vývar",
+        "167 ml"
+      ],
+      [
+        "Polotučné mlieko",
+        "33 ml"
+      ],
+      [
+        "Olivový olej",
+        "10 ml"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Zeler očisti od tuhých vlákien a nakrájaj na menšie kúsky. Zemiak ošúp a nakrájaj na kocky.",
+      "V hrnci zohrej olivový olej, pridaj zeler, zemiak a celý alebo jemne roztlačený strúčik cesnaku.",
+      "Pridaj malý splash vody a na miernom ohni restuj približne 15 minút. Pravidelne premiešaj; ak sa zelenina prichytáva, prilej trochu vody.",
+      "Zalej zeleninovým vývarom, priveď do varu a var ďalších 20 minút, kým sa zemiak rozpadáva a zeler je mäkký.",
+      "Prilej mlieko a tyčovým mixérom rozmixuj polievku dohladka.",
+      "Dochuť čiernym korením a podľa potreby soľou. Podávaj samotnú alebo s chlebom, ktorý nie je započítaný vo výživových hodnotách."
+    ],
+    "source": "Jednoporcová adaptácia zdrojového receptu BBC Good Food; výživové hodnoty podľa originálneho údaja na porciu.",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 420,
+    "batchWeight": 420,
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/celery-soup",
+    "nutritionStatus": "Nutričné hodnoty podľa uvedeného zdrojového receptu na jednu porciu. Pri zmene značky vývaru, mlieka či veľkosti zeleniny sa môžu mierne líšiť.",
+    "photo": "BBC Good Food – originálna fotografia zelerovej polievky.",
+    "nutritionExtras": {
+      "fiber": 3,
+      "sugars": 4,
+      "saturatedFat": 2,
+      "salt": 0.6,
+      "per100g": {},
+      "status": "source_per_serving",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Nutričné hodnoty sú prevzaté z pôvodného receptu na jednu porciu; gramáže boli upravené na jednu porciu."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "note": "Skontroluj zloženie vývaru a bujónu."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Zelerová polievka s prirodzenou krémovosťou zo zemiakov a trochou mlieka. Zdrojová porcia má 163 kcal bez prípadného chleba na servírovanie.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 35,
+    "tips": "Zeler restuj pomaly, aby zmäkol a získal jemnejšiu chuť.",
+    "variations": "Ak zmeníš hlavnú zeleninu alebo topping, uprav aj fotografiu a nutričné hodnoty.",
+    "storage": "V uzavretej nádobe v chladničke do 2 dní.",
+    "isPublic": true
+  },
+  {
+    "id": "roasted-cauliflower-cumin-soup",
+    "name": "Pečená karfiolová polievka s rascou a tymianom",
+    "kcal": 176,
+    "p": 8,
+    "c": 14,
+    "f": 8,
+    "time": 50,
+    "tag": "Light Soup",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Single Serve",
+      "Vegetarian"
+    ],
+    "img": "https://images.production.immediate.co.uk/volatile/sites/30/2020/08/cauliflower_soup-877eac5.jpg?quality=90&resize=500%2C454",
+    "desc": "Krémová polievka z pečeného karfiolu s rascou, tymianom, trochou smotany a opečenými ružičkami navrchu.",
+    "ingredients": [
+      [
+        "Karfiol",
+        "250 g"
+      ],
+      [
+        "Cibuľa",
+        "20 g"
+      ],
+      [
+        "Zelerová stopka",
+        "10 g"
+      ],
+      [
+        "Cesnak",
+        "2 g"
+      ],
+      [
+        "Zeleninový vývar",
+        "135 ml"
+      ],
+      [
+        "Smotana na varenie",
+        "17 ml"
+      ],
+      [
+        "Olivový olej",
+        "5 ml"
+      ],
+      [
+        "Mletá rasca",
+        "0.5 g"
+      ],
+      [
+        "Tymian",
+        "1 vetvička"
+      ],
+      [
+        "Petržlenová vňať",
+        "3 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 200 °C s ventilátorom alebo 220 °C bez ventilátora. Karfiol rozdeľ na malé ružičky.",
+      "Približne tri štvrtiny karfiolu premiešaj s polovicou oleja, rascou a tymianom. Rozlož na plech a peč asi 15 minút, kým okraje začnú zlatnúť.",
+      "Zvyšný olej zohrej v hrnci. Pridaj nadrobno nakrájanú cibuľu a zeler a restuj približne 8–10 minút, kým zmäknú.",
+      "Pridaj cesnak a minútu miešaj. Vmiešaj väčšinu upečeného karfiolu, odlož si niekoľko ružičiek na ozdobu.",
+      "Zalej vývarom, priveď do mierneho varu a var ďalších 10 minút. Vyber vetvičku tymianu.",
+      "Rozmixuj dohladka, vmiešaj smotanu a dochuť. Podávaj s odloženými opečenými ružičkami a nasekanou petržlenovou vňaťou."
+    ],
+    "source": "Jednoporcová adaptácia zdrojového receptu BBC Good Food; výživové hodnoty podľa originálneho údaja na porciu.",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 420,
+    "batchWeight": 420,
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/cauliflower-soup",
+    "nutritionStatus": "Nutričné hodnoty podľa uvedeného zdrojového receptu na jednu porciu. Pri zmene značky vývaru, mlieka či veľkosti zeleniny sa môžu mierne líšiť.",
+    "photo": "BBC Good Food – originálna fotografia krémovej karfiolovej polievky s opečenými ružičkami, bylinkami a kvapkou oleja.",
+    "nutritionExtras": {
+      "fiber": 6,
+      "sugars": 10,
+      "saturatedFat": 3,
+      "salt": 0.4,
+      "per100g": {},
+      "status": "source_per_serving",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Nutričné hodnoty sú prevzaté z pôvodného receptu na jednu porciu; gramáže boli upravené na jednu porciu."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "note": "Skontroluj zloženie vývaru a bujónu."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Karfiol sa najprv pečie, takže má výraznejšiu, jemne orieškovú chuť. Časť ružičiek sa odloží na vrch, presne ako na fotografii.",
+    "difficulty": "Jednoduché",
+    "prepTime": 15,
+    "cookTime": 35,
+    "tips": "Odložené ružičky nepridávaj do mixéra; zachovajú textúru a vzhľad servírovania.",
+    "variations": "Ak zmeníš hlavnú zeleninu alebo topping, uprav aj fotografiu a nutričné hodnoty.",
+    "storage": "V uzavretej nádobe v chladničke do 2 dní.",
+    "isPublic": true
+  },
+  {
+    "id": "cucumber-pea-lettuce-soup",
+    "name": "Svieža zelená polievka s hráškom, uhorkou a šalátom",
+    "kcal": 156,
+    "p": 8,
+    "c": 21,
+    "f": 3,
+    "time": 20,
+    "tag": "Light Soup",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Single Serve",
+      "Vegetarian"
+    ],
+    "img": "https://images.production.immediate.co.uk/volatile/sites/30/2020/08/cucumber-pea-lettuce-soup-d329436.jpg?quality=90&resize=440%2C400",
+    "desc": "Svieža zelená polievka z uhorky, hrášku a šalátu, podávaná s lyžicou jogurtu a ražným chlebom.",
+    "ingredients": [
+      [
+        "Uhorka",
+        "75 g"
+      ],
+      [
+        "Mrazený hrášok",
+        "56 g"
+      ],
+      [
+        "Hlávkový šalát",
+        "125 g"
+      ],
+      [
+        "Jarná cibuľka",
+        "20 g"
+      ],
+      [
+        "Zeleninový bujón",
+        "1 ČL"
+      ],
+      [
+        "Olej",
+        "1.25 ml"
+      ],
+      [
+        "Biely jogurt",
+        "15 g"
+      ],
+      [
+        "Ražný chlieb",
+        "30 g"
+      ]
+    ],
+    "steps": [
+      "Jarnú cibuľku nakrájaj nadrobno. V hrnci zohrej olej a cibuľku restuj približne 5 minút, kým zmäkne.",
+      "Uhorku nakrájaj na väčšie kúsky a šalát nahrubo natrhaj. Pridaj ich do hrnca spolu s mrazeným hráškom.",
+      "Zalej približne 350 ml vriacej vody a vmiešaj zeleninový bujón.",
+      "Prikry a var približne 10 minút, len kým zelenina zmäkne, ale zostane sviežo zelená.",
+      "Rozmixuj tyčovým mixérom dohladka. Ak je polievka príliš hustá, pridaj trochu horúcej vody.",
+      "Podávaj s lyžicou bieleho jogurtu a krajcom ražného chleba, ako na zdrojovej fotografii."
+    ],
+    "source": "Jednoporcová adaptácia zdrojového receptu BBC Good Food; výživové hodnoty podľa originálneho údaja na porciu.",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 450,
+    "batchWeight": 450,
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/cucumber-pea-lettuce-soup",
+    "nutritionStatus": "Nutričné hodnoty podľa uvedeného zdrojového receptu na jednu porciu. Pri zmene značky vývaru, mlieka či veľkosti zeleniny sa môžu mierne líšiť.",
+    "photo": "BBC Good Food – originálna fotografia zelenej polievky s jogurtom a krajcom ražného chleba.",
+    "nutritionExtras": {
+      "fiber": 7,
+      "sugars": 7,
+      "saturatedFat": 0,
+      "salt": 0.6,
+      "per100g": {},
+      "status": "source_per_serving",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Nutričné hodnoty sú prevzaté z pôvodného receptu na jednu porciu; gramáže boli upravené na jednu porciu."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "note": "Skontroluj zloženie vývaru a bujónu."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Ľahká zelená polievka, ktorá sa dá jesť teplá aj studená. Hrášok dodá vlákninu a jogurt zjemní chuť.",
+    "difficulty": "Jednoduché",
+    "prepTime": 8,
+    "cookTime": 12,
+    "tips": "Zeleninu nevar zbytočne dlho, aby si polievka zachovala zelenú farbu.",
+    "variations": "Ak zmeníš hlavnú zeleninu alebo topping, uprav aj fotografiu a nutričné hodnoty.",
+    "storage": "V uzavretej nádobe v chladničke do 2 dní.",
+    "isPublic": true
+  },
+  {
+    "id": "classic-tomato-soup-light",
+    "name": "Klasická paradajková polievka z čerstvých paradajok",
+    "kcal": 132,
+    "p": 3,
+    "c": 13,
+    "f": 7,
+    "time": 60,
+    "tag": "Light Soup",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Single Serve",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "img": "https://images.production.immediate.co.uk/volatile/sites/30/2020/08/recipe-image-legacy-id-1116452_11-a8988c1.jpg?quality=90&resize=500%2C454",
+    "desc": "Hladká paradajková polievka z čerstvých paradajok, mrkvy, cibule a zeleru s bobkovým listom.",
+    "ingredients": [
+      [
+        "Zrelé paradajky",
+        "275 g"
+      ],
+      [
+        "Cibuľa",
+        "35 g"
+      ],
+      [
+        "Mrkva",
+        "15 g"
+      ],
+      [
+        "Zelerová stopka",
+        "15 g"
+      ],
+      [
+        "Olivový olej",
+        "7.5 ml"
+      ],
+      [
+        "Paradajkový pretlak",
+        "3 g"
+      ],
+      [
+        "Cukor",
+        "1 g"
+      ],
+      [
+        "Bobkový list",
+        "1/2 ks"
+      ],
+      [
+        "Zeleninový vývar",
+        "300 ml"
+      ]
+    ],
+    "steps": [
+      "Paradajky umy, odstráň tvrdé časti pri stopke a nakrájaj na štvrtiny. Cibuľu, mrkvu a zeler nakrájaj nadrobno.",
+      "V hrnci zohrej olivový olej na miernom ohni. Pridaj cibuľu, mrkvu a zeler a pomaly restuj približne 10 minút, kým zmäknú.",
+      "Vmiešaj paradajkový pretlak, potom pridaj paradajky, cukor, bobkový list a trochu čierneho korenia.",
+      "Prikry a var približne 10 minút, kým paradajky pustia šťavu a začnú sa rozpadať.",
+      "Zalej horúcim zeleninovým vývarom, priveď do varu a potom var na miernom ohni približne 25 minút.",
+      "Vyber bobkový list a polievku rozmixuj dohladka. Ochutnaj a podľa potreby dolaď soľou, korením alebo štipkou cukru."
+    ],
+    "source": "Jednoporcová adaptácia zdrojového receptu BBC Good Food; výživové hodnoty podľa originálneho údaja na porciu.",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 450,
+    "batchWeight": 450,
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/2075/tomato-soup",
+    "nutritionStatus": "Nutričné hodnoty podľa uvedeného zdrojového receptu na jednu porciu. Pri zmene značky vývaru, mlieka či veľkosti zeleniny sa môžu mierne líšiť.",
+    "photo": "BBC Good Food – originálna fotografia hladkej červenej paradajkovej polievky.",
+    "nutritionExtras": {
+      "fiber": 5,
+      "sugars": 12,
+      "saturatedFat": 1,
+      "salt": 1.58,
+      "per100g": {},
+      "status": "source_per_serving",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Nutričné hodnoty sú prevzaté z pôvodného receptu na jednu porciu; gramáže boli upravené na jednu porciu."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": true,
+      "note": "Skontroluj zloženie vývaru a bujónu."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Jednoduchá paradajková polievka bez smotany. Sladkosť získava z dozretých paradajok a mrkvy; zdrojová fotografia zobrazuje hladkú paradajkovú verziu.",
+    "difficulty": "Jednoduché",
+    "prepTime": 15,
+    "cookTime": 45,
+    "tips": "Použi čo najzrelšie paradajky. Ak sú kyslé, uprav chuť iba malou štipkou cukru.",
+    "variations": "Ak zmeníš hlavnú zeleninu alebo topping, uprav aj fotografiu a nutričné hodnoty.",
+    "storage": "V uzavretej nádobe v chladničke do 2 dní.",
     "isPublic": true
   }
 ]
