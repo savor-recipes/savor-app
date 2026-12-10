@@ -147,20 +147,24 @@ input,textarea,select{max-width:100%}
 </div>
 
 <div class="modal" id="recipeModal"><article class="sheet" id="recipeSheet"><button class="close" onclick="closeRecipe()">×</button><div id="recipeDetail"></div></article></div><div class="toast" id="toast"></div>
-<script src="savor-config.js?v=20261210-0818"></script>
-<script src="savor-app.js?v=20261210-0818"></script>
-<script type="module" src="firebase-auth.js?v=20261210-0818"></script>
+<script src="savor-config.js?v=20261210-0930"></script>
+<script src="savor-app.js?v=20261210-0930"></script>
+<script type="module" src="firebase-auth.js?v=20261210-0930"></script>
 <script>
 /* Emergency recipe renderer: keeps the published library visible if the main app runtime fails. */
 (async function savorEmergencyRecipeRecovery(){
   try {
-    const response = await fetch('./recipes.json?recovery=20261210-0818', {cache:'no-store'});
+    const response = await fetch('./recipes.json?recovery=20261210-0930', {cache:'no-store'});
     if (!response.ok) throw new Error('Recipe recovery HTTP ' + response.status);
     const items = await response.json();
     if (!Array.isArray(items) || !items.length) throw new Error('Published recipe data is empty or invalid.');
-    // Let the primary app finish its own render first. If it rendered only a
-    // partial list (or failed), the published JSON remains the source of truth.
-    await new Promise(resolve => setTimeout(resolve, 1200));
+    // The primary feed is authoritative when it has loaded successfully.
+    // Recovery must never overwrite its filters, cloud merge, or live counts.
+    await new Promise(resolve => setTimeout(resolve, 2500));
+    if (window.SAVOR_RECIPE_FEED_STATUS?.state === 'loaded') {
+      window.SAVOR_EMERGENCY_RECIPE_RECOVERY = {state:'not-needed', count:window.SAVOR_RECIPE_LIBRARY_COUNT || items.length};
+      return;
+    }
     const makeCard = recipe => {
       const article = document.createElement('article');
       article.className = 'recipe'; article.tabIndex = 0; article.setAttribute('role','button');
