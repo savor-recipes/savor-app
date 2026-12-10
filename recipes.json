@@ -52826,7 +52826,8 @@
     "cookTime": 5,
     "tips": "Rukolu pridávaj až tesne pred podávaním. Ak je modrý syr veľmi výrazný, začni s 12 g a podľa chuti pridaj.",
     "variations": "Hrušku môžeš krátko opiecť na suchej panvici. Orechy možno vynechať alebo nahradiť tekvicovými semienkami.",
-    "storage": "Najlepšie čerstvé; zostavený toast neskladuj."
+    "storage": "Najlepšie čerstvé; zostavený toast neskladuj.",
+    "isPublic": true
   },
   {
     "id": "peach-halloumi-rocket",
@@ -52924,7 +52925,8 @@
     "cookTime": 8,
     "tips": "Halloumi opekaj na dobre rozohriatej panvici bez oleja. Broskyňa má byť pevná a zrelá, nie prezretá.",
     "variations": "Broskyňu možno nahradiť nektárinkou. Pre viac bielkovín pridaj 50 g grilovaného kuracieho mäsa a uprav makrá.",
-    "storage": "Zložky skladuj oddelene v chladničke; šalát zmiešaj až pred jedlom."
+    "storage": "Zložky skladuj oddelene v chladničke; šalát zmiešaj až pred jedlom.",
+    "isPublic": true
   },
   {
     "id": "lemon-ricotta-rocket-pasta",
@@ -53026,15 +53028,16 @@
     "cookTime": 15,
     "tips": "Omáčku nepriveď do prudkého varu. Vodu z cestovín pridávaj postupne, pretože jej potrebné množstvo závisí od ricotty.",
     "variations": "Pre výraznejšiu chuť pridaj chilli vločky. Rukolu možno čiastočne nahradiť baby špenátom.",
-    "storage": "Najlepšie čerstvé. Zvyšok uchovaj v chladničke do 24 hodín a pri ohrievaní pridaj trochu vody."
+    "storage": "Najlepšie čerstvé. Zvyšok uchovaj v chladničke do 24 hodín a pri ohrievaní pridaj trochu vody.",
+    "isPublic": true
   },
   {
     "id": "beet-goat-cheese-rocket-couscous",
     "name": "Kuskus s pečenou cviklou, kozím syrom a rukolou",
-    "kcal": 372,
+    "kcal": 415,
     "p": 15,
-    "c": 49,
-    "f": 13,
+    "c": 50,
+    "f": 17,
     "time": 25,
     "tag": "Mediterranean",
     "cats": [
@@ -53127,7 +53130,8 @@
     "cookTime": 15,
     "tips": "Cviklu pred pridaním nechaj mierne vychladnúť, aby rukola úplne nezvädla. Ak je kozí syr slaný, dressing dosoľ až na konci.",
     "variations": "Orechy vymeň za tekvicové semienka. Pre viac bielkovín pridaj 50 g cíceru.",
-    "storage": "V uzavretej nádobe v chladničke do 2 dní; rukolu je lepšie pridať až pred podávaním."
+    "storage": "V uzavretej nádobe v chladničke do 2 dní; rukolu je lepšie pridať až pred podávaním.",
+    "isPublic": true
   },
   {
     "id": "crispy-smashed-potatoes-yogurt",
@@ -53230,7 +53234,8 @@
     "cookTime": 35,
     "tips": "Zemiaky po uvarení dobre osušíš a pred pečením nechaj uniknúť paru. Nepridávaj jogurtový dip na plech – zemiaky by zmäkli.",
     "variations": "Parmezán môžeš nahradiť lahôdkovým droždím. Do dipu sa hodí kôpor alebo pažítka.",
-    "storage": "Zemiaky skladuj oddelene od dipu v chladničke do 2 dní. Znovu ich rozohrej v rúre alebo teplovzdušnej fritéze."
+    "storage": "Zemiaky skladuj oddelene od dipu v chladničke do 2 dní. Znovu ich rozohrej v rúre alebo teplovzdušnej fritéze.",
+    "isPublic": true
   },
   {
     "id": "loaded-cottage-baked-potato",
@@ -53329,7 +53334,8 @@
     "cookTime": 50,
     "tips": "Vyber zemiak podobnej veľkosti, aby sa upiekol rovnomerne. Ak máš málo času, zemiak môžeš najprv predvariť 8 minút, ale pečenie bude stále potrebné na suchú šupku.",
     "variations": "Do náplne pridaj nakrájanú kyslú uhorku alebo trochu chrenu. Pre pikantnú verziu použi chilli vločky.",
-    "storage": "Zemiak a náplň skladuj oddelene v chladničke do 2 dní."
+    "storage": "Zemiak a náplň skladuj oddelene v chladničke do 2 dní.",
+    "isPublic": true
   },
   {
     "id": "crispy-potato-tacos",
@@ -53439,7 +53445,8 @@
     "cookTime": 23,
     "tips": "Zemiaky pred pečením dobre sceď a nechaj odpariť; mokré kocky by sa skôr dusili než piekli. Tortilly zohrievaj až tesne pred plnením.",
     "variations": "Pridaj čiernu fazuľu alebo kukuricu. Pre pikantnejšiu verziu vmiešaj do jogurtu trochu chipotle alebo chilli.",
-    "storage": "Náplň a zeleninu skladuj oddelene v chladničke do 2 dní; tortilly zostav až pred jedlom."
+    "storage": "Náplň a zeleninu skladuj oddelene v chladničke do 2 dní; tortilly zostav až pred jedlom.",
+    "isPublic": true
   },
   {
     "id": "creamy-tomato-spinach-gnocchi",
@@ -53541,7 +53548,8 @@
     "cookTime": 15,
     "tips": "Skontroluj zloženie gnocchi a ich dobu varenia. Jogurt nikdy nepridávaj do prudko vriacej omáčky.",
     "variations": "Pridaj sušené paradajky alebo chilli. Pre viac bielkovín použi cottage cheese rozmixovaný do hladka namiesto časti jogurtu.",
-    "storage": "V chladničke v uzavretej nádobe do 2 dní; pri ohrievaní pridaj 1–2 lyžice vody."
+    "storage": "V chladničke v uzavretej nádobe do 2 dní; pri ohrievaní pridaj 1–2 lyžice vody.",
+    "isPublic": true
   },
   {
     "id": "spanish-potato-tortilla-single",
@@ -53634,15 +53642,16 @@
     "cookTime": 22,
     "tips": "Použi nepriľnavú panvicu a nízky oheň. Pri obracaní použi suchý pevný tanier a kuchynské rukavice; panvica aj olej sú horúce.",
     "variations": "Pridaj 30 g červenej papriky alebo čerstvú pažítku. Podávaj s rukolovým šalátom.",
-    "storage": "Po rýchlom vychladnutí uchovaj v chladničke do 24 hodín. Pred konzumáciou dôkladne vychlaď a zohrej."
+    "storage": "Po rýchlom vychladnutí uchovaj v chladničke do 24 hodín. Pred konzumáciou dôkladne vychlaď a zohrej.",
+    "isPublic": true
   },
   {
     "id": "potato-rosti-salmon-egg",
     "name": "Zemiakové rösti s údeným lososom a vajíčkom",
-    "kcal": 385,
-    "p": 24,
+    "kcal": 325,
+    "p": 19,
     "c": 34,
-    "f": 16,
+    "f": 12,
     "time": 30,
     "tag": "Brunch",
     "cats": [
@@ -53732,15 +53741,16 @@
     "cookTime": 18,
     "tips": "Zemiaky musia byť naozaj suché. Placku neotáčaj, kým sa spodná kôrka nevytvorí a sama sa nezačne uvoľňovať od panvice.",
     "variations": "Lososa vymeň za cottage cheese a reďkovku. K jogurtu sa hodí aj pažítka.",
-    "storage": "Rösti skladuj oddelene od lososa a jogurtu v chladničke do 24 hodín."
+    "storage": "Rösti skladuj oddelene od lososa a jogurtu v chladničke do 24 hodín.",
+    "isPublic": true
   },
   {
     "id": "pistachio-semolina-raspberry",
     "name": "Pistáciová krupicová kaša s malinami",
-    "kcal": 268,
-    "p": 12,
-    "c": 38,
-    "f": 8,
+    "kcal": 285,
+    "p": 11,
+    "c": 39,
+    "f": 9,
     "time": 12,
     "tag": "Breakfast Bowl",
     "cats": [
@@ -53829,15 +53839,16 @@
     "cookTime": 9,
     "tips": "Krupicu syp pomaly a stále šľahaj. Ak sa predsa vytvoria hrudky, krátko kašu prešľahaj metličkou mimo ohňa.",
     "variations": "Maliny vymeň za čučoriedky alebo višne. Pre výraznejšiu chuť pridaj trochu citrónovej kôry.",
-    "storage": "Najlepšia čerstvá. V chladničke vydrží do 24 hodín; pri ohrievaní pridaj mlieko a miešaj na miernom ohni."
+    "storage": "Najlepšia čerstvá. V chladničke vydrží do 24 hodín; pri ohrievaní pridaj mlieko a miešaj na miernom ohni.",
+    "isPublic": true
   },
   {
     "id": "apple-cinnamon-semolina",
     "name": "Krupicová kaša s karamelizovaným jablkom a škoricou",
-    "kcal": 252,
+    "kcal": 278,
     "p": 11,
-    "c": 42,
-    "f": 5,
+    "c": 45,
+    "f": 6,
     "time": 15,
     "tag": "Breakfast Bowl",
     "cats": [
@@ -53930,6 +53941,7 @@
     "cookTime": 10,
     "tips": "Ak chceš výraznejšie karamelové tóny, nechaj po odokrytí vodu z jablka odpariť a miešaj len krátko, aby sa cukry nepripálili.",
     "variations": "Pridaj 5 g nasekaných pekanových orechov alebo štipku kardamómu; makrá sa zmenia.",
-    "storage": "Najlepšia čerstvá. V chladničke do 24 hodín; pri ohrievaní pridaj trochu mlieka."
+    "storage": "Najlepšia čerstvá. V chladničke do 24 hodín; pri ohrievaní pridaj trochu mlieka.",
+    "isPublic": true
   }
 ]
