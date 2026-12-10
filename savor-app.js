@@ -215,8 +215,8 @@ function resetExploreFiltersForFullLibrary(){
 async function refreshRecipeFeed(){
   window.SAVOR_RECIPE_FEED_STATUS={state:'loading',startedAt:new Date().toISOString(),usingCachedLibrary:recipes.length>0};
   const sources=[
-    './recipes.json?v=20261211-0015',
-    'https://raw.githubusercontent.com/savor-recipes/savor-app/main/recipes.json?v=20261211-0015',
+    './recipes.json?v=20261210-1852',
+    'https://raw.githubusercontent.com/savor-recipes/savor-app/main/recipes.json?v=20261210-1852',
     'https://cdn.jsdelivr.net/gh/savor-recipes/savor-app@main/recipes.json'
   ];
   let lastError=null,remote=null,loadedFrom=null;
