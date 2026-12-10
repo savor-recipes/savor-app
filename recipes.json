@@ -57459,5 +57459,122 @@
     "tips": "Cesto nechaj odpočívať, aby krupica nasiakla vlhkosť. Voda má len jemne vrieť; prudký var môže guľky roztrhnúť.",
     "variations": "Jahody možno nahradiť malinami alebo čučoriedkami; pri výmene ovocia sa mierne zmenia sacharidy a kcal.",
     "storage": "Najlepšie chutia čerstvé. Uvarené guľky možno po vychladnutí uchovať v chladničke do 24 hodín, krém a ovocie skladuj oddelene."
+  },
+  {
+    "id": "savor-apple-strudel-tvaroh-vanilla-skyr",
+    "name": "Jablková štrúdľa s tvarohom a vanilkovým skyr krémom",
+    "kcal": 160,
+    "p": 9.7,
+    "c": 25.3,
+    "f": 2.6,
+    "time": 45,
+    "tag": "High Protein",
+    "cats": [
+      "Traditional",
+      "Sweet",
+      "Dessert",
+      "High Protein"
+    ],
+    "img": "https://images.pexels.com/photos/14093961/pexels-photo-14093961.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Jemná jablková štrúdľa z filo cesta s tvarohovou vrstvou, škoricovými jablkami a hrozienkami. Podáva sa s vanilkovým skyr krémom, ktorý dodá porcii viac bielkovín.",
+    "ingredients": [
+      [
+        "Filo cesto",
+        "90 g"
+      ],
+      [
+        "Jablká, očistené",
+        "450 g"
+      ],
+      [
+        "Jemný nízkotučný tvaroh",
+        "120 g"
+      ],
+      [
+        "Strúhanka",
+        "15 g"
+      ],
+      [
+        "Hrozienka",
+        "15 g"
+      ],
+      [
+        "Olej na potretie filo cesta",
+        "5 g"
+      ],
+      [
+        "Skyr biely",
+        "300 g (50 g na porciu)"
+      ],
+      [
+        "Škorica",
+        "2 g"
+      ],
+      [
+        "Citrónová kôra",
+        "1 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ],
+      [
+        "Sladidlo vhodné do studeného krému",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C. Jablká ošúp, odstráň jadrovníky a nastrúhaj alebo nakrájaj na malé kúsky. Ak sú veľmi šťavnaté, jemne z nich vytlač prebytočnú tekutinu.",
+      "Jablká premiešaj so škoricou, citrónovou kôrou a hrozienkami. Tvaroh rozmiešaj dohladka s trochou vanilky.",
+      "Filo pláty drž prikryté čistou mierne vlhkou utierkou, aby nevysychali. Polož prvý plát, jemne ho potri časťou odváženého oleja, prikry ďalším plátom a postup zopakuj. Všetok olej rozdeľ medzi vrstvy.",
+      "Na filo rozlož tvaroh v tenkej vrstve, posyp strúhankou a navrch rovnomerne rozdeľ jablkovú zmes. Po bokoch nechaj voľný okraj, zahnúť ho dovnútra a opatrne zroluj.",
+      "Polož štrúdľu spojom nadol na plech s papierom na pečenie. Peč pri 180 °C približne 25–30 minút, kým je povrch zlatistý a chrumkavý. Ak vrch tmavne príliš rýchlo, voľne ho prikry papierom na pečenie.",
+      "Nechaj štrúdľu aspoň 15 minút vychladnúť, aby sa náplň ustálila. Rozdeľ ju na 6 rovnakých kusov.",
+      "Skyr premiešaj s vanilkou a sladidlom vhodným do studeného krému. Ku každému kúsku štrúdle podávaj 50 g vanilkového skyr krému."
+    ],
+    "source": "SAVOR – vlastná ľahšia úprava jablkovej štrúdle",
+    "yieldCount": 6,
+    "yieldUnit": "kusov",
+    "portionGrams": 140,
+    "batchWeight": 840,
+    "sourceUrl": "https://www.pexels.com/photo/piece-of-cake-on-a-plate-with-a-sauce-14093961/",
+    "nutritionStatus": "Orientačný výpočet na 1 kus vrátane 50 g vanilkového skyru. Výsledok závisí od značky filo cesta, tvarohu a skyru.",
+    "photo": "Pexels · Fatih Maraşlıoğlu · Apple strudel served with whipped cream and vanilla sauce · Free license; recept podáva štrúdľu s vanilkovým skyr krémom.",
+    "nutritionExtras": {
+      "fiber": 2.8,
+      "sugars": 13.6,
+      "saturatedFat": 0.8,
+      "salt": 0.4,
+      "per100g": {
+        "fiber": 2,
+        "sugars": 9.7,
+        "saturatedFat": 0.6,
+        "salt": 0.3
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z celého receptu vydeleného na 6 rovnakých kusov; započítaných je 50 g skyru na každý kus.",
+      "reviewFlags": [
+        "Makrá sú orientačné a môžu sa líšiť podľa značky filo cesta a mliečnych výrobkov.",
+        "Hmotnosť jedného hotového kusu vrátane krému je odhad približne 140 g."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje lepok a mliečne výrobky."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Jablková štrúdľa z filo cesta s tvarohovou vrstvou, škoricovými jablkami a vanilkovým skyr krémom.",
+    "difficulty": "Stredne náročné",
+    "cookTime": 30,
+    "prepTime": 15,
+    "timeSplitStatus": "odhad rozdelený podľa času prípravy",
+    "tips": "Filo cesto nenechávaj odkryté, rýchlo vysychá a láme sa. Jablká zbav prebytočnej šťavy, aby spodná vrstva cesta nezostala mokrá.",
+    "variations": "Hrozienka možno vynechať alebo nahradiť nasekanými sušenými marhuľami; pri zmene množstva treba aktualizovať makrá.",
+    "storage": "Štrúdľu nechaj vychladnúť a uchovaj v chladničke v uzavretej nádobe do 2 dní. Skyr krém skladuj oddelene. Na obnovenie chrumkavosti krátko zohrej v rúre."
   }
 ]
