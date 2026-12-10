@@ -53943,5 +53943,629 @@
     "variations": "Pridaj 5 g nasekaných pekanových orechov alebo štipku kardamómu; makrá sa zmenia.",
     "storage": "Najlepšia čerstvá. V chladničke do 24 hodín; pri ohrievaní pridaj trochu mlieka.",
     "isPublic": true
+  },
+  {
+    "id": "potato-leek-soup-croutons",
+    "name": "Krémová zemiakovo-pórová polievka s krutónmi",
+    "kcal": 298,
+    "p": 9,
+    "c": 45,
+    "f": 8,
+    "time": 35,
+    "tag": "Comfort Food",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Single Serve",
+      "Vegetarian"
+    ],
+    "img": "https://www.agrodolce.it/app/uploads/2024/11/zuppa-di-patate-e-porri.jpg",
+    "desc": "Jemná zemiakovo-pórová polievka s chrumkavými cesnakovými krutónmi a pažítkou.",
+    "ingredients": [
+      [
+        "Zemiaky",
+        "180 g"
+      ],
+      [
+        "Pór, biela časť",
+        "70 g"
+      ],
+      [
+        "Cibuľa",
+        "25 g"
+      ],
+      [
+        "Zeleninový vývar",
+        "250 ml"
+      ],
+      [
+        "Polotučné mlieko",
+        "50 ml"
+      ],
+      [
+        "Olivový olej",
+        "4 ml"
+      ],
+      [
+        "Toastový chlieb",
+        "20 g"
+      ],
+      [
+        "Cesnak",
+        "2 g"
+      ],
+      [
+        "Pažítka",
+        "3 g"
+      ],
+      [
+        "Soľ",
+        "1 g"
+      ],
+      [
+        "Biele korenie",
+        "1 štipka"
+      ]
+    ],
+    "steps": [
+      "Pór pozdĺžne rozrež, dôkladne prepláchni medzi vrstvami a nakrájaj na tenké polkolieska. Cibuľu nasekaj nadrobno a zemiaky nakrájaj na približne 1,5 cm kocky.",
+      "V hrnci zohrej olej na miernom ohni. Pridaj cibuľu a pór a pomaly ich restuj 5–6 minút, kým zmäknú a zosklovatejú. Nenechaj ich zhnednúť, aby polievka zostala jemná.",
+      "Pridaj zemiaky, premiešaj a zalej vývarom. Priveď do varu, potom stíš plameň a var prikryté 15–18 minút, kým sa zemiaky dajú ľahko rozpučiť vidličkou.",
+      "Medzitým nakrájaj toast na malé kocky. Opeč ich na suchej panvici s pretlačeným cesnakom 3–4 minúty, často premiešavaj, aby sa nespálili.",
+      "Polievku odstav a rozmixuj tyčovým mixérom do hladka. Prilej mlieko, premiešaj a ešte krátko prehrej bez prudkého varu. Ak je príliš hustá, pridaj trochu horúcej vody alebo vývaru.",
+      "Ochutnaj, osoľ a okoreň. Podávaj s krutónmi a nasekanou pažítkou; krutóny pridaj až na tanieri, aby zostali chrumkavé."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia klasickej zemiakovo-pórovej polievky.",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 330,
+    "batchWeight": 330,
+    "sourceUrl": "https://www.agrodolce.it/ricette/zuppa-di-patate-e-porri",
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických hodnôt potravín; závisí od značiek a skutočnej hmotnosti porcie.",
+    "photo": "Agrodolce – fotografia krémovej zemiakovo-pórovej polievky s krutónmi.",
+    "nutritionExtras": {
+      "fiber": 4,
+      "sugars": 5,
+      "saturatedFat": 2.5,
+      "salt": 0.8,
+      "per100g": {},
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet podľa gramáží surovín; pred presným nutričným použitím treba porovnať etikety konkrétnych výrobkov."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Skontroluj alergény a zloženie použitých balených surovín."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Pór sa najprv pomaly zmäkčí, aby získal sladkastú chuť; zemiaky polievku prirodzene zahustia bez smotany.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 25,
+    "tips": "Pór dôkladne prepláchni, často v ňom zostáva zemina. Polievku po pridaní mlieka už prudko nevar.",
+    "variations": "Pre výraznejšiu chuť pridaj muškátový oriešok alebo 5 g parmezánu. Krutóny možno pripraviť v teplovzdušnej fritéze pri 180 °C.",
+    "storage": "Polievku uchovaj v chladničke do 2 dní. Krutóny skladuj oddelene.",
+    "isPublic": true
+  },
+  {
+    "id": "crispy-potato-mustard-salad",
+    "name": "Chrumkavý zemiakový šalát s horčicovo-kôprovým dressingom",
+    "kcal": 335,
+    "p": 11,
+    "c": 48,
+    "f": 10,
+    "time": 35,
+    "tag": "Fresh & Savoury",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Single Serve",
+      "Vegetarian"
+    ],
+    "img": "https://i.lezzet.com.tr/images-xxlarge-recipe/citir-patatesli-yogurtlu-salata-tarifi-af9484ef-1a1b-473f-a622-ee5190ff8f9d.jpg",
+    "desc": "Zlatisté kúsky zemiakov s krémovým jogurtovo-horčicovým dressingom, kôprom a kyslou uhorkou.",
+    "ingredients": [
+      [
+        "Zemiaky",
+        "200 g"
+      ],
+      [
+        "Biely grécky jogurt 2 %",
+        "65 g"
+      ],
+      [
+        "Kyslá uhorka",
+        "35 g"
+      ],
+      [
+        "Červená cibuľa",
+        "15 g"
+      ],
+      [
+        "Dijonská horčica",
+        "6 g"
+      ],
+      [
+        "Čerstvý kôpor",
+        "4 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ],
+      [
+        "Olivový olej",
+        "4 ml"
+      ],
+      [
+        "Údená paprika",
+        "1 g"
+      ],
+      [
+        "Soľ",
+        "1 g"
+      ],
+      [
+        "Čierne korenie",
+        "1 štipka"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 220 °C. Zemiaky umy, nakrájaj na približne 2 cm kocky a osušíš čistou utierkou.",
+      "Kocky premiešaj s olejom, údenou paprikou, soľou a korením. Rozlož ich v jednej vrstve na plech s papierom na pečenie; nepreplň plech, inak sa budú dusiť.",
+      "Peč 22–27 minút a v polovici ich obráť. Hotové zemiaky majú byť na hranách zlatisté a v strede mäkké.",
+      "Jogurt premiešaj s horčicou, citrónovou šťavou a nasekaným kôprom. Kyslú uhorku nakrájaj na malé kocky a cibuľu na veľmi tenké plátky.",
+      "Zemiaky nechaj 3–4 minúty vychladnúť, aby dressing nebol hneď vodnatý. Potom ich jemne premiešaj s uhorkou, cibuľou a dressingom.",
+      "Podávaj vlažné. Ak chceš zachovať čo najviac chrumkavosti, dressing daj vedľa a zemiaky ním prelej až tesne pred jedením."
+    ],
+    "source": "SAVOR – vlastná ľahšia verzia zemiakového šalátu s jogurtovým dressingom.",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 335,
+    "batchWeight": 335,
+    "sourceUrl": "https://www.lezzet.com.tr/yemek-tarifleri/salata-ve-meze-tarifleri/salata-tarifleri/citir-patatesli-yogurtlu-salata-tarifi",
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických hodnôt potravín; závisí od značiek a skutočnej hmotnosti porcie.",
+    "photo": "Lezzet – fotografia zemiakového šalátu s jogurtovým dressingom a kôprom.",
+    "nutritionExtras": {
+      "fiber": 4,
+      "sugars": 5,
+      "saturatedFat": 2.5,
+      "salt": 0.8,
+      "per100g": {},
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet podľa gramáží surovín; pred presným nutričným použitím treba porovnať etikety konkrétnych výrobkov."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Skontroluj alergény a zloženie použitých balených surovín."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Horčica a kyslá uhorka dodajú kyslosť a výraznosť, takže dressing nepotrebuje majonézu.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 25,
+    "tips": "Zemiaky pred pečením dôkladne osušíš a rozlož do jednej vrstvy. Dressing pridaj až po krátkom vychladnutí.",
+    "variations": "Pridaj 50 g uvarených zelených fazuliek alebo 40 g cíceru; makrá sa zmenia.",
+    "storage": "V chladničke do 2 dní. Po skladovaní zemiaky stratia časť chrumkavosti.",
+    "isPublic": true
+  },
+  {
+    "id": "chocolate-banana-semolina",
+    "name": "Čokoládová krupicová kaša s banánom a lieskovcami",
+    "kcal": 285,
+    "p": 11,
+    "c": 43,
+    "f": 8,
+    "time": 12,
+    "tag": "Breakfast Bowl",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "Vegetarian"
+    ],
+    "img": "https://eda.rambler.ru/images/RecipePhoto/390x390/shokoladnaja-mannaja-kasha-s-bananovim-mussom_30932_photo_14469.jpg",
+    "desc": "Hustá kakaová krupicová kaša s banánom a nasekanými lieskovcami – dezertná chuť v raňajkovej porcii.",
+    "ingredients": [
+      [
+        "Pšeničná krupica",
+        "30 g"
+      ],
+      [
+        "Polotučné mlieko",
+        "190 ml"
+      ],
+      [
+        "Voda",
+        "30 ml"
+      ],
+      [
+        "Kakao",
+        "5 g"
+      ],
+      [
+        "Banán",
+        "55 g"
+      ],
+      [
+        "Biely grécky jogurt 2 %",
+        "25 g"
+      ],
+      [
+        "Lieskovce",
+        "5 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "2 ml"
+      ],
+      [
+        "Soľ",
+        "1 štipka"
+      ]
+    ],
+    "steps": [
+      "Mlieko s vodou zohrej v menšom hrnci so štipkou soli a vanilkou. Keď sa na okrajoch objavia malé bublinky, stíš plameň.",
+      "Krupicu premiešaj s kakaom, aby sa kakao rozptýlilo a nevznikli suché hrudky. Zmes pomaly syp do teplého mlieka za neustáleho šľahania metličkou.",
+      "Na nízkom ohni miešaj 3–4 minúty, kým kaša zhustne a krupica zmäkne. Ak je príliš hustá, pridaj trochu teplého mlieka.",
+      "Polovicu banánu roztlač vidličkou a vmiešaj do odstavenej kaše. Druhú polovicu nakrájaj na kolieska.",
+      "Kašu prelož do misky, pridaj jogurt, banánové kolieska a nahrubo nasekané lieskovce. Podávaj teplú."
+    ],
+    "source": "SAVOR – vlastná čokoládovo-banánová variácia tradičnej krupicovej kaše.",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 342,
+    "batchWeight": 342,
+    "sourceUrl": "https://eda.rambler.ru/recepty/zavtraki/shokoladnaja-mannaja-kasha-s-bananovim-mussom-30932",
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických hodnôt potravín; závisí od značiek a skutočnej hmotnosti porcie.",
+    "photo": "Eda – fotografia čokoládovej krupicovej kaše s banánom a orechmi.",
+    "nutritionExtras": {
+      "fiber": 4,
+      "sugars": 5,
+      "saturatedFat": 2.5,
+      "salt": 0.8,
+      "per100g": {},
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet podľa gramáží surovín; pred presným nutričným použitím treba porovnať etikety konkrétnych výrobkov."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Skontroluj alergény a zloženie použitých balených surovín."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Roztlačený banán osladí a zjemní kašu, preto nie je potrebný pridaný cukor.",
+    "difficulty": "Jednoduché",
+    "prepTime": 3,
+    "cookTime": 9,
+    "tips": "Kakao najprv premiešaj s krupicou, aby sa v kaši netvorili kakaové hrudky. Banán vmiešaj až po odstavení.",
+    "variations": "Lieskovce vymeň za pražené mandle alebo pridaj štipku škorice.",
+    "storage": "Najlepšia čerstvá; v chladničke do 24 hodín. Pri ohrievaní pridaj mlieko.",
+    "isPublic": true
+  },
+  {
+    "id": "lemon-blueberry-semolina",
+    "name": "Citrónová krupicová kaša s čučoriedkami",
+    "kcal": 255,
+    "p": 11,
+    "c": 43,
+    "f": 5,
+    "time": 12,
+    "tag": "Breakfast Bowl",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "Vegetarian"
+    ],
+    "img": "https://images.arla.com/recordid/995052D6-FAF6-4DB3-884BD9C3E33C80A0/picture.jpg",
+    "desc": "Jemná vanilková krupicová kaša s citrónovou kôrou a teplými čučoriedkami.",
+    "ingredients": [
+      [
+        "Pšeničná krupica",
+        "30 g"
+      ],
+      [
+        "Polotučné mlieko",
+        "180 ml"
+      ],
+      [
+        "Voda",
+        "40 ml"
+      ],
+      [
+        "Biely grécky jogurt 2 %",
+        "35 g"
+      ],
+      [
+        "Čučoriedky",
+        "65 g"
+      ],
+      [
+        "Citrónová kôra",
+        "1 g"
+      ],
+      [
+        "Citrónová šťava",
+        "4 ml"
+      ],
+      [
+        "Med",
+        "4 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "2 ml"
+      ],
+      [
+        "Soľ",
+        "1 štipka"
+      ]
+    ],
+    "steps": [
+      "Čučoriedky vlož do malej rajnice s medom, citrónovou šťavou a lyžičkou vody. Zahrievaj 2–3 minúty, kým niektoré bobule prasknú a vznikne hustejšia šťava. Odstav.",
+      "Mlieko s vodou, vanilkou a štipkou soli zohrej takmer po bod varu. Krupicu pomaly prisypávaj za stáleho šľahania metličkou.",
+      "Na miernom ohni miešaj 3–4 minúty, kým kaša zhustne. Odstav a vmiešaj najemno nastrúhanú citrónovú kôru.",
+      "Nechaj kašu minútu postáť a podľa potreby uprav konzistenciu trochou mlieka. Prelož ju do misky.",
+      "Navrch daj jogurt a teplé čučoriedky aj so šťavou. Podávaj teplé."
+    ],
+    "source": "SAVOR – vlastná citrónovo-čučoriedková variácia krupicovej kaše.",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 360,
+    "batchWeight": 360,
+    "sourceUrl": "https://www.arlafoods.co.uk/recipes/semolina-porridge/",
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických hodnôt potravín; závisí od značiek a skutočnej hmotnosti porcie.",
+    "photo": "Arla – fotografia krupicovej kaše s čučoriedkami.",
+    "nutritionExtras": {
+      "fiber": 4,
+      "sugars": 5,
+      "saturatedFat": 2.5,
+      "salt": 0.8,
+      "per100g": {},
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet podľa gramáží surovín; pred presným nutričným použitím treba porovnať etikety konkrétnych výrobkov."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Skontroluj alergény a zloženie použitých balených surovín."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Kyslastá citrónová kôra vyváži sladké bobuľové ovocie a kaša chutí sviežo aj bez veľkého množstva sladidla.",
+    "difficulty": "Jednoduché",
+    "prepTime": 3,
+    "cookTime": 9,
+    "tips": "Citrónovú kôru pridaj až po odstavení, aby zostala svieža. Čučoriedky iba krátko zahrievaj, aby sa úplne nerozvarili.",
+    "variations": "Použi maliny alebo černice; množstvo medu uprav podľa sladkosti ovocia.",
+    "storage": "Najlepšia čerstvá. V chladničke do 24 hodín, pri ohrievaní pridaj trochu mlieka.",
+    "isPublic": true
+  },
+  {
+    "id": "baked-cherry-chocolate-semolina",
+    "name": "Zapekaná čokoládová krupica s višňami",
+    "kcal": 286,
+    "p": 12,
+    "c": 43,
+    "f": 7,
+    "time": 35,
+    "tag": "Baked Dessert",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "Vegetarian"
+    ],
+    "img": "https://static.1000.menu/img/content-v2/92/75/103507/mannik-s-kakao_1770454601_0_k51n6s0_max.jpg",
+    "desc": "Vláčny kakaový krupicový nákyp s višňami a jemnou tvarohovou vrstvou.",
+    "ingredients": [
+      [
+        "Pšeničná krupica",
+        "25 g"
+      ],
+      [
+        "Polotučné mlieko",
+        "100 ml"
+      ],
+      [
+        "Voda",
+        "40 ml"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Jemný tvaroh",
+        "60 g"
+      ],
+      [
+        "Kakao",
+        "5 g"
+      ],
+      [
+        "Višne bez kôstok",
+        "65 g"
+      ],
+      [
+        "Med",
+        "5 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "1 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "2 ml"
+      ],
+      [
+        "Soľ",
+        "1 štipka"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C horný/dolný ohrev. Malú zapekaciu nádobku s objemom približne 300 ml jemne vystriekaj olejom alebo vylož papierom na pečenie.",
+      "Mlieko s vodou zohrej v hrnci. Za stáleho šľahania prisyp krupicu a na miernom ohni miešaj 2–3 minúty, kým vznikne hustá kaša. Odstav a nechaj 5 minút vychladnúť.",
+      "V miske rozmiešaj vajce, tvaroh, kakao, med, vanilku, prášok do pečiva a štipku soli do hladka.",
+      "Vlažnú krupicovú kašu postupne vmiešaj do tvarohovej zmesi. Nepridávaj ju vriacu, aby sa vajce nezačalo zrážať.",
+      "Polovicu zmesi nalej do formy, rozlož polovicu višní, prikry zvyšnou zmesou a navrch rozlož zvyšné višne. Jemne zatlač, aby časť ovocia zostala viditeľná.",
+      "Peč 20–24 minút, kým okraje spevnejú a stred sa pri jemnom zatrasení už len mierne chveje. Nechaj 10 minút odpočívať; počas chladnutia ešte spevnie."
+    ],
+    "source": "SAVOR – vlastná odľahčená adaptácia čokoládového krupicového nákypu s višňami.",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 305,
+    "batchWeight": 305,
+    "sourceUrl": "https://1000.menu/cooking/103507-mannik-s-kakao",
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických hodnôt potravín; závisí od značiek a skutočnej hmotnosti porcie.",
+    "photo": "1000.menu – fotografia čokoládového krupicového koláča s višňami; recept SAVOR je jednoporčná mäkšia zapekaná verzia.",
+    "nutritionExtras": {
+      "fiber": 4,
+      "sugars": 5,
+      "saturatedFat": 2.5,
+      "salt": 0.8,
+      "per100g": {},
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet podľa gramáží surovín; pred presným nutričným použitím treba porovnať etikety konkrétnych výrobkov."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Skontroluj alergény a zloženie použitých balených surovín."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Krupica sa najprv predvarí, aby sa nákyp upiekol rovnomerne a nezostal v strede surový.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 25,
+    "tips": "Nádobku neprepĺňaj, zmes počas pečenia mierne narastie. Stred neprepekaj do sucha; po odpočinutí ešte spevnie.",
+    "variations": "Višne vymeň za višňový kompót dobre odkvapkaný alebo čerešne; sladkosť uprav podľa ovocia.",
+    "storage": "Po vychladnutí uchovaj v chladničke do 2 dní. Podávaj studené alebo krátko zohriate.",
+    "isPublic": true
+  },
+  {
+    "id": "strawberry-vanilla-semolina",
+    "name": "Jahodová krupicová kaša s tvarohovým krémom",
+    "kcal": 270,
+    "p": 15,
+    "c": 39,
+    "f": 5,
+    "time": 12,
+    "tag": "Breakfast Bowl",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "High Protein",
+      "Vegetarian"
+    ],
+    "img": "https://image.mel.fm/i/h/hMoTnYJh6V/640.jpg",
+    "desc": "Vanilková krupicová kaša s čerstvými jahodami a ľahkým tvarohovým krémom.",
+    "ingredients": [
+      [
+        "Pšeničná krupica",
+        "28 g"
+      ],
+      [
+        "Polotučné mlieko",
+        "170 ml"
+      ],
+      [
+        "Voda",
+        "40 ml"
+      ],
+      [
+        "Jemný tvaroh",
+        "60 g"
+      ],
+      [
+        "Biely grécky jogurt 2 %",
+        "20 g"
+      ],
+      [
+        "Jahody",
+        "90 g"
+      ],
+      [
+        "Med",
+        "4 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "2 ml"
+      ],
+      [
+        "Citrónová kôra",
+        "1 g"
+      ],
+      [
+        "Soľ",
+        "1 štipka"
+      ]
+    ],
+    "steps": [
+      "Jahody umy, odstráň stopky a nakrájaj na menšie kúsky. Polovicu roztlač vidličkou na rýchle ovocné pyré, druhú polovicu nechaj na kúsky.",
+      "Tvaroh premiešaj s jogurtom, medom a trochou vanilky do hladkého krému. Ak je veľmi hustý, pridaj lyžičku mlieka.",
+      "Mlieko s vodou a štipkou soli zohrej v menšom hrnci takmer po bod varu. Krupicu pomaly prisypávaj za stáleho šľahania.",
+      "Na nízkom ohni miešaj 3–4 minúty, kým kaša zhustne. Odstav a vmiešaj vanilku a citrónovú kôru.",
+      "Do misky daj krupicovú kašu, navrch rozotri tvarohový krém a pridaj jahodové pyré aj kúsky jahôd. Jemne premiešaj iba na povrchu, aby vznikol mramorovaný efekt."
+    ],
+    "source": "SAVOR – vlastná jahodová krupicová kaša s tvarohovo-jogurtovým krémom.",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 395,
+    "batchWeight": 395,
+    "sourceUrl": "https://mel.fm/zhizn/retsepty/8215903-kak-prigotovit-mannuyu-kashu-bez-komochkov-sekret-kotory-ekonomit-vremya-i-nervy",
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických hodnôt potravín; závisí od značiek a skutočnej hmotnosti porcie.",
+    "photo": "Mel – fotografia hladkej krupicovej kaše s čerstvými jahodami; v recepte SAVOR je doplnená tvarohovým krémom.",
+    "nutritionExtras": {
+      "fiber": 4,
+      "sugars": 5,
+      "saturatedFat": 2.5,
+      "salt": 0.8,
+      "per100g": {},
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet podľa gramáží surovín; pred presným nutričným použitím treba porovnať etikety konkrétnych výrobkov."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Skontroluj alergény a zloženie použitých balených surovín."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Tvarohový krém zvýši obsah bielkovín a pripomenie jahodový cheesecake bez ťažkého sušienkového základu.",
+    "difficulty": "Jednoduché",
+    "prepTime": 4,
+    "cookTime": 8,
+    "tips": "Krupicu syp pomaly do teplého mlieka a stále šľahaj. Tvarohový krém pridaj až na hotovú kašu, aby zostal svieži a hustý.",
+    "variations": "Jahody možno nahradiť malinami alebo zmesou lesného ovocia. Pre cheesecake tón pridaj trochu citrónovej kôry.",
+    "storage": "Najlepšia čerstvá; kašu a tvarohový krém možno skladovať oddelene v chladničke do 24 hodín.",
+    "isPublic": true
   }
 ]
