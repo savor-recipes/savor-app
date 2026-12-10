@@ -54970,10 +54970,10 @@
   {
     "id": "miso-salmon-rice-bowl",
     "name": "Miso salmon bowl s avokádom a chrumkavou zeleninou",
-    "kcal": 445,
-    "p": 27,
-    "c": 43,
-    "f": 17,
+    "kcal": 500,
+    "p": 28,
+    "c": 47,
+    "f": 22,
     "time": 30,
     "tag": "SAVOR",
     "cats": [
@@ -55052,18 +55052,18 @@
     "portionGrams": 430,
     "batchWeight": 430,
     "sourceUrl": "https://www.bbcgoodfood.com/recipes/healthy-salmon-bowl",
-    "nutritionStatus": "Orientačný odhad podľa gramáží; hodnoty sa líšia podľa značiek a vývaru.",
+    "nutritionStatus": "Orientačný prepočet podľa uvedených gramáží; losos, ryža a značky dressingových surovín môžu hodnoty meniť.",
     "photo": "BBC Good Food – fotografia lososovej misky s ryžou, paprikou, avokádom, uhorkou a svetlým dressingom.",
     "nutritionExtras": {
-      "fiber": 8,
+      "fiber": 5,
       "sugars": 7,
-      "saturatedFat": 2,
-      "salt": 1,
+      "saturatedFat": 3,
+      "salt": 1.1,
       "per100g": {},
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Orientačný výpočet z uvedených gramáží, nie laboratórne meranie."
+      "method": "Odhad z gramáží jednotlivých surovín; ryža je započítaná v suchom stave a losos v surovom stave."
     },
     "dietaryFlags": {
       "vegetarian": false,
@@ -55085,10 +55085,10 @@
   {
     "id": "satay-tofu-rainbow-bowl",
     "name": "Satay tofu rainbow bowl s edamame a avokádom",
-    "kcal": 465,
-    "p": 27,
-    "c": 42,
-    "f": 21,
+    "kcal": 510,
+    "p": 28,
+    "c": 49,
+    "f": 23,
     "time": 27,
     "tag": "SAVOR",
     "cats": [
@@ -55173,18 +55173,18 @@
     "portionGrams": 420,
     "batchWeight": 420,
     "sourceUrl": "https://www.bbcgoodfood.com/us/premium/satay-tofu-bowls",
-    "nutritionStatus": "Orientačný odhad podľa gramáží; hodnoty sa líšia podľa značiek a vývaru.",
+    "nutritionStatus": "Orientačný prepočet podľa uvedených gramáží; presné hodnoty závisia najmä od tofu a arašidového masla.",
     "photo": "BBC Good Food – fotografia tofu bowl s ryžou, edamame, uhorkou, reďkovkou, avokádom a bylinkami.",
     "nutritionExtras": {
       "fiber": 8,
-      "sugars": 7,
-      "saturatedFat": 2,
-      "salt": 1,
+      "sugars": 6,
+      "saturatedFat": 4,
+      "salt": 1.4,
       "per100g": {},
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Orientačný výpočet z uvedených gramáží, nie laboratórne meranie."
+      "method": "Odhad z gramáží jednotlivých surovín; ryža je započítaná v suchom stave."
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -55206,10 +55206,10 @@
   {
     "id": "sesame-ginger-edamame-bowl",
     "name": "Sesame & ginger bowl s edamame a nakladaným zázvorom",
-    "kcal": 430,
+    "kcal": 410,
     "p": 17,
-    "c": 48,
-    "f": 19,
+    "c": 47,
+    "f": 18,
     "time": 40,
     "tag": "SAVOR",
     "cats": [
@@ -55281,18 +55281,18 @@
     "portionGrams": 400,
     "batchWeight": 400,
     "sourceUrl": "https://www.bbcgoodfood.com/recipes/sesame-ginger-sushi-bowls",
-    "nutritionStatus": "Orientačný odhad podľa gramáží; hodnoty sa líšia podľa značiek a vývaru.",
+    "nutritionStatus": "Orientačný prepočet podľa uvedených gramáží; hodnoty sa líšia podľa veľkosti avokáda a značky tamari.",
     "photo": "BBC Good Food – fotografia bowl s ryžou, edamame, uhorkou, mrkvou, paradajkami, avokádom a sezamom.",
     "nutritionExtras": {
       "fiber": 8,
       "sugars": 7,
-      "saturatedFat": 2,
+      "saturatedFat": 3,
       "salt": 1,
       "per100g": {},
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Orientačný výpočet z uvedených gramáží, nie laboratórne meranie."
+      "method": "Odhad z gramáží jednotlivých surovín; ryža je započítaná v suchom stave."
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -55316,8 +55316,8 @@
     "name": "Mexican burrito bowl s čiernou fazuľou a kukuricou",
     "kcal": 425,
     "p": 15,
-    "c": 65,
-    "f": 12,
+    "c": 72,
+    "f": 10,
     "time": 35,
     "tag": "SAVOR",
     "cats": [
@@ -55393,18 +55393,18 @@
     "portionGrams": 420,
     "batchWeight": 420,
     "sourceUrl": "https://www.bbcgoodfood.com/recipes/vegan-burrito-bowl",
-    "nutritionStatus": "Orientačný odhad podľa gramáží; hodnoty sa líšia podľa značiek a vývaru.",
+    "nutritionStatus": "Orientačný prepočet podľa uvedených gramáží; hodnoty závisia od scedenej fazule, kukurice a veľkosti avokáda.",
     "photo": "BBC Good Food – fotografia burrito bowl s korenenou ryžou, čiernou fazuľou, kukuricou, paradajkovou salsou a avokádom.",
     "nutritionExtras": {
-      "fiber": 8,
-      "sugars": 7,
-      "saturatedFat": 2,
-      "salt": 1,
+      "fiber": 12,
+      "sugars": 8,
+      "saturatedFat": 1.5,
+      "salt": 0.8,
       "per100g": {},
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Orientačný výpočet z uvedených gramáží, nie laboratórne meranie."
+      "method": "Odhad z gramáží jednotlivých surovín; ryža je započítaná v suchom stave a fazuľa s kukuricou po scedení."
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -55426,9 +55426,9 @@
   {
     "id": "peanut-chickpea-crunch-bowl",
     "name": "Crunchy peanut chickpea bowl s červenou kapustou",
-    "kcal": 430,
+    "kcal": 455,
     "p": 18,
-    "c": 56,
+    "c": 68,
     "f": 14,
     "time": 40,
     "tag": "SAVOR",
@@ -55511,18 +55511,18 @@
     "portionGrams": 410,
     "batchWeight": 410,
     "sourceUrl": "https://www.bbcgoodfood.com/recipes/peanut-chickpea-rice-bowl",
-    "nutritionStatus": "Orientačný odhad podľa gramáží; hodnoty sa líšia podľa značiek a vývaru.",
+    "nutritionStatus": "Orientačný prepočet podľa uvedených gramáží; hodnoty závisia od arašidového masla, cíceru a chilli oleja.",
     "photo": "BBC Good Food – fotografia ryžovej bowl s cícerom v arašidovej omáčke, červenou kapustou, uhorkou, koriandrom a chilli.",
     "nutritionExtras": {
-      "fiber": 8,
-      "sugars": 7,
-      "saturatedFat": 2,
-      "salt": 1,
+      "fiber": 14,
+      "sugars": 8,
+      "saturatedFat": 2.5,
+      "salt": 1.2,
       "per100g": {},
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Orientačný výpočet z uvedených gramáží, nie laboratórne meranie."
+      "method": "Odhad z gramáží jednotlivých surovín; ryža je započítaná v suchom stave a cícer po scedení."
     },
     "dietaryFlags": {
       "vegetarian": true,
