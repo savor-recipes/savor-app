@@ -31046,9 +31046,9 @@
       "salt": 0.17,
       "per100g": {
         "fiber": 0.18,
-        "sugars": 5.03,
-        "saturatedFat": 2.34,
-        "salt": 0.17
+        "sugars": 4.49,
+        "saturatedFat": 2.09,
+        "salt": 0.15
       },
       "status": "estimated",
       "coverage": 100,
@@ -56122,9 +56122,9 @@
       "salt": 1.1,
       "per100g": {
         "fiber": 1.69,
-        "sugars": 7.1,
-        "saturatedFat": 1.6,
-        "salt": 1.1
+        "sugars": 1.2,
+        "saturatedFat": 0.27,
+        "salt": 0.19
       },
       "status": "estimated",
       "coverage": 100,
@@ -56163,8 +56163,7 @@
       "Soups",
       "Lunch",
       "Dinner",
-      "Vegetarian",
-      "High Protein"
+      "Vegetarian"
     ],
     "img": "https://images.production.immediate.co.uk/volatile/sites/30/2020/08/recipe-image-legacy-id-265545_11-90c5919.jpg?quality=90&resize=500%2C454",
     "desc": "Hustá paradajkovo-šošovicová polievka s cícerom, rascou, jemne pikantnou harissou a sviežim jogurtovým toppingom.",
@@ -56245,9 +56244,9 @@
       "salt": 1.2,
       "per100g": {
         "fiber": 1.98,
-        "sugars": 8.2,
-        "saturatedFat": 0.8,
-        "salt": 1.2
+        "sugars": 1.58,
+        "saturatedFat": 0.15,
+        "salt": 0.23
       },
       "status": "estimated",
       "coverage": 100,
@@ -56380,9 +56379,9 @@
       "salt": 1,
       "per100g": {
         "fiber": 1.6,
-        "sugars": 5.1,
-        "saturatedFat": 0.6,
-        "salt": 1
+        "sugars": 0.82,
+        "saturatedFat": 0.1,
+        "salt": 0.16
       },
       "status": "estimated",
       "coverage": 100,
@@ -56483,7 +56482,7 @@
       "Vmiešaj light kokosové mlieko a rybaciu omáčku. Zohrej, ale už prudko nevar. Ochutnaj a vyváž chuť limetkovou šťavou a chilli.",
       "Do misky rozdeľ uvarené ryžové rezance, zalej horúcou polievkou a pridaj koriander. Pred jedením vyber väčšie kúsky citrónovej trávy a list kaffir lime."
     ],
-    "source": "SAVOR odľahčená adaptácia inšpirovaná Tom Kha Gai · Epicurious",
+    "source": "SAVOR odľahčená adaptácia inšpirovaná Thai chicken, coconut and noodle soup (Tom Kha Gai) · Better Homes and Gardens",
     "sourceUrl": "https://www.bhg.com.au/recipe/food/thai-chicken-coconut-and-noodle-soup-tom-kha-gai/",
     "yieldCount": 1,
     "yieldUnit": "veľkej misky",
@@ -56498,9 +56497,9 @@
       "salt": 1.6,
       "per100g": {
         "fiber": 0.33,
-        "sugars": 3.2,
-        "saturatedFat": 5.5,
-        "salt": 1.6
+        "sugars": 0.67,
+        "saturatedFat": 1.15,
+        "salt": 0.33
       },
       "status": "estimated",
       "coverage": 100,
@@ -56616,7 +56615,7 @@
     "portionGrams": 340,
     "batchWeight": 340,
     "nutritionStatus": "Orientačný prepočet podľa gramáží a generických nutričných hodnôt; hodnoty sa môžu líšiť podľa značky surovín.",
-    "photo": "BBC Good Food · Cheat's steak bulgogi bowl; fotografia zobrazuje hovädzie, ryžu, zeleninu, kimchi a sezam.",
+    "photo": "BBC Good Food · Cheat's steak bulgogi bowl; fotografia zobrazuje hovädzie, ryžu, zeleninu, kimchi a morské riasy. Konkrétna zelenina na fotografii sa môže líšiť od uhorky, mrkvy a edamame v tejto adaptácii.",
     "nutritionExtras": {
       "fiber": 5.3,
       "sugars": 8.1,
@@ -56624,9 +56623,9 @@
       "salt": 1.7,
       "per100g": {
         "fiber": 1.56,
-        "sugars": 8.1,
-        "saturatedFat": 2.3,
-        "salt": 1.7
+        "sugars": 2.38,
+        "saturatedFat": 0.68,
+        "salt": 0.5
       },
       "status": "estimated",
       "coverage": 100,
@@ -56731,7 +56730,7 @@
       "Ak je placka hrubšia, zníž teplotu a dopekaj ešte 1–2 minúty. Kapusta má zmäknúť, no okraje majú zostať mierne opečené.",
       "Navrch rozotri tenkú vrstvu okonomiyaki omáčky a light majonézy. Posyp nori vločkami, bonito vločkami a zvyšnou jarnou cibuľkou. Podávaj ihneď."
     ],
-    "source": "SAVOR ľahšia adaptácia inšpirovaná Okonomiyaki · Just One Cookbook",
+    "source": "SAVOR ľahšia adaptácia inšpirovaná Shrimp Okonomiyaki · Spoon Fork Bacon",
     "sourceUrl": "https://www.spoonforkbacon.com/shrimp-okonomiyaki/",
     "yieldCount": 1,
     "yieldUnit": "veľkej placky",
@@ -56746,9 +56745,9 @@
       "salt": 1.4,
       "per100g": {
         "fiber": 1.63,
-        "sugars": 7.2,
-        "saturatedFat": 2.1,
-        "salt": 1.4
+        "sugars": 1.89,
+        "saturatedFat": 0.55,
+        "salt": 0.37
       },
       "status": "estimated",
       "coverage": 100,
@@ -56880,9 +56879,9 @@
       "salt": 1.2,
       "per100g": {
         "fiber": 3.74,
-        "sugars": 12.1,
-        "saturatedFat": 3.1,
-        "salt": 1.2
+        "sugars": 2.28,
+        "saturatedFat": 0.58,
+        "salt": 0.23
       },
       "status": "estimated",
       "coverage": 100,
