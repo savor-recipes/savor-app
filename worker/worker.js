@@ -161,6 +161,40 @@ export default {
       }, 200, ALLOWED_ORIGIN);
     }
 
+    // Resolve strict ingredient matches before calling the model. This keeps
+    // impossible library searches deterministic and avoids wasting an AI call.
+    const conversationText = [...history.map(m => m.content), message].join(" ")
+      .toLocaleLowerCase("sk").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    const ingredientAliases = [
+      ["hummus", ["hummus", "humus"]], ["tofu", ["tofu"]], ["avokado", ["avokad"]],
+      ["cicer", ["cicer"]], ["tvaroh", ["tvaroh"]], ["cottage", ["cottage"]],
+      ["vajce", ["vajce", "vajcia", "vajec"]], ["kuracie", ["kurac"]],
+      ["losos", ["losos"]], ["ryza", ["ryz"]], ["mango", ["mango"]],
+      ["arasidy", ["arasid"]], ["tekvica", ["tekvic"]], ["brokolica", ["brokolic"]],
+      ["sampinony", ["sampinon", "hub"]], ["edamame", ["edamame"]], ["tempeh", ["tempeh"]],
+      ["feta", ["feta"]], ["batat", ["batat"]]
+    ];
+    const requested = ingredientAliases.filter(([, aliases]) => aliases.some(alias => conversationText.includes(alias)));
+    const asksForNewRecipe = /vytvor|vymysli|sprav|priprav|napis|novy recept|novy navrh|create|make me|invent/i.test(conversationText);
+    const noMeat = /bez\s+mas|bezmasit|vegetarian|vegetariansk/.test(conversationText);
+    const meatPattern = /kurac|morc|hovadz|bravc|slanina|sunka|klobas|losos|tuniak|ryb|krev|gamb|maso/i;
+    const allowedIds = new Set(recipes.filter(r => {
+      const ingredientText = r.ingredients.map(x => x.name.toLocaleLowerCase("sk").normalize("NFD").replace(/[\u0300-\u036f]/g, "")).join(" ");
+      const containsRequested = requested.every(([, aliases]) => aliases.some(alias => ingredientText.includes(alias)));
+      return containsRequested && !(noMeat && meatPattern.test(ingredientText));
+    }).map(r => r.id));
+    if (requested.length > 0 && allowedIds.size === 0 && !asksForNewRecipe) {
+      return json({
+        reply: language === "English"
+          ? "I checked the recipes available in SAVOR, but none contains all the ingredients you asked for. I won't show you unrelated recipes. Would you like me to create a new recipe with those ingredients, or should I look without that ingredient restriction?"
+          : "Prešla som recepty dostupné v SAVOR, ale nenašla som taký, ktorý obsahuje všetky požadované suroviny. Nechcem ti ponúkať nesúvisiace jedlá. Mám ti vytvoriť nový recept s týmito surovinami, alebo mám hľadať aj bez tejto podmienky?",
+        recipeDraft: null,
+        recipeIds: [],
+        recipeIdeas: [],
+        appSuggestions: []
+      }, 200, ALLOWED_ORIGIN);
+    }
+
     const instructions = `Si SAVOR AI, kuchynský a produktový asistent aplikácie SAVOR. Odpovedaj po ${language === "English" ? "anglicky" : "slovensky"} prirodzene, láskavo, konkrétne a bez zbytočnej omáčky.
 
 KONVERZÁCIA:
@@ -225,24 +259,6 @@ PRAVIDLÁ PRE APLIKÁCIU:
     output = output.trim().replace(/^\`\`\`(?:json)?\s*/i, "").replace(/\s*\`\`\`$/, "");
     try {
       const parsed = JSON.parse(output);
-      const conversationText = [...history.map(m => m.content), message].join(" ").toLocaleLowerCase("sk").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
-      const ingredientAliases = [
-        ["hummus", ["hummus", "humus"]], ["tofu", ["tofu"]], ["avokado", ["avokad"]],
-        ["cicer", ["cicer"]], ["tvaroh", ["tvaroh"]], ["cottage", ["cottage"]],
-        ["vajce", ["vajce", "vajcia", "vajec"]], ["kuracie", ["kurac"]],
-        ["losos", ["losos"]], ["ryza", ["ryz"]], ["mango", ["mango"]],
-        ["arasidy", ["arasid"]], ["tekvica", ["tekvic"]], ["brokolica", ["brokolic"]],
-        ["sampinony", ["sampinon", "hub"]], ["edamame", ["edamame"]], ["tempeh", ["tempeh"]],
-        ["feta", ["feta"]], ["batat", ["batat"]]
-      ];
-      const requested = ingredientAliases.filter(([, aliases]) => aliases.some(alias => conversationText.includes(alias)));
-      const noMeat = /bez\s+mas|bezmasit|vegetarian|vegetariansk/.test(conversationText);
-      const meatPattern = /kurac|morc|hovadz|bravc|slanina|sunka|klobas|losos|tuniak|ryb|krev|gamb|maso/i;
-      const allowedIds = new Set(recipes.filter(r => {
-        const ingredientText = r.ingredients.map(x => x.name.toLocaleLowerCase("sk").normalize("NFD").replace(/[\u0300-\u036f]/g, "")).join(" ");
-        const containsRequested = requested.every(([, aliases]) => aliases.some(alias => ingredientText.includes(alias)));
-        return containsRequested && !(noMeat && meatPattern.test(ingredientText));
-      }).map(r => r.id));
       const modelRecipeIds = Array.isArray(parsed.recipeIds)
         ? [...new Set(parsed.recipeIds.map(x => cleanText(x, 100)).filter(id => allowedIds.has(id)))].slice(0, 5)
         : [];
@@ -251,7 +267,6 @@ PRAVIDLÁ PRE APLIKÁCIU:
         ? [...allowedIds].slice(0, 5)
         : [];
       const recipeIds = modelRecipeIds.length ? modelRecipeIds : fallbackRecipeIds;
-      const asksForNewRecipe = /vytvor|vymysli|sprav|priprav|napis|novy recept|novy navrh|create|make me|invent/i.test(conversationText);
       const noExactMatches = requested.length > 0 && allowedIds.size === 0 && !asksForNewRecipe;
       const reply = noExactMatches
         ? (language === "English"
