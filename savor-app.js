@@ -145,22 +145,25 @@ function resetExploreFiltersForFullLibrary(){
 }
 async function refreshRecipeFeed(){
   window.SAVOR_RECIPE_FEED_STATUS={state:'loading',startedAt:new Date().toISOString(),usingCachedLibrary:recipes.length>0};
-  let lastError=null,remote=null;
-  for(let attempt=0;attempt<4;attempt++){
+  const sources=[
+    './recipes.json?v=20261210-1045',
+    'https://raw.githubusercontent.com/savor-recipes/savor-app/main/recipes.json?v=20261210-1045',
+    'https://cdn.jsdelivr.net/gh/savor-recipes/savor-app@main/recipes.json'
+  ];
+  let lastError=null,remote=null,loadedFrom=null;
+  for(const url of sources){
     let timeoutId=null;
     try{
       const controller=new AbortController();
-      timeoutId=setTimeout(()=>controller.abort(),12000);
-      const response=await fetch('./recipes.json?v=20261210-1415',{cache:'no-store',signal:controller.signal});
-      if(!response.ok)throw new Error('Recipe library HTTP '+response.status);
+      timeoutId=setTimeout(()=>controller.abort(),30000);
+      const response=await fetch(url,{cache:'default',signal:controller.signal});
+      if(!response.ok)throw new Error('Recipe library HTTP '+response.status+' from '+url.split('/')[2]);
       const data=await response.json();
       if(!Array.isArray(data)||!data.length)throw new Error('Recipe library is empty or invalid.');
-      remote=data;
-      break;
+      remote=data;loadedFrom=url;break;
     }catch(error){
       lastError=error;
-      console.warn('SAVOR recipe feed attempt '+(attempt+1)+' failed:',error);
-      if(attempt<3)await new Promise(resolve=>setTimeout(resolve,500*(attempt+1)));
+      console.warn('SAVOR recipe source failed; trying the next source:',url,error);
     }finally{
       if(timeoutId!==null)clearTimeout(timeoutId);
     }
@@ -169,17 +172,17 @@ async function refreshRecipeFeed(){
     window.SAVOR_RECIPE_FEED_STATUS={state:recipes.length?'loaded-cache':'error',message:lastError?.message||String(lastError||'Unknown error'),failedAt:new Date().toISOString(),usingCachedLibrary:recipes.length>0};
     console.error('SAVOR recipe library could not refresh:',lastError);
     if(!recipes.length)renderRecipeFeedError();
-    else ['homeGrid','sweetGrid','exploreGrid'].forEach(id=>document.getElementById(id)?.removeAttribute('aria-busy'));
+    else {enrichRecipeMeta();renderHome();['homeGrid','sweetGrid','exploreGrid'].forEach(id=>document.getElementById(id)?.removeAttribute('aria-busy'));}
     return;
   }
   try{
-    // Keep a local copy so the complete recipe library is visible immediately on the next visit.
+    // Keep a local copy for the next visit; storage failures must never block rendering.
     savorStorage.setItem('savor-published-recipes-cache',JSON.stringify(remote));
-    window.SAVOR_RECIPE_FEED_STATUS={state:'loaded',count:remote.length,loadedAt:new Date().toISOString()};
     const published=window.SAVOR_MERGE_CLOUD_RECIPES?window.SAVOR_MERGE_CLOUD_RECIPES(remote):remote;
     if(savorFirstRecipeLoad){resetExploreFiltersForFullLibrary();savorFirstRecipeLoad=false;}
     recipes=published.concat(aiGenerated.filter(x=>!published.some(r=>r.id===x.id)));
     window.SAVOR_RECIPE_LIBRARY_COUNT=published.length;
+    window.SAVOR_RECIPE_FEED_STATUS={state:'loaded',count:published.length,loadedFrom,loadedAt:new Date().toISOString()};
     enrichRecipeMeta();homeSelections={};renderHome();
     if($('#explore').classList.contains('active'))renderExplore();
     if($('#search').classList.contains('active'))renderSearch();
@@ -187,9 +190,10 @@ async function refreshRecipeFeed(){
     ['homeGrid','sweetGrid'].forEach(id=>document.getElementById(id)?.removeAttribute('aria-busy'));
     if(document.querySelector('#recipeModal.open'))closeRecipe();
   }catch(error){
-    window.SAVOR_RECIPE_FEED_STATUS={state:'loaded-cache',message:error?.message||String(error),failedAt:new Date().toISOString(),usingCachedLibrary:recipes.length>0};
+    window.SAVOR_RECIPE_FEED_STATUS={state:recipes.length?'loaded-cache':'error',message:error?.message||String(error),failedAt:new Date().toISOString(),usingCachedLibrary:recipes.length>0};
     console.error('SAVOR recipe feed processing failed:',error);
     if(!recipes.length)renderRecipeFeedError();
+    else renderHome();
   }
 }
 refreshRecipeFeed();
