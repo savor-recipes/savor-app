@@ -2638,11 +2638,11 @@
   },
   {
     "id": "carrot-ginger-soup",
-    "name": "Krémová mrkvovo-zázvorová polievka",
-    "kcal": 82,
-    "p": 2.1,
-    "c": 17.2,
-    "f": 1.9,
+    "name": "Mrkvovo-zázvorová polievka s bielou fazuľou a mandľami",
+    "kcal": 293,
+    "p": 10,
+    "c": 31,
+    "f": 12,
     "time": 30,
     "tag": "Low Calorie",
     "cats": [
@@ -2651,65 +2651,75 @@
       "Vegetarian"
     ],
     "img": "https://images.production.immediate.co.uk/volatile/sites/30/2020/08/carrot-ginger-soup-faeece8.jpg?quality=90&resize=440%2C400",
-    "desc": "Ľahká hladká mrkvovo-zázvorová polievka s kúskom zemiaka a lyžicou gréckeho jogurtu.",
+    "desc": "Mrkvovo-zázvorová polievka s bielou fazuľou, čiastočne rozmixovaná do krémova a dokončená nasekanými mandľami.",
     "ingredients": [
       [
         "Mrkva",
-        "350 g"
+        "125 g"
       ],
       [
-        "Zemiak",
+        "Biela fazuľa cannellini, scedená",
         "100 g"
       ],
       [
         "Cibuľa",
-        "60 g"
+        "38 g"
       ],
       [
-        "Zázvor",
-        "8 g"
+        "Čerstvý zázvor",
+        "10 g"
+      ],
+      [
+        "Cesnak",
+        "1/2 strúčika (2 g)"
       ],
       [
         "Zeleninový vývar",
-        "450 ml"
-      ],
-      [
-        "Grécky jogurt 0 %",
-        "60 g"
+        "212 ml"
       ],
       [
         "Olivový olej",
-        "5 ml"
+        "3.75 ml"
       ],
       [
-        "Citrónová šťava",
-        "5 ml"
+        "Mandle, nasekané",
+        "10 g"
+      ],
+      [
+        "Mletý muškátový oriešok",
+        "1 štipka"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
       ]
     ],
     "steps": [
-      "Cibuľu nakrájaj nadrobno a na oleji ju zmäkni.",
-      "Mrkvu, zemiak a zázvor nakrájaj, pridaj k cibuli a zalej vývarom.",
-      "Var 18–20 minút, kým zelenina úplne zmäkne.",
-      "Rozmixuj dohladka a dochuť citrónom.",
-      "Rozdeľ do troch misiek a do každej pridaj 20 g jogurtu."
+      "Cibuľu nakrájaj nadrobno, zázvor nastrúhaj a cesnak nasekaj. Mrkvu nakrájaj na tenšie kolieska.",
+      "V menšom hrnci zohrej olivový olej. Pridaj cibuľu, zázvor a cesnak a restuj približne 5 minút, kým cibuľa zmäkne.",
+      "Vmiešaj štipku muškátového orieška. Pridaj mrkvu, scedenú bielu fazuľu aj zeleninový vývar.",
+      "Priveď do varu, prikry a var 20–25 minút, kým mrkva úplne zmäkne.",
+      "Odober približne tretinu polievky do misky. Zvyšok rozmixuj tyčovým mixérom dohladka a potom odloženú časť vmiešaj späť, aby v polievke zostali aj kúsky.",
+      "Polievku krátko prehrej, dochuť soľou a korením a podávaj posypanú nasekanými mandľami."
     ],
     "source": "SAVOR photo source · Chef Kochen",
     "sourceUrl": "https://www.bbcgoodfood.com/recipes/carrot-ginger-soup",
-    "yieldCount": 3,
-    "yieldUnit": "misiek",
-    "portionGrams": 346,
-    "batchWeight": 1038,
-    "nutritionStatus": "Revidovaný orientačný odhad na porciu. Pred publikovaním boli skontrolované gramáže a počet porcií; hodnoty sa môžu líšiť podľa značiek a vývaru.",
-    "photo": "BBC Good Food · carrot and ginger soup photograph",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 520,
+    "batchWeight": 520,
+    "nutritionStatus": "Nutričné hodnoty podľa pôvodného zdrojového receptu na jednu porciu vrátane mandľovej posýpky.",
+    "photo": "BBC Good Food – originálna fotografia mrkvovo-zázvorovej polievky s mandľami; recept obsahuje aj bielu fazuľu.",
     "nutritionExtras": {
-      "fiber": 4.2,
-      "sugars": 7.8,
-      "saturatedFat": 0.4,
-      "salt": 0.55,
-      "status": "reviewed_estimate",
+      "fiber": 8,
+      "sugars": 19,
+      "saturatedFat": 1,
+      "salt": 0.9,
+      "per100g": {},
+      "status": "source_per_serving",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Prepočítané na jednu z troch porcií z celého receptu."
+      "method": "Hodnoty prevzaté z BBC Good Food pre jednu porciu pôvodného receptu."
     },
     "dietaryFlags": {
       "vegetarian": true,
