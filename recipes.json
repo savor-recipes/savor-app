@@ -54970,10 +54970,10 @@
   {
     "id": "miso-salmon-rice-bowl",
     "name": "Miso salmon bowl s avokádom a chrumkavou zeleninou",
-    "kcal": 410,
+    "kcal": 400,
     "p": 22,
     "c": 35,
-    "f": 17,
+    "f": 19,
     "time": 30,
     "tag": "SAVOR",
     "cats": [
@@ -55053,7 +55053,7 @@
     "batchWeight": 420,
     "sourceUrl": "https://www.bbcgoodfood.com/recipes/healthy-salmon-bowl",
     "nutritionStatus": "Odhad podľa upravených gramáží na jednu porciu. Ryža je vážená v suchom stave, losos v surovom; skutočné hodnoty sa líšia podľa výrobkov.",
-    "photo": "BBC Good Food – fotografia lososovej misky s ryžou, paprikou, avokádom, uhorkou a svetlým dressingom.",
+    "photo": "BBC Good Food – fotografia misky s lososom, hnedou ryžou, paprikou, uhorkou, avokádom a svetlým dressingom; zodpovedá hlavným viditeľným komponentom receptu.",
     "nutritionExtras": {
       "fiber": 5,
       "sugars": 6,
@@ -55085,10 +55085,10 @@
   {
     "id": "satay-tofu-rainbow-bowl",
     "name": "Satay tofu rainbow bowl s edamame a avokádom",
-    "kcal": 415,
+    "kcal": 395,
     "p": 24,
     "c": 34,
-    "f": 17,
+    "f": 18,
     "time": 27,
     "tag": "SAVOR",
     "cats": [
@@ -55174,7 +55174,7 @@
     "batchWeight": 410,
     "sourceUrl": "https://www.bbcgoodfood.com/us/premium/satay-tofu-bowls",
     "nutritionStatus": "Odhad podľa upravených gramáží na jednu porciu. Ryža je vážená v suchom stave; presné hodnoty závisia najmä od typu tofu a arašidového masla.",
-    "photo": "BBC Good Food – fotografia tofu bowl s ryžou, edamame, uhorkou, reďkovkou, avokádom a bylinkami.",
+    "photo": "BBC Good Food – fotografia satay tofu bowl s ryžou, tofu, edamame, uhorkou, reďkovkami, avokádom a bylinkami; zodpovedá receptu.",
     "nutritionExtras": {
       "fiber": 7,
       "sugars": 5,
@@ -55206,7 +55206,7 @@
   {
     "id": "sesame-ginger-edamame-bowl",
     "name": "Sesame & ginger bowl s edamame a nakladaným zázvorom",
-    "kcal": 365,
+    "kcal": 360,
     "p": 15,
     "c": 43,
     "f": 14,
@@ -55282,7 +55282,7 @@
     "batchWeight": 390,
     "sourceUrl": "https://www.bbcgoodfood.com/recipes/sesame-ginger-sushi-bowls",
     "nutritionStatus": "Odhad podľa upravených gramáží na jednu porciu. Ryža je vážená v suchom stave; hodnoty sa líšia podľa veľkosti avokáda a značky tamari.",
-    "photo": "BBC Good Food – fotografia bowl s ryžou, edamame, uhorkou, mrkvou, paradajkami, avokádom a sezamom.",
+    "photo": "BBC Good Food – fotografia sushi-style bowl s ryžou, edamame, mrkvou, uhorkou, paradajkami, avokádom a sezamom; zodpovedá receptu.",
     "nutritionExtras": {
       "fiber": 7,
       "sugars": 6,
@@ -55394,7 +55394,7 @@
     "batchWeight": 390,
     "sourceUrl": "https://www.bbcgoodfood.com/recipes/vegan-burrito-bowl",
     "nutritionStatus": "Odhad podľa upravených gramáží na jednu porciu. Ryža a fazuľa sú uvedené v suchom, respektíve scedenom stave; skontroluj aj zloženie bujónu.",
-    "photo": "BBC Good Food – fotografia burrito bowl s korenenou ryžou, čiernou fazuľou, kukuricou, paradajkovou salsou a avokádom.",
+    "photo": "BBC Good Food – fotografia burrito bowl s korenenou ryžou, čiernou fazuľou, kukuricou, paradajkovou salsou a avokádom; zodpovedá receptu.",
     "nutritionExtras": {
       "fiber": 11,
       "sugars": 7,
@@ -55476,10 +55476,6 @@
         "8 ml"
       ],
       [
-        "Chilli olej",
-        "0 ml"
-      ],
-      [
         "Javorový sirup",
         "3 g"
       ],
@@ -55512,7 +55508,7 @@
     "batchWeight": 370,
     "sourceUrl": "https://www.bbcgoodfood.com/recipes/peanut-chickpea-rice-bowl",
     "nutritionStatus": "Odhad podľa upravených gramáží na jednu porciu. Ryža je vážená v suchom stave a cícer po scedení; presné hodnoty závisia od arašidového masla.",
-    "photo": "BBC Good Food – fotografia ryžovej bowl s cícerom v arašidovej omáčke, červenou kapustou, uhorkou, koriandrom a chilli.",
+    "photo": "BBC Good Food – fotografia ryžovej bowl s cícerom, arašidovou omáčkou, červenou kapustou, koriandrom a chilli; zodpovedá receptu.",
     "nutritionExtras": {
       "fiber": 12,
       "sugars": 7,
