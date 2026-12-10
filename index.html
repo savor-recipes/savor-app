@@ -147,14 +147,14 @@ input,textarea,select{max-width:100%}
 </div>
 
 <div class="modal" id="recipeModal"><article class="sheet" id="recipeSheet"><button class="close" onclick="closeRecipe()">×</button><div id="recipeDetail"></div></article></div><div class="toast" id="toast"></div>
-<script src="savor-config.js?v=20261210-0816"></script>
-<script src="savor-app.js?v=20261210-0816"></script>
-<script type="module" src="firebase-auth.js?v=20261210-0816"></script>
+<script src="savor-config.js?v=20261210-0818"></script>
+<script src="savor-app.js?v=20261210-0818"></script>
+<script type="module" src="firebase-auth.js?v=20261210-0818"></script>
 <script>
 /* Emergency recipe renderer: keeps the published library visible if the main app runtime fails. */
 (async function savorEmergencyRecipeRecovery(){
   try {
-    const response = await fetch('./recipes.json?recovery=20261210-0816', {cache:'no-store'});
+    const response = await fetch('./recipes.json?recovery=20261210-0818', {cache:'no-store'});
     if (!response.ok) throw new Error('Recipe recovery HTTP ' + response.status);
     const items = await response.json();
     if (!Array.isArray(items) || !items.length) throw new Error('Published recipe data is empty or invalid.');
@@ -176,12 +176,18 @@ input,textarea,select{max-width:100%}
       return article;
     };
     const home = document.getElementById('homeGrid');
-    if (home && home.querySelectorAll('.recipe').length < Math.min(8, items.length)) home.replaceChildren(...items.slice(0,8).map(makeCard));
+    if (home) home.replaceChildren(...items.slice(0,8).map(makeCard));
     const sweets = items.filter(recipe => Array.isArray(recipe.cats) && recipe.cats.includes('Sweet Treats'));
     const sweetGrid = document.getElementById('sweetGrid');
-    if (sweetGrid && sweetGrid.querySelectorAll('.recipe').length < Math.min(4, sweets.length)) sweetGrid.replaceChildren(...sweets.slice(0,4).map(makeCard));
+    if (sweetGrid) sweetGrid.replaceChildren(...sweets.slice(0,4).map(makeCard));
+    // Always replace Discover with the complete published JSON list. Do not
+    // trust a partial render or a stale filter result from the main app.
     const explore = document.getElementById('exploreGrid');
-    if (explore && explore.querySelectorAll('.recipe').length !== items.length) explore.replaceChildren(...items.map(makeCard));
+    if (explore) {
+      explore.replaceChildren(...items.map(makeCard));
+      explore.dataset.recipeCount = String(items.length);
+      explore.dataset.recipeSource = 'recipes.json';
+    }
     const count = document.getElementById('resultCount');
     if (count) count.textContent = items.length + ' receptov';
     window.SAVOR_EMERGENCY_RECIPE_RECOVERY = {state:'loaded', count:items.length};
