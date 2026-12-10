@@ -58467,7 +58467,13 @@ window.SAVOR_RECIPE_DATA = [
       "method": "Odhad z gramáží; vajce je počítané ako 50 g jedlej časti a banán bez šupky.",
       "reviewFlags": [
         "Fotografia zobrazuje bohatšiu verziu s maslom/cukrom; SAVOR postup karamelizuje banán nasucho."
-      ]
+      ],
+      "per100g": {
+        "fiber": 1.13,
+        "sugars": 4.33,
+        "saturatedFat": 0.92,
+        "salt": 0.3
+      }
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -58540,16 +58546,12 @@ window.SAVOR_RECIPE_DATA = [
       [
         "Soľ",
         "malá štipka"
-      ],
-      [
-        "Olejový sprej na panvicu",
-        "minimálne množstvo"
       ]
     ],
     "steps": [
       "Vajce rozšľahaj s mliekom a štipkou soli. Prisyp múku a metličkou vymiešaj hladké riedke cesto bez hrudiek. Nechaj ho 5–10 minút odpočívať, aby múka nasiakla tekutinu.",
-      "Jablko nakrájaj na malé kocky. Daj ho do malej panvice s 15–30 ml vody a škoricou. Prikry a duste 4–6 minút, kým zmäkne, ale nerozpadne sa na kašu. Podľa potreby pridaj po lyžičke vodu.",
-      "Rozohrej nepriľnavú palacinkovú panvicu a použi len minimálne množstvo olejového spreja. Polovicu cesta rozlej v tenkej vrstve a krúživým pohybom rozprestri. Opekaj približne 45–60 sekúnd, otoč a krátko dopeč. Rovnako priprav druhú palacinku.",
+      "Jablko nakrájaj na malé kocky. Daj ho do malej panvice s 15–30 ml vody a škoricou. Prikry a dus 4–6 minút, kým zmäkne, ale nerozpadne sa na kašu. Podľa potreby pridaj po lyžičke vodu.",
+      "Rozohrej nepriľnavú palacinkovú panvicu nasucho na dobrej nepriľnavej panvici. Polovicu cesta rozlej v tenkej vrstve a krúživým pohybom rozprestri. Opekaj približne 45–60 sekúnd, otoč a krátko dopeč. Rovnako priprav druhú palacinku.",
       "Skyr premiešaj s vanilkou. Ak je príliš hustý, pridaj 1–2 čajové lyžičky vody, aby sa dal ľahko rozotrieť.",
       "Palacinky naplň teplými jablkami, zroluj alebo prelož na štvrtiny a podávaj s vanilkovým skyrom."
     ],
@@ -58572,7 +58574,13 @@ window.SAVOR_RECIPE_DATA = [
       "method": "Odhad z gramáží; jablko je vážené bez jadrovníka a skyr je natural bez pridaného cukru.",
       "reviewFlags": [
         "Fotografia zobrazuje podobné jablkovo-škoricové palacinky, nie presne túto verziu s oddelenou jablkovou náplňou a skyrom."
-      ]
+      ],
+      "per100g": {
+        "fiber": 0.92,
+        "sugars": 4,
+        "saturatedFat": 0.55,
+        "salt": 0.17
+      }
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -58587,7 +58595,7 @@ window.SAVOR_RECIPE_DATA = [
     "prepTime": 10,
     "cookTime": 10,
     "timeSplitStatus": "Cesto odpočíva počas dusenia jabĺk; palacinky sa pečú krátko.",
-    "tips": "Ak je cesto po odpočinutí príliš husté, pridaj 5–10 ml vody. Panvicu neprehrievaj, aby sa tenké palacinky netrhali.",
+    "tips": "Ak je cesto po odpočinutí príliš husté, pridaj 5–10 ml vody. Použi kvalitnú nepriľnavú panvicu a neprehrievaj ju, aby sa tenké palacinky netrhali.",
     "variations": "Do jabĺk môžeš pridať štipku muškátového orieška alebo kardamómu. Med ani cukor nie sú potrebné.",
     "storage": "Palacinky a náplň skladuj oddelene v chladničke do 1 dňa; skyr pridaj až pri podávaní."
   },
@@ -58595,8 +58603,8 @@ window.SAVOR_RECIPE_DATA = [
     "id": "baked-apple-quark-oat-walnut",
     "name": "Pečené jablko s tvarohovou, ovsenou a orechovou náplňou",
     "kcal": 224,
-    "p": 19,
-    "c": 32,
+    "p": 18.8,
+    "c": 30.1,
     "f": 3.5,
     "time": 30,
     "tag": "High Protein",
@@ -58667,7 +58675,13 @@ window.SAVOR_RECIPE_DATA = [
       "reviewFlags": [
         "Použiť nízkotučný tvaroh; bežný 5–9 % tvaroh výrazne zvýši energiu a tuky.",
         "Orechy sú len malá chrumkavá posýpka, nie sú súčasťou náplne."
-      ]
+      ],
+      "per100g": {
+        "fiber": 1.39,
+        "sugars": 5.81,
+        "saturatedFat": 0.24,
+        "salt": 0.05
+      }
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -58690,9 +58704,9 @@ window.SAVOR_RECIPE_DATA = [
     "id": "banana-chocolate-skyr-baked-custard",
     "name": "Banánovo-čokoládový baked custard so skyrom",
     "kcal": 214,
-    "p": 19,
-    "c": 24.2,
-    "f": 5.9,
+    "p": 18.7,
+    "c": 22.4,
+    "f": 5.5,
     "time": 35,
     "tag": "High Protein",
     "cats": [
@@ -58762,7 +58776,13 @@ window.SAVOR_RECIPE_DATA = [
       "reviewFlags": [
         "Fotografia zobrazuje vrstvený banánovo-čokoládový custard varený na sporáku, nie pečený skyr custard.",
         "Pri vodnom kúpeli kontrolovať stred; samotné trasenie nie je náhradou bezpečnej teploty vajca."
-      ]
+      ],
+      "per100g": {
+        "fiber": 1.23,
+        "sugars": 6.58,
+        "saturatedFat": 0.96,
+        "salt": 0.08
+      }
     },
     "dietaryFlags": {
       "vegetarian": true,
