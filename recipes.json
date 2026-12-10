@@ -56527,7 +56527,7 @@
   },
   {
     "id": "savor-light-korean-bulgogi-beef-bowl",
-    "name": "Korean bulgogi bowl s hovädzím, kimchi a edamame",
+    "name": "Korean bulgogi bowl s hovädzím, kimchi a zeleninou",
     "kcal": 350,
     "p": 25.9,
     "c": 43.7,
@@ -56541,7 +56541,7 @@
       "High Protein"
     ],
     "img": "https://images.production.immediate.co.uk/volatile/sites/30/2026/11/Steakbulgogibow-0b61c78.jpg?quality=90&resize=708%2C643",
-    "desc": "Kórejská ryžová miska s tenkými kúskami hovädzieho, kimchi, edamame, chrumkavou zeleninou, sezamom a sladko-pikantnou bulgogi omáčkou.",
+    "desc": "Kórejská ryžová miska s tenkými kúskami hovädzieho, kimchi, zeleninovou zmesou (mrkva, hrášok a zelené fazuľky), sezamom a sladko-pikantnou bulgogi omáčkou.",
     "ingredients": [
       [
         "Chudé hovädzie mäso, surové",
@@ -56633,7 +56633,7 @@
     },
     "isMealPrep": false,
     "isSingleServe": true,
-    "about": "Plnohodnotná miska s hovädzím, ryžou, edamame a kimchi. Malá dávka omáčky dodá výraznú chuť bez zbytočného prebytku cukru.",
+    "about": "Plnohodnotná miska s hovädzím, ryžou, zeleninovou zmesou a kimchi. Malá dávka omáčky dodá výraznú chuť bez zbytočného prebytku cukru.",
     "difficulty": "Stredné",
     "prepTime": 15,
     "cookTime": 10,
