@@ -126,7 +126,7 @@ function resetExploreFiltersForFullLibrary(){
 async function refreshRecipeFeed(){
   window.SAVOR_RECIPE_FEED_STATUS={state:'loading',startedAt:new Date().toISOString()};
   try{
-    const response=await fetch('./recipes.json?v=20261210-0818',{cache:'no-store'});
+    const response=await fetch('./recipes.json?v=20261210-0930',{cache:'no-store'});
     if(!response.ok)throw new Error('Recipe library HTTP '+response.status);
     const remote=await response.json();
     if(!Array.isArray(remote)||!remote.length)throw new Error('Recipe library is empty or invalid.');
