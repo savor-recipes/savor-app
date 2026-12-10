@@ -146,8 +146,8 @@ export default {
       content: cleanText(m?.content, 1200)
     })).filter(m => m.content) : [];
 
-    const currentMessage = message.toLocaleLowerCase("sk").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "");
-    const asksWithIngredient = /(?:nieco\\s+(?:s|so)\\s+|something\\s+with\\s+)(?:hummus|humus|tofu|avokad|cicer|tvaroh|cottage|vajc|kurac|losos|ryz|mango|arasid|tekvic|brokolic|sampinon|edamame|tempeh|feta|batat)/i.test(currentMessage);
+    const currentMessage = message.toLocaleLowerCase("sk").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    const asksWithIngredient = /(?:nieco\s+(?:s|so)\s+|something\s+with\s+)(?:hummus|humus|tofu|avokad|cicer|tvaroh|cottage|vajc|kurac|losos|ryz|mango|arasid|tekvic|brokolic|sampinon|edamame|tempeh|feta|batat)/i.test(currentMessage);
     const alreadyGavePreference = /chrumk|tepl|sviez|stud|kremov|sladk|slany|rychl|ranajk|obed|vecer|snack|hlavne jedlo|bez masa|vegetarian/i.test(currentMessage);
     if (asksWithIngredient && !alreadyGavePreference) {
       return json({
@@ -224,7 +224,7 @@ PRAVIDLÁ PRE APLIKÁCIU:
     if (!output) return json({ error: "The AI returned an empty response." }, 502, ALLOWED_ORIGIN);
     try {
       const parsed = JSON.parse(output);
-      const conversationText = [...history.map(m => m.content), message].join(" ").toLocaleLowerCase("sk").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "");
+      const conversationText = [...history.map(m => m.content), message].join(" ").toLocaleLowerCase("sk").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
       const ingredientAliases = [
         ["hummus", ["hummus", "humus"]], ["tofu", ["tofu"]], ["avokado", ["avokad"]],
         ["cicer", ["cicer"]], ["tvaroh", ["tvaroh"]], ["cottage", ["cottage"]],
@@ -235,10 +235,10 @@ PRAVIDLÁ PRE APLIKÁCIU:
         ["feta", ["feta"]], ["batat", ["batat"]]
       ];
       const requested = ingredientAliases.filter(([, aliases]) => aliases.some(alias => conversationText.includes(alias)));
-      const noMeat = /bez\\s+mas|bezmasit|vegetarian|vegetariansk/.test(conversationText);
+      const noMeat = /bez\s+mas|bezmasit|vegetarian|vegetariansk/.test(conversationText);
       const meatPattern = /kurac|morc|hovadz|bravc|slanina|sunka|klobas|losos|tuniak|ryb|krev|gamb|maso/i;
       const allowedIds = new Set(recipes.filter(r => {
-        const ingredientText = r.ingredients.map(x => x.name.toLocaleLowerCase("sk").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "")).join(" ");
+        const ingredientText = r.ingredients.map(x => x.name.toLocaleLowerCase("sk").normalize("NFD").replace(/[\u0300-\u036f]/g, "")).join(" ");
         const containsRequested = requested.every(([, aliases]) => aliases.some(alias => ingredientText.includes(alias)));
         return containsRequested && !(noMeat && meatPattern.test(ingredientText));
       }).map(r => r.id));
