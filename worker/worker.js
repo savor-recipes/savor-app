@@ -214,7 +214,8 @@ PRAVIDLÁ PRE APLIKÁCIU:
           { role: "user", content: prompt }
         ],
         max_tokens: 1800,
-        temperature: 0.4
+        temperature: 0.4,
+        chat_template_kwargs: { enable_thinking: false }
       });
       output = typeof result?.response === "string" ? result.response : typeof result?.choices?.[0]?.message?.content === "string" ? result.choices[0].message.content : "";
     } catch (error) {
