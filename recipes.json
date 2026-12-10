@@ -57346,5 +57346,118 @@
     "tips": "Najdôležitejšie je zemiaky poriadne vyžmýkať a robiť tenšie placky. Košík nepreplňuj, inak sa budú skôr pariť než piecť.",
     "variations": "Ak chceš klasickejšiu chuť, môžeš placky opiecť na panvici; olej navyše však treba odvážiť a pripočítať k makrám.",
     "storage": "Najlepšie sú čerstvé. Zvyšok uchovaj v chladničke do 24 hodín a znovu prehrej v air fryeri, aby sa obnovila chrumkavosť."
+  },
+  {
+    "id": "savor-tvarohove-gulky-jahody-vanilkovy-krem",
+    "name": "Tvarohové guľky s jahodami a vanilkovým krémom",
+    "kcal": 345,
+    "p": 31.4,
+    "c": 35.5,
+    "f": 9.2,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Traditional",
+      "Sweet",
+      "Dessert",
+      "High Protein",
+      "Single Serve"
+    ],
+    "img": "https://images.pexels.com/photos/34269347/pexels-photo-34269347/free-photo-of-delicious-ricotta-dumplings-with-strawberries.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Jemné tvarohové guľky uvarené vo vode, podávané s čerstvými jahodami, vanilkovým skyr krémom a mandľovými lupienkami. Chuťou pripomínajú klasický tvarohový dezert, ale porcia má presne odvážené suroviny.",
+    "ingredients": [
+      [
+        "Jemný nízkotučný tvaroh",
+        "150 g"
+      ],
+      [
+        "Bielok",
+        "30 g"
+      ],
+      [
+        "Detská krupica",
+        "15 g"
+      ],
+      [
+        "Hladká múka",
+        "10 g"
+      ],
+      [
+        "Jahody",
+        "100 g"
+      ],
+      [
+        "Skyr biely",
+        "50 g"
+      ],
+      [
+        "Mandľové lupienky",
+        "5 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ],
+      [
+        "Sladidlo vhodné do studeného krému",
+        "podľa chuti"
+      ],
+      [
+        "Štipka soli",
+        "1 štipka"
+      ]
+    ],
+    "steps": [
+      "Tvaroh nechaj odkvapkať, ak je veľmi vodnatý. Zmiešaj ho s bielkom, krupicou, múkou a štipkou soli. Cesto má byť mäkké a mierne lepkavé, nie tekuté.",
+      "Cesto nechaj 10–15 minút odpočívať, aby krupica nasiakla vlhkosť. Medzitým umy jahody; polovicu nakrájaj na kúsky a druhú polovicu môžeš roztlačiť na jednoduchú jahodovú omáčku.",
+      "Navlhčenými rukami vytvaruj 5–6 menších guliek. Ak sa cesto príliš lepí, ruky si znovu navlhči; nepridávaj automaticky ďalšiu múku, aby guľky neboli tuhé.",
+      "Vo väčšom hrnci priveď vodu do mierneho varu, nie do prudkého bublania. Guľky vlož do vody a opatrne premiešaj, aby sa neprichytili ku dnu. Keď vyplávajú, var ich ešte približne 2 minúty. Jednu guľku rozkroj a skontroluj, že stred nie je surový.",
+      "Skyr premiešaj s vanilkou a sladidlom vhodným do studeného krému. Mandľové lupienky krátko nasucho opeč na panvici, kým sa rozvoňajú.",
+      "Guľky podávaj s jahodami, vanilkovým skyr krémom a mandľovými lupienkami."
+    ],
+    "source": "SAVOR – vlastná ľahšia úprava tvarohových guliek",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 340,
+    "batchWeight": 340,
+    "sourceUrl": "https://www.pexels.com/photo/delicious-ricotta-dumplings-with-strawberries-34269347/",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží a generických hodnôt. Výsledok závisí od obsahu tuku a vody v tvarohu a od značky skyru.",
+    "photo": "Pexels · Anhelina Vasylyk · Delicious Ricotta Dumplings with Strawberries · Free license; fotografia zobrazuje syrové guľky s jahodovou omáčkou a mandľami.",
+    "nutritionExtras": {
+      "fiber": 3.7,
+      "sugars": 11.2,
+      "saturatedFat": 2.6,
+      "salt": 0.6,
+      "per100g": {
+        "fiber": 1.09,
+        "sugars": 3.29,
+        "saturatedFat": 0.76,
+        "salt": 0.18
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z uvedených gramáží; použité generické hodnoty nízkotučného tvarohu a skyru.",
+      "reviewFlags": [
+        "Makrá sú orientačné a môžu sa líšiť podľa konkrétneho tvarohu a skyru.",
+        "Hmotnosť hotovej porcie je odhad približne 340 g."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mliečne výrobky, vajce a mandle."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Jemné varené tvarohové guľky s jahodami, vanilkovým skyr krémom a mandľovými lupienkami.",
+    "difficulty": "Jednoduché",
+    "cookTime": 10,
+    "prepTime": 15,
+    "timeSplitStatus": "odhad rozdelený podľa času prípravy",
+    "tips": "Cesto nechaj odpočívať, aby krupica nasiakla vlhkosť. Voda má len jemne vrieť; prudký var môže guľky roztrhnúť.",
+    "variations": "Jahody možno nahradiť malinami alebo čučoriedkami; pri výmene ovocia sa mierne zmenia sacharidy a kcal.",
+    "storage": "Najlepšie chutia čerstvé. Uvarené guľky možno po vychladnutí uchovať v chladničke do 24 hodín, krém a ovocie skladuj oddelene."
   }
 ]
