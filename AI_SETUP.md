@@ -1,39 +1,44 @@
-# SAVOR AI – bezpečné pripojenie
+# SAVOR AI – Cloudflare Workers AI
 
-SAVOR beží ako statická stránka na GitHub Pages. API kľúč OpenAI sa preto **nesmie** vložiť do `index.html`, `savor-config.js` ani do žiadneho verejného súboru. Tento priečinok obsahuje Cloudflare Worker, ktorý drží kľúč na serveri a volá OpenAI Responses API.
+SAVOR is a static GitHub Pages app. Its AI assistant runs through a Cloudflare Worker and the Cloudflare Workers AI binding. **No OpenAI API key, OpenAI billing, or paid OpenAI credits are required.**
 
-## 1. Vytvor Worker
+## Cloudflare Worker
 
-1. Prihlás sa do Cloudflare a otvor **Workers & Pages**.
-2. Vytvor nový Worker s názvom napr. `savor-ai`.
-3. Skopíruj obsah súboru `worker/worker.js` do editora Workeru a nasaď ho.
-4. V nastaveniach Workeru otvor **Settings → Variables and Secrets**.
-5. Pridaj secret `OPENAI_API_KEY` s vlastným API kľúčom.
-6. Voliteľne pridaj premennú `OPENAI_MODEL` s hodnotou `gpt-6-luna` (predvolený model Workeru).
-7. Worker endpoint bude mať tvar `https://savor-ai.<tvoj-subdomain>.workers.dev`.
-8. Otestuj ho otvorením `https://savor-ai.<tvoj-subdomain>.workers.dev/health`. Správna odpoveď obsahuje `ok: true` a `configured: true`. Ak je `configured: false`, skontroluj secret `OPENAI_API_KEY`.
+- Worker name: `savor-ai`
+- Endpoint: `https://savor-ai.katarina-knizova1.workers.dev`
+- AI binding name: `AI`
+- Model: `@cf/google/gemma-4-26b-a4b-it`
 
-## 2. Pripoj endpoint k SAVOR
+In Cloudflare, open **Workers & Pages → savor-ai → Settings → Bindings** and confirm that a Workers AI binding named `AI` is attached. The Worker uses `env.AI.run()`; it does not read an `OPENAI_API_KEY` secret.
 
-V súbore `savor-config.js` nastav:
-```js
-window.SAVOR_AI_ENDPOINT = "https://savor-ai.<tvoj-subdomain>.workers.dev";
-```
-Použi skutočnú URL svojho Workeru. API kľúč sem nikdy nedávaj. Po uložení a nasadení sa v asistentovi zobrazí výsledok kontroly servera.
+The Worker source of truth is [worker/worker.js](https://github.com/savor-recipes/savor-app/blob/main/worker/worker.js). GitHub commits do not automatically publish this Worker: after Worker source changes, the code must be deployed in the Cloudflare Worker editor unless a deployment pipeline is configured.
 
-## 3. Čo asistent podporuje
+## Health check
 
-- odporúčania z existujúcej knižnice SAVOR,
-- nápady podľa surovín, ktoré máš doma,
-- generovanie nového receptu s gramážami, porciami, postupom, tipmi a orientačnými makrami,
-- nový recept sa uloží do **Na vyskúšanie**, nie automaticky medzi vlastné recepty.
+Open:
 
-Fotografický odhad jedla zatiaľ nie je zapojený do používateľského rozhrania. Bude potrebné doplniť bezpečné nahrávanie obrázka a limity veľkosti.
+`https://savor-ai.katarina-knizova1.workers.dev/health`
 
-## 4. Bezpečnosť a náklady
+A healthy Worker returns `ok: true`, `configured: true`, and `provider: "cloudflare-workers-ai"`. This confirms that the Worker has an AI binding, but it does not by itself prove that a model inference succeeds.
 
-- Worker povoľuje požiadavky iba z `https://savor-recipes.github.io`.
-- Kľúč je uložený ako Cloudflare secret, nie vo verejnom repozitári.
-- API požiadavky používajú `store: false`.
-- Použitie OpenAI API sa účtuje samostatne podľa API účtu a zvoleného modelu.
-- Pred verejným sprístupnením odporúčame doplniť Cloudflare rate limiting a nastaviť rozpočtový limit v OpenAI platforme.
+## Application connection
+
+The public endpoint is configured in `savor-config.js`:
+
+`window.SAVOR_AI_ENDPOINT = "https://savor-ai.katarina-knizova1.workers.dev";`
+
+Never put private API keys or secrets in this public file.
+
+## Behaviour and safeguards
+
+- The assistant asks a short follow-up question when a user gives only an ingredient or broad preference.
+- Existing recipes can be recommended only when their ingredient lists satisfy the user's explicit requirements.
+- If the library has no exact match, the Worker returns a clear no-match response without making an unnecessary model request.
+- New AI recipes are saved to **Na vyskúšanie**, not automatically to the main recipe library.
+- AI recipe nutrition values are estimates and should be checked.
+
+## Free usage
+
+Workers AI has a free daily allocation, currently documented by Cloudflare as 10,000 Neurons per day on the Workers Free plan. If the daily allocation or a model-specific limit is exceeded, inference can fail until the limit resets. Check the Workers AI dashboard for actual usage and error details. No paid upgrade is needed to keep the current setup within its free allocation; requests beyond the free allocation may require a paid plan.
+
+See the [Cloudflare Workers AI model documentation](https://developers.cloudflare.com/workers-ai/models/gemma-4-26b-a4b-it/) and [pricing documentation](https://developers.cloudflare.com/workers-ai/platform/pricing/).
