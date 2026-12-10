@@ -48900,5 +48900,473 @@
     "tips": "Baklažán nekrájaj na príliš tenké plátky, aby sa pri pečení nevysušil.",
     "variations": "Ak nemáš edamame, môžeš použiť podobné množstvo uvarených bôbov; výživové hodnoty sa zmenia.",
     "storage": "Ryžu a baklažán skladuj v uzavretej nádobe v chladničke a spotrebuj do 2 dní."
+  },
+  {
+    "id": "try-korean-peanut-chicken-bowl",
+    "name": "Korean peanut chicken bowl",
+    "kcal": 413,
+    "p": 35.5,
+    "c": 46,
+    "f": 9.7,
+    "time": 30,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "High Protein",
+      "Single Serve"
+    ],
+    "isSingleServe": true,
+    "isMealPrep": false,
+    "img": "https://media.hellofresh.com/q_100%2Cw_3840%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y23_R05_W20_UK_R14264-2_Main_low-a37effcd.jpg",
+    "desc": "Výrazná gochujang glazúra s arašidovým maslom, šťavnaté kuracie kúsky, ryža a svieža chrumkavá zelenina. Sladko-pikantná miska s krémovou omáčkou.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "110 g"
+      ],
+      [
+        "Jazmínová ryža, suchá",
+        "25 g"
+      ],
+      [
+        "Uhorka",
+        "100 g"
+      ],
+      [
+        "Mrkva",
+        "40 g"
+      ],
+      [
+        "Červená kapusta",
+        "40 g"
+      ],
+      [
+        "Arašidové maslo, 100 %",
+        "6 g"
+      ],
+      [
+        "Gochujang pasta",
+        "10 g"
+      ],
+      [
+        "Sójová omáčka so zníženým obsahom soli",
+        "8 g"
+      ],
+      [
+        "Med",
+        "4 g"
+      ],
+      [
+        "Ryžový ocot",
+        "10 ml"
+      ],
+      [
+        "Sezamový olej",
+        "1 g"
+      ],
+      [
+        "Skyr alebo hustý grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Čerstvý zázvor",
+        "3 g"
+      ],
+      [
+        "Jarná cibuľka",
+        "5 g"
+      ],
+      [
+        "Sezam",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Ryžu niekoľkokrát prepláchni studenou vodou, kým voda nebude takmer číra. Daj ju do malého hrnca, pridaj približne 60 ml vody a štipku soli. Prikry a var na najnižšom ohni 10–12 minút; potom nechaj ešte 5 minút prikrytú dôjsť.",
+      "Kuracie prsia osušíš papierovou utierkou a nakrájaj na rovnomerné kúsky veľké približne 2 cm. Zázvor a cesnak najemno nastrúhaj.",
+      "V miske rozmiešaj arašidové maslo, gochujang, sójovú omáčku, med, ryžový ocot, sezamový olej, cesnak a zázvor. Pridaj 1–2 čajové lyžičky teplej vody, aby vznikla hladká omáčka. Odober polovicu na záverečné premiešanie.",
+      "Rozohrej nepriľnavú panvicu. Kuracie kúsky rozlož v jednej vrstve a opeč 5–7 minút, podľa veľkosti, za občasného obracania. Keď sú takmer hotové, pridaj polovicu omáčky a krátko premiešaj. Kuracie mäso musí byť v strede úplne prepečené; bezpečná vnútorná teplota je 74 °C.",
+      "Uhorku nakrájaj na tenké polmesiačiky alebo pásiky, mrkvu nastrúhaj nahrubo a kapustu nakrájaj na tenké prúžky. Zeleninu môžeš premiešať s pár kvapkami ryžového octu.",
+      "Zvyšnú omáčku spoj so skyrom. Ak je príliš hustá, pridaj po kvapkách vodu.",
+      "Do misky daj ryžu, navrch poukladaj kuracie mäso a čerstvú zeleninu. Prelej jogurtovou omáčkou a dokonči jarnou cibuľkou a sezamom."
+    ],
+    "source": "SAVOR – vlastná ľahšia adaptácia kórejskej gochujang chicken rice bowl a arašidovej omáčky.",
+    "sourceUrl": "https://www.hellofresh.co.uk/recipes/gochujang-glazed-chicken-rice-bowl-64107f76fd78b79c42eb50a0",
+    "photo": "HelloFresh – fotografia gochujang chicken rice bowl; ilustračná fotografia podobného jedla, nie presná fotografia tejto odľahčenej verzie.",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 408,
+    "batchWeight": 408,
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických hodnôt surovín; značky omáčok a mäsa môžu výsledok zmeniť.",
+    "nutritionExtras": {
+      "fiber": 5.1,
+      "sugars": 8.5,
+      "saturatedFat": 2,
+      "salt": 1.7,
+      "per100g": {
+        "fiber": 1.25,
+        "sugars": 2.08,
+        "saturatedFat": 0.49,
+        "salt": 0.42
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z gramáží surovín; pri gochujang a sójovej omáčke sa obsah soli líši podľa značky.",
+      "reviewFlags": [
+        "Skontrolovať obsah soli v gochujang a sójovej omáčke."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje arašidy, sóju a sezam; gochujang môže obsahovať sóju alebo pšenicu – skontroluj etiketu."
+    },
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 15,
+    "timeSplitStatus": "Ryža sa varí súbežne s prípravou mäsa a zeleniny.",
+    "tips": "Ak chceš výraznejšiu arašidovú chuť, zvýš arašidové maslo na 10 g; pridá to približne 24 kcal. Pre menej pikantnú verziu použi 5–6 g gochujangu.",
+    "variations": "Kuracie mäso môžeš vymeniť za tofu, ale výživové hodnoty sa zmenia. Na bezlepkovú verziu použi tamari a over bezlepkové zloženie gochujangu.",
+    "storage": "Najlepšie chutí čerstvé. Ryžu a kuracie mäso skladuj oddelene v uzavretej nádobe v chladničke najviac 2 dni; zeleninu a omáčku pridaj až pri podávaní."
+  },
+  {
+    "id": "try-pistachio-rose-baked-oats",
+    "name": "Pistachio rose baked oats",
+    "kcal": 232,
+    "p": 15.3,
+    "c": 32.9,
+    "f": 4.8,
+    "time": 25,
+    "tag": "Breakfast",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve"
+    ],
+    "isSingleServe": true,
+    "isMealPrep": false,
+    "img": "https://ayoubs.ca/cdn/shop/articles/20220302191020-persianlovebakedoats_1080x.png?v=1646249397",
+    "desc": "Jemné pečené ovsené vločky s pistáciami, vanilkou a decentnou vôňou ružovej vody. Vláčne vo vnútri, jemne zapečené na povrchu.",
+    "ingredients": [
+      [
+        "Ovsené vločky",
+        "30 g"
+      ],
+      [
+        "Vaječný bielok",
+        "35 g"
+      ],
+      [
+        "Banán",
+        "35 g"
+      ],
+      [
+        "Skyr natural",
+        "50 g"
+      ],
+      [
+        "Pistácie, nesolené",
+        "5 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "20 ml"
+      ],
+      [
+        "Prášok do pečiva",
+        "2 g"
+      ],
+      [
+        "Ružová voda, potravinárska",
+        "1 ml"
+      ],
+      [
+        "Vanilkový extrakt",
+        "1 g"
+      ],
+      [
+        "Soľ",
+        "1 štipka"
+      ],
+      [
+        "Erytritol alebo iné sladidlo",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C, horný a dolný ohrev. Malú zapekaciu nádobku s objemom približne 250 ml jemne vytri alebo použi papier na pečenie.",
+      "Ovsené vločky rozmixuj na jemnejšiu múku. Banán roztlač vidličkou na hladké pyré.",
+      "V miske zmiešaj banán, vaječný bielok, skyr a mlieko. Pridaj ružovú vodu a vanilku. Ružovú vodu dávkuj opatrne – má byť len jemne cítiť, nie prebiť pistáciu.",
+      "Prisyp rozmixované vločky, prášok do pečiva, štipku soli a sladidlo podľa chuti. Premiešaj, kým sa suroviny spoja. Cesto má byť husté, ale stále lyžicou rozotierateľné.",
+      "Približne polovicu pistácií nasekaj najemno a vmiešaj do cesta. Zvyšok odlož na povrch.",
+      "Cesto prelož do nádobky, povrch uhlaď a posyp zvyšnými pistáciami. Peč 18–22 minút. Okraje majú byť pevné a stred po jemnom zatrasení už nemá byť tekutý; vnútri však môže zostať vláčny.",
+      "Nechaj 5 minút odpočívať. Podávaj teplé, prípadne s lyžicou skyru navyše – ten však nie je započítaný vo výživových hodnotách."
+    ],
+    "source": "SAVOR – ľahšia single-serve adaptácia perzsky inšpirovaných baked oats s ružovou vodou a pistáciami.",
+    "sourceUrl": "https://ayoubs.ca/blogs/news/persian-love-baked-oats",
+    "photo": "Ayoub's Dried Fruits & Nuts – Persian love baked oats; fotografia chuťovo príbuznej verzie s pistáciami a ružou, nie presnej odľahčenej receptúry.",
+    "yieldCount": 1,
+    "yieldUnit": "zapekacej misky",
+    "portionGrams": 180,
+    "batchWeight": 180,
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických hodnôt surovín.",
+    "nutritionExtras": {
+      "fiber": 4.2,
+      "sugars": 8.4,
+      "saturatedFat": 1.1,
+      "salt": 0.35,
+      "per100g": {
+        "fiber": 2.3,
+        "sugars": 4.7,
+        "saturatedFat": 0.6,
+        "salt": 0.19
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z gramáží generických surovín; skutočné hodnoty sa líšia podľa skyru, mlieka a veľkosti banánu.",
+      "reviewFlags": [
+        "Sladidlo podľa chuti nie je zahrnuté do výpočtu."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko, vajce a pistácie (orechy)."
+    },
+    "difficulty": "Jednoduché",
+    "prepTime": 5,
+    "cookTime": 20,
+    "timeSplitStatus": "Príprava cesta trvá približne 5 minút; pečenie 18–22 minút.",
+    "tips": "Ružová voda je koncentrovaná – začni jednou malou kvapkou až 1 ml. Ak jej dáš priveľa, výsledok môže chutiť parfumovane. Pre výraznejšiu pistáciovú chuť môžeš časť vločiek nahradiť 5 g jemne mletých pistácií, ale kcal sa zvýšia.",
+    "variations": "Do cesta môžeš pridať 20 g malín alebo pár kúskov bielej čokolády; obe zmeny zvýšia energetickú hodnotu. Na bezlaktózovú verziu použi bezlaktózový skyr a mlieko.",
+    "storage": "Najlepšie je čerstvé. Vychladnutú porciu môžeš prikrytú uchovať v chladničke do 24 hodín a krátko zohriať."
+  },
+  {
+    "id": "try-black-sesame-chocolate-pudding",
+    "name": "Black sesame chocolate pudding",
+    "kcal": 204,
+    "p": 18,
+    "c": 11.7,
+    "f": 11.1,
+    "time": 10,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "High Protein",
+      "Single Serve"
+    ],
+    "isSingleServe": true,
+    "isMealPrep": false,
+    "img": "https://www.family.abbott/content/dam/an/familyabbott/ph-en/glucerna/optimized-images/SN96_Mast-sesame-pudding.jpg",
+    "desc": "Hodvábne hladký kakaový puding s čiernym sezamom, jemnou horkosťou kakaa a tenkou vrstvou horkej čokolády. Bez proteínového prášku.",
+    "ingredients": [
+      [
+        "Silken tofu",
+        "100 g"
+      ],
+      [
+        "Skyr natural",
+        "80 g"
+      ],
+      [
+        "Čierna sezamová pasta (100 % sezam)",
+        "8 g"
+      ],
+      [
+        "Kakao, nesladené",
+        "5 g"
+      ],
+      [
+        "Horká čokoláda 70–85 %",
+        "5 g"
+      ],
+      [
+        "Nesladený sójový nápoj",
+        "30 ml"
+      ],
+      [
+        "Vanilkový extrakt",
+        "1 g"
+      ],
+      [
+        "Soľ",
+        "1 štipka"
+      ],
+      [
+        "Erytritol alebo iné sladidlo",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Silken tofu vyber z obalu a nechaj odkvapkať prebytočnú tekutinu. Použi mäkké hodvábne tofu, nie pevné tofu určené na opekanie – práve ono vytvorí hladkú pudingovú textúru.",
+      "Do mixéra daj tofu, skyr, čiernu sezamovú pastu, kakao, sójový nápoj, vanilku, štipku soli a sladidlo. Mixuj 45–60 sekúnd, kým nebude zmes úplne hladká.",
+      "Ochutnaj a dolaď sladkosť. Ak je puding príliš hustý, pridaj 5–10 ml sójového nápoja, ale počítaj s malou zmenou výživových hodnôt.",
+      "Horkú čokoládu najemno nasekaj. Väčšinu vmiešaj do pudingu; trochu si odlož na ozdobenie.",
+      "Puding prelož do pohára alebo malej misky, povrch zarovnaj a posyp zvyšnou čokoládou. Prikry a nechaj v chladničke aspoň 60–90 minút, aby zhustol a chute sa prepojili.",
+      "Pred podávaním nechaj 3–5 minút pri izbovej teplote. Puding má byť hustý, krémový a jemne sezamový; sezamová chuť má byť výrazná, ale nie horká."
+    ],
+    "source": "SAVOR – vlastná vysokoproteínová adaptácia čierneho sezamového pudingu s kakaom; bez proteínového prášku.",
+    "sourceUrl": "https://www.family.abbott/ph-en/glucerna/take-control-of-your-diabetes/healthy-living-with-diabetes/recipes/desserts/glucerna-black-sesame-pudding.html",
+    "photo": "Abbott Glucerna – fotografia čierneho sezamového pudingu; fotografia podobného pudingu, nie presnej kakaovej verzie.",
+    "yieldCount": 1,
+    "yieldUnit": "pohára",
+    "portionGrams": 228,
+    "batchWeight": 228,
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických hodnôt surovín.",
+    "nutritionExtras": {
+      "fiber": 2.7,
+      "sugars": 4.6,
+      "saturatedFat": 2.4,
+      "salt": 0.25,
+      "per100g": {
+        "fiber": 1.2,
+        "sugars": 2,
+        "saturatedFat": 1.1,
+        "salt": 0.11
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z generických hodnôt silken tofu, skyru, sezamovej pasty a čokolády; značky môžu hodnoty meniť.",
+      "reviewFlags": [
+        "Výživové hodnoty závisia najmä od zloženia sezamovej pasty a použitej čokolády."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje sóju a sezam; môže obsahovať stopy orechov a mlieka podľa výrobcu čokolády."
+    },
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "timeSplitStatus": "Bez varenia; po rozmixovaní potrebuje aspoň 60–90 minút chladenia.",
+    "tips": "Použi čistú 100 % čiernu sezamovú pastu, nie sladený sezamový krém. Ak je pasta veľmi intenzívna alebo horká, začni so 6 g a dolaď až po ochutnaní.",
+    "variations": "Pre výraznejšiu čokoládovú chuť zvýš kakao na 7 g a uber 2 g sezamovej pasty. Na vegánsku verziu vymeň skyr za hustý nesladený sójový jogurt a použi vegánsku čokoládu; makrá sa zmenia.",
+    "storage": "Uchovávaj prikryté v chladničke a spotrebuj do 2 dní."
+  },
+  {
+    "id": "try-creamy-miso-mushroom-risotto",
+    "name": "Creamy miso mushroom risotto",
+    "kcal": 354,
+    "p": 18.2,
+    "c": 52.5,
+    "f": 9.5,
+    "time": 30,
+    "tag": "Everyday Food",
+    "cats": [
+      "Lunch",
+      "Everyday Food",
+      "Single Serve"
+    ],
+    "isSingleServe": true,
+    "isMealPrep": false,
+    "img": "https://static.independent.co.uk/2024/01/02/14/Miso%20risotto%20with%20chilli%20oil%20_%20golden%20oyster%20mushrooms-1%20%281%29.jpg?fit=crop&height=1200&width=1200",
+    "desc": "Krémové rizoto s opečenými hubami, bielym misom, parmezánom a zeleným edamame. Umami chuť bez veľkého množstva masla či smotany.",
+    "ingredients": [
+      [
+        "Ryža Arborio, suchá",
+        "45 g"
+      ],
+      [
+        "Šampiňóny alebo mix húb",
+        "150 g"
+      ],
+      [
+        "Cibuľa",
+        "40 g"
+      ],
+      [
+        "Zeleninový vývar",
+        "180–220 ml"
+      ],
+      [
+        "Biele miso",
+        "8 g"
+      ],
+      [
+        "Parmezán, najemno nastrúhaný",
+        "10 g"
+      ],
+      [
+        "Edamame, lúpané",
+        "40 g"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Čerstvá petržlenová vňať",
+        "5 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Vývar zohrej v malom hrnci a udržiavaj ho horúci, ale nemusí prudko vrieť. Huby očisti a nakrájaj na plátky; cibuľu nakrájaj nadrobno a cesnak nasekaj.",
+      "Na nepriľnavú panvicu daj približne polovicu olivového oleja. Huby rozlož v jednej vrstve a nechaj ich najskôr opiecť bez častého miešania, aby získali zlatohnedé okraje. Potom ich premiešaj a opekaj ešte 2–3 minúty. Časť odlož bokom na vrch hotového rizota.",
+      "Do tej istej panvice pridaj zvyšný olej a cibuľu. Restuj 2–3 minúty do zmäknutia, pridaj cesnak a miešaj približne 20 sekúnd.",
+      "Prisyp suchú ryžu Arborio a miešaj 1 minútu, aby sa zrnká obalili olejom a jemne prehriali. Ryžu predtým nepreplachuj – škrob na povrchu pomáha vytvoriť krémovú konzistenciu.",
+      "Prilej jednu menšiu naberačku horúceho vývaru. Miešaj a počkaj, kým sa tekutina takmer vsiakne, potom pridaj ďalšiu. Pokračuj približne 16–18 minút; ryža má byť krémová a na skus jemne pevná. Podľa potreby použi aj trochu viac vývaru alebo horúcej vody.",
+      "Približne 4 minúty pred koncom pridaj edamame a opečené huby (časť húb si nechaj na ozdobu). Pokračuj vo varení, kým sa edamame prehreje.",
+      "Miso rozmiešaj v 1–2 lyžiciach horúceho vývaru v malej miske. Keď je ryža hotová, stiahni panvicu z ohňa a vmiešaj miso, parmezán a čierne korenie. Ochutnaj až teraz a soľ pridávaj len v prípade potreby, pretože miso aj parmezán sú slané.",
+      "Rizoto nechaj 1 minútu odpočívať. Má pomaly stekať z lyžice, nie stáť ako tuhá kaša. Podávaj s odloženými hubami a nasekanou petržlenovou vňaťou."
+    ],
+    "source": "SAVOR – ľahšia adaptácia miso mushroom risotto; krémovosť vzniká škrobom z ryže a postupným pridávaním vývaru.",
+    "sourceUrl": "https://www.independent.co.uk/life-style/food-and-drink/recipes/mushroom-risotto-vegan-recipe-b2472182.html",
+    "photo": "The Independent – Miso risotto with chilli oil and golden oyster mushrooms; fotografia veľmi podobného miso rizota.",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 484,
+    "batchWeight": 484,
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických hodnôt surovín; vývar a miso sa líšia podľa značky.",
+    "nutritionExtras": {
+      "fiber": 6.1,
+      "sugars": 4.8,
+      "saturatedFat": 2.2,
+      "salt": 1.5,
+      "per100g": {
+        "fiber": 1.26,
+        "sugars": 0.99,
+        "saturatedFat": 0.45,
+        "salt": 0.31
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z gramáží generických surovín; výsledok ovplyvní typ húb, vývaru, miso a parmezánu.",
+      "reviewFlags": [
+        "Skontrolovať slanosť vývaru a misa; vývar môže byť aj bez soli."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje sóju (miso, edamame) a mlieko (parmezán). Pri vegetariánskej verzii vyber parmezán bez živočíšneho syridla."
+    },
+    "difficulty": "Stredné",
+    "prepTime": 10,
+    "cookTime": 20,
+    "timeSplitStatus": "Vývar sa zohrieva súbežne s prípravou húb; ryža sa varí približne 16–18 minút.",
+    "tips": "Miso nepridávaj do prudko vriaceho rizota – vmiešaj ho až po odstavení, aby jeho chuť zostala jemná. Ak chceš intenzívnejšiu hubovú chuť, použi mix šampiňónov a hlivy.",
+    "variations": "Edamame môžeš vynechať, ale porcia bude mať menej bielkovín a o niečo menej vlákniny. Pre vegánsku verziu použi vegánsky parmezán alebo lahôdkové droždie; výživové hodnoty sa zmenia.",
+    "storage": "Rizoto je najlepšie čerstvé. Zvyšok rýchlo schlaď, uchovaj v chladničke najviac 1 deň a pri ohrievaní pridaj trochu vody alebo vývaru. Ryžu neohrievaj opakovane."
   }
 ]
