@@ -57119,5 +57119,118 @@
     "tips": "Kešu pridaj až na konci, aby zostali chrumkavé. Brokolicu krájaj na malé ružičky, aby sa stihla pripraviť bez dlhého dusenia.",
     "variations": "Pre ostrejšiu verziu pridaj chilli. Pri zmene množstva ryže, kešu alebo omáčky treba znovu prepočítať nutričné hodnoty.",
     "storage": "Najlepšie chutí čerstvé. Zvyšok rýchlo schlaď a uchovaj v uzavretej nádobe v chladničke do 24 hodín. Pri ohrievaní pridaj lyžicu vody."
+  },
+  {
+    "id": "savor-spaghetti-bolognese",
+    "name": "Špagety bolognese",
+    "kcal": 422,
+    "p": 32.6,
+    "c": 50.6,
+    "f": 8.6,
+    "time": 35,
+    "tag": "High Protein",
+    "cats": [
+      "Italian",
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Single Serve"
+    ],
+    "img": "https://images.pexels.com/photos/6287520/pexels-photo-6287520.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Klasické špagety s pomaly varenou hovädzou paradajkovo-zeleninovou omáčkou, mrkvou, zelerom a trochou parmezánu. Zachováva chuť tradičného ragú, len má rozumne nastavenú jednoporcovú porciu.",
+    "ingredients": [
+      [
+        "Špagety, suché",
+        "50 g"
+      ],
+      [
+        "Chudé hovädzie mäso, surové",
+        "100 g"
+      ],
+      [
+        "Passata",
+        "150 g"
+      ],
+      [
+        "Mrkva",
+        "30 g"
+      ],
+      [
+        "Cibuľa",
+        "25 g"
+      ],
+      [
+        "Stopkový zeler",
+        "20 g"
+      ],
+      [
+        "Parmezán",
+        "5 g"
+      ],
+      [
+        "Olivový olej",
+        "1 g"
+      ],
+      [
+        "Petržlenová vňať",
+        "3 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Cibuľu, mrkvu a zeler nakrájaj na veľmi malé kocky. Na panvici alebo v menšom hrnci zohrej odvážený olivový olej a zeleninu pomaly restuj 5–7 minút, aby zmäkla a zosladla bez pripálenia.",
+      "Pridaj hovädzie mäso a vareškou ho rozdeľ na drobné kúsky. Opekaj, kým sa zatiahne a stratí surovú farbu.",
+      "Prilej passatu, premiešaj, dochuť soľou a čiernym korením. Prikry čiastočne pokrievkou a na miernom ohni var 20–25 minút. Ak omáčka príliš hustne, pridaj trochu vody.",
+      "Ku koncu ochutnaj a uprav dochutenie. Medzitým uvar špagety v osolenej vode podľa návodu na obale tak, aby zostali al dente. Pred scedením odlož trochu vody z cestovín.",
+      "Špagety premiešaj s omáčkou; ak treba, pridaj lyžicu vody z cestovín, aby sa omáčka lepšie obalila okolo cestovín.",
+      "Podávaj s jemne nastrúhaným parmezánom a nasekanou petržlenovou vňaťou."
+    ],
+    "source": "SAVOR – vlastná úprava klasického ragù alla bolognese",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 390,
+    "batchWeight": 390,
+    "sourceUrl": "https://www.pexels.com/photo/appetizing-spaghetti-pasta-with-bolognese-sauce-served-in-kitchen-6287520/",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží a generických hodnôt. Skutočné hodnoty závisia najmä od tučnosti hovädzieho mäsa a značky cestovín.",
+    "photo": "Pexels · Klaus Nielsen · Appetizing spaghetti pasta with Bolognese sauce served in kitchen · Free license",
+    "nutritionExtras": {
+      "fiber": 5.2,
+      "sugars": 11.2,
+      "saturatedFat": 3.2,
+      "salt": 0.9,
+      "per100g": {
+        "fiber": 1.33,
+        "sugars": 2.87,
+        "saturatedFat": 0.82,
+        "salt": 0.23
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z uvedených gramáží s generickými nutričnými hodnotami; hovädzie mäso bolo počítané ako chudé surové mäso.",
+      "reviewFlags": [
+        "Makrá sú orientačné a môžu sa líšiť podľa skutočnej tučnosti mäsa a výrobcu cestovín.",
+        "Hmotnosť hotovej porcie je odhad približne 390 g."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje hovädzie mäso a mliečny výrobok (parmezán)."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Tradičná hovädzia paradajkovo-zeleninová omáčka s al dente špagetami a trochou parmezánu.",
+    "difficulty": "Jednoduché",
+    "cookTime": 25,
+    "prepTime": 10,
+    "timeSplitStatus": "odhad rozdelený podľa času prípravy",
+    "tips": "Zeleninu nakrájaj na drobné kocky a nechaj ju pomaly zmäknúť. Omáčku nevar prudko; jemné prebublávanie pomôže spojiť chute.",
+    "variations": "Pre výraznejšiu taliansku chuť môžeš pridať oregano alebo malý bobkový list počas varenia; pred podávaním ho vyber a pri zmene surovín aktualizuj makrá.",
+    "storage": "Omáčku možno pripraviť vopred a uchovať v uzavretej nádobe v chladničke do 2 dní. Cestoviny je najlepšie uvariť čerstvé."
   }
 ]
