@@ -30950,10 +30950,10 @@
   {
     "id": "savor-miso-salted-caramel-cottage-cheesecake",
     "name": "Kávový tvarohový cheesecake s miso slaným karamelom",
-    "kcal": 155,
-    "p": 11.2,
-    "c": 18,
-    "f": 5.7,
+    "kcal": 156,
+    "p": 11.3,
+    "c": 18.2,
+    "f": 4,
     "time": 75,
     "tag": "High Protein",
     "cats": [
@@ -31037,23 +31037,23 @@
     "portionGrams": 112,
     "batchWeight": 896,
     "sourceUrl": "https://www.sainsburysmagazine.co.uk/recipes/desserts/coffee-cheesecake-with-miso-caramel",
-    "nutritionStatus": "Orientačný prepočet z gramáží; hodnoty závisia najmä od značky tvarohu, sušienok a karamelovej omáčky.",
+    "nutritionStatus": "Orientačný prepočet podľa gramáží a generických nutričných hodnôt; hodnoty sa môžu líšiť podľa značky surovín.",
     "photo": "Sainsbury's Magazine · Coffee cheesecake with miso caramel; fotografiu ponechávame, pretože po úprave na kávovú verziu zodpovedá receptu.",
     "nutritionExtras": {
-      "fiber": 0,
+      "fiber": 0.2,
       "sugars": 5.03,
       "saturatedFat": 2.34,
       "salt": 0.17,
       "per100g": {
-        "fiber": 0,
-        "sugars": 36.22,
-        "saturatedFat": 16.86,
-        "salt": 1.23
+        "fiber": 0.18,
+        "sugars": 5.03,
+        "saturatedFat": 2.34,
+        "salt": 0.17
       },
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Orientačný výpočet z gramáží a generických hodnôt; 10 ml vody na espresso neovplyvňuje energetickú hodnotu. Karamelová omáčka a sušienky sa líšia podľa značky.",
+      "method": "Prepočítaný orientačný súčet z gramáží pre 8 kúskov; použité generické hodnoty nízkotučného tvarohu, skyru, sušienok a karamelu. Voda na espresso nepridáva energiu; skutočné hodnoty najviac ovplyvní konkrétny tvaroh, sušienky a karamelová omáčka.",
       "reviewFlags": []
     },
     "dietaryFlags": {
@@ -56026,10 +56026,10 @@
   {
     "id": "savor-cauliflower-white-bean-soup",
     "name": "Krémová karfiolovo-fazuľová polievka s pečeným karfiolom",
-    "kcal": 220,
-    "p": 13.2,
-    "c": 36.5,
-    "f": 4.2,
+    "kcal": 233,
+    "p": 11.8,
+    "c": 34.8,
+    "f": 7.1,
     "time": 35,
     "tag": "Vegetarian",
     "cats": [
@@ -56113,23 +56113,23 @@
     "yieldUnit": "veľkej misky",
     "portionGrams": 590,
     "batchWeight": 590,
-    "nutritionStatus": "Odhad podľa gramáže surovín; skutočná hodnota závisí od značky fazule a smotany.",
+    "nutritionStatus": "Orientačný prepočet podľa gramáží a generických nutričných hodnôt; hodnoty sa môžu líšiť podľa značky surovín.",
     "photo": "Chefkoch · Blumenkohl-Bohnen-Suppe; fotografia zodpovedá karfiolovo-fazuľovému krému s pečeným karfiolom a mandľami.",
     "nutritionExtras": {
-      "fiber": 9.2,
+      "fiber": 10,
       "sugars": 7.1,
       "saturatedFat": 1.6,
       "salt": 1.1,
       "per100g": {
-        "fiber": 1.56,
-        "sugars": 1.2,
-        "saturatedFat": 0.27,
-        "salt": 0.19
+        "fiber": 1.69,
+        "sugars": 7.1,
+        "saturatedFat": 1.6,
+        "salt": 1.1
       },
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Orientačný výpočet z uvedených gramáží a generických hodnôt potravín; vývar, smotana a konzervovaná fazuľa sa líšia podľa značky.",
+      "method": "Prepočítaný orientačný súčet z uvedených gramáží a generických nutričných hodnôt (vrátane 3 ml oleja, 20 ml smotany a 65 g scedenej fazule). Výsledok sa môže meniť podľa značky fazule, vývaru a smotany.",
       "reviewFlags": []
     },
     "dietaryFlags": {
@@ -56153,10 +56153,10 @@
   {
     "id": "savor-moroccan-harissa-lentil-chickpea-soup",
     "name": "Marocká harissa polievka s červenou šošovicou a cícerom",
-    "kcal": 274,
-    "p": 18.3,
-    "c": 44.6,
-    "f": 3.1,
+    "kcal": 297,
+    "p": 18.2,
+    "c": 46.3,
+    "f": 5,
     "time": 35,
     "tag": "High Fiber",
     "cats": [
@@ -56236,23 +56236,23 @@
     "yieldUnit": "veľkej misky",
     "portionGrams": 520,
     "batchWeight": 520,
-    "nutritionStatus": "Odhad podľa gramáže surovín; harissa a vývar môžu výrazne meniť obsah soli.",
+    "nutritionStatus": "Orientačný prepočet podľa gramáží a generických nutričných hodnôt; hodnoty sa môžu líšiť podľa značky surovín.",
     "photo": "BBC Good Food · Red lentil, chickpea & chilli soup; fotografia zobrazuje oranžovú šošovicovú polievku s cícerom a jogurtom.",
     "nutritionExtras": {
-      "fiber": 10.1,
+      "fiber": 10.3,
       "sugars": 8.2,
       "saturatedFat": 0.8,
       "salt": 1.2,
       "per100g": {
-        "fiber": 1.94,
-        "sugars": 1.58,
-        "saturatedFat": 0.15,
-        "salt": 0.23
+        "fiber": 1.98,
+        "sugars": 8.2,
+        "saturatedFat": 0.8,
+        "salt": 1.2
       },
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Orientačný výpočet z gramáží; hodnoty sa líšia podľa cíceru, harissy, jogurtu a vývaru.",
+      "method": "Prepočítaný orientačný súčet z uvedených gramáží; 30 g šošovice je suchá hmotnosť, 50 g cíceru je scedená hmotnosť. Harissa, vývar a konzervované paradajky sa líšia podľa značky.",
       "reviewFlags": []
     },
     "dietaryFlags": {
@@ -56276,10 +56276,10 @@
   {
     "id": "savor-mushroom-barley-thyme-soup",
     "name": "Hubová polievka s krúpami, špenátom a tymianom",
-    "kcal": 205,
-    "p": 11.3,
-    "c": 40.6,
-    "f": 1.6,
+    "kcal": 228,
+    "p": 10.9,
+    "c": 42.4,
+    "f": 3.6,
     "time": 65,
     "tag": "High Fiber",
     "cats": [
@@ -56369,25 +56369,25 @@
     "sourceUrl": "https://health.clevelandclinic.org/recipe-three-mushroom-barley-soup",
     "yieldCount": 1,
     "yieldUnit": "veľkej misky",
-    "portionGrams": 700,
-    "batchWeight": 700,
-    "nutritionStatus": "Odhad podľa gramáže surovín; krúpy sú vážené v suchom stave.",
+    "portionGrams": 625,
+    "batchWeight": 625,
+    "nutritionStatus": "Orientačný prepočet podľa gramáží a generických nutričných hodnôt; hodnoty sa môžu líšiť podľa značky surovín.",
     "photo": "Cleveland Clinic · 3-Mushroom Barley Soup; fotografia zobrazuje hubovú polievku s krúpami.",
     "nutritionExtras": {
-      "fiber": 8.5,
+      "fiber": 10,
       "sugars": 5.1,
       "saturatedFat": 0.6,
       "salt": 1,
       "per100g": {
-        "fiber": 1.37,
-        "sugars": 0.82,
-        "saturatedFat": 0.1,
-        "salt": 0.16
+        "fiber": 1.6,
+        "sugars": 5.1,
+        "saturatedFat": 0.6,
+        "salt": 1
       },
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Orientačný výpočet z gramáží; 80 ml vody z namáčania húb je zahrnutých v hmotnosti porcie a nemení energetickú hodnotu. Skutočné hodnoty závisia od druhu krúp, húb a vývaru.",
+      "method": "Prepočítaný orientačný súčet z uvedených gramáží; 30 g krúp je suchá hmotnosť. Započítaná je 80 ml voda z namáčania húb; dodatočná voda v kroku 5 je voliteľná a nie je zahrnutá do hmotnosti porcie.",
       "reviewFlags": []
     },
     "dietaryFlags": {
@@ -56411,10 +56411,10 @@
   {
     "id": "savor-light-tom-kha-chicken-noodle-soup",
     "name": "Ľahká Tom Kha polievka s kuracím mäsom a ryžovými rezancami",
-    "kcal": 321,
-    "p": 28.2,
-    "c": 29.6,
-    "f": 9.2,
+    "kcal": 317,
+    "p": 28.4,
+    "c": 32.8,
+    "f": 7.4,
     "time": 35,
     "tag": "High Protein",
     "cats": [
@@ -56489,23 +56489,23 @@
     "yieldUnit": "veľkej misky",
     "portionGrams": 480,
     "batchWeight": 480,
-    "nutritionStatus": "Odhad podľa gramáže surovín; kokosové mlieko a ryžové rezance sa výrazne líšia podľa značky.",
+    "nutritionStatus": "Orientačný prepočet podľa gramáží a generických nutričných hodnôt; hodnoty sa môžu líšiť podľa značky surovín.",
     "photo": "Better Homes and Gardens · Thai chicken, coconut and noodle soup; fotografia zobrazuje kuracie mäso, huby, ryžové rezance a kokosový vývar.",
     "nutritionExtras": {
-      "fiber": 2.1,
+      "fiber": 1.6,
       "sugars": 3.2,
       "saturatedFat": 5.5,
       "salt": 1.6,
       "per100g": {
-        "fiber": 0.44,
-        "sugars": 0.67,
-        "saturatedFat": 1.15,
-        "salt": 0.33
+        "fiber": 0.33,
+        "sugars": 3.2,
+        "saturatedFat": 5.5,
+        "salt": 1.6
       },
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Orientačný výpočet z gramáží; použité light kokosové mlieko a suchá hmotnosť rezancov.",
+      "method": "Prepočítaný orientačný súčet z uvedených gramáží; kuracie mäso je vážené surové a ryžové rezance suché. Light kokosové mlieko a vývar sa výrazne líšia podľa značky.",
       "reviewFlags": []
     },
     "dietaryFlags": {
@@ -56529,10 +56529,10 @@
   {
     "id": "savor-light-korean-bulgogi-beef-bowl",
     "name": "Korean bulgogi bowl s hovädzím, kimchi a edamame",
-    "kcal": 361,
-    "p": 30.6,
+    "kcal": 343,
+    "p": 26.6,
     "c": 39.5,
-    "f": 9.4,
+    "f": 8.7,
     "time": 25,
     "tag": "High Protein",
     "cats": [
@@ -56613,25 +56613,25 @@
     "sourceUrl": "https://www.bbcgoodfood.com/premium/cheats-steak-bulgogi-bowl",
     "yieldCount": 1,
     "yieldUnit": "misky",
-    "portionGrams": 390,
-    "batchWeight": 390,
-    "nutritionStatus": "Odhad podľa gramáže; hovädzie mäso, gochujang a kimchi sa líšia obsahom tuku a soli.",
+    "portionGrams": 340,
+    "batchWeight": 340,
+    "nutritionStatus": "Orientačný prepočet podľa gramáží a generických nutričných hodnôt; hodnoty sa môžu líšiť podľa značky surovín.",
     "photo": "BBC Good Food · Cheat's steak bulgogi bowl; fotografia zobrazuje hovädzie, ryžu, zeleninu, kimchi a sezam.",
     "nutritionExtras": {
-      "fiber": 5.4,
+      "fiber": 5.3,
       "sugars": 8.1,
       "saturatedFat": 2.3,
       "salt": 1.7,
       "per100g": {
-        "fiber": 1.38,
-        "sugars": 2.08,
-        "saturatedFat": 0.59,
-        "salt": 0.44
+        "fiber": 1.56,
+        "sugars": 8.1,
+        "saturatedFat": 2.3,
+        "salt": 1.7
       },
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Orientačný výpočet z gramáží; ryža je uvedená v suchom stave a mäso ako surová hmotnosť.",
+      "method": "Prepočítaný orientačný súčet z uvedených gramáží; hovädzie je vážené surové a hnedá ryža suchá. Hmotnosť hotovej misky je odhad po uvarení ryže a tepelnej úprave mäsa; gochujang, kimchi a hovädzie sa líšia podľa značky a rezu.",
       "reviewFlags": []
     },
     "dietaryFlags": {
@@ -56655,10 +56655,10 @@
   {
     "id": "savor-light-shrimp-okonomiyaki",
     "name": "Ľahké japonské okonomiyaki s krevetami",
-    "kcal": 320,
-    "p": 32.2,
-    "c": 31.8,
-    "f": 7.4,
+    "kcal": 321,
+    "p": 27,
+    "c": 32.3,
+    "f": 9.1,
     "time": 30,
     "tag": "High Protein",
     "cats": [
@@ -56737,23 +56737,23 @@
     "yieldUnit": "veľkej placky",
     "portionGrams": 380,
     "batchWeight": 380,
-    "nutritionStatus": "Odhad podľa gramáže; omáčky a majonéza sa líšia podľa značky.",
+    "nutritionStatus": "Orientačný prepočet podľa gramáží a generických nutričných hodnôt; hodnoty sa môžu líšiť podľa značky surovín.",
     "photo": "Spoon Fork Bacon · Shrimp Okonomiyaki; pôvodná fotografia japonskej kapustovej placky s krevetami a typickou omáčkou.",
     "nutritionExtras": {
-      "fiber": 4.7,
+      "fiber": 6.2,
       "sugars": 7.2,
       "saturatedFat": 2.1,
       "salt": 1.4,
       "per100g": {
-        "fiber": 1.24,
-        "sugars": 1.89,
-        "saturatedFat": 0.55,
-        "salt": 0.37
+        "fiber": 1.63,
+        "sugars": 7.2,
+        "saturatedFat": 2.1,
+        "salt": 1.4
       },
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Orientačný výpočet z gramáží; krevetová a kapustová placka je jedna porcia, omáčky sú započítané.",
+      "method": "Prepočítaný orientačný súčet z uvedených gramáží vrátane vajca, bielkov, kreviet, omáčky, light majonézy a oleja. Výsledok závisí najmä od značky omáčky a majonézy.",
       "reviewFlags": []
     },
     "dietaryFlags": {
@@ -56777,10 +56777,10 @@
   {
     "id": "savor-lentil-stuffed-aubergine-feta",
     "name": "Plnený baklažán s korenistou šošovicou, špenátom a fetou",
-    "kcal": 325,
-    "p": 19,
-    "c": 54.1,
-    "f": 5.8,
+    "kcal": 347,
+    "p": 18.5,
+    "c": 52.1,
+    "f": 9.2,
     "time": 50,
     "tag": "Vegetarian",
     "cats": [
@@ -56868,26 +56868,26 @@
     "source": "SAVOR odľahčená adaptácia inšpirovaná Stuffed Aubergine with Spinach · Abundance Meal Plan",
     "sourceUrl": "https://static1.squarespace.com/static/5e203077470c4a0dd33bdb2c/t/60acf0f4a83cae2dabae3543/1621946629166/meal%2Bplan%2B2%2B%283%29.pdf",
     "yieldCount": 1,
-    "yieldUnit": "plnenej polovice baklažánu",
-    "portionGrams": 430,
-    "batchWeight": 430,
-    "nutritionStatus": "Odhad podľa gramáže; šošovica je vážená po uvarení a scedení.",
+    "yieldUnit": "porcie (2 plnené polovice)",
+    "portionGrams": 530,
+    "batchWeight": 530,
+    "nutritionStatus": "Orientačný prepočet podľa gramáží a generických nutričných hodnôt; hodnoty sa môžu líšiť podľa značky surovín.",
     "photo": "WeightWatchers · Geschmorte Auberginen mit Linsenfüllung; fotografia zobrazuje pečené polovice baklažánu s paradajkovo-šošovicovou plnkou a fetou.",
     "nutritionExtras": {
-      "fiber": 13.2,
+      "fiber": 19.8,
       "sugars": 12.1,
       "saturatedFat": 3.1,
       "salt": 1.2,
       "per100g": {
-        "fiber": 3.07,
-        "sugars": 2.81,
-        "saturatedFat": 0.72,
-        "salt": 0.28
+        "fiber": 3.74,
+        "sugars": 12.1,
+        "saturatedFat": 3.1,
+        "salt": 1.2
       },
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Orientačný výpočet z gramáží; šošovica je uvarená a scedená, sušené paradajky sú odkvapkané.",
+      "method": "Prepočítaný orientačný súčet z uvedených gramáží; 100 g šošovice je uvarená a scedená hmotnosť. Výsledná hmotnosť je odhad po upečení a odparení časti vody; feta, passata a sušené paradajky sa líšia podľa značky.",
       "reviewFlags": []
     },
     "dietaryFlags": {
