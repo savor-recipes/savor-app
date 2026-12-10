@@ -176,10 +176,10 @@ input,textarea,select{max-width:100%}
       return article;
     };
     const home = document.getElementById('homeGrid');
-    if (home) home.replaceChildren(...items.slice(0,8).map(makeCard));
+    if (home) home.replaceChildren(...items.map(makeCard));
     const sweets = items.filter(recipe => Array.isArray(recipe.cats) && recipe.cats.includes('Sweet Treats'));
     const sweetGrid = document.getElementById('sweetGrid');
-    if (sweetGrid) sweetGrid.replaceChildren(...sweets.slice(0,4).map(makeCard));
+    if (sweetGrid) sweetGrid.replaceChildren(...sweets.map(makeCard));
     // Always replace Discover with the complete published JSON list. Do not
     // trust a partial render or a stale filter result from the main app.
     const explore = document.getElementById('exploreGrid');
