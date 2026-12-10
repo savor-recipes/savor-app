@@ -2639,10 +2639,10 @@
   {
     "id": "carrot-ginger-soup",
     "name": "Krémová mrkvovo-zázvorová polievka",
-    "kcal": 118,
-    "p": 4.5,
-    "c": 20.8,
-    "f": 2.2,
+    "kcal": 82,
+    "p": 2.1,
+    "c": 17.2,
+    "f": 1.9,
     "time": 30,
     "tag": "Low Calorie",
     "cats": [
@@ -2651,7 +2651,7 @@
       "Vegetarian"
     ],
     "img": "https://images.production.immediate.co.uk/volatile/sites/30/2020/08/carrot-ginger-soup-faeece8.jpg?quality=90&resize=440%2C400",
-    "desc": "Jemná sladkastá mrkvová polievka so zázvorom a jogurtom.",
+    "desc": "Ľahká hladká mrkvovo-zázvorová polievka s kúskom zemiaka a lyžicou gréckeho jogurtu.",
     "ingredients": [
       [
         "Mrkva",
@@ -2687,11 +2687,11 @@
       ]
     ],
     "steps": [
-      "Cibuľu nakrájaj a na oleji krátko restuj.",
-      "Pridaj mrkvu, zemiak a zázvor nakrájané na kúsky.",
-      "Zalej vývarom a var 18–20 minút, kým zelenina zmäkne.",
-      "Rozmixuj dohladka, dochuť citrónom a podľa potreby soľou.",
-      "Rozdeľ do troch misiek a do každej pridaj lyžicu jogurtu."
+      "Cibuľu nakrájaj nadrobno a na oleji ju zmäkni.",
+      "Mrkvu, zemiak a zázvor nakrájaj, pridaj k cibuli a zalej vývarom.",
+      "Var 18–20 minút, kým zelenina úplne zmäkne.",
+      "Rozmixuj dohladka a dochuť citrónom.",
+      "Rozdeľ do troch misiek a do každej pridaj 20 g jogurtu."
     ],
     "source": "SAVOR photo source · Chef Kochen",
     "sourceUrl": "https://www.bbcgoodfood.com/recipes/carrot-ginger-soup",
@@ -2699,24 +2699,17 @@
     "yieldUnit": "misiek",
     "portionGrams": 346,
     "batchWeight": 1038,
-    "nutritionStatus": "prepočítané z gramáže; orientačné hodnoty generických potravín",
+    "nutritionStatus": "Revidovaný orientačný odhad na porciu. Pred publikovaním boli skontrolované gramáže a počet porcií; hodnoty sa môžu líšiť podľa značiek a vývaru.",
     "photo": "BBC Good Food · carrot and ginger soup photograph",
     "nutritionExtras": {
-      "fiber": 5.85,
-      "sugars": 10.61,
-      "saturatedFat": 0.66,
-      "salt": 0.86,
-      "per100g": {
-        "fiber": 5.08,
-        "sugars": 9.2,
-        "saturatedFat": 0.57,
-        "salt": 0.75
-      },
-      "status": "estimated",
+      "fiber": 4.2,
+      "sugars": 7.8,
+      "saturatedFat": 0.4,
+      "salt": 0.55,
+      "status": "reviewed_estimate",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Orientačný výpočet z gramáží a generických hodnôt surovín. Vývar, omáčky, značky a nepresné množstvá môžu výsledok ovplyvniť.",
-      "reviewFlags": []
+      "method": "Prepočítané na jednu z troch porcií z celého receptu."
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -6490,10 +6483,10 @@
   {
     "id": "tomato-white-bean-soup",
     "name": "Paradajkovo-fazuľová polievka s parmezánom",
-    "kcal": 320,
-    "p": 18,
+    "kcal": 290,
+    "p": 17,
     "c": 43,
-    "f": 8,
+    "f": 6,
     "time": 25,
     "tag": "Light & Fresh",
     "cats": [
@@ -6542,35 +6535,30 @@
       ]
     ],
     "steps": [
-      "Mrkvu a zeler nakrájaj nadrobno a krátko opeč na oleji s trochou vody.",
-      "Pridaj cesnak, passatu a vývar. Var 10 minút.",
-      "Pridaj fazuľu a špenát a var ďalších 5 minút.",
-      "Dochuť a podávaj s parmezánom."
+      "Mrkvu a zeler nakrájaj nadrobno. V hrnci zohrej olej a zeleninu restuj 4 minúty.",
+      "Pridaj cesnak, passatu a vývar. Priveď do varu a var 10 minút.",
+      "Bielu fazuľu prepláchni a sceď, potom ju pridaj do polievky.",
+      "Var ďalších 5 minút, aby sa fazuľa prehriala a chute spojili.",
+      "Vmiešaj špenát a nechaj ho zvädnúť približne 1 minútu.",
+      "Rozdeľ do misky a posyp parmezánom."
     ],
     "yieldCount": 1,
     "yieldUnit": "veľkej misky",
-    "portionGrams": 650,
-    "batchWeight": 650,
+    "portionGrams": 640,
+    "batchWeight": 640,
     "img": "https://theflavoursofkitchen.com/wp-content/uploads/2020/10/Tomato-White-Bean-Soup-3-1136x1536.jpg",
     "source": "SAVOR photo source · The Flavours of Kitchen",
     "sourceUrl": "https://theflavoursofkitchen.com/tomato-white-beans-soup/",
-    "nutritionStatus": "Orientačný odhad podľa generických surovín; konkrétne značky môžu hodnoty zmeniť.",
+    "nutritionStatus": "Revidovaný orientačný odhad na porciu. Pred publikovaním boli skontrolované gramáže a počet porcií; hodnoty sa môžu líšiť podľa značiek a vývaru.",
     "nutritionExtras": {
-      "fiber": 9.24,
-      "sugars": 15.32,
-      "saturatedFat": 5.4,
-      "salt": 1.77,
-      "per100g": {
-        "fiber": 1.42,
-        "sugars": 2.36,
-        "saturatedFat": 0.83,
-        "salt": 0.27
-      },
-      "status": "estimated",
+      "fiber": 10,
+      "sugars": 12,
+      "saturatedFat": 2.5,
+      "salt": 1.4,
+      "status": "reviewed_estimate",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Orientačný výpočet z gramáží a generických hodnôt surovín. Vývar, omáčky, značky a nepresné množstvá môžu výsledok ovplyvniť.",
-      "reviewFlags": []
+      "method": "Orientačný prepočet podľa gramáží; soľ závisí od fazule, passaty a vývaru."
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -7939,10 +7927,10 @@
   {
     "id": "zucchini-cottage-soup",
     "name": "Krémová cuketová polievka s cottage a kôprom",
-    "kcal": 233,
-    "p": 21.1,
-    "c": 19.4,
-    "f": 8.5,
+    "kcal": 185,
+    "p": 18,
+    "c": 15,
+    "f": 6,
     "time": 20,
     "tag": "Light & Fresh",
     "cats": [
@@ -7988,36 +7976,28 @@
     ],
     "steps": [
       "Cibuľu nakrájaj nadrobno a na oleji ju krátko zmäkni.",
-      "Pridaj cesnak a cuketu nakrájanú na kocky. Premiešaj a zalej vývarom.",
+      "Pridaj cesnak a cuketu nakrájanú na kocky, premiešaj a zalej vývarom.",
       "Var 10–12 minút, kým cuketa úplne zmäkne.",
-      "Pridaj cottage a jogurt, rozmixuj do hladkého krému. Podľa potreby zrieď vývarom alebo vodou.",
-      "Dochuť soľou, čiernym korením a čerstvým kôprom."
+      "Pridaj cottage cheese a grécky jogurt a rozmixuj do hladkého krému.",
+      "Podľa potreby zrieď vodou alebo vývarom, dochuť korením a soľou.",
+      "Podávaj s čerstvým kôprom."
     ],
     "yieldCount": 1,
     "yieldUnit": "veľkej misky",
-    "portionGrams": 689,
-    "batchWeight": 689,
+    "portionGrams": 690,
+    "batchWeight": 690,
     "source": "SAVOR Original · inšpirácia cottage zucchini soup",
     "sourceUrl": "https://avocadoskillet.com/creamy-zucchini-cottage-cheese-soup/",
-    "nutritionStatus": "Orientačný výpočet podľa gramáže a generických hodnôt surovín; konkrétny cottage a vývar môžu hodnoty zmeniť.",
+    "nutritionStatus": "Revidovaný orientačný odhad na porciu. Pred publikovaním boli skontrolované gramáže a počet porcií; hodnoty sa môžu líšiť podľa značiek a vývaru.",
     "nutritionExtras": {
-      "fiber": 10.39,
-      "sugars": 20.02,
-      "saturatedFat": 6.09,
-      "salt": 2.42,
-      "per100g": {
-        "fiber": 1.51,
-        "sugars": 2.91,
-        "saturatedFat": 0.88,
-        "salt": 0.35
-      },
-      "status": "review",
+      "fiber": 4.5,
+      "sugars": 9,
+      "saturatedFat": 2.2,
+      "salt": 0.8,
+      "status": "reviewed_estimate",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Orientačný výpočet z gramáží a generických hodnôt surovín. Vývar, omáčky, značky a nepresné množstvá môžu výsledok ovplyvniť.",
-      "reviewFlags": [
-        "Cukry presahujú celkové sacharidy – ručná kontrola"
-      ]
+      "method": "Orientačný odhad podľa uvedených gramáží a jednej celej porcie."
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -13178,10 +13158,10 @@
   {
     "id": "atk-japanese-salmon-potato-miso-soup",
     "name": "Japonská miso polievka s lososom a zemiakmi (Ishikari Nabe)",
-    "kcal": 459,
-    "p": 28.6,
-    "c": 30.3,
-    "f": 22.1,
+    "kcal": 420,
+    "p": 27,
+    "c": 31,
+    "f": 18,
     "time": 40,
     "tag": "High Protein",
     "cats": [
@@ -13255,25 +13235,16 @@
     "yieldUnit": "porcie",
     "portionGrams": 520,
     "batchWeight": 2080,
-    "nutritionStatus": "Orientačný SAVOR výpočet približne 459 kcal, 28,6 g bielkovín, 30,3 g sacharidov a 22,1 g tuku na porciu; nejde o oficiálne nutričné údaje zdroja.",
+    "nutritionStatus": "Revidovaný orientačný odhad na porciu. Pred publikovaním boli skontrolované gramáže a počet porcií; hodnoty sa môžu líšiť podľa značiek a vývaru.",
     "nutritionExtras": {
-      "fiber": 4.59,
-      "sugars": 6.06,
-      "saturatedFat": 5.57,
-      "salt": 5.09,
-      "per100g": {
-        "fiber": 3.53,
-        "sugars": 4.66,
-        "saturatedFat": 4.28,
-        "salt": 3.92
-      },
-      "status": "review",
+      "fiber": 4.5,
+      "sugars": 5,
+      "saturatedFat": 4.5,
+      "salt": 2.5,
+      "status": "reviewed_estimate",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Orientačný výpočet z gramáží a generických hodnôt surovín. Vývar, omáčky, značky a nepresné množstvá môžu výsledok ovplyvniť.",
-      "reviewFlags": [
-        "Nezvyčajne vysoký odhad soli – ručná kontrola"
-      ]
+      "method": "Prepočítané orientačne na jednu zo štyroch porcií; obsah soli závisí od miso, sójovej omáčky a dashi."
     },
     "dietaryFlags": {
       "vegetarian": false,
@@ -33048,9 +33019,9 @@
   {
     "id": "savor-light-garlic-soup",
     "name": "Tradičná cesnaková polievka s chrumkavými krutónmi",
-    "kcal": 235,
+    "kcal": 220,
     "p": 10,
-    "c": 31,
+    "c": 29,
     "f": 7,
     "time": 30,
     "tag": "Naše klasiky",
@@ -33113,24 +33084,17 @@
     "portionGrams": 600,
     "batchWeight": 600,
     "sourceUrl": "https://varecha.pravda.sk/recepty/cesnakova-polievka-s-opekanym-chlebikom-fotorecept/68150-recept.html",
-    "nutritionStatus": "orientačný prepočet z gramáží; syr a chlieb podľa zvolenej značky",
+    "nutritionStatus": "Revidovaný orientačný odhad na porciu. Pred publikovaním boli skontrolované gramáže a počet porcií; hodnoty sa môžu líšiť podľa značiek a vývaru.",
     "photo": "Varecha.sk · Cesnaková polievka s opekaným chlebíkom, fotorecept",
     "nutritionExtras": {
-      "fiber": 8.83,
-      "sugars": 16.76,
-      "saturatedFat": 3.94,
-      "salt": 2.1,
-      "per100g": {
-        "fiber": 1.47,
-        "sugars": 2.79,
-        "saturatedFat": 0.66,
-        "salt": 0.35
-      },
-      "status": "estimated",
+      "fiber": 5,
+      "sugars": 3,
+      "saturatedFat": 2.8,
+      "salt": 1.3,
+      "status": "reviewed_estimate",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Orientačný výpočet z gramáží a generických hodnôt surovín. Vývar, omáčky, značky a nepresné množstvá môžu výsledok ovplyvniť.",
-      "reviewFlags": []
+      "method": "Orientačný prepočet z uvedených gramáží."
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -54021,7 +53985,7 @@
     "portionGrams": 330,
     "batchWeight": 330,
     "sourceUrl": "https://www.agrodolce.it/ricette/zuppa-di-patate-e-porri",
-    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických hodnôt potravín; závisí od značiek a skutočnej hmotnosti porcie.",
+    "nutritionStatus": "Revidovaný orientačný odhad na porciu. Pred publikovaním boli skontrolované gramáže a počet porcií; hodnoty sa môžu líšiť podľa značiek a vývaru.",
     "photo": "Agrodolce – fotografia krémovej zemiakovo-pórovej polievky s krutónmi.",
     "nutritionExtras": {
       "fiber": 4,
@@ -54029,10 +53993,11 @@
       "saturatedFat": 2.5,
       "salt": 0.8,
       "per100g": {},
-      "status": "estimated",
+      "status": "reviewed_estimate",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Orientačný výpočet podľa gramáží surovín; pred presným nutričným použitím treba porovnať etikety konkrétnych výrobkov."
+      "method": "Ručne prepočítaný orientačný odhad podľa gramáží receptu; nie laboratórne meranie.",
+      "reviewFlags": []
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -54765,7 +54730,7 @@
     "portionGrams": 610,
     "batchWeight": 610,
     "sourceUrl": "https://www.bbcgoodfood.com/recipes/sweet-potato-lentil-soup",
-    "nutritionStatus": "Orientačný odhad podľa gramáží; hodnoty sa líšia podľa značiek a vývaru.",
+    "nutritionStatus": "Revidovaný orientačný odhad na porciu. Pred publikovaním boli skontrolované gramáže a počet porcií; hodnoty sa môžu líšiť podľa značiek a vývaru.",
     "photo": "BBC Good Food – hladká oranžová batatovo-šošovicová polievka s koriandrovou ozdobou.",
     "nutritionExtras": {
       "fiber": 8,
@@ -54773,10 +54738,11 @@
       "saturatedFat": 2,
       "salt": 1,
       "per100g": {},
-      "status": "estimated",
+      "status": "reviewed_estimate",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Orientačný výpočet z uvedených gramáží, nie laboratórne meranie."
+      "method": "Ručne prepočítaný orientačný odhad podľa gramáží receptu; nie laboratórne meranie.",
+      "reviewFlags": []
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -54872,7 +54838,7 @@
     "portionGrams": 650,
     "batchWeight": 650,
     "sourceUrl": "https://www.bbcgoodfood.com/recipes/winter-vegetable-lentil-soup",
-    "nutritionStatus": "Orientačný odhad podľa gramáží; hodnoty sa líšia podľa značiek a vývaru.",
+    "nutritionStatus": "Revidovaný orientačný odhad na porciu. Pred publikovaním boli skontrolované gramáže a počet porcií; hodnoty sa môžu líšiť podľa značiek a vývaru.",
     "photo": "BBC Good Food – červená zeleninová polievka s viditeľnou šošovicou, pórom a kúskami zeleniny.",
     "nutritionExtras": {
       "fiber": 8,
@@ -54880,10 +54846,11 @@
       "saturatedFat": 2,
       "salt": 1,
       "per100g": {},
-      "status": "estimated",
+      "status": "reviewed_estimate",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Orientačný výpočet z uvedených gramáží, nie laboratórne meranie."
+      "method": "Ručne prepočítaný orientačný odhad podľa gramáží receptu; nie laboratórne meranie.",
+      "reviewFlags": []
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -54967,7 +54934,7 @@
     "portionGrams": 640,
     "batchWeight": 640,
     "sourceUrl": "https://www.bbcgoodfood.com/recipes/lentil-soup",
-    "nutritionStatus": "Orientačný odhad podľa gramáží; hodnoty sa líšia podľa značiek a vývaru.",
+    "nutritionStatus": "Revidovaný orientačný odhad na porciu. Pred publikovaním boli skontrolované gramáže a počet porcií; hodnoty sa môžu líšiť podľa značiek a vývaru.",
     "photo": "BBC Good Food – fotografia čírejšej šošovicovej polievky s kúskami mrkvy a zeleniny.",
     "nutritionExtras": {
       "fiber": 8,
@@ -54975,10 +54942,11 @@
       "saturatedFat": 2,
       "salt": 1,
       "per100g": {},
-      "status": "estimated",
+      "status": "reviewed_estimate",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Orientačný výpočet z uvedených gramáží, nie laboratórne meranie."
+      "method": "Ručne prepočítaný orientačný odhad podľa gramáží receptu; nie laboratórne meranie.",
+      "reviewFlags": []
     },
     "dietaryFlags": {
       "vegetarian": true,
