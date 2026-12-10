@@ -52730,5 +52730,1206 @@
     "variations": "Pre slávnostnejšiu verziu pridaj do náplne 5 g nasekaných pistácií na vrch; zvýši to energiu približne o 5 kcal na kus. Med môžeš nahradiť rovnakým množstvom javorového sirupu.",
     "storage": "Najlepšie sú v deň pečenia. V uzavretej nádobe v chladničke vydržia 1–2 dni; pred podávaním ich nechaj krátko povoliť pri izbovej teplote.",
     "isPublic": true
+  },
+  {
+    "id": "rocket-pear-blue-toast",
+    "name": "Toast s hruškou, rukolou a modrým syrom",
+    "kcal": 315,
+    "p": 13,
+    "c": 36,
+    "f": 13,
+    "time": 15,
+    "tag": "Sladko-slané",
+    "cats": [
+      "Breakfast",
+      "Lunch",
+      "Single Serve",
+      "Vegetarian"
+    ],
+    "img": "https://slimmingviolet.com/wp-content/uploads/2024/07/pear-and-blue-cheese-toast.png",
+    "desc": "Chrumkavý toast s jemným krémovým syrom, sladkou hruškou, výrazným modrým syrom a korenistou rukolou.",
+    "ingredients": [
+      [
+        "Celozrnný kváskový chlieb",
+        "60 g"
+      ],
+      [
+        "Ľahký cream cheese",
+        "35 g"
+      ],
+      [
+        "Hruška",
+        "70 g"
+      ],
+      [
+        "Modrý syr",
+        "18 g"
+      ],
+      [
+        "Rukola",
+        "20 g"
+      ],
+      [
+        "Med",
+        "4 g"
+      ],
+      [
+        "Vlašské orechy",
+        "5 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ],
+      [
+        "Čierne korenie",
+        "1 štipka"
+      ]
+    ],
+    "steps": [
+      "Chlieb opeč v hriankovači alebo na suchej panvici z oboch strán, kým nebude povrch zlatistý a stred ešte pružný.",
+      "Hrušku umy, odstráň jadrovník a nakrájaj na tenké plátky. Pokvapkaj ju citrónovou šťavou, aby nestmavla.",
+      "Vlašské orechy nasucho krátko opeč na malej panvici 1–2 minúty, len kým sa rozvoňajú. Presyp ich na tanier, aby sa ďalej nepražili.",
+      "Opečený chlieb natri cream cheese. Rozlož hrušku, rozdrob modrý syr a pridaj suchú, umytú rukolu.",
+      "Pokvapkaj malým množstvom medu, pridaj orechy a čerstvo mleté čierne korenie. Podávaj ihneď, aby rukola nezvädla."
+    ],
+    "source": "SAVOR – vlastná odľahčená adaptácia klasickej kombinácie hrušky, rukoly a modrého syra.",
+    "yieldCount": 1,
+    "yieldUnit": "toastu",
+    "portionGrams": 217,
+    "batchWeight": 217,
+    "sourceUrl": "https://www.latimes.com/recipe/arugula-and-pear-salad",
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických nutričných hodnôt.",
+    "photo": "Slimming Violet – fotografia toastu s hruškou, rukolou a modrým syrom; vizuálne zodpovedá receptu.",
+    "nutritionExtras": {
+      "fiber": 5.2,
+      "sugars": 12,
+      "saturatedFat": 4.2,
+      "salt": 0.85,
+      "per100g": {},
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z gramáží chleba, syra, ovocia, orechov a medu; hodnoty sa líšia podľa značky syra a chleba."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje lepok, mlieko a orechy."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Sladká hruška vyvažuje slanosť modrého syra a rukola dodáva sviežu, jemne pikantnú chuť.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 5,
+    "tips": "Rukolu pridávaj až tesne pred podávaním. Ak je modrý syr veľmi výrazný, začni s 12 g a podľa chuti pridaj.",
+    "variations": "Hrušku môžeš krátko opiecť na suchej panvici. Orechy možno vynechať alebo nahradiť tekvicovými semienkami.",
+    "storage": "Najlepšie čerstvé; zostavený toast neskladuj."
+  },
+  {
+    "id": "peach-halloumi-rocket",
+    "name": "Rukolový šalát s grilovanou broskyňou a halloumi",
+    "kcal": 345,
+    "p": 17,
+    "c": 29,
+    "f": 17,
+    "time": 18,
+    "tag": "Fresh & Savoury",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Single Serve",
+      "Vegetarian"
+    ],
+    "img": "https://cdn.rohlik.cz/images/meals/large/recipe_1912_1775145743912_grilled-halloumi-and-peach-salad-with-arugula_9f7c5846.png",
+    "desc": "Teplá grilovaná broskyňa a halloumi na rukole s jemným balzamikovým dressingom a semienkami.",
+    "ingredients": [
+      [
+        "Rukola",
+        "55 g"
+      ],
+      [
+        "Broskyňa",
+        "120 g"
+      ],
+      [
+        "Halloumi",
+        "55 g"
+      ],
+      [
+        "Uhorka",
+        "60 g"
+      ],
+      [
+        "Tekvicové semienka",
+        "5 g"
+      ],
+      [
+        "Balzamikový ocot",
+        "8 ml"
+      ],
+      [
+        "Med",
+        "4 g"
+      ],
+      [
+        "Olivový olej",
+        "3 ml"
+      ],
+      [
+        "Čierne korenie",
+        "1 štipka"
+      ]
+    ],
+    "steps": [
+      "Rukolu opláchni a dôkladne osušíš. Uhorku nakrájaj na tenké polmesiačiky a rozlož ju do misky s rukolou.",
+      "Broskyňu rozdeľ na mesiačiky. Halloumi nakrájaj na plátky hrubé približne 7 mm a osušíš papierovou utierkou.",
+      "Rozohrej nepriľnavú grilovaciu panvicu. Broskyňu opekaj nasucho približne 1–2 minúty z každej strany, kým sa objavia zlaté pásiky, ale dužina sa nerozpadáva.",
+      "Na tej istej panvici opeč halloumi 1–2 minúty z každej strany do zlatista. Halloumi nepotrebuje ďalší olej.",
+      "Balzamikový ocot premiešaj s medom, olivovým olejom a korením. Zálievku rozdeľ na šalát až tesne pred podávaním.",
+      "Na rukolu poukladaj teplú broskyňu a halloumi, posyp tekvicovými semienkami a ihneď podávaj."
+    ],
+    "source": "SAVOR – vlastná adaptácia grilovaného halloumi a broskyňového šalátu.",
+    "yieldCount": 1,
+    "yieldUnit": "miska",
+    "portionGrams": 310,
+    "batchWeight": 310,
+    "sourceUrl": "https://www.rohlik.cz/1436209-salat-party-mix-baleni",
+    "nutritionStatus": "Orientačný výpočet z gramáží; halloumi a dressing sa líšia podľa výrobcu.",
+    "photo": "Rohlík – fotografia grilovaného halloumi s broskyňou a rukolou.",
+    "nutritionExtras": {
+      "fiber": 4.5,
+      "sugars": 17,
+      "saturatedFat": 7.5,
+      "salt": 1.7,
+      "per100g": {},
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad podľa bežných hodnôt halloumi, broskyne, rukoly, semienok a oleja."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a sezamové/tekvicové semienka podľa prípadnej kontaminácie."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Kombinácia teplého syra, sladkého ovocia a pikantnej rukoly vytvára šalát, ktorý funguje aj ako samostatný obed.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 8,
+    "tips": "Halloumi opekaj na dobre rozohriatej panvici bez oleja. Broskyňa má byť pevná a zrelá, nie prezretá.",
+    "variations": "Broskyňu možno nahradiť nektárinkou. Pre viac bielkovín pridaj 50 g grilovaného kuracieho mäsa a uprav makrá.",
+    "storage": "Zložky skladuj oddelene v chladničke; šalát zmiešaj až pred jedlom."
+  },
+  {
+    "id": "lemon-ricotta-rocket-pasta",
+    "name": "Citrónové ricottové cestoviny s rukolou",
+    "kcal": 389,
+    "p": 17,
+    "c": 57,
+    "f": 10,
+    "time": 20,
+    "tag": "Italian",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Single Serve",
+      "Vegetarian"
+    ],
+    "img": "https://www.oliveandmango.com/images/uploads/2021_04_13_lemon_ricotta_pasta_with_arugula_1.jpg",
+    "desc": "Krémové cestoviny s ricottou, citrónom, parmezánom a čerstvou rukolou.",
+    "ingredients": [
+      [
+        "Suché rigatoni alebo penne",
+        "65 g"
+      ],
+      [
+        "Ricotta",
+        "45 g"
+      ],
+      [
+        "Rukola",
+        "30 g"
+      ],
+      [
+        "Parmezán",
+        "8 g"
+      ],
+      [
+        "Citrónová šťava",
+        "10 ml"
+      ],
+      [
+        "Citrónová kôra",
+        "1 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Voda z cestovín",
+        "35 ml"
+      ],
+      [
+        "Čierne korenie",
+        "1 štipka"
+      ],
+      [
+        "Soľ",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Vo väčšom hrnci priveď do varu osolenú vodu. Cestoviny uvar podľa obalu na al dente; pred scedením odober približne 50 ml vody z varenia.",
+      "Kým sa cestoviny varia, ricottu premiešaj s citrónovou šťavou, jemne nastrúhanou kôrou, pretlačeným cesnakom a čiernym korením.",
+      "Do panvice daj ricottovú zmes a 35 ml horúcej vody z cestovín. Na miernom ohni miešaj, kým vznikne hladká krémová omáčka. Nevar prudko, aby sa ricotta nezrazila.",
+      "Pridaj scedené cestoviny a premiešaj. Ak je omáčka príliš hustá, pridaj po lyžiciach ďalšiu vodu z cestovín.",
+      "Panvicu odstav z ohňa. Vmiešaj parmezán a rukolu; rukola má iba mierne zvädnúť, nie sa úplne rozvariť.",
+      "Ochutnaj, podľa potreby dosoľ a podávaj ihneď s trochou citrónovej kôry."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia Lemon Ricotta Pasta with Arugula.",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 250,
+    "batchWeight": 250,
+    "sourceUrl": "https://www.oliveandmango.com/lemon-ricotta-pasta-with-arugula/",
+    "nutritionStatus": "Orientačný výpočet z gramáží; závisí od typu cestovín a ricotty.",
+    "photo": "Olive & Mango – fotografia citrónových ricottových cestovín s rukolou.",
+    "nutritionExtras": {
+      "fiber": 4.2,
+      "sugars": 3.5,
+      "saturatedFat": 4.5,
+      "salt": 0.9,
+      "per100g": {},
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z množstva suchých cestovín, ricotty a parmezánu; skontroluj hodnoty konkrétnej ricotty."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje lepok a mlieko."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Ricotta sa zmení na jemnú omáčku vďaka škrobovej vode z cestovín. Rukola dodá sviežosť a citrón odľahčí krémovosť.",
+    "difficulty": "Jednoduché",
+    "prepTime": 5,
+    "cookTime": 15,
+    "tips": "Omáčku nepriveď do prudkého varu. Vodu z cestovín pridávaj postupne, pretože jej potrebné množstvo závisí od ricotty.",
+    "variations": "Pre výraznejšiu chuť pridaj chilli vločky. Rukolu možno čiastočne nahradiť baby špenátom.",
+    "storage": "Najlepšie čerstvé. Zvyšok uchovaj v chladničke do 24 hodín a pri ohrievaní pridaj trochu vody."
+  },
+  {
+    "id": "beet-goat-cheese-rocket-couscous",
+    "name": "Kuskus s pečenou cviklou, kozím syrom a rukolou",
+    "kcal": 372,
+    "p": 15,
+    "c": 49,
+    "f": 13,
+    "time": 25,
+    "tag": "Mediterranean",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Single Serve",
+      "Vegetarian"
+    ],
+    "img": "https://brendakookt.nl/app/uploads/2023/01/Couscous-met-geroosterde-biet-en-geitenkaas-4.jpg",
+    "desc": "Zemitá sladkosť pečenej cvikly, krémový kozí syr, rukola a chrumkavé oriešky v jednej miske.",
+    "ingredients": [
+      [
+        "Kuskus suchý",
+        "55 g"
+      ],
+      [
+        "Uvarená cvikla",
+        "100 g"
+      ],
+      [
+        "Rukola",
+        "25 g"
+      ],
+      [
+        "Čerstvý kozí syr",
+        "35 g"
+      ],
+      [
+        "Vlašské orechy",
+        "6 g"
+      ],
+      [
+        "Zeleninový vývar",
+        "65 ml"
+      ],
+      [
+        "Citrónová šťava",
+        "8 ml"
+      ],
+      [
+        "Dijonská horčica",
+        "4 g"
+      ],
+      [
+        "Med",
+        "4 g"
+      ],
+      [
+        "Olivový olej",
+        "3 ml"
+      ]
+    ],
+    "steps": [
+      "Kuskus nasyp do misky, zalej vriacim zeleninovým vývarom, prikry a nechaj 5–7 minút napučať. Potom ho prekypri vidličkou.",
+      "Ak používaš predvarenú cviklu, nakrájaj ju na mesiačiky a krátko opeč na suchej panvici alebo v rúre pri 200 °C približne 8–10 minút, aby sa na povrchu mierne skaramelizovala.",
+      "V malej miske vyšľahaj citrónovú šťavu, horčicu, med a olivový olej. Ochutnaj; dressing má byť kyslastý s jemne sladkým záverom.",
+      "Do kuskusu vmiešaj polovicu dressingu. Pridaj cviklu a rukolu, zľahka premiešaj, aby sa listy nepolámali.",
+      "Navrch rozdrob kozí syr a posyp nahrubo nasekanými orechmi. Pokvapkaj zvyšným dressingom a podávaj."
+    ],
+    "source": "SAVOR – vlastná adaptácia kuskusu s pečenou cviklou a kozím syrom.",
+    "yieldCount": 1,
+    "yieldUnit": "miska",
+    "portionGrams": 305,
+    "batchWeight": 305,
+    "sourceUrl": "https://brendakookt.nl/recepten/couscous-met-rode-biet-en-geitenkaas/",
+    "nutritionStatus": "Orientačný výpočet z gramáží; závisí od typu kozieho syra a vývaru.",
+    "photo": "Brenda Kookt – fotografia kuskusu s pečenou cviklou a kozím syrom.",
+    "nutritionExtras": {
+      "fiber": 7.1,
+      "sugars": 13,
+      "saturatedFat": 4.1,
+      "salt": 1.1,
+      "per100g": {},
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z kuskusu, cvikly, kozieho syra, orechov a dressingových surovín."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje lepok, mlieko a orechy."
+    },
+    "isMealPrep": true,
+    "isSingleServe": true,
+    "about": "Miska kombinuje sladkastú cviklu s kyslastým dressingom a výrazným kozím syrom. Rukola vyrovná sladkosť a dodá sviežu chuť.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 15,
+    "tips": "Cviklu pred pridaním nechaj mierne vychladnúť, aby rukola úplne nezvädla. Ak je kozí syr slaný, dressing dosoľ až na konci.",
+    "variations": "Orechy vymeň za tekvicové semienka. Pre viac bielkovín pridaj 50 g cíceru.",
+    "storage": "V uzavretej nádobe v chladničke do 2 dní; rukolu je lepšie pridať až pred podávaním."
+  },
+  {
+    "id": "crispy-smashed-potatoes-yogurt",
+    "name": "Chrumkavé rozpučené zemiaky s cesnakovým jogurtom",
+    "kcal": 326,
+    "p": 12,
+    "c": 49,
+    "f": 9,
+    "time": 45,
+    "tag": "Comfort Food",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Side Dish",
+      "Single Serve",
+      "Vegetarian"
+    ],
+    "img": "https://soomfoods.com/cdn/shop/articles/Blog_Post_Template_13_1600x.jpg?v=1745339555",
+    "desc": "Zemiaky s chrumkavými okrajmi, parmezánom a sviežim cesnakovým jogurtovým dipom.",
+    "ingredients": [
+      [
+        "Malé zemiaky",
+        "220 g"
+      ],
+      [
+        "Biely grécky jogurt 2 %",
+        "80 g"
+      ],
+      [
+        "Parmezán",
+        "8 g"
+      ],
+      [
+        "Olivový olej",
+        "4 ml"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ],
+      [
+        "Pažítka",
+        "4 g"
+      ],
+      [
+        "Údená paprika",
+        "1 g"
+      ],
+      [
+        "Soľ",
+        "1 g"
+      ],
+      [
+        "Čierne korenie",
+        "1 štipka"
+      ]
+    ],
+    "steps": [
+      "Zemiaky dôkladne umy. Vlož ich do hrnca, zalej studenou vodou, osoľ a priveď do varu. Varte 15–20 minút podľa veľkosti, kým do stredu ľahko vojde nôž.",
+      "Rúru predhrej na 220 °C horný/dolný ohrev alebo 200 °C teplovzduch. Zemiaky sceď a nechaj 5 minút odpariť paru; suchší povrch sa lepšie opečie.",
+      "Rozlož ich na plech s papierom na pečenie. Dnom pohára alebo zemiakovým pučidlom každý zemiak jemne stlač na hrúbku približne 1,5 cm. Nerozpuč ich na kašu.",
+      "Potri ich odmeraným olivovým olejom, osoľ, okoreň a posyp údenou paprikou. Peč 20–25 minút, kým okraje nebudú tmavozlaté a chrumkavé.",
+      "Jogurt premiešaj s pretlačeným cesnakom, citrónovou šťavou, pažítkou a štipkou soli. Nechaj ho aspoň 5 minút postáť, aby sa chute spojili.",
+      "Horúce zemiaky posyp najemno nastrúhaným parmezánom. Podávaj s jogurtovým dipom bokom, aby zemiaky zostali chrumkavé."
+    ],
+    "source": "SAVOR – odľahčená adaptácia crispy smashed potatoes s jogurtovým dipom.",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 330,
+    "batchWeight": 330,
+    "sourceUrl": "https://soomfoods.com/blogs/recipes/smashed-potatoes-with-garlic-yogurt-tahini-dip",
+    "nutritionStatus": "Orientačný výpočet z gramáží; presné hodnoty závisia od zemiakov a jogurtu.",
+    "photo": "Soom Foods – fotografia chrumkavých rozpučených zemiakov s jogurtovým dipom.",
+    "nutritionExtras": {
+      "fiber": 5.4,
+      "sugars": 4.5,
+      "saturatedFat": 2.4,
+      "salt": 1.1,
+      "per100g": {},
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad podľa gramáží zemiakov, jogurtu, parmezánu a oleja."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Predvarenie zabezpečí mäkký stred, rozpučenie vytvorí veľkú plochu na opečenie a vysoká teplota dodá chrumkavé okraje.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 35,
+    "tips": "Zemiaky po uvarení dobre osušíš a pred pečením nechaj uniknúť paru. Nepridávaj jogurtový dip na plech – zemiaky by zmäkli.",
+    "variations": "Parmezán môžeš nahradiť lahôdkovým droždím. Do dipu sa hodí kôpor alebo pažítka.",
+    "storage": "Zemiaky skladuj oddelene od dipu v chladničke do 2 dní. Znovu ich rozohrej v rúre alebo teplovzdušnej fritéze."
+  },
+  {
+    "id": "loaded-cottage-baked-potato",
+    "name": "Loaded baked potato s cottage cheese a pažítkou",
+    "kcal": 319,
+    "p": 22,
+    "c": 49,
+    "f": 4,
+    "time": 55,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Single Serve",
+      "High Protein",
+      "Vegetarian"
+    ],
+    "img": "https://cdn.galleries.smcloud.net/t/galleries/gf-y7Bs-LBGs-G7Pn_pieczone-ziemniaki-z-serkiem-wiejskim-994x828.jpg",
+    "desc": "Veľký pečený zemiak s krémovým cottage cheese, pažítkou a jarnou cibuľkou.",
+    "ingredients": [
+      [
+        "Veľký zemiak",
+        "250 g"
+      ],
+      [
+        "Cottage cheese light",
+        "100 g"
+      ],
+      [
+        "Biely grécky jogurt 2 %",
+        "25 g"
+      ],
+      [
+        "Jarná cibuľka",
+        "12 g"
+      ],
+      [
+        "Pažítka",
+        "4 g"
+      ],
+      [
+        "Údená paprika",
+        "1 g"
+      ],
+      [
+        "Čierne korenie",
+        "1 štipka"
+      ],
+      [
+        "Soľ",
+        "1 g"
+      ],
+      [
+        "Citrónová šťava",
+        "3 ml"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 200 °C horný/dolný ohrev. Zemiak umy, dôkladne osuší a na niekoľkých miestach prepichni vidličkou.",
+      "Polož ho priamo na rošt alebo na plech a peč 45–55 minút podľa veľkosti. Hotový zemiak má byť mäkký až do stredu; špajľa musí prejsť bez odporu.",
+      "Medzitým cottage cheese premiešaj s jogurtom, citrónovou šťavou, korením a údenou paprikou. Ak chceš hladšiu náplň, krátko ju rozmixuj, ale nie je to nutné.",
+      "Jarnú cibuľku nakrájaj nadrobno a pažítku nasekaj. Časť odlož na ozdobu a zvyšok vmiešaj do cottage zmesi.",
+      "Upečený zemiak pozdĺžne narež, jemne roztvor a vnútro zľahka načechraj vidličkou. Dávaj pozor, aby sa šupka neroztrhla.",
+      "Naplň cottage zmesou, posyp zvyšnou cibuľkou a pažítkou. Podávaj ihneď, kým je zemiak horúci."
+    ],
+    "source": "SAVOR – vlastná odľahčená adaptácia baked potato s cottage cheese.",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 397,
+    "batchWeight": 397,
+    "sourceUrl": "https://beszamel.se.pl/przepisy/dania-glowne-miesne/pieczone-ziemniaki-podaje-z-tym-serkiem-wygladaja-efektownie-i-smakuja-znakomicie-re-VmG1-qh7x-XmFr.html",
+    "nutritionStatus": "Orientačný výpočet z gramáží; hodnoty cottage cheese sa líšia podľa značky.",
+    "photo": "Beszamel – fotografia pečených zemiakov plnených cottage cheese a pažítkou.",
+    "nutritionExtras": {
+      "fiber": 5.5,
+      "sugars": 5.1,
+      "saturatedFat": 1.2,
+      "salt": 1.4,
+      "per100g": {},
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad podľa zemiakov, light cottage cheese a jogurtu."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Jednoduchý sýty obed, v ktorom cottage cheese zvýši obsah bielkovín bez potreby veľkého množstva syra alebo masla.",
+    "difficulty": "Jednoduché",
+    "prepTime": 5,
+    "cookTime": 50,
+    "tips": "Vyber zemiak podobnej veľkosti, aby sa upiekol rovnomerne. Ak máš málo času, zemiak môžeš najprv predvariť 8 minút, ale pečenie bude stále potrebné na suchú šupku.",
+    "variations": "Do náplne pridaj nakrájanú kyslú uhorku alebo trochu chrenu. Pre pikantnú verziu použi chilli vločky.",
+    "storage": "Zemiak a náplň skladuj oddelene v chladničke do 2 dní."
+  },
+  {
+    "id": "crispy-potato-tacos",
+    "name": "Chrumkavé zemiakové tacos s limetkovým jogurtom",
+    "kcal": 382,
+    "p": 12,
+    "c": 58,
+    "f": 11,
+    "time": 35,
+    "tag": "Mexican Inspired",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Single Serve",
+      "Vegetarian"
+    ],
+    "img": "https://www.chilipeppermadness.com/wp-content/uploads/2023/11/Tacos-de-Papa-Recipe2.jpg",
+    "desc": "Tortilly plnené korenenými zemiakmi, sviežou zeleninou, jogurtovým dipom a limetkou.",
+    "ingredients": [
+      [
+        "Malé kukuričné tortilly",
+        "2 ks (50 g)"
+      ],
+      [
+        "Zemiaky",
+        "150 g"
+      ],
+      [
+        "Biely grécky jogurt 2 %",
+        "45 g"
+      ],
+      [
+        "Paradajka",
+        "50 g"
+      ],
+      [
+        "Reďkovka",
+        "25 g"
+      ],
+      [
+        "Jarná cibuľka",
+        "10 g"
+      ],
+      [
+        "Limetková šťava",
+        "8 ml"
+      ],
+      [
+        "Olivový olej",
+        "4 ml"
+      ],
+      [
+        "Mletá rasca",
+        "1 g"
+      ],
+      [
+        "Údená paprika",
+        "1 g"
+      ],
+      [
+        "Soľ",
+        "1 g"
+      ],
+      [
+        "Koriander čerstvý",
+        "3 g"
+      ]
+    ],
+    "steps": [
+      "Zemiaky ošúp alebo dôkladne umy a nakrájaj na malé kocky približne 1 cm. Vlož ich do vriacej osolenej vody a var 7–9 minút, aby zmäkli, ale nerozpadávali sa.",
+      "Zemiaky sceď a nechaj krátko odpariť. Premiešaj ich s olejom, rascou, údenou paprikou a štipkou soli.",
+      "Rozlož ich na plech a peč pri 220 °C približne 18–22 minút, v polovici ich obráť. Majú byť zlatisté a na okrajoch chrumkavé.",
+      "Jogurt premiešaj s limetkovou šťavou a trochou soli. Paradajku a reďkovku nakrájaj na malé kúsky, jarnú cibuľku nasekaj.",
+      "Tortilly zohrej na suchej panvici približne 20–30 sekúnd z každej strany, aby zmäkli a získali jemné opečené bodky.",
+      "Do každej tortilly rozdeľ zemiaky, pridaj zeleninu, jogurtový dip a koriander. Podávaj s limetkou."
+    ],
+    "source": "SAVOR – ľahšia pečená adaptácia tacos de papa.",
+    "yieldCount": 1,
+    "yieldUnit": "porcie (2 tacos)",
+    "portionGrams": 345,
+    "batchWeight": 345,
+    "sourceUrl": "https://www.chilipeppermadness.com/recipes/tacos-de-papa/",
+    "nutritionStatus": "Orientačný výpočet z gramáží; závisí od veľkosti a značky tortíl.",
+    "photo": "Chili Pepper Madness – fotografia tacos de papa so zemiakovou náplňou.",
+    "nutritionExtras": {
+      "fiber": 7,
+      "sugars": 5.5,
+      "saturatedFat": 1.6,
+      "salt": 1.2,
+      "per100g": {},
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z kukuričných tortíl, zemiakov, jogurtu a zeleniny."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; skontroluj zloženie tortíl."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Zemiaková náplň je upečená namiesto vyprážanej. Limetkový jogurt a čerstvá zelenina vyvažujú korenisté zemiaky.",
+    "difficulty": "Jednoduché",
+    "prepTime": 12,
+    "cookTime": 23,
+    "tips": "Zemiaky pred pečením dobre sceď a nechaj odpariť; mokré kocky by sa skôr dusili než piekli. Tortilly zohrievaj až tesne pred plnením.",
+    "variations": "Pridaj čiernu fazuľu alebo kukuricu. Pre pikantnejšiu verziu vmiešaj do jogurtu trochu chipotle alebo chilli.",
+    "storage": "Náplň a zeleninu skladuj oddelene v chladničke do 2 dní; tortilly zostav až pred jedlom."
+  },
+  {
+    "id": "creamy-tomato-spinach-gnocchi",
+    "name": "Krémové paradajkové gnocchi so špenátom",
+    "kcal": 398,
+    "p": 14,
+    "c": 61,
+    "f": 11,
+    "time": 20,
+    "tag": "Italian",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Single Serve",
+      "Vegetarian"
+    ],
+    "img": "https://delicesdujour.com/assets/images/1739809329507-k589d65q.webp",
+    "desc": "Mäkké zemiakové gnocchi v paradajkovo-krémovej omáčke so špenátom a parmezánom.",
+    "ingredients": [
+      [
+        "Zemiakové gnocchi",
+        "150 g"
+      ],
+      [
+        "Passata",
+        "100 g"
+      ],
+      [
+        "Biely grécky jogurt 2 %",
+        "35 g"
+      ],
+      [
+        "Baby špenát",
+        "35 g"
+      ],
+      [
+        "Parmezán",
+        "10 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Olivový olej",
+        "3 ml"
+      ],
+      [
+        "Sušené oregano",
+        "1 g"
+      ],
+      [
+        "Čierne korenie",
+        "1 štipka"
+      ],
+      [
+        "Soľ",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Na nepriľnavej panvici zohrej olivový olej a pridaj nadrobno nasekaný cesnak. Opekaj približne 20–30 sekúnd, len kým sa rozvonia; nesmie zhnednúť.",
+      "Prilej passatu, pridaj oregano, soľ a korenie. Na miernom ohni nechaj omáčku prebublávať 4–5 minút, aby sa mierne zahustila.",
+      "Gnocchi uvar podľa návodu na obale. Čerstvé alebo chladené gnocchi bývajú hotové rýchlo; vyber ich, keď vyplávajú, ak to výrobca uvádza.",
+      "Gnocchi sceď a vlož do paradajkovej omáčky. Premiešaj a nechaj 1 minútu spolu prehriať.",
+      "Panvicu odstav z ohňa a nechaj omáčku 30–60 sekúnd mierne vychladnúť. Jogurt najprv rozmiešaj s lyžicou horúcej omáčky a až potom ho vmiešaj do panvice, aby sa nezrazil.",
+      "Pridaj špenát a miešaj, kým práve zvädne. Dokonči parmezánom a podávaj."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia krémových paradajkových gnocchi so špenátom.",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 340,
+    "batchWeight": 340,
+    "sourceUrl": "https://delicesdujour.com/recipes/gnocchi-creme-epinards",
+    "nutritionStatus": "Orientačný výpočet z gramáží; gnocchi sa výrazne líšia podľa zloženia.",
+    "photo": "Délices du Jour – fotografia krémových paradajkovo-špenátových gnocchi.",
+    "nutritionExtras": {
+      "fiber": 5.1,
+      "sugars": 8.2,
+      "saturatedFat": 3.2,
+      "salt": 1.5,
+      "per100g": {},
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z balených gnocchi, passaty, jogurtu a parmezánu."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a prípadne lepok podľa gnocchi."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Jogurt sa vmiešava mimo priameho varu, aby omáčka zostala hladká. Špenát pridaj až na konci, aby nestratil farbu.",
+    "difficulty": "Jednoduché",
+    "prepTime": 5,
+    "cookTime": 15,
+    "tips": "Skontroluj zloženie gnocchi a ich dobu varenia. Jogurt nikdy nepridávaj do prudko vriacej omáčky.",
+    "variations": "Pridaj sušené paradajky alebo chilli. Pre viac bielkovín použi cottage cheese rozmixovaný do hladka namiesto časti jogurtu.",
+    "storage": "V chladničke v uzavretej nádobe do 2 dní; pri ohrievaní pridaj 1–2 lyžice vody."
+  },
+  {
+    "id": "spanish-potato-tortilla-single",
+    "name": "Španielska zemiaková tortilla s cibuľkou",
+    "kcal": 352,
+    "p": 20,
+    "c": 37,
+    "f": 13,
+    "time": 30,
+    "tag": "Spanish",
+    "cats": [
+      "Breakfast",
+      "Lunch",
+      "Dinner",
+      "Single Serve",
+      "Vegetarian",
+      "High Protein"
+    ],
+    "img": "https://diarium.usal.es/andreaso/files/2015/11/pincho-de-tortilla-de-patatas.jpg",
+    "desc": "Jednoporčná španielska tortilla s tenkými plátkami zemiakov, cibuľkou a vajíčkami.",
+    "ingredients": [
+      [
+        "Zemiaky",
+        "150 g"
+      ],
+      [
+        "Vajcia (bez škrupiny)",
+        "100 g (2 ks)"
+      ],
+      [
+        "Cibuľa",
+        "35 g"
+      ],
+      [
+        "Olivový olej",
+        "5 ml"
+      ],
+      [
+        "Čerstvá petržlenová vňať",
+        "3 g"
+      ],
+      [
+        "Soľ",
+        "1 g"
+      ],
+      [
+        "Čierne korenie",
+        "1 štipka"
+      ]
+    ],
+    "steps": [
+      "Zemiaky ošúp a nakrájaj na tenké plátky približne 2–3 mm. Cibuľu nakrájaj na tenké polmesiačiky.",
+      "Na malej nepriľnavej panvici s priemerom približne 16–18 cm zohrej olej na miernom ohni. Pridaj zemiaky a cibuľu, osoľ a prikry pokrievkou.",
+      "Za občasného opatrného premiešania duste 10–12 minút. Zemiaky majú zmäknúť, nie sa prudko opekať; ak sa prichytávajú, pridaj 1 lyžicu vody.",
+      "Vajcia rozšľahaj so štipkou korenia a nasekanou petržlenovou vňaťou. Zmäknuté zemiaky nechaj minútu vychladnúť a potom ich vmiešaj do vajec.",
+      "Zmes nalej späť do panvice a zarovnaj povrch. Na nízkom až stredne nízkom ohni peč 4–6 minút, kým okraje spevnejú a spodok bude zlatistý.",
+      "Tortillu opatrne obráť pomocou taniera väčšieho než panvica: tanier polož na panvicu, pevne ho pridrž a otoč. Tortillu zosuň späť do panvice a dopeč ďalšie 2–3 minúty, aby sa vajce bezpečne prepieklo.",
+      "Nechaj 3 minúty odpočívať, potom nakrájaj. Stred má byť vláčny, ale nie surový."
+    ],
+    "source": "SAVOR – zmenšená a odľahčená adaptácia španielskej tortilly; technika vychádza z tradičného postupu.",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 294,
+    "batchWeight": 294,
+    "sourceUrl": "https://www.jamieoliver.com/recipes/eggs/spanish-tortilla/",
+    "nutritionStatus": "Orientačný výpočet z gramáží; olej a veľkosť vajec môžu hodnoty meniť.",
+    "photo": "Diarium – fotografia klasickej španielskej tortilly s viditeľnou zemiakovou vrstvou.",
+    "nutritionExtras": {
+      "fiber": 4.1,
+      "sugars": 3.2,
+      "saturatedFat": 3.1,
+      "salt": 1.2,
+      "per100g": {},
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad podľa surových zemiakov, vajec, cibule a odmeraného oleja."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje vajcia."
+    },
+    "isMealPrep": true,
+    "isSingleServe": true,
+    "about": "Tortilla je sýta aj bez veľkého množstva oleja. Menšia panvica pomôže udržať tvar a rovnomernú hrúbku.",
+    "difficulty": "Stredné",
+    "prepTime": 8,
+    "cookTime": 22,
+    "tips": "Použi nepriľnavú panvicu a nízky oheň. Pri obracaní použi suchý pevný tanier a kuchynské rukavice; panvica aj olej sú horúce.",
+    "variations": "Pridaj 30 g červenej papriky alebo čerstvú pažítku. Podávaj s rukolovým šalátom.",
+    "storage": "Po rýchlom vychladnutí uchovaj v chladničke do 24 hodín. Pred konzumáciou dôkladne vychlaď a zohrej."
+  },
+  {
+    "id": "potato-rosti-salmon-egg",
+    "name": "Zemiakové rösti s údeným lososom a vajíčkom",
+    "kcal": 385,
+    "p": 24,
+    "c": 34,
+    "f": 16,
+    "time": 30,
+    "tag": "Brunch",
+    "cats": [
+      "Breakfast",
+      "Lunch",
+      "Single Serve",
+      "High Protein"
+    ],
+    "img": "https://images.milkandmore.co.uk/image/upload/w_iw/f_auto/q_auto/v1677078357/Blog/Recipes/potato-rosti-with-smoked-salmon-and-poached-eggs/potato-rosti-with-smoked-salmon-and-poached-eggs.jpg",
+    "desc": "Chrumkavá zemiaková placka s údeným lososom, vajíčkom a sviežim jogurtovým krémom.",
+    "ingredients": [
+      [
+        "Zemiaky",
+        "160 g"
+      ],
+      [
+        "Údený losos",
+        "45 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Biely grécky jogurt 2 %",
+        "35 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ],
+      [
+        "Kôpor",
+        "2 g"
+      ],
+      [
+        "Olivový olej",
+        "4 ml"
+      ],
+      [
+        "Soľ",
+        "1 g"
+      ],
+      [
+        "Čierne korenie",
+        "1 štipka"
+      ]
+    ],
+    "steps": [
+      "Zemiaky ošúp a nastrúhaj nahrubo. Zabaľ ich do čistej utierky a dôkladne vyžmýkaj nad drezom; odstránenie vody je kľúčové pre chrumkavé rösti.",
+      "Nastrúhané zemiaky osoľ a okoreň. Nechaj 2 minúty postáť a ešte raz jemne vyžmýkaj, ak pustili ďalšiu tekutinu.",
+      "Na nepriľnavej panvici zohrej olej. Zemiaky rozlož do kruhu s hrúbkou približne 1 cm a pritlač obracačkou. Opekaj na stredne nízkom ohni 5–7 minút, kým spodok nie je zlatý.",
+      "Rösti opatrne obráť pomocou širokej obracačky alebo taniera a opeč druhú stranu ďalších 5–6 minút. Ak sa povrch rýchlo farbí, zníž teplotu, aby sa stred stihol prepiecť.",
+      "V malom hrnci priprav vajce na mäkko 6–7 minút od vloženia do vriacej vody, potom ho krátko schlaď a ošúp. Ak chceš úplne pevný žĺtok, var 9–10 minút.",
+      "Jogurt premiešaj s citrónovou šťavou, nasekaným kôprom a korením. Rösti polož na tanier, pridaj lososa, rozpolené vajce a jogurtový krém."
+    ],
+    "source": "SAVOR – odľahčená adaptácia zemiakového rösti s údeným lososom.",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 292,
+    "batchWeight": 292,
+    "sourceUrl": "https://www.milkandmore.co.uk/recipe/potato-rosti-with-smoked-salmon-and-poached-eggs",
+    "nutritionStatus": "Orientačný výpočet z gramáží; údený losos a olej majú značkové rozdiely.",
+    "photo": "Milk & More – fotografia rösti s údeným lososom a vajíčkom.",
+    "nutritionExtras": {
+      "fiber": 3.8,
+      "sugars": 2.8,
+      "saturatedFat": 3.1,
+      "salt": 2.1,
+      "per100g": {},
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad podľa zemiakov, vajca, lososa, jogurtu a oleja."
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje ryby, vajcia a mlieko."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Rösti je chrumkavé vďaka dôkladnému vytlačeniu vody zo zemiakov. Losos a vajce doplnia bielkoviny.",
+    "difficulty": "Stredné",
+    "prepTime": 12,
+    "cookTime": 18,
+    "tips": "Zemiaky musia byť naozaj suché. Placku neotáčaj, kým sa spodná kôrka nevytvorí a sama sa nezačne uvoľňovať od panvice.",
+    "variations": "Lososa vymeň za cottage cheese a reďkovku. K jogurtu sa hodí aj pažítka.",
+    "storage": "Rösti skladuj oddelene od lososa a jogurtu v chladničke do 24 hodín."
+  },
+  {
+    "id": "pistachio-semolina-raspberry",
+    "name": "Pistáciová krupicová kaša s malinami",
+    "kcal": 268,
+    "p": 12,
+    "c": 38,
+    "f": 8,
+    "time": 12,
+    "tag": "Breakfast Bowl",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "Vegetarian"
+    ],
+    "img": "https://cdn.forbes.cz/uploads/2026/03/krupicova-pistaciova-ovesna-kase-s-malinami-4-scaled.webp?r=eyJ3IjoyMDQ4LCJxIjo5MCwicyI6ImpwZyJ9",
+    "desc": "Jemná vanilkovo-pistáciová krupicová kaša s malinami a nasekanými pistáciami.",
+    "ingredients": [
+      [
+        "Pšeničná krupica",
+        "30 g"
+      ],
+      [
+        "Polotučné mlieko",
+        "180 ml"
+      ],
+      [
+        "Voda",
+        "40 ml"
+      ],
+      [
+        "Pistáciová pasta 100 %",
+        "8 g"
+      ],
+      [
+        "Biely grécky jogurt 2 %",
+        "35 g"
+      ],
+      [
+        "Maliny",
+        "45 g"
+      ],
+      [
+        "Nasekané pistácie",
+        "3 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "2 ml"
+      ],
+      [
+        "Soľ",
+        "1 štipka"
+      ]
+    ],
+    "steps": [
+      "Mlieko a vodu nalej do menšieho hrnca. Pridaj štipku soli a vanilku a zahrievaj na strednom ohni, kým sa na okrajoch nezačnú tvoriť malé bublinky; nenechaj zmes prudko vrieť.",
+      "Krupicu prisypávaj tenkým prúdom za stáleho šľahania metličkou. Zníž teplotu na minimum a miešaj 3–4 minúty, aby sa nevytvorili hrudky.",
+      "Keď kaša zhustne a začne pomaly bublať, odstav ju z ohňa. Vmiešaj pistáciovú pastu, kým sa rovnomerne nerozpustí.",
+      "Kašu nechaj 1 minútu postáť. Ak je príliš hustá, pridaj 1–2 lyžice teplého mlieka a premiešaj; po vychladnutí ešte zhustne.",
+      "Jogurt rozmiešaj do hladka a polož ho na kašu. Pridaj maliny a nasekané pistácie. Podávaj teplé."
+    ],
+    "source": "SAVOR – vlastná krupicová kaša s pistáciovou pastou; technika vychádza z klasickej mliečnej krupicovej kaše.",
+    "yieldCount": 1,
+    "yieldUnit": "miska",
+    "portionGrams": 343,
+    "batchWeight": 343,
+    "sourceUrl": "https://life.forbes.cz/proste-jidlo-pro-krale-pistaciova-krupicova-kase-s-malinami/",
+    "nutritionStatus": "Orientačný výpočet z gramáží; pistáciové pasty sa líšia podľa obsahu oleja a cukru.",
+    "photo": "Forbes Life – fotografia pistáciovej krupicovej kaše s malinami.",
+    "nutritionExtras": {
+      "fiber": 5.1,
+      "sugars": 15,
+      "saturatedFat": 2.3,
+      "salt": 0.25,
+      "per100g": {},
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z krupice, polotučného mlieka, pistáciovej pasty, jogurtu a ovocia."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje lepok, mlieko a pistácie."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Pistáciová pasta sa vmiešava až po odstavení, aby sa jej chuť zbytočne neprehrievala. Jogurt pridá sviežosť a bielkoviny.",
+    "difficulty": "Jednoduché",
+    "prepTime": 3,
+    "cookTime": 9,
+    "tips": "Krupicu syp pomaly a stále šľahaj. Ak sa predsa vytvoria hrudky, krátko kašu prešľahaj metličkou mimo ohňa.",
+    "variations": "Maliny vymeň za čučoriedky alebo višne. Pre výraznejšiu chuť pridaj trochu citrónovej kôry.",
+    "storage": "Najlepšia čerstvá. V chladničke vydrží do 24 hodín; pri ohrievaní pridaj mlieko a miešaj na miernom ohni."
+  },
+  {
+    "id": "apple-cinnamon-semolina",
+    "name": "Krupicová kaša s karamelizovaným jablkom a škoricou",
+    "kcal": 252,
+    "p": 11,
+    "c": 42,
+    "f": 5,
+    "time": 15,
+    "tag": "Breakfast Bowl",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "Single Serve",
+      "Vegetarian"
+    ],
+    "img": "https://ik.imagekit.io/mva6zbib7/prod/recipes/f01b2e5a-4fc4-4d7f-866b-48f6cded80a2/proteinova_krupicova_kase_s_jablky/proteinov%C3%A1_F0vRgZja7.png?tr=ar-4-3%2Cw-1200",
+    "desc": "Krémová vanilková krupicová kaša s teplým jablkom, škoricou a jemným jogurtovým zakončením.",
+    "ingredients": [
+      [
+        "Pšeničná krupica",
+        "30 g"
+      ],
+      [
+        "Polotučné mlieko",
+        "180 ml"
+      ],
+      [
+        "Voda",
+        "40 ml"
+      ],
+      [
+        "Jablko",
+        "100 g"
+      ],
+      [
+        "Biely grécky jogurt 2 %",
+        "35 g"
+      ],
+      [
+        "Javorový sirup",
+        "4 g"
+      ],
+      [
+        "Škorica",
+        "1 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "2 ml"
+      ],
+      [
+        "Citrónová šťava",
+        "3 ml"
+      ],
+      [
+        "Soľ",
+        "1 štipka"
+      ]
+    ],
+    "steps": [
+      "Jablko umy, odstráň jadrovník a nakrájaj na malé kocky približne 1 cm. Premiešaj ich s citrónovou šťavou a polovicou škorice.",
+      "Na malej nepriľnavej panvici zohrej jablko s 1 lyžicou vody a javorovým sirupom. Prikry a dus 3–4 minúty, kým zmäkne, ale drží tvar. Odkry a nechaj tekutinu odpariť, aby sa okraje jemne skaramelizovali.",
+      "V druhom hrnci zohrej mlieko s vodou, vanilkou a štipkou soli takmer po bod varu. Krupicu prisypávaj pomaly za stáleho šľahania.",
+      "Na nízkom ohni miešaj 3–4 minúty, kým kaša zhustne a krupica zmäkne. Odstav a nechaj minútu postáť.",
+      "Kašu prelož do misky, pridaj jogurt a teplé jablká. Posyp zvyšnou škoricou a podávaj."
+    ],
+    "source": "SAVOR – vlastná adaptácia klasickej jablkovo-škoricovej krupicovej kaše.",
+    "yieldCount": 1,
+    "yieldUnit": "miska",
+    "portionGrams": 395,
+    "batchWeight": 395,
+    "sourceUrl": "https://nagram.cz/recepty/fit-proteinova-krupicova-kase-s-jablky",
+    "nutritionStatus": "Orientačný výpočet z gramáží; závisí od mlieka, jogurtu a sladkosti jablka.",
+    "photo": "NaGram – fotografia krupicovej kaše s jablkami a škoricou.",
+    "nutritionExtras": {
+      "fiber": 4.2,
+      "sugars": 17,
+      "saturatedFat": 2.1,
+      "salt": 0.25,
+      "per100g": {},
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z krupice, mlieka, jablka, jogurtu a javorového sirupu."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje lepok a mlieko."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Jablko sa dusí samostatne, aby sa nerozvarilo v kaši a zachovalo si kúsky aj prirodzenú sladkosť.",
+    "difficulty": "Jednoduché",
+    "prepTime": 5,
+    "cookTime": 10,
+    "tips": "Ak chceš výraznejšie karamelové tóny, nechaj po odokrytí vodu z jablka odpariť a miešaj len krátko, aby sa cukry nepripálili.",
+    "variations": "Pridaj 5 g nasekaných pekanových orechov alebo štipku kardamómu; makrá sa zmenia.",
+    "storage": "Najlepšia čerstvá. V chladničke do 24 hodín; pri ohrievaní pridaj trochu mlieka."
   }
 ]
