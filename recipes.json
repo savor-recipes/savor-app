@@ -57006,5 +57006,118 @@
     "tips": "Kešu treba pred mixovaním zmäkčiť; omáčka bude hladšia. Vodu z cestovín pridávaj postupne, aby sa krém nezriedil príliš.",
     "variations": "Pre výraznejšiu chuť môžeš pridať tymian alebo petržlenovú vňať; ak zmeníš množstvo parmezánu alebo cottage syra, znovu prepočítaj makrá.",
     "storage": "Najlepšie chutia čerstvé. Zvyšok rýchlo schlaď, uchovaj v uzavretej nádobe v chladničke do 24 hodín a pri ohrievaní pridaj trochu vody."
+  },
+  {
+    "id": "savor-light-cashew-chicken",
+    "name": "Light cashew chicken s jazmínovou ryžou",
+    "kcal": 424,
+    "p": 36.6,
+    "c": 48.7,
+    "f": 9.4,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Creative Meals",
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Single Serve"
+    ],
+    "img": "https://images.pexels.com/photos/3763792/pexels-photo-3763792.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Ľahšia verzia obľúbeného cashew chicken: kuracie prsia, kešu, brokolica a paprika v jemne sladko-slanom cesnakovo-zázvorovom hoisin náleve, podávané s jazmínovou ryžou.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "120 g"
+      ],
+      [
+        "Jazmínová ryža, suchá",
+        "35 g"
+      ],
+      [
+        "Kešu orechy, nesolené",
+        "12 g"
+      ],
+      [
+        "Brokolica",
+        "100 g"
+      ],
+      [
+        "Červená paprika",
+        "70 g"
+      ],
+      [
+        "Sójová omáčka",
+        "10 ml"
+      ],
+      [
+        "Hoisin omáčka",
+        "8 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Čerstvý zázvor",
+        "3 g"
+      ],
+      [
+        "Voda do omáčky",
+        "20 ml"
+      ]
+    ],
+    "steps": [
+      "Ryžu prepláchni a uvar podľa návodu na obale. V recepte je uvedená suchá hmotnosť ryže.",
+      "Kuracie prsia osušíš a nakrájaj na menšie rovnomerné kúsky. Na dobre rozohriatej nepriľnavej panvici ich opeč bez oleja, kým sa zatiahnu a takmer úplne prepečú.",
+      "Brokolicu rozdeľ na malé ružičky a papriku nakrájaj na kúsky. Pridaj ich ku kuraciemu mäsu, podlej 1–2 lyžicami vody, prikry a krátko podus, aby brokolica zmäkla, ale zostala mierne chrumkavá.",
+      "V miske premiešaj sójovú omáčku, hoisin, 20 ml vody, pretlačený cesnak a najemno nastrúhaný zázvor.",
+      "Omáčku vlej do panvice a premiešaj. Nechaj 1–2 minúty jemne prebublávať, aby sa obalila okolo mäsa a zeleniny. Ak je príliš hustá, pridaj trochu vody.",
+      "Kešu pridaj až na záver, krátko premiešaj a odstav. Podávaj s uvarenou jazmínovou ryžou."
+    ],
+    "source": "SAVOR – vlastná ľahšia úprava klasického cashew chicken",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 400,
+    "batchWeight": 400,
+    "sourceUrl": "https://www.pexels.com/photo/food-meal-in-white-ceramic-bowl-3763792/",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží a generických nutričných hodnôt. Presné hodnoty sa môžu líšiť podľa značky sójovej a hoisin omáčky.",
+    "photo": "Pexels · Horizon Content · Food Meal In White Ceramic Bowl / Cashew Chicken Stir Fry · Pexels Free License",
+    "nutritionExtras": {
+      "fiber": 4.7,
+      "sugars": 7.1,
+      "saturatedFat": 1.8,
+      "salt": 1.7,
+      "per100g": {
+        "fiber": 1.18,
+        "sugars": 1.78,
+        "saturatedFat": 0.45,
+        "salt": 0.43
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z uvedených gramáží pomocou generických nutričných hodnôt; hodnoty omáčok sa líšia podľa značky.",
+      "reviewFlags": [
+        "Makrá sú orientačné; pri zmene značky hoisin alebo sójovej omáčky ich treba aktualizovať.",
+        "Hmotnosť hotovej porcie je odhad približne 400 g."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje sóju a kešu orechy."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Ľahšia miska inšpirovaná ázijským cashew chicken s kuracím mäsom, kešu, brokolicou, paprikou a jazmínovou ryžou.",
+    "difficulty": "Jednoduché",
+    "cookTime": 12,
+    "prepTime": 13,
+    "timeSplitStatus": "odhad rozdelený podľa času prípravy",
+    "tips": "Kešu pridaj až na konci, aby zostali chrumkavé. Brokolicu krájaj na malé ružičky, aby sa stihla pripraviť bez dlhého dusenia.",
+    "variations": "Pre ostrejšiu verziu pridaj chilli. Pri zmene množstva ryže, kešu alebo omáčky treba znovu prepočítať nutričné hodnoty.",
+    "storage": "Najlepšie chutí čerstvé. Zvyšok rýchlo schlaď a uchovaj v uzavretej nádobe v chladničke do 24 hodín. Pri ohrievaní pridaj lyžicu vody."
   }
 ]
