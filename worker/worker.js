@@ -251,11 +251,24 @@ PRAVIDLÁ PRE APLIKÁCIU:
         temperature: 0.4,
         chat_template_kwargs: { enable_thinking: false }
       });
-      output = typeof result?.response === "string" ? result.response : typeof result?.choices?.[0]?.message?.content === "string" ? result.choices[0].message.content : "";
+      output = typeof result === "string" ? result
+        : typeof result?.response === "string" ? result.response
+        : typeof result?.output_text === "string" ? result.output_text
+        : typeof result?.result?.response === "string" ? result.result.response
+        : typeof result?.choices?.[0]?.message?.content === "string" ? result.choices[0].message.content
+        : "";
     } catch (error) {
       return json({ error: error?.message || "Cloudflare Workers AI request failed." }, 502, ALLOWED_ORIGIN);
     }
-    if (!output) return json({ error: "Cloudflare AI returned an empty response." }, 502, ALLOWED_ORIGIN);
+    if (!output) return json({
+      error: "Cloudflare AI returned an empty response.",
+      diagnostic: {
+        model: "@cf/google/gemma-4-26b-a4b-it",
+        resultType: typeof result,
+        resultKeys: result && typeof result === "object" ? Object.keys(result).slice(0, 12) : [],
+        responseType: typeof result?.response
+      }
+    }, 502, ALLOWED_ORIGIN);
     output = output.trim().replace(/^\`\`\`(?:json)?\s*/i, "").replace(/\s*\`\`\`$/, "");
     try {
       const parsed = JSON.parse(output);
