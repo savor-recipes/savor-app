@@ -30949,12 +30949,12 @@
   },
   {
     "id": "savor-miso-salted-caramel-cottage-cheesecake",
-    "name": "Vanilkový tvarohový cheesecake s miso slaným karamelom",
-    "kcal": 153,
-    "p": 11.1,
-    "c": 17.5,
+    "name": "Kávový tvarohový cheesecake s miso slaným karamelom",
+    "kcal": 155,
+    "p": 11.2,
+    "c": 18,
     "f": 5.7,
-    "time": 70,
+    "time": 75,
     "tag": "High Protein",
     "cats": [
       "Sweet Treats",
@@ -30963,7 +30963,7 @@
       "High Protein"
     ],
     "img": "https://www.sainsburysmagazine.co.uk/uploads/media/1080x1155/05/18105-cheesecake-with-miso-caramel.jpg?v=1-0",
-    "desc": "Jemný vanilkový tvarohový cheesecake s tenkou vrstvou slaného karamelu, do ktorého malé množstvo bieleho misa pridá príjemnú umami hĺbku. Miso má zvýrazniť karamel, nie chutiť ako polievka.",
+    "desc": "Jemný kávový tvarohovo-skyr cheesecake s tenkou vrstvou slaného karamelu, do ktorého malé množstvo bieleho misa pridá príjemnú umami hĺbku. Káva zvýrazní karamel a ladí s pôvodnou fotografiou.",
     "ingredients": [
       [
         "Jemný nízkotučný tvaroh",
@@ -30980,6 +30980,10 @@
       [
         "Vanilka",
         "1 ČL"
+      ],
+      [
+        "Instantná espresso káva",
+        "2 g"
       ],
       [
         "Cukor",
@@ -31015,21 +31019,22 @@
       ]
     ],
     "steps": [
-      "Rúru predhrej na 155 °C a dno 16 cm formy vylož papierom.",
-      "Sušienky rozdrv, zmiešaj s maslom a utlač na dno. Predpeč 8 minút.",
-      "Tvaroh, skyr, vajcia, cukor, škrob a vanilku rozmixuj dohladka.",
-      "Zmes nalej na korpus a peč 40–45 minút, kým stred zostane mierne pružný. Nechaj vychladnúť a vychladiť.",
-      "Karamelovú omáčku zohrej s mliekom, odstav a dôkladne v nej rozmiešaj biele miso. Ochutnaj – má byť slano-karamelová, nie výrazne slaná.",
-      "Karamel rozotri v tenkej vrstve na cheesecake a nechaj stuhnúť. Rozdeľ na 8 kúskov."
+      "Rúru predhrej na 155 °C (horný/dolný ohrev). Dno 16 cm tortovej formy vylož papierom na pečenie; boky jemne potri tukom alebo vylož pásom papiera.",
+      "Sušienky rozdrv najemno a zmiešaj s rozpusteným maslom. Zmes rovnomerne natlač na dno formy. Predpeč 8 minút a nechaj krátko vychladnúť.",
+      "Instantnú espresso kávu rozmiešaj v 1 čajovej lyžičke horúcej vody a nechaj vychladnúť. Tvaroh, skyr, vajcia, bielky, cukor, škrob a vanilku krátko rozmixuj dohladka; nakoniec vmiešaj kávu. Nemixuj zbytočne dlho, aby sa do zmesi nedostalo veľa vzduchu.",
+      "Plnku nalej na predpečený korpus. Formou jemne poklep o pracovnú dosku, aby unikli väčšie vzduchové bubliny. Peč približne 40–45 minút; okraje majú byť pevné a stred sa má pri jemnom zatrasení ešte mierne chvieť.",
+      "Rúru vypni, dvierka pootvor a cheesecake nechaj 15 minút vo vnútri. Potom ho vyber, nechaj úplne vychladnúť a daj do chladničky aspoň na 4 hodiny, ideálne cez noc.",
+      "Na topping zohrej karamelovú omáčku s mliekom len natoľko, aby sa dala miešať. Odstav z tepla a dôkladne v nej rozmiešaj biele miso. Ochutnaj: karamel má byť jemne slaný a umami, nie výrazne misový.",
+      "Vychladený cheesecake potri tenkou vrstvou karamelu. Nechaj 20–30 minút stuhnúť v chladničke a ostrým nožom namočeným v horúcej vode nakrájaj na 8 rovnakých kúskov."
     ],
     "source": "SAVOR – odľahčená verzia inšpirovaná coffee cheesecake with miso caramel",
     "yieldCount": 8,
     "yieldUnit": "kúskov",
-    "portionGrams": 111,
-    "batchWeight": 891,
+    "portionGrams": 112,
+    "batchWeight": 896,
     "sourceUrl": "https://www.sainsburysmagazine.co.uk/recipes/desserts/coffee-cheesecake-with-miso-caramel",
-    "nutritionStatus": "orientačný prepočet z gramáží; karamelová omáčka sa líši obsahom cukru",
-    "photo": "Sainsbury's Magazine · coffee cheesecake with miso caramel",
+    "nutritionStatus": "Orientačný prepočet z gramáží; hodnoty závisia najmä od značky tvarohu, sušienok a karamelovej omáčky.",
+    "photo": "Sainsbury's Magazine · Coffee cheesecake with miso caramel; fotografiu ponechávame, pretože po úprave na kávovú verziu zodpovedá receptu.",
     "nutritionExtras": {
       "fiber": 0,
       "sugars": 5.03,
@@ -31044,7 +31049,7 @@
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Orientačný výpočet z gramáží a generických hodnôt surovín. Vývar, omáčky, značky a nepresné množstvá môžu výsledok ovplyvniť.",
+      "method": "Orientačný výpočet z gramáží a generických hodnôt; karamelová omáčka a sušienky sa líšia podľa značky.",
       "reviewFlags": []
     },
     "dietaryFlags": {
@@ -31055,14 +31060,15 @@
     },
     "isMealPrep": false,
     "isSingleServe": false,
-    "about": "Jemný vanilkový tvarohový cheesecake s tenkou vrstvou slaného karamelu, do ktorého malé množstvo bieleho misa pridá príjemnú umami hĺbku. Miso má zvýrazniť karamel, nie chutiť ako polievka.",
+    "about": "Jemný kávový tvarohovo-skyr cheesecake s tenkou vrstvou slaného karamelu, do ktorého malé množstvo bieleho misa pridá príjemnú umami hĺbku. Káva zvýrazní karamel a ladí s pôvodnou fotografiou.",
     "difficulty": "Stredné",
-    "cookTime": null,
-    "prepTime": null,
-    "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
+    "cookTime": 55,
+    "prepTime": 20,
+    "timeSplitStatus": "Čas nezahŕňa minimálne 4 hodiny chladenia; cheesecake je najlepší po odležaní cez noc.",
     "tips": "",
     "variations": "Chuť môžeš obmeniť vanilkou, škoricou, citrusovou kôrou alebo iným ovocím; pri výmene mliečnych surovín sa môže zmeniť konzistencia.",
-    "storage": ""
+    "storage": "Uchovávaj prikrytý v chladničke do 3 dní. Karamel môže po vychladení stuhnúť; pred krájaním nechaj cheesecake 5–10 minút pri izbovej teplote.",
+    "isPublic": true
   },
   {
     "id": "savor-chestnut-vanilla-cottage-cheesecake",
@@ -56011,6 +56017,879 @@
     "tips": "Použi čo najzrelšie paradajky. Ak sú kyslé, uprav chuť iba malou štipkou cukru.",
     "variations": "Ak zmeníš hlavnú zeleninu alebo topping, uprav aj fotografiu a nutričné hodnoty.",
     "storage": "V uzavretej nádobe v chladničke do 2 dní.",
+    "isPublic": true
+  },
+  {
+    "id": "savor-cauliflower-white-bean-soup",
+    "name": "Krémová karfiolovo-fazuľová polievka s pečeným karfiolom",
+    "kcal": 229,
+    "p": 10.5,
+    "c": 31,
+    "f": 7.5,
+    "time": 35,
+    "tag": "Vegetarian",
+    "cats": [
+      "Soups",
+      "Lunch",
+      "Dinner",
+      "Vegetarian",
+      "High Fiber"
+    ],
+    "img": "https://img.chefkoch-cdn.de/images/crop-1200x675/content/f/270734/1200x675/b8219cb8bf/blumenkohl-bohnensuppe.jpg",
+    "desc": "Jemný krém z karfiolu a bielej fazule s feniklom, cesnakom a chrumkavým pečeným karfiolom s mandľami.",
+    "ingredients": [
+      [
+        "Karfiol, očistený",
+        "200 g"
+      ],
+      [
+        "Fenikel",
+        "55 g"
+      ],
+      [
+        "Biela fazuľa, scedená a opláchnutá",
+        "65 g"
+      ],
+      [
+        "Cibuľa",
+        "25 g"
+      ],
+      [
+        "Cesnak",
+        "4 g"
+      ],
+      [
+        "Zeleninový vývar",
+        "220 ml"
+      ],
+      [
+        "Olivový olej",
+        "3 ml"
+      ],
+      [
+        "Smotana na varenie 7 %",
+        "20 ml"
+      ],
+      [
+        "Plátky mandlí",
+        "3 g"
+      ],
+      [
+        "Muškátový oriešok",
+        "podľa chuti"
+      ],
+      [
+        "Tymián",
+        "1 g"
+      ],
+      [
+        "Petržlenová vňať",
+        "3 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 210 °C. Z karfiolu oddeľ približne 30 g malých ružičiek na ozdobu; zvyšok nakrájaj na menšie kúsky. Fenikel a cibuľu nakrájaj nadrobno.",
+      "Malé ružičky karfiolu premiešaj s približne 1 ml oleja, štipkou soli a rozlož na malý plech. Peč 15–18 minút, kým okraje nezhnednú. Mandle nasucho krátko opeč na panvici a odlož.",
+      "V hrnci zohrej zvyšné 2 ml oleja. Pridaj cibuľu a fenikel a na miernom ohni restuj 4–5 minút, aby zmäkli, ale neprihoreli. Pridaj nasekaný cesnak a tymian a miešaj ešte 30 sekúnd.",
+      "Pridaj zvyšný karfiol, scedenú bielu fazuľu a vývar. Priveď do mierneho varu, prikry a var 15–18 minút, kým karfiol úplne nezmäkne.",
+      "Hrniec odstav. Polievku rozmixuj do hladkého krému; ak je príliš hustá, pridaj 20–40 ml horúcej vody. Vmiešaj smotanu, muškátový oriešok a dochuť soľou, korením a trochou citrónovej šťavy, ak chceš sviežejší záver.",
+      "Podávaj s pečeným karfiolom, opečenými mandľami a petržlenovou vňaťou. Topping pridaj až tesne pred podávaním, aby zostal chrumkavý."
+    ],
+    "source": "SAVOR adaptácia inšpirovaná Blumenkohl-Bohnen-Suppe · Chefkoch",
+    "sourceUrl": "https://www.chefkoch.de/magazin/artikel/116572424804856-blumenkohl-bohnen-suppe",
+    "yieldCount": 1,
+    "yieldUnit": "veľkej misky",
+    "portionGrams": 590,
+    "batchWeight": 590,
+    "nutritionStatus": "Odhad podľa gramáže surovín; skutočná hodnota závisí od značky fazule a smotany.",
+    "photo": "Chefkoch · Blumenkohl-Bohnen-Suppe; fotografia zodpovedá karfiolovo-fazuľovému krému s pečeným karfiolom a mandľami.",
+    "nutritionExtras": {
+      "fiber": 9.2,
+      "sugars": 7.1,
+      "saturatedFat": 1.6,
+      "salt": 1.1,
+      "per100g": {
+        "fiber": 1.56,
+        "sugars": 1.2,
+        "saturatedFat": 0.27,
+        "salt": 0.19
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z uvedených gramáží a generických hodnôt potravín; vývar, smotana a konzervovaná fazuľa sa líšia podľa značky.",
+      "reviewFlags": []
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mliečnu smotanu a mandle."
+    },
+    "isMealPrep": true,
+    "isSingleServe": true,
+    "about": "Hustá, krémová polievka, v ktorej biela fazuľa prirodzene zahusťuje základ. Pečený karfiol a mandle dodajú kontrastnú textúru.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 25,
+    "timeSplitStatus": "Pečenie karfiolu prebieha súbežne s varením polievky.",
+    "tips": "Pre výraznejšiu chuť nechaj časť karfiolu na plechu dobre zhnednúť, ale nie spáliť. Fazuľu pred vážením sceď a opláchni.",
+    "variations": "Smotanu môžeš nahradiť nesladeným sójovým krémom; výživové hodnoty sa mierne zmenia.",
+    "storage": "V uzavretej nádobe v chladničke 2–3 dni. Pečený karfiol a mandle skladuj oddelene a pridaj až pri servírovaní.",
+    "isPublic": true
+  },
+  {
+    "id": "savor-moroccan-harissa-lentil-chickpea-soup",
+    "name": "Marocká harissa polievka s červenou šošovicou a cícerom",
+    "kcal": 265,
+    "p": 15,
+    "c": 40,
+    "f": 5,
+    "time": 35,
+    "tag": "High Fiber",
+    "cats": [
+      "Soups",
+      "Lunch",
+      "Dinner",
+      "Vegetarian",
+      "High Protein"
+    ],
+    "img": "https://images.production.immediate.co.uk/volatile/sites/30/2020/08/recipe-image-legacy-id-265545_11-90c5919.jpg?quality=90&resize=500%2C454",
+    "desc": "Hustá paradajkovo-šošovicová polievka s cícerom, rascou, jemne pikantnou harissou a sviežim jogurtovým toppingom.",
+    "ingredients": [
+      [
+        "Červená šošovica, suchá",
+        "30 g"
+      ],
+      [
+        "Cícer, scedený a opláchnutý",
+        "50 g"
+      ],
+      [
+        "Krájané paradajky z konzervy",
+        "150 g"
+      ],
+      [
+        "Červená cibuľa",
+        "25 g"
+      ],
+      [
+        "Zeleninový vývar",
+        "250 ml"
+      ],
+      [
+        "Harissa pasta",
+        "8 g"
+      ],
+      [
+        "Olivový olej",
+        "2 ml"
+      ],
+      [
+        "Mletá rímska rasca",
+        "1 g"
+      ],
+      [
+        "Údená paprika",
+        "0.5 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "30 g"
+      ],
+      [
+        "Čerstvý koriander",
+        "4 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Šošovicu prepláchni v sitku pod studenou vodou, kým voda nebude takmer číra. Cibuľu nakrájaj nadrobno a cícer sceď a opláchni.",
+      "V hrnci zohrej olej. Pridaj cibuľu a restuj 3–4 minúty do zmäknutia. Vmiešaj rascu a údenú papriku a krátko rozvoňaj.",
+      "Pridaj harissu a paradajky. Miešaj približne 1 minútu, potom pridaj šošovicu a vývar. Priveď do varu, stíš plameň a var 15–18 minút, kým šošovica zmäkne.",
+      "Pridaj cícer a var ďalších 5 minút. Ak chceš hustejšiu textúru, rozmixuj iba jednu naberačku polievky a vráť ju do hrnca; väčšina cíceru a šošovice má zostať celá.",
+      "Dochuť citrónovou šťavou, korením a podľa potreby soľou. Harissa aj vývar môžu byť slané, preto soľ pridávaj až na konci.",
+      "Podávaj s lyžicou gréckeho jogurtu a čerstvým koriandrom. Jogurt vmiešaj až v miske, nie do celého hrnca."
+    ],
+    "source": "SAVOR adaptácia inšpirovaná Red lentil, chickpea & chilli soup · BBC Good Food",
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/333614/red-lentil-chickpea-and-chilli-soup",
+    "yieldCount": 1,
+    "yieldUnit": "veľkej misky",
+    "portionGrams": 520,
+    "batchWeight": 520,
+    "nutritionStatus": "Odhad podľa gramáže surovín; harissa a vývar môžu výrazne meniť obsah soli.",
+    "photo": "BBC Good Food · Red lentil, chickpea & chilli soup; fotografia zobrazuje oranžovú šošovicovú polievku s cícerom a jogurtom.",
+    "nutritionExtras": {
+      "fiber": 10.1,
+      "sugars": 8.2,
+      "saturatedFat": 0.8,
+      "salt": 1.2,
+      "per100g": {
+        "fiber": 1.94,
+        "sugars": 1.58,
+        "saturatedFat": 0.15,
+        "salt": 0.23
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z gramáží; hodnoty sa líšia podľa cíceru, harissy, jogurtu a vývaru.",
+      "reviewFlags": []
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Vegetariánske pri použití zeleninového vývaru; obsahuje mliečny jogurt."
+    },
+    "isMealPrep": true,
+    "isSingleServe": true,
+    "about": "Výrazná, sýta polievka s červenou šošovicou a cícerom. Harissa dodáva teplo, citrón a jogurt vyvážia korenistý základ.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 25,
+    "timeSplitStatus": "Celkový čas zahŕňa prípravu zeleniny a varenie strukovín.",
+    "tips": "Harissu pridávaj postupne, pretože jej pálivosť sa líši podľa značky. Ak je polievka po odstátí hustá, rozrieď ju trochou vody alebo vývaru.",
+    "variations": "Pre vegánsku verziu vynechaj jogurt alebo použi nesladený sójový jogurt.",
+    "storage": "V chladničke v uzavretej nádobe 3 dni; po vychladnutí možno zamraziť bez jogurtového toppingu.",
+    "isPublic": true
+  },
+  {
+    "id": "savor-mushroom-barley-thyme-soup",
+    "name": "Hubová polievka s krúpami, špenátom a tymianom",
+    "kcal": 220,
+    "p": 9,
+    "c": 42,
+    "f": 4,
+    "time": 65,
+    "tag": "High Fiber",
+    "cats": [
+      "Soups",
+      "Lunch",
+      "Dinner",
+      "Vegetarian",
+      "High Fiber"
+    ],
+    "img": "https://assets.clevelandclinic.org/transform/ecf9425e-7152-41cd-ae86-f23aff76978e/CC_HE_1171688725_mushroombarley_jpg",
+    "desc": "Zemitá hubová polievka s jačmennými krúpami, mrkvou, špenátom a bylinkami. Veľká sýta miska s vysokým obsahom vlákniny.",
+    "ingredients": [
+      [
+        "Jačmenné krúpy, suché",
+        "30 g"
+      ],
+      [
+        "Šampiňóny",
+        "120 g"
+      ],
+      [
+        "Shiitake alebo hliva",
+        "30 g"
+      ],
+      [
+        "Sušené hríby",
+        "3 g"
+      ],
+      [
+        "Mrkva",
+        "40 g"
+      ],
+      [
+        "Cibuľa",
+        "30 g"
+      ],
+      [
+        "Zelerová stopka",
+        "30 g"
+      ],
+      [
+        "Baby špenát",
+        "30 g"
+      ],
+      [
+        "Zeleninový vývar",
+        "300 ml"
+      ],
+      [
+        "Olivový olej",
+        "2 ml"
+      ],
+      [
+        "Sójová omáčka so zníženým obsahom soli",
+        "5 ml"
+      ],
+      [
+        "Tymián",
+        "1 g"
+      ],
+      [
+        "Bobkový list",
+        "1 ks"
+      ],
+      [
+        "Petržlenová vňať",
+        "4 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Sušené hríby zalej 80 ml horúcej vody a nechaj 10–15 minút napučať. Potom ich vyber, nasekaj a tekutinu opatrne prelej cez jemné sitko, aby v nej nezostal piesok.",
+      "Krúpy prepláchni. Cibuľu, mrkvu a zeler nakrájaj na malé kocky. Čerstvé huby nakrájaj na plátky.",
+      "V hrnci zohrej olej a pridaj cibuľu, mrkvu a zeler. Restuj 4 minúty. Pridaj čerstvé huby a restuj ďalších 5–6 minút, kým pustia vodu a začnú hnednúť.",
+      "Vmiešaj krúpy, nasekané sušené hríby a tymian. Zalej vývarom a precedenou hubovou vodou. Pridaj bobkový list a priveď do varu.",
+      "Stíš plameň, prikry s mierne pootvorenou pokrievkou a var 35–40 minút. Občas premiešaj; ak krúpy absorbujú príliš veľa tekutiny, prilej 50–100 ml vody.",
+      "Keď sú krúpy mäkké, vmiešaj sójovú omáčku, špenát a petržlen. Var ešte 1–2 minúty, kým špenát zvädne. Vyber bobkový list a dochuť korením."
+    ],
+    "source": "SAVOR adaptácia inšpirovaná 3-Mushroom Barley Soup · Cleveland Clinic",
+    "sourceUrl": "https://health.clevelandclinic.org/recipe-three-mushroom-barley-soup",
+    "yieldCount": 1,
+    "yieldUnit": "veľkej misky",
+    "portionGrams": 620,
+    "batchWeight": 620,
+    "nutritionStatus": "Odhad podľa gramáže surovín; krúpy sú vážené v suchom stave.",
+    "photo": "Cleveland Clinic · 3-Mushroom Barley Soup; fotografia zobrazuje hubovú polievku s krúpami.",
+    "nutritionExtras": {
+      "fiber": 8.5,
+      "sugars": 5.1,
+      "saturatedFat": 0.6,
+      "salt": 1,
+      "per100g": {
+        "fiber": 1.37,
+        "sugars": 0.82,
+        "saturatedFat": 0.1,
+        "salt": 0.16
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z gramáží; skutočné hodnoty závisia od druhu krúp, húb a vývaru.",
+      "reviewFlags": []
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": true,
+      "verifiedAgainstIngredients": true,
+      "note": "Vegánske pri použití zeleninového vývaru a rastlinnej sójovej omáčky."
+    },
+    "isMealPrep": true,
+    "isSingleServe": true,
+    "about": "Hustá, výdatná polievka s hubovým umami, krúpami a špenátom. Krúpy sú uvedené v suchom stave pred varením.",
+    "difficulty": "Jednoduché",
+    "prepTime": 15,
+    "cookTime": 50,
+    "timeSplitStatus": "Sušené huby sa namáčajú počas krájania zeleniny.",
+    "tips": "Huby nechaj na panvici najprv odpariť vodu a až potom ich nechaj jemne zhnednúť; práve to vytvorí výraznejšiu chuť. Krúpy počas varenia kontroluj, pretože rôzne druhy mäknú odlišne.",
+    "variations": "Časť šampiňónov môžeš nahradiť hlivou; chuť bude jemnejšia.",
+    "storage": "V chladničke 3 dni. Krúpy ďalej nasávajú vývar, preto pri ohrievaní pridaj vodu.",
+    "isPublic": true
+  },
+  {
+    "id": "savor-light-tom-kha-chicken-noodle-soup",
+    "name": "Ľahká Tom Kha polievka s kuracím mäsom a ryžovými rezancami",
+    "kcal": 319,
+    "p": 29,
+    "c": 33,
+    "f": 8,
+    "time": 35,
+    "tag": "High Protein",
+    "cats": [
+      "Soups",
+      "Lunch",
+      "Dinner",
+      "High Protein"
+    ],
+    "img": "https://assets.epicurious.com/photos/579909a620ada1484ddf2ff6/1%3A1/w_2560%2Cc_limit/tom-kha-gai-em-chicken-coconut-soup-em.jpg",
+    "desc": "Voňavá thajská kokosová polievka s kuracím mäsom, hubami, citrónovou trávou, limetkou a malou porciou ryžových rezancov.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "100 g"
+      ],
+      [
+        "Ryžové rezance, suché",
+        "30 g"
+      ],
+      [
+        "Šampiňóny alebo shiitake",
+        "80 g"
+      ],
+      [
+        "Light kokosové mlieko",
+        "60 ml"
+      ],
+      [
+        "Kurací vývar so zníženým obsahom soli",
+        "200 ml"
+      ],
+      [
+        "Citrónová tráva",
+        "8 g"
+      ],
+      [
+        "Čerstvý zázvor alebo galangal",
+        "5 g"
+      ],
+      [
+        "List limetky kaffir",
+        "1 ks"
+      ],
+      [
+        "Rybacia omáčka",
+        "5 ml"
+      ],
+      [
+        "Limetková šťava",
+        "10 ml"
+      ],
+      [
+        "Červené chilli",
+        "2 g"
+      ],
+      [
+        "Čerstvý koriander",
+        "4 g"
+      ]
+    ],
+    "steps": [
+      "Ryžové rezance priprav podľa návodu na obale, zvyčajne ich zalej horúcou vodou alebo krátko povar. Sceď ich a odlož bokom, aby sa nerozvarili v polievke.",
+      "Citrónovú trávu jemne naklep plochou stranou noža a nakrájaj na väčšie kúsky, ktoré sa budú dať pred jedením vybrať. Zázvor nakrájaj na plátky. Kuracie mäso nakrájaj na malé rovnomerné kúsky a huby na plátky.",
+      "V hrnci priveď do mierneho varu vývar s citrónovou trávou, zázvorom a listom kaffir lime. Nechaj 5–7 minút jemne prebublávať, aby sa uvoľnila aróma.",
+      "Pridaj kuracie mäso a huby. Var na miernom ohni približne 8–10 minút, kým je kuracie mäso úplne prepečené aj v strede. Prudký var nepoužívaj.",
+      "Vmiešaj light kokosové mlieko a rybaciu omáčku. Zohrej, ale už prudko nevar. Ochutnaj a vyváž chuť limetkovou šťavou a chilli.",
+      "Do misky rozdeľ uvarené ryžové rezance, zalej horúcou polievkou a pridaj koriander. Pred jedením vyber väčšie kúsky citrónovej trávy a list kaffir lime."
+    ],
+    "source": "SAVOR odľahčená adaptácia inšpirovaná Tom Kha Gai · Epicurious",
+    "sourceUrl": "https://www.epicurious.com/recipes/food/views/tom-kha-gai-em-chicken-coconut-soup-em-51187240",
+    "yieldCount": 1,
+    "yieldUnit": "veľkej misky",
+    "portionGrams": 480,
+    "batchWeight": 480,
+    "nutritionStatus": "Odhad podľa gramáže surovín; kokosové mlieko a ryžové rezance sa výrazne líšia podľa značky.",
+    "photo": "Epicurious · Tom Kha Gai; fotografia zobrazuje kokosový vývar s kuracím mäsom, hubami a bylinkami.",
+    "nutritionExtras": {
+      "fiber": 2.1,
+      "sugars": 3.2,
+      "saturatedFat": 5.5,
+      "salt": 1.6,
+      "per100g": {
+        "fiber": 0.44,
+        "sugars": 0.67,
+        "saturatedFat": 1.15,
+        "salt": 0.33
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z gramáží; použité light kokosové mlieko a suchá hmotnosť rezancov.",
+      "reviewFlags": []
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje kuracie mäso, rybaciu omáčku a kokos."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Kompletná miska thajskej polievky s kuracím mäsom a rezancami. Light kokosové mlieko zachová krémovosť bez veľkého množstva tuku.",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 20,
+    "timeSplitStatus": "Rezance sa pripravujú súbežne s vývarom.",
+    "tips": "Limetkovú šťavu pridaj až na konci, aby zostala svieža. Ak nemáš galangal, použi čerstvý zázvor, ale chuť bude o niečo odlišná.",
+    "variations": "Ryžové rezance môžeš vynechať a pridať viac húb alebo pak choi; kalórie sa znížia.",
+    "storage": "Polievku skladuj bez rezancov v chladničke najviac 2 dni. Rezance uchovávaj oddelene.",
+    "isPublic": true
+  },
+  {
+    "id": "savor-light-korean-bulgogi-beef-bowl",
+    "name": "Korean bulgogi bowl s hovädzím, kimchi a edamame",
+    "kcal": 371,
+    "p": 27,
+    "c": 39,
+    "f": 10,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Bowls",
+      "Lunch",
+      "Dinner",
+      "High Protein"
+    ],
+    "img": "https://images.production.immediate.co.uk/volatile/sites/30/2026/11/Steakbulgogibow-0b61c78.jpg?quality=90&resize=708%2C643",
+    "desc": "Kórejská ryžová miska s tenkými kúskami hovädzieho, kimchi, edamame, chrumkavou zeleninou, sezamom a sladko-pikantnou bulgogi omáčkou.",
+    "ingredients": [
+      [
+        "Chudé hovädzie mäso, surové",
+        "85 g"
+      ],
+      [
+        "Hnedá ryža, suchá",
+        "30 g"
+      ],
+      [
+        "Edamame, lúpané",
+        "30 g"
+      ],
+      [
+        "Uhorka",
+        "50 g"
+      ],
+      [
+        "Mrkva",
+        "35 g"
+      ],
+      [
+        "Kimchi",
+        "30 g"
+      ],
+      [
+        "Gochujang",
+        "8 g"
+      ],
+      [
+        "Sójová omáčka so zníženým obsahom soli",
+        "8 ml"
+      ],
+      [
+        "Med",
+        "3 g"
+      ],
+      [
+        "Ryžový ocot",
+        "5 ml"
+      ],
+      [
+        "Sezamový olej",
+        "1 ml"
+      ],
+      [
+        "Sezam",
+        "1 g"
+      ],
+      [
+        "Jarná cibuľka",
+        "10 g"
+      ],
+      [
+        "Nori",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Ryžu prepláchni a uvar podľa návodu. Váž ju v suchom stave pred varením; po uvarení bude mať približne trojnásobnú hmotnosť.",
+      "Hovädzie mäso nakrájaj naprieč vláknom na tenké prúžky. Gochujang, sójovú omáčku, med a ryžový ocot premiešaj v malej miske.",
+      "Uhorku nakrájaj na tenké polmesiačiky a mrkvu na tenké prúžky. Edamame uvar podľa návodu 3–4 minúty a sceď. Kimchi nechaj odkvapkať a väčšie kúsky pokrájaj.",
+      "Rozohrej nepriľnavú panvicu. Pridaj sezamový olej a hovädzie mäso rozlož v jednej vrstve. Opekaj na vyššom ohni 1–2 minúty, obráť a krátko dopeč; mäso nepreplňuj na panvici.",
+      "Zníž teplotu, pridaj pripravenú omáčku a premiešaj len 20–30 sekúnd, aby mäso obalila a nezačala sa pripaľovať. Mäso musí byť bezpečne tepelne upravené podľa hrúbky kúskov.",
+      "Do misky daj ryžu, edamame, uhorku, mrkvu a kimchi. Navrch rozlož hovädzie s omáčkou, posyp sezamom, jarnou cibuľkou a nori."
+    ],
+    "source": "SAVOR odľahčená adaptácia inšpirovaná Cheat's steak bulgogi bowl · BBC Good Food",
+    "sourceUrl": "https://www.bbcgoodfood.com/premium/cheats-steak-bulgogi-bowl",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 390,
+    "batchWeight": 390,
+    "nutritionStatus": "Odhad podľa gramáže; hovädzie mäso, gochujang a kimchi sa líšia obsahom tuku a soli.",
+    "photo": "BBC Good Food · Cheat's steak bulgogi bowl; fotografia zobrazuje hovädzie, ryžu, zeleninu, kimchi a sezam.",
+    "nutritionExtras": {
+      "fiber": 5.4,
+      "sugars": 8.1,
+      "saturatedFat": 2.3,
+      "salt": 1.7,
+      "per100g": {
+        "fiber": 1.38,
+        "sugars": 2.08,
+        "saturatedFat": 0.59,
+        "salt": 0.44
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z gramáží; ryža je uvedená v suchom stave a mäso ako surová hmotnosť.",
+      "reviewFlags": []
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje hovädzie mäso, sóju a sezam."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Plnohodnotná miska s hovädzím, ryžou, edamame a kimchi. Malá dávka omáčky dodá výraznú chuť bez zbytočného prebytku cukru.",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 10,
+    "timeSplitStatus": "Ryža sa varí súbežne s prípravou zeleniny a mäsa.",
+    "tips": "Mäso krájaj naozaj na tenké prúžky a panvicu nepreplňuj, inak sa bude dusiť namiesto opekania. Kimchi býva slané, preto soľ nepridávaj automaticky.",
+    "variations": "Hovädzie môžeš nahradiť rovnakým množstvom kuracích pŕs; výživové hodnoty sa zmenia.",
+    "storage": "Najlepšie čerstvé. Uvarenú ryžu a mäso možno skladovať oddelene v chladničke do 2 dní.",
+    "isPublic": true
+  },
+  {
+    "id": "savor-light-shrimp-okonomiyaki",
+    "name": "Ľahké japonské okonomiyaki s krevetami",
+    "kcal": 341,
+    "p": 25,
+    "c": 33,
+    "f": 9,
+    "time": 30,
+    "tag": "High Protein",
+    "cats": [
+      "Creative Meals",
+      "Lunch",
+      "Dinner",
+      "High Protein"
+    ],
+    "img": "https://image.delishkitchen.tv/recipe/215711423353848946/1.jpg?version=1766400655&w=920",
+    "desc": "Japonská kapustová placka s krevetami, jarnou cibuľkou, okonomiyaki omáčkou, ľahkou majonézou, nori a bonito vločkami.",
+    "ingredients": [
+      [
+        "Biela kapusta, najemno nakrájaná",
+        "180 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Vaječné bielky",
+        "60 g"
+      ],
+      [
+        "Pšeničná múka",
+        "20 g"
+      ],
+      [
+        "Krevety, očistené",
+        "50 g"
+      ],
+      [
+        "Jarná cibuľka",
+        "15 g"
+      ],
+      [
+        "Sójová omáčka",
+        "5 ml"
+      ],
+      [
+        "Okonomiyaki omáčka",
+        "10 g"
+      ],
+      [
+        "Light majonéza",
+        "8 g"
+      ],
+      [
+        "Nori vločky",
+        "2 g"
+      ],
+      [
+        "Bonito vločky",
+        "2 g"
+      ],
+      [
+        "Olej v spreji alebo olej",
+        "1 ml"
+      ],
+      [
+        "Soľ",
+        "malá štipka"
+      ]
+    ],
+    "steps": [
+      "Kapustu nakrájaj na veľmi tenké pásiky. Krevety osušíš papierovou utierkou; väčšie prekroj na menšie kúsky. Jarnú cibuľku nakrájaj nadrobno.",
+      "V miske rozšľahaj vajce s bielkami a sójovou omáčkou. Vmiešaj múku a potom kapustu, krevety a väčšinu jarnej cibuľky. Zmes má byť hustá a kapusta má byť len ľahko obalená cestom.",
+      "Nepriľnavú panvicu zohrej na stredne nízkej teplote a jemne potri olejom. Zmes rozlož do jednej okrúhlej placky hrubej približne 2 cm a pritlač, aby držala tvar.",
+      "Prikry panvicu a opekaj 5–6 minút. Keď spodok spevnie a získa zlatistú farbu, opatrne obráť pomocou širokej obracačky alebo taniera. Opekaj ďalších 4–5 minút prikryté, kým je stred prepečený.",
+      "Ak je placka hrubšia, zníž teplotu a dopekaj ešte 1–2 minúty. Kapusta má zmäknúť, no okraje majú zostať mierne opečené.",
+      "Navrch rozotri tenkú vrstvu okonomiyaki omáčky a light majonézy. Posyp nori vločkami, bonito vločkami a zvyšnou jarnou cibuľkou. Podávaj ihneď."
+    ],
+    "source": "SAVOR ľahšia adaptácia inšpirovaná Okonomiyaki · Just One Cookbook",
+    "sourceUrl": "https://www.justonecookbook.com/okonomiyaki/",
+    "yieldCount": 1,
+    "yieldUnit": "veľkej placky",
+    "portionGrams": 380,
+    "batchWeight": 380,
+    "nutritionStatus": "Odhad podľa gramáže; omáčky a majonéza sa líšia podľa značky.",
+    "photo": "Delish Kitchen · Okonomiyaki; fotografia zobrazuje japonskú kapustovú placku s omáčkou, majonézou a bonito vločkami.",
+    "nutritionExtras": {
+      "fiber": 4.7,
+      "sugars": 7.2,
+      "saturatedFat": 2.1,
+      "salt": 1.4,
+      "per100g": {
+        "fiber": 1.24,
+        "sugars": 1.89,
+        "saturatedFat": 0.55,
+        "salt": 0.37
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z gramáží; krevetová a kapustová placka je jedna porcia, omáčky sú započítané.",
+      "reviewFlags": []
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje vajce, krevety, sóju a ryby v bonito vločkách."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Ľahšia domáca verzia japonského okonomiyaki: veľa kapusty, vajce a krevety, s tenkou vrstvou výraznej omáčky a majonézy.",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 15,
+    "timeSplitStatus": "Placka sa pripravuje a opeká v jednej panvici.",
+    "tips": "Kapustu krájaj na tenké pásiky a placku nechaj najprv poriadne spevnieť, až potom ju obracaj. Panvica nesmie byť príliš horúca, aby sa stred stihol prepiecť.",
+    "variations": "Krevety môžeš vymeniť za 50 g uvareného kuracieho mäsa; bonito vločky vynechaj, ak chceš rybiu zložku odstrániť.",
+    "storage": "Najlepšia čerstvá. Zvyšok možno uchovať v chladničke do 1 dňa a zohriať na panvici.",
+    "isPublic": true
+  },
+  {
+    "id": "savor-lentil-stuffed-aubergine-feta",
+    "name": "Plnený baklažán s korenistou šošovicou, špenátom a fetou",
+    "kcal": 322,
+    "p": 17,
+    "c": 38,
+    "f": 10,
+    "time": 50,
+    "tag": "Vegetarian",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Vegetarian",
+      "High Fiber"
+    ],
+    "img": "https://v.cdn.ww.com/media/system/wine/5cb82a375980be78030ff168/fe5e60be-f0d6-4296-8891-fec5450b2284/d5rytl0ozegd4qw8s8a0.jpg?auto=webp&enable=upscale&fit=crop&height=800&optimize=medium&quality=80&width=800",
+    "desc": "Polovica pečeného baklažánu plnená šošovicou, paradajkami, mrkvou a špenátom, zapečená s trochou fety a podávaná s čerstvým koriandrom.",
+    "ingredients": [
+      [
+        "Baklažán",
+        "220 g"
+      ],
+      [
+        "Hnedá šošovica, uvarená a scedená",
+        "100 g"
+      ],
+      [
+        "Paradajková passata",
+        "120 g"
+      ],
+      [
+        "Cibuľa",
+        "30 g"
+      ],
+      [
+        "Mrkva",
+        "35 g"
+      ],
+      [
+        "Baby špenát",
+        "30 g"
+      ],
+      [
+        "Sušené paradajky v oleji, odkvapkané",
+        "10 g"
+      ],
+      [
+        "Feta",
+        "20 g"
+      ],
+      [
+        "Olivový olej",
+        "2 ml"
+      ],
+      [
+        "Cesnak",
+        "4 g"
+      ],
+      [
+        "Mletá rímska rasca",
+        "1 g"
+      ],
+      [
+        "Mletý koriander",
+        "1 g"
+      ],
+      [
+        "Kurkuma",
+        "0.5 g"
+      ],
+      [
+        "Chilli",
+        "podľa chuti"
+      ],
+      [
+        "Čerstvý koriander",
+        "4 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 200 °C. Baklažán pozdĺžne rozpoľ. Dužinu narež do mriežky bez prepichnutia šupky a lyžicou ju opatrne vydlab, pričom po obvode nechaj približne 5–7 mm dužiny.",
+      "Polovice baklažánu polož reznou stranou nahor na plech, jemne osoľ a potri časťou oleja. Peč 18–20 minút, kým začnú mäknúť. Vydlabanú dužinu nakrájaj na malé kocky.",
+      "Na panvici zohrej zvyšný olej. Pridaj cibuľu a mrkvu a restuj 4 minúty. Vmiešaj cesnak, rímsku rascu, koriander, kurkumu a chilli; krátko rozvoňaj.",
+      "Pridaj nakrájanú dužinu baklažánu, sušené paradajky, passatu a uvarenú šošovicu. Premiešaj a na miernom ohni var 8–10 minút, kým zmes zhustne. Ak je príliš hustá, pridaj 1–2 lyžice vody.",
+      "Vmiešaj špenát a nechaj ho zvädnúť. Ochutnaj a dochuť korením; soľ pridávaj opatrne, pretože feta je slaná.",
+      "Predpečené polovice baklažánu naplň šošovicovou zmesou, posyp rozdrobenou fetou a vráť do rúry na 10–12 minút. Podávaj s čerstvým koriandrom."
+    ],
+    "source": "SAVOR odľahčená adaptácia inšpirovaná Stuffed Aubergine with Spinach · Abundance Meal Plan",
+    "sourceUrl": "https://static1.squarespace.com/static/5e203077470c4a0dd33bdb2c/t/60acf0f4a83cae2dabae3543/1621946629166/meal%2Bplan%2B2%2B%283%29.pdf",
+    "yieldCount": 1,
+    "yieldUnit": "plnenej polovice baklažánu",
+    "portionGrams": 430,
+    "batchWeight": 430,
+    "nutritionStatus": "Odhad podľa gramáže; šošovica je vážená po uvarení a scedení.",
+    "photo": "WeightWatchers · Geschmorte Auberginen mit Linsenfüllung; fotografia zobrazuje pečené polovice baklažánu s paradajkovo-šošovicovou plnkou a fetou.",
+    "nutritionExtras": {
+      "fiber": 13.2,
+      "sugars": 12.1,
+      "saturatedFat": 3.1,
+      "salt": 1.2,
+      "per100g": {
+        "fiber": 3.07,
+        "sugars": 2.81,
+        "saturatedFat": 0.72,
+        "salt": 0.28
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z gramáží; šošovica je uvarená a scedená, sušené paradajky sú odkvapkané.",
+      "reviewFlags": []
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mliečnu fetu."
+    },
+    "isMealPrep": true,
+    "isSingleServe": true,
+    "about": "Kompletné vegetariánske jedlo s pečeným baklažánom, šošovicou a zeleninou. Feta je použitá v menšom množstve ako slaný kontrast.",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 35,
+    "timeSplitStatus": "Baklažán sa predpeká, zatiaľ čo sa pripravuje šošovicová plnka.",
+    "tips": "Plnka má byť hustá, nie vodová; ak je príliš riedka, nechaj ju ešte pár minút odpariť. Baklažán nepredpekaj príliš dlho, aby pri druhom pečení nestratil tvar.",
+    "variations": "Fetu možno vynechať alebo nahradiť rastlinnou alternatívou; výživové hodnoty sa zmenia.",
+    "storage": "V uzavretej nádobe v chladničke 2 dni. Ohrievaj v rúre alebo na panvici prikryté.",
     "isPublic": true
   }
 ]
