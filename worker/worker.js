@@ -250,12 +250,19 @@ PRAVIDLÁ PRE APLIKÁCIU:
         ? [...allowedIds].slice(0, 5)
         : [];
       const recipeIds = modelRecipeIds.length ? modelRecipeIds : fallbackRecipeIds;
-      const reply = fallbackRecipeIds.length && !modelRecipeIds.length
-        ? "Našla som v knižnici recepty, ktoré zodpovedajú surovinám a obmedzeniam z nášho rozhovoru:"
-        : cleanText(parsed.reply, 5000);
+      const noExactMatches = requested.length > 0 && allowedIds.size === 0;
+      const reply = noExactMatches
+        ? (language === "English"
+          ? "I checked the recipes available in SAVOR, but none contains all the ingredients you asked for. I won't show you unrelated recipes. Would you like me to create a new recipe with those ingredients, or should I look without that ingredient restriction?"
+          : "Prešla som recepty dostupné v SAVOR, ale nenašla som taký, ktorý obsahuje všetky požadované suroviny. Nechcem ti ponúkať nesúvisiace jedlá. Mám ti vytvoriť nový recept s týmito surovinami, alebo mám hľadať aj bez tejto podmienky?")
+        : fallbackRecipeIds.length && !modelRecipeIds.length
+          ? (language === "English"
+            ? "I found recipes in the library that match the ingredients and restrictions from our conversation:"
+            : "Našla som v knižnici recepty, ktoré zodpovedajú surovinám a obmedzeniam z nášho rozhovoru:")
+          : cleanText(parsed.reply, 5000);
       return json({
         reply,
-        recipeDraft: parsed.recipeDraft || null,
+        recipeDraft: noExactMatches ? null : (parsed.recipeDraft || null),
         recipeIds,
         recipeIdeas: [],
         appSuggestions: Array.isArray(parsed.appSuggestions) ? parsed.appSuggestions.slice(0, 5).map(x => cleanText(x, 500)) : []
