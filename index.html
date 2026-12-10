@@ -147,9 +147,9 @@ input,textarea,select{max-width:100%}
 </div>
 
 <div class="modal" id="recipeModal"><article class="sheet" id="recipeSheet"><button class="close" onclick="closeRecipe()">×</button><div id="recipeDetail"></div></article></div><div class="toast" id="toast"></div>
-<script src="savor-config.js?v=20261210-1400"></script>
-<script src="savor-app.js?v=20261210-1400"></script>
-<script type="module" src="firebase-auth.js?v=20261210-1400"></script>
+<script src="savor-config.js?v=20261210-1415"></script>
+<script src="savor-app.js?v=20261210-1415"></script>
+<script type="module" src="firebase-auth.js?v=20261210-1415"></script>
 <script>
 /* Emergency recipe renderer: keeps the published library visible if the main app runtime fails. */
 (async function savorEmergencyRecipeRecovery(){
@@ -159,7 +159,7 @@ input,textarea,select{max-width:100%}
       window.SAVOR_EMERGENCY_RECIPE_RECOVERY = {state:'not-needed', count:window.SAVOR_RECIPE_LIBRARY_COUNT || 0};
       return;
     }
-    const response = await fetch('./recipes.json?recovery=20261210-1400', {cache:'no-store'});
+    const response = await fetch('./recipes.json?recovery=20261210-1415', {cache:'no-store'});
     if (!response.ok) throw new Error('Recipe recovery HTTP ' + response.status);
     const items = await response.json();
     if (!Array.isArray(items) || !items.length) throw new Error('Published recipe data is empty or invalid.');
