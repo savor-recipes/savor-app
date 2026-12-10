@@ -57695,5 +57695,661 @@
     "tips": "Kuracie mäso naklep na rovnakú hrúbku, aby sa prepieklo rovnomerne. Rezeň nepreplňuj v košíku a po dopečení ho nechaj 2 minúty odpočinúť.",
     "variations": "Pre výraznejšiu klasickú chuť môžeš do šalátu pridať nadrobno nakrájanú kyslú uhorku; pri pridaní aktualizuj množstvo surovín a makrá.",
     "storage": "Zemiakový šalát uchovaj oddelene v uzavretej nádobe v chladničke do 2 dní. Rezeň je najlepší čerstvý; zvyšok uchovaj najviac 1 deň a zohrej v air fryeri."
+  },
+  {
+    "id": "ultra-cod-cauliflower-greenbeans",
+    "name": "Citrónová treska s karfiolovým pyré a zelenými fazuľkami",
+    "kcal": 296,
+    "p": 37,
+    "c": 23,
+    "f": 5.6,
+    "time": 25,
+    "tag": "Ultralow-cal · High Protein",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Low Calorie",
+      "Single Serve"
+    ],
+    "course": "Main",
+    "method": [
+      "oven",
+      "pan"
+    ],
+    "img": "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2024/11/25/FNM120124_baked-cod-with-cauliflower-spinach-mash_s4x3.jpg.rend.hgtvcom.826.620.suffix/1732577826312.webp",
+    "desc": "Šťavnatá citrónovo-cesnaková treska s jemným karfiolovo-zemiakovým pyré a zelenými fazuľkami. Ľahký obed s plnohodnotnou porciou bielkovín.",
+    "ingredients": [
+      [
+        "Treska, surový filet",
+        "160 g"
+      ],
+      [
+        "Karfiol",
+        "180 g"
+      ],
+      [
+        "Zemiak, surový",
+        "70 g"
+      ],
+      [
+        "Skyr natural",
+        "30 g"
+      ],
+      [
+        "Zelené fazuľky",
+        "100 g"
+      ],
+      [
+        "Olivový olej",
+        "2 g"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik (3 g)"
+      ],
+      [
+        "Citrónová šťava",
+        "10 ml"
+      ],
+      [
+        "Petržlenová vňať",
+        "5 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 190 °C. Tresku osušíš papierovou utierkou, ochuť soľou, korením, polovicou citrónovej šťavy a pretlačenou polovicou cesnaku.",
+      "Filet polož na papier na pečenie, potri malou časťou odváženého oleja a peč približne 12–15 minút podľa hrúbky. Hotová treska je nepriehľadná a ľahko sa oddeľuje na lupienky.",
+      "Karfiol rozdeľ na ružičky a zemiak nakrájaj na malé kocky. Uvar ich v mierne osolenej vode domäkka, približne 10–12 minút. Dôkladne sceď, aby pyré nebolo vodnaté.",
+      "Karfiol so zemiakom rozmixuj so skyrom, zvyškom citrónovej šťavy, petržlenom a korením. Soľ dolaď až po ochutnaní.",
+      "Fazuľky podus 5–7 minút v malom množstve vody. Na konci pridaj zvyšok oleja a cesnaku a krátko premiešaj. Podávaj s treskou a pyré."
+    ],
+    "source": "SAVOR · vlastná adaptácia",
+    "sourceUrl": "https://www.foodnetwork.com/recipes/food-network-kitchen/baked-cod-with-cauliflower-spinach-mash-21113122",
+    "photo": "Food Network · fotografia pečenej tresky s karfiolovým pyré; na fotografii je iná zeleninová príloha, preto je iba vizuálnou referenciou podobného jedla.",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 546,
+    "batchWeight": 546,
+    "nutritionStatus": "Odhad prepočítaný z uvedených gramáží a generických hodnôt surovín; značky a skutočná hmotnosť po tepelnej úprave môžu výsledok mierne zmeniť.",
+    "nutritionExtras": {
+      "fiber": 6.1,
+      "sugars": 5.4,
+      "saturatedFat": 1.1,
+      "salt": 0.75,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Výpočet z gramáží surovín; olej je započítaný v plnej odváženej dávke.",
+      "reviewFlags": [
+        "Fotografia je podobná, ale zobrazuje inú zeleninovú prílohu."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje rybu a mliečnu zložku (skyr)."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Ľahká, ale plnohodnotná porcia s treskou, zeleninou a malou zemiakovou zložkou v pyré.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 15,
+    "timeSplitStatus": "Čas prípravy a pečenia je rozdelený podľa postupu.",
+    "tips": "Tresku neprepekaj; tenší filet môže byť hotový už po 10–12 minútach.",
+    "variations": "Skyr môžeš nahradiť rovnakým množstvom hustého bieleho jogurtu; výživové hodnoty sa mierne zmenia.",
+    "storage": "Najlepšia je čerstvá. Zvyšok uchovaj v chladničke do 1 dňa a šetrne prehrej."
+  },
+  {
+    "id": "ultra-spinach-mushroom-frittata",
+    "name": "Špenátovo-šampiňónová frittata s cottage cheese",
+    "kcal": 265,
+    "p": 34,
+    "c": 7,
+    "f": 11,
+    "time": 22,
+    "tag": "Ultralow-cal · High Protein",
+    "cats": [
+      "Breakfast",
+      "Lunch",
+      "High Protein",
+      "Low Calorie",
+      "Single Serve"
+    ],
+    "course": "Main",
+    "method": [
+      "pan",
+      "oven"
+    ],
+    "img": "https://upload.wikimedia.org/wikipedia/commons/2/2b/%D0%A4%D1%80%D0%B8%D1%82%D0%B0%D1%82%D0%B0_%D1%81%D0%BE_%D1%81%D0%BF%D0%B0%D0%BD%D0%B0%D1%9C_%2801%29.jpg",
+    "desc": "Nadýchaná frittata s hubami, špenátom, cottage syrom a trochou fety. Veľká zeleninová porcia s vysokým obsahom bielkovín.",
+    "ingredients": [
+      [
+        "Vaječné bielky",
+        "150 g"
+      ],
+      [
+        "Vajce",
+        "1 ks (cca 50 g bez škrupiny)"
+      ],
+      [
+        "Cottage cheese, light",
+        "80 g"
+      ],
+      [
+        "Baby špenát",
+        "70 g"
+      ],
+      [
+        "Šampiňóny",
+        "80 g"
+      ],
+      [
+        "Feta",
+        "10 g"
+      ],
+      [
+        "Cesnak",
+        "1/2 strúčika (2 g)"
+      ],
+      [
+        "Čierne korenie, muškátový oriešok",
+        "podľa chuti"
+      ],
+      [
+        "Olej v spreji alebo nepriľnavá panvica",
+        "minimálne množstvo"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C. Šampiňóny očisti a nakrájaj na plátky, cesnak nasekaj nadrobno a špenát nahrubo posekaj.",
+      "Na dobrej nepriľnavej panvici nasucho alebo s minimálnym množstvom oleja opeč huby 4–5 minút, kým sa odparí ich voda a začnú zlatnúť. Pridaj cesnak a krátko premiešaj.",
+      "Pridaj špenát a nechaj ho zvädnúť. Ak pustí veľa tekutiny, nechaj ju odpariť, aby frittata nebola vodnatá.",
+      "Bielky, vajce a cottage jemne rozšľahaj. Cottage nemusí byť úplne hladký. Ochuť korením a malou štipkou muškátového orieška; soľ pridaj opatrne, pretože feta je slaná.",
+      "Vaječnú zmes nalej na zeleninu, povrch posyp rozdrobenou fetou a na miernom ohni nechaj 2–3 minúty zatiahnuť okraje.",
+      "Panvicu vhodnú do rúry vlož do rúry na 8–12 minút, kým stred stuhne. Ak rukoväť nie je teplovzdorná, prelej zmes do malej zapekacej nádoby. Pred krájaním nechaj 2 minúty odpočinúť."
+    ],
+    "source": "SAVOR · vlastná adaptácia",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A4%D1%80%D0%B8%D1%82%D0%B0%D1%82%D0%B0_%D1%81%D0%BE_%D1%81%D0%BF%D0%B0%D0%BD%D0%B0%D1%9C_(01).jpg",
+    "photo": "Deodora333 / Wikimedia Commons · skutočná fotografia špenátovej frittaty, CC BY-SA 4.0; na zábere nie sú jasne viditeľné šampiňóny ani cottage, preto ide o podobnú ilustračnú fotografiu.",
+    "yieldCount": 1,
+    "yieldUnit": "frittaty",
+    "portionGrams": 445,
+    "batchWeight": 445,
+    "nutritionStatus": "Odhad prepočítaný z uvedených gramáží; hodnoty cottage a fety sa líšia podľa značky.",
+    "nutritionExtras": {
+      "fiber": 2.6,
+      "sugars": 3.1,
+      "saturatedFat": 4.2,
+      "salt": 1.25,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z gramáží a generických hodnôt; započítaný je jeden celý žĺtok a malé množstvo fety.",
+      "reviewFlags": [
+        "Fotografia zobrazuje špenátovú frittatu, nie presne túto hubovo-cottage verziu.",
+        "Pri použití Wikimedia fotografie zachovať atribúciu a licenciu CC BY-SA 4.0."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje vajcia a mliečne výrobky."
+    },
+    "isMealPrep": true,
+    "isSingleServe": true,
+    "about": "Frittata je sýta aj bez veľkého množstva syra; cottage zvyšuje obsah bielkovín a huby so špenátom dodajú objem.",
+    "difficulty": "Jednoduché",
+    "prepTime": 7,
+    "cookTime": 15,
+    "timeSplitStatus": "Čas zahŕňa krátke opekanie zeleniny a dokončenie v rúre.",
+    "tips": "Zeleninu najprv dobre odpar, inak sa vaječná zmes môže zraziť vodnato.",
+    "variations": "Fetu môžeš vynechať alebo nahradiť 10 g parmezánu; prepočet sa zmení.",
+    "storage": "V uzavretej nádobe v chladničke do 2 dní; pri ohrievaní použi nižší výkon."
+  },
+  {
+    "id": "ultra-pork-apple-cabbage",
+    "name": "Bravčová panenka s jablkovou červenou kapustou a zemiakmi",
+    "kcal": 345,
+    "p": 37,
+    "c": 32,
+    "f": 8.5,
+    "time": 30,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Low Calorie",
+      "Single Serve"
+    ],
+    "course": "Main",
+    "method": [
+      "pan"
+    ],
+    "img": "https://media.hellofresh.com/q_100%2Cw_3840%2Cf_auto%2Cc_limit%2Cfl_lossy/recipes/image/HF_Y26_R56_W25_DE_EXP28346-18_main_high-7265ef9c.jpg",
+    "desc": "Šťavnatá panenka s jemne sladkokyslou jablkovo-kapustovou prílohou, varenými zemiakmi a horčicovým jogurtovým dipom.",
+    "ingredients": [
+      [
+        "Bravčová panenka, surová a očistená",
+        "140 g"
+      ],
+      [
+        "Červená kapusta",
+        "120 g"
+      ],
+      [
+        "Jablko",
+        "60 g"
+      ],
+      [
+        "Zemiaky, surové",
+        "80 g"
+      ],
+      [
+        "Grécky jogurt 0–2 %",
+        "30 g"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Dijonská horčica",
+        "5 g"
+      ],
+      [
+        "Jablčný ocot",
+        "5 ml"
+      ],
+      [
+        "Rasca",
+        "1/4 ČL"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Zemiaky nakrájaj na menšie kúsky a uvar v osolenej vode 12–15 minút domäkka. Sceď ich a nechaj odpariť.",
+      "Panenku očisti od blán, osušíš a nakrájaj na dva hrubšie medailóniky. Ochuť soľou a korením.",
+      "Na panvici rozohrej odvážený olej. Mäso opeč zo všetkých strán dohneda, potom stíš teplotu a dopeč podľa hrúbky. Vnútorná teplota v strede má dosiahnuť aspoň 63 °C; potom mäso nechaj 3 minúty odpočinúť.",
+      "Kapustu nakrájaj na tenké prúžky a jablko na malé kocky. Do tej istej panvice pridaj kapustu, jablko, rascu, ocot a 2–3 lyžice vody. Prikry a duste 8–10 minút, kým kapusta zmäkne, ale ešte drží tvar.",
+      "Jogurt premiešaj s dijonskou horčicou a čiernym korením. Panenku nakrájaj na plátky a podávaj s kapustou, zemiakmi a dipom."
+    ],
+    "source": "SAVOR · vlastná adaptácia",
+    "sourceUrl": "https://www.hellofresh.de/recipes/schnelles-schweinefilet-mit-rotkohl-and-doppelt-schweinefilet-69c256e6d795c2c9e4ffd152",
+    "photo": "HelloFresh · skutočná fotografia panenky s červenou kapustou a zemiakmi; zobrazuje podobné jedlo, nie presne túto odľahčenú verziu s jablkom a jogurtovým dipom.",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 443,
+    "batchWeight": 443,
+    "nutritionStatus": "Odhad prepočítaný z uvedených gramáží; výsledok závisí od očistenia mäsa a konkrétneho jogurtu.",
+    "nutritionExtras": {
+      "fiber": 5.1,
+      "sugars": 9.2,
+      "saturatedFat": 2.1,
+      "salt": 0.85,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z gramáží; olej je započítaný v plnej dávke.",
+      "reviewFlags": [
+        "Fotografia zobrazuje podobné jedlo s iným dochutením a úpravou zemiakov."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje bravčové mäso a mliečny výrobok; horčica je alergén."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Klasická kombinácia panenky, kapusty a zemiakov v menšej, presne odváženej porcii.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 20,
+    "timeSplitStatus": "Čas zahŕňa varenie zemiakov, opekanie mäsa a dusenie kapusty.",
+    "tips": "Panenku po opečení nechaj odpočinúť a nekrájaj ju hneď; zostane šťavnatejšia.",
+    "variations": "Pre výraznejšiu chuť pridaj trochu tymianu alebo majoránu.",
+    "storage": "V chladničke do 2 dní. Dip skladuj oddelene."
+  },
+  {
+    "id": "ultra-tomato-fennel-shrimp-soup",
+    "name": "Paradajkovo-feniklová polievka s krevetami a bielou fazuľou",
+    "kcal": 230,
+    "p": 33,
+    "c": 18,
+    "f": 2,
+    "time": 22,
+    "tag": "Ultralow-cal · High Protein",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Soup",
+      "High Protein",
+      "Low Calorie",
+      "Single Serve"
+    ],
+    "course": "Main",
+    "method": [
+      "pan"
+    ],
+    "img": "https://mindfulchef.imgix.net/recipes/3125/55e02ce377b44f93dfe56c7236d490ea.jpg?auto=format&crop=focalpoint&fit=crop&h=900&q=50&w=1200",
+    "desc": "Ľahká paradajková polievka s krevetami, feniklom a trochou bielej fazule. Výrazná chuť, veľká miska a vysoký obsah bielkovín.",
+    "ingredients": [
+      [
+        "Krevety, lúpané a surové",
+        "140 g"
+      ],
+      [
+        "Fenikel",
+        "80 g"
+      ],
+      [
+        "Paradajky",
+        "150 g"
+      ],
+      [
+        "Biely vývar, nízkoslaný",
+        "180 ml"
+      ],
+      [
+        "Biela fazuľa, varená a scedená",
+        "30 g"
+      ],
+      [
+        "Cibuľa",
+        "25 g"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik (3 g)"
+      ],
+      [
+        "Citrónová šťava",
+        "10 ml"
+      ],
+      [
+        "Kôpor alebo petržlen",
+        "5 g"
+      ],
+      [
+        "Olivový olej",
+        "1 g"
+      ],
+      [
+        "Čierne korenie a soľ",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Fenikel očisti, odstráň tvrdú spodnú časť a nakrájaj na tenké plátky. Cibuľu nakrájaj nadrobno, cesnak nasekaj.",
+      "V malom hrnci zohrej olej a na miernom ohni 3–4 minúty zmäkči cibuľu s feniklom. Neopekaj ich dohneda; majú zmäknúť a uvoľniť vôňu.",
+      "Pridaj cesnak, nakrájané paradajky a vývar. Priveď k miernemu varu a pod pokrievkou var 10–12 minút, kým fenikel zmäkne.",
+      "Pridaj prepláchnutú fazuľu a krevety. Ak používaš surové krevety, var ich 3–4 minúty, kým budú nepriehľadné a pevné; neprevar ich.",
+      "Polievku dochuť citrónovou šťavou, korením a podľa potreby soľou. Na záver pridaj nasekaný kôpor alebo petržlen."
+    ],
+    "source": "SAVOR · vlastná adaptácia",
+    "sourceUrl": "https://www.mindfulchef.com/healthy-recipes/prawn-summer-stew",
+    "photo": "Mindful Chef · skutočná fotografia paradajkovo-feniklového prawn stew s bielou fazuľou; veľmi blízka vizuálna referencia, recept na fotografii obsahuje aj ďalšie dochutenie.",
+    "yieldCount": 1,
+    "yieldUnit": "misky",
+    "portionGrams": 624,
+    "batchWeight": 624,
+    "nutritionStatus": "Odhad prepočítaný z gramáží a generických hodnôt; obsah bielkovín závisí od druhu a značky kreviet.",
+    "nutritionExtras": {
+      "fiber": 5.4,
+      "sugars": 8.5,
+      "saturatedFat": 0.3,
+      "salt": 1.1,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z gramáží; vývar je započítaný ako nízkoslaný.",
+      "reviewFlags": [
+        "Fotografia zobrazuje podobnú polievku s odlišným dochutením a oblohou."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje kôrovce; vývar môže obsahovať ďalšie alergény."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Veľká miska s krevetami, zeleninou a malým množstvom fazule, ktorá pridá vlákninu a trochu sacharidov.",
+    "difficulty": "Jednoduché",
+    "prepTime": 8,
+    "cookTime": 14,
+    "timeSplitStatus": "Čas zahŕňa zmäknutie feniklu a krátke dovarenie kreviet.",
+    "tips": "Krevety pridávaj až na konci; dlhé varenie ich zbytočne vysuší.",
+    "variations": "Pre sýtejšiu polievku zvýš fazuľu na 60 g a prepočítaj výživové hodnoty.",
+    "storage": "Najlepšia čerstvá. Ak ju pripravuješ vopred, krevety skladuj a ohrievaj opatrne; v chladničke maximálne 1 deň."
+  },
+  {
+    "id": "ultra-chicken-lettuce-cottage-cups",
+    "name": "Kuracie šalátové poháriky s bylinkovým cottage krémom",
+    "kcal": 258,
+    "p": 41,
+    "c": 9,
+    "f": 6,
+    "time": 20,
+    "tag": "Ultralow-cal · High Protein",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Low Calorie",
+      "Single Serve"
+    ],
+    "course": "Main",
+    "method": [
+      "pan",
+      "no-cook"
+    ],
+    "img": "https://images.heb.com/is/image/HEBGrocery/Test/greek-chicken-lettuce-wraps-with-tzatziki-recipe.jpg?v=1",
+    "desc": "Chrumkavé listy rímskeho šalátu plnené opečeným kuracím mäsom, zeleninou a sviežim bylinkovým cottage krémom.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "130 g"
+      ],
+      [
+        "Cottage cheese light",
+        "70 g"
+      ],
+      [
+        "Rímsky šalát, veľké listy",
+        "60 g"
+      ],
+      [
+        "Uhorka",
+        "80 g"
+      ],
+      [
+        "Paradajky",
+        "80 g"
+      ],
+      [
+        "Grécky jogurt 0–2 %",
+        "20 g"
+      ],
+      [
+        "Citrónová šťava",
+        "8 ml"
+      ],
+      [
+        "Pažítka a kôpor",
+        "5 g"
+      ],
+      [
+        "Cesnakový prášok, paprika, čierne korenie",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Kuracie prsia osušíš a nakrájaj na malé kúsky. Ochuť paprikou, cesnakovým práškom, korením a trochou soli.",
+      "Rozohrej nepriľnavú panvicu a kuracie kúsky opeč 6–8 minút podľa veľkosti, kým budú úplne prepečené. V strede majú dosiahnuť 74 °C. Nechaj ich 2 minúty odpočinúť.",
+      "Cottage rozmixuj s jogurtom, citrónovou šťavou, pažítkou a kôprom na hustý krém. Ak je príliš hustý, pridaj 1 čajovú lyžičku vody; ďalší jogurt už nepridávaj, aby sa zachovali hodnoty.",
+      "Uhorku a paradajky nakrájaj na malé kocky. Listy šalátu umy a dôkladne osušíš; vyber väčšie neporušené listy.",
+      "Do každého listu daj zeleninu, kuracie kúsky a lyžičku cottage krému. Podávaj ihneď, aby šalát zostal chrumkavý."
+    ],
+    "source": "SAVOR · vlastná adaptácia",
+    "sourceUrl": "https://www.heb.com/recipe/recipe-detail/greek-chicken-lettuce-wraps-with-tzatziki",
+    "photo": "H-E-B · skutočná fotografia kuracích šalátových wrapov s bylinkovým jogurtovým dipom; fotografia je blízka, ale zobrazuje tzatziki a inú úpravu kurčaťa.",
+    "yieldCount": 1,
+    "yieldUnit": "porcie (3–4 šalátové poháriky)",
+    "portionGrams": 458,
+    "batchWeight": 458,
+    "nutritionStatus": "Odhad prepočítaný z gramáží; hodnoty cottage a jogurtu sa líšia podľa značky.",
+    "nutritionExtras": {
+      "fiber": 2.7,
+      "sugars": 5.1,
+      "saturatedFat": 1.5,
+      "salt": 0.85,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z gramáží surovín; kuracie mäso je vážené v surovom stave.",
+      "reviewFlags": [
+        "Fotografia zobrazuje podobné šalátové wrapy s jogurtovým dipom, nie presne cottage krém."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje kuracie mäso a mliečne výrobky."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Tri až štyri veľké šalátové poháriky tvoria jednu porciu; cottage krém nahrádza kalorickejšie majonézové omáčky.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 10,
+    "timeSplitStatus": "Čas zahŕňa opekanie kurčaťa a studenú prípravu zeleniny a krému.",
+    "tips": "Šalátové listy pred plnením úplne osušíš, inak krém a šťava zo zeleniny stečú.",
+    "variations": "Do krému môžeš pridať citrónovú kôru alebo údenú papriku.",
+    "storage": "Kurča a krém skladuj oddelene v chladničke do 2 dní; šalát naplň až tesne pred jedlom."
+  },
+  {
+    "id": "ultra-beef-cauliflower-steak",
+    "name": "Hovädzí steak s karfiolovým pyré a zelenými fazuľkami",
+    "kcal": 348,
+    "p": 37.5,
+    "c": 26,
+    "f": 11.5,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Low Calorie",
+      "Single Serve"
+    ],
+    "course": "Main",
+    "method": [
+      "pan"
+    ],
+    "img": "https://www.mealbff.com/media/meals/_tile/steak-with-garlic-cauliflower-mash.webp?v=1791061219650.786",
+    "desc": "Opečený chudý hovädzí steak s jemným karfiolovo-zemiakovým pyré a zelenými fazuľkami. Plnohodnotná porcia s vysokým obsahom bielkovín.",
+    "ingredients": [
+      [
+        "Chudý hovädzí steak (napr. zadné alebo nízkotučný rump), surový",
+        "130 g"
+      ],
+      [
+        "Karfiol",
+        "180 g"
+      ],
+      [
+        "Zemiak, surový",
+        "60 g"
+      ],
+      [
+        "Grécky jogurt 0–2 %",
+        "30 g"
+      ],
+      [
+        "Zelené fazuľky",
+        "100 g"
+      ],
+      [
+        "Olivový olej",
+        "2 g"
+      ],
+      [
+        "Cesnak",
+        "1 strúčik (3 g)"
+      ],
+      [
+        "Tymián",
+        "podľa chuti"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Karfiol rozdeľ na ružičky a zemiak nakrájaj na malé kocky. Uvar ich v osolenej vode domäkka, približne 10–12 minút. Dôkladne sceď.",
+      "Zelené fazuľky uvar alebo podus 5–7 minút, aby zmäkli, ale zostali mierne chrumkavé. Sceď ich.",
+      "Mäso osušíš, osoľ a okoreň tesne pred opekaním. Na rozpálenej panvici rozohrej odvážený olej a steak opeč podľa hrúbky a požadovaného prepečenia. Čas závisí od hrúbky; použi teplomer a dodrž bezpečnú vnútornú teplotu podľa typu rezu.",
+      "Steak po opečení nechaj aspoň 3 minúty odpočívať. Medzitým karfiol so zemiakom rozmixuj s jogurtom, pretlačeným cesnakom, tymianom a korením na hladké pyré.",
+      "Steak nakrájaj naprieč vláknami a podávaj s pyré a fazuľkami. Šťavu, ktorá sa uvoľnila pri odpočinku, môžeš pridať na mäso."
+    ],
+    "source": "SAVOR · vlastná adaptácia",
+    "sourceUrl": "https://www.mealbff.com/recipes/steak-with-garlic-cauliflower-mash/",
+    "photo": "Meal BFF · skutočná fotografia steaku s karfiolovým pyré a zelenými fazuľkami; veľmi blízka vizuálna referencia, fotografia však zobrazuje iný rez mäsa a bohatšie pyré.",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 506,
+    "batchWeight": 506,
+    "nutritionStatus": "Odhad prepočítaný z gramáží; hodnoty hovädzieho mäsa sa výrazne líšia podľa rezu a odrezania tuku.",
+    "nutritionExtras": {
+      "fiber": 7.2,
+      "sugars": 5.4,
+      "saturatedFat": 3.8,
+      "salt": 0.9,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z gramáží; mäso je vážené surové a olej započítaný v celej dávke.",
+      "reviewFlags": [
+        "Fotografia zobrazuje podobný steak s karfiolovým pyré a fazuľkami, nie presne rovnaký rez a recept."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje hovädzie mäso a mliečny výrobok."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Steak je doplnený veľkou porciou zeleniny a malým zemiakom v pyré, aby jedlo zostalo sýte a malo rozumnú energetickú hodnotu.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 15,
+    "timeSplitStatus": "Čas závisí od hrúbky steaku a požadovaného prepečenia.",
+    "tips": "Vyberaj chudší rez a mäso po opečení nechaj odpočívať; hrúbka steaku mení čas prípravy.",
+    "variations": "Ak chceš ešte ľahšie pyré, zemiak nahraď ďalšími 60 g karfiolu; zmení sa konzistencia aj výživové hodnoty.",
+    "storage": "Najlepšie čerstvé; zvyšok uchovaj v chladničke do 1 dňa."
   }
 ]
