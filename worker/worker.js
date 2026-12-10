@@ -178,7 +178,7 @@ PRAVIDLÁ PRE APLIKÁCIU:
         method: "POST",
         headers: { "Authorization": `Bearer ${env.OPENAI_API_KEY}`, "Content-Type": "application/json" },
         body: JSON.stringify({
-          model: env.OPENAI_MODEL || "gpt-6-luna",
+          model: env.OPENAI_MODEL || "gpt-4.1-mini",
           store: false,
           max_output_tokens: 1800,
           input,
