@@ -84,7 +84,7 @@ jobs:
           ids = IDs()
           ids.feed(html)
           assert len(ids.values) == len(set(ids.values)), "Static HTML contains duplicate IDs"
-          assert 'savor-app.js?v=20261210-0727' in html, "The main app runtime must use the current cache-busting version"
+          assert 'savor-app.js?v=20261210-0815' in html, "The main app runtime must use the current cache-busting version"
 
           required = ['id="homeGrid"', 'id="exploreGrid"', 'id="plannerContent"', 'id="kitchenContent"', 'id="recipeModal"', 'savor-config.js', 'savor-app.js', 'firebase-auth.js']
           for item in required:
