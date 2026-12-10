@@ -36740,7 +36740,8 @@
     "timeSplitStatus": "odhad rozdelený podľa času uvedeného v postupe",
     "tips": "Panvicu alebo rúru dobre predhrej, suroviny neprepĺňaj a mäso po tepelnej úprave nechaj krátko odpočinúť.",
     "variations": "Podľa chuti môžeš použiť inú chudú bielkovinovú surovinu; pri zámene mäsa za tofu alebo strukoviny uprav čas tepelnej úpravy.",
-    "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote."
+    "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote.",
+    "nutritionStatus": "Orientačný výpočet z gramáží a generických hodnôt surovín. Vývar, omáčky, značky a nepresné množstvá môžu výsledok ovplyvniť."
   },
   {
     "id": "savor-crispy-chicken-gyros-pita",
@@ -36846,7 +36847,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "Panvicu alebo rúru dobre predhrej, suroviny neprepĺňaj a mäso po tepelnej úprave nechaj krátko odpočinúť.",
     "variations": "Podľa chuti môžeš použiť inú chudú bielkovinovú surovinu; pri zámene mäsa za tofu alebo strukoviny uprav čas tepelnej úpravy.",
-    "storage": ""
+    "storage": "",
+    "nutritionStatus": "Orientačný výpočet z gramáží a generických hodnôt surovín. Vývar, omáčky, značky a nepresné množstvá môžu výsledok ovplyvniť."
   },
   {
     "id": "savor-gochujang-tofu-noodles-light",
@@ -36966,7 +36968,8 @@
     "timeSplitStatus": "odhad rozdelený podľa času uvedeného v postupe",
     "tips": "Suroviny rozlož do jednej vrstvy a v polovici prípravy ich otoč alebo pretrep, aby sa prepiekli rovnomerne.",
     "variations": "Zeleninu môžeš obmeniť podľa sezóny a dochutenie posunúť citrónom, chilli alebo čerstvými bylinkami.",
-    "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote."
+    "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote.",
+    "nutritionStatus": "Orientačný výpočet z gramáží a generických hodnôt surovín. Vývar, omáčky, značky a nepresné množstvá môžu výsledok ovplyvniť."
   },
   {
     "id": "savor-greek-gigantes-feta",
@@ -37076,7 +37079,8 @@
     "timeSplitStatus": "odhad rozdelený podľa času uvedeného v postupe",
     "tips": "Tofu alebo strukoviny pred opekaním dobre osušíš a dochucuj postupne, aby sa na povrchu vytvorila výrazná chuť.",
     "variations": "Zeleninu môžeš obmeniť podľa sezóny a dochutenie posunúť citrónom, chilli alebo čerstvými bylinkami.",
-    "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote."
+    "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote.",
+    "nutritionStatus": "Orientačný výpočet z gramáží a generických hodnôt surovín. Vývar, omáčky, značky a nepresné množstvá môžu výsledok ovplyvniť."
   },
   {
     "id": "savor-light-pesto-chicken-gnocchi",
@@ -37187,7 +37191,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "Panvicu alebo rúru dobre predhrej, suroviny neprepĺňaj a mäso po tepelnej úprave nechaj krátko odpočinúť.",
     "variations": "Podľa chuti môžeš použiť inú chudú bielkovinovú surovinu; pri zámene mäsa za tofu alebo strukoviny uprav čas tepelnej úpravy.",
-    "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote."
+    "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote.",
+    "nutritionStatus": "Orientačný výpočet z gramáží a generických hodnôt surovín. Vývar, omáčky, značky a nepresné množstvá môžu výsledok ovplyvniť."
   },
   {
     "id": "savor-parmesan-cauliflower-bites",
@@ -37290,7 +37295,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "Suroviny rozlož do jednej vrstvy a v polovici prípravy ich otoč alebo pretrep, aby sa prepiekli rovnomerne.",
     "variations": "Zeleninu a bylinky môžeš prispôsobiť sezóne; zachovaj približne rovnaké množstvo surovín, aby sa nezmenila konzistencia.",
-    "storage": "Po vychladnutí ulož do uzavretej nádoby v chladničke a spotrebuj do 2 dní; pri dlhšom skladovaní porcie zamraz."
+    "storage": "Po vychladnutí ulož do uzavretej nádoby v chladničke a spotrebuj do 2 dní; pri dlhšom skladovaní porcie zamraz.",
+    "nutritionStatus": "Orientačný výpočet z gramáží a generických hodnôt surovín. Vývar, omáčky, značky a nepresné množstvá môžu výsledok ovplyvniť."
   },
   {
     "id": "savor-mini-cottage-spinach-muffins",
@@ -37505,7 +37511,8 @@
     "timeSplitStatus": "odhad rozdelený podľa času uvedeného v postupe",
     "tips": "Suroviny rozlož do jednej vrstvy a v polovici prípravy ich otoč alebo pretrep, aby sa prepiekli rovnomerne.",
     "variations": "Zeleninu môžeš obmeniť podľa sezóny a dochutenie posunúť citrónom, chilli alebo čerstvými bylinkami.",
-    "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote."
+    "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote.",
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických hodnôt surovín; značky a nepresné množstvá môžu výsledok ovplyvniť."
   },
   {
     "id": "savor-tomato-mozzarella-pesto-pinwheels",
@@ -37690,7 +37697,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "Tofu alebo strukoviny pred opekaním dobre osušíš a dochucuj postupne, aby sa na povrchu vytvorila výrazná chuť.",
     "variations": "Zeleninu môžeš obmeniť podľa sezóny a dochutenie posunúť citrónom, chilli alebo čerstvými bylinkami.",
-    "storage": "Po vychladnutí ulož do uzavretej nádoby v chladničke a spotrebuj do 2 dní; pri dlhšom skladovaní porcie zamraz."
+    "storage": "Po vychladnutí ulož do uzavretej nádoby v chladničke a spotrebuj do 2 dní; pri dlhšom skladovaní porcie zamraz.",
+    "nutritionStatus": "Orientačný výpočet z gramáží a generických hodnôt surovín. Vývar, omáčky, značky a nepresné množstvá môžu výsledok ovplyvniť."
   },
   {
     "id": "savor-mini-tortilla-pizza-cups",
@@ -37779,7 +37787,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "Panvicu alebo rúru dobre predhrej, suroviny neprepĺňaj a mäso po tepelnej úprave nechaj krátko odpočinúť.",
     "variations": "Podľa chuti môžeš použiť inú chudú bielkovinovú surovinu; pri zámene mäsa za tofu alebo strukoviny uprav čas tepelnej úpravy.",
-    "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote."
+    "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote.",
+    "nutritionStatus": "Orientačný výpočet z gramáží a generických hodnôt surovín. Vývar, omáčky, značky a nepresné množstvá môžu výsledok ovplyvniť."
   },
   {
     "id": "savor-mini-pistachio-raspberry-cheesecake-bites",
@@ -38104,7 +38113,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "",
     "variations": "Ovocnú časť môžeš obmeniť za sezónne ovocie v podobnom množstve; pri sladkosti dolaď sladidlo podľa chuti.",
-    "storage": ""
+    "storage": "",
+    "nutritionStatus": "Orientačný výpočet z gramáží a generických hodnôt surovín. Vývar, omáčky, značky a nepresné množstvá môžu výsledok ovplyvniť."
   },
   {
     "id": "savor-mini-lemon-meringue-tartlets",
@@ -38218,7 +38228,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "",
     "variations": "Chuť môžeš obmeniť vanilkou, škoricou, citrusovou kôrou alebo iným ovocím; pri výmene mliečnych surovín sa môže zmeniť konzistencia.",
-    "storage": "Po vychladnutí ulož do uzavretej nádoby v chladničke a spotrebuj do 2 dní; pri dlhšom skladovaní porcie zamraz."
+    "storage": "Po vychladnutí ulož do uzavretej nádoby v chladničke a spotrebuj do 2 dní; pri dlhšom skladovaní porcie zamraz.",
+    "nutritionStatus": "Orientačný výpočet z gramáží a generických hodnôt surovín. Vývar, omáčky, značky a nepresné množstvá môžu výsledok ovplyvniť."
   },
   {
     "id": "savor-mini-raspberry-white-chocolate-donuts",
@@ -38525,7 +38536,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "",
     "variations": "Zeleninu a bylinky môžeš prispôsobiť sezóne; zachovaj približne rovnaké množstvo surovín, aby sa nezmenila konzistencia.",
-    "storage": "Po vychladnutí ulož do uzavretej nádoby v chladničke a spotrebuj do 2 dní; pri dlhšom skladovaní porcie zamraz."
+    "storage": "Po vychladnutí ulož do uzavretej nádoby v chladničke a spotrebuj do 2 dní; pri dlhšom skladovaní porcie zamraz.",
+    "nutritionStatus": "Orientačný výpočet z gramáží a generických hodnôt surovín. Vývar, omáčky, značky a nepresné množstvá môžu výsledok ovplyvniť."
   },
   {
     "id": "savor-greek-yogurt-naan",
@@ -38707,7 +38719,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "",
     "variations": "Zeleninu a bylinky môžeš prispôsobiť sezóne; zachovaj približne rovnaké množstvo surovín, aby sa nezmenila konzistencia.",
-    "storage": "Po vychladnutí ulož do uzavretej nádoby v chladničke a spotrebuj do 2 dní; pri dlhšom skladovaní porcie zamraz."
+    "storage": "Po vychladnutí ulož do uzavretej nádoby v chladničke a spotrebuj do 2 dní; pri dlhšom skladovaní porcie zamraz.",
+    "nutritionStatus": "Orientačný výpočet z gramáží a generických hodnôt surovín. Vývar, omáčky, značky a nepresné množstvá môžu výsledok ovplyvniť."
   },
   {
     "id": "savor-wholegrain-protein-rolls",
@@ -38802,7 +38815,8 @@
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "",
     "variations": "Zeleninu a bylinky môžeš prispôsobiť sezóne; zachovaj približne rovnaké množstvo surovín, aby sa nezmenila konzistencia.",
-    "storage": "Po vychladnutí ulož do uzavretej nádoby v chladničke a spotrebuj do 2 dní; pri dlhšom skladovaní porcie zamraz."
+    "storage": "Po vychladnutí ulož do uzavretej nádoby v chladničke a spotrebuj do 2 dní; pri dlhšom skladovaní porcie zamraz.",
+    "nutritionStatus": "Orientačný výpočet z gramáží a generických hodnôt surovín. Vývar, omáčky, značky a nepresné množstvá môžu výsledok ovplyvniť."
   },
   {
     "id": "savor-rosemary-tomato-light-focaccia",
