@@ -146,12 +146,47 @@ input,textarea,select{max-width:100%}
 </main>
 </div>
 
-
-</main>
-</div>
-
 <div class="modal" id="recipeModal"><article class="sheet" id="recipeSheet"><button class="close" onclick="closeRecipe()">×</button><div id="recipeDetail"></div></article></div><div class="toast" id="toast"></div>
 <script src="savor-config.js?v=20261210-0727"></script>
 <script src="savor-app.js?v=20261210-0727"></script>
 <script type="module" src="firebase-auth.js?v=20261210-0727"></script>
+<script>
+/* Emergency recipe renderer: keeps the published library visible if the main app runtime fails. */
+(async function savorEmergencyRecipeRecovery(){
+  try {
+    const response = await fetch('./recipes.json?recovery=20261210-1', {cache:'no-store'});
+    if (!response.ok) throw new Error('Recipe recovery HTTP ' + response.status);
+    const items = await response.json();
+    if (!Array.isArray(items) || !items.length) throw new Error('Published recipe data is empty or invalid.');
+    const makeCard = recipe => {
+      const article = document.createElement('article');
+      article.className = 'recipe'; article.tabIndex = 0; article.setAttribute('role','button');
+      article.addEventListener('click', () => { if (typeof window.openRecipe === 'function') window.openRecipe(recipe.id); });
+      const photo = document.createElement('div'); photo.className = 'photo';
+      const img = document.createElement('img'); img.src = recipe.img || ''; img.alt = recipe.name || 'SAVOR recipe'; img.loading = 'lazy'; img.decoding = 'async';
+      img.addEventListener('error', () => { img.classList.add('image-missing'); img.alt = 'Fotografia sa nepodarila načítať'; }, {once:true});
+      photo.appendChild(img); article.appendChild(photo);
+      const name = document.createElement('h3'); name.textContent = recipe.name || 'SAVOR recipe'; article.appendChild(name);
+      const meta = document.createElement('div'); meta.className = 'meta';
+      meta.textContent = (recipe.time || '—') + ' min · ' + (recipe.kcal ?? '—') + ' kcal / porcia · ' + (recipe.p ?? '—') + ' g bielkovín'; article.appendChild(meta);
+      const tag = document.createElement('span'); tag.className = 'tag'; tag.textContent = recipe.tag || ''; article.appendChild(tag);
+      return article;
+    };
+    const home = document.getElementById('homeGrid');
+    if (home && !home.querySelector('.recipe')) home.replaceChildren(...items.slice(0,8).map(makeCard));
+    const sweets = items.filter(recipe => Array.isArray(recipe.cats) && recipe.cats.includes('Sweet Treats'));
+    const sweetGrid = document.getElementById('sweetGrid');
+    if (sweetGrid && !sweetGrid.querySelector('.recipe')) sweetGrid.replaceChildren(...sweets.slice(0,4).map(makeCard));
+    const explore = document.getElementById('exploreGrid');
+    if (explore && !explore.querySelector('.recipe')) explore.replaceChildren(...items.map(makeCard));
+    const count = document.getElementById('resultCount');
+    if (count && !count.textContent.trim()) count.textContent = items.length + ' receptov';
+    window.SAVOR_EMERGENCY_RECIPE_RECOVERY = {state:'loaded', count:items.length};
+    document.querySelectorAll('#homeGrid[aria-busy],#sweetGrid[aria-busy],#exploreGrid[aria-busy]').forEach(node => node.removeAttribute('aria-busy'));
+  } catch (error) {
+    window.SAVOR_EMERGENCY_RECIPE_RECOVERY = {state:'error', message:error?.message || String(error)};
+    console.error('SAVOR emergency recipe recovery failed:', error);
+  }
+})();
+</script>
 </body></html>
