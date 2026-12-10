@@ -54970,10 +54970,10 @@
   {
     "id": "miso-salmon-rice-bowl",
     "name": "Miso salmon bowl s avokádom a chrumkavou zeleninou",
-    "kcal": 500,
-    "p": 28,
-    "c": 47,
-    "f": 22,
+    "kcal": 410,
+    "p": 22,
+    "c": 35,
+    "f": 17,
     "time": 30,
     "tag": "SAVOR",
     "cats": [
@@ -54983,27 +54983,27 @@
       "High Protein"
     ],
     "img": "https://images.production.immediate.co.uk/volatile/sites/30/2023/03/Healthy-salmon-bowl-2d4e4fd.jpg?quality=90&resize=708%2C643",
-    "desc": "Bowl s hnedou ryžou, lososom, avokádom, uhorkou, paprikou, jarnou cibuľkou a kefírovo-miso dressingom.",
+    "desc": "Jednoporcová miska s lososom, menšou porciou hnedej ryže, paprikou, uhorkou, avokádom a ľahkým miso-kefírovým dressingom.",
     "ingredients": [
       [
         "Losos, surový",
-        "110 g"
+        "85 g"
       ],
       [
         "Hnedá ryža, suchá",
-        "45 g"
+        "30 g"
       ],
       [
         "Červená paprika",
-        "55 g"
+        "70 g"
       ],
       [
         "Avokádo",
-        "35 g"
+        "20 g"
       ],
       [
         "Uhorka",
-        "60 g"
+        "70 g"
       ],
       [
         "Jarná cibuľka",
@@ -55031,7 +55031,7 @@
       ],
       [
         "Olej",
-        "3 ml"
+        "1 ml"
       ],
       [
         "Chilli omáčka",
@@ -55040,30 +55040,30 @@
     ],
     "steps": [
       "Ryžu prepláchni a uvar podľa návodu. Po dovarení ju nechaj 5 minút dôjsť pod pokrievkou.",
-      "Premiešaj kefír, miso pastu a med. Ochutnaj; miso je slané, preto dressing automaticky nedosáľaj.",
+      "Premiešaj kefír, miso pastu a med. Miso je slané, preto dressing najprv ochutnaj a nedosáľaj ho automaticky.",
       "Papriku nakrájaj na pásiky, uhorku na polkolieska, jarnú cibuľku na kolieska a avokádo na plátky.",
-      "Na panvici zohrej olej, pridaj zázvor, cesnak a papriku a krátko restuj približne 2 minúty.",
+      "Na nepriľnavej panvici použi 1 ml oleja, pridaj zázvor, cesnak a papriku a krátko restuj približne 2 minúty. Ak sa prichytáva, pridaj lyžicu vody.",
       "Pridaj lososa, prikry a na strednom ohni priprav približne 4–6 minút podľa hrúbky, kým je úplne prepečený a ľahko sa oddeľuje na kúsky.",
-      "Do misky daj ryžu, lososa, papriku, uhorku a avokádo. Posyp jarnou cibuľkou a polej miso dressingom."
+      "Do misky daj ryžu, lososa, papriku, uhorku a avokádo. Posyp jarnou cibuľkou a polej miso-kefírovým dressingom."
     ],
     "source": "SAVOR – jednoporcová adaptácia; podklady a fotografia z uvedeného zdroja.",
     "yieldCount": 1,
     "yieldUnit": "porcie",
-    "portionGrams": 430,
-    "batchWeight": 430,
+    "portionGrams": 420,
+    "batchWeight": 420,
     "sourceUrl": "https://www.bbcgoodfood.com/recipes/healthy-salmon-bowl",
-    "nutritionStatus": "Orientačný prepočet podľa uvedených gramáží; losos, ryža a značky dressingových surovín môžu hodnoty meniť.",
+    "nutritionStatus": "Odhad podľa upravených gramáží na jednu porciu. Ryža je vážená v suchom stave, losos v surovom; skutočné hodnoty sa líšia podľa výrobkov.",
     "photo": "BBC Good Food – fotografia lososovej misky s ryžou, paprikou, avokádom, uhorkou a svetlým dressingom.",
     "nutritionExtras": {
       "fiber": 5,
-      "sugars": 7,
+      "sugars": 6,
       "saturatedFat": 3,
-      "salt": 1.1,
+      "salt": 0.9,
       "per100g": {},
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Odhad z gramáží jednotlivých surovín; ryža je započítaná v suchom stave a losos v surovom stave."
+      "method": "Orientačný výpočet podľa gramáží a bežných nutričných hodnôt surovín."
     },
     "dietaryFlags": {
       "vegetarian": false,
@@ -55073,11 +55073,11 @@
     },
     "isMealPrep": false,
     "isSingleServe": true,
-    "about": "Miso dressing dodáva umami chuť a čerstvé komponenty zostávajú v miske oddelené.",
+    "about": "Plnohodnotná miska s lososom a sviežou zeleninou; dressing je krémový vďaka kefíru, nie majonéze.",
     "difficulty": "Jednoduché",
     "prepTime": 15,
     "cookTime": 15,
-    "tips": "Ryžu odváž v suchom stave. Lososa priprav podľa hrúbky a vždy skontroluj, že je v strede hotový.",
+    "tips": "Ryžu odváž v suchom stave. Lososa priprav podľa hrúbky a vždy skontroluj, že je v strede hotový. Na nepriľnavej panvici stačí minimum oleja.",
     "variations": "Dochutenie uprav podľa chuti; pri zmene hlavnej suroviny treba zmeniť aj fotografiu.",
     "storage": "V chladničke uchovaj najviac 2 dni; ryžu a čerstvé prílohy skladuj oddelene.",
     "isPublic": true
@@ -55085,10 +55085,10 @@
   {
     "id": "satay-tofu-rainbow-bowl",
     "name": "Satay tofu rainbow bowl s edamame a avokádom",
-    "kcal": 510,
-    "p": 28,
-    "c": 49,
-    "f": 23,
+    "kcal": 415,
+    "p": 24,
+    "c": 34,
+    "f": 17,
     "time": 27,
     "tag": "SAVOR",
     "cats": [
@@ -55099,35 +55099,35 @@
       "Vegetarian"
     ],
     "img": "https://images.production.immediate.co.uk/volatile/sites/30/2026/04/Satay-tofu-bowls-fb93db8.jpg?quality=90&resize=500%2C454",
-    "desc": "Chrumkavé tofu, hnedá ryža, edamame, uhorka, reďkovky a avokádo s arašidovo-limetkovou satay omáčkou.",
+    "desc": "Farebná satay miska s tofu, edamame, uhorkou, reďkovkami, trochou avokáda a ľahkou arašidovo-limetkovou omáčkou.",
     "ingredients": [
       [
         "Hnedá ryža, suchá",
-        "40 g"
+        "30 g"
       ],
       [
         "Pevné tofu",
-        "100 g"
+        "80 g"
       ],
       [
         "Edamame, lúpané",
-        "50 g"
+        "60 g"
       ],
       [
         "Uhorka",
-        "50 g"
+        "60 g"
       ],
       [
         "Reďkovky",
-        "35 g"
+        "40 g"
       ],
       [
         "Avokádo",
-        "25 g"
+        "15 g"
       ],
       [
         "Arašidové maslo",
-        "12 g"
+        "8 g"
       ],
       [
         "Sójová omáčka",
@@ -55143,11 +55143,11 @@
       ],
       [
         "Sezamový olej",
-        "2 ml"
+        "1 ml"
       ],
       [
         "Sezam",
-        "3 g"
+        "1 g"
       ],
       [
         "Mäta",
@@ -55160,31 +55160,31 @@
     ],
     "steps": [
       "Ryžu prepláchni a uvar podľa návodu. Po dovarení nechaj 5 minút prikrytú a načechraj vidličkou.",
-      "Tofu osušíš papierovou utierkou, jemne pritlač a nakrájaj na kocky približne 2 cm.",
-      "Na panvici zohrej sezamový olej a tofu opekaj 6–8 minút, priebežne otáčaj. Na konci pridaj polovicu sójovej omáčky a premiešaj.",
-      "Edamame povar 3–4 minúty a sceď. Uhorku nakrájaj na polkolieska, reďkovky na plátky a avokádo na pásiky.",
-      "Arašidové maslo premiešaj so zvyšnou sójovou omáčkou, limetkou a javorovým sirupom. Po lyžičkách pridávaj teplú vodu, kým vznikne tekutá omáčka.",
+      "Tofu osušíš papierovou utierkou, nakrájaj na kocky približne 2 cm.",
+      "Na dobrej nepriľnavej panvici použi 1 ml sezamového oleja a tofu opekaj 6–8 minút, priebežne otáčaj. Na konci pridaj polovicu sójovej omáčky a premiešaj.",
+      "Edamame povar 3–4 minúty a sceď. Uhorku nakrájaj na polkolieska, reďkovky na plátky a avokádo na tenké pásiky.",
+      "Arašidové maslo premiešaj so zvyšnou sójovou omáčkou, limetkou a javorovým sirupom. Po lyžičkách pridávaj teplú vodu, kým vznikne ľahká, tekutá omáčka.",
       "Do misky daj ryžu a navrch do oddelených farebných častí poukladaj tofu, edamame, uhorku, reďkovky a avokádo.",
       "Prelej satay omáčkou a posyp sezamom, mätou a koriandrom."
     ],
     "source": "SAVOR – jednoporcová adaptácia; podklady a fotografia z uvedeného zdroja.",
     "yieldCount": 1,
     "yieldUnit": "porcie",
-    "portionGrams": 420,
-    "batchWeight": 420,
+    "portionGrams": 410,
+    "batchWeight": 410,
     "sourceUrl": "https://www.bbcgoodfood.com/us/premium/satay-tofu-bowls",
-    "nutritionStatus": "Orientačný prepočet podľa uvedených gramáží; presné hodnoty závisia najmä od tofu a arašidového masla.",
+    "nutritionStatus": "Odhad podľa upravených gramáží na jednu porciu. Ryža je vážená v suchom stave; presné hodnoty závisia najmä od typu tofu a arašidového masla.",
     "photo": "BBC Good Food – fotografia tofu bowl s ryžou, edamame, uhorkou, reďkovkou, avokádom a bylinkami.",
     "nutritionExtras": {
-      "fiber": 8,
-      "sugars": 6,
-      "saturatedFat": 4,
-      "salt": 1.4,
+      "fiber": 7,
+      "sugars": 5,
+      "saturatedFat": 3,
+      "salt": 1.2,
       "per100g": {},
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Odhad z gramáží jednotlivých surovín; ryža je započítaná v suchom stave."
+      "method": "Orientačný výpočet podľa gramáží a bežných nutričných hodnôt surovín."
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -55194,11 +55194,11 @@
     },
     "isMealPrep": false,
     "isSingleServe": true,
-    "about": "Každá hlavná surovina viditeľná na fotografii je súčasťou receptu.",
+    "about": "Arašidová omáčka zostáva výrazná aj v menšom množstve; edamame a tofu dodajú bielkoviny.",
     "difficulty": "Jednoduché",
     "prepTime": 12,
     "cookTime": 15,
-    "tips": "Tofu pred opekaním dobre osušíš. Omáčku rieď teplou vodou postupne.",
+    "tips": "Tofu pred opekaním dobre osušíš. Omáčku rieď teplou vodou postupne, aby zostala chuťovo výrazná.",
     "variations": "Dochutenie uprav podľa chuti; pri zmene hlavnej suroviny treba zmeniť aj fotografiu.",
     "storage": "V chladničke uchovaj najviac 2 dni; ryžu a čerstvé prílohy skladuj oddelene.",
     "isPublic": true
@@ -55206,10 +55206,10 @@
   {
     "id": "sesame-ginger-edamame-bowl",
     "name": "Sesame & ginger bowl s edamame a nakladaným zázvorom",
-    "kcal": 410,
-    "p": 17,
-    "c": 47,
-    "f": 18,
+    "kcal": 365,
+    "p": 15,
+    "c": 43,
+    "f": 14,
     "time": 40,
     "tag": "SAVOR",
     "cats": [
@@ -55220,11 +55220,11 @@
       "Vegan"
     ],
     "img": "https://images.production.immediate.co.uk/volatile/sites/30/2020/08/sesame-and-ginger-sushi-bowls-440-400-ed852a0.jpg?quality=90&resize=440%2C400",
-    "desc": "Hnedá basmati ryža s edamame, avokádom, mrkvou, uhorkou, cherry paradajkami, sezamom a nakladaným zázvorom.",
+    "desc": "Svieža sushi-style miska s hnedou ryžou, edamame, mrkvou, uhorkou, cherry paradajkami, avokádom, nakladaným zázvorom a sezamovým dressingom.",
     "ingredients": [
       [
         "Hnedá basmati ryža, suchá",
-        "45 g"
+        "35 g"
       ],
       [
         "Edamame, lúpané",
@@ -55232,7 +55232,7 @@
       ],
       [
         "Avokádo",
-        "35 g"
+        "20 g"
       ],
       [
         "Mrkva",
@@ -55260,11 +55260,11 @@
       ],
       [
         "Sezamový olej",
-        "3 ml"
+        "2 ml"
       ],
       [
         "Sezam",
-        "5 g"
+        "3 g"
       ]
     ],
     "steps": [
@@ -55278,21 +55278,21 @@
     "source": "SAVOR – jednoporcová adaptácia; podklady a fotografia z uvedeného zdroja.",
     "yieldCount": 1,
     "yieldUnit": "porcie",
-    "portionGrams": 400,
-    "batchWeight": 400,
+    "portionGrams": 390,
+    "batchWeight": 390,
     "sourceUrl": "https://www.bbcgoodfood.com/recipes/sesame-ginger-sushi-bowls",
-    "nutritionStatus": "Orientačný prepočet podľa uvedených gramáží; hodnoty sa líšia podľa veľkosti avokáda a značky tamari.",
+    "nutritionStatus": "Odhad podľa upravených gramáží na jednu porciu. Ryža je vážená v suchom stave; hodnoty sa líšia podľa veľkosti avokáda a značky tamari.",
     "photo": "BBC Good Food – fotografia bowl s ryžou, edamame, uhorkou, mrkvou, paradajkami, avokádom a sezamom.",
     "nutritionExtras": {
-      "fiber": 8,
-      "sugars": 7,
-      "saturatedFat": 3,
-      "salt": 1,
+      "fiber": 7,
+      "sugars": 6,
+      "saturatedFat": 2,
+      "salt": 0.8,
       "per100g": {},
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Odhad z gramáží jednotlivých surovín; ryža je započítaná v suchom stave."
+      "method": "Orientačný výpočet podľa gramáží a bežných nutričných hodnôt surovín."
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -55302,11 +55302,11 @@
     },
     "isMealPrep": false,
     "isSingleServe": true,
-    "about": "Zázvor sa krátko nakladá, takže dodá sviežu kyslastú chuť.",
+    "about": "Chuť stojí na nakladanom zázvore, tamari a sezame; zelenina zostáva čerstvá a chrumkavá.",
     "difficulty": "Jednoduché",
     "prepTime": 15,
     "cookTime": 25,
-    "tips": "Zeleninu krájaj na tenké podobné kúsky a ukladaj do oddelených častí, aby miska zostala farebná.",
+    "tips": "Zeleninu krájaj na tenké podobné kúsky. Zázvor nechaj krátko odležať v octe, aby získal jemne nakladanú chuť.",
     "variations": "Dochutenie uprav podľa chuti; pri zmene hlavnej suroviny treba zmeniť aj fotografiu.",
     "storage": "V chladničke uchovaj najviac 2 dni; ryžu a čerstvé prílohy skladuj oddelene.",
     "isPublic": true
@@ -55314,10 +55314,10 @@
   {
     "id": "vegan-black-bean-burrito-bowl",
     "name": "Mexican burrito bowl s čiernou fazuľou a kukuricou",
-    "kcal": 425,
-    "p": 15,
-    "c": 72,
-    "f": 10,
+    "kcal": 365,
+    "p": 13,
+    "c": 65,
+    "f": 6,
     "time": 35,
     "tag": "SAVOR",
     "cats": [
@@ -55328,11 +55328,11 @@
       "High Fibre"
     ],
     "img": "https://images.production.immediate.co.uk/volatile/sites/30/2023/05/Burrito-Bowl440x400-92c28b2.jpg?quality=90&resize=440%2C400",
-    "desc": "Mexická miska s korenenou hnedou ryžou, čiernou fazuľou, kukuricou, paradajkovou salsou, avokádom a limetkou.",
+    "desc": "Mexická miska s korenenou hnedou ryžou, čiernou fazuľou, kukuricou, paradajkovou salsou, limetkovým avokádom a koriandrom.",
     "ingredients": [
       [
         "Hnedá ryža, suchá",
-        "45 g"
+        "35 g"
       ],
       [
         "Čierna fazuľa, scedená",
@@ -55352,7 +55352,7 @@
       ],
       [
         "Avokádo",
-        "35 g"
+        "25 g"
       ],
       [
         "Paradajkový pretlak",
@@ -55390,21 +55390,21 @@
     "source": "SAVOR – jednoporcová adaptácia; podklady a fotografia z uvedeného zdroja.",
     "yieldCount": 1,
     "yieldUnit": "porcie",
-    "portionGrams": 420,
-    "batchWeight": 420,
+    "portionGrams": 390,
+    "batchWeight": 390,
     "sourceUrl": "https://www.bbcgoodfood.com/recipes/vegan-burrito-bowl",
-    "nutritionStatus": "Orientačný prepočet podľa uvedených gramáží; hodnoty závisia od scedenej fazule, kukurice a veľkosti avokáda.",
+    "nutritionStatus": "Odhad podľa upravených gramáží na jednu porciu. Ryža a fazuľa sú uvedené v suchom, respektíve scedenom stave; skontroluj aj zloženie bujónu.",
     "photo": "BBC Good Food – fotografia burrito bowl s korenenou ryžou, čiernou fazuľou, kukuricou, paradajkovou salsou a avokádom.",
     "nutritionExtras": {
-      "fiber": 12,
-      "sugars": 8,
-      "saturatedFat": 1.5,
-      "salt": 0.8,
+      "fiber": 11,
+      "sugars": 7,
+      "saturatedFat": 1,
+      "salt": 0.7,
       "per100g": {},
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Odhad z gramáží jednotlivých surovín; ryža je započítaná v suchom stave a fazuľa s kukuricou po scedení."
+      "method": "Orientačný výpočet podľa gramáží a bežných nutričných hodnôt surovín."
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -55414,7 +55414,7 @@
     },
     "isMealPrep": false,
     "isSingleServe": true,
-    "about": "Bowl má samostatné farebné časti: korenenú ryžu s fazuľou, kukuricu, salsu a limetkové avokádo.",
+    "about": "Menšia porcia ryže necháva priestor na fazuľu, kukuricu a čerstvú salsu, takže miska zostáva sýta a pestrá.",
     "difficulty": "Jednoduché",
     "prepTime": 15,
     "cookTime": 20,
@@ -55426,10 +55426,10 @@
   {
     "id": "peanut-chickpea-crunch-bowl",
     "name": "Crunchy peanut chickpea bowl s červenou kapustou",
-    "kcal": 455,
-    "p": 18,
-    "c": 68,
-    "f": 14,
+    "kcal": 355,
+    "p": 13,
+    "c": 57,
+    "f": 8,
     "time": 40,
     "tag": "SAVOR",
     "cats": [
@@ -55441,15 +55441,15 @@
       "High Protein"
     ],
     "img": "https://images.production.immediate.co.uk/volatile/sites/30/2024/12/Peanut-chickpea-rice-bowl-3bacf85.jpg?quality=90&resize=708%2C643",
-    "desc": "Chrumkavý cícer s arašidovo-limetkovou omáčkou, hnedou ryžou, červenou kapustou, mrkvou, uhorkou a koriandrom.",
+    "desc": "Chrumkavý cícer s ľahkou arašidovo-limetkovou omáčkou, hnedou ryžou, červenou kapustou, mrkvou, uhorkou, koriandrom a chilli.",
     "ingredients": [
       [
         "Cícer, scedený",
-        "100 g"
+        "85 g"
       ],
       [
         "Hnedá ryža, suchá",
-        "40 g"
+        "30 g"
       ],
       [
         "Mrkva",
@@ -55465,7 +55465,7 @@
       ],
       [
         "Arašidové maslo",
-        "12 g"
+        "7 g"
       ],
       [
         "Sójová omáčka",
@@ -55477,7 +55477,7 @@
       ],
       [
         "Chilli olej",
-        "2 ml"
+        "0 ml"
       ],
       [
         "Javorový sirup",
@@ -55485,7 +55485,7 @@
       ],
       [
         "Sezam",
-        "3 g"
+        "2 g"
       ],
       [
         "Koriander",
@@ -55498,7 +55498,7 @@
     ],
     "steps": [
       "Rúru predhrej na 200 °C alebo teplovzdušnú fritézu na 190 °C. Cícer sceď, prepláchni a dôkladne osušíš papierovou utierkou.",
-      "Premiešaj arašidové maslo, sójovú omáčku, limetkovú šťavu, javorový sirup a chilli olej. Polovicu omáčky odlož na záverečné preliatie.",
+      "Premiešaj arašidové maslo, sójovú omáčku, limetkovú šťavu a javorový sirup. Polovicu omáčky odlož na záverečné preliatie.",
       "Zvyšnú polovicu omáčky premiešaj s cícerom. Rozlož ho v jednej vrstve a peč 18–24 minút, v polovici premiešaj, kým bude zlatistý.",
       "Ryžu prepláchni a uvar podľa návodu. Mrkvu nakrájaj na rezance, uhorku na polkolieska a kapustu na tenké prúžky.",
       "Zvyšnú omáčku zrieď teplou vodou, aby sa dala preliať. Ochutnaj a uprav limetku podľa potreby.",
@@ -55508,21 +55508,21 @@
     "source": "SAVOR – jednoporcová adaptácia; podklady a fotografia z uvedeného zdroja.",
     "yieldCount": 1,
     "yieldUnit": "porcie",
-    "portionGrams": 410,
-    "batchWeight": 410,
+    "portionGrams": 370,
+    "batchWeight": 370,
     "sourceUrl": "https://www.bbcgoodfood.com/recipes/peanut-chickpea-rice-bowl",
-    "nutritionStatus": "Orientačný prepočet podľa uvedených gramáží; hodnoty závisia od arašidového masla, cíceru a chilli oleja.",
+    "nutritionStatus": "Odhad podľa upravených gramáží na jednu porciu. Ryža je vážená v suchom stave a cícer po scedení; presné hodnoty závisia od arašidového masla.",
     "photo": "BBC Good Food – fotografia ryžovej bowl s cícerom v arašidovej omáčke, červenou kapustou, uhorkou, koriandrom a chilli.",
     "nutritionExtras": {
-      "fiber": 14,
-      "sugars": 8,
-      "saturatedFat": 2.5,
-      "salt": 1.2,
+      "fiber": 12,
+      "sugars": 7,
+      "saturatedFat": 1.5,
+      "salt": 0.9,
       "per100g": {},
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Odhad z gramáží jednotlivých surovín; ryža je započítaná v suchom stave a cícer po scedení."
+      "method": "Orientačný výpočet podľa gramáží a bežných nutričných hodnôt surovín."
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -55532,7 +55532,7 @@
     },
     "isMealPrep": false,
     "isSingleServe": true,
-    "about": "Miska kombinuje chrumkavý cícer, arašidovú omáčku a viacero čerstvých zeleninových komponentov.",
+    "about": "Veľa chrumkavej zeleniny, pečený cícer a výrazná arašidovo-limetková omáčka bez zbytočného pridaného oleja.",
     "difficulty": "Jednoduché",
     "prepTime": 15,
     "cookTime": 25,
