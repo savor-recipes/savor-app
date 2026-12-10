@@ -208,7 +208,7 @@ PRAVIDLÁ PRE APLIKÁCIU:
       + "\n\nVráť iba jeden platný JSON objekt bez Markdownu a bez textu pred alebo za JSON. Povinné kľúče: reply, recipeDraft, recipeIds, recipeIdeas, appSuggestions. Ak nie je nový recept, recipeDraft musí byť null. recipeIdeas musí byť [].";
     let output = "";
     try {
-      const result = await env.AI.run("@cf/meta/llama-3.1-8b-instruct", {
+      const result = await env.AI.run("@cf/google/gemma-4-26b-a4b-it", {
         messages: [
           { role: "system", content: "Si SAVOR AI. Dodrž všetky pokyny. Odpovedz výhradne platným JSON objektom." },
           { role: "user", content: prompt }
