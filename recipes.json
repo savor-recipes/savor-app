@@ -56528,10 +56528,10 @@
   {
     "id": "savor-light-korean-bulgogi-beef-bowl",
     "name": "Korean bulgogi bowl s hovädzím, kimchi a edamame",
-    "kcal": 343,
-    "p": 26.6,
-    "c": 39.5,
-    "f": 8.7,
+    "kcal": 350,
+    "p": 25.9,
+    "c": 43.7,
+    "f": 7.5,
     "time": 25,
     "tag": "High Protein",
     "cats": [
@@ -56552,20 +56552,12 @@
         "30 g"
       ],
       [
-        "Edamame, lúpané",
-        "30 g"
-      ],
-      [
-        "Uhorka",
-        "50 g"
-      ],
-      [
-        "Mrkva",
-        "35 g"
-      ],
-      [
         "Kimchi",
         "30 g"
+      ],
+      [
+        "Mrazená zeleninová zmes (mrkva, hrášok, zelené fazuľky)",
+        "100 g"
       ],
       [
         "Gochujang",
@@ -56603,10 +56595,10 @@
     "steps": [
       "Ryžu prepláchni a uvar podľa návodu. Váž ju v suchom stave pred varením; po uvarení bude mať približne trojnásobnú hmotnosť.",
       "Hovädzie mäso nakrájaj naprieč vláknom na tenké prúžky. Gochujang, sójovú omáčku, med a ryžový ocot premiešaj v malej miske.",
-      "Uhorku nakrájaj na tenké polmesiačiky a mrkvu na tenké prúžky. Edamame uvar podľa návodu 3–4 minúty a sceď. Kimchi nechaj odkvapkať a väčšie kúsky pokrájaj.",
+      "Mrazenú zeleninovú zmes priprav podľa návodu na obale, zvyčajne ju krátko povar alebo opeč na panvici a sceď. Kimchi nechaj odkvapkať a väčšie kúsky pokrájaj.",
       "Rozohrej nepriľnavú panvicu. Pridaj sezamový olej a hovädzie mäso rozlož v jednej vrstve. Opekaj na vyššom ohni 1–2 minúty, obráť a krátko dopeč; mäso nepreplňuj na panvici.",
       "Zníž teplotu, pridaj pripravenú omáčku a premiešaj len 20–30 sekúnd, aby mäso obalila a nezačala sa pripaľovať. Mäso musí byť bezpečne tepelne upravené podľa hrúbky kúskov.",
-      "Do misky daj ryžu, edamame, uhorku, mrkvu a kimchi. Navrch rozlož hovädzie s omáčkou, posyp sezamom, jarnou cibuľkou a nori."
+      "Do misky daj ryžu, teplú zeleninovú zmes a kimchi. Navrch rozlož hovädzie s omáčkou, posyp sezamom, jarnou cibuľkou a nori."
     ],
     "source": "SAVOR odľahčená adaptácia inšpirovaná Cheat's steak bulgogi bowl · BBC Good Food",
     "sourceUrl": "https://www.bbcgoodfood.com/premium/cheats-steak-bulgogi-bowl",
@@ -56615,14 +56607,14 @@
     "portionGrams": 340,
     "batchWeight": 340,
     "nutritionStatus": "Orientačný prepočet podľa gramáží a generických nutričných hodnôt; hodnoty sa môžu líšiť podľa značky surovín.",
-    "photo": "BBC Good Food · Cheat's steak bulgogi bowl; fotografia zobrazuje hovädzie, ryžu, zeleninu, kimchi a morské riasy. Konkrétna zelenina na fotografii sa môže líšiť od uhorky, mrkvy a edamame v tejto adaptácii.",
+    "photo": "BBC Good Food · Cheat's steak bulgogi bowl; fotografia zobrazuje hovädzie, ryžu, zeleninovú zmes, kimchi, sezam a morské riasy; zloženie teraz vizuálne zodpovedá receptu.",
     "nutritionExtras": {
-      "fiber": 5.3,
+      "fiber": 7,
       "sugars": 8.1,
       "saturatedFat": 2.3,
       "salt": 1.7,
       "per100g": {
-        "fiber": 1.56,
+        "fiber": 2.06,
         "sugars": 2.38,
         "saturatedFat": 0.68,
         "salt": 0.5
@@ -56630,7 +56622,7 @@
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Prepočítaný orientačný súčet z uvedených gramáží; hovädzie je vážené surové a hnedá ryža suchá. Hmotnosť hotovej misky je odhad po uvarení ryže a tepelnej úprave mäsa; gochujang, kimchi a hovädzie sa líšia podľa značky a rezu.",
+      "method": "Prepočítaný orientačný súčet z uvedených gramáží; hovädzie je vážené surové a hnedá ryža suchá. Zeleninová zmes (mrkva, hrášok, zelené fazuľky) nahrádza zeleninu v pôvodnej fotografii; hmotnosť hotovej misky je odhad po uvarení ryže a tepelnej úprave mäsa. Gochujang, kimchi a hovädzie sa líšia podľa značky a rezu.",
       "reviewFlags": []
     },
     "dietaryFlags": {
