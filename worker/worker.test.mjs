@@ -87,4 +87,18 @@ assert.equal(modelUnavailable.status, 200);
 assert.deepEqual(modelUnavailable.data.recipeIds, ["h1"]);
 assert.match(modelUnavailable.data.reply, /AI odpoveď je momentálne nedostupná/);
 
-console.log("SAVOR Worker smoke tests passed: follow-up, strict no-match, explicit recipe creation, exact matching, and model-outage fallback.");
+const emptyModelResponse = await invoke({
+  message: "Niečo teplé a sýte.",
+  conversation: hummusConversation,
+  recipes: [exactRecipe],
+  language: "sk"
+}, async (model, options) => {
+  assert.equal(model, "@cf/google/gemma-4-26b-a4b-it");
+  assert.equal(options.chat_template_kwargs.enable_thinking, false);
+  return { response: "" };
+});
+assert.equal(emptyModelResponse.status, 200);
+assert.deepEqual(emptyModelResponse.data.recipeIds, ["h1"]);
+assert.match(emptyModelResponse.data.reply, /AI odpoveď je momentálne nedostupná/);
+
+console.log("SAVOR Worker smoke tests passed: follow-up, strict no-match, explicit recipe creation, exact matching, empty-output fallback, and model-outage fallback.");
