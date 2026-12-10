@@ -47,6 +47,7 @@ jobs:
           node --check firebase-auth.js
           node --check savor-app.js
           node --check worker/worker.js
+          node worker/worker.test.mjs
           python - <<'PY'
           from html.parser import HTMLParser
           from pathlib import Path
