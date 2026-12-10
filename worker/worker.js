@@ -216,7 +216,7 @@ PRAVIDLÁ PRE APLIKÁCIU:
         max_tokens: 1800,
         temperature: 0.4
       });
-      output = typeof result?.response === "string" ? result.response : "";
+      output = typeof result?.response === "string" ? result.response : typeof result?.choices?.[0]?.message?.content === "string" ? result.choices[0].message.content : "";
     } catch (error) {
       return json({ error: error?.message || "Cloudflare Workers AI request failed." }, 502, ALLOWED_ORIGIN);
     }
