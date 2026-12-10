@@ -1,5 +1,5 @@
 // SAVOR public configuration. Never put API keys in this file.
-window.SAVOR_AI_ENDPOINT = "";
+window.SAVOR_AI_ENDPOINT = "https://savor-ai.katarina-knizova1.workers.dev";
 window.SAVOR_FIREBASE_READY = new Promise(resolve => { window.SAVOR_FIREBASE_READY_RESOLVE = resolve; });
 window.SAVOR_FIREBASE_CONFIG = {
   apiKey: "AIzaSyAVJOPzGDLpyMc9_XZ7rvD7uCjA7sWf6dk",
