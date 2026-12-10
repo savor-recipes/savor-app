@@ -148,10 +148,10 @@ input,textarea,select{max-width:100%}
 </div>
 
 <div class="modal" id="recipeModal"><article class="sheet" id="recipeSheet"><button class="close" onclick="closeRecipe()">×</button><div id="recipeDetail"></div></article></div><div class="toast" id="toast"></div>
-<script src="savor-config.js?v=20261210-1405"></script>
-<script src="recipes-data.js?v=20261210-1405"></script>
-<script src="savor-app.js?v=20261210-1405"></script>
-<script type="module" src="firebase-auth.js?v=20261210-1405"></script>
+<script src="savor-config.js?v=20261210-1521"></script>
+<script src="recipes-data.js?v=20261210-1521"></script>
+<script src="savor-app.js?v=20261210-1521"></script>
+<script type="module" src="firebase-auth.js?v=20261210-1521"></script>
 <script>
 /* Emergency recovery is only for a failed app runtime; never duplicate an active feed request. */
 (async function savorEmergencyRecipeRecovery(){
@@ -161,7 +161,7 @@ input,textarea,select{max-width:100%}
       if(state) return; // The main loader owns loading, retries, and error UI.
       await new Promise(resolve=>setTimeout(resolve,500));
     }
-    const response=await fetch('https://raw.githubusercontent.com/savor-recipes/savor-app/main/recipes.json?v=20261210-1405',{cache:'default'});
+    const response=await fetch('https://raw.githubusercontent.com/savor-recipes/savor-app/main/recipes.json?v=20261210-1521',{cache:'default'});
     if(!response.ok)throw new Error('Backup recipe source HTTP '+response.status);
     const items=await response.json();
     if(!Array.isArray(items)||!items.length)throw new Error('Backup recipe data is empty or invalid.');
