@@ -48650,10 +48650,10 @@
   {
     "id": "savor-gochujang-turkey-stuffed-sweet-potato",
     "name": "Gochujang morčacie plnené bataty s limetkou",
-    "kcal": 485,
-    "p": 34,
-    "c": 58,
-    "f": 12,
+    "kcal": 376,
+    "p": 27.5,
+    "c": 47.4,
+    "f": 9.7,
     "time": 55,
     "tag": "High Protein",
     "cats": [
@@ -48663,15 +48663,15 @@
       "High Protein"
     ],
     "img": "https://assets.bonappetit.com/photos/68d2e9bbd647c88810262610/1%3A1/w_2560%2Cc_limit/20250814_BA-25-07-14-WEB_03_FGFP%2520Gochujang%2520Sweet%2520Potatoes_059_FINAL_WEB.jpg",
-    "desc": "Mäkký pečený batat naplnený šťavnatým morčacím ragú s gochujangom, paradajkou a sezamom; limetka a jarná cibuľka vyvážia sladko-pikantnú glazúru.",
+    "desc": "Pečený batat naplnený morčacím ragú s gochujangom, paradajkou a sezamom; limetka a jarná cibuľka vyvážia sladko-pikantnú glazúru.",
     "ingredients": [
       [
         "Batat, stredný",
-        "200 g"
+        "130 g"
       ],
       [
         "Mleté morčacie mäso, chudé",
-        "125 g"
+        "100 g"
       ],
       [
         "Cibuľa",
@@ -48691,23 +48691,19 @@
       ],
       [
         "Gochujang pasta",
-        "15 g"
+        "12 g"
       ],
       [
         "Sójová omáčka",
-        "8 ml"
+        "5 ml"
       ],
       [
         "Sezamový olej",
-        "4 g"
-      ],
-      [
-        "Olivový olej",
-        "3 g"
+        "2 g"
       ],
       [
         "Med",
-        "5 g"
+        "3 g"
       ],
       [
         "Jarná cibuľka",
@@ -48727,7 +48723,7 @@
       ]
     ],
     "steps": [
-      "Rúru predhrej na 200 °C. Batat umy, osuší, niekoľkokrát popichaj vidličkou a polož na plech s papierom na pečenie. Peč približne 40–50 minút podľa hrúbky, kým sa dá ľahko prepichnúť nožom.",
+      "Rúru predhrej na 200 °C. Batat umy, osušíš, niekoľkokrát popichaj vidličkou a polož na plech s papierom na pečenie. Peč približne 35–45 minút podľa hrúbky, kým sa dá ľahko prepichnúť nožom.",
       "Kým sa batat pečie, na panvici zohrej olivový olej. Pridaj nadrobno nakrájanú cibuľu a papriku a opekaj 5–6 minút, aby zmäkli.",
       "Pridaj cesnak a morčacie mäso. Rozdeľ ho vareškou na malé kúsky a opekaj 5–7 minút, kým už nie je ružové a je dôkladne tepelne upravené.",
       "Vmiešaj paradajkový pretlak, gochujang, sójovú omáčku, sezamový olej, med a vodu. Na miernom ohni povar 3–4 minúty, kým vznikne hustá lesklá omáčka. Ak je príliš hustá, pridaj lyžicu vody.",
@@ -48737,30 +48733,30 @@
     "sourceUrl": "https://www.bonappetit.com/recipe/gochujang-turkey-sweet-potatoes",
     "yieldCount": 1,
     "yieldUnit": "plneného batatu",
-    "portionGrams": 535,
-    "batchWeight": 535,
+    "portionGrams": 423,
+    "batchWeight": 423,
     "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt surovín; obsah tuku v mletom morčacom mäse a slanosť gochujangu sa líšia podľa značky.",
     "photo": "Bon Appétit · Gochujang Turkey Sweet Potatoes; fotografia pôvodného jedla",
     "nutritionExtras": {
-      "fiber": 8.2,
-      "sugars": 18.4,
-      "saturatedFat": 2.8,
-      "salt": 2.1,
+      "fiber": 7.3,
+      "sugars": 16.6,
+      "saturatedFat": 2.6,
+      "salt": 1.14,
       "per100g": {
-        "fiber": 1.53,
-        "sugars": 3.44,
-        "saturatedFat": 0.52,
-        "salt": 0.39
+        "fiber": 1.72,
+        "sugars": 3.93,
+        "saturatedFat": 0.61,
+        "salt": 0.27
       },
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Orientačný prepočet z uvedených gramáží a generických nutričných hodnôt; hodnoty sa môžu líšiť podľa značiek a tuku v mäse.",
+      "method": "Orientačný prepočet z uvedených gramáží a generických hodnôt surovín; obsah tuku v morčacom mäse a slanosť gochujangu sa líšia podľa značky.",
       "reviewFlags": [],
-      "kcalPer100g": 90.7,
-      "proteinPer100g": 6.4,
-      "carbsPer100g": 10.8,
-      "fatPer100g": 2.2
+      "kcalPer100g": 88.9,
+      "proteinPer100g": 6.5,
+      "carbsPer100g": 11.2,
+      "fatPer100g": 2.3
     },
     "dietaryFlags": {
       "vegetarian": false,
@@ -48782,10 +48778,10 @@
   {
     "id": "savor-miso-aubergine-edamame-rice",
     "name": "Miso baklažán s hnedou ryžou, edamame a limetkovou uhorkou",
-    "kcal": 455,
-    "p": 23,
-    "c": 76,
-    "f": 10,
+    "kcal": 382,
+    "p": 19,
+    "c": 62.5,
+    "f": 9,
     "time": 40,
     "tag": "Vegetarian",
     "cats": [
@@ -48804,15 +48800,15 @@
       ],
       [
         "Hnedá ryža, suchá",
-        "50 g"
+        "35 g"
       ],
       [
         "Edamame, lúpané",
-        "100 g"
+        "90 g"
       ],
       [
         "Biela miso pasta",
-        "15 g"
+        "12 g"
       ],
       [
         "Sójová omáčka so zníženým obsahom soli",
@@ -48824,7 +48820,7 @@
       ],
       [
         "Olivový olej",
-        "5 g"
+        "2 g"
       ],
       [
         "Uhorka",
@@ -48863,30 +48859,30 @@
     "sourceUrl": "https://www.tesco.com/recipes/en-GB/recipe/miso-aubergine-and-brown-rice-bowls",
     "yieldCount": 1,
     "yieldUnit": "veľkej misky",
-    "portionGrams": 540,
-    "batchWeight": 540,
+    "portionGrams": 538,
+    "batchWeight": 538,
     "nutritionStatus": "Orientačný výpočet podľa gramáží; hodnoty závisia najmä od typu hnedej ryže, edamame a slanosti miso pasty.",
     "photo": "Tesco Real Food · Miso aubergine and brown rice bowls; fotografia pôvodného jedla",
     "nutritionExtras": {
-      "fiber": 13.1,
-      "sugars": 13.4,
-      "saturatedFat": 1.7,
-      "salt": 1.6,
+      "fiber": 15.5,
+      "sugars": 17,
+      "saturatedFat": 1.3,
+      "salt": 0.99,
       "per100g": {
-        "fiber": 2.43,
-        "sugars": 2.48,
-        "saturatedFat": 0.31,
-        "salt": 0.3
+        "fiber": 2.88,
+        "sugars": 3.16,
+        "saturatedFat": 0.24,
+        "salt": 0.18
       },
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Orientačný prepočet z uvedených gramáží a generických nutričných hodnôt; údaje o omáčkach sa môžu líšiť podľa značky.",
+      "method": "Orientačný prepočet z uvedených gramáží a generických hodnôt; údaje o miso a sójovej omáčke sa líšia podľa značky.",
       "reviewFlags": [],
-      "kcalPer100g": 84.3,
-      "proteinPer100g": 4.3,
-      "carbsPer100g": 14.1,
-      "fatPer100g": 1.9
+      "kcalPer100g": 71,
+      "proteinPer100g": 3.5,
+      "carbsPer100g": 11.6,
+      "fatPer100g": 1.7
     },
     "dietaryFlags": {
       "vegetarian": true,
