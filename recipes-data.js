@@ -7653,94 +7653,107 @@ window.SAVOR_RECIPE_DATA = [
   },
   {
     "id": "cottage-egg-white-frittata",
-    "name": "Špenátová frittata s cottage a fetou",
-    "kcal": 268,
-    "p": 30.5,
-    "c": 9.3,
-    "f": 11.9,
-    "time": 18,
-    "tag": "High Protein",
+    "name": "Feta-špenátové mini frittaty",
+    "kcal": 169,
+    "p": 20.6,
+    "c": 5.2,
+    "f": 7.3,
+    "time": 25,
+    "tag": "Low Calorie · High Protein",
     "cats": [
-      "High Protein",
-      "Light & Fresh",
       "Breakfast",
-      "Everyday Food"
+      "High Protein",
+      "Low Calorie",
+      "Light & Fresh",
+      "Single Serve"
     ],
-    "img": "https://cdn.vilgain.com/image/recipe-content/content-desktop/7cdea51a-e02c-4312-bd1f-47cfbacf67b1?v=1722274745",
-    "desc": "Nadýchaná vajíčková frittata so špenátom, cottage syrom a trochou fety. Výborná teplá aj studená.",
+    "img": "https://cdn.cookout.gr/sites/default/files/styles/recipe/public/2026-02/mafinomeletitses.jpg?itok=vrCiNu81",
+    "desc": "Tri až štyri malé nadýchané frittaty so špenátom, fetou a cottage syrom. Praktické slané raňajky s vysokým obsahom bielkovín.",
     "ingredients": [
       [
-        "Vajce",
-        "1 ks"
+        "Vajce, bez škrupiny",
+        "50 g"
       ],
       [
         "Vaječné bielky",
-        "100 g"
+        "50 g"
       ],
       [
-        "Cottage cheese",
-        "80 g"
+        "Baby špenát",
+        "40 g"
       ],
       [
-        "Špenát",
-        "60 g"
+        "Feta light",
+        "20 g"
+      ],
+      [
+        "Cottage cheese light",
+        "30 g"
       ],
       [
         "Cherry paradajky",
-        "70 g"
+        "40 g"
       ],
       [
-        "Feta",
-        "15 g"
+        "Čierne korenie, oregano",
+        "podľa chuti"
       ]
     ],
     "steps": [
-      "Rúru predhrej na 185 °C. Malú zapekaciu nádobu jemne vytri olejom alebo použi nepriľnavú formu.",
-      "Vajce rozšľahaj s bielkami a cottage syrom.",
-      "Vmiešaj nasekaný špenát a prekrojené paradajky, dochuť korením.",
-      "Zmes nalej do nádoby, navrch rozdrob fetu a peč 14–18 minút, kým stred stuhne."
+      "Rúru predhrej na 180 °C. Priprav tri až štyri malé silikónové formičky na muffiny; pri kovových formičkách ich veľmi jemne vytri olejom, ktorý nie je započítaný v recepte.",
+      "Špenát nasekaj. Ak je mokrý, krátko ho spar a dôkladne vyžmýkaj. Paradajky nakrájaj na malé kúsky.",
+      "Vajce a bielky rozšľahaj s cottage syrom. Primiešaj špenát a paradajky, dochuť korením a rozdeľ do formičiek.",
+      "Navrch rozdroľ fetu. Formičky naplň najviac do troch štvrtín.",
+      "Peč približne 15–18 minút, kým stred stuhne. Nechaj 5 minút odpočinúť a potom vyber z formičiek."
     ],
     "yieldCount": 1,
-    "yieldUnit": "frittaty",
-    "portionGrams": 375,
-    "batchWeight": 375,
-    "source": "SAVOR photo source · Vilgain",
-    "sourceUrl": "https://vilgain.sk/frittata-z-cottage-syra",
-    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických hodnôt surovín; konkrétne značky a úprava môžu hodnoty zmeniť.",
+    "yieldUnit": "porcia (3–4 mini frittaty)",
+    "portionGrams": 205,
+    "batchWeight": 205,
+    "source": "SAVOR · vlastná odľahčená úprava",
+    "sourceUrl": "https://cookout.skai.gr/recipes/mafinomeletitses",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží a generických hodnôt surovín. Hodnoty sa môžu mierne líšiť podľa značky cottage syra a fety.",
     "nutritionExtras": {
-      "fiber": 3.25,
-      "sugars": 6.4,
-      "saturatedFat": 9.46,
-      "salt": 1.93,
+      "fiber": 1.4,
+      "sugars": 2.4,
+      "saturatedFat": 3.3,
+      "salt": 1.3,
       "per100g": {
-        "fiber": 0.87,
-        "sugars": 1.71,
-        "saturatedFat": 2.52,
-        "salt": 0.51
+        "fiber": 0.68,
+        "sugars": 1.17,
+        "saturatedFat": 1.61,
+        "salt": 0.63
       },
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Orientačný výpočet z gramáží a generických hodnôt surovín. Vývar, omáčky, značky a nepresné množstvá môžu výsledok ovplyvniť.",
+      "method": "Odhad z uvedených gramáží a generických nutričných hodnôt.",
       "reviewFlags": []
     },
     "dietaryFlags": {
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
+      "note": "Obsahuje vajcia a mliečne výrobky."
     },
-    "isMealPrep": false,
+    "isMealPrep": true,
     "isSingleServe": true,
-    "about": "Nadýchaná vajíčková frittata so špenátom, cottage syrom a trochou fety. Výborná teplá aj studená.",
+    "about": "Malé frittaty sú jemné a šťavnaté vďaka cottage syru. Špenát treba pred pečením zbaviť prebytočnej vody, aby zmes nezostala vodnatá.",
     "difficulty": "Jednoduché",
-    "cookTime": null,
-    "prepTime": null,
-    "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
-    "tips": "",
-    "variations": "Zeleninu a bylinky môžeš prispôsobiť sezóne; zachovaj približne rovnaké množstvo surovín, aby sa nezmenila konzistencia.",
-    "storage": "Po vychladnutí ulož do uzavretej nádoby v chladničke a spotrebuj do 2 dní; pri dlhšom skladovaní porcie zamraz.",
-    "photo": "photo source · Vilgain"
+    "cookTime": 18,
+    "prepTime": 7,
+    "timeSplitStatus": "Čas zahŕňa prípravu a pečenie.",
+    "tips": "Neprepeč ich; po vybratí z rúry ešte krátko dôjdu. Ak používaš slanšiu fetu, ďalšiu soľ netreba.",
+    "variations": "Cherry paradajky môžeš nahradiť 40 g červenej papriky; výživové hodnoty sa mierne zmenia.",
+    "storage": "Po vychladnutí uchovávaj v uzavretej nádobe v chladničke do 2 dní. Ohrievaj krátko, aby nevyschli.",
+    "photo": "Cookout.gr · fotografia špenátových vaječných muffinov; vizuálna referencia k mini frittatám.",
+    "course": "Breakfast",
+    "method": [
+      "oven"
+    ],
+    "photoUrl": "https://cdn.cookout.gr/sites/default/files/styles/recipe/public/2026-02/mafinomeletitses.jpg?itok=vrCiNu81",
+    "isPublic": true,
+    "tryOnly": false
   },
   {
     "id": "chicken-zucchini-patties",
@@ -59155,5 +59168,656 @@ window.SAVOR_RECIPE_DATA = [
     "tips": "Jablká nechaj pred vrstvením vychladnúť; horúce by zriedili krém.",
     "storage": "V chladničke do 24 hodín; sušienku pridaj až pri servírovaní.",
     "tryOnly": false
+  },
+  {
+    "id": "zucchini-cottage-waffles",
+    "name": "Cuketové cottage wafle s bylinkovým dipom",
+    "kcal": 236,
+    "p": 26.3,
+    "c": 22.3,
+    "f": 4.9,
+    "time": 20,
+    "tag": "Low Calorie · High Protein",
+    "cats": [
+      "Breakfast",
+      "High Protein",
+      "Low Calorie",
+      "Vegetarian",
+      "Single Serve"
+    ],
+    "course": "Breakfast",
+    "method": [
+      "waffle-iron"
+    ],
+    "img": "https://images.kptncook.com/69524fc24300005e00dd7844.png",
+    "photoUrl": "https://images.kptncook.com/69524fc24300005e00dd7844.png",
+    "desc": "Dve malé slané wafle z cottage syra a cukety, podávané s ľahkým bylinkovým dipom, uhorkou a klíčkami.",
+    "ingredients": [
+      [
+        "Cottage cheese light",
+        "100 g"
+      ],
+      [
+        "Vaječné bielky",
+        "33 g"
+      ],
+      [
+        "Ovsená múka",
+        "20 g"
+      ],
+      [
+        "Cuketa, nastrúhaná a vyžmýkaná",
+        "80 g"
+      ],
+      [
+        "Parmezán",
+        "5 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "2 g"
+      ],
+      [
+        "Skyr natural",
+        "40 g"
+      ],
+      [
+        "Uhorka",
+        "20 g"
+      ],
+      [
+        "Klíčky",
+        "10 g"
+      ],
+      [
+        "Pažítka, cesnak, čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Cuketu najemno nastrúhaj, jemne osoľ, nechaj 5 minút postáť a potom ju v čistej utierke dôkladne vyžmýkaj. Odváž 80 g až po vyžmýkaní.",
+      "Cottage cheese premiešaj s bielkami. Pridaj ovsenú múku, parmezán, prášok do pečiva a korenie. Nakoniec vmiešaj cuketu.",
+      "Cesto nechaj 5 minút postáť, aby ovsená múka nasiakla tekutinu. Vaflovač predhrej a podľa potreby ho veľmi jemne potri olejom; olej navyše nie je započítaný.",
+      "Rozdeľ cesto na dve menšie wafle a peč približne 4–6 minút, podľa typu vaflovača, kým sú zlatisté a držia tvar.",
+      "Skyr ochuť pažítkou, cesnakom a korením. Podávaj s uhorkou a klíčkami."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "porcia (2 malé wafle)",
+    "portionGrams": 290,
+    "batchWeight": 290,
+    "source": "SAVOR · vlastná odľahčená úprava",
+    "sourceUrl": "https://app.kptncook.com/en/recipes/cottage-cheese-waffles/e0c518df",
+    "photo": "KptnCook · fotografia cottage-zucchini waflí s dipom a klíčkami; vizuálna referencia, nie presná fotografia gramážovej verzie SAVOR.",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží a generických hodnôt surovín; konkrétne značky cottage syra a skyru môžu hodnoty zmeniť.",
+    "nutritionExtras": {
+      "fiber": 3,
+      "sugars": 3,
+      "saturatedFat": 1.6,
+      "salt": 0.7,
+      "per100g": {
+        "fiber": 1.03,
+        "sugars": 1.03,
+        "saturatedFat": 0.55,
+        "salt": 0.24
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z uvedených gramáží a generických nutričných hodnôt.",
+      "reviewFlags": []
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mliečne výrobky."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "isPublic": true,
+    "tryOnly": false,
+    "about": "Cuketu treba po nastrúhaní naozaj dobre vyžmýkať; inak bude cesto riedke a wafle sa budú vo vaflovači rozpadávať.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 10,
+    "timeSplitStatus": "Čas závisí od výkonu vaflovača.",
+    "tips": "Vaflovač neotváraj príliš skoro. Wafle sa najprv musia zatiahnuť, inak sa môžu roztrhnúť.",
+    "variations": "Do dipu môžeš pridať citrónovú kôru alebo kôpor; množstvo skyru ponechaj rovnaké.",
+    "storage": "Najlepšie sú čerstvé. Upečené wafle bez dipu možno uchovať v chladničke do 2 dní a znovu zohriať vo vaflovači."
+  },
+  {
+    "id": "miso-mushroom-toast-light",
+    "name": "Miso mushroom toast s jemnými bielkami",
+    "kcal": 195,
+    "p": 15.5,
+    "c": 24.2,
+    "f": 4.8,
+    "time": 15,
+    "tag": "Light & Fresh · Savoury",
+    "cats": [
+      "Breakfast",
+      "Low Calorie",
+      "Vegetarian",
+      "Single Serve"
+    ],
+    "course": "Breakfast",
+    "method": [
+      "pan",
+      "toaster"
+    ],
+    "img": "https://www.irishexaminer.com/cms_media/module_img/9559/4779626_2_org_Miso_2bCreamy_2bMushroom_2bToast_2b_Sophie_2bSwaps_2bpublished_2bby_2bGill_2bBooks_.jpg",
+    "photoUrl": "https://www.irishexaminer.com/cms_media/module_img/9559/4779626_2_org_Miso_2bCreamy_2bMushroom_2bToast_2b_Sophie_2bSwaps_2bpublished_2bby_2bGill_2bBooks_.jpg",
+    "desc": "Chrumkavý toast s tenkou vrstvou light cream cheese, jemnými bielkami a zlatistými hubami glazovanými bielym misom.",
+    "ingredients": [
+      [
+        "Celozrnný alebo kváskový chlieb",
+        "35 g"
+      ],
+      [
+        "Šampiňóny",
+        "100 g"
+      ],
+      [
+        "Vaječné bielky",
+        "60 g"
+      ],
+      [
+        "Light cream cheese",
+        "20 g"
+      ],
+      [
+        "Biele miso",
+        "5 g"
+      ],
+      [
+        "Jarná cibuľka",
+        "10 g"
+      ],
+      [
+        "Sezam",
+        "2 g"
+      ],
+      [
+        "Cesnak",
+        "2 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Chlieb opeč v hriankovači. Šampiňóny očisti a nakrájaj na plátky, cesnak nasekaj a jarnú cibuľku nakrájaj nadrobno.",
+      "Na dobrej nepriľnavej panvici opeč huby nasucho v jednej vrstve. Najprv ich nechaj pustiť vodu, potom ju odpar a huby nechaj získať zlatisté okraje.",
+      "Pridaj cesnak. Miso rozmiešaj s 1–2 lyžičkami horúcej vody, vlej k hubám a krátko premiešaj, aby sa nimi rovnomerne obalili. Ak treba, pridaj ešte lyžičku vody; nepridávaj ďalšiu soľ.",
+      "Bielky priprav na druhej časti panvice ako jemnú praženicu. Odstav ich hneď, keď stuhnú, aby neboli suché.",
+      "Toast natri cream cheese, pridaj bielky a miso huby. Dokonči jarnou cibuľkou a sezamom."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 205,
+    "batchWeight": 205,
+    "source": "SAVOR · vlastná odľahčená úprava",
+    "sourceUrl": "https://www.irishexaminer.com/food-columnists/arid-41704544.html",
+    "photo": "Irish Examiner · fotografia miso mushroom toast; vizuálna referencia k hubovej miso oblohe.",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží a generických hodnôt surovín; obsah soli závisí najmä od značky miso pasty a chleba.",
+    "nutritionExtras": {
+      "fiber": 3.1,
+      "sugars": 3,
+      "saturatedFat": 1.4,
+      "salt": 1,
+      "per100g": {
+        "fiber": 1.51,
+        "sugars": 1.46,
+        "saturatedFat": 0.68,
+        "salt": 0.49
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z uvedených gramáží a generických nutričných hodnôt.",
+      "reviewFlags": []
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje vajcia a mliečne výrobky; miso môže obsahovať sóju."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "isPublic": true,
+    "tryOnly": false,
+    "about": "Miso dodá hubám výraznú umami chuť, preto netreba veľa tuku ani ďalšie soli. Bielky zvyšujú obsah bielkovín bez toho, aby toast zbytočne zaťažili.",
+    "difficulty": "Jednoduché",
+    "prepTime": 5,
+    "cookTime": 10,
+    "timeSplitStatus": "Čas zahŕňa opekanie húb a prípravu bielkov.",
+    "tips": "Huby nepreplň panvicu a nemiešaj ich neustále; inak sa budú dusiť namiesto opekania.",
+    "variations": "Pre výraznejšiu chuť môžeš pridať pár kvapiek citrónovej šťavy alebo chilli.",
+    "storage": "Najlepšie čerstvé; hubovú zmes možno uchovať v chladničke do 2 dní, toast zostav až pred podávaním."
+  },
+  {
+    "id": "mini-breakfast-quesadilla",
+    "name": "Mini chrumkavá raňajková quesadilla",
+    "kcal": 200,
+    "p": 16.3,
+    "c": 23.8,
+    "f": 4.9,
+    "time": 12,
+    "tag": "Low Calorie · High Protein",
+    "cats": [
+      "Breakfast",
+      "High Protein",
+      "Low Calorie",
+      "Savoury",
+      "Single Serve"
+    ],
+    "course": "Breakfast",
+    "method": [
+      "pan"
+    ],
+    "img": "https://cdn.food.ru/unsigned/fit/640/480/ce/0/czM6Ly9tZWRpYS9waWN0dXJlcy8yMDI1MDMxMy8zUUFiUzguanBlZw.jpg",
+    "photoUrl": "https://cdn.food.ru/unsigned/fit/640/480/ce/0/czM6Ly9tZWRpYS9waWN0dXJlcy8yMDI1MDMxMy8zUUFiUzguanBlZw.jpg",
+    "desc": "Malá opečená tortilla plnená jemnou vajíčkovou zmesou, cottage syrom, paprikou a trochou roztopeného syra. Podáva sa so salsou.",
+    "ingredients": [
+      [
+        "Malá pšeničná tortilla",
+        "35 g"
+      ],
+      [
+        "Cottage cheese light",
+        "50 g"
+      ],
+      [
+        "Vaječné bielky",
+        "40 g"
+      ],
+      [
+        "Červená paprika",
+        "30 g"
+      ],
+      [
+        "Light syr, nastrúhaný",
+        "8 g"
+      ],
+      [
+        "Salsa",
+        "25 g"
+      ],
+      [
+        "Údená paprika, chilli, čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Bielky priprav na nepriľnavej panvici ako mäkkú praženicu. Odstav ich ešte mierne vláčne.",
+      "Cottage cheese premiešaj s nadrobno nakrájanou paprikou a koreninami.",
+      "Tortillu potri cottage zmesou, pridaj bielky a posyp malým množstvom syra. Prelož na polovicu.",
+      "Opekaj na suchej nepriľnavej panvici na miernom až strednom ohni približne 1–2 minúty z každej strany, kým tortilla zhnedne a syr sa roztopí.",
+      "Nechaj pol minúty odpočinúť, rozkroj na trojuholníky a podávaj so salsou."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "porcia (1 mini quesadilla)",
+    "portionGrams": 180,
+    "batchWeight": 180,
+    "source": "SAVOR · vlastná odľahčená úprava",
+    "sourceUrl": "https://food.ru/recipes/52108-sytnaja-jaichnaja-kesadilja",
+    "photo": "Food.ru · fotografia malej vaječnej quesadilly; vizuálna referencia k tvaru a opečeniu.",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží a generických hodnôt surovín; tortilla, cottage a syr sa medzi značkami líšia.",
+    "nutritionExtras": {
+      "fiber": 2,
+      "sugars": 3.4,
+      "saturatedFat": 1.6,
+      "salt": 1.1,
+      "per100g": {
+        "fiber": 1.11,
+        "sugars": 1.89,
+        "saturatedFat": 0.89,
+        "salt": 0.61
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z uvedených gramáží a generických nutričných hodnôt.",
+      "reviewFlags": []
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje vajcia a mliečne výrobky; tortilla môže obsahovať lepok."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "isPublic": true,
+    "tryOnly": false,
+    "about": "Je to menšia raňajková porcia, nie veľká plnená tortilla. Cottage zabezpečí krémovosť a bielky pridajú bielkoviny bez potreby celého ďalšieho vajca.",
+    "difficulty": "Jednoduché",
+    "prepTime": 5,
+    "cookTime": 7,
+    "timeSplitStatus": "Čas zahŕňa prípravu bielkov a opečenie quesadilly.",
+    "tips": "Plnku nerozotieraj až po okraj, aby pri skladaní nevytiekla. Opekaj na miernom ohni, aby sa syr stihol roztopiť.",
+    "variations": "Salsu môžeš vymeniť za paradajkovú pico de gallo bez oleja.",
+    "storage": "Najlepšia je čerstvá. Zostavenú quesadillu neskladuj surovú, tortilla by zvlhla."
+  },
+  {
+    "id": "caprese-breakfast-toast-light",
+    "name": "Caprese breakfast toast s cottage krémom",
+    "kcal": 196,
+    "p": 16.5,
+    "c": 23.9,
+    "f": 4.1,
+    "time": 10,
+    "tag": "Light & Fresh",
+    "cats": [
+      "Breakfast",
+      "Low Calorie",
+      "Vegetarian",
+      "Single Serve"
+    ],
+    "course": "Breakfast",
+    "method": [
+      "toaster",
+      "oven"
+    ],
+    "img": "https://thecookreport.co.uk/wp-content/uploads/2020/03/Tomato-and-Mozzarella-Toasts-8.jpg",
+    "photoUrl": "https://thecookreport.co.uk/wp-content/uploads/2020/03/Tomato-and-Mozzarella-Toasts-8.jpg",
+    "desc": "Opečený chlieb s jemným cottage krémom, paradajkou, mozzarellou, bazalkou a kvapkou balzamikového octu.",
+    "ingredients": [
+      [
+        "Celozrnný alebo kváskový chlieb",
+        "40 g"
+      ],
+      [
+        "Mozzarella light",
+        "35 g"
+      ],
+      [
+        "Cottage cheese light",
+        "30 g"
+      ],
+      [
+        "Paradajka",
+        "80 g"
+      ],
+      [
+        "Balzamikový ocot",
+        "5 g"
+      ],
+      [
+        "Čerstvá bazalka",
+        "2 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Chlieb opeč v hriankovači alebo pod grilom rúry.",
+      "Cottage cheese roztlač vidličkou alebo krátko rozmixuj na hladší krém a natri na toast.",
+      "Paradajku nakrájaj na plátky, mozzarellu natrhaj alebo nakrájaj a rozlož na chlieb.",
+      "Toast vlož na 1–2 minúty pod gril, len kým mozzarella mierne zmäkne. Ak chceš studenú verziu, tento krok vynechaj.",
+      "Dokonči bazalkou, čiernym korením a odváženým balzamikovým octom."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "porcia (1 toast)",
+    "portionGrams": 185,
+    "batchWeight": 185,
+    "source": "SAVOR · vlastná odľahčená úprava",
+    "sourceUrl": "https://thecookreport.co.uk/tomato-and-mozzarella-toasts/",
+    "photo": "The Cook Report · fotografia caprese toastu s paradajkami, mozzarellou a bazalkou; vizuálna referencia.",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží a generických hodnôt surovín; hodnoty sa líšia podľa chleba, mozzarelly a cottage syra.",
+    "nutritionExtras": {
+      "fiber": 2.5,
+      "sugars": 4.5,
+      "saturatedFat": 2,
+      "salt": 0.8,
+      "per100g": {
+        "fiber": 1.35,
+        "sugars": 2.43,
+        "saturatedFat": 1.08,
+        "salt": 0.43
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z uvedených gramáží a generických nutričných hodnôt.",
+      "reviewFlags": []
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mliečne výrobky; pri mozzarelle overiť syridlo, ak je dôležitá vegetariánska vhodnosť."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "isPublic": true,
+    "tryOnly": false,
+    "about": "Cottage krém pridá toastu bielkoviny a nahrádza väčšiu vrstvu syra. Balzamikový ocot je odvážený v malom množstve, aby neprekročil kalorický limit.",
+    "difficulty": "Jednoduché",
+    "prepTime": 5,
+    "cookTime": 5,
+    "timeSplitStatus": "Čas zahŕňa opečenie chleba a krátke zapečenie.",
+    "tips": "Paradajku pred položením na toast jemne osušíš papierovou utierkou, aby chlieb nezvlhol.",
+    "variations": "Pre výraznejšiu chuť pridaj oregano alebo čerstvo mleté čierne korenie.",
+    "storage": "Zostavuj tesne pred podávaním; paradajka by pri dlhšom skladovaní zvlhčila toast."
+  },
+  {
+    "id": "potato-rosti-herb-dip-light",
+    "name": "Zemiakové rösti s bylinkovým skyr dipom",
+    "kcal": 189,
+    "p": 12.9,
+    "c": 26.4,
+    "f": 3.4,
+    "time": 20,
+    "tag": "Light & Fresh · Savoury",
+    "cats": [
+      "Breakfast",
+      "Low Calorie",
+      "Vegetarian",
+      "Single Serve"
+    ],
+    "course": "Breakfast",
+    "method": [
+      "pan"
+    ],
+    "img": "https://www.tastefrance.com/sites/default/files/styles/preview_recipe/public/2024-02/TFM_kartoffel_kaese_roesti_015%C2%A9veggielicious.jpg.webp?itok=mGH7tZjq",
+    "photoUrl": "https://www.tastefrance.com/sites/default/files/styles/preview_recipe/public/2024-02/TFM_kartoffel_kaese_roesti_015%C2%A9veggielicious.jpg.webp?itok=mGH7tZjq",
+    "desc": "Jeden menší chrumkavý zemiakový rösti podávaný so studeným bylinkovým dipom zo skyru a uhorky.",
+    "ingredients": [
+      [
+        "Zemiaky, surové a ošúpané",
+        "100 g"
+      ],
+      [
+        "Vaječné bielky",
+        "40 g"
+      ],
+      [
+        "Hladká múka",
+        "8 g"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Skyr natural",
+        "50 g"
+      ],
+      [
+        "Uhorka",
+        "30 g"
+      ],
+      [
+        "Pažítka, kôpor, cesnak, citrónová šťava",
+        "podľa chuti"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Zemiaky nahrubo nastrúhaj. Zabaľ ich do čistej utierky a vytlač čo najviac tekutiny; odváž 100 g zemiakov pred strúhaním.",
+      "Zemiaky premiešaj s bielkami, múkou, soľou a korením. Zmes má držať pokope, ale nemá byť tekutá.",
+      "Na nepriľnavej panvici rozohrej odvážené 3 g oleja. Zmes vytvaruj do jedného menšieho plochého rösti a opekaj na stredne nízkom ohni približne 4–5 minút z každej strany.",
+      "Ak sa povrch rýchlo farbí, zníž teplotu a prikry panvicu na 1–2 minúty, aby sa zemiak prepiekol aj v strede. Potom krátko dopeč odkryté pre chrumkavý povrch.",
+      "Skyr zmiešaj s najemno nastrúhanou a vyžmýkanou uhorkou, pažítkou, kôprom, trochou cesnaku a citrónovej šťavy. Podávaj vedľa horúceho rösti."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "porcia (1 menší rösti + dip)",
+    "portionGrams": 205,
+    "batchWeight": 205,
+    "source": "SAVOR · vlastná odľahčená úprava",
+    "sourceUrl": "https://www.tastefrance.com/de/rezepte",
+    "photo": "Taste France Magazine · fotografia zemiakových rösti s bylinkovým dipom; vizuálna referencia, dip v recepte SAVOR je zo skyru.",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží a generických hodnôt surovín; presná hodnota závisí najmä od druhu zemiakov a skyru.",
+    "nutritionExtras": {
+      "fiber": 2.5,
+      "sugars": 2,
+      "saturatedFat": 0.8,
+      "salt": 0.5,
+      "per100g": {
+        "fiber": 1.22,
+        "sugars": 0.98,
+        "saturatedFat": 0.39,
+        "salt": 0.24
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z uvedených gramáží a generických nutričných hodnôt.",
+      "reviewFlags": []
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mliečne výrobky a vajcia."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "isPublic": true,
+    "tryOnly": false,
+    "about": "Porcia je zámerne menšia, aby sa zmestila do limitu 250 kcal. Chrumkavosť závisí od dôkladného vytlačenia vody zo zemiakov a od rovnomerného opekania.",
+    "difficulty": "Stredne jednoduché",
+    "prepTime": 10,
+    "cookTime": 10,
+    "timeSplitStatus": "Čas zahŕňa prípravu zemiakov, opekanie a miešanie dipu.",
+    "tips": "Zemiaky pred opekaním neoplachuj po nastrúhaní; prirodzený škrob pomáha rösti držať pokope.",
+    "variations": "Do dipu môžeš pridať reďkovku alebo citrónovú kôru; základné množstvo skyru ponechaj rovnaké.",
+    "storage": "Rösti je najlepší čerstvý. Dip možno pripraviť vopred a uchovať v chladničke do 24 hodín."
+  },
+  {
+    "id": "cocoa-crepes-vanilla-quark",
+    "name": "Kakaové palacinky s vanilkovým tvarohom",
+    "kcal": 214,
+    "p": 23.4,
+    "c": 15.7,
+    "f": 6.6,
+    "time": 15,
+    "tag": "High Protein · Sweet Breakfast",
+    "cats": [
+      "Breakfast",
+      "Sweet Treats",
+      "High Protein",
+      "Low Calorie",
+      "Single Serve"
+    ],
+    "course": "Breakfast",
+    "method": [
+      "pan"
+    ],
+    "img": "https://www.spar.hr/content/dam/sparhrwebsite/dobar-tek/new/deserti/palacinkeodcokoladesaskutom.jpg/_jcr_content/renditions/responsive.968.545.noborder.c91b6fbfa880d35f.jpg",
+    "photoUrl": "https://www.spar.hr/content/dam/sparhrwebsite/dobar-tek/new/deserti/palacinkeodcokoladesaskutom.jpg/_jcr_content/renditions/responsive.968.545.noborder.c91b6fbfa880d35f.jpg",
+    "desc": "Dve tenké kakaové palacinky naplnené hladkým vanilkovým nízkotučným tvarohom. Čokoládová chuť bez ťažkej polevy.",
+    "ingredients": [
+      [
+        "Vajce, bez škrupiny",
+        "50 g"
+      ],
+      [
+        "Vaječné bielky",
+        "50 g"
+      ],
+      [
+        "Ovsená múka",
+        "15 g"
+      ],
+      [
+        "Nesladené kakao",
+        "4 g"
+      ],
+      [
+        "Jemný nízkotučný tvaroh",
+        "70 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ],
+      [
+        "Sladidlo vhodné do tepelnej úpravy",
+        "podľa chuti"
+      ],
+      [
+        "Voda",
+        "10–20 ml podľa konzistencie"
+      ]
+    ],
+    "steps": [
+      "Vajce rozšľahaj s bielkami. Pridaj ovsenú múku, kakao, vanilku a trochu vody. Vymiešaj hladké redšie cesto a nechaj ho 5 minút postáť.",
+      "Ak cesto po odstátí príliš zhustne, pridaj po lyžičkách vodu. Má sa dať rozliať po panvici v tenkej vrstve.",
+      "Na dobrej nepriľnavej panvici priprav dve menšie tenké palacinky. Opekaj na strednom až nižšom ohni a obracaj až vtedy, keď sa okraje oddeľujú.",
+      "Tvaroh vymiešaj s vanilkou a sladidlom. Ak je príliš hustý, pridaj trochu vody a premiešaj do krémovej konzistencie.",
+      "Palacinky naplň tvarohom a zlož alebo zroluj. Podávaj ihneď."
+    ],
+    "yieldCount": 1,
+    "yieldUnit": "porcia (2 malé palacinky)",
+    "portionGrams": 180,
+    "batchWeight": 180,
+    "source": "SAVOR · vlastná odľahčená úprava",
+    "sourceUrl": "https://www.spar.hr/dobar-tek/recepti/deserti/palacinke-od-cokolade-sa-skutom",
+    "photo": "SPAR Dobar Tek · fotografia kakaových palaciniek s tvarohovou náplňou; vizuálna referencia k verzii SAVOR.",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží a generických hodnôt surovín. Hodnoty sa môžu líšiť podľa tvarohu a použitého sladidla.",
+    "nutritionExtras": {
+      "fiber": 2.8,
+      "sugars": 3.5,
+      "saturatedFat": 2.1,
+      "salt": 0.3,
+      "per100g": {
+        "fiber": 1.56,
+        "sugars": 1.94,
+        "saturatedFat": 1.17,
+        "salt": 0.17
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z uvedených gramáží a generických nutričných hodnôt.",
+      "reviewFlags": []
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje vajcia a mliečne výrobky."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "isPublic": true,
+    "tryOnly": false,
+    "about": "Dve menšie tenké palacinky s krémovou náplňou. Ovsená múka potrebuje krátko nasiaknuť, preto cesto pred opekaním nechaj postáť.",
+    "difficulty": "Jednoduché",
+    "prepTime": 7,
+    "cookTime": 8,
+    "timeSplitStatus": "Čas zahŕňa odležanie cesta a opekanie.",
+    "tips": "Palacinky rob tenké a neprepekaj ich; pri dlhom opekaní sa ovsené cesto vysušuje a môže praskať pri rolovaní.",
+    "variations": "Pre výraznejšiu chuť pridaj do tvarohu trochu instantnej kávy alebo pomarančovú kôru; prepočet sa zmení len nepatrne.",
+    "storage": "Naplnené palacinky uchovávaj v uzavretej nádobe v chladničke a spotrebuj do 24 hodín."
   }
 ];
