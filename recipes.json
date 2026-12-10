@@ -54755,8 +54755,9 @@
     },
     "dietaryFlags": {
       "vegetarian": true,
-      "vegan": true,
-      "note": "Skontroluj alergény a zloženie balených surovín."
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; nie je vegánska. Pri vývare skontroluj zloženie a alergény."
     },
     "isMealPrep": false,
     "isSingleServe": true,
@@ -54766,7 +54767,7 @@
     "cookTime": 25,
     "tips": "Limetku pridaj až po rozmixovaní. Šošovicu pred varením vždy prepláchni.",
     "variations": "Dochutenie uprav podľa chuti; pri zmene hlavnej suroviny treba zmeniť aj fotografiu.",
-    "storage": "V chladničke uchovaj najviac 2 dni; ryžu a čerstvé prílohy skladuj oddelene.",
+    "storage": "V uzavretej nádobe v chladničke do 2 dní. Pri zohrievaní premiešaj a podľa potreby zrieď trochou vody.",
     "isPublic": true
   },
   {
@@ -54859,7 +54860,8 @@
     "dietaryFlags": {
       "vegetarian": true,
       "vegan": true,
-      "note": "Skontroluj alergény a zloženie balených surovín."
+      "verifiedAgainstIngredients": true,
+      "note": "Vegánska pri použití zeleninového bujónu bez živočíšnych prísad; skontroluj etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true,
@@ -54869,7 +54871,7 @@
     "cookTime": 30,
     "tips": "Pór dôkladne umy. Celú polievku nemixuj, aby zostala rustikálna ako na fotografii.",
     "variations": "Dochutenie uprav podľa chuti; pri zmene hlavnej suroviny treba zmeniť aj fotografiu.",
-    "storage": "V chladničke uchovaj najviac 2 dni; ryžu a čerstvé prílohy skladuj oddelene.",
+    "storage": "V uzavretej nádobe v chladničke do 2 dní. Pred podávaním dôkladne prehrej.",
     "isPublic": true
   },
   {
@@ -54879,7 +54881,7 @@
     "p": 12,
     "c": 34,
     "f": 2,
-    "time": 40,
+    "time": 70,
     "tag": "SAVOR",
     "cats": [
       "Lunch",
@@ -54950,18 +54952,20 @@
     "dietaryFlags": {
       "vegetarian": true,
       "vegan": true,
-      "note": "Skontroluj alergény a zloženie balených surovín."
+      "verifiedAgainstIngredients": true,
+      "note": "Vegánska pri použití zeleninového vývaru bez živočíšnych prísad; skontroluj etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true,
     "about": "Šošovica sa nerozmixuje úplne, takže v miske zostanú kúsky zeleniny aj strukoviny.",
     "difficulty": "Jednoduché",
     "prepTime": 10,
-    "cookTime": 30,
+    "cookTime": 60,
     "tips": "Ak je vývar slaný, soľ pridávaj až na konci. Pór umy aj medzi vrstvami.",
     "variations": "Dochutenie uprav podľa chuti; pri zmene hlavnej suroviny treba zmeniť aj fotografiu.",
-    "storage": "V chladničke uchovaj najviac 2 dni; ryžu a čerstvé prílohy skladuj oddelene.",
-    "isPublic": true
+    "storage": "V uzavretej nádobe v chladničke do 2 dní. Pri zohrievaní premiešaj a podľa potreby zrieď vývarom alebo vodou.",
+    "isPublic": true,
+    "timeSplitStatus": "Celkový čas zahŕňa 10 minút prípravy a 60 minút pomalého varenia."
   },
   {
     "id": "miso-salmon-rice-bowl",
@@ -55064,7 +55068,8 @@
     "dietaryFlags": {
       "vegetarian": false,
       "vegan": false,
-      "note": "Skontroluj alergény a zloženie balených surovín."
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje lososa a mliečny kefír. Miso a sójová omáčka môžu obsahovať sóju a lepok."
     },
     "isMealPrep": false,
     "isSingleServe": true,
@@ -55182,9 +55187,10 @@
       "method": "Orientačný výpočet z uvedených gramáží, nie laboratórne meranie."
     },
     "dietaryFlags": {
-      "vegetarian": false,
-      "vegan": false,
-      "note": "Skontroluj alergény a zloženie balených surovín."
+      "vegetarian": true,
+      "vegan": true,
+      "verifiedAgainstIngredients": true,
+      "note": "Vegánska pri použití čisto rastlinného tofu, sójovej omáčky a javorového sirupu; obsahuje arašidy, sóju a sezam."
     },
     "isMealPrep": false,
     "isSingleServe": true,
@@ -55289,9 +55295,10 @@
       "method": "Orientačný výpočet z uvedených gramáží, nie laboratórne meranie."
     },
     "dietaryFlags": {
-      "vegetarian": false,
-      "vegan": false,
-      "note": "Skontroluj alergény a zloženie balených surovín."
+      "vegetarian": true,
+      "vegan": true,
+      "verifiedAgainstIngredients": true,
+      "note": "Vegánska; tamari vyber bez živočíšnych prísad. Obsahuje sóju a sezam."
     },
     "isMealPrep": false,
     "isSingleServe": true,
@@ -55400,9 +55407,10 @@
       "method": "Orientačný výpočet z uvedených gramáží, nie laboratórne meranie."
     },
     "dietaryFlags": {
-      "vegetarian": false,
-      "vegan": false,
-      "note": "Skontroluj alergény a zloženie balených surovín."
+      "vegetarian": true,
+      "vegan": true,
+      "verifiedAgainstIngredients": true,
+      "note": "Vegánska pri použití rastlinného bujónu; skontroluj etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true,
@@ -55517,9 +55525,10 @@
       "method": "Orientačný výpočet z uvedených gramáží, nie laboratórne meranie."
     },
     "dietaryFlags": {
-      "vegetarian": false,
-      "vegan": false,
-      "note": "Skontroluj alergény a zloženie balených surovín."
+      "vegetarian": true,
+      "vegan": true,
+      "verifiedAgainstIngredients": true,
+      "note": "Vegánska pri použití javorového sirupu a rastlinnej sójovej omáčky; obsahuje arašidy, sóju a sezam."
     },
     "isMealPrep": false,
     "isSingleServe": true,
