@@ -50738,5 +50738,1769 @@ window.SAVOR_RECIPE_DATA = [
     "variations": "Pridaj 40 g edamame a uber 10 g ryžových rezancov pre vyšší obsah bielkovín.",
     "storage": "Zeleninu a rezance skladuj oddelene od kuracieho mäsa; spotrebuj do 1 dňa.",
     "isPublic": true
+  },
+  {
+    "id": "xmas-medovniky",
+    "name": "Mäkké vianočné medovníčky s bielkovou polevou",
+    "kcal": 63,
+    "p": 1.1,
+    "c": 11.5,
+    "f": 1.4,
+    "time": 95,
+    "tag": "Vianočné pečenie",
+    "cats": [
+      "Sweet Treats",
+      "Christmas",
+      "Baking"
+    ],
+    "course": "Dessert",
+    "method": [
+      "oven"
+    ],
+    "img": "https://www.totalslovakia.com/wp-content/uploads/2024/11/Medovniky-recipe-image-1024x768.jpg",
+    "desc": "Voňavé medovníčky s medom, maslom a pravým perníkovým korením. Menšie tvary pomáhajú udržať porciu rozumnú bez toho, aby cesto stratilo svoju typickú chuť.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "250 g"
+      ],
+      [
+        "Med",
+        "90 g"
+      ],
+      [
+        "Maslo",
+        "45 g"
+      ],
+      [
+        "Trstinový cukor",
+        "45 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Jedlá sóda",
+        "3 g"
+      ],
+      [
+        "Perníkové korenie",
+        "5 g"
+      ],
+      [
+        "Štipka soli",
+        "1 g"
+      ],
+      [
+        "Bielok na polevu",
+        "20 g"
+      ],
+      [
+        "Práškový cukor na polevu",
+        "55 g"
+      ],
+      [
+        "Citrónová šťava",
+        "3 ml"
+      ]
+    ],
+    "steps": [
+      "Med, maslo a cukor pomaly zohrej v malom hrnci, len kým sa maslo rozpustí. Zmes nechaj vychladnúť na vlažnú.",
+      "V mise premiešaj múku, sódu, perníkové korenie a soľ. Pridaj vajce a vlažnú medovú zmes; vypracuj mäkké, mierne lepivé cesto.",
+      "Cesto zabaľ a nechaj v chladničke aspoň 2 hodiny, ideálne cez noc. Pred vaľkaním ho nechaj 10 minút povoliť.",
+      "Rúru zohrej na 175 °C. Cesto rozvaľkaj na 4 mm, vykrajuj malé tvary a peč 7–9 minút; vyber ich, keď sú okraje pevné, stred ešte pružný.",
+      "Bielok s citrónovou šťavou krátko premiešaj a postupne zašľahaj preosiaty práškový cukor do hustej lesklej polevy. Vychladnuté medovníčky ozdob a nechaj polevu úplne zaschnúť."
+    ],
+    "source": "SAVOR · vlastná odľahčená adaptácia tradičných medovníkov",
+    "sourceUrl": "https://cookslovak.com/2021/11/16/slovak-medovniky-bakers-are-getting-ready-for-christmas/",
+    "photo": "Total Slovakia · skutočná fotografia tradičných slovenských medovníkov s bielou polevou; vizuálna referencia.",
+    "yieldCount": 32,
+    "yieldUnit": "medovníčkov",
+    "portionGrams": 16,
+    "batchWeight": 512,
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a bežných nutričných hodnôt surovín; konkrétne značky a finálna hmotnosť po upečení môžu výsledok mierne zmeniť.",
+    "nutritionExtras": {
+      "fiber": 0.4,
+      "sugars": 6.2,
+      "saturatedFat": 1.1,
+      "salt": 0.08,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Výpočet zo surovín rozdelený na 32 približne rovnakých kusov."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje lepok a vajcia."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Klasické medovníčky s medovou chuťou a jemnou bielou polevou. Menšie kúsky, ale nie cesto bez masla.",
+    "difficulty": "Jednoduché",
+    "prepTime": 20,
+    "cookTime": 9,
+    "tips": "Neprepekaj ich. Medovníčky po vychladnutí ešte spevnejú; ak majú zostať mäkké, vyber ich skôr, než stmavnú.",
+    "variations": "Časť polevy môžeš nahradiť tenkou linkou horkej čokolády, ale započítaj ju navyše.",
+    "storage": "V uzavretej plechovej dóze vydržia 2–3 týždne. Ak sú tvrdšie, vlož na pár hodín kúsok jablka a potom ho vyber.",
+    "isPublic": true
+  },
+  {
+    "id": "xmas-linecke",
+    "name": "Linecké kolieska s marhuľovým džemom",
+    "kcal": 84,
+    "p": 1.1,
+    "c": 11.4,
+    "f": 3.8,
+    "time": 90,
+    "tag": "Vianočné pečenie",
+    "cats": [
+      "Sweet Treats",
+      "Christmas",
+      "Baking"
+    ],
+    "course": "Dessert",
+    "method": [
+      "oven"
+    ],
+    "img": "https://varimeslaskou.sk/upload/dokonale-linecke-cesto.webp",
+    "desc": "Krehké maslové linecké s tenkou, ale poctivou vrstvou marhuľového džemu. Cesto je malé a jemné, nie gumové.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "180 g"
+      ],
+      [
+        "Maslo",
+        "85 g"
+      ],
+      [
+        "Práškový cukor",
+        "45 g"
+      ],
+      [
+        "Žĺtok",
+        "1 ks"
+      ],
+      [
+        "Vanilka",
+        "2 g"
+      ],
+      [
+        "Citrónová kôra",
+        "1 g"
+      ],
+      [
+        "Marhuľový džem",
+        "65 g"
+      ],
+      [
+        "Práškový cukor na posyp",
+        "5 g"
+      ],
+      [
+        "Soľ",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Studené maslo nakrájaj na kocky a rýchlo prstami zapracuj do múky, cukru a soli, kým vznikne jemná mrvenička.",
+      "Pridaj žĺtok, vanilku a citrónovú kôru. Spoj do cesta bez dlhého miesenia. Ak sa drobí, pridaj 1 čajovú lyžičku studenej vody.",
+      "Cesto rozdeľ na dva pláty, zabaľ a chlaď 45–60 minút. Rúru predhrej na 170 °C.",
+      "Cesto rozvaľkaj medzi dvoma papiermi na 3 mm. Vykrajuj rovnaký počet plných a dierkovaných koliesok. Peč 7–9 minút, len do svetlo zlatých okrajov.",
+      "Po úplnom vychladnutí spodné kolieska potri tenkou vrstvou džemu, priklop vrchným kolieskom a jemne popráš cukrom."
+    ],
+    "source": "SAVOR · vlastná adaptácia lineckého pečiva",
+    "sourceUrl": "https://domacerecepty.sk/tradicne-slovenske-vianocne-kolace/",
+    "photo": "Varíme s Láskou · fotografia lineckých koliesok s marhuľovým džemom; vizuálna referencia tradičného pečiva.",
+    "yieldCount": 20,
+    "yieldUnit": "zlepených koliesok",
+    "portionGrams": 20,
+    "batchWeight": 400,
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a bežných nutričných hodnôt surovín; konkrétne značky a finálna hmotnosť po upečení môžu výsledok mierne zmeniť.",
+    "nutritionExtras": {
+      "fiber": 0.3,
+      "sugars": 5,
+      "saturatedFat": 2.5,
+      "salt": 0.06,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Výpočet zo surovín a rozdelenie na 20 kusov."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje lepok, mlieko a vajcia."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Linecké má zostať maslové a krehké. Kalórie držíme menším rozmerom a tenkou vrstvou džemu, nie vynechaním masla.",
+    "difficulty": "Stredné",
+    "prepTime": 25,
+    "cookTime": 9,
+    "tips": "Ak sa cesto pri vaľkaní príliš zmäkčí, vráť ho na 10 minút do chladničky. Džem môžeš krátko prehriať a prepasírovať.",
+    "variations": "Marhuľový džem vymeň za hustý ríbezľový alebo malinový.",
+    "storage": "Zlepené linecké ulož do dózy s papierom medzi vrstvami. Po 1–2 dňoch zmäkne a chute sa spoja.",
+    "isPublic": true
+  },
+  {
+    "id": "xmas-vanilkove-rozky",
+    "name": "Vanilkové rožky s lieskovcami",
+    "kcal": 65,
+    "p": 1,
+    "c": 6,
+    "f": 4.1,
+    "time": 70,
+    "tag": "Vianočné pečenie",
+    "cats": [
+      "Sweet Treats",
+      "Christmas",
+      "Baking"
+    ],
+    "course": "Dessert",
+    "method": [
+      "oven"
+    ],
+    "img": "https://www.evigrin.sk/user/articles/images/vanilkove_rozky.jpeg",
+    "desc": "Jemné orechové rožteky s vanilkou. Lieskovce dodajú výraznú chuť, preto ich netreba prekryť veľkým množstvom cukru.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "140 g"
+      ],
+      [
+        "Mleté lieskovce",
+        "65 g"
+      ],
+      [
+        "Maslo",
+        "85 g"
+      ],
+      [
+        "Práškový cukor",
+        "35 g"
+      ],
+      [
+        "Žĺtok",
+        "1 ks"
+      ],
+      [
+        "Vanilkový extrakt",
+        "3 ml"
+      ],
+      [
+        "Soľ",
+        "1 g"
+      ],
+      [
+        "Práškový cukor na obalenie",
+        "15 g"
+      ],
+      [
+        "Vanilka do cukru",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Múku, mleté lieskovce, cukor a soľ premiešaj. Pridaj studené maslo, žĺtok a vanilku.",
+      "Rýchlo vypracuj kompaktné cesto. Zabaľ ho a nechaj chladiť 30–40 minút.",
+      "Rúru predhrej na 165 °C. Z cesta odoberaj kúsky približne 11 g, vyvaľkaj krátke valčeky a vytvaruj malé rožteky.",
+      "Ulož ich na plech s papierom a peč 11–13 minút, kým spodok len jemne zozlatne. Vrch má zostať svetlý.",
+      "Nechaj 3 minúty postáť a ešte vlažné ich opatrne obaľ v práškovom cukre zmiešanom s vanilkou."
+    ],
+    "source": "SAVOR · vlastná adaptácia vanilkových rožkov",
+    "sourceUrl": "https://www.evigrin.sk/rubriky/vianocne-recepty/recept-vanilkove-rozky/",
+    "photo": "Evigrin · fotografia vanilkových rožkov s práškovým cukrom.",
+    "yieldCount": 28,
+    "yieldUnit": "rožtekov",
+    "portionGrams": 13,
+    "batchWeight": 364,
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a bežných nutričných hodnôt surovín; konkrétne značky a finálna hmotnosť po upečení môžu výsledok mierne zmeniť.",
+    "nutritionExtras": {
+      "fiber": 0.5,
+      "sugars": 3,
+      "saturatedFat": 2.3,
+      "salt": 0.04,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Výpočet zo surovín vrátane obalovacieho cukru."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje lepok, mlieko, vajcia a lieskovce."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Malý rožtek s plnou orechovou chuťou. Lieskovce možno nahradiť vlašskými orechmi.",
+    "difficulty": "Jednoduché",
+    "prepTime": 25,
+    "cookTime": 13,
+    "tips": "Cesto príliš nemies; po upečení sú rožteky krehké a lámali by sa pri prudkej manipulácii.",
+    "variations": "Pre tradičnejšiu chuť použi vlašské orechy a štipku citrónovej kôry.",
+    "storage": "V uzavretej dóze na suchom a chladnom mieste vydržia približne 2 týždne.",
+    "isPublic": true
+  },
+  {
+    "id": "xmas-medvedie-labky",
+    "name": "Kakaové medvedie labky s orechmi",
+    "kcal": 70,
+    "p": 1.1,
+    "c": 6.5,
+    "f": 4.4,
+    "time": 65,
+    "tag": "Vianočné pečenie",
+    "cats": [
+      "Sweet Treats",
+      "Christmas",
+      "Baking"
+    ],
+    "course": "Dessert",
+    "method": [
+      "oven"
+    ],
+    "img": "https://www.toprecepty.cz/fotky/recepty/0564/medvedi-tlapky-235737-677-508-nw.jpg",
+    "desc": "Tmavé kakaové labky z formičiek s vlašskými orechmi a vôňou škorice. Malý kus, ktorý chutí ako klasické vianočné pečivo.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "120 g"
+      ],
+      [
+        "Mleté vlašské orechy",
+        "55 g"
+      ],
+      [
+        "Maslo",
+        "75 g"
+      ],
+      [
+        "Práškový cukor",
+        "40 g"
+      ],
+      [
+        "Kakao",
+        "12 g"
+      ],
+      [
+        "Vajce",
+        "1/2 ks (25 g)"
+      ],
+      [
+        "Škorica",
+        "2 g"
+      ],
+      [
+        "Mleté klinčeky",
+        "0.5 g"
+      ],
+      [
+        "Soľ",
+        "1 g"
+      ],
+      [
+        "Čokoláda na tenké konce",
+        "15 g"
+      ]
+    ],
+    "steps": [
+      "Zmiešaj múku, orechy, kakao, cukor, škoricu, klinčeky a soľ.",
+      "Pridaj studené maslo a vajce. Vypracuj mäkké cesto, zabaľ ho a nechaj 30 minút chladiť.",
+      "Formičky na medvedie labky jemne vytri maslom. Do každej zatlač malé množstvo cesta, nechaj pri okraji trochu priestoru.",
+      "Peč pri 170 °C približne 10–12 minút. Ešte teplé ich opatrne vyklop a nechaj úplne vychladnúť.",
+      "Čokoládu rozpusti a labky môžeš končekmi zľahka namočiť. Nechaj stuhnúť na papieri."
+    ],
+    "source": "SAVOR · vlastná adaptácia medvedích labiek",
+    "sourceUrl": "https://www.toprecepty.cz/recept/3077-medvedi-tlapky/",
+    "photo": "Toprecepty · fotografia orechových medvedích labiek z formičiek.",
+    "yieldCount": 24,
+    "yieldUnit": "labiek",
+    "portionGrams": 14,
+    "batchWeight": 336,
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a bežných nutričných hodnôt surovín; konkrétne značky a finálna hmotnosť po upečení môžu výsledok mierne zmeniť.",
+    "nutritionExtras": {
+      "fiber": 0.7,
+      "sugars": 3.3,
+      "saturatedFat": 2.3,
+      "salt": 0.04,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Výpočet zo surovín a rozdelenie na 24 kusov."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje lepok, mlieko, vajcia, orechy a sóju podľa čokolády."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Klasická chuť kakaa, orechov a korenia. Malé formičky umožnia porciovať ich bez zmeny receptu.",
+    "difficulty": "Jednoduché",
+    "prepTime": 25,
+    "cookTime": 12,
+    "tips": "Ak sa labky nechcú vyklopiť, nechaj ich po upečení 1–2 minúty odpočívať; nevypač ich silou.",
+    "variations": "Časť orechov vymeň za mandle alebo pridaj pomarančovú kôru.",
+    "storage": "V dóze na suchom mieste vydržia 2–3 týždne.",
+    "isPublic": true
+  },
+  {
+    "id": "xmas-suhajdy",
+    "name": "Šuhajdy s orechovo-rumovou plnkou",
+    "kcal": 53,
+    "p": 0.8,
+    "c": 4.5,
+    "f": 3.5,
+    "time": 45,
+    "tag": "Vianočné pečenie",
+    "cats": [
+      "Sweet Treats",
+      "Christmas",
+      "No Bake"
+    ],
+    "course": "Dessert",
+    "method": [
+      "no-bake"
+    ],
+    "img": "https://3.bp.blogspot.com/-6kvEsnK6_IE/ULh6O6f5kgI/AAAAAAAAE6k/GGANOqI2BCg/s640/suhajdy8-2.jpg",
+    "desc": "Tenká čokoládová škrupinka a výrazná orechová plnka s rumovou arómou. Klasická šuhajda v menšom košíčku.",
+    "ingredients": [
+      [
+        "Horká čokoláda 60–70 %",
+        "90 g"
+      ],
+      [
+        "Kokosový olej",
+        "5 g"
+      ],
+      [
+        "Mleté vlašské orechy",
+        "55 g"
+      ],
+      [
+        "Mlieko",
+        "35 ml"
+      ],
+      [
+        "Med",
+        "18 g"
+      ],
+      [
+        "Rumová aróma alebo rum",
+        "5 ml"
+      ],
+      [
+        "Piškótová strúhanka",
+        "15 g"
+      ],
+      [
+        "Soľ",
+        "1 štipka"
+      ]
+    ],
+    "steps": [
+      "Čokoládu nasekaj a rozpusti nad parou. Vmiešaj kokosový olej, aby sa dala nanášať v tenkej vrstve.",
+      "Do 18–20 malých papierových košíčkov daj na dno tenkú vrstvu čokolády a štetcom potiahni aj boky. Daj na 10 minút stuhnúť do chladničky.",
+      "Orechy premiešaj s teplým mliekom, medom, strúhankou, rumom a štipkou soli. Plnka má byť hustá, ale vláčna; ak je suchá, pridaj 1 lyžičku mlieka.",
+      "Do každého košíčka daj malú dávku plnky a zarovnaj ju tak, aby zostal pri okraji priestor na vrchnú čokoládu.",
+      "Zalej zvyšnou čokoládou, jemne poklep plechom, aby sa povrch vyrovnal, a nechaj stuhnúť v chladničke."
+    ],
+    "source": "SAVOR · vlastná odľahčená adaptácia šuhájd",
+    "sourceUrl": "https://dobruchut.aktuality.sk/recept/78962/tradicne-orechove-suhajdy-fotorecept/",
+    "photo": "Slovak Roots · skutočná fotografia šuhájd s orechovou plnkou v čokoládových košíčkoch.",
+    "yieldCount": 20,
+    "yieldUnit": "šuhájd",
+    "portionGrams": 11,
+    "batchWeight": 220,
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a bežných nutričných hodnôt surovín; konkrétne značky a finálna hmotnosť po upečení môžu výsledok mierne zmeniť.",
+    "nutritionExtras": {
+      "fiber": 1.3,
+      "sugars": 5.2,
+      "saturatedFat": 2.7,
+      "salt": 0.03,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Výpočet zo surovín a rozdelenie na 20 malých košíčkov."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje orechy, mlieko a podľa čokolády sóju."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Šuhajdy zostávajú čokoládovo-orechové; menšia veľkosť a tenká čokoládová vrstva držia porciu v rozumných hodnotách.",
+    "difficulty": "Jednoduché",
+    "prepTime": 30,
+    "cookTime": 5,
+    "tips": "Čokoládu nanášaj v dvoch tenkých vrstvách. Príliš hrubá škrupinka zbytočne zvýši kalórie a pri hryzení sa láme.",
+    "variations": "Do plnky môžeš pridať 5 g kandizovanej pomarančovej kôry.",
+    "storage": "Uchovávaj v uzavretej dóze v chladničke do 7 dní.",
+    "isPublic": true
+  },
+  {
+    "id": "xmas-grilazky",
+    "name": "Domáce grilážky s vlašskými orechmi",
+    "kcal": 77,
+    "p": 1.1,
+    "c": 7.2,
+    "f": 4.9,
+    "time": 40,
+    "tag": "Vianočné pečenie",
+    "cats": [
+      "Sweet Treats",
+      "Christmas",
+      "No Bake"
+    ],
+    "course": "Dessert",
+    "method": [
+      "no-bake"
+    ],
+    "img": "https://www.netradicnerecepty.sk/image/157/zvolenska-grilaz.png?v=1704968314",
+    "desc": "Chrumkavé oblátky s tenšou vrstvou karamelovo-orechovej plnky. Zachováme chuť karamelu aj orechov, iba upravíme výšku jednotlivých vrstiev.",
+    "ingredients": [
+      [
+        "Oblátky",
+        "90 g"
+      ],
+      [
+        "Vlašské orechy",
+        "65 g"
+      ],
+      [
+        "Trstinový cukor",
+        "45 g"
+      ],
+      [
+        "Maslo",
+        "35 g"
+      ],
+      [
+        "Sladené kondenzované mlieko",
+        "55 g"
+      ],
+      [
+        "Mlieko",
+        "15 ml"
+      ],
+      [
+        "Soľ",
+        "1 štipka"
+      ]
+    ],
+    "steps": [
+      "Orechy nasekaj najemno až nahrubo podľa toho, či chceš hladšiu alebo chrumkavejšiu plnku. Oblátky si priprav na rovnej doske.",
+      "V hrnci s hrubším dnom pomaly rozpusti cukor na svetlý jantárový karamel. Nemiešaj prudko; hrniec len občas pootoč.",
+      "Pridaj maslo a opatrne vmiešaj kondenzované mlieko s mliekom. Zmes bude bublať. Miešaj na nízkom ohni, kým sa spojí.",
+      "Vmiešaj orechy a štipku soli. Nechaj 2–3 minúty mierne vychladnúť, aby plnka nebola úplne tekutá.",
+      "Plnku rozotri v tenkej vrstve na oblátku, prikry druhou a jemne zaťaž doskou. Po vychladnutí nakrájaj ostrým zúbkovaným nožom na 20 malých tyčiniek."
+    ],
+    "source": "SAVOR · vlastná adaptácia grilážok",
+    "sourceUrl": "https://www.netradicnerecepty.sk/recept/zvolenska-grilaz-157",
+    "photo": "Netradičné recepty · fotografia griláže s oblátkami a karamelovo-orechovou náplňou.",
+    "yieldCount": 20,
+    "yieldUnit": "malých tyčiniek",
+    "portionGrams": 15,
+    "batchWeight": 300,
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a bežných nutričných hodnôt surovín; konkrétne značky a finálna hmotnosť po upečení môžu výsledok mierne zmeniť.",
+    "nutritionExtras": {
+      "fiber": 0.7,
+      "sugars": 7.1,
+      "saturatedFat": 2.4,
+      "salt": 0.08,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Výpočet zo surovín a rozdelenie na 20 tyčiniek."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje orechy, mlieko a lepok."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Grilážky musia chrumkať a mať skutočnú karamelovo-orechovú chuť. Menšie tyčinky umožnia dopriať si ich bez obrovského kusu.",
+    "difficulty": "Stredné",
+    "prepTime": 25,
+    "cookTime": 10,
+    "tips": "Karamel nenechaj príliš stmavnúť, zhorkol by. Plnku rozotieraj ešte teplú a pracuj rýchlo.",
+    "variations": "Časť vlašských orechov vymeň za lieskovce.",
+    "storage": "V uzavretej dóze v suchu vydržia približne 10 dní; vlhkosť ich zmäkčí.",
+    "isPublic": true
+  },
+  {
+    "id": "xmas-bratislavske-rozky",
+    "name": "Mini bratislavské rožky – makové a orechové",
+    "kcal": 145,
+    "p": 3.6,
+    "c": 14.5,
+    "f": 8,
+    "time": 170,
+    "tag": "Vianočné pečenie",
+    "cats": [
+      "Sweet Treats",
+      "Christmas",
+      "Baking"
+    ],
+    "course": "Dessert",
+    "method": [
+      "oven"
+    ],
+    "img": "https://varecha.pravda.sk/uploady/velky-56593.jpg",
+    "desc": "Kysnuté maslové cesto a poctivá maková alebo orechová plnka. Mini veľkosť, ale náplň zostáva štedrá.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "250 g"
+      ],
+      [
+        "Mlieko",
+        "100 ml"
+      ],
+      [
+        "Maslo",
+        "55 g"
+      ],
+      [
+        "Žĺtok",
+        "1 ks"
+      ],
+      [
+        "Cukor",
+        "30 g"
+      ],
+      [
+        "Čerstvé droždie",
+        "12 g"
+      ],
+      [
+        "Soľ",
+        "2 g"
+      ],
+      [
+        "Mletý mak",
+        "90 g"
+      ],
+      [
+        "Mleté vlašské orechy",
+        "90 g"
+      ],
+      [
+        "Mlieko do plnky",
+        "100 ml"
+      ],
+      [
+        "Med",
+        "25 g"
+      ],
+      [
+        "Citrónová kôra",
+        "2 g"
+      ],
+      [
+        "Vajce na potretie",
+        "1 ks"
+      ]
+    ],
+    "steps": [
+      "Droždie rozmiešaj v mierne teplom mlieku s lyžičkou cukru. Nechaj 8–10 minút aktivovať.",
+      "Múku, zvyšný cukor a soľ premiešaj. Pridaj žĺtok, mäkké maslo a kvások. Vypracuj hladké pružné cesto a nechaj ho prikryté kysnúť približne 60 minút.",
+      "Na makovú plnku zohrej polovicu mlieka s medom a vmiešaj mak. Na orechovú plnku urob to isté s orechmi a zvyšným mliekom. Obe nechaj vychladnúť; majú byť husté a tvarovateľné.",
+      "Cesto rozdeľ na 20 kúskov. Každý rozvaľkaj na ovál, do stredu daj približne 14–15 g plnky, zroluj a vytvaruj rožtek. Striedaj makové a orechové.",
+      "Ulož na plech spojom nadol, nechaj ešte 20 minút podkysnúť, potri rozšľahaným vajcom a peč pri 180 °C 14–17 minút do zlatista."
+    ],
+    "source": "SAVOR · vlastná adaptácia bratislavských rožkov",
+    "sourceUrl": "https://varecha.pravda.sk/magazin/tradicne-pecivo-10-najlepsich-receptov-na-legendarnych-bratislavske-roz/20849-clanok.html",
+    "photo": "Varecha · fotografia bratislavských rožkov s makovou a orechovou plnkou; referenčná fotografia tradičného tvaru.",
+    "yieldCount": 20,
+    "yieldUnit": "mini rožkov",
+    "portionGrams": 38,
+    "batchWeight": 760,
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a bežných nutričných hodnôt surovín; konkrétne značky a finálna hmotnosť po upečení môžu výsledok mierne zmeniť.",
+    "nutritionExtras": {
+      "fiber": 1.8,
+      "sugars": 4.4,
+      "saturatedFat": 2,
+      "salt": 0.12,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Výpočet zo surovín rozdelený na 20 rožkov."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje lepok, mlieko, vajcia a orechy."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Bratislavské rožky sú o náplni a jemnom kysnutom ceste. Dve tradičné plnky v jednej dávke.",
+    "difficulty": "Náročnejšie",
+    "prepTime": 45,
+    "cookTime": 17,
+    "tips": "Plnka musí byť vychladnutá a hustá. Ak je riedka, pri pečení vytečie.",
+    "variations": "Do makovej plnky pridaj citrónovú kôru, do orechovej trochu škorice.",
+    "storage": "Po vychladnutí skladuj v uzavretej dóze 2–3 dni; dajú sa aj zamraziť.",
+    "isPublic": true
+  },
+  {
+    "id": "xmas-makovnik-orechovnik",
+    "name": "Vláčny makovník a orechovník – jeden recept, dve plnky",
+    "kcal": 169,
+    "p": 4.3,
+    "c": 16.9,
+    "f": 9.3,
+    "time": 150,
+    "tag": "Vianočné pečenie",
+    "cats": [
+      "Sweet Treats",
+      "Christmas",
+      "Baking"
+    ],
+    "course": "Dessert",
+    "method": [
+      "oven"
+    ],
+    "img": "https://img.aktuality.sk/foto/OTIweDUyMC9zbWFydC9pbWc%3D/PgiOO6zUSOiqR33ozmE-Tw.jpg?e=0&st=xcnIwoYn1vhwwXV2bqxJbCs4pbq8IEwlOUc1XNURlSg&ts=1710276210",
+    "desc": "Jemné kysnuté záviny s výraznou makovou a orechovou náplňou. Dve menšie rolky z jednej dávky, aby sa dali pekne krájať na tenšie plátky.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "220 g"
+      ],
+      [
+        "Mlieko",
+        "100 ml"
+      ],
+      [
+        "Maslo",
+        "35 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Cukor",
+        "25 g"
+      ],
+      [
+        "Čerstvé droždie",
+        "10 g"
+      ],
+      [
+        "Soľ",
+        "2 g"
+      ],
+      [
+        "Mletý mak",
+        "100 g"
+      ],
+      [
+        "Mleté vlašské orechy",
+        "100 g"
+      ],
+      [
+        "Mlieko do plnky",
+        "100 ml"
+      ],
+      [
+        "Med",
+        "30 g"
+      ],
+      [
+        "Citrónová kôra",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Vlažné mlieko zmiešaj s droždím a štipkou cukru. Po 10 minútach ho pridaj k múke, zvyšným cukrom, vajcu, mäkkému maslu a soli.",
+      "Vypracuj hladké cesto, prikry a nechaj kysnúť 50–60 minút, kým viditeľne zväčší objem.",
+      "Mak zalej polovicou horúceho mlieka a premiešaj s polovicou medu. Orechy zalej zvyšným mliekom a medom. Obe plnky nechaj vychladnúť a podľa potreby zahusti trochou mletého maku alebo orechov.",
+      "Cesto rozdeľ na dve časti a každú rozvaľkaj na obdĺžnik. Jednu potri makovou, druhú orechovou plnkou, okraje nechaj voľné a pevne zroluj.",
+      "Rolky polož spojom nadol na plech, popichaj špajdľou, nechaj 20 minút podkysnúť a peč pri 175 °C približne 25–30 minút. Pred krájaním úplne vychlaď."
+    ],
+    "source": "SAVOR · vlastná adaptácia makovníka a orechovníka",
+    "sourceUrl": "https://varimeslaskou.sk/makovy-zavin-podla-mojej-babicky-cesto-makke-ako-pavucinka/",
+    "photo": "Dobruchut.sk · skutočná fotografia makovníka a orechovníka; zodpovedá tradičným dvom plnkám.",
+    "yieldCount": 16,
+    "yieldUnit": "plátkov",
+    "portionGrams": 46,
+    "batchWeight": 736,
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a bežných nutričných hodnôt surovín; konkrétne značky a finálna hmotnosť po upečení môžu výsledok mierne zmeniť.",
+    "nutritionExtras": {
+      "fiber": 2.2,
+      "sugars": 5.2,
+      "saturatedFat": 1.7,
+      "salt": 0.12,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Výpočet zo surovín a rozdelenie na 16 plátkov."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje lepok, mlieko, vajcia a orechy."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Nie suchý závin s tenkou náplňou: plnka zostáva výrazná, cesto je len primerane tenké.",
+    "difficulty": "Stredné",
+    "prepTime": 35,
+    "cookTime": 30,
+    "tips": "Plnku nechaj vychladnúť a rozotieraj ju rovnomerne. Rolky nepreplň, inak sa pri pečení otvoria.",
+    "variations": "Do makovej plnky môžeš pridať 10 g kandizovanej pomarančovej kôry.",
+    "storage": "Vychladnuté záviny zabaľ do papiera a uzavri do dózy; vydržia 3 dni, dajú sa zamraziť.",
+    "isPublic": true
+  },
+  {
+    "id": "xmas-pistachio-linzer",
+    "name": "Pistáciové linecké s malinovým stredom",
+    "kcal": 93,
+    "p": 1.5,
+    "c": 11.2,
+    "f": 4.6,
+    "time": 100,
+    "tag": "Netradičné Vianoce",
+    "cats": [
+      "Sweet Treats",
+      "Christmas",
+      "Baking"
+    ],
+    "course": "Dessert",
+    "method": [
+      "oven"
+    ],
+    "img": "https://whatmollymade.com/wp-content/uploads/2025/12/pistachio-linzer-cookies-13-500x500.jpg",
+    "desc": "Jemne zelené pistáciové cesto, malinový džem a chrumkavé kúsky pistácií. Luxusná chuť v menšom zlepenom koliesku.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "150 g"
+      ],
+      [
+        "Mleté pistácie",
+        "45 g"
+      ],
+      [
+        "Maslo",
+        "70 g"
+      ],
+      [
+        "Práškový cukor",
+        "35 g"
+      ],
+      [
+        "Žĺtok",
+        "1 ks"
+      ],
+      [
+        "Vanilka",
+        "2 ml"
+      ],
+      [
+        "Soľ",
+        "1 g"
+      ],
+      [
+        "Hustý malinový džem",
+        "55 g"
+      ],
+      [
+        "Práškový cukor na posyp",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "Mleté pistácie premiešaj s múkou a soľou. Maslo s cukrom krátko vyšľahaj, pridaj žĺtok a vanilku.",
+      "Prisyp suchú zmes a spracuj len dovtedy, kým sa cesto spojí. Zabaľ a chlaď aspoň 60 minút.",
+      "Rúru predhrej na 170 °C. Cesto rozvaľkaj medzi papiermi na 3 mm a vykrajuj malé kolieska; polovici vykroj stred.",
+      "Peč 8–10 minút, kým okraje len jemne zozlatnú. Nechaj úplne vychladnúť.",
+      "Plné kolieska potri približne 3 g malinového džemu, priklop vrchným dielom a jemne popráš cukrom."
+    ],
+    "source": "SAVOR · vlastná adaptácia pistáciového lineckého",
+    "sourceUrl": "https://whatmollymade.com/pistachio-linzer-cookies/",
+    "photo": "What Molly Made · fotografia pistáciových lineckých koliesok s malinovou náplňou; veľmi blízka vizuálna referencia.",
+    "yieldCount": 18,
+    "yieldUnit": "zlepených koliesok",
+    "portionGrams": 20,
+    "batchWeight": 360,
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a bežných nutričných hodnôt surovín; konkrétne značky a finálna hmotnosť po upečení môžu výsledok mierne zmeniť.",
+    "nutritionExtras": {
+      "fiber": 0.6,
+      "sugars": 4.8,
+      "saturatedFat": 2.6,
+      "salt": 0.05,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Výpočet zo surovín rozdelený na 18 zlepených kusov."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje lepok, mlieko, vajcia a pistácie."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Pistácie majú byť cítiť v ceste, malinový stred dodá kyselkavý kontrast. Nejde o obyčajné linecké zafarbené zelenou.",
+    "difficulty": "Stredné",
+    "prepTime": 35,
+    "cookTime": 10,
+    "tips": "Pistácie mel na jemno, ale nie dlho, aby sa nezačali meniť na pastu.",
+    "variations": "Malinový džem vymeň za ríbezľový alebo višňový.",
+    "storage": "V dóze na chladnom mieste vydržia 4–5 dní; džemom zmäknú najlepšie po jednom dni.",
+    "isPublic": true
+  },
+  {
+    "id": "xmas-orange-crinkles",
+    "name": "Čokoládovo-pomarančové crinkles",
+    "kcal": 77,
+    "p": 1.5,
+    "c": 12.6,
+    "f": 2.3,
+    "time": 55,
+    "tag": "Netradičné Vianoce",
+    "cats": [
+      "Sweet Treats",
+      "Christmas",
+      "Baking"
+    ],
+    "course": "Dessert",
+    "method": [
+      "oven"
+    ],
+    "img": "https://static.tecnichenuove.it/cucinanaturale/2021/12/COOKIES_2-741x486.jpg",
+    "desc": "Mäkké čokoládové sušienky s popraskaným cukrovým povrchom a čerstvou pomarančovou kôrou. Výrazné kakao, nie presladené cesto.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "130 g"
+      ],
+      [
+        "Kakao",
+        "25 g"
+      ],
+      [
+        "Horká čokoláda",
+        "45 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Trstinový cukor",
+        "65 g"
+      ],
+      [
+        "Olej",
+        "18 g"
+      ],
+      [
+        "Pomarančová kôra",
+        "3 g"
+      ],
+      [
+        "Pomarančová šťava",
+        "10 ml"
+      ],
+      [
+        "Prášok do pečiva",
+        "3 g"
+      ],
+      [
+        "Práškový cukor na obalenie",
+        "20 g"
+      ],
+      [
+        "Soľ",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Horkú čokoládu rozpusti a nechaj mierne vychladnúť. V mise premiešaj vajce, cukor, olej, pomarančovú kôru a šťavu.",
+      "Vmiešaj rozpustenú čokoládu. V druhej mise premiešaj múku, kakao, prášok do pečiva a soľ.",
+      "Suchú zmes spoj s mokrou. Vznikne mäkké lepkavé cesto; prikry ho a chlaď aspoň 30 minút.",
+      "Rúru predhrej na 175 °C. Z cesta vytvaruj 18 malých guľôčok, každú dôkladne obaľ v práškovom cukre a polož na plech s odstupmi.",
+      "Peč 9–11 minút. Povrch má popraskať, stred má zostať mäkký. Nechaj 5 minút na plechu a potom presuň na mriežku."
+    ],
+    "source": "SAVOR · vlastná adaptácia chocolate crinkles",
+    "sourceUrl": "https://www.cucina-naturale.it/ricette/chocolate-crinkles-cookies-allarancia/",
+    "photo": "Cucina Naturale · fotografia čokoládových crinkles s cukrovým popraskaným povrchom.",
+    "yieldCount": 18,
+    "yieldUnit": "sušienok",
+    "portionGrams": 19,
+    "batchWeight": 342,
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a bežných nutričných hodnôt surovín; konkrétne značky a finálna hmotnosť po upečení môžu výsledok mierne zmeniť.",
+    "nutritionExtras": {
+      "fiber": 1,
+      "sugars": 6.1,
+      "saturatedFat": 1.5,
+      "salt": 0.06,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Výpočet zo surovín a rozdelenie na 18 sušienok."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje lepok, vajcia a podľa čokolády sóju."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Čokoládové crinkles sú zvnútra vláčne a zvonka popraskané. Pomarančová kôra dodáva sviatočný charakter.",
+    "difficulty": "Jednoduché",
+    "prepTime": 20,
+    "cookTime": 11,
+    "tips": "Cesto musí byť studené a guľôčky poriadne obalené cukrom. Neprepeč ich, inak budú suché.",
+    "variations": "Pomaranč môžeš vymeniť za espresso a štipku kardamómu.",
+    "storage": "V uzavretej dóze vydržia 3–4 dni; najlepšie sú prvé dva dni.",
+    "isPublic": true
+  },
+  {
+    "id": "xmas-chestnut-cookies",
+    "name": "Gaštanové vanilkové kolieska s horkou čokoládou",
+    "kcal": 59,
+    "p": 0.9,
+    "c": 8.6,
+    "f": 2.2,
+    "time": 60,
+    "tag": "Netradičné Vianoce",
+    "cats": [
+      "Sweet Treats",
+      "Christmas",
+      "Baking"
+    ],
+    "course": "Dessert",
+    "method": [
+      "oven"
+    ],
+    "img": "https://assets.tmecosys.com/image/upload/t_web_rdp_recipe_584x480_1_5x/img/recipe/ras/Assets/4bb7b45dc4dc8327e9ac97bfd49b2a6c/Derivates/1bd9aa8c772c9551dfe41cd27e7a7626a5d7e227.jpg",
+    "desc": "Jemné kolieska s gaštanovým pyré, vanilkou a tenkou vrstvou horkej čokolády. Gaštany dodajú prirodzenú sladkosť a vláčnosť.",
+    "ingredients": [
+      [
+        "Gaštanové pyré nesladené",
+        "100 g"
+      ],
+      [
+        "Hladká múka",
+        "100 g"
+      ],
+      [
+        "Maslo",
+        "35 g"
+      ],
+      [
+        "Vajce",
+        "1/2 ks (25 g)"
+      ],
+      [
+        "Práškový cukor",
+        "25 g"
+      ],
+      [
+        "Vanilka",
+        "3 ml"
+      ],
+      [
+        "Prášok do pečiva",
+        "2 g"
+      ],
+      [
+        "Horká čokoláda",
+        "25 g"
+      ],
+      [
+        "Soľ",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Gaštanové pyré premiešaj s mäkkým maslom, cukrom, vajcom a vanilkou.",
+      "Múku spoj s práškom do pečiva a soľou. Prisyp ju ku gaštanovej zmesi a krátko premiešaj na mäkké cesto.",
+      "Cesto daj na 20 minút do chladničky. Rúru predhrej na 175 °C.",
+      "Odoberaj približne 14 g cesta, vytvaruj malé kolieska a ukladaj ich na papier. Jemne ich splošti dlaňou.",
+      "Peč 12–14 minút, nechaj vychladnúť a spodnú polovicu každého kolieska namoč do rozpustenej horkej čokolády."
+    ],
+    "source": "SAVOR · vlastná adaptácia gaštanového pečiva",
+    "sourceUrl": "https://cookidoo.be/recipes/recipe/de-BE/r810524",
+    "photo": "Cookidoo · fotografia gaštanových sušienok s čokoládou; vizuálna referencia podobného pečiva.",
+    "yieldCount": 18,
+    "yieldUnit": "koliesok",
+    "portionGrams": 16,
+    "batchWeight": 288,
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a bežných nutričných hodnôt surovín; konkrétne značky a finálna hmotnosť po upečení môžu výsledok mierne zmeniť.",
+    "nutritionExtras": {
+      "fiber": 1,
+      "sugars": 3.8,
+      "saturatedFat": 2,
+      "salt": 0.05,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Výpočet zo surovín a rozdelenie na 18 kusov."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje lepok, mlieko, vajcia a podľa čokolády sóju."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Gaštanové pyré je hlavná chuť, nie iba aróma. Čokoláda je len tenká bodka na záver.",
+    "difficulty": "Jednoduché",
+    "prepTime": 25,
+    "cookTime": 14,
+    "tips": "Použi nesladené gaštanové pyré; pri sladenom zníž cukor a prepočítaj výživové hodnoty.",
+    "variations": "Do cesta môžeš pridať štipku škorice alebo pomarančovú kôru.",
+    "storage": "V uzavretej dóze vydržia 3–4 dni.",
+    "isPublic": true
+  },
+  {
+    "id": "xmas-gingerbread-sandwich",
+    "name": "Perníkové sendvičové sušienky so slaným karamelom",
+    "kcal": 93,
+    "p": 1.5,
+    "c": 13.2,
+    "f": 3.8,
+    "time": 90,
+    "tag": "Netradičné Vianoce",
+    "cats": [
+      "Sweet Treats",
+      "Christmas",
+      "Baking"
+    ],
+    "course": "Dessert",
+    "method": [
+      "oven"
+    ],
+    "img": "https://www.magicaltreatsathome.com/wp-content/uploads/2022/12/Karamell-Kuche-Salted-Caramel-Gingerbread-Cookies-7.jpg",
+    "desc": "Dve tenké korenené sušienky spojené malou dávkou slaného karamelu a jemného krému. Sviatočný sendvič bez zbytočne hrubej plnky.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "150 g"
+      ],
+      [
+        "Maslo",
+        "55 g"
+      ],
+      [
+        "Trstinový cukor",
+        "45 g"
+      ],
+      [
+        "Med",
+        "25 g"
+      ],
+      [
+        "Žĺtok",
+        "1 ks"
+      ],
+      [
+        "Perníkové korenie",
+        "5 g"
+      ],
+      [
+        "Sóda bikarbóna",
+        "2 g"
+      ],
+      [
+        "Soľ",
+        "1 g"
+      ],
+      [
+        "Krémový syr light",
+        "50 g"
+      ],
+      [
+        "Slaný karamel",
+        "45 g"
+      ]
+    ],
+    "steps": [
+      "Maslo s cukrom krátko vyšľahaj. Pridaj med a žĺtok a premiešaj do spojenia.",
+      "Múku zmiešaj s perníkovým korením, sódou a soľou. Prisyp k maslovej zmesi a vypracuj mäkké cesto.",
+      "Cesto zabaľ a chlaď 45 minút. Rúru predhrej na 170 °C.",
+      "Cesto rozvaľkaj na 3 mm a vykrajuj malé kolieska. Peč 8–9 minút; nechaj úplne vychladnúť.",
+      "Krémový syr premiešaj so slaným karamelom. Na polovicu sušienok daj malú dávku krému, priklop druhou a nechaj 20 minút stuhnúť v chladničke."
+    ],
+    "source": "SAVOR · vlastná adaptácia perníkových sendvičov",
+    "sourceUrl": "https://www.magicaltreatsathome.com/2022/12/18/caramel-gingerbread-cookie-sandwiches/",
+    "photo": "Magical Treats at Home · fotografia perníkových sendvičov so slaným karamelom; plnka v SAVOR verzii je ľahšia.",
+    "yieldCount": 16,
+    "yieldUnit": "sendvičov",
+    "portionGrams": 24,
+    "batchWeight": 384,
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a bežných nutričných hodnôt surovín; konkrétne značky a finálna hmotnosť po upečení môžu výsledok mierne zmeniť.",
+    "nutritionExtras": {
+      "fiber": 0.5,
+      "sugars": 7.2,
+      "saturatedFat": 2.8,
+      "salt": 0.13,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Výpočet zo surovín a rozdelenie na 16 sendvičov."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje lepok, mlieko a vajcia."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Perník, slaný karamel a jemný krémový syr. Plnka je tenká, aby sušienky zostali chrumkavé a neboli presladené.",
+    "difficulty": "Stredné",
+    "prepTime": 35,
+    "cookTime": 9,
+    "tips": "Plň až úplne vychladnuté sušienky. Ak ich naplníš príliš skoro, zvlhnú.",
+    "variations": "Karamel môžeš nahradiť hustým dulce de leche s vločkovou soľou.",
+    "storage": "Naplnené skladuj v chladničke do 3 dní; nenaplnené sušienky vydržia v dóze dlhšie.",
+    "isPublic": true
+  },
+  {
+    "id": "xmas-black-sesame-white-choc",
+    "name": "Čierny sezam a biela čokoláda – vianočné cookies",
+    "kcal": 93,
+    "p": 1.7,
+    "c": 10.7,
+    "f": 4.8,
+    "time": 45,
+    "tag": "Netradičné Vianoce",
+    "cats": [
+      "Sweet Treats",
+      "Christmas",
+      "Baking"
+    ],
+    "course": "Dessert",
+    "method": [
+      "oven"
+    ],
+    "img": "https://eu-images.contentstack.com/v3/assets/blt8a8b3dccd7b97af6/blt84a89ec4db14591c/68e65be6cac3ea6115ac7a1c/Cookies_au_sesame_noir_595x450.jpg",
+    "desc": "Orieškový čierny sezam, vanilka a malé kúsky bielej čokolády. Nezvyčajná, ale veľmi príjemná kombinácia na sviatočný tanier.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "130 g"
+      ],
+      [
+        "Maslo",
+        "55 g"
+      ],
+      [
+        "Trstinový cukor",
+        "45 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Čierna sezamová pasta",
+        "20 g"
+      ],
+      [
+        "Čierny sezam",
+        "10 g"
+      ],
+      [
+        "Biela čokoláda",
+        "35 g"
+      ],
+      [
+        "Vanilka",
+        "2 ml"
+      ],
+      [
+        "Prášok do pečiva",
+        "2 g"
+      ],
+      [
+        "Soľ",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Maslo s cukrom vyšľahaj do krémova. Pridaj vajce, vanilku a sezamovú pastu.",
+      "Múku zmiešaj s práškom do pečiva a soľou. Vmiešaj do maslovej zmesi, potom pridaj sezam a nasekanú bielu čokoládu.",
+      "Cesto nechaj 20 minút chladiť, aby sa s ním lepšie pracovalo.",
+      "Rúru predhrej na 175 °C. Rozdeľ cesto na 16 menších guľôčok, mierne ich splošti a ulož s odstupmi na plech.",
+      "Peč 9–11 minút. Okraje majú byť pevné, stred ešte mäkký. Nechaj 10 minút na plechu a potom presuň na mriežku."
+    ],
+    "source": "SAVOR · vlastná adaptácia sezamových cookies",
+    "sourceUrl": "https://www.kenwoodworld.com/fr-fr/r/recipes/Cookies-au-s%C3%A9same-noir-et-p%C3%A9pites-de-chocolat-blanc/blt15e784e39b7930ea",
+    "photo": "Kenwood · fotografia cookies s čiernym sezamom a bielou čokoládou; veľmi blízka vizuálna referencia.",
+    "yieldCount": 16,
+    "yieldUnit": "cookies",
+    "portionGrams": 21,
+    "batchWeight": 336,
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a bežných nutričných hodnôt surovín; konkrétne značky a finálna hmotnosť po upečení môžu výsledok mierne zmeniť.",
+    "nutritionExtras": {
+      "fiber": 0.7,
+      "sugars": 4.2,
+      "saturatedFat": 2.7,
+      "salt": 0.07,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Výpočet zo surovín a rozdelenie na 16 kusov."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje lepok, mlieko, vajcia, sezam a podľa čokolády sóju."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Sezam dodá výraznú orieškovosť a biela čokoláda jemnú sladkosť. Chuťovo netradičné, ale stále sviatočné.",
+    "difficulty": "Jednoduché",
+    "prepTime": 20,
+    "cookTime": 11,
+    "tips": "Sezamovú pastu dobre premiešaj pred vážením, olej sa v nej prirodzene oddeľuje.",
+    "variations": "Bielu čokoládu vymeň za nasekanú horkú čokoládu, ak chceš menej sladký výsledok.",
+    "storage": "V uzavretej dóze vydržia 3–4 dni.",
+    "isPublic": true
+  },
+  {
+    "id": "xmas-pistachio-biscotti",
+    "name": "Pistáciovo-brusnicové biscotti",
+    "kcal": 55,
+    "p": 1.6,
+    "c": 9.1,
+    "f": 1.3,
+    "time": 75,
+    "tag": "Netradičné Vianoce",
+    "cats": [
+      "Sweet Treats",
+      "Christmas",
+      "Baking"
+    ],
+    "course": "Dessert",
+    "method": [
+      "oven"
+    ],
+    "img": "https://truedelicious.com/cdn/shop/files/cranberry_pistachio_biscotti_limited_edition_fruity_nutty_6oz_pack_1.jpg?v=1772840045&width=1000",
+    "desc": "Dvakrát pečené chrumkavé biscotti s pistáciami a brusnicami. Ideálne ku káve alebo čaju, bez maslového krému.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "160 g"
+      ],
+      [
+        "Pistácie",
+        "45 g"
+      ],
+      [
+        "Sušené brusnice",
+        "35 g"
+      ],
+      [
+        "Vajce",
+        "2 ks"
+      ],
+      [
+        "Cukor",
+        "55 g"
+      ],
+      [
+        "Pomarančová kôra",
+        "2 g"
+      ],
+      [
+        "Vanilka",
+        "2 ml"
+      ],
+      [
+        "Prášok do pečiva",
+        "3 g"
+      ],
+      [
+        "Soľ",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 175 °C. Vajcia vyšľahaj s cukrom, vanilkou a pomarančovou kôrou, kým zmes zosvetlie.",
+      "Múku premiešaj s práškom do pečiva a soľou. Vmiešaj do vajec, potom pridaj nasekané pistácie a brusnice.",
+      "Cesto rozdeľ na dva nízke valce, prenes na plech a mokrými rukami vytvaruj do šírky približne 5 cm.",
+      "Peč 22–25 minút, kým valce spevnejú. Nechaj 10 minút chladnúť, potom ostrým nožom nakrájaj šikmé plátky hrubé 1 cm.",
+      "Plátky rozlož reznou stranou nahor a suš pri 150 °C ďalších 10–12 minút z každej strany. Úplne vychlaď."
+    ],
+    "source": "SAVOR · vlastná adaptácia biscotti",
+    "sourceUrl": "https://www.denbypottery.com/blogs/baking/pistachio-and-orange-biscotti-biscuits",
+    "photo": "True Delicious · fotografia pistáciovo-brusnicových biscotti; vizuálna referencia veľmi blízkej kombinácie.",
+    "yieldCount": 24,
+    "yieldUnit": "plátkov",
+    "portionGrams": 14,
+    "batchWeight": 336,
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a bežných nutričných hodnôt surovín; konkrétne značky a finálna hmotnosť po upečení môžu výsledok mierne zmeniť.",
+    "nutritionExtras": {
+      "fiber": 0.6,
+      "sugars": 4.3,
+      "saturatedFat": 0.4,
+      "salt": 0.06,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Výpočet zo surovín a rozdelenie na 24 plátkov."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje lepok, vajcia, pistácie a prípadne siričitany v brusniciach."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Biscotti majú byť suchšie a chrumkavé, nie tvrdé ako kameň. Pistácie a brusnice dodajú sviatočnú farbu aj chuť.",
+    "difficulty": "Stredné",
+    "prepTime": 25,
+    "cookTime": 50,
+    "tips": "Na druhé pečenie krájaj až po krátkom odpočinku, inak sa valec rozpadne.",
+    "variations": "Brusnice môžeš vymeniť za kandizovanú pomarančovú kôru.",
+    "storage": "V úplne suchej vzduchotesnej dóze vydržia 2 týždne.",
+    "isPublic": true
+  },
+  {
+    "id": "xmas-mini-pecan-rolls",
+    "name": "Mini škoricové slimáky s pekanmi a javorom",
+    "kcal": 114,
+    "p": 2.4,
+    "c": 15.1,
+    "f": 4.9,
+    "time": 125,
+    "tag": "Netradičné Vianoce",
+    "cats": [
+      "Sweet Treats",
+      "Christmas",
+      "Baking"
+    ],
+    "course": "Dessert",
+    "method": [
+      "oven"
+    ],
+    "img": "https://lh3.googleusercontent.com/6tNqxwcNkai9ctz-txgKHsE0tPglN7tDz70ZE6kbxhLO57F9Ryc7nDCJ2879l6UgKLDFNdEpkcDebsAXRoIHQxIF24vbx-bgRxgZNw",
+    "desc": "Mäkké mini slimáky s voňavou škoricovou náplňou, pekanmi a jemnou javorovou glazúrou. Malý kus, ktorý stále chutí ako poctivé kysnuté pečivo.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "220 g"
+      ],
+      [
+        "Mlieko",
+        "110 ml"
+      ],
+      [
+        "Maslo",
+        "35 g"
+      ],
+      [
+        "Maslo do škoricovej plnky",
+        "15 g"
+      ],
+      [
+        "Vajce",
+        "1 ks"
+      ],
+      [
+        "Cukor",
+        "25 g"
+      ],
+      [
+        "Čerstvé droždie",
+        "10 g"
+      ],
+      [
+        "Škorica",
+        "5 g"
+      ],
+      [
+        "Pekanové orechy",
+        "35 g"
+      ],
+      [
+        "Hnedý cukor do plnky",
+        "25 g"
+      ],
+      [
+        "Javorový sirup",
+        "15 g"
+      ],
+      [
+        "Soľ",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Droždie rozmiešaj vo vlažnom mlieku s trochou cukru. Nechaj 10 minút aktivovať.",
+      "Múku, zvyšný cukor a soľ spoj s vajcom, mäkkým maslom a kváskom. Vypracuj hladké cesto a nechaj kysnúť 50–60 minút.",
+      "Maslo do plnky (15 g) rozotri po vyvaľkanom ceste, posyp škoricou, hnedým cukrom a nasekanými pekanmi.",
+      "Cesto zroluj natesno a nakrájaj na 16 mini slimákov. Ulož ich do formy s malými medzerami a nechaj ešte 20 minút podkysnúť.",
+      "Peč pri 180 °C približne 15–18 minút do zlatista. Po upečení potri tenkou vrstvou javorového sirupu zmiešaného s lyžičkou horúcej vody."
+    ],
+    "source": "SAVOR · vlastná adaptácia mini škoricových slimákov",
+    "sourceUrl": "https://www.pinterest.com/pin/copycat-pecan-spinwheels--414894184419380954/",
+    "photo": "Just A Pinch · skutočná fotografia mini pekanových škoricových slimákov; poleva a zdobenie sa v SAVOR verzii môžu líšiť.",
+    "yieldCount": 16,
+    "yieldUnit": "mini slimákov",
+    "portionGrams": 30,
+    "batchWeight": 480,
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a bežných nutričných hodnôt surovín; konkrétne značky a finálna hmotnosť po upečení môžu výsledok mierne zmeniť.",
+    "nutritionExtras": {
+      "fiber": 0.8,
+      "sugars": 5,
+      "saturatedFat": 2.1,
+      "salt": 0.12,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Výpočet zo surovín a rozdelenie na 16 kusov."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje lepok, mlieko, vajcia a pekany."
+    },
+    "isMealPrep": false,
+    "isSingleServe": false,
+    "about": "Kysnuté cesto zostáva mäkké, škorica výrazná a pekany chrumkavé. Mini veľkosť pomáha s porciou.",
+    "difficulty": "Stredné",
+    "prepTime": 35,
+    "cookTime": 18,
+    "tips": "Slimáky nepeč príliš dlho; po vytiahnutí ešte chvíľu dôjdu vo forme.",
+    "variations": "Pekany vymeň za vlašské orechy a javor za med.",
+    "storage": "Najlepšie sú v deň pečenia. Na ďalší deň ich krátko zohrej.",
+    "isPublic": true
+  },
+  {
+    "id": "xmas-chestnut-roulade",
+    "name": "Čokoládová roláda s gaštanovým krémom",
+    "kcal": 130,
+    "p": 4.3,
+    "c": 19.2,
+    "f": 4,
+    "time": 95,
+    "tag": "Netradičné Vianoce",
+    "cats": [
+      "Sweet Treats",
+      "Christmas",
+      "Baking"
+    ],
+    "course": "Dessert",
+    "method": [
+      "oven"
+    ],
+    "img": "https://m1.quebecormedia.com/emp/cl_prod/1e955178ad2a5a8a9810d1b088c81091ae075c44/christmas-living-rooms-4.png",
+    "desc": "Tenký kakaový korpus, gaštanový krém a jemná čokoládová vrstva. Sviatočný dezert, ktorý sa krája na menšie elegantné plátky.",
+    "ingredients": [
+      [
+        "Vajcia",
+        "3 ks"
+      ],
+      [
+        "Cukor",
+        "55 g"
+      ],
+      [
+        "Hladká múka",
+        "45 g"
+      ],
+      [
+        "Kakao",
+        "12 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "2 g"
+      ],
+      [
+        "Gaštanové pyré nesladené",
+        "180 g"
+      ],
+      [
+        "Skyr natural",
+        "100 g"
+      ],
+      [
+        "Smotana 30 %",
+        "35 ml"
+      ],
+      [
+        "Horká čokoláda",
+        "35 g"
+      ],
+      [
+        "Vanilka",
+        "3 ml"
+      ],
+      [
+        "Soľ",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C. Vajcia s cukrom šľahaj 5–6 minút do svetlej nadýchanej peny.",
+      "Múku, kakao, prášok do pečiva a soľ preosej a jemne zapracuj stierkou, aby pena nespadla.",
+      "Cesto rozotri na plech s papierom do tenkej rovnomernej vrstvy. Peč 8–10 minút; neprepeč, korpus by praskal.",
+      "Ešte teplý korpus preklop na čistú utierku, stiahni papier a zroluj aj s utierkou. Nechaj vychladnúť.",
+      "Gaštanové pyré premiešaj so skyrom a vanilkou. Vychladnutý korpus rozviň, potri krémom, zroluj a daj chladiť aspoň 30 minút. Smotanu zohrej, nalej na čokoládu, rozmiešaj na ganache a tenko natri na roládu."
+    ],
+    "source": "SAVOR · vlastná adaptácia gaštanovej vianočnej rolády",
+    "sourceUrl": "https://www.mijnspar.be/recepten/opgerolde-kerststronk-met-kastanjes",
+    "photo": "Canadian Living · skutočná fotografia čokoládovej rolády s gaštanovým krémom; vizuálna referencia.",
+    "yieldCount": 10,
+    "yieldUnit": "plátkov",
+    "portionGrams": 58,
+    "batchWeight": 580,
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a bežných nutričných hodnôt surovín; konkrétne značky a finálna hmotnosť po upečení môžu výsledok mierne zmeniť.",
+    "nutritionExtras": {
+      "fiber": 1.8,
+      "sugars": 12,
+      "saturatedFat": 3.8,
+      "salt": 0.12,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Výpočet zo surovín a rozdelenie rolády na 10 plátkov."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje vajcia, lepok a mlieko."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Gaštanový krém je hlavnou náplňou, skyr ho odľahčí bez toho, aby z neho urobil kyslý tvarohový dezert.",
+    "difficulty": "Stredné",
+    "prepTime": 35,
+    "cookTime": 10,
+    "tips": "Korpus zroluj ešte teplý, inak môže popraskať. Ganache natieraj až keď je roláda vychladená.",
+    "variations": "Do krému môžeš pridať 1 lyžičku rumu alebo pomarančovej kôry.",
+    "storage": "Uchovávaj v chladničke a spotrebuj do 2 dní.",
+    "isPublic": true
+  },
+  {
+    "id": "xmas-gingerbread-tiramisu",
+    "name": "Perníkové tiramisu poháriky",
+    "kcal": 231,
+    "p": 9.5,
+    "c": 21.6,
+    "f": 11.8,
+    "time": 35,
+    "tag": "Špeciálne Vianoce",
+    "cats": [
+      "Sweet Treats",
+      "Christmas",
+      "No Bake"
+    ],
+    "course": "Dessert",
+    "method": [
+      "no-bake"
+    ],
+    "img": "https://image.gala.de/22564640/t/MQ/v4/w480/r1/-/rezept-lebkuchen-tiramisu-weihnachten.jpg",
+    "desc": "Vrstvy kávou zvlhčených perníkov, jemný mascarpone-tvarohový krém a kakao. Vianočná chuť tiramisu v malom poháriku.",
+    "ingredients": [
+      [
+        "Perníkové sušienky",
+        "35 g"
+      ],
+      [
+        "Espresso vychladnuté",
+        "35 ml"
+      ],
+      [
+        "Mascarpone",
+        "35 g"
+      ],
+      [
+        "Jemný tvaroh",
+        "80 g"
+      ],
+      [
+        "Biely jogurt",
+        "25 g"
+      ],
+      [
+        "Práškový cukor",
+        "12 g"
+      ],
+      [
+        "Vanilka",
+        "2 ml"
+      ],
+      [
+        "Kakao",
+        "3 g"
+      ],
+      [
+        "Škorica",
+        "1 štipka"
+      ]
+    ],
+    "steps": [
+      "Uvar espresso a nechaj ho úplne vychladnúť. Mascarpone krátko premiešaj s tvarohom, jogurtom, cukrom a vanilkou do hladkého krému.",
+      "Perníkové sušienky nalám na malé kúsky. Každý kúsok krátko namoč do kávy; nenechávaj ich v nej dlho, aby sa nerozpadli.",
+      "Do dvoch menších pohárikov striedaj vrstvu perníkov a krému. Posledná vrstva má byť krémová.",
+      "Povrch popráš kakaom a štipkou škorice. Poháriky zakry a nechaj v chladničke aspoň 2 hodiny, ideálne cez noc.",
+      "Pred podávaním môžeš pridať malý kúsok nastrúhanej horkej čokolády, ale započítaj ju do výživových hodnôt."
+    ],
+    "source": "SAVOR · vlastná adaptácia perníkového tiramisu",
+    "sourceUrl": "https://www.k-ruoka.fi/artikkelit/k-kaupassa/k-ruoka-lehden-reseptit-11-2023",
+    "photo": "GALA · skutočná fotografia perníkového tiramisu v pohárikoch; vizuálna referencia vrstveného dezertu.",
+    "yieldCount": 2,
+    "yieldUnit": "pohárikov",
+    "portionGrams": 113,
+    "batchWeight": 226,
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a bežných nutričných hodnôt surovín; konkrétne značky a finálna hmotnosť po upečení môžu výsledok mierne zmeniť.",
+    "nutritionExtras": {
+      "fiber": 1.3,
+      "sugars": 12,
+      "saturatedFat": 4,
+      "salt": 0.22,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Výpočet zo surovín a rozdelenie na 2 poháriky."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a lepok; káva obsahuje kofeín."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Krém nie je iba odtučnený tvaroh: malé množstvo mascarpone zachová tiramisu chuť, tvaroh pridá jemnosť a bielkoviny.",
+    "difficulty": "Jednoduché",
+    "prepTime": 25,
+    "cookTime": 0,
+    "tips": "Perníky namáčaj naozaj krátko a dezert nechaj odležať. Krém sa spojí a vrstvy zmäknú.",
+    "variations": "Espresso môžeš nahradiť silným bezkofeínovým espressom alebo jačmennou kávou.",
+    "storage": "Uchovávaj v chladničke a spotrebuj do 24–36 hodín.",
+    "isPublic": true
   }
 ];
