@@ -250,7 +250,8 @@ PRAVIDLÁ PRE APLIKÁCIU:
         ? [...allowedIds].slice(0, 5)
         : [];
       const recipeIds = modelRecipeIds.length ? modelRecipeIds : fallbackRecipeIds;
-      const noExactMatches = requested.length > 0 && allowedIds.size === 0;
+      const asksForNewRecipe = /vytvor|vymysli|sprav|priprav|napis|novy recept|novy navrh|create|make me|invent/i.test(conversationText);
+      const noExactMatches = requested.length > 0 && allowedIds.size === 0 && !asksForNewRecipe;
       const reply = noExactMatches
         ? (language === "English"
           ? "I checked the recipes available in SAVOR, but none contains all the ingredients you asked for. I won't show you unrelated recipes. Would you like me to create a new recipe with those ingredients, or should I look without that ingredient restriction?"
