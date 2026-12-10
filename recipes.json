@@ -30983,7 +30983,7 @@
       ],
       [
         "Instantná espresso káva",
-        "2 g"
+        "5 g"
       ],
       [
         "Cukor",
@@ -31021,7 +31021,7 @@
     "steps": [
       "Rúru predhrej na 155 °C (horný/dolný ohrev). Dno 16 cm tortovej formy vylož papierom na pečenie; boky jemne potri tukom alebo vylož pásom papiera.",
       "Sušienky rozdrv najemno a zmiešaj s rozpusteným maslom. Zmes rovnomerne natlač na dno formy. Predpeč 8 minút a nechaj krátko vychladnúť.",
-      "Instantnú espresso kávu rozmiešaj v 1 čajovej lyžičke horúcej vody a nechaj vychladnúť. Tvaroh, skyr, vajcia, bielky, cukor, škrob a vanilku krátko rozmixuj dohladka; nakoniec vmiešaj kávu. Nemixuj zbytočne dlho, aby sa do zmesi nedostalo veľa vzduchu.",
+      "Instantnú espresso kávu (5 g) rozmiešaj v 10 ml horúcej vody a nechaj úplne vychladnúť. Tvaroh, skyr, vajcia, bielky, cukor, škrob a vanilku krátko rozmixuj dohladka; nakoniec vmiešaj kávu. Nemixuj zbytočne dlho, aby sa do zmesi nedostalo veľa vzduchu.",
       "Plnku nalej na predpečený korpus. Formou jemne poklep o pracovnú dosku, aby unikli väčšie vzduchové bubliny. Peč približne 40–45 minút; okraje majú byť pevné a stred sa má pri jemnom zatrasení ešte mierne chvieť.",
       "Rúru vypni, dvierka pootvor a cheesecake nechaj 15 minút vo vnútri. Potom ho vyber, nechaj úplne vychladnúť a daj do chladničky aspoň na 4 hodiny, ideálne cez noc.",
       "Na topping zohrej karamelovú omáčku s mliekom len natoľko, aby sa dala miešať. Odstav z tepla a dôkladne v nej rozmiešaj biele miso. Ochutnaj: karamel má byť jemne slaný a umami, nie výrazne misový.",
@@ -56411,7 +56411,7 @@
       "Dinner",
       "High Protein"
     ],
-    "img": "https://assets.epicurious.com/photos/579909a620ada1484ddf2ff6/1%3A1/w_2560%2Cc_limit/tom-kha-gai-em-chicken-coconut-soup-em.jpg",
+    "img": "https://api.photon.aremedia.net.au/wp-content/uploads/sites/12/media/11830/170607_thaichicken_coconutsoup.jpg?format=auto&resize=980%2C640",
     "desc": "Voňavá thajská kokosová polievka s kuracím mäsom, hubami, citrónovou trávou, limetkou a malou porciou ryžových rezancov.",
     "ingredients": [
       [
@@ -56472,13 +56472,13 @@
       "Do misky rozdeľ uvarené ryžové rezance, zalej horúcou polievkou a pridaj koriander. Pred jedením vyber väčšie kúsky citrónovej trávy a list kaffir lime."
     ],
     "source": "SAVOR odľahčená adaptácia inšpirovaná Tom Kha Gai · Epicurious",
-    "sourceUrl": "https://www.epicurious.com/recipes/food/views/tom-kha-gai-em-chicken-coconut-soup-em-51187240",
+    "sourceUrl": "https://www.bhg.com.au/recipe/food/thai-chicken-coconut-and-noodle-soup-tom-kha-gai/",
     "yieldCount": 1,
     "yieldUnit": "veľkej misky",
     "portionGrams": 480,
     "batchWeight": 480,
     "nutritionStatus": "Odhad podľa gramáže surovín; kokosové mlieko a ryžové rezance sa výrazne líšia podľa značky.",
-    "photo": "Epicurious · Tom Kha Gai; fotografia zobrazuje kokosový vývar s kuracím mäsom, hubami a bylinkami.",
+    "photo": "Better Homes and Gardens · Thai chicken, coconut and noodle soup; fotografia zobrazuje kuracie mäso, huby, ryžové rezance a kokosový vývar.",
     "nutritionExtras": {
       "fiber": 2.1,
       "sugars": 3.2,
@@ -56655,7 +56655,7 @@
       "Dinner",
       "High Protein"
     ],
-    "img": "https://image.delishkitchen.tv/recipe/215711423353848946/1.jpg?version=1766400655&w=920",
+    "img": "https://www.spoonforkbacon.com/wp-content/uploads/2021/09/okonomiyaki.jpg",
     "desc": "Japonská kapustová placka s krevetami, jarnou cibuľkou, okonomiyaki omáčkou, ľahkou majonézou, nori a bonito vločkami.",
     "ingredients": [
       [
@@ -56720,13 +56720,13 @@
       "Navrch rozotri tenkú vrstvu okonomiyaki omáčky a light majonézy. Posyp nori vločkami, bonito vločkami a zvyšnou jarnou cibuľkou. Podávaj ihneď."
     ],
     "source": "SAVOR ľahšia adaptácia inšpirovaná Okonomiyaki · Just One Cookbook",
-    "sourceUrl": "https://www.justonecookbook.com/okonomiyaki/",
+    "sourceUrl": "https://www.spoonforkbacon.com/shrimp-okonomiyaki/",
     "yieldCount": 1,
     "yieldUnit": "veľkej placky",
     "portionGrams": 380,
     "batchWeight": 380,
     "nutritionStatus": "Odhad podľa gramáže; omáčky a majonéza sa líšia podľa značky.",
-    "photo": "Delish Kitchen · Okonomiyaki; fotografia zobrazuje japonskú kapustovú placku s omáčkou, majonézou a bonito vločkami.",
+    "photo": "Spoon Fork Bacon · Shrimp Okonomiyaki; pôvodná fotografia japonskej kapustovej placky s krevetami a typickou omáčkou.",
     "nutritionExtras": {
       "fiber": 4.7,
       "sugars": 7.2,
