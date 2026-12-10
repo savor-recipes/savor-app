@@ -1,6 +1,8 @@
 import assert from "node:assert/strict";
 import worker from "./worker.js";
 
+// Executed in GitHub Actions to catch regressions in the Worker conversation flow.
+
 const ORIGIN = "https://savor-recipes.github.io";
 const hummusConversation = [
   { role: "user", content: "Dala by som si niečo s hummusom." },
