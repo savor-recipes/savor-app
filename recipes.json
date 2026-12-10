@@ -56022,10 +56022,10 @@
   {
     "id": "savor-cauliflower-white-bean-soup",
     "name": "Krémová karfiolovo-fazuľová polievka s pečeným karfiolom",
-    "kcal": 229,
-    "p": 10.5,
-    "c": 31,
-    "f": 7.5,
+    "kcal": 220,
+    "p": 13.2,
+    "c": 36.5,
+    "f": 4.2,
     "time": 35,
     "tag": "Vegetarian",
     "cats": [
@@ -56145,10 +56145,10 @@
   {
     "id": "savor-moroccan-harissa-lentil-chickpea-soup",
     "name": "Marocká harissa polievka s červenou šošovicou a cícerom",
-    "kcal": 265,
-    "p": 15,
-    "c": 40,
-    "f": 5,
+    "kcal": 274,
+    "p": 18.3,
+    "c": 44.6,
+    "f": 3.1,
     "time": 35,
     "tag": "High Fiber",
     "cats": [
@@ -56268,10 +56268,10 @@
   {
     "id": "savor-mushroom-barley-thyme-soup",
     "name": "Hubová polievka s krúpami, špenátom a tymianom",
-    "kcal": 220,
-    "p": 9,
-    "c": 42,
-    "f": 4,
+    "kcal": 205,
+    "p": 11.3,
+    "c": 40.6,
+    "f": 1.6,
     "time": 65,
     "tag": "High Fiber",
     "cats": [
@@ -56399,10 +56399,10 @@
   {
     "id": "savor-light-tom-kha-chicken-noodle-soup",
     "name": "Ľahká Tom Kha polievka s kuracím mäsom a ryžovými rezancami",
-    "kcal": 319,
-    "p": 29,
-    "c": 33,
-    "f": 8,
+    "kcal": 321,
+    "p": 28.2,
+    "c": 29.6,
+    "f": 9.2,
     "time": 35,
     "tag": "High Protein",
     "cats": [
@@ -56517,10 +56517,10 @@
   {
     "id": "savor-light-korean-bulgogi-beef-bowl",
     "name": "Korean bulgogi bowl s hovädzím, kimchi a edamame",
-    "kcal": 371,
-    "p": 27,
-    "c": 39,
-    "f": 10,
+    "kcal": 361,
+    "p": 30.6,
+    "c": 39.5,
+    "f": 9.4,
     "time": 25,
     "tag": "High Protein",
     "cats": [
@@ -56643,10 +56643,10 @@
   {
     "id": "savor-light-shrimp-okonomiyaki",
     "name": "Ľahké japonské okonomiyaki s krevetami",
-    "kcal": 341,
-    "p": 25,
-    "c": 33,
-    "f": 9,
+    "kcal": 320,
+    "p": 32.2,
+    "c": 31.8,
+    "f": 7.4,
     "time": 30,
     "tag": "High Protein",
     "cats": [
@@ -56765,10 +56765,10 @@
   {
     "id": "savor-lentil-stuffed-aubergine-feta",
     "name": "Plnený baklažán s korenistou šošovicou, špenátom a fetou",
-    "kcal": 322,
-    "p": 17,
-    "c": 38,
-    "f": 10,
+    "kcal": 325,
+    "p": 19,
+    "c": 54.1,
+    "f": 5.8,
     "time": 50,
     "tag": "Vegetarian",
     "cats": [
