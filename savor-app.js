@@ -118,16 +118,25 @@ function renderRecipeFeedError(){
   const markup='<div class="feed-state"><p>'+message+'</p><button class="action" type="button" onclick="refreshRecipeFeed()">'+retry+'</button></div>';
   ['homeGrid','sweetGrid','exploreGrid'].forEach(id=>{const el=document.getElementById(id);if(el){el.removeAttribute('aria-busy');el.innerHTML=markup;}});
 }
+let savorFirstRecipeLoad=true;
+function resetExploreFiltersForFullLibrary(){
+  ['ingredientFilter','excludeIngredientFilter'].forEach(id=>{const el=document.getElementById(id);if(el)el.value='';});
+  ['calFilter','proteinFilter','carbFilter','fatFilter','timeFilter','courseFilter','flavorFilter','difficultyFilter','methodFilter','dietFilter','proteinSourceFilter','fiberFilter','servingFilter','mealPrepFilter'].forEach(id=>{const el=document.getElementById(id);if(el)el.value='all';});
+}
 async function refreshRecipeFeed(){
   window.SAVOR_RECIPE_FEED_STATUS={state:'loading',startedAt:new Date().toISOString()};
   try{
-    const response=await fetch('./recipes.json?v=20261210-0727',{cache:'no-store'});
+    const response=await fetch('./recipes.json?v=20261210-0816',{cache:'no-store'});
     if(!response.ok)throw new Error('Recipe library HTTP '+response.status);
     const remote=await response.json();
     if(!Array.isArray(remote)||!remote.length)throw new Error('Recipe library is empty or invalid.');
     window.SAVOR_RECIPE_FEED_STATUS={state:'loaded',count:remote.length,loadedAt:new Date().toISOString()};
     const published=window.SAVOR_MERGE_CLOUD_RECIPES?window.SAVOR_MERGE_CLOUD_RECIPES(remote):remote;
+    // A restored mobile-browser filter value must not hide most of the library
+    // on first load. Start Discover with the complete published recipe set.
+    if(savorFirstRecipeLoad){resetExploreFiltersForFullLibrary();savorFirstRecipeLoad=false;}
     recipes=published.concat(aiGenerated.filter(x=>!published.some(r=>r.id===x.id)));
+    window.SAVOR_RECIPE_LIBRARY_COUNT=published.length;
     enrichRecipeMeta();homeSelections={};renderHome();renderExplore();renderSearch();renderSaved();
     ['homeGrid','sweetGrid','exploreGrid'].forEach(id=>document.getElementById(id)?.removeAttribute('aria-busy'));
     if(document.querySelector('#recipeModal.open'))closeRecipe();
