@@ -13,7 +13,7 @@ function readStoredJSON(key, fallback) {
   try { const raw = savorStorage.getItem(key); return raw === null ? fallback : JSON.parse(raw); }
   catch (error) { console.warn("SAVOR: ignoring invalid saved data for", key, error); return fallback; }
 }
-let recipes=readStoredJSON('savor-published-recipes-cache',[]);let pantry=readStoredJSON('savor-pantry',[]),mealPrep=readStoredJSON('savor-meal-prep',[]),recipeNotes=readStoredJSON('savor-recipe-notes',{});let favorites=readStoredJSON('savor-favorites',[]),want=readStoredJSON('savor-want',[]),shopping=readStoredJSON('savor-shopping',[]),viewHistory=readStoredJSON('savor-history',[]),aiTry=readStoredJSON('savor-ai-try',[]),aiRatings=readStoredJSON('savor-ai-ratings',{}),aiGenerated=readStoredJSON('savor-ai-generated',[]),myRecipes=readStoredJSON('savor-my-recipes',[]),assistantHistory=readStoredJSON('savor-ai-history',[]),savedMode='favorites',currentFilter='All',currentLanguage=savorStorage.getItem('savor-language')||'sk';let homeSelections={};recipes=recipes.concat(aiGenerated.filter(x=>!recipes.some(r=>r.id===x.id)));
+let recipes=Array.isArray(window.SAVOR_RECIPE_DATA)?window.SAVOR_RECIPE_DATA:readStoredJSON('savor-published-recipes-cache',[]);let pantry=readStoredJSON('savor-pantry',[]),mealPrep=readStoredJSON('savor-meal-prep',[]),recipeNotes=readStoredJSON('savor-recipe-notes',{});let favorites=readStoredJSON('savor-favorites',[]),want=readStoredJSON('savor-want',[]),shopping=readStoredJSON('savor-shopping',[]),viewHistory=readStoredJSON('savor-history',[]),aiTry=readStoredJSON('savor-ai-try',[]),aiRatings=readStoredJSON('savor-ai-ratings',{}),aiGenerated=readStoredJSON('savor-ai-generated',[]),myRecipes=readStoredJSON('savor-my-recipes',[]),assistantHistory=readStoredJSON('savor-ai-history',[]),savedMode='favorites',currentFilter='All',currentLanguage=savorStorage.getItem('savor-language')||'sk';let homeSelections={};recipes=recipes.concat(aiGenerated.filter(x=>!recipes.some(r=>r.id===x.id)));
 const $=s=>document.querySelector(s);const $$=s=>document.querySelectorAll(s);function persist(){savorStorage.setItem('savor-favorites',JSON.stringify(favorites));savorStorage.setItem('savor-want',JSON.stringify(want));savorStorage.setItem('savor-shopping',JSON.stringify(shopping));savorStorage.setItem('savor-history',JSON.stringify(viewHistory));savorStorage.setItem('savor-ai-try',JSON.stringify(aiTry));savorStorage.setItem('savor-ai-ratings',JSON.stringify(aiRatings));savorStorage.setItem('savor-ai-generated',JSON.stringify(aiGenerated));savorStorage.setItem('savor-my-recipes',JSON.stringify(myRecipes));savorStorage.setItem('savor-ai-history',JSON.stringify(assistantHistory));savorStorage.setItem('savor-pantry',JSON.stringify(pantry));savorStorage.setItem('savor-meal-prep',JSON.stringify(mealPrep));savorStorage.setItem('savor-recipe-notes',JSON.stringify(recipeNotes));scheduleUserDataSync()}let userDataSyncTimer=null;
 function renderPersonalSyncStatus(){const note=$('.saved-storage-note');if(!note)return;const en=currentLanguage==='en';if(window.SAVOR_PERSONAL_SYNC_ERROR){note.textContent=en?'Sync is not active: '+window.SAVOR_PERSONAL_SYNC_ERROR+'. Publish the updated Firestore rules and sign in again.':'Synchronizácia nie je aktívna: '+window.SAVOR_PERSONAL_SYNC_ERROR+'. Zverejni aktualizované pravidlá Firestore a znova sa prihlás.';}else if(window.SAVOR_PERSONAL_SYNC_READY){note.textContent=en?'Personal data sync is active for this signed-in account.':'Synchronizácia osobných údajov je pre tento prihlásený účet aktívna.';}}
 window.SAVOR_RENDER_PERSONAL_SYNC_STATUS=renderPersonalSyncStatus;
@@ -146,8 +146,8 @@ function resetExploreFiltersForFullLibrary(){
 async function refreshRecipeFeed(){
   window.SAVOR_RECIPE_FEED_STATUS={state:'loading',startedAt:new Date().toISOString(),usingCachedLibrary:recipes.length>0};
   const sources=[
-    './recipes.json?v=20261210-1045',
-    'https://raw.githubusercontent.com/savor-recipes/savor-app/main/recipes.json?v=20261210-1045',
+    './recipes.json?v=20261210-1600',
+    'https://raw.githubusercontent.com/savor-recipes/savor-app/main/recipes.json?v=20261210-1600',
     'https://cdn.jsdelivr.net/gh/savor-recipes/savor-app@main/recipes.json'
   ];
   let lastError=null,remote=null,loadedFrom=null;
@@ -196,5 +196,5 @@ async function refreshRecipeFeed(){
     else renderHome();
   }
 }
-refreshRecipeFeed();
+if(Array.isArray(window.SAVOR_RECIPE_DATA)&&window.SAVOR_RECIPE_DATA.length){window.SAVOR_RECIPE_FEED_STATUS={state:'loaded-bundled',count:window.SAVOR_RECIPE_DATA.length,loadedAt:new Date().toISOString()};enrichRecipeMeta();renderHome();}else{refreshRecipeFeed();}
 
