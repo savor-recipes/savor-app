@@ -242,11 +242,19 @@ PRAVIDLÁ PRE APLIKÁCIU:
         const containsRequested = requested.every(([, aliases]) => aliases.some(alias => ingredientText.includes(alias)));
         return containsRequested && !(noMeat && meatPattern.test(ingredientText));
       }).map(r => r.id));
-      const recipeIds = Array.isArray(parsed.recipeIds)
+      const modelRecipeIds = Array.isArray(parsed.recipeIds)
         ? [...new Set(parsed.recipeIds.map(x => cleanText(x, 100)).filter(id => allowedIds.has(id)))].slice(0, 5)
         : [];
+      const selectionIntent = /tepl|syt|chrumk|sviez|stud|kremov|sladk|slan|rychl|ranajk|obed|vecer|snack|hlavne jedlo|bez masa|vegetarian|ukaz|navrh|recept|daj|chcem|vyber|nieco/i.test(currentMessage);
+      const fallbackRecipeIds = selectionIntent && (requested.length > 0 || noMeat)
+        ? [...allowedIds].slice(0, 5)
+        : [];
+      const recipeIds = modelRecipeIds.length ? modelRecipeIds : fallbackRecipeIds;
+      const reply = fallbackRecipeIds.length && !modelRecipeIds.length
+        ? "Našla som v knižnici recepty, ktoré zodpovedajú surovinám a obmedzeniam z nášho rozhovoru:"
+        : cleanText(parsed.reply, 5000);
       return json({
-        reply: cleanText(parsed.reply, 5000),
+        reply,
         recipeDraft: parsed.recipeDraft || null,
         recipeIds,
         recipeIdeas: [],
