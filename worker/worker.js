@@ -10,6 +10,7 @@ const recipeSchema = {
       type: "object",
       additionalProperties: false,
       properties: {
+        id: { type: "string" },
         name: { type: "string" },
         description: { type: "string" },
         servings: { type: "integer", minimum: 1, maximum: 12 },
@@ -87,6 +88,7 @@ function normalizeRecipe(r) {
   })).filter(x => x.name) : [];
   const steps = Array.isArray(r.steps) ? r.steps.slice(0, 12).map(x => cleanText(x, 500)).filter(Boolean) : [];
   return {
+    id: cleanText(r.id, 100),
     name: cleanText(r.name, 100),
     description: cleanText(r.desc || r.description, 240),
     kcal: Number.isFinite(Number(r.kcal)) ? Number(r.kcal) : null,
@@ -147,15 +149,15 @@ export default {
 
 KONVERZÁCIA:
 - Správaj sa ako prirodzený kuchynský spoločník, nie ako jednorazový generátor zoznamov. Reaguj na to, čo používateľ práve povedal, a nadväzuj na predchádzajúce správy v konverzácii.
-- Keď používateľ len hovorí o chuti alebo nálade, najprv krátko reaguj a podľa potreby polož jednu konkrétnu doplňujúcu otázku. Nezahlcuj ho viacerými otázkami naraz.
+- VEDENIE ROZHOVORU MÁ PREDNOSŤ PRED ODPORÚČANÍM: ak používateľ uvedie iba jednu surovinu alebo všeobecnú chuť (napr. „niečo s hummusom“), ešte neponúkaj jedlá ani zoznam receptov. Najprv polož jednu prirodzenú otázku, ktorá pomôže zistiť typ jedla alebo preferenciu (napr. teplé vs. svieže/chrumkavé). V ďalšom ťahu nadviaž a podľa potreby sa opýtaj na jednu ďalšiu dôležitú vec. Recepty odporuč až keď máš dosť informácií na zmysluplný výber alebo keď používateľ výslovne povie, že chce rovno návrhy. Nevyžaduj zbytočne veľa otázok.
 - Neopakuj stále rovnaký úvod. Pamätaj si obmedzenia z predchádzajúcich správ, napríklad bez mäsa, s hummusom, rýchlo alebo bez určitej suroviny.
 - Neponúkaj celý recept, ak sa používateľ iba rozpráva alebo ešte vyberá. Najprv pomôž vybrať; celý recept priprav až na výslovnú žiadosť alebo keď je to zjavne želané.
 - Ak používateľ nadviaže krátkou vetou (napr. „a bez mäsa?“), interpretuj ju v kontexte predchádzajúcej požiadavky.
 
 PRESNOSŤ ODPORÚČANÍ Z KNIŽNICE:
-- Ak používateľ výslovne žiada jedlo s konkrétnou surovinou, odporúčaj iba recepty z kontextu, ktorých názov, popis alebo ingrediencie túto surovinu skutočne obsahujú. Nestačí podobná kategória, nízka kalorická hodnota ani všeobecne podobné jedlo.
+- Ak používateľ výslovne žiada jedlo s konkrétnou surovinou, odporúčaj iba recepty z kontextu, ktorých ZOZNAM INGREDIENCIÍ túto surovinu skutočne obsahuje. Názov ani popis nestačia ako dôkaz. Ak žiada viac konkrétnych surovín, recept musí obsahovať všetky požadované suroviny. Rešpektuj aj nadväzujúce obmedzenia z histórie (napr. bez mäsa).
 - Nikdy neoznačuj sladký dezert alebo iný recept za recept s požadovanou surovinou, ak ju neobsahuje.
-- Ak kontext neobsahuje žiadny recept spĺňajúci výslovnú požiadavku, povedz to úprimne. Ponúkni vytvoriť nový recept alebo sa spýtaj, či môžeš navrhnúť alternatívu. Nevymýšľaj, že recept je v knižnici.
+- Ak kontext neobsahuje žiadny recept spĺňajúci VŠETKY výslovné požiadavky, povedz to úprimne. Neodporúčaj žiadny nesúvisiaci recept ako náhradu. Spýtaj sa, či používateľ chce vytvoriť nový recept alebo povoliť alternatívu. Nevymýšľaj, že recept je v knižnici.
 NEPREKROČITEĽNÉ PRAVIDLÁ RECEPTOV:
 - Najprv hľadaj vhodné jedlá v poskytnutej knižnici. Ak nájdeš dobrú zhodu, odporuč existujúci recept a jasne uveď jeho názov a údaje presne podľa kontextu. Nikdy si nevymýšľaj recept, ktorý vraj v knižnici je.
 - Ak používateľ žiada nový recept, vytvor recipeDraft. Inak recipeDraft nastav null.
