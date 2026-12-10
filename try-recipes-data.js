@@ -46,7 +46,7 @@ window.SAVOR_TRY_RECIPES = [
   "method": [
     "oven"
   ],
-  "img": "https://i0.wp.com/cookslovak.com/wp-content/uploads/2021/11/medovniky.jpg?fit=1200%2C695&ssl=1",
+  "img": "https://www.totalslovakia.com/wp-content/uploads/2024/11/Medovniky-recipe-image-1024x768.jpg",
   "desc": "Voňavé medovníčky s medom, maslom a pravým perníkovým korením. Menšie tvary pomáhajú udržať porciu rozumnú bez toho, aby cesto stratilo svoju typickú chuť.",
   "ingredients": [
     [
@@ -103,7 +103,7 @@ window.SAVOR_TRY_RECIPES = [
   ],
   "source": "SAVOR · vlastná odľahčená adaptácia tradičných medovníkov",
   "sourceUrl": "https://cookslovak.com/2021/11/16/slovak-medovniky-bakers-are-getting-ready-for-christmas/",
-  "photo": "Cook Slovak · skutočná fotografia slovenských zdobených medovníkov; referenčná fotografia tradičného vzhľadu.",
+  "photo": "Total Slovakia · skutočná fotografia tradičných slovenských medovníkov s bielou polevou; vizuálna referencia.",
   "yieldCount": 32,
   "yieldUnit": "medovníčkov",
   "portionGrams": 16,
@@ -154,7 +154,7 @@ window.SAVOR_TRY_RECIPES = [
   "method": [
     "oven"
   ],
-  "img": "https://www.konyharegeny.com/_next/image?q=75&url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fjc60bs7b%2Fproduction%2Fc455ffc29ce25db15c5e71f5c50ed233a15a6a38-6016x4016.jpg%3Frect%3D0%2C504%2C6016%2C3008%26w%3D2000%26h%3D1000%26q%3D90%26fit%3Dmax%26auto%3Dformat&w=3840",
+  "img": "https://varimeslaskou.sk/upload/dokonale-linecke-cesto.webp",
   "desc": "Krehké maslové linecké s tenkou, ale poctivou vrstvou marhuľového džemu. Cesto je malé a jemné, nie gumové.",
   "ingredients": [
     [
@@ -203,7 +203,7 @@ window.SAVOR_TRY_RECIPES = [
   ],
   "source": "SAVOR · vlastná adaptácia lineckého pečiva",
   "sourceUrl": "https://domacerecepty.sk/tradicne-slovenske-vianocne-kolace/",
-  "photo": "Konyharegeny · fotografia lineckého vianočného pečiva; zobrazuje viacero variantov lineckých koliesok.",
+  "photo": "Varíme s Láskou · fotografia lineckých koliesok s marhuľovým džemom; vizuálna referencia tradičného pečiva.",
   "yieldCount": 20,
   "yieldUnit": "zlepených koliesok",
   "portionGrams": 20,
@@ -458,7 +458,7 @@ window.SAVOR_TRY_RECIPES = [
   "method": [
     "no-bake"
   ],
-  "img": "https://img.aktuality.sk/foto/MTE3NHg4MDAvc21hcnQvaW1n/qBxHA_kORUDKID6gQp5nBg.jpg?e=0&st=vND9k_nk5480MgOhuMnkJGug_GMynL1YPucb9E6xYWI&ts=1701295617",
+  "img": "https://3.bp.blogspot.com/-6kvEsnK6_IE/ULh6O6f5kgI/AAAAAAAAE6k/GGANOqI2BCg/s640/suhajdy8-2.jpg",
   "desc": "Tenká čokoládová škrupinka a výrazná orechová plnka s rumovou arómou. Klasická šuhajda v menšom košíčku.",
   "ingredients": [
     [
@@ -503,7 +503,7 @@ window.SAVOR_TRY_RECIPES = [
   ],
   "source": "SAVOR · vlastná odľahčená adaptácia šuhájd",
   "sourceUrl": "https://dobruchut.aktuality.sk/recept/78962/tradicne-orechove-suhajdy-fotorecept/",
-  "photo": "Dobruchut.sk · fotografia tradičných orechových šuhájd v papierových košíčkoch.",
+  "photo": "Slovak Roots · skutočná fotografia šuhájd s orechovou plnkou v čokoládových košíčkoch.",
   "yieldCount": 20,
   "yieldUnit": "šuhájd",
   "portionGrams": 11,
@@ -762,7 +762,7 @@ window.SAVOR_TRY_RECIPES = [
   "method": [
     "oven"
   ],
-  "img": "https://varimeslaskou.sk/upload/makovy-a-orechovy-zavin-500x500.webp",
+  "img": "https://img.aktuality.sk/foto/OTIweDUyMC9zbWFydC9pbWc%3D/PgiOO6zUSOiqR33ozmE-Tw.jpg?e=0&st=xcnIwoYn1vhwwXV2bqxJbCs4pbq8IEwlOUc1XNURlSg&ts=1710276210",
   "desc": "Jemné kysnuté záviny s výraznou makovou a orechovou náplňou. Dve menšie rolky z jednej dávky, aby sa dali pekne krájať na tenšie plátky.",
   "ingredients": [
     [
@@ -823,7 +823,7 @@ window.SAVOR_TRY_RECIPES = [
   ],
   "source": "SAVOR · vlastná adaptácia makovníka a orechovníka",
   "sourceUrl": "https://varimeslaskou.sk/makovy-zavin-podla-mojej-babicky-cesto-makke-ako-pavucinka/",
-  "photo": "Varíme s Láskou · fotografia makového a orechového závinu; podobná tradičná dvojica závinov.",
+  "photo": "Dobruchut.sk · skutočná fotografia makovníka a orechovníka; zodpovedá tradičným dvom plnkám.",
   "yieldCount": 16,
   "yieldUnit": "plátkov",
   "portionGrams": 46,
@@ -1390,7 +1390,7 @@ window.SAVOR_TRY_RECIPES = [
   "method": [
     "oven"
   ],
-  "img": "https://www.denbypottery.com/cdn-resource-files-s/img3/f30a52e908c4a035/image/store/1735898367143/M-recipe-Pistachio-biscotti%2Cchocolate-biscotti-and-German-Lebkuchen.jpeg?h=672&w=672",
+  "img": "https://truedelicious.com/cdn/shop/files/cranberry_pistachio_biscotti_limited_edition_fruity_nutty_6oz_pack_1.jpg?v=1772840045&width=1000",
   "desc": "Dvakrát pečené chrumkavé biscotti s pistáciami a brusnicami. Ideálne ku káve alebo čaju, bez maslového krému.",
   "ingredients": [
     [
@@ -1439,7 +1439,7 @@ window.SAVOR_TRY_RECIPES = [
   ],
   "source": "SAVOR · vlastná adaptácia biscotti",
   "sourceUrl": "https://www.denbypottery.com/blogs/baking/pistachio-and-orange-biscotti-biscuits",
-  "photo": "Denby · fotografia sviatočného mixu biscotti a koreneného pečiva; pistáciové biscotti sú viditeľné v zmesi.",
+  "photo": "True Delicious · fotografia pistáciovo-brusnicových biscotti; vizuálna referencia veľmi blízkej kombinácie.",
   "yieldCount": 24,
   "yieldUnit": "plátkov",
   "portionGrams": 14,
@@ -1490,7 +1490,7 @@ window.SAVOR_TRY_RECIPES = [
   "method": [
     "oven"
   ],
-  "img": "https://i.pinimg.com/originals/97/0e/9e/970e9e35cc93f1468bbe4433eec05108.jpg",
+  "img": "https://lh3.googleusercontent.com/6tNqxwcNkai9ctz-txgKHsE0tPglN7tDz70ZE6kbxhLO57F9Ryc7nDCJ2879l6UgKLDFNdEpkcDebsAXRoIHQxIF24vbx-bgRxgZNw",
   "desc": "Mäkké mini slimáky s voňavou škoricovou náplňou, pekanmi a jemnou javorovou glazúrou. Malý kus, ktorý stále chutí ako poctivé kysnuté pečivo.",
   "ingredients": [
     [
@@ -1551,7 +1551,7 @@ window.SAVOR_TRY_RECIPES = [
   ],
   "source": "SAVOR · vlastná adaptácia mini škoricových slimákov",
   "sourceUrl": "https://www.pinterest.com/pin/copycat-pecan-spinwheels--414894184419380954/",
-  "photo": "Pinterest · fotografia mini pekanových škoricových slimákov; vizuálna referencia, nie presná SAVOR verzia.",
+  "photo": "Just A Pinch · skutočná fotografia mini pekanových škoricových slimákov; poleva a zdobenie sa v SAVOR verzii môžu líšiť.",
   "yieldCount": 16,
   "yieldUnit": "mini slimákov",
   "portionGrams": 30,
@@ -1602,7 +1602,7 @@ window.SAVOR_TRY_RECIPES = [
   "method": [
     "oven"
   ],
-  "img": "https://fgdjrynm.filerobot.com/acc/recipes/b397a5ce3e00e6ae523cbcd7552e1d5541a1b7ccc2f43bf97ce80f784c96a6a1.jpg?h=800&q=60&w=800",
+  "img": "https://m1.quebecormedia.com/emp/cl_prod/1e955178ad2a5a8a9810d1b088c81091ae075c44/christmas-living-rooms-4.png",
   "desc": "Tenký kakaový korpus, gaštanový krém a jemná čokoládová vrstva. Sviatočný dezert, ktorý sa krája na menšie elegantné plátky.",
   "ingredients": [
     [
@@ -1659,7 +1659,7 @@ window.SAVOR_TRY_RECIPES = [
   ],
   "source": "SAVOR · vlastná adaptácia gaštanovej vianočnej rolády",
   "sourceUrl": "https://www.mijnspar.be/recepten/opgerolde-kerststronk-met-kastanjes",
-  "photo": "Spar · fotografia čokoládovej rolády s gaštanovým krémom; vizuálna referencia veľmi blízkej verzie.",
+  "photo": "Canadian Living · skutočná fotografia čokoládovej rolády s gaštanovým krémom; vizuálna referencia.",
   "yieldCount": 10,
   "yieldUnit": "plátkov",
   "portionGrams": 58,
@@ -1930,7 +1930,7 @@ window.SAVOR_TRY_RECIPES = [
   "method": [
     "no-bake"
   ],
-  "img": "https://bakeria.ch/img/ybc_blog/post/thumb/zimtsternen-tiramisu.jpg",
+  "img": "https://image.gala.de/22564640/t/MQ/v4/w480/r1/-/rezept-lebkuchen-tiramisu-weihnachten.jpg",
   "desc": "Vrstvy kávou zvlhčených perníkov, jemný mascarpone-tvarohový krém a kakao. Vianočná chuť tiramisu v malom poháriku.",
   "ingredients": [
     [
@@ -1979,7 +1979,7 @@ window.SAVOR_TRY_RECIPES = [
   ],
   "source": "SAVOR · vlastná adaptácia perníkového tiramisu",
   "sourceUrl": "https://www.k-ruoka.fi/artikkelit/k-kaupassa/k-ruoka-lehden-reseptit-11-2023",
-  "photo": "Bakeria · fotografia vianočného tiramisu v pohárikoch; SAVOR používa perníkové sušienky a ľahší krém.",
+  "photo": "GALA · skutočná fotografia perníkového tiramisu v pohárikoch; vizuálna referencia vrstveného dezertu.",
   "yieldCount": 2,
   "yieldUnit": "pohárikov",
   "portionGrams": 113,
