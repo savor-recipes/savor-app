@@ -57576,5 +57576,124 @@
     "tips": "Filo cesto nenechávaj odkryté, rýchlo vysychá a láme sa. Jablká zbav prebytočnej šťavy, aby spodná vrstva cesta nezostala mokrá.",
     "variations": "Hrozienka možno vynechať alebo nahradiť nasekanými sušenými marhuľami; pri zmene množstva treba aktualizovať makrá.",
     "storage": "Štrúdľu nechaj vychladnúť a uchovaj v chladničke v uzavretej nádobe do 2 dní. Skyr krém skladuj oddelene. Na obnovenie chrumkavosti krátko zohrej v rúre."
+  },
+  {
+    "id": "savor-chicken-schnitzel-potato-salad",
+    "name": "Kurací rezeň z air fryera so zemiakovým šalátom",
+    "kcal": 391,
+    "p": 41.1,
+    "c": 42.5,
+    "f": 6.1,
+    "time": 30,
+    "tag": "High Protein",
+    "cats": [
+      "Traditional",
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Single Serve"
+    ],
+    "img": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Wiener_Schnitzel_with_potato_salad.jpg",
+    "desc": "Chrumkavý kurací rezeň v jemnej panko strúhanke pripravený v air fryeri, podávaný s ľahkým zemiakovým šalátom s uhorkou, horčicou a jogurtovým dresingom. Klasická kombinácia v odľahčenej jednoporcovej verzii.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "130 g"
+      ],
+      [
+        "Panko strúhanka",
+        "15 g"
+      ],
+      [
+        "Bielok",
+        "25 g"
+      ],
+      [
+        "Zemiaky, surové a očistené",
+        "150 g"
+      ],
+      [
+        "Šalátová uhorka",
+        "80 g"
+      ],
+      [
+        "Grécky jogurt biely",
+        "35 g"
+      ],
+      [
+        "Plnotučná horčica",
+        "5 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 g"
+      ],
+      [
+        "Kôpor alebo pažítka",
+        "2 g"
+      ],
+      [
+        "Olej v rozprašovači",
+        "1 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Zemiaky nakrájaj na približne rovnako veľké kúsky a uvar ich v osolenej vode domäkka, ale tak, aby sa nerozpadávali. Zlej ich a nechaj krátko vychladnúť.",
+      "Kuracie prsia pozdĺžne rozrež alebo jemne naklep na rovnomernú hrúbku. Osoľ a okoreň z oboch strán.",
+      "Bielok rozšľahaj v plytkej miske. Kuracie mäso najprv obaľ v bielku a potom v panko strúhanke; strúhanku jemne pritlač, aby držala na povrchu.",
+      "Air fryer predhrej na 190 °C. Košík zľahka potri alebo postriekaj odváženým 1 g oleja, vlož rezeň a peč približne 10–13 minút podľa hrúbky. V polovici pečenia ho otoč. Kuracie mäso musí byť úplne prepečené; v najhrubšej časti má dosiahnuť bezpečnú vnútornú teplotu 74 °C.",
+      "Uhorku nakrájaj na malé kocky. Jogurt zmiešaj s horčicou, citrónovou šťavou, nasekaným kôprom alebo pažítkou, soľou a korením.",
+      "Vychladnuté zemiaky opatrne premiešaj s uhorkou a jogurtovým dresingom. Ak sú zemiaky ešte horúce, nechaj ich najprv vychladnúť, aby sa dresing nezriedil.",
+      "Rezeň podávaj čerstvý so zemiakovým šalátom. Ak chceš zachovať chrumkavý obal, šalát neprikladaj na rezeň."
+    ],
+    "source": "SAVOR – vlastná ľahšia úprava klasického kuracieho rezňa so zemiakovým šalátom",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 390,
+    "batchWeight": 390,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wiener_Schnitzel_with_potato_salad.jpg",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží a generických nutričných hodnôt. Skutočné hodnoty sa môžu líšiť podľa konkrétneho kuracieho mäsa, panko strúhanky a gréckeho jogurtu.",
+    "photo": "Wikimedia Commons · Irinazavgorodnia · Wiener Schnitzel with potato salad · CC0 1.0. Fotografia zobrazuje rezeň so zemiakovým šalátom; druh mäsa na fotografii nie je potvrdený.",
+    "nutritionExtras": {
+      "fiber": 4.2,
+      "sugars": 3.4,
+      "saturatedFat": 1.6,
+      "salt": 1.1,
+      "per100g": {
+        "fiber": 1.08,
+        "sugars": 0.87,
+        "saturatedFat": 0.41,
+        "salt": 0.28
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z uvedených gramáží: kuracie prsia 130 g, panko 15 g, bielok 25 g, zemiaky 150 g, uhorka 80 g, grécky jogurt 35 g, horčica 5 g, citrónová šťava 5 g a olej 1 g.",
+      "reviewFlags": [
+        "Makrá sú orientačné a môžu sa líšiť podľa konkrétnych výrobkov a prirodzenej variability surovín.",
+        "Hmotnosť hotovej porcie je odhad približne 390 g.",
+        "Fotografia zobrazuje rezeň so zemiakovým šalátom, ale zdroj neuvádza, či ide o kuracie mäso."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje kuracie mäso, vajce a mliečny výrobok."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Kurací rezeň s tenkým chrumkavým panko obalom z air fryera a zemiakovým šalátom s uhorkou a ľahkým jogurtovým dresingom.",
+    "difficulty": "Jednoduché",
+    "cookTime": 13,
+    "prepTime": 17,
+    "timeSplitStatus": "odhad rozdelený podľa času prípravy",
+    "tips": "Kuracie mäso naklep na rovnakú hrúbku, aby sa prepieklo rovnomerne. Rezeň nepreplňuj v košíku a po dopečení ho nechaj 2 minúty odpočinúť.",
+    "variations": "Pre výraznejšiu klasickú chuť môžeš do šalátu pridať nadrobno nakrájanú kyslú uhorku; pri pridaní aktualizuj množstvo surovín a makrá.",
+    "storage": "Zemiakový šalát uchovaj oddelene v uzavretej nádobe v chladničke do 2 dní. Rezeň je najlepší čerstvý; zvyšok uchovaj najviac 1 deň a zohrej v air fryeri."
   }
 ]
