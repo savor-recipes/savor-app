@@ -54682,5 +54682,887 @@
     "variations": "Avokádo vymeň za cottage cheese rozmixovaný s jogurtom. Pre chrumkavú verziu je potrebné zmeniť aj fotografiu na skutočne chrumkavé kurča.",
     "storage": "Najlepšie čerstvý. Uvarené kuracie mäso možno uchovať v chladničke do 2 dní; wrap zostav až pred podávaním.",
     "isPublic": true
+  },
+  {
+    "id": "sweet-potato-red-lentil-soup",
+    "name": "Krémová batatovo-šošovicová polievka s limetkou",
+    "kcal": 335,
+    "p": 14,
+    "c": 49,
+    "f": 8,
+    "time": 35,
+    "tag": "SAVOR",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Single Serve",
+      "Vegetarian",
+      "High Fibre"
+    ],
+    "img": "https://images.production.immediate.co.uk/volatile/sites/30/2020/08/recipe-image-legacy-id-424727_12-793eaac.jpg?quality=90&resize=440%2C400",
+    "desc": "Hustá oranžová polievka z batatov a červenej šošovice s kari, zázvorom, limetkou a koriandrom.",
+    "ingredients": [
+      [
+        "Batat",
+        "180 g"
+      ],
+      [
+        "Červená šošovica, suchá",
+        "35 g"
+      ],
+      [
+        "Cibuľa",
+        "35 g"
+      ],
+      [
+        "Jablko",
+        "35 g"
+      ],
+      [
+        "Cesnak",
+        "4 g"
+      ],
+      [
+        "Zázvor",
+        "5 g"
+      ],
+      [
+        "Zeleninový vývar",
+        "250 ml"
+      ],
+      [
+        "Polotučné mlieko",
+        "50 ml"
+      ],
+      [
+        "Olivový olej",
+        "4 ml"
+      ],
+      [
+        "Kari korenie",
+        "2 g"
+      ],
+      [
+        "Limeta, šťava",
+        "8 ml"
+      ],
+      [
+        "Koriander",
+        "4 g"
+      ]
+    ],
+    "steps": [
+      "Šošovicu prepláchni. Batat nakrájaj na malé kocky, cibuľu nasekaj, jablko nastrúhaj a cesnak so zázvorom nasekaj najemno.",
+      "V hrnci krátko rozvoňaj kari korenie, pridaj olej, cibuľu a jablko. Restuj 4 minúty na miernom ohni.",
+      "Vmiešaj cesnak a zázvor, po 30 sekundách pridaj batat a šošovicu. Zalej vývarom a priveď do varu.",
+      "Prikry a var 18–22 minút, kým batat zmäkne a šošovica sa rozvarí. Občas premiešaj, aby sa nič neprichytilo.",
+      "Prilej mlieko a rozmixuj tyčovým mixérom do hladka. Ak je polievka príliš hustá, pridaj trochu horúcej vody.",
+      "Odstav, vmiešaj limetkovú šťavu a podávaj s nasekaným koriandrom."
+    ],
+    "source": "SAVOR – jednoporcová adaptácia; podklady a fotografia z uvedeného zdroja.",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 610,
+    "batchWeight": 610,
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/sweet-potato-lentil-soup",
+    "nutritionStatus": "Orientačný odhad podľa gramáží; hodnoty sa líšia podľa značiek a vývaru.",
+    "photo": "BBC Good Food – hladká oranžová batatovo-šošovicová polievka s koriandrovou ozdobou.",
+    "nutritionExtras": {
+      "fiber": 8,
+      "sugars": 7,
+      "saturatedFat": 2,
+      "salt": 1,
+      "per100g": {},
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z uvedených gramáží, nie laboratórne meranie."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": true,
+      "note": "Skontroluj alergény a zloženie balených surovín."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Batat a šošovica prirodzene zahustia polievku; nie je potrebná smotana.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 25,
+    "tips": "Limetku pridaj až po rozmixovaní. Šošovicu pred varením vždy prepláchni.",
+    "variations": "Dochutenie uprav podľa chuti; pri zmene hlavnej suroviny treba zmeniť aj fotografiu.",
+    "storage": "V chladničke uchovaj najviac 2 dni; ryžu a čerstvé prílohy skladuj oddelene.",
+    "isPublic": true
+  },
+  {
+    "id": "winter-vegetable-lentil-soup",
+    "name": "Zeleninová polievka s červenou šošovicou a tymianom",
+    "kcal": 315,
+    "p": 16,
+    "c": 49,
+    "f": 4,
+    "time": 40,
+    "tag": "SAVOR",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Single Serve",
+      "Vegetarian",
+      "High Fibre"
+    ],
+    "img": "https://images.production.immediate.co.uk/volatile/sites/30/2020/08/winter-soup-65c837b.jpg?quality=90&resize=440%2C400",
+    "desc": "Rustikálna paradajkovo-zeleninová polievka s červenou šošovicou, mrkvou, pórom, zelerom a tymianom.",
+    "ingredients": [
+      [
+        "Červená šošovica, suchá",
+        "45 g"
+      ],
+      [
+        "Mrkva",
+        "80 g"
+      ],
+      [
+        "Zelerová stopka",
+        "45 g"
+      ],
+      [
+        "Pór",
+        "60 g"
+      ],
+      [
+        "Paradajkový pretlak",
+        "12 g"
+      ],
+      [
+        "Cesnak",
+        "4 g"
+      ],
+      [
+        "Zeleninový vývar",
+        "350 ml"
+      ],
+      [
+        "Tymian",
+        "1 g"
+      ],
+      [
+        "Mletý koriander",
+        "1 g"
+      ],
+      [
+        "Olivový olej",
+        "3 ml"
+      ],
+      [
+        "Petržlenová vňať",
+        "3 g"
+      ]
+    ],
+    "steps": [
+      "Šošovicu prepláchni. Mrkvu nakrájaj na malé kocky, zeler na plátky a pór na polkolieska; pór dôkladne prepláchni.",
+      "V hrnci zohrej olej a 4–5 minút restuj mrkvu, zeler a pór, aby mierne zmäkli.",
+      "Pridaj nasekaný cesnak, pretlak, tymian a mletý koriander. Miešaj približne 30 sekúnd.",
+      "Prisyp šošovicu, zalej vývarom a priveď do varu. Stíš plameň, prikry a var 22–27 minút, kým je šošovica mäkká.",
+      "Pre hustejšiu textúru rozmixuj iba malú časť polievky a vráť ju späť; zvyšok nechaj s viditeľnými kúskami zeleniny.",
+      "Dochuť podľa potreby a podávaj s nasekanou petržlenovou vňaťou."
+    ],
+    "source": "SAVOR – jednoporcová adaptácia; podklady a fotografia z uvedeného zdroja.",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 650,
+    "batchWeight": 650,
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/winter-vegetable-lentil-soup",
+    "nutritionStatus": "Orientačný odhad podľa gramáží; hodnoty sa líšia podľa značiek a vývaru.",
+    "photo": "BBC Good Food – červená zeleninová polievka s viditeľnou šošovicou, pórom a kúskami zeleniny.",
+    "nutritionExtras": {
+      "fiber": 8,
+      "sugars": 7,
+      "saturatedFat": 2,
+      "salt": 1,
+      "per100g": {},
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z uvedených gramáží, nie laboratórne meranie."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": true,
+      "note": "Skontroluj alergény a zloženie balených surovín."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Červená šošovica dodá bielkoviny a časť polievky možno rozmixovať na prirodzené zahustenie.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 30,
+    "tips": "Pór dôkladne umy. Celú polievku nemixuj, aby zostala rustikálna ako na fotografii.",
+    "variations": "Dochutenie uprav podľa chuti; pri zmene hlavnej suroviny treba zmeniť aj fotografiu.",
+    "storage": "V chladničke uchovaj najviac 2 dni; ryžu a čerstvé prílohy skladuj oddelene.",
+    "isPublic": true
+  },
+  {
+    "id": "carrot-leek-red-lentil-soup",
+    "name": "Mrkvovo-pórová polievka s červenou šošovicou",
+    "kcal": 285,
+    "p": 15,
+    "c": 45,
+    "f": 3,
+    "time": 40,
+    "tag": "SAVOR",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Single Serve",
+      "Vegetarian",
+      "High Fibre"
+    ],
+    "img": "https://images.production.immediate.co.uk/volatile/sites/30/2020/08/lentil_soup-c6fa61c.jpg?quality=90&resize=500%2C454",
+    "desc": "Ľahká sýta polievka s červenou šošovicou, mrkvou a pórom v zeleninovom vývare.",
+    "ingredients": [
+      [
+        "Červená šošovica, suchá",
+        "40 g"
+      ],
+      [
+        "Mrkva",
+        "120 g"
+      ],
+      [
+        "Pór",
+        "80 g"
+      ],
+      [
+        "Zeleninový vývar",
+        "400 ml"
+      ],
+      [
+        "Cesnak",
+        "2 g"
+      ],
+      [
+        "Bobkový list",
+        "1 ks"
+      ],
+      [
+        "Petržlenová vňať",
+        "4 g"
+      ],
+      [
+        "Čierne korenie",
+        "1 štipka"
+      ]
+    ],
+    "steps": [
+      "Šošovicu prepláchni. Mrkvu nakrájaj na malé kocky a pór na tenké kolieska; pór rozober a dôkladne umy.",
+      "V hrnci zohrej 2–3 lyžice vývaru, pridaj mrkvu a pór a na miernom ohni zmäkčuj 4 minúty.",
+      "Pridaj nasekaný cesnak, šošovicu, bobkový list a zvyšný vývar. Priveď do varu.",
+      "Prikry a var 25–30 minút, občas premiešaj. Ak sa tekutina príliš odparí, pridaj trochu horúcej vody.",
+      "Vyber bobkový list. Časť polievky jemne rozpuči vareškou, ale väčšinu kúskov zeleniny a šošovice ponechaj celú.",
+      "Dochuť korením a podľa potreby soľou. Podávaj s nasekanou petržlenovou vňaťou."
+    ],
+    "source": "SAVOR – jednoporcová adaptácia; podklady a fotografia z uvedeného zdroja.",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 640,
+    "batchWeight": 640,
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/lentil-soup",
+    "nutritionStatus": "Orientačný odhad podľa gramáží; hodnoty sa líšia podľa značiek a vývaru.",
+    "photo": "BBC Good Food – fotografia čírejšej šošovicovej polievky s kúskami mrkvy a zeleniny.",
+    "nutritionExtras": {
+      "fiber": 8,
+      "sugars": 7,
+      "saturatedFat": 2,
+      "salt": 1,
+      "per100g": {},
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z uvedených gramáží, nie laboratórne meranie."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": true,
+      "note": "Skontroluj alergény a zloženie balených surovín."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Šošovica sa nerozmixuje úplne, takže v miske zostanú kúsky zeleniny aj strukoviny.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 30,
+    "tips": "Ak je vývar slaný, soľ pridávaj až na konci. Pór umy aj medzi vrstvami.",
+    "variations": "Dochutenie uprav podľa chuti; pri zmene hlavnej suroviny treba zmeniť aj fotografiu.",
+    "storage": "V chladničke uchovaj najviac 2 dni; ryžu a čerstvé prílohy skladuj oddelene.",
+    "isPublic": true
+  },
+  {
+    "id": "miso-salmon-rice-bowl",
+    "name": "Miso salmon bowl s avokádom a chrumkavou zeleninou",
+    "kcal": 445,
+    "p": 27,
+    "c": 43,
+    "f": 17,
+    "time": 30,
+    "tag": "SAVOR",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Single Serve",
+      "High Protein"
+    ],
+    "img": "https://images.production.immediate.co.uk/volatile/sites/30/2023/03/Healthy-salmon-bowl-2d4e4fd.jpg?quality=90&resize=708%2C643",
+    "desc": "Bowl s hnedou ryžou, lososom, avokádom, uhorkou, paprikou, jarnou cibuľkou a kefírovo-miso dressingom.",
+    "ingredients": [
+      [
+        "Losos, surový",
+        "110 g"
+      ],
+      [
+        "Hnedá ryža, suchá",
+        "45 g"
+      ],
+      [
+        "Červená paprika",
+        "55 g"
+      ],
+      [
+        "Avokádo",
+        "35 g"
+      ],
+      [
+        "Uhorka",
+        "60 g"
+      ],
+      [
+        "Jarná cibuľka",
+        "15 g"
+      ],
+      [
+        "Zázvor",
+        "4 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Kefír",
+        "35 g"
+      ],
+      [
+        "Biela miso pasta",
+        "5 g"
+      ],
+      [
+        "Med",
+        "3 g"
+      ],
+      [
+        "Olej",
+        "3 ml"
+      ],
+      [
+        "Chilli omáčka",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "Ryžu prepláchni a uvar podľa návodu. Po dovarení ju nechaj 5 minút dôjsť pod pokrievkou.",
+      "Premiešaj kefír, miso pastu a med. Ochutnaj; miso je slané, preto dressing automaticky nedosáľaj.",
+      "Papriku nakrájaj na pásiky, uhorku na polkolieska, jarnú cibuľku na kolieska a avokádo na plátky.",
+      "Na panvici zohrej olej, pridaj zázvor, cesnak a papriku a krátko restuj približne 2 minúty.",
+      "Pridaj lososa, prikry a na strednom ohni priprav približne 4–6 minút podľa hrúbky, kým je úplne prepečený a ľahko sa oddeľuje na kúsky.",
+      "Do misky daj ryžu, lososa, papriku, uhorku a avokádo. Posyp jarnou cibuľkou a polej miso dressingom."
+    ],
+    "source": "SAVOR – jednoporcová adaptácia; podklady a fotografia z uvedeného zdroja.",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 430,
+    "batchWeight": 430,
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/healthy-salmon-bowl",
+    "nutritionStatus": "Orientačný odhad podľa gramáží; hodnoty sa líšia podľa značiek a vývaru.",
+    "photo": "BBC Good Food – fotografia lososovej misky s ryžou, paprikou, avokádom, uhorkou a svetlým dressingom.",
+    "nutritionExtras": {
+      "fiber": 8,
+      "sugars": 7,
+      "saturatedFat": 2,
+      "salt": 1,
+      "per100g": {},
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z uvedených gramáží, nie laboratórne meranie."
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "note": "Skontroluj alergény a zloženie balených surovín."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Miso dressing dodáva umami chuť a čerstvé komponenty zostávajú v miske oddelené.",
+    "difficulty": "Jednoduché",
+    "prepTime": 15,
+    "cookTime": 15,
+    "tips": "Ryžu odváž v suchom stave. Lososa priprav podľa hrúbky a vždy skontroluj, že je v strede hotový.",
+    "variations": "Dochutenie uprav podľa chuti; pri zmene hlavnej suroviny treba zmeniť aj fotografiu.",
+    "storage": "V chladničke uchovaj najviac 2 dni; ryžu a čerstvé prílohy skladuj oddelene.",
+    "isPublic": true
+  },
+  {
+    "id": "satay-tofu-rainbow-bowl",
+    "name": "Satay tofu rainbow bowl s edamame a avokádom",
+    "kcal": 465,
+    "p": 27,
+    "c": 42,
+    "f": 21,
+    "time": 27,
+    "tag": "SAVOR",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Single Serve",
+      "High Protein",
+      "Vegetarian"
+    ],
+    "img": "https://images.production.immediate.co.uk/volatile/sites/30/2026/04/Satay-tofu-bowls-fb93db8.jpg?quality=90&resize=500%2C454",
+    "desc": "Chrumkavé tofu, hnedá ryža, edamame, uhorka, reďkovky a avokádo s arašidovo-limetkovou satay omáčkou.",
+    "ingredients": [
+      [
+        "Hnedá ryža, suchá",
+        "40 g"
+      ],
+      [
+        "Pevné tofu",
+        "100 g"
+      ],
+      [
+        "Edamame, lúpané",
+        "50 g"
+      ],
+      [
+        "Uhorka",
+        "50 g"
+      ],
+      [
+        "Reďkovky",
+        "35 g"
+      ],
+      [
+        "Avokádo",
+        "25 g"
+      ],
+      [
+        "Arašidové maslo",
+        "12 g"
+      ],
+      [
+        "Sójová omáčka",
+        "8 ml"
+      ],
+      [
+        "Limeta, šťava",
+        "8 ml"
+      ],
+      [
+        "Javorový sirup",
+        "3 g"
+      ],
+      [
+        "Sezamový olej",
+        "2 ml"
+      ],
+      [
+        "Sezam",
+        "3 g"
+      ],
+      [
+        "Mäta",
+        "2 g"
+      ],
+      [
+        "Koriander",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Ryžu prepláchni a uvar podľa návodu. Po dovarení nechaj 5 minút prikrytú a načechraj vidličkou.",
+      "Tofu osušíš papierovou utierkou, jemne pritlač a nakrájaj na kocky približne 2 cm.",
+      "Na panvici zohrej sezamový olej a tofu opekaj 6–8 minút, priebežne otáčaj. Na konci pridaj polovicu sójovej omáčky a premiešaj.",
+      "Edamame povar 3–4 minúty a sceď. Uhorku nakrájaj na polkolieska, reďkovky na plátky a avokádo na pásiky.",
+      "Arašidové maslo premiešaj so zvyšnou sójovou omáčkou, limetkou a javorovým sirupom. Po lyžičkách pridávaj teplú vodu, kým vznikne tekutá omáčka.",
+      "Do misky daj ryžu a navrch do oddelených farebných častí poukladaj tofu, edamame, uhorku, reďkovky a avokádo.",
+      "Prelej satay omáčkou a posyp sezamom, mätou a koriandrom."
+    ],
+    "source": "SAVOR – jednoporcová adaptácia; podklady a fotografia z uvedeného zdroja.",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 420,
+    "batchWeight": 420,
+    "sourceUrl": "https://www.bbcgoodfood.com/us/premium/satay-tofu-bowls",
+    "nutritionStatus": "Orientačný odhad podľa gramáží; hodnoty sa líšia podľa značiek a vývaru.",
+    "photo": "BBC Good Food – fotografia tofu bowl s ryžou, edamame, uhorkou, reďkovkou, avokádom a bylinkami.",
+    "nutritionExtras": {
+      "fiber": 8,
+      "sugars": 7,
+      "saturatedFat": 2,
+      "salt": 1,
+      "per100g": {},
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z uvedených gramáží, nie laboratórne meranie."
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "note": "Skontroluj alergény a zloženie balených surovín."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Každá hlavná surovina viditeľná na fotografii je súčasťou receptu.",
+    "difficulty": "Jednoduché",
+    "prepTime": 12,
+    "cookTime": 15,
+    "tips": "Tofu pred opekaním dobre osušíš. Omáčku rieď teplou vodou postupne.",
+    "variations": "Dochutenie uprav podľa chuti; pri zmene hlavnej suroviny treba zmeniť aj fotografiu.",
+    "storage": "V chladničke uchovaj najviac 2 dni; ryžu a čerstvé prílohy skladuj oddelene.",
+    "isPublic": true
+  },
+  {
+    "id": "sesame-ginger-edamame-bowl",
+    "name": "Sesame & ginger bowl s edamame a nakladaným zázvorom",
+    "kcal": 430,
+    "p": 17,
+    "c": 48,
+    "f": 19,
+    "time": 40,
+    "tag": "SAVOR",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Single Serve",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "img": "https://images.production.immediate.co.uk/volatile/sites/30/2020/08/sesame-and-ginger-sushi-bowls-440-400-ed852a0.jpg?quality=90&resize=440%2C400",
+    "desc": "Hnedá basmati ryža s edamame, avokádom, mrkvou, uhorkou, cherry paradajkami, sezamom a nakladaným zázvorom.",
+    "ingredients": [
+      [
+        "Hnedá basmati ryža, suchá",
+        "45 g"
+      ],
+      [
+        "Edamame, lúpané",
+        "70 g"
+      ],
+      [
+        "Avokádo",
+        "35 g"
+      ],
+      [
+        "Mrkva",
+        "45 g"
+      ],
+      [
+        "Uhorka",
+        "45 g"
+      ],
+      [
+        "Cherry paradajky",
+        "45 g"
+      ],
+      [
+        "Zázvor",
+        "8 g"
+      ],
+      [
+        "Jablčný ocot",
+        "12 ml"
+      ],
+      [
+        "Tamari",
+        "8 ml"
+      ],
+      [
+        "Sezamový olej",
+        "3 ml"
+      ],
+      [
+        "Sezam",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "Zázvor ošúp a nakrájaj na tenké plátky. Zmiešaj s octom a lyžicou vody a nechaj odležať.",
+      "Ryžu prepláchni, zalej vodou podľa návodu a prikrytú var na nízkom ohni. Posledných 5–7 minút pridaj edamame.",
+      "Mrkvu nakrájaj na tenké rezance, uhorku na polkolieska a paradajky na polovice. Avokádo nakrájaj tesne pred servírovaním.",
+      "Uvarenú ryžu s edamame odstav a vmiešaj polovicu tamari. Nechaj 2–3 minúty vychladnúť.",
+      "Ryžu rozlož do misky. Navrch po častiach poukladaj mrkvu, uhorku, paradajky, edamame a avokádo.",
+      "Pridaj nakladaný zázvor. Zvyšné tamari premiešaj so sezamovým olejom a trochou octu, polej bowl a posyp sezamom."
+    ],
+    "source": "SAVOR – jednoporcová adaptácia; podklady a fotografia z uvedeného zdroja.",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 400,
+    "batchWeight": 400,
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/sesame-ginger-sushi-bowls",
+    "nutritionStatus": "Orientačný odhad podľa gramáží; hodnoty sa líšia podľa značiek a vývaru.",
+    "photo": "BBC Good Food – fotografia bowl s ryžou, edamame, uhorkou, mrkvou, paradajkami, avokádom a sezamom.",
+    "nutritionExtras": {
+      "fiber": 8,
+      "sugars": 7,
+      "saturatedFat": 2,
+      "salt": 1,
+      "per100g": {},
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z uvedených gramáží, nie laboratórne meranie."
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "note": "Skontroluj alergény a zloženie balených surovín."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Zázvor sa krátko nakladá, takže dodá sviežu kyslastú chuť.",
+    "difficulty": "Jednoduché",
+    "prepTime": 15,
+    "cookTime": 25,
+    "tips": "Zeleninu krájaj na tenké podobné kúsky a ukladaj do oddelených častí, aby miska zostala farebná.",
+    "variations": "Dochutenie uprav podľa chuti; pri zmene hlavnej suroviny treba zmeniť aj fotografiu.",
+    "storage": "V chladničke uchovaj najviac 2 dni; ryžu a čerstvé prílohy skladuj oddelene.",
+    "isPublic": true
+  },
+  {
+    "id": "vegan-black-bean-burrito-bowl",
+    "name": "Mexican burrito bowl s čiernou fazuľou a kukuricou",
+    "kcal": 425,
+    "p": 15,
+    "c": 65,
+    "f": 12,
+    "time": 35,
+    "tag": "SAVOR",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Single Serve",
+      "Vegan",
+      "High Fibre"
+    ],
+    "img": "https://images.production.immediate.co.uk/volatile/sites/30/2023/05/Burrito-Bowl440x400-92c28b2.jpg?quality=90&resize=440%2C400",
+    "desc": "Mexická miska s korenenou hnedou ryžou, čiernou fazuľou, kukuricou, paradajkovou salsou, avokádom a limetkou.",
+    "ingredients": [
+      [
+        "Hnedá ryža, suchá",
+        "45 g"
+      ],
+      [
+        "Čierna fazuľa, scedená",
+        "90 g"
+      ],
+      [
+        "Kukurica, scedená",
+        "45 g"
+      ],
+      [
+        "Paradajka",
+        "70 g"
+      ],
+      [
+        "Červená cibuľa",
+        "20 g"
+      ],
+      [
+        "Avokádo",
+        "35 g"
+      ],
+      [
+        "Paradajkový pretlak",
+        "8 g"
+      ],
+      [
+        "Limeta, šťava",
+        "10 ml"
+      ],
+      [
+        "Mletá rasca",
+        "1 g"
+      ],
+      [
+        "Chilli",
+        "0.5 g"
+      ],
+      [
+        "Zeleninový bujón",
+        "1 g"
+      ],
+      [
+        "Koriander",
+        "4 g"
+      ]
+    ],
+    "steps": [
+      "Ryžu prepláchni, zalej vodou podľa návodu a vmiešaj pretlak, rascu, chilli a bujón. Prikry a var na nízkom ohni do mäkka.",
+      "Čiernu fazuľu prepláchni a sceď. Keď je ryža takmer hotová, vmiešaj fazuľu a nechaj ju 2–3 minúty prehriať.",
+      "Paradajku nakrájaj na malé kocky, cibuľu nasekaj nadrobno. Zmiešaj ich s polovicou limetkovej šťavy a koriandrom.",
+      "Avokádo roztlač vidličkou so zvyšnou limetkovou šťavou a štipkou soli, ale nechaj v ňom malé kúsky.",
+      "Do misky daj korenenú ryžu s fazuľou. Na jednu stranu poukladaj kukuricu, vedľa paradajkovú salsu a avokádo.",
+      "Dokonči koriandrom a limetkou. Podávaj teplé alebo vlažné."
+    ],
+    "source": "SAVOR – jednoporcová adaptácia; podklady a fotografia z uvedeného zdroja.",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 420,
+    "batchWeight": 420,
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/vegan-burrito-bowl",
+    "nutritionStatus": "Orientačný odhad podľa gramáží; hodnoty sa líšia podľa značiek a vývaru.",
+    "photo": "BBC Good Food – fotografia burrito bowl s korenenou ryžou, čiernou fazuľou, kukuricou, paradajkovou salsou a avokádom.",
+    "nutritionExtras": {
+      "fiber": 8,
+      "sugars": 7,
+      "saturatedFat": 2,
+      "salt": 1,
+      "per100g": {},
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z uvedených gramáží, nie laboratórne meranie."
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "note": "Skontroluj alergény a zloženie balených surovín."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Bowl má samostatné farebné časti: korenenú ryžu s fazuľou, kukuricu, salsu a limetkové avokádo.",
+    "difficulty": "Jednoduché",
+    "prepTime": 15,
+    "cookTime": 20,
+    "tips": "Salsu nepridávaj do hrnca počas varenia, aby zostala svieža. Fazuľu dôkladne prepláchni.",
+    "variations": "Dochutenie uprav podľa chuti; pri zmene hlavnej suroviny treba zmeniť aj fotografiu.",
+    "storage": "V chladničke uchovaj najviac 2 dni; ryžu a čerstvé prílohy skladuj oddelene.",
+    "isPublic": true
+  },
+  {
+    "id": "peanut-chickpea-crunch-bowl",
+    "name": "Crunchy peanut chickpea bowl s červenou kapustou",
+    "kcal": 430,
+    "p": 18,
+    "c": 56,
+    "f": 14,
+    "time": 40,
+    "tag": "SAVOR",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Single Serve",
+      "Vegan",
+      "High Fibre",
+      "High Protein"
+    ],
+    "img": "https://images.production.immediate.co.uk/volatile/sites/30/2024/12/Peanut-chickpea-rice-bowl-3bacf85.jpg?quality=90&resize=708%2C643",
+    "desc": "Chrumkavý cícer s arašidovo-limetkovou omáčkou, hnedou ryžou, červenou kapustou, mrkvou, uhorkou a koriandrom.",
+    "ingredients": [
+      [
+        "Cícer, scedený",
+        "100 g"
+      ],
+      [
+        "Hnedá ryža, suchá",
+        "40 g"
+      ],
+      [
+        "Mrkva",
+        "45 g"
+      ],
+      [
+        "Uhorka",
+        "45 g"
+      ],
+      [
+        "Červená kapusta",
+        "55 g"
+      ],
+      [
+        "Arašidové maslo",
+        "12 g"
+      ],
+      [
+        "Sójová omáčka",
+        "8 ml"
+      ],
+      [
+        "Limeta, šťava",
+        "8 ml"
+      ],
+      [
+        "Chilli olej",
+        "2 ml"
+      ],
+      [
+        "Javorový sirup",
+        "3 g"
+      ],
+      [
+        "Sezam",
+        "3 g"
+      ],
+      [
+        "Koriander",
+        "4 g"
+      ],
+      [
+        "Červené chilli",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 200 °C alebo teplovzdušnú fritézu na 190 °C. Cícer sceď, prepláchni a dôkladne osušíš papierovou utierkou.",
+      "Premiešaj arašidové maslo, sójovú omáčku, limetkovú šťavu, javorový sirup a chilli olej. Polovicu omáčky odlož na záverečné preliatie.",
+      "Zvyšnú polovicu omáčky premiešaj s cícerom. Rozlož ho v jednej vrstve a peč 18–24 minút, v polovici premiešaj, kým bude zlatistý.",
+      "Ryžu prepláchni a uvar podľa návodu. Mrkvu nakrájaj na rezance, uhorku na polkolieska a kapustu na tenké prúžky.",
+      "Zvyšnú omáčku zrieď teplou vodou, aby sa dala preliať. Ochutnaj a uprav limetku podľa potreby.",
+      "Do misky daj ryžu, vedľa poukladaj mrkvu, uhorku a kapustu. Pridaj upečený cícer a posyp koriandrom, sezamom a chilli.",
+      "Omáčku nalej okolo zeleniny a cíceru; ak chceš zachovať jeho chrumkavosť, nepolievaj ho priamo."
+    ],
+    "source": "SAVOR – jednoporcová adaptácia; podklady a fotografia z uvedeného zdroja.",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 410,
+    "batchWeight": 410,
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/peanut-chickpea-rice-bowl",
+    "nutritionStatus": "Orientačný odhad podľa gramáží; hodnoty sa líšia podľa značiek a vývaru.",
+    "photo": "BBC Good Food – fotografia ryžovej bowl s cícerom v arašidovej omáčke, červenou kapustou, uhorkou, koriandrom a chilli.",
+    "nutritionExtras": {
+      "fiber": 8,
+      "sugars": 7,
+      "saturatedFat": 2,
+      "salt": 1,
+      "per100g": {},
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z uvedených gramáží, nie laboratórne meranie."
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "note": "Skontroluj alergény a zloženie balených surovín."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Miska kombinuje chrumkavý cícer, arašidovú omáčku a viacero čerstvých zeleninových komponentov.",
+    "difficulty": "Jednoduché",
+    "prepTime": 15,
+    "cookTime": 25,
+    "tips": "Cícer musí byť pred pečením úplne suchý. Omáčku rozdeľ na časť na pečenie a časť na záverečné preliatie.",
+    "variations": "Dochutenie uprav podľa chuti; pri zmene hlavnej suroviny treba zmeniť aj fotografiu.",
+    "storage": "V chladničke uchovaj najviac 2 dni; ryžu a čerstvé prílohy skladuj oddelene.",
+    "isPublic": true
   }
 ]
