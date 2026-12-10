@@ -183,6 +183,8 @@ export default {
       const containsRequested = requested.every(([, aliases]) => aliases.some(alias => ingredientText.includes(alias)));
       return containsRequested && !(noMeat && meatPattern.test(ingredientText));
     }).map(r => r.id));
+    const selectionIntent = /tepl|syt|chrumk|sviez|stud|kremov|sladk|slan|rychl|ranajk|obed|vecer|snack|hlavne jedlo|bez masa|vegetarian|ukaz|navrh|recept|daj|chcem|vyber|nieco/i.test(currentMessage);
+    const safeFallbackIds = selectionIntent ? [...allowedIds].slice(0, 5) : [];
     if (requested.length > 0 && allowedIds.size === 0 && !asksForNewRecipe) {
       return json({
         reply: language === "English"
@@ -258,24 +260,47 @@ PRAVIDLÁ PRE APLIKÁCIU:
         : typeof result?.choices?.[0]?.message?.content === "string" ? result.choices[0].message.content
         : "";
     } catch (error) {
+      if (safeFallbackIds.length && !asksForNewRecipe) {
+        return json({
+          reply: language === "English"
+            ? "The AI response is temporarily unavailable, but I found these recipes that match your ingredients and restrictions:"
+            : "AI odpoveď je momentálne nedostupná, ale našla som tieto recepty, ktoré zodpovedajú tvojim surovinám a obmedzeniam:",
+          recipeDraft: null,
+          recipeIds: safeFallbackIds,
+          recipeIdeas: [],
+          appSuggestions: []
+        }, 200, ALLOWED_ORIGIN);
+      }
       return json({ error: error?.message || "Cloudflare Workers AI request failed." }, 502, ALLOWED_ORIGIN);
     }
-    if (!output) return json({
-      error: "Cloudflare AI returned an empty response.",
-      diagnostic: {
-        model: "@cf/google/gemma-4-26b-a4b-it",
-        resultType: typeof result,
-        resultKeys: result && typeof result === "object" ? Object.keys(result).slice(0, 12) : [],
-        responseType: typeof result?.response
+    if (!output) {
+      if (safeFallbackIds.length && !asksForNewRecipe) {
+        return json({
+          reply: language === "English"
+            ? "The AI response is temporarily unavailable, but I found these recipes that match your ingredients and restrictions:"
+            : "AI odpoveď je momentálne nedostupná, ale našla som tieto recepty, ktoré zodpovedajú tvojim surovinám a obmedzeniam:",
+          recipeDraft: null,
+          recipeIds: safeFallbackIds,
+          recipeIdeas: [],
+          appSuggestions: []
+        }, 200, ALLOWED_ORIGIN);
       }
-    }, 502, ALLOWED_ORIGIN);
+      return json({
+        error: "Cloudflare AI returned an empty response.",
+        diagnostic: {
+          model: "@cf/google/gemma-4-26b-a4b-it",
+          resultType: typeof result,
+          resultKeys: result && typeof result === "object" ? Object.keys(result).slice(0, 12) : [],
+          responseType: typeof result?.response
+        }
+      }, 502, ALLOWED_ORIGIN);
+    }
     output = output.trim().replace(/^\`\`\`(?:json)?\s*/i, "").replace(/\s*\`\`\`$/, "");
     try {
       const parsed = JSON.parse(output);
       const modelRecipeIds = Array.isArray(parsed.recipeIds)
         ? [...new Set(parsed.recipeIds.map(x => cleanText(x, 100)).filter(id => allowedIds.has(id)))].slice(0, 5)
         : [];
-      const selectionIntent = /tepl|syt|chrumk|sviez|stud|kremov|sladk|slan|rychl|ranajk|obed|vecer|snack|hlavne jedlo|bez masa|vegetarian|ukaz|navrh|recept|daj|chcem|vyber|nieco/i.test(currentMessage);
       const fallbackRecipeIds = selectionIntent && (requested.length > 0 || noMeat)
         ? [...allowedIds].slice(0, 5)
         : [];
