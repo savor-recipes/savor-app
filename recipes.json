@@ -57232,5 +57232,119 @@
     "tips": "Zeleninu nakrájaj na drobné kocky a nechaj ju pomaly zmäknúť. Omáčku nevar prudko; jemné prebublávanie pomôže spojiť chute.",
     "variations": "Pre výraznejšiu taliansku chuť môžeš pridať oregano alebo malý bobkový list počas varenia; pred podávaním ho vyber a pri zmene surovín aktualizuj makrá.",
     "storage": "Omáčku možno pripraviť vopred a uchovať v uzavretej nádobe v chladničke do 2 dní. Cestoviny je najlepšie uvariť čerstvé."
+  },
+  {
+    "id": "savor-crispy-potato-pancakes-garlic-dip",
+    "name": "Chrumkavé zemiakové placky s cesnakovým dipom",
+    "kcal": 344,
+    "p": 23.3,
+    "c": 46.9,
+    "f": 6.5,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Traditional",
+      "Lunch",
+      "Dinner",
+      "Vegetarian",
+      "High Protein",
+      "Single Serve"
+    ],
+    "img": "https://images.pexels.com/photos/37645636/pexels-photo-37645636/free-photo-of-polish-potato-pancakes-with-sour-cream.png?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Zlatisté zemiakové placky s cesnakovo-pažítkovým jogurtovým dipom. Tenké placky sa pripravia v air fryeri s malým množstvom oleja, aby zostali chrumkavé a chutili ako domáca klasika.",
+    "ingredients": [
+      [
+        "Zemiaky, surové a očistené",
+        "180 g"
+      ],
+      [
+        "Vajce",
+        "1 ks (50 g bez škrupiny)"
+      ],
+      [
+        "Hladká múka",
+        "15 g"
+      ],
+      [
+        "Bielok",
+        "30 g"
+      ],
+      [
+        "Grécky jogurt",
+        "80 g"
+      ],
+      [
+        "Olej na potretie alebo rozprašovač",
+        "1 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Pažítka",
+        "3 g"
+      ],
+      [
+        "Majorán",
+        "0,5 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Zemiaky najemno nastrúhaj. Nechaj ich 2–3 minúty postáť a potom ich dôkladne vyžmýkaj cez čistú utierku. Odstráň prebytočnú tekutinu, ale zachovaj usadený škrob zo dna misky a vráť ho k zemiakom.",
+      "Pridaj vajce, bielok, múku, majorán, soľ a čierne korenie. Premiešaj len tak, aby sa suroviny spojili. Zmes má držať pokope; ak zemiaky pustia veľa vody, ešte ich jemne vyžmýkaj.",
+      "Air fryer predhrej na 190 °C. Košík alebo papier vhodný do air fryera zľahka potri odváženým olejom. Zo zmesi vytvaruj 3–4 tenšie placky a rozlož ich s odstupmi.",
+      "Peč približne 10–14 minút pri 190 °C, v polovici ich opatrne otoč. Čas závisí od hrúbky placiek a výkonu spotrebiča; hotové majú byť zlatisté a prepečené aj v strede.",
+      "Na dip zmiešaj grécky jogurt s pretlačeným cesnakom, nasekanou pažítkou, soľou a čiernym korením. Nechaj ho aspoň 5 minút odležať.",
+      "Placky podávaj hneď po upečení s cesnakovým dipom."
+    ],
+    "source": "SAVOR – vlastná ľahšia úprava tradičných zemiakových placiek",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 330,
+    "batchWeight": 330,
+    "sourceUrl": "https://www.pexels.com/photo/polish-potato-pancakes-with-sour-cream-37645636/",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží a generických hodnôt. Presné hodnoty závisia od veľkosti vajca a typu gréckeho jogurtu.",
+    "photo": "Pexels · Anh Nguyen · Polish Potato Pancakes with Sour Cream · Free license",
+    "nutritionExtras": {
+      "fiber": 4.2,
+      "sugars": 4.3,
+      "saturatedFat": 2.1,
+      "salt": 0.8,
+      "per100g": {
+        "fiber": 1.27,
+        "sugars": 1.3,
+        "saturatedFat": 0.64,
+        "salt": 0.24
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z uvedených gramáží s generickými nutričnými hodnotami; olej je započítaný v množstve 1 g.",
+      "reviewFlags": [
+        "Makrá sú orientačné a môžu sa líšiť podľa jogurtu a veľkosti vajca.",
+        "Hmotnosť hotovej porcie je odhad približne 330 g."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje vajce a mliečny výrobok."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Domáce zemiakové placky pripravené v air fryeri s malým množstvom oleja, podávané s cesnakovo-pažítkovým jogurtovým dipom.",
+    "difficulty": "Jednoduché",
+    "cookTime": 14,
+    "prepTime": 11,
+    "timeSplitStatus": "odhad rozdelený podľa času prípravy",
+    "tips": "Najdôležitejšie je zemiaky poriadne vyžmýkať a robiť tenšie placky. Košík nepreplňuj, inak sa budú skôr pariť než piecť.",
+    "variations": "Ak chceš klasickejšiu chuť, môžeš placky opiecť na panvici; olej navyše však treba odvážiť a pripočítať k makrám.",
+    "storage": "Najlepšie sú čerstvé. Zvyšok uchovaj v chladničke do 24 hodín a znovu prehrej v air fryeri, aby sa obnovila chrumkavosť."
   }
 ]
