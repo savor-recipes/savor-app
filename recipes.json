@@ -56898,5 +56898,113 @@
     "variations": "Fetu možno vynechať alebo nahradiť rastlinnou alternatívou; výživové hodnoty sa zmenia.",
     "storage": "V uzavretej nádobe v chladničke 2 dni. Ohrievaj v rúre alebo na panvici prikryté.",
     "isPublic": true
+  },
+  {
+    "id": "savor-creamy-cashew-mushroom-pasta",
+    "name": "Krémové hubové cestoviny s kešu a cottage",
+    "kcal": 377,
+    "p": 24.6,
+    "c": 49.7,
+    "f": 9.3,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Creative Meals",
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Vegetarian",
+      "Single Serve"
+    ],
+    "img": "https://images.pexels.com/photos/36863869/pexels-photo-36863869/free-photo-of-creamy-mushroom-pasta-with-fresh-herbs.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Krémové hubové cestoviny s jemnou omáčkou z kešu a cottage syra, bez smotany. Omáčka sa rozmixuje dohladka a spojí so šampiňónmi a špenátom.",
+    "ingredients": [
+      [
+        "Cestoviny, suché",
+        "50 g"
+      ],
+      [
+        "Šampiňóny",
+        "150 g"
+      ],
+      [
+        "Kešu orechy, nesolené",
+        "10 g"
+      ],
+      [
+        "Cottage cheese",
+        "70 g"
+      ],
+      [
+        "Baby špenát",
+        "40 g"
+      ],
+      [
+        "Parmezán",
+        "5 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Voda na omáčku",
+        "40 ml"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Kešu zalej horúcou vodou a nechaj 10–15 minút zmäknúť. Medzitým daj variť cestoviny v osolenej vode podľa času na obale; pred scedením si odlož aspoň 80 ml vody z varenia.",
+      "Šampiňóny očisti a nakrájaj na plátky. Na dobre rozohriatej nepriľnavej panvici ich opekaj nasucho 5–7 minút, kým pustia vodu a tá sa takmer odparí. Pridaj nadrobno nasekaný cesnak a krátko ho rozvoňaj.",
+      "Kešu sceď a rozmixuj s cottage syrom a 40 ml čerstvej vody do hladkého krému. Ak je omáčka príliš hustá, pridaj po lyžiciach trochu odloženej vody z cestovín.",
+      "K hubám pridaj špenát a miešaj, kým zvädne. Pridaj uvarené cestoviny a kešu-cottage krém. Na miernom ohni premiešavaj 30–60 sekúnd; podľa potreby zrieď vodou z cestovín.",
+      "Odstav, vmiešaj nastrúhaný parmezán, dochuť čiernym korením a podľa potreby soľou. Podávaj ihneď."
+    ],
+    "source": "Pexels · fotografia Merve Gülhan; recept SAVOR – vlastná úprava",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 370,
+    "batchWeight": 370,
+    "sourceUrl": "https://www.pexels.com/photo/creamy-mushroom-pasta-with-fresh-herbs-36863869/",
+    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží a generických hodnôt; hodnoty cottage syra a cestovín sa môžu líšiť podľa značky.",
+    "photo": "Pexels · Merve Gülhan · Creamy Mushroom Pasta with Fresh Herbs · Free license",
+    "nutritionExtras": {
+      "fiber": 4.3,
+      "sugars": 5.7,
+      "saturatedFat": 3.3,
+      "salt": 0.7,
+      "per100g": {
+        "fiber": 1.16,
+        "sugars": 1.54,
+        "saturatedFat": 0.89,
+        "salt": 0.19
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z uvedených gramáží pomocou generických nutričných hodnôt; konkrétne značky cestovín a cottage syra môžu výsledok zmeniť.",
+      "reviewFlags": [
+        "Makrá sú orientačné a treba ich aktualizovať podľa presných etikiet použitých výrobkov."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mliečne výrobky a kešu orechy."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Krémové hubové cestoviny s jemnou omáčkou z kešu a cottage syra, bez smotany.",
+    "difficulty": "Jednoduché",
+    "cookTime": 12,
+    "prepTime": 13,
+    "timeSplitStatus": "odhad rozdelený podľa času uvedeného v postupe",
+    "tips": "Kešu treba pred mixovaním zmäkčiť; omáčka bude hladšia. Vodu z cestovín pridávaj postupne, aby sa krém nezriedil príliš.",
+    "variations": "Pre výraznejšiu chuť môžeš pridať tymian alebo petržlenovú vňať; ak zmeníš množstvo parmezánu alebo cottage syra, znovu prepočítaj makrá.",
+    "storage": "Najlepšie chutia čerstvé. Zvyšok rýchlo schlaď, uchovaj v uzavretej nádobe v chladničke do 24 hodín a pri ohrievaní pridaj trochu vody."
   }
 ]
