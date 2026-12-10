@@ -57700,10 +57700,10 @@ window.SAVOR_RECIPE_DATA = [
   {
     "id": "ultra-cod-cauliflower-greenbeans",
     "name": "Citrónová treska s karfiolovým pyré a zelenými fazuľkami",
-    "kcal": 296,
-    "p": 37,
-    "c": 23,
-    "f": 5.6,
+    "kcal": 302,
+    "p": 39,
+    "c": 31,
+    "f": 4,
     "time": 25,
     "tag": "Ultralow-cal · High Protein",
     "cats": [
@@ -57776,7 +57776,7 @@ window.SAVOR_RECIPE_DATA = [
     "yieldUnit": "porcie",
     "portionGrams": 546,
     "batchWeight": 546,
-    "nutritionStatus": "Odhad prepočítaný z uvedených gramáží a generických hodnôt surovín; značky a skutočná hmotnosť po tepelnej úprave môžu výsledok mierne zmeniť.",
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt surovín; nejde o laboratórne meranie.",
     "nutritionExtras": {
       "fiber": 6.1,
       "sugars": 5.4,
@@ -57788,7 +57788,13 @@ window.SAVOR_RECIPE_DATA = [
       "method": "Výpočet z gramáží surovín; olej je započítaný v plnej odváženej dávke.",
       "reviewFlags": [
         "Fotografia je podobná, ale zobrazuje inú zeleninovú prílohu."
-      ]
+      ],
+      "per100g": {
+        "fiber": 1.12,
+        "sugars": 0.99,
+        "saturatedFat": 0.2,
+        "salt": 0.14
+      }
     },
     "dietaryFlags": {
       "vegetarian": false,
@@ -57810,10 +57816,10 @@ window.SAVOR_RECIPE_DATA = [
   {
     "id": "ultra-spinach-mushroom-frittata",
     "name": "Špenátovo-šampiňónová frittata s cottage cheese",
-    "kcal": 265,
-    "p": 34,
-    "c": 7,
-    "f": 11,
+    "kcal": 283,
+    "p": 38,
+    "c": 9,
+    "f": 10.1,
     "time": 22,
     "tag": "Ultralow-cal · High Protein",
     "cats": [
@@ -57883,7 +57889,7 @@ window.SAVOR_RECIPE_DATA = [
     "yieldUnit": "frittaty",
     "portionGrams": 445,
     "batchWeight": 445,
-    "nutritionStatus": "Odhad prepočítaný z uvedených gramáží; hodnoty cottage a fety sa líšia podľa značky.",
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt surovín; nejde o laboratórne meranie.",
     "nutritionExtras": {
       "fiber": 2.6,
       "sugars": 3.1,
@@ -57896,7 +57902,13 @@ window.SAVOR_RECIPE_DATA = [
       "reviewFlags": [
         "Fotografia zobrazuje špenátovú frittatu, nie presne túto hubovo-cottage verziu.",
         "Pri použití Wikimedia fotografie zachovať atribúciu a licenciu CC BY-SA 4.0."
-      ]
+      ],
+      "per100g": {
+        "fiber": 0.58,
+        "sugars": 0.7,
+        "saturatedFat": 0.94,
+        "salt": 0.28
+      }
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -57918,10 +57930,10 @@ window.SAVOR_RECIPE_DATA = [
   {
     "id": "ultra-pork-apple-cabbage",
     "name": "Bravčová panenka s jablkovou červenou kapustou a zemiakmi",
-    "kcal": 345,
+    "kcal": 348,
     "p": 37,
-    "c": 32,
-    "f": 8.5,
+    "c": 33,
+    "f": 9,
     "time": 30,
     "tag": "High Protein",
     "cats": [
@@ -57993,7 +58005,7 @@ window.SAVOR_RECIPE_DATA = [
     "yieldUnit": "porcie",
     "portionGrams": 443,
     "batchWeight": 443,
-    "nutritionStatus": "Odhad prepočítaný z uvedených gramáží; výsledok závisí od očistenia mäsa a konkrétneho jogurtu.",
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt surovín; nejde o laboratórne meranie.",
     "nutritionExtras": {
       "fiber": 5.1,
       "sugars": 9.2,
@@ -58005,7 +58017,13 @@ window.SAVOR_RECIPE_DATA = [
       "method": "Odhad z gramáží; olej je započítaný v plnej dávke.",
       "reviewFlags": [
         "Fotografia zobrazuje podobné jedlo s iným dochutením a úpravou zemiakov."
-      ]
+      ],
+      "per100g": {
+        "fiber": 1.15,
+        "sugars": 2.08,
+        "saturatedFat": 0.47,
+        "salt": 0.19
+      }
     },
     "dietaryFlags": {
       "vegetarian": false,
@@ -58027,10 +58045,10 @@ window.SAVOR_RECIPE_DATA = [
   {
     "id": "ultra-tomato-fennel-shrimp-soup",
     "name": "Paradajkovo-feniklová polievka s krevetami a bielou fazuľou",
-    "kcal": 230,
-    "p": 33,
-    "c": 18,
-    "f": 2,
+    "kcal": 244,
+    "p": 34.3,
+    "c": 23.4,
+    "f": 2.2,
     "time": 22,
     "tag": "Ultralow-cal · High Protein",
     "cats": [
@@ -58107,7 +58125,7 @@ window.SAVOR_RECIPE_DATA = [
     "yieldUnit": "misky",
     "portionGrams": 624,
     "batchWeight": 624,
-    "nutritionStatus": "Odhad prepočítaný z gramáží a generických hodnôt; obsah bielkovín závisí od druhu a značky kreviet.",
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt surovín; nejde o laboratórne meranie.",
     "nutritionExtras": {
       "fiber": 5.4,
       "sugars": 8.5,
@@ -58119,7 +58137,13 @@ window.SAVOR_RECIPE_DATA = [
       "method": "Odhad z gramáží; vývar je započítaný ako nízkoslaný.",
       "reviewFlags": [
         "Fotografia zobrazuje podobnú polievku s odlišným dochutením a oblohou."
-      ]
+      ],
+      "per100g": {
+        "fiber": 0.87,
+        "sugars": 1.36,
+        "saturatedFat": 0.05,
+        "salt": 0.18
+      }
     },
     "dietaryFlags": {
       "vegetarian": false,
@@ -58141,10 +58165,10 @@ window.SAVOR_RECIPE_DATA = [
   {
     "id": "ultra-chicken-lettuce-cottage-cups",
     "name": "Kuracie šalátové poháriky s bylinkovým cottage krémom",
-    "kcal": 258,
-    "p": 41,
-    "c": 9,
-    "f": 6,
+    "kcal": 255,
+    "p": 41.7,
+    "c": 11,
+    "f": 5.5,
     "time": 20,
     "tag": "Ultralow-cal · High Protein",
     "cats": [
@@ -58217,7 +58241,7 @@ window.SAVOR_RECIPE_DATA = [
     "yieldUnit": "porcie (3–4 šalátové poháriky)",
     "portionGrams": 458,
     "batchWeight": 458,
-    "nutritionStatus": "Odhad prepočítaný z gramáží; hodnoty cottage a jogurtu sa líšia podľa značky.",
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt surovín; nejde o laboratórne meranie.",
     "nutritionExtras": {
       "fiber": 2.7,
       "sugars": 5.1,
@@ -58229,7 +58253,13 @@ window.SAVOR_RECIPE_DATA = [
       "method": "Odhad z gramáží surovín; kuracie mäso je vážené v surovom stave.",
       "reviewFlags": [
         "Fotografia zobrazuje podobné šalátové wrapy s jogurtovým dipom, nie presne cottage krém."
-      ]
+      ],
+      "per100g": {
+        "fiber": 0.59,
+        "sugars": 1.11,
+        "saturatedFat": 0.33,
+        "salt": 0.19
+      }
     },
     "dietaryFlags": {
       "vegetarian": false,
@@ -58251,10 +58281,10 @@ window.SAVOR_RECIPE_DATA = [
   {
     "id": "ultra-beef-cauliflower-steak",
     "name": "Hovädzí steak s karfiolovým pyré a zelenými fazuľkami",
-    "kcal": 348,
-    "p": 37.5,
-    "c": 26,
-    "f": 11.5,
+    "kcal": 337,
+    "p": 38.2,
+    "c": 28.4,
+    "f": 9.1,
     "time": 25,
     "tag": "High Protein",
     "cats": [
@@ -58322,7 +58352,7 @@ window.SAVOR_RECIPE_DATA = [
     "yieldUnit": "porcie",
     "portionGrams": 506,
     "batchWeight": 506,
-    "nutritionStatus": "Odhad prepočítaný z gramáží; hodnoty hovädzieho mäsa sa výrazne líšia podľa rezu a odrezania tuku.",
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt surovín; nejde o laboratórne meranie.",
     "nutritionExtras": {
       "fiber": 7.2,
       "sugars": 5.4,
@@ -58334,7 +58364,13 @@ window.SAVOR_RECIPE_DATA = [
       "method": "Odhad z gramáží; mäso je vážené surové a olej započítaný v celej dávke.",
       "reviewFlags": [
         "Fotografia zobrazuje podobný steak s karfiolovým pyré a fazuľkami, nie presne rovnaký rez a recept."
-      ]
+      ],
+      "per100g": {
+        "fiber": 1.42,
+        "sugars": 1.07,
+        "saturatedFat": 0.75,
+        "salt": 0.18
+      }
     },
     "dietaryFlags": {
       "vegetarian": false,
