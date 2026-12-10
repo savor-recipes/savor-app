@@ -52502,5 +52502,234 @@ window.SAVOR_RECIPE_DATA = [
     "variations": "Espresso môžeš nahradiť silným bezkofeínovým espressom alebo jačmennou kávou.",
     "storage": "Uchovávaj v chladničke a spotrebuj do 24–36 hodín.",
     "isPublic": true
+  },
+  {
+    "id": "xmas-poppy-orange-squares",
+    "name": "Makovo-pomarančové štvorčeky s tenkou citrusovou polevou",
+    "kcal": 99,
+    "p": 3.2,
+    "c": 11.4,
+    "f": 4.5,
+    "time": 55,
+    "tag": "Špeciálne Vianoce",
+    "cats": [
+      "Sweet Treats",
+      "Christmas",
+      "Baking"
+    ],
+    "course": "Dessert",
+    "method": [
+      "oven"
+    ],
+    "img": "https://wszystkiegoslodkiego.pl/storage/images/202149/makowiec-japonski-ws-1.webp",
+    "desc": "Vláčne makovo-jablkové štvorčeky s výraznou pomarančovou kôrou a tenučkou kyslastou polevou. Chuťou pripomínajú sviatočný makovník, ale v menšom kúsku a bez ťažkého maslového krému.",
+    "ingredients": [
+      [
+        "Mletý mak (nesladený)",
+        "100 g"
+      ],
+      [
+        "Jablko, očistené a nahrubo nastrúhané",
+        "100 g"
+      ],
+      [
+        "Vajcia (bez škrupiny)",
+        "100 g (2 ks)"
+      ],
+      [
+        "Hladká múka",
+        "45 g"
+      ],
+      [
+        "Kryštálový cukor",
+        "35 g"
+      ],
+      [
+        "Biely grécky jogurt 2 %",
+        "70 g"
+      ],
+      [
+        "Jemne nastrúhaná pomarančová kôra",
+        "3 g"
+      ],
+      [
+        "Čerstvá pomarančová šťava",
+        "20 ml"
+      ],
+      [
+        "Prášok do pečiva",
+        "4 g"
+      ],
+      [
+        "Práškový cukor na polevu",
+        "20 g"
+      ],
+      [
+        "Soľ",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 175 °C, horný/dolný ohrev. Štvorcovú formu približne 20 × 20 cm vylož papierom na pečenie tak, aby papier presahoval cez okraje. Jablko nastrúhaj nahrubo; ak pustí veľa šťavy, iba ho zľahka stlač, nevysuš ho úplne.",
+      "Vajcia vyšľahaj s cukrom 2–3 minúty, kým zmes zosvetlie a mierne zväčší objem. Zašľahaj jogurt, pomarančovú kôru a 10 ml pomarančovej šťavy.",
+      "V druhej miske premiešaj mletý mak, múku, prášok do pečiva a soľ. Suchú zmes krátko vmiešaj do mokrej; nakoniec stierkou zapracuj nastrúhané jablko. Cesto bude husté, nie tekuté.",
+      "Cesto rovnomerne rozotri do formy a peč 25–30 minút. Okraje majú byť pevné a špajľa zapichnutá do stredu môže mať pár vlhkých omrviniek, nesmie však niesť surové cesto. Nechaj 15 minút vo forme a potom úplne vychlaď na mriežke.",
+      "Práškový cukor premiešaj so zvyšnou pomarančovou šťavou po kvapkách, aby vznikla hustá, ale roztierateľná poleva. Rozotri ju v naozaj tenkej vrstve na vychladnutý koláč. Po zatuhnutí nakrájaj ostrým nožom na 12 rovnakých štvorčekov."
+    ],
+    "source": "SAVOR · odľahčená vlastná adaptácia makovo-jablkového sviatočného koláča",
+    "sourceUrl": "https://wszystkiegoslodkiego.pl/przepisy/makowce-i-ciasta-z-makiem/makowiec-japonski",
+    "photo": "Wszystkiego Słodkiego · skutočná fotografia makovo-jablkového koláča nakrájaného na štvorce; naša pomarančová poleva je vlastná SAVOR úprava.",
+    "yieldCount": 12,
+    "yieldUnit": "štvorčekov",
+    "portionGrams": 38,
+    "batchWeight": 456,
+    "nutritionStatus": "Odhad na 1 kus z presne uvedených surovín; výsledná hmotnosť závisí od odparenia vody pri pečení.",
+    "nutritionExtras": {
+      "fiber": 2.1,
+      "sugars": 7.2,
+      "saturatedFat": 0.8,
+      "salt": 0.12,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Prepočet gramáží podľa bežných nutričných hodnôt nesladeného mletého maku, vajec, múky, jogurtu a cukru; rozdelené na 12 kusov."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mak, vajcia, lepok a mlieko."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Mak dodá výraznú chuť a jablko s jogurtom udržia striedku vláčnu. Pomarančová kôra je dôležitejšia než veľké množstvo polevy – práve ona spraví chuť sviatočnou.",
+    "difficulty": "Jednoduché",
+    "prepTime": 15,
+    "cookTime": 28,
+    "tips": "Použi nesladený mletý mak, nie hotovú makovú plnku. Koláč neprepeč; po úplnom vychladnutí sa bude krájať čisto. Polevu rob hustú a nanes ju len v tenkej vrstve.",
+    "variations": "Pre výraznejšiu vianočnú chuť pridaj 0,5 g mletej škorice alebo štipku kardamómu. Časť pomarančovej kôry môžeš nahradiť citrónovou.",
+    "storage": "V uzavretej nádobe v chladničke 3 dni. Pred podávaním nechaj 10 minút pri izbovej teplote.",
+    "isPublic": true
+  },
+  {
+    "id": "xmas-pear-cardamom-tartlets",
+    "name": "Hruškové tartaletky s ľahšou mandľovou frangipane a kardamómom",
+    "kcal": 189,
+    "p": 4.7,
+    "c": 22.5,
+    "f": 8.9,
+    "time": 70,
+    "tag": "Špeciálne Vianoce",
+    "cats": [
+      "Sweet Treats",
+      "Christmas",
+      "Baking"
+    ],
+    "course": "Dessert",
+    "method": [
+      "oven"
+    ],
+    "img": "https://www.simply-yummy.de/files/styles/tec_frontend_large/public/images/birnentartelettes_10957.jpg",
+    "desc": "Mini krehké tartaletky s tenkým maslovým základom, jemnou mandľovou náplňou zo skyru a medu a šťavnatými hruškami. Kardamóm im dá elegantnú vianočnú vôňu bez toho, aby prebil ovocie.",
+    "ingredients": [
+      [
+        "Hladká múka",
+        "100 g"
+      ],
+      [
+        "Studené maslo",
+        "32 g"
+      ],
+      [
+        "Práškový cukor do cesta",
+        "18 g"
+      ],
+      [
+        "Vaječný žĺtok",
+        "18 g (1 ks)"
+      ],
+      [
+        "Studená voda",
+        "10 ml"
+      ],
+      [
+        "Mleté mandle",
+        "30 g"
+      ],
+      [
+        "Vajce (bez škrupiny)",
+        "50 g (1 ks)"
+      ],
+      [
+        "Skyr biely",
+        "50 g"
+      ],
+      [
+        "Med",
+        "10 g"
+      ],
+      [
+        "Hruška, očistená",
+        "150 g"
+      ],
+      [
+        "Mletý kardamóm",
+        "1 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "2 ml"
+      ],
+      [
+        "Soľ",
+        "1 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ]
+    ],
+    "steps": [
+      "Múku, práškový cukor a soľ premiešaj. Pridaj studené maslo nakrájané na malé kocky a prstami alebo sekáčikom spracuj na jemnú mrveničku. Pridaj žĺtok a studenú vodu; spoj len dovtedy, kým vznikne kompaktné cesto. Neprepracuj ho.",
+      "Cesto splošti na disk, zabaľ a chlaď 30 minút. Rúru predhrej na 175 °C, horný/dolný ohrev. Priprav 6 formičiek na tartaletky s priemerom približne 8 cm; dno jemne popráš múkou alebo použi nepriľnavé formičky.",
+      "Cesto rozdeľ na 6 rovnakých častí. Každú vyvaľkaj medzi dvoma papiermi na tenký kruh, približne 2–3 mm, a vylož ním formičku. Dno popichaj vidličkou. Daj na 10 minút do mrazničky, aby si korpusy udržali tvar.",
+      "Korpusy predpeč 8 minút. Ak sa dno nafúkne, jemne ho zatlač späť. Medzitým vyšľahaj vajce so skyrom a medom, vmiešaj mleté mandle, kardamóm a vanilku. Hrušku nakrájaj na tenké plátky a premiešaj s citrónovou šťavou.",
+      "Mandľovú náplň rozdeľ medzi predpečené korpusy, približne 30 g do každého. Navrch poukladaj hruškové plátky do vejárika. Vráť do rúry a peč ďalších 15–18 minút, kým okraje zozlatnú a stred náplne sa pri jemnom dotyku už výrazne netrasie.",
+      "Tartaletky nechaj 15 minút chladnúť vo formičkách, potom ich opatrne vyber a nechaj úplne vychladnúť na mriežke. Náplň po vychladnutí spevnie; nevyberaj ich horúce."
+    ],
+    "source": "SAVOR · odľahčená vlastná adaptácia hruškových frangipane tartaletiek",
+    "sourceUrl": "https://www.simply-yummy.de/backen/tartes-pies/birnen-tartelettes",
+    "photo": "Simply Yummy · skutočná fotografia hruškových mandľových tartaletiek; kardamómová verzia a ľahšia náplň sú vlastná SAVOR adaptácia.",
+    "yieldCount": 6,
+    "yieldUnit": "tartaletiek",
+    "portionGrams": 72,
+    "batchWeight": 432,
+    "nutritionStatus": "Odhad na 1 tartaletku z presných gramáží; pri výpočte je započítané celé maslo, mandle, med aj ovocie.",
+    "nutritionExtras": {
+      "fiber": 1.8,
+      "sugars": 8.2,
+      "saturatedFat": 3.2,
+      "salt": 0.15,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Prepočet gramáží podľa bežných nutričných hodnôt múky, masla, mandlí, vajca, skyru, medu a hrušky; rozdelené na 6 kusov."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje lepok, mlieko, vajcia a mandle."
+    },
+    "isMealPrep": false,
+    "isSingleServe": false,
+    "about": "Tenký korpus a menšie množstvo mandlí udržia tartaletky ľahšie, ale stále chutia ako poctivý sviatočný dezert. Skyr zjemní frangipane a hruška zostane hlavnou chuťou.",
+    "difficulty": "Stredné",
+    "prepTime": 35,
+    "cookTime": 25,
+    "tips": "Cesto spracuj čo najmenej a pred pečením ho dobre vychlaď. Hrušky vyber zrelé, ale pevné. Ak sú veľmi šťavnaté, po nakrájaní ich osušíš papierovou utierkou, aby náplň nezostala vodnatá.",
+    "variations": "Pre slávnostnejšiu verziu pridaj do náplne 5 g nasekaných pistácií na vrch; zvýši to energiu približne o 5 kcal na kus. Med môžeš nahradiť rovnakým množstvom javorového sirupu.",
+    "storage": "Najlepšie sú v deň pečenia. V uzavretej nádobe v chladničke vydržia 1–2 dni; pred podávaním ich nechaj krátko povoliť pri izbovej teplote.",
+    "isPublic": true
   }
 ];
