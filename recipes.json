@@ -62901,5 +62901,638 @@
     "yieldUnit": "porcie",
     "tryOnly": false,
     "isPublic": true
+  },
+  {
+    "id": "savor-italian-turkey-meatballs-roasted-pepper",
+    "name": "Talianske morčacie guľky v pečenej paprikovo-paradajkovej omáčke",
+    "kcal": 438,
+    "p": 36.1,
+    "c": 42.9,
+    "f": 12.5,
+    "time": 35,
+    "tag": "Talianske morčacie guľky",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Single Serve",
+      "Italian",
+      "Mediterranean"
+    ],
+    "course": "Main",
+    "method": [
+      "pan"
+    ],
+    "img": "https://www.girlgonegourmet.com/wp-content/uploads/2025/05/Zucchini-Turkey-Meatballs-01.jpg",
+    "desc": "Šťavnaté morčacie guľky so strúhanou cuketou v hustej omáčke z pečenej papriky a paradajok. Podávané s malou porciou ryže a trochou fety.",
+    "ingredients": [
+      [
+        "Morčacie mleté mäso, približne 5 % tuku",
+        "130 g"
+      ],
+      [
+        "Cuketa, najemno nastrúhaná",
+        "50 g"
+      ],
+      [
+        "Vajce, rozšľahané",
+        "12 g"
+      ],
+      [
+        "Strúhanka",
+        "7 g"
+      ],
+      [
+        "Paradajková passata",
+        "100 g"
+      ],
+      [
+        "Pečená červená paprika, odkvapkaná",
+        "70 g"
+      ],
+      [
+        "Cibuľa",
+        "20 g"
+      ],
+      [
+        "Cesnak",
+        "4 g"
+      ],
+      [
+        "Olivový olej",
+        "2 g"
+      ],
+      [
+        "Jazmínová ryža, suchá",
+        "30 g"
+      ],
+      [
+        "Feta",
+        "8 g"
+      ],
+      [
+        "Petržlenová vňať",
+        "3 g"
+      ],
+      [
+        "Sušené oregano",
+        "1 g"
+      ],
+      [
+        "Mletá sladká paprika",
+        "1 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Ryžu prepláchni v sitku, vlož do malého hrnca a zalej približne 60 ml vody. Priveď do varu, prikry a na najnižšom ohni var 10–12 minút. Odstav a nechaj ešte 5 minút prikrytú dôjsť. Voda sa nepočíta do gramáže ryže.",
+      "Cuketu nastrúhaj najemno. Ak je veľmi vodnatá, jemne ju stlač v dlani, ale nevysuš ju úplne. V miske ju zmiešaj s morčacím mäsom, vajcom, strúhankou, oreganom, sladkou paprikou, štipkou soli a korením.",
+      "Zmes rozdeľ na 5–6 menších guliek rovnakej veľkosti. Ruky si môžeš navlhčiť, aby sa mäso nelepilo. Guľky príliš nestláčaj, aby po upečení zostali mäkké.",
+      "Na nepriľnavej panvici rozohrej presne 2 g oleja. Guľky opeč na strednom ohni zo všetkých strán približne 5–6 minút, len aby získali farbu. Ak sa nezmestia, opeč ich v dvoch dávkach bez pridania ďalšieho oleja.",
+      "Medzitým rozmixuj pečenú papriku, passatu, cibuľu a cesnak na hladkú omáčku. Vlej ju ku guľkám, panvicu prikry a na miernom ohni var 8–10 minút. Raz alebo dvakrát guľky opatrne otoč. Morčacie mäso musí byť v strede úplne prepečené; bezpečná vnútorná teplota mletého morčacieho mäsa je 74 °C.",
+      "Odokry panvicu a omáčku nechaj 1–2 minúty zredukovať na hustú konzistenciu. Ochutnaj a dolaď soľou, korením alebo štipkou oregana. Podávaj s odváženou ryžou a rozdrobenou fetou; posyp petržlenovou vňaťou."
+    ],
+    "source": "SAVOR – vlastná odľahčená talianska adaptácia; inšpirácia technikou morčacích guliek a pečenej paprikovo-paradajkovej omáčky z Girl Gone Gourmet.",
+    "sourceUrl": "https://www.girlgonegourmet.com/zucchini-turkey-meatballs/",
+    "photo": "Girl Gone Gourmet / April Anderson – fotografia morčacích guliek v červenej paprikovo-paradajkovej omáčke s ryžou a fetou.",
+    "portionGrams": 390,
+    "batchWeight": 390,
+    "nutritionStatus": "Odhadnuté prepočítanie všetkých uvedených gramáží podľa generických nutričných hodnôt. Ryža je uvedená v suchej hmotnosti; započítaný je celý olej aj feta.",
+    "nutritionExtras": {
+      "fiber": 4.6,
+      "sugars": 9.2,
+      "saturatedFat": 3.9,
+      "salt": 0.7,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet všetkých ingrediencií z gramáže vrátane oleja, strúhanky, suchej ryže a fety; hodnoty sa môžu líšiť podľa značky mletého mäsa, fety a passaty.",
+      "reviewFlags": [
+        "Makrá sú orientačné, nie laboratórne; pri inom percente tuku v morčacom mäse sa zmení energia aj tuk."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje vajce, lepok a mlieko (feta)."
+    },
+    "isMealPrep": true,
+    "isSingleServe": true,
+    "about": "Taliansky ladené morčacie guľky so zeleninou ukrytou priamo v mäse a výraznou omáčkou z pečenej papriky.",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 20,
+    "tips": "Použi morčacie mäso s približne 5 % tuku. Pri tučnejšom mäse sa zvýši kalorická hodnota. Omáčku rozmixuj dohladka, ak chceš jemnú konzistenciu.",
+    "variations": "Namiesto ryže môžeš použiť malé pečené zemiaky; ich hmotnosť a makrá treba prepočítať. Fetu nevynechávaj pri použití tejto fotografie, pretože je na nej viditeľná.",
+    "storage": "V chladničke uchovávaj v uzavretej nádobe do 3 dní. Ryžu skladuj oddelene. Zohrej dôkladne až do horúceho stredu.",
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-spinach-feta-stuffed-chicken-breast",
+    "name": "Plnené kuracie prsia so špenátom, fetou a sušenými paradajkami",
+    "kcal": 402,
+    "p": 39.3,
+    "c": 31.8,
+    "f": 12.5,
+    "time": 30,
+    "tag": "Špenátovo-fetové kuracie prsia",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Single Serve",
+      "Mediterranean",
+      "Greek"
+    ],
+    "course": "Main",
+    "method": [
+      "pan",
+      "oven"
+    ],
+    "img": "https://images.production.immediate.co.uk/volatile/sites/30/2020/08/recipe-image-legacy-id-17864_11-fc5dff7.jpg?quality=90&resize=440%2C400",
+    "desc": "Jemné kuracie prsia naplnené špenátom, fetou a sušenými paradajkami. K tomu malá porcia zemiakov, ktoré sa upečú na tej istej panvici alebo plechu.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "130 g"
+      ],
+      [
+        "Čerstvý baby špenát",
+        "60 g"
+      ],
+      [
+        "Feta",
+        "25 g"
+      ],
+      [
+        "Sušené paradajky, odkvapkané",
+        "10 g"
+      ],
+      [
+        "Zemiaky, surové",
+        "130 g"
+      ],
+      [
+        "Olivový olej",
+        "4 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Sušené oregano",
+        "1 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 200 °C, teplovzdušnú na 190 °C. Zemiaky umy, nakrájaj na malé mesiačiky alebo kocky a osuší papierovou utierkou.",
+      "Špenát vlož na suchú rozohriatu panvicu a krátko ho nechaj zvädnúť. Prelož ho do sitka a jemne vytlač prebytočnú tekutinu, aby náplň nebola vodnatá. Po vychladnutí ho nasekaj.",
+      "Špenát zmiešaj s rozdrobenou fetou, nadrobno nasekanými sušenými paradajkami, pretlačeným cesnakom, oreganom a čiernym korením. Soľ pridávaj opatrne, feta je už slaná.",
+      "Kuracie prsia osuší. Do najhrubšej strany každého kusa opatrne narež hlboké vrecko, ale neprerež mäso úplne. Náplň natlač dovnútra a otvor zaisti špáradlami. Ak je prso tenké, môžeš ho narezať na motýlika a preložiť cez náplň.",
+      "Zemiaky premiešaj s polovicou odváženého oleja, soľou a korením. Rozlož ich na plech vystlaný papierom na pečenie a peč 10 minút.",
+      "Na nepriľnavej panvici rozohrej zvyšný olej. Kuracie prsia krátko opeč z oboch strán, približne 1–2 minúty na stranu, len aby sa zatiahli. Potom ich polož na plech k zemiakom.",
+      "Peč ďalších približne 12–16 minút podľa hrúbky mäsa. Najhrubšia časť kurčaťa aj stred náplne musia dosiahnuť aspoň 74 °C. Po vybratí nechaj mäso 3–4 minúty odpočívať, až potom odstráň špáradlá a krájaj.",
+      "Podávaj s upečenými zemiakmi a šťavou z plechu. Ak sa náplň pri krájaní trochu uvoľní, rozotri ju po mäse – chuť zostane rovnaká."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia; technika plnenia a kombinácia špenátu s fetou podľa BBC Good Food.",
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/spinach-feta-stuffed-chicken",
+    "photo": "BBC Good Food – fotografia rozkrojených kuracích pŕs s viditeľnou špenátovo-fetovou náplňou.",
+    "portionGrams": 330,
+    "batchWeight": 330,
+    "nutritionStatus": "Odhadnuté prepočítanie všetkých ingrediencií podľa generických nutričných hodnôt. Započítané sú 4 g oleja, zemiaky, feta aj sušené paradajky.",
+    "nutritionExtras": {
+      "fiber": 5.4,
+      "sugars": 6.1,
+      "saturatedFat": 4.8,
+      "salt": 1.2,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet surovín podľa gramáže; hodnoty závisia najmä od slanosti a tuku použitej fety a od oleja v sušených paradajkách.",
+      "reviewFlags": [
+        "Pri sušených paradajkách použi odkvapkaný výrobok bez dodatočného oleja alebo započítaj olej z nálevu."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko (feta)."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Kuracie prsia s výraznou stredomorskou náplňou zo špenátu, slanej fety a sladkastých sušených paradajok.",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 15,
+    "tips": "Špenát po zvädnutí dobre vytlač. V opačnom prípade pustí pri pečení vodu a náplň bude vytekať. Použi teplomer, aby sa kuracie prsia nevysušili.",
+    "variations": "Namiesto sušených paradajok môžeš použiť 20 g nasekaných čerstvých cherry paradajok; výsledok bude menej sladký a vodnatejší.",
+    "storage": "V chladničke uchovávaj do 2 dní. Pri ohrievaní prikry a pridaj lyžičku vody, aby sa kurča nevysušilo.",
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-french-tarragon-chicken-mushroom-potatoes",
+    "name": "Francúzske kurča na estragóne s dijonskou omáčkou",
+    "kcal": 449,
+    "p": 43.4,
+    "c": 34.4,
+    "f": 12.7,
+    "time": 35,
+    "tag": "Kurča na estragóne",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Single Serve",
+      "French",
+      "European"
+    ],
+    "course": "Main",
+    "method": [
+      "pan"
+    ],
+    "img": "https://savorthebest.com/wp-content/uploads/2025/02/chicken-in-tarragon-cream-sauce_9137-683x1024.jpg",
+    "desc": "Opečené kuracie prsia v jemnej omáčke z estragónu, dijonskej horčice, bieleho vína a smotany. Podávané s varenými zemiakmi.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "150 g"
+      ],
+      [
+        "Šampiňóny",
+        "100 g"
+      ],
+      [
+        "Šalotka",
+        "25 g"
+      ],
+      [
+        "Smotana na varenie 12 %",
+        "35 ml"
+      ],
+      [
+        "Kurací vývar",
+        "50 ml"
+      ],
+      [
+        "Dijonská horčica",
+        "8 g"
+      ],
+      [
+        "Suché biele víno",
+        "25 ml"
+      ],
+      [
+        "Maslo",
+        "3 g"
+      ],
+      [
+        "Olivový olej",
+        "2 g"
+      ],
+      [
+        "Čerstvý estragón",
+        "3 g"
+      ],
+      [
+        "Zemiaky, surové",
+        "130 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Zemiaky ošúp alebo dôkladne umy, nakrájaj na rovnomerné kúsky a uvar v osolenej vode 12–15 minút domäkka. Sceď ich a nechaj krátko odpariť.",
+      "Kuracie prsia osuší a podľa potreby ich jemne naklep cez potravinovú fóliu, aby mali rovnomernú hrúbku. Osoľ a okoreň z oboch strán.",
+      "Na panvici rozohrej 2 g oleja. Kurča opeč na stredne vyššom ohni približne 3–4 minúty z každej strany podľa hrúbky. Keď dosiahne v strede 74 °C, prelož ho na tanier a voľne prikry.",
+      "Do tej istej panvice pridaj 3 g masla, nadrobno nakrájanú šalotku a šampiňóny. Opekaj 3–4 minúty, kým šampiňóny pustia vodu a začnú zlatnúť. Pridaj cesnak a miešaj asi 20 sekúnd.",
+      "Prilej biele víno a vareškou uvoľni všetky pripečené kúsky zo dna panvice. Nechaj 1–2 minúty mierne redukovať. Alkohol sa nemusí úplne odpariť; ak sa mu chceš vyhnúť, nahraď víno rovnakým množstvom vývaru a dochuť kvapkou citrónu.",
+      "Pridaj vývar a dijonskú horčicu, premiešaj a nechaj 2 minúty prebublávať. Stíš oheň, vlej smotanu a krátko prehrej, aby omáčka zhustla. Prudko ju nevar, aby sa smotana nezrazila.",
+      "Vypni oheň a vmiešaj najemno nasekaný estragón. Vráť kurča aj prípadnú šťavu z taniera do panvice a obaľ ho omáčkou. Podávaj so zemiakmi a šampiňónovou omáčkou."
+    ],
+    "source": "SAVOR – ľahšia domáca adaptácia klasického francúzskeho kurčaťa na estragóne; chuťový základ a technika podľa Savor the Best.",
+    "sourceUrl": "https://savorthebest.com/chicken-in-tarragon-sauce/",
+    "photo": "Savor the Best – fotografia kuracích pŕs s krémovou estragónovou omáčkou; fotografia zobrazuje hotové hlavné jedlo.",
+    "portionGrams": 470,
+    "batchWeight": 470,
+    "nutritionStatus": "Odhadnuté prepočítanie všetkých ingrediencií podľa generických nutričných hodnôt. Započítané sú maslo, olej, smotana, horčica aj víno.",
+    "nutritionExtras": {
+      "fiber": 5.2,
+      "sugars": 7,
+      "saturatedFat": 5.5,
+      "salt": 1,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet uvedených gramáží; energia zahŕňa aj víno. Pri varení sa časť alkoholu odparí, ale nie je možné garantovať jeho úplné odstránenie.",
+      "reviewFlags": [
+        "Makrá sa menia podľa použitého vývaru, smotany a množstva vína, ktoré sa počas redukcie odparí."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko, horčicu a víno; pri vývare skontroluj zloženie."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Elegantné francúzsky ladené kurča s jemnou omáčkou, v ktorej vyniká svieža anízovo-bylinková chuť estragónu.",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 20,
+    "tips": "Estragón pridávaj až po vypnutí ohňa, aby si zachoval vôňu. Omáčku nevar prudko po pridaní smotany.",
+    "variations": "Šampiňóny môžeš vynechať a pridať viac šalotky; v takom prípade sa zmenia makrá. Víno môžeš nahradiť vývarom.",
+    "storage": "Kurča s omáčkou skladuj v uzavretej nádobe do 2 dní. Ohrievaj pomaly na miernom ohni; ak omáčka zhustne, pridaj trochu vody alebo vývaru.",
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-turkey-meatloaf-mozzarella",
+    "name": "Morčací meatloaf s mozzarellovým stredom a paradajkovou glazúrou",
+    "kcal": 412,
+    "p": 45,
+    "c": 21.1,
+    "f": 16.1,
+    "time": 60,
+    "tag": "Morčací meatloaf s mozzarellou",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Meal Prep",
+      "European",
+      "American"
+    ],
+    "course": "Main",
+    "method": [
+      "oven"
+    ],
+    "img": "https://asset.homechef.com/cdn-cgi/image/w%3D75%2Cblur%3D50%2Cq%3D0%2Cf%3Dauto/uploads/meal/plated/21483/646784.001.01Mozzarella-StuffedTurkeyMeatloaf_Ecomm1.jpg",
+    "desc": "Šťavnatý morčací bochník s roztopenou mozzarellou ukrytou v strede, jemnou zeleninou v mäsovej zmesi a paradajkovou glazúrou. Recept je na 2 porcie.",
+    "ingredients": [
+      [
+        "Morčacie mleté mäso, približne 5 % tuku",
+        "300 g"
+      ],
+      [
+        "Mozzarella light alebo klasická mozzarella",
+        "50 g"
+      ],
+      [
+        "Vajce, rozšľahané",
+        "30 g"
+      ],
+      [
+        "Strúhanka",
+        "20 g"
+      ],
+      [
+        "Cuketa, najemno nastrúhaná a vytlačená",
+        "80 g"
+      ],
+      [
+        "Cibuľa, najemno nasekaná",
+        "50 g"
+      ],
+      [
+        "Paradajková passata",
+        "100 g"
+      ],
+      [
+        "Zelené fazuľky",
+        "200 g"
+      ],
+      [
+        "Olivový olej",
+        "4 g"
+      ],
+      [
+        "Cesnak",
+        "4 g"
+      ],
+      [
+        "Dijonská horčica",
+        "10 g"
+      ],
+      [
+        "Sušené oregano",
+        "2 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 190 °C, teplovzdušnú na 180 °C. Menšiu formu na chlieb alebo menší pekáč vylož papierom na pečenie. Cuketu nastrúhaj a pevne vytlač prebytočnú vodu.",
+      "V miske zmiešaj morčacie mäso, vajce, strúhanku, cuketu, cibuľu, polovicu cesnaku, dijonskú horčicu, oregano, soľ a korenie. Premiešaj len dovtedy, kým sa suroviny spoja; príliš dlhé miesenie by vytvorilo hutný bochník.",
+      "Polovicu mäsovej zmesi rozotri do formy a vytvor v strede pozdĺžny plytký žliabok. Mozzarellu nakrájaj na pásiky a ulož ju do žliabku, pričom po bokoch nechaj aspoň 1 cm okraj.",
+      "Zakry syr zvyšnou mäsovou zmesou a dôkladne spoj okraje aj konce. Mozzarella nesmie zostať odkrytá, inak pri pečení vytečie. Povrch vytvaruj do rovnomerného bochníka.",
+      "Passatu zmiešaj so zvyšným cesnakom, štipkou oregana a trochou korenia. Polovicu glazúry natri na vrch bochníka; druhú polovicu odlož na podávanie.",
+      "Peč približne 40–50 minút podľa hrúbky. V najhrubšej časti musí morčacie mäso dosiahnuť aspoň 74 °C. Ak povrch príliš tmavne, voľne ho prikry papierom na pečenie alebo alobalom.",
+      "Kým sa meatloaf dopeká, zelené fazuľky očisti a krátko podus na panvici s 2–3 lyžicami vody. Keď zmäknú, pridaj odvážené 4 g oleja, osoľ a premiešaj. Nepridávaj ďalší tuk.",
+      "Hotový bochník nechaj 8–10 minút odpočívať, aby sa mozzarella pri krájaní neroztiekla. Nakrájaj ho na dve rovnaké porcie, podávaj so zelenými fazuľkami a zvyšnou zohriatou glazúrou."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia; technika plnenia morčacieho meatloafu mozzarellou vychádza z receptu Home Chef.",
+    "sourceUrl": "https://www.homechef.com/meals/mozzarella-stuffed-turkey-meatloaf",
+    "photo": "Home Chef – fotografia rozkrojeného morčacieho meatloafu s viditeľným roztopeným mozzarellovým stredom.",
+    "portionGrams": 360,
+    "batchWeight": 720,
+    "nutritionStatus": "Odhadnuté prepočítanie všetkých ingrediencií na 1 z 2 porcií podľa generických nutričných hodnôt. Započítané sú syr, vajce, strúhanka, olej, glazúra aj zelené fazuľky.",
+    "nutritionExtras": {
+      "fiber": 5.4,
+      "sugars": 7.9,
+      "saturatedFat": 5.9,
+      "salt": 0.6,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Celá dávka obsahuje 300 g morčacieho mäsa, 50 g mozzarelly a všetky uvedené prísady; výsledné hodnoty sú vydelené dvoma rovnakými porciami.",
+      "reviewFlags": [
+        "Použitá mozzarella light môže mať citeľne nižšiu energiu a tuk než klasická mozzarella; makrá sú vypočítané pre klasickú mozzarellu."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko, vajce, lepok a horčicu."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Rodinný morčací bochník, ktorý po rozkrojení odhalí roztopený syrový stred. Dávka vystačí na dve sýte porcie.",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 45,
+    "tips": "Mäso okolo syra dôkladne uzavri. Pred krájaním nechaj bochník odpočívať aspoň 8 minút. Ak používaš mozzarellu light, skontroluj jej výživové údaje a uprav makrá.",
+    "variations": "Do mäsovej zmesi môžeš pridať nasekaný baby špenát, ale najprv ho zvädni a vytlač. Každá zmena surovín ovplyvní makrá.",
+    "storage": "V chladničke skladuj do 3 dní. Porcie ohrievaj prikryté v rúre alebo mikrovlnke, kým stred nebude horúci.",
+    "testStatus": "untested",
+    "yieldCount": 2,
+    "yieldUnit": "porcie",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-mexican-beef-picadillo-stuffed-sweet-potato",
+    "name": "Mexický beef picadillo v plnenom batate",
+    "kcal": 384,
+    "p": 29.2,
+    "c": 42.8,
+    "f": 10.6,
+    "time": 45,
+    "tag": "Beef picadillo batat",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Single Serve",
+      "Mexican",
+      "Latin American"
+    ],
+    "course": "Main",
+    "method": [
+      "oven",
+      "pan"
+    ],
+    "img": "https://assets.epicurious.com/photos/54ad414919925f464b3b2b07/1%3A1/w_2560%2Cc_limit/51203840_cuban-style-beef-picadillo_1x1.jpg",
+    "desc": "Pečený batat naplnený koreneným hovädzím picadillom s paradajkami, olivami, kaparami a malým množstvom hrozienok. Sladko-slaná kombinácia s kubánskym nádychom.",
+    "ingredients": [
+      [
+        "Hovädzie mleté mäso, približne 5 % tuku",
+        "120 g"
+      ],
+      [
+        "Batat, surový",
+        "160 g"
+      ],
+      [
+        "Paradajky, nasekané",
+        "60 g"
+      ],
+      [
+        "Cibuľa",
+        "30 g"
+      ],
+      [
+        "Zelené olivy",
+        "8 g"
+      ],
+      [
+        "Hrozienka",
+        "5 g"
+      ],
+      [
+        "Kapary, odkvapkané",
+        "4 g"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Petržlenová vňať alebo koriander",
+        "3 g"
+      ],
+      [
+        "Mletá rímska rasca",
+        "1 g"
+      ],
+      [
+        "Mletá škorica",
+        "0,3 g"
+      ],
+      [
+        "Údená paprika",
+        "1 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 210 °C. Batat umy, osuší a niekoľkokrát prepichni vidličkou. Polož ho na plech a peč približne 35–45 minút podľa hrúbky, kým sa dá ľahko prepichnúť nožom. Ak chceš skrátiť čas, môžeš ho najprv 4–5 minút predvariť v mikrovlnke a potom dopiecť v rúre.",
+      "Medzitým nakrájaj cibuľu, cesnak, paradajky, olivy a kapary. Hrozienka nasekaj na menšie kúsky, aby sa rovnomerne rozptýlili a v každom súste neboli príliš sladké.",
+      "Na malej panvici rozohrej presne 3 g oleja. Pridaj cibuľu a opekaj 2–3 minúty do zmäknutia. Pridaj cesnak, rímsku rascu, škoricu a údenú papriku; miešaj približne 20 sekúnd, aby sa korenie rozvoňalo.",
+      "Pridaj hovädzie mäso a rozdeľ ho vareškou na malé kúsky. Opekaj 4–5 minút, kým sa zatiahne a stratí ružovú farbu. Ak sa uvoľní veľa tekutiny, nechaj ju odpariť, aby sa mäso restovalo a nie varilo.",
+      "Vmiešaj paradajky, olivy, kapary a hrozienka. Zníž teplotu a nechaj 5–7 minút mierne bublať, kým sa zmes spojí do šťavnatého, ale nie vodnatého ragú. Dochuť čiernym korením a podľa potreby malou štipkou soli.",
+      "Upečený batat pozdĺžne narež, ale nerozdeľ ho úplne. Dužinu vo vnútri jemne roztlač vidličkou, aby vzniklo miesto na náplň. Ak je batat veľmi veľký, odváž si 160 g jedlej časti a zvyšok odlož.",
+      "Naplň batat hovädzím picadillom, posyp petržlenovou vňaťou alebo koriandrom a podávaj ihneď. Mäso musí byť úplne prepečené; pri mletom hovädzom je bezpečná vnútorná teplota 71 °C."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia kubánskeho picadilla; chuťový základ a kombinácia batatu s hovädzím picadillom podľa Epicurious.",
+    "sourceUrl": "https://www.epicurious.com/recipes/food/views/sweet-potatoes-with-cuban-style-beef-picadillo-51203840",
+    "photo": "Epicurious / Christopher Testani – fotografia pečeného batatu plneného hovädzím picadillom s paradajkami a olivami.",
+    "portionGrams": 370,
+    "batchWeight": 370,
+    "nutritionStatus": "Odhadnuté prepočítanie všetkých ingrediencií podľa generických nutričných hodnôt. Započítaný je celý olej, batat, olivy, kapary aj hrozienka.",
+    "nutritionExtras": {
+      "fiber": 6.7,
+      "sugars": 12.5,
+      "saturatedFat": 3,
+      "salt": 0.7,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet všetkých uvedených ingrediencií podľa gramáže; výsledok závisí od skutočného percenta tuku v hovädzom mäse a slanosti olív a kapár.",
+      "reviewFlags": [
+        "Hrozienka sú zámerne len v malom množstve; tradičné recepty môžu používať viac sušeného ovocia a tým mať vyšší obsah cukrov."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Pri bezlepkovej verzii skontroluj zloženie kapár a olív."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Sýty batat plnený voňavým hovädzím picadillom. Olivy a kapary dodávajú slanosť, malé množstvo hrozienok vyvažuje paradajky a korenie.",
+    "difficulty": "Stredné",
+    "prepTime": 10,
+    "cookTime": 35,
+    "tips": "Batat môžeš upiecť vopred. Picadillo pripravuj na dostatočne horúcej panvici a nechaj tekutinu z paradajok zredukovať, aby náplň nebola vodnatá.",
+    "variations": "Pre výraznejšiu kubánsku chuť môžeš pridať trochu limetkovej šťavy a čerstvý koriander. Väčšie množstvo olív alebo hrozienok zmení makrá.",
+    "storage": "Picadillo skladuj oddelene od batatu v chladničke do 3 dní. Batat a náplň zohrej oddelene a spoj až pri podávaní.",
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "tryOnly": false,
+    "isPublic": true
   }
 ]
