@@ -19748,8 +19748,8 @@
     "sourceUrl": "https://dobruchut.aktuality.sk/recept/76560/bryndzove-halusky/",
     "yieldCount": 1,
     "yieldUnit": "porcie",
-    "portionGrams": 318,
-    "batchWeight": 318,
+    "portionGrams": 350,
+    "batchWeight": 350,
     "nutritionStatus": "Orientačný výpočet podľa generických nutričných hodnôt a uvedených gramáží. Najviac sa môže líšiť podľa konkrétnej bryndze a slaniny; skontroluj etikety použitých výrobkov.",
     "photo": "Dobruchut.sk · fotografia tradičných bryndzových halušiek so slaninkou",
     "nutritionExtras": {
@@ -19758,10 +19758,10 @@
       "saturatedFat": 4.1,
       "salt": 1.7,
       "per100g": {
-        "fiber": 1.32,
-        "sugars": 1.92,
-        "saturatedFat": 1.29,
-        "salt": 0.53
+        "fiber": 1.2,
+        "sugars": 1.74,
+        "saturatedFat": 1.17,
+        "salt": 0.49
       },
       "status": "estimated",
       "coverage": 100,
@@ -60289,8 +60289,8 @@
     "sourceUrl": "https://www.prozeny.cz/clanek/babicciny-recepty-skvele-kure-na-paprice-22173",
     "yieldCount": 1,
     "yieldUnit": "porcie",
-    "portionGrams": 506,
-    "batchWeight": 506,
+    "portionGrams": 430,
+    "batchWeight": 430,
     "nutritionStatus": "Orientačný výpočet podľa generických hodnôt potravín. Počítané je 120 g surových kuracích pŕs a 65 g už uvarenej knedle; výsledok závisí od receptúry knedle, jogurtu a smotany.",
     "photo": "ProŽeny.cz · foto Alena Hrbková – kurča na paprike s knedľou",
     "nutritionExtras": {
@@ -60299,10 +60299,10 @@
       "saturatedFat": 3.2,
       "salt": 1.5,
       "per100g": {
-        "fiber": 0.89,
-        "sugars": 1.66,
-        "saturatedFat": 0.63,
-        "salt": 0.3
+        "fiber": 1.05,
+        "sugars": 1.95,
+        "saturatedFat": 0.74,
+        "salt": 0.35
       },
       "status": "estimated",
       "coverage": 100,
@@ -60425,8 +60425,8 @@
     "sourceUrl": "https://www.stobklub.cz/recept/134252/",
     "yieldCount": 1,
     "yieldUnit": "porcie",
-    "portionGrams": 511,
-    "batchWeight": 511,
+    "portionGrams": 410,
+    "batchWeight": 410,
     "nutritionStatus": "Orientačný výpočet podľa generických nutričných hodnôt. Počítané je 95 g surového chudého hovädzieho a 55 g už uvarenej knedle; hodnoty sa líšia podľa kusa mäsa, knedle, jogurtu a smotany.",
     "photo": "STOBklub · používateľská fotografia sviečkovej na smotanovej omáčke",
     "nutritionExtras": {
@@ -60435,10 +60435,10 @@
       "saturatedFat": 5.1,
       "salt": 1.8,
       "per100g": {
-        "fiber": 1.37,
-        "sugars": 3.33,
-        "saturatedFat": 1,
-        "salt": 0.35
+        "fiber": 1.71,
+        "sugars": 4.15,
+        "saturatedFat": 1.24,
+        "salt": 0.44
       },
       "status": "estimated",
       "coverage": 100,
