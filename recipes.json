@@ -63038,10 +63038,10 @@
   {
     "id": "savor-spinach-feta-stuffed-chicken-breast",
     "name": "Plnené kuracie prsia so špenátom, fetou a sušenými paradajkami",
-    "kcal": 402,
-    "p": 39.3,
-    "c": 31.8,
-    "f": 12.5,
+    "kcal": 410,
+    "p": 38.6,
+    "c": 26.9,
+    "f": 15.7,
     "time": 30,
     "tag": "Špenátovo-fetové kuracie prsia",
     "cats": [
@@ -63058,7 +63058,7 @@
       "oven"
     ],
     "img": "https://images.production.immediate.co.uk/volatile/sites/30/2020/08/recipe-image-legacy-id-17864_11-fc5dff7.jpg?quality=90&resize=440%2C400",
-    "desc": "Jemné kuracie prsia naplnené špenátom, fetou a sušenými paradajkami. K tomu malá porcia zemiakov, ktoré sa upečú na tej istej panvici alebo plechu.",
+    "desc": "Jemné kuracie prsia naplnené špenátom, fetou a opraženými píniovými orieškami. K tomu malá porcia pečených zemiakov.",
     "ingredients": [
       [
         "Kuracie prsia, surové",
@@ -63073,8 +63073,8 @@
         "25 g"
       ],
       [
-        "Sušené paradajky, odkvapkané",
-        "10 g"
+        "Píniové oriešky",
+        "5 g"
       ],
       [
         "Zemiaky, surové",
@@ -63104,7 +63104,7 @@
     "steps": [
       "Rúru predhrej na 200 °C, teplovzdušnú na 190 °C. Zemiaky umy, nakrájaj na malé mesiačiky alebo kocky a osuší papierovou utierkou.",
       "Špenát vlož na suchú rozohriatu panvicu a krátko ho nechaj zvädnúť. Prelož ho do sitka a jemne vytlač prebytočnú tekutinu, aby náplň nebola vodnatá. Po vychladnutí ho nasekaj.",
-      "Špenát zmiešaj s rozdrobenou fetou, nadrobno nasekanými sušenými paradajkami, pretlačeným cesnakom, oreganom a čiernym korením. Soľ pridávaj opatrne, feta je už slaná.",
+      "Špenát zmiešaj s rozdrobenou fetou, jemne nasekaným cesnakom, oreganom a čiernym korením. Píniové oriešky krátko nasucho opraž na malej panvici a vmiešaj do náplne. Soľ pridávaj opatrne, feta je už slaná.",
       "Kuracie prsia osuší. Do najhrubšej strany každého kusa opatrne narež hlboké vrecko, ale neprerež mäso úplne. Náplň natlač dovnútra a otvor zaisti špáradlami. Ak je prso tenké, môžeš ho narezať na motýlika a preložiť cez náplň.",
       "Zemiaky premiešaj s polovicou odváženého oleja, soľou a korením. Rozlož ich na plech vystlaný papierom na pečenie a peč 10 minút.",
       "Na nepriľnavej panvici rozohrej zvyšný olej. Kuracie prsia krátko opeč z oboch strán, približne 1–2 minúty na stranu, len aby sa zatiahli. Potom ich polož na plech k zemiakom.",
@@ -63118,16 +63118,16 @@
     "batchWeight": 330,
     "nutritionStatus": "Odhadnuté prepočítanie všetkých ingrediencií podľa generických nutričných hodnôt. Započítané sú 4 g oleja, zemiaky, feta aj sušené paradajky.",
     "nutritionExtras": {
-      "fiber": 5.4,
-      "sugars": 6.1,
-      "saturatedFat": 4.8,
-      "salt": 1.2,
+      "fiber": 4.4,
+      "sugars": 2.5,
+      "saturatedFat": 5.1,
+      "salt": 1,
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Súčet surovín podľa gramáže; hodnoty závisia najmä od slanosti a tuku použitej fety a od oleja v sušených paradajkách.",
+      "method": "Súčet všetkých ingrediencií podľa gramáže; hodnoty závisia najmä od slanosti a tuku použitej fety.",
       "reviewFlags": [
-        "Pri sušených paradajkách použi odkvapkaný výrobok bez dodatočného oleja alebo započítaj olej z nálevu."
+        "Započítané sú 4 g oleja a 5 g píniových orieškov."
       ]
     },
     "dietaryFlags": {
@@ -63142,8 +63142,8 @@
     "difficulty": "Stredné",
     "prepTime": 15,
     "cookTime": 15,
-    "tips": "Špenát po zvädnutí dobre vytlač. V opačnom prípade pustí pri pečení vodu a náplň bude vytekať. Použi teplomer, aby sa kuracie prsia nevysušili.",
-    "variations": "Namiesto sušených paradajok môžeš použiť 20 g nasekaných čerstvých cherry paradajok; výsledok bude menej sladký a vodnatejší.",
+    "tips": "Špenát po zvädnutí dobre vytlač. V opačnom prípade pustí pri pečení vodu a náplň bude vytekať. Píniové oriešky krátko nasucho opraž, aby zvýraznili chuť.",
+    "variations": "Píniové oriešky môžeš vynechať, ale zmení sa kalorická hodnota aj textúra.",
     "storage": "V chladničke uchovávaj do 2 dní. Pri ohrievaní prikry a pridaj lyžičku vody, aby sa kurča nevysušilo.",
     "testStatus": "untested",
     "yieldCount": 1,
@@ -63154,10 +63154,10 @@
   {
     "id": "savor-french-tarragon-chicken-mushroom-potatoes",
     "name": "Francúzske kurča na estragóne s dijonskou omáčkou",
-    "kcal": 449,
-    "p": 43.4,
-    "c": 34.4,
-    "f": 12.7,
+    "kcal": 434,
+    "p": 41,
+    "c": 32.6,
+    "f": 12.5,
     "time": 35,
     "tag": "Kurča na estragóne",
     "cats": [
@@ -63173,15 +63173,11 @@
       "pan"
     ],
     "img": "https://savorthebest.com/wp-content/uploads/2025/02/chicken-in-tarragon-cream-sauce_9137-683x1024.jpg",
-    "desc": "Opečené kuracie prsia v jemnej omáčke z estragónu, dijonskej horčice, bieleho vína a smotany. Podávané s varenými zemiakmi.",
+    "desc": "Opečené kuracie prsia v jemnej omáčke z estragónu, dijonskej horčice, bieleho vína a smotany. Podávané s varenými zemiakmi a sviežim listovým šalátom.",
     "ingredients": [
       [
         "Kuracie prsia, surové",
         "150 g"
-      ],
-      [
-        "Šampiňóny",
-        "100 g"
       ],
       [
         "Šalotka",
@@ -63224,6 +63220,10 @@
         "3 g"
       ],
       [
+        "Zmiešaný listový šalát",
+        "50 g"
+      ],
+      [
         "Soľ a čierne korenie",
         "podľa chuti"
       ]
@@ -63232,20 +63232,20 @@
       "Zemiaky ošúp alebo dôkladne umy, nakrájaj na rovnomerné kúsky a uvar v osolenej vode 12–15 minút domäkka. Sceď ich a nechaj krátko odpariť.",
       "Kuracie prsia osuší a podľa potreby ich jemne naklep cez potravinovú fóliu, aby mali rovnomernú hrúbku. Osoľ a okoreň z oboch strán.",
       "Na panvici rozohrej 2 g oleja. Kurča opeč na stredne vyššom ohni približne 3–4 minúty z každej strany podľa hrúbky. Keď dosiahne v strede 74 °C, prelož ho na tanier a voľne prikry.",
-      "Do tej istej panvice pridaj 3 g masla, nadrobno nakrájanú šalotku a šampiňóny. Opekaj 3–4 minúty, kým šampiňóny pustia vodu a začnú zlatnúť. Pridaj cesnak a miešaj asi 20 sekúnd.",
+      "Do tej istej panvice pridaj 3 g masla a nadrobno nakrájanú šalotku. Opekaj 2–3 minúty do zmäknutia. Pridaj cesnak a miešaj asi 20 sekúnd.",
       "Prilej biele víno a vareškou uvoľni všetky pripečené kúsky zo dna panvice. Nechaj 1–2 minúty mierne redukovať. Alkohol sa nemusí úplne odpariť; ak sa mu chceš vyhnúť, nahraď víno rovnakým množstvom vývaru a dochuť kvapkou citrónu.",
       "Pridaj vývar a dijonskú horčicu, premiešaj a nechaj 2 minúty prebublávať. Stíš oheň, vlej smotanu a krátko prehrej, aby omáčka zhustla. Prudko ju nevar, aby sa smotana nezrazila.",
-      "Vypni oheň a vmiešaj najemno nasekaný estragón. Vráť kurča aj prípadnú šťavu z taniera do panvice a obaľ ho omáčkou. Podávaj so zemiakmi a šampiňónovou omáčkou."
+      "Vypni oheň a vmiešaj najemno nasekaný estragón. Vráť kurča aj prípadnú šťavu z taniera do panvice a obaľ ho omáčkou. Podávaj s uvarenými zemiakmi a čerstvým listovým šalátom."
     ],
     "source": "SAVOR – ľahšia domáca adaptácia klasického francúzskeho kurčaťa na estragóne; chuťový základ a technika podľa Savor the Best.",
     "sourceUrl": "https://savorthebest.com/chicken-in-tarragon-sauce/",
     "photo": "Savor the Best – fotografia kuracích pŕs s krémovou estragónovou omáčkou; fotografia zobrazuje hotové hlavné jedlo.",
-    "portionGrams": 470,
-    "batchWeight": 470,
+    "portionGrams": 430,
+    "batchWeight": 430,
     "nutritionStatus": "Odhadnuté prepočítanie všetkých ingrediencií podľa generických nutričných hodnôt. Započítané sú maslo, olej, smotana, horčica aj víno.",
     "nutritionExtras": {
-      "fiber": 5.2,
-      "sugars": 7,
+      "fiber": 4.8,
+      "sugars": 5.7,
       "saturatedFat": 5.5,
       "salt": 1,
       "status": "estimated",
@@ -63407,12 +63407,12 @@
   {
     "id": "savor-mexican-beef-picadillo-stuffed-sweet-potato",
     "name": "Mexický beef picadillo v plnenom batate",
-    "kcal": 384,
-    "p": 29.2,
-    "c": 42.8,
-    "f": 10.6,
+    "kcal": 434,
+    "p": 35.5,
+    "c": 45,
+    "f": 12.2,
     "time": 45,
-    "tag": "Beef picadillo batat",
+    "tag": "Mexický beef picadillo",
     "cats": [
       "Lunch",
       "Dinner",
@@ -63426,8 +63426,8 @@
       "oven",
       "pan"
     ],
-    "img": "https://assets.epicurious.com/photos/54ad414919925f464b3b2b07/1%3A1/w_2560%2Cc_limit/51203840_cuban-style-beef-picadillo_1x1.jpg",
-    "desc": "Pečený batat naplnený koreneným hovädzím picadillom s paradajkami, olivami, kaparami a malým množstvom hrozienok. Sladko-slaná kombinácia s kubánskym nádychom.",
+    "img": "https://thefoodolic.com/wp-content/uploads/2023/03/Mexican-stuffed-sweet-potato.jpg",
+    "desc": "Pečený batat naplnený koreneným hovädzím picadillom s paradajkami, čiernou fazuľou a chipotle. Navrchu je trochu gréckeho jogurtu, syra a čerstvého koriandra.",
     "ingredients": [
       [
         "Hovädzie mleté mäso, približne 5 % tuku",
@@ -63446,16 +63446,12 @@
         "30 g"
       ],
       [
-        "Zelené olivy",
-        "8 g"
+        "Čierna fazuľa, varená a odkvapkaná",
+        "20 g"
       ],
       [
-        "Hrozienka",
+        "Paradajkový pretlak",
         "5 g"
-      ],
-      [
-        "Kapary, odkvapkané",
-        "4 g"
       ],
       [
         "Olivový olej",
@@ -63466,7 +63462,19 @@
         "3 g"
       ],
       [
-        "Petržlenová vňať alebo koriander",
+        "Grécky jogurt 0 %",
+        "25 g"
+      ],
+      [
+        "Čedar",
+        "8 g"
+      ],
+      [
+        "Baby špenát",
+        "20 g"
+      ],
+      [
+        "Čerstvý koriander",
         "3 g"
       ],
       [
@@ -63474,12 +63482,16 @@
         "1 g"
       ],
       [
-        "Mletá škorica",
-        "0,3 g"
+        "Chilli prášok",
+        "1 g"
       ],
       [
         "Údená paprika",
         "1 g"
+      ],
+      [
+        "Sušené oregano",
+        "0,5 g"
       ],
       [
         "Soľ a čierne korenie",
@@ -63488,30 +63500,30 @@
     ],
     "steps": [
       "Rúru predhrej na 210 °C. Batat umy, osuší a niekoľkokrát prepichni vidličkou. Polož ho na plech a peč približne 35–45 minút podľa hrúbky, kým sa dá ľahko prepichnúť nožom. Ak chceš skrátiť čas, môžeš ho najprv 4–5 minút predvariť v mikrovlnke a potom dopiecť v rúre.",
-      "Medzitým nakrájaj cibuľu, cesnak, paradajky, olivy a kapary. Hrozienka nasekaj na menšie kúsky, aby sa rovnomerne rozptýlili a v každom súste neboli príliš sladké.",
-      "Na malej panvici rozohrej presne 3 g oleja. Pridaj cibuľu a opekaj 2–3 minúty do zmäknutia. Pridaj cesnak, rímsku rascu, škoricu a údenú papriku; miešaj približne 20 sekúnd, aby sa korenie rozvoňalo.",
+      "Medzitým nakrájaj cibuľu, cesnak a paradajky. Fazuľu prepláchni a dôkladne odkvapkaj. Koriander nasekaj a jogurt nechaj zatiaľ vychladený.",
+      "Na malej panvici rozohrej presne 3 g oleja. Pridaj cibuľu a opekaj 2–3 minúty do zmäknutia. Pridaj cesnak, rímsku rascu, chilli, údenú papriku a oregano; miešaj približne 20 sekúnd, aby sa korenie rozvoňalo.",
       "Pridaj hovädzie mäso a rozdeľ ho vareškou na malé kúsky. Opekaj 4–5 minút, kým sa zatiahne a stratí ružovú farbu. Ak sa uvoľní veľa tekutiny, nechaj ju odpariť, aby sa mäso restovalo a nie varilo.",
-      "Vmiešaj paradajky, olivy, kapary a hrozienka. Zníž teplotu a nechaj 5–7 minút mierne bublať, kým sa zmes spojí do šťavnatého, ale nie vodnatého ragú. Dochuť čiernym korením a podľa potreby malou štipkou soli.",
+      "Vmiešaj paradajky, paradajkový pretlak a fazuľu. Zníž teplotu a nechaj 5–7 minút mierne bublať, kým sa zmes spojí do šťavnatého, ale nie vodnatého ragú. Dochuť soľou a čiernym korením.",
       "Upečený batat pozdĺžne narež, ale nerozdeľ ho úplne. Dužinu vo vnútri jemne roztlač vidličkou, aby vzniklo miesto na náplň. Ak je batat veľmi veľký, odváž si 160 g jedlej časti a zvyšok odlož.",
-      "Naplň batat hovädzím picadillom, posyp petržlenovou vňaťou alebo koriandrom a podávaj ihneď. Mäso musí byť úplne prepečené; pri mletom hovädzom je bezpečná vnútorná teplota 71 °C."
+      "Naplň batat hovädzím picadillom. Navrch daj baby špenát, grécky jogurt, nastrúhaný čedar a koriander. Podávaj ihneď. Mleté hovädzie musí byť úplne prepečené; bezpečná vnútorná teplota je 71 °C."
     ],
-    "source": "SAVOR – odľahčená vlastná adaptácia kubánskeho picadilla; chuťový základ a kombinácia batatu s hovädzím picadillom podľa Epicurious.",
-    "sourceUrl": "https://www.epicurious.com/recipes/food/views/sweet-potatoes-with-cuban-style-beef-picadillo-51203840",
-    "photo": "Epicurious / Christopher Testani – fotografia pečeného batatu plneného hovädzím picadillom s paradajkami a olivami.",
-    "portionGrams": 370,
-    "batchWeight": 370,
+    "source": "SAVOR – odľahčená vlastná mexická adaptácia; technika plneného batatu a mexické korenie podľa The FoodOlic.",
+    "sourceUrl": "https://thefoodolic.com/2023/03/27/mexican-stuffed-sweet-potato/",
+    "photo": "The FoodOlic / Marie Breton – fotografia mexického plneného batatu s mäsovou náplňou, čerstvou zeleninou, syrom a jogurtovým toppingom.",
+    "portionGrams": 410,
+    "batchWeight": 410,
     "nutritionStatus": "Odhadnuté prepočítanie všetkých ingrediencií podľa generických nutričných hodnôt. Započítaný je celý olej, batat, olivy, kapary aj hrozienka.",
     "nutritionExtras": {
-      "fiber": 6.7,
-      "sugars": 12.5,
-      "saturatedFat": 3,
-      "salt": 0.7,
+      "fiber": 8.1,
+      "sugars": 11.1,
+      "saturatedFat": 4.6,
+      "salt": 0.4,
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Súčet všetkých uvedených ingrediencií podľa gramáže; výsledok závisí od skutočného percenta tuku v hovädzom mäse a slanosti olív a kapár.",
+      "method": "Súčet všetkých uvedených ingrediencií podľa gramáže; výsledok závisí od skutočného percenta tuku v hovädzom mäse a konkrétneho gréckeho jogurtu.",
       "reviewFlags": [
-        "Hrozienka sú zámerne len v malom množstve; tradičné recepty môžu používať viac sušeného ovocia a tým mať vyšší obsah cukrov."
+        "Započítaný je celý olej, batat, fazuľa, jogurt aj čedar."
       ]
     },
     "dietaryFlags": {
@@ -63522,7 +63534,7 @@
     },
     "isMealPrep": false,
     "isSingleServe": true,
-    "about": "Sýty batat plnený voňavým hovädzím picadillom. Olivy a kapary dodávajú slanosť, malé množstvo hrozienok vyvažuje paradajky a korenie.",
+    "about": "Mexický batat plnený voňavým hovädzím picadillom s paradajkami, čiernou fazuľou a chipotle; navrchu svieži jogurt a koriander.",
     "difficulty": "Stredné",
     "prepTime": 10,
     "cookTime": 35,
