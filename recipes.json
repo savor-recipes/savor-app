@@ -65591,5 +65591,388 @@
     "yieldUnit": "roliek",
     "portionServings": 2,
     "isPublic": true
+  },
+  {
+    "id": "savor-spinach-ricotta-focaccia-pockets-light",
+    "name": "Špenátovo-ricottové focaccia pockets",
+    "kcal": 302,
+    "p": 15.5,
+    "c": 45.8,
+    "f": 5.8,
+    "time": 105,
+    "tag": "Focaccia pockets",
+    "cats": [
+      "Snack",
+      "Lunch",
+      "Vegetarian",
+      "Italian",
+      "Baking"
+    ],
+    "course": "Lunch",
+    "method": [
+      "oven"
+    ],
+    "img": "https://www.kingarthurbaking.com/sites/default/files/styles/featured_image_sm/public/2022-07/Cheese-Herb-Stuffed-Focaccia-22-3_04_2.jpg?itok=SVW8X9Yj",
+    "desc": "Mäkké malé focaccia taštičky s vláčnym špenátovo-ricottovým stredom, mozzarellou a parmezánom. Cesto je kysnuté, jemne olivové a po upečení zostáva mäkké. Jedna porcia sú 2 pockets.",
+    "ingredients": [
+      [
+        "Pšeničná múka hladká",
+        "220 g"
+      ],
+      [
+        "Skyr natural",
+        "85 g"
+      ],
+      [
+        "Voda vlažná",
+        "75 g"
+      ],
+      [
+        "Sušené droždie",
+        "4 g"
+      ],
+      [
+        "Cukor",
+        "3 g"
+      ],
+      [
+        "Olivový olej",
+        "6 g"
+      ],
+      [
+        "Soľ",
+        "3 g"
+      ],
+      [
+        "Špenát čerstvý",
+        "80 g"
+      ],
+      [
+        "Ricotta light",
+        "75 g"
+      ],
+      [
+        "Mozzarella light, nízkovlhkostná",
+        "60 g"
+      ],
+      [
+        "Parmezán",
+        "8 g"
+      ],
+      [
+        "Cesnak",
+        "4 g"
+      ],
+      [
+        "Čierne korenie",
+        "0,5 g"
+      ],
+      [
+        "Muškátový oriešok",
+        "0,2 g"
+      ]
+    ],
+    "steps": [
+      "Múku zmiešaj so soľou. V samostatnej miske rozmiešaj droždie a cukor vo vlažnej vode a nechaj 5–8 minút aktivovať.",
+      "Pridaj skyr a olivový olej, potom tekutú zmes vlej k múke. Mies 8–10 minút, kým vznikne mäkké, pružné cesto. Ak je veľmi suché, pridaj po lyžičkách trochu vody; cesto má byť mäkké, nie tuhé.",
+      "Cesto vlož do misy, prikry a nechaj kysnúť približne 50–60 minút, kým viditeľne zväčší objem.",
+      "Špenát krátko podus na suchej panvici, kým zvädne. Nechaj vychladnúť a dôkladne z neho vytlač prebytočnú tekutinu. Toto je dôležité, aby plnka nepremočila cesto.",
+      "Špenát nasekaj a premiešaj s ricottou, nastrúhanou mozzarellou, parmezánom, pretlačeným cesnakom, korením a muškátovým orieškom.",
+      "Vykysnuté cesto rozdeľ na 8 rovnakých častí. Každú roztlač na kruh s priemerom približne 10–11 cm. Do stredu daj rovnomerne rozdelenú plnku, okraje prelož cez seba a dôkladne stlač. Spoj otoč nadol.",
+      "Taštičky poukladaj na plech s papierom na pečenie. Prikry a nechaj ešte 15–20 minút podkysnúť. Rúru predhrej na 200 °C.",
+      "Vrchnú časť jemne potri vodou alebo trochou mlieka (ďalšie množstvo nie je potrebné, ak použiješ len vodu). Peč 16–20 minút dozlatista. Pred rozkrojením nechaj 5 minút odpočinúť, aby sa plnka ustálila."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia plnenej focaccie inšpirovaná King Arthur Baking.",
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/cheese-stuffed-focaccia-recipe",
+    "photo": "King Arthur Baking – fotografia syrovo-bylinkovej plnenej focaccie; zobrazuje rovnaký typ kysnutého syrového pečiva, nie presne malé špenátovo-ricottové taštičky. Práva na opätovné použitie fotografie nie sú potvrdené.",
+    "portionGrams": 155,
+    "batchWeight": 620,
+    "nutritionStatus": "Odhad podľa generických nutričných hodnôt; 1 porcia = 2 z 8 pockets.",
+    "nutritionExtras": {
+      "fiber": 2.2,
+      "sugars": 2.4,
+      "saturatedFat": 2.6,
+      "salt": 1,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet odhadovaných hodnôt všetkých surovín vydelený 4 porciami po dvoch taštičkách.",
+      "reviewFlags": [
+        "Hodnoty sa môžu líšiť podľa konkrétnej ricotty, skyru a mozzarelly.",
+        "Hmotnosť porcie je odhad po upečení, nie odvážený výsledok testu."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a lepok."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Malé kysnuté focaccia taštičky s krémovou špenátovo-ricottovou plnkou a roztopeným syrom.",
+    "difficulty": "Stredne náročné",
+    "prepTime": 25,
+    "cookTime": 20,
+    "tips": "Špenát musí byť po podusení dobre vyžmýkaný. Plnku nedávaj až k okrajom a spoje naozaj pevne uzavri; inak sa počas pečenia otvoria. Cesto má byť mäkké a mierne pružné.",
+    "variations": "Do plnky môžeš pridať sušené paradajky alebo bazalku. Podávaj s paradajkovým dipom; dip treba započítať samostatne.",
+    "storage": "V uzavretej nádobe v chladničke do 2 dní. Zohrej 4–6 minút v rúre alebo air fryeri pri 160 °C. Upečené pockets možno zamraziť.",
+    "testStatus": "untested",
+    "yieldCount": 8,
+    "yieldUnit": "pockets",
+    "portionServings": 2,
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-cheese-stuffed-pretzel-bites-light",
+    "name": "Cheese-stuffed pretzel bites",
+    "kcal": 294,
+    "p": 12.3,
+    "c": 47.6,
+    "f": 5.4,
+    "time": 90,
+    "tag": "Pretzel bites",
+    "cats": [
+      "Snack",
+      "Side dish",
+      "Vegetarian",
+      "Baking"
+    ],
+    "course": "Snack",
+    "method": [
+      "oven"
+    ],
+    "img": "https://spicedblog.com/wp-content/uploads/2019/08/Cheesy-Stuffed-Pretzel-Bites2-600x400.jpg",
+    "desc": "Mäkké, žuvacie praclíkové guľôčky s roztopenou syrovou náplňou a jemne maslovým povrchom. Typická praclíková chuť vznikne krátkym kúpeľom v jedlej sóde. Jedna porcia sú 4 malé kúsky.",
+    "ingredients": [
+      [
+        "Pšeničná múka hladká",
+        "240 g"
+      ],
+      [
+        "Voda vlažná",
+        "145 g"
+      ],
+      [
+        "Sušené droždie",
+        "4 g"
+      ],
+      [
+        "Trstinový cukor",
+        "4 g"
+      ],
+      [
+        "Olivový olej",
+        "4 g"
+      ],
+      [
+        "Soľ",
+        "3 g"
+      ],
+      [
+        "Mozzarella light, nízkovlhkostná",
+        "65 g"
+      ],
+      [
+        "Čedar light",
+        "25 g"
+      ],
+      [
+        "Jedlá sóda na kúpeľ",
+        "25 g"
+      ],
+      [
+        "Voda na kúpeľ",
+        "1,5 l"
+      ],
+      [
+        "Maslo",
+        "5 g"
+      ],
+      [
+        "Hrubozrnná soľ na posyp",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Múku, droždie, cukor a soľ premiešaj vo veľkej mise. Pridaj vlažnú vodu a olivový olej a vypracuj hladké, pevnejšie cesto. Mies približne 7–8 minút.",
+      "Cesto prikry a nechaj kysnúť 35–45 minút. Nemusí zdvojnásobiť objem, ale má byť viditeľne nadýchanejšie.",
+      "Mozzarellu a čedar nastrúhaj najemno a premiešaj. Syrovú zmes rozdeľ na 16 rovnakých malých porcií. Ak je mozzarella vlhká, najprv ju osušíš papierovou utierkou.",
+      "Cesto rozdeľ na 16 rovnakých kúskov. Každý roztlač na malý kruh, do stredu vlož syrovú porciu a okraje dôkladne spoj. Vytvaruj guľôčku so spojom naspodku.",
+      "Rúru predhrej na 210 °C. V hrnci zohrej 1,5 litra vody takmer k varu, odstav a opatrne v nej rozpusti jedlú sódu. Použi dostatočne veľký hrniec a sódu prisypávaj postupne, pretože môže peniť.",
+      "Každú guľôčku ponor do sódového kúpeľa približne na 15–20 sekúnd, potom ju vyber dierovanou naberačkou a nechaj odkvapkať. Dlhé máčanie by mohlo zanechať príliš výraznú sódovú chuť.",
+      "Guľôčky ukladaj na plech s papierom na pečenie. Na vrchu každej urob malý plytký zárez, posyp trochou hrubozrnnej soli a nechaj 5 minút postáť.",
+      "Peč 12–15 minút dozlatista. Ak sa syr začne objavovať v drobných škárach, je to v poriadku; pri otvorených spojoch by však mohol vytiecť celý.",
+      "Maslo rozpusti a ešte teplé kúsky ním veľmi jemne potri. Nechaj 3–4 minúty vychladnúť, aby sa syrový stred trochu ustálil. Jedna porcia sú 4 kúsky."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia syrom plnených pretzel bites podľa Spiced Blog.",
+    "sourceUrl": "https://spicedblog.com/cheesy-stuffed-pretzel-bites/",
+    "photo": "Spiced Blog – fotografia syrom plnených pretzel bites v liatinovej panvici; zodpovedá tvaru aj syrovej náplni. Práva na opätovné použitie fotografie nie sú potvrdené.",
+    "portionGrams": 112,
+    "batchWeight": 448,
+    "nutritionStatus": "Odhad podľa generických nutričných hodnôt; 1 porcia = 4 zo 16 kúskov.",
+    "nutritionExtras": {
+      "fiber": 1.9,
+      "sugars": 1.4,
+      "saturatedFat": 2.6,
+      "salt": 1.1,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet odhadovaných hodnôt múky, syrov, oleja a masla vydelený 4 porciami po štyroch kusoch; sódový kúpeľ má zanedbateľný energetický príspevok.",
+      "reviewFlags": [
+        "Obsah tuku a bielkovín závisí od zvoleného light syra.",
+        "Hmotnosť porcie je odhad po upečení."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a lepok."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Mäkké praclíkové guľôčky so syrovým stredom a typickou tmavšou kôrkou zo sódového kúpeľa.",
+    "difficulty": "Stredne náročné",
+    "prepTime": 25,
+    "cookTime": 15,
+    "tips": "Použi nízkovlhkostnú mozzarellu a spoje dôkladne uzavri. Sódový kúpeľ nechaj len krátky, približne 15–20 sekúnd na kus. Najlepšie chutia teplé, keď je syr ešte mäkký.",
+    "variations": "Do syra môžeš pridať štipku údenej papriky alebo sušeného cesnaku. Podávaj s horčicovým dipom, ktorý nie je započítaný v makrách.",
+    "storage": "Najlepšie sú v deň prípravy. V uzavretej nádobe vydržia v chladničke 2 dni; pred podávaním ich krátko zohrej v rúre alebo air fryeri.",
+    "testStatus": "untested",
+    "yieldCount": 16,
+    "yieldUnit": "kúskov",
+    "portionServings": 4,
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-soft-onion-cheese-buns-light",
+    "name": "Mäkké cibuľovo-syrové buns",
+    "kcal": 306,
+    "p": 14.4,
+    "c": 48,
+    "f": 5.8,
+    "time": 110,
+    "tag": "Onion cheese buns",
+    "cats": [
+      "Snack",
+      "Side dish",
+      "Vegetarian",
+      "Baking"
+    ],
+    "course": "Snack",
+    "method": [
+      "oven"
+    ],
+    "img": "https://d3d7exujemgi7m.cloudfront.net/upload/recipe/2024/04/6625fb5a90b90.JPG",
+    "desc": "Mäkké malé kysnuté žemličky plnené pomaly opečenou cibuľkou, jemným krémovým syrom a roztopeným syrom navrchu. Vláčne, výrazné a vhodné k polievke aj ako samostatný snack. Jedna porcia sú 2 buns.",
+    "ingredients": [
+      [
+        "Pšeničná múka hladká",
+        "220 g"
+      ],
+      [
+        "Skyr natural",
+        "80 g"
+      ],
+      [
+        "Mlieko polotučné",
+        "60 g"
+      ],
+      [
+        "Sušené droždie",
+        "4 g"
+      ],
+      [
+        "Cukor",
+        "4 g"
+      ],
+      [
+        "Olivový olej",
+        "5 g"
+      ],
+      [
+        "Soľ",
+        "3 g"
+      ],
+      [
+        "Cibuľa žltá",
+        "100 g"
+      ],
+      [
+        "Syr light, dobre taviteľný",
+        "60 g"
+      ],
+      [
+        "Krémový syr light",
+        "35 g"
+      ],
+      [
+        "Parmezán",
+        "5 g"
+      ],
+      [
+        "Čierne korenie",
+        "0,5 g"
+      ],
+      [
+        "Tymián sušený",
+        "0,5 g"
+      ]
+    ],
+    "steps": [
+      "Cibuľu nakrájaj nadrobno. Na nepriľnavej panvici ju pomaly opeč na miernom ohni s lyžicou vody, kým zmäkne a zosladne, približne 10–12 minút. Ak sa začne prichytávať, pridaj ďalšiu lyžicu vody. Nechaj úplne vychladnúť.",
+      "Múku zmiešaj so soľou. Droždie a cukor rozmiešaj vo vlažnom mlieku a nechaj 5–8 minút aktivovať.",
+      "K múke pridaj skyr, olivový olej a drožďové mlieko. Vypracuj mäkké, hladké cesto a mies 8–10 minút. Prikry a nechaj kysnúť 50–60 minút, kým zväčší objem.",
+      "Vychladnutú cibuľu premiešaj s krémovým syrom, čiernym korením a tymianom. Taviteľný syr nastrúhaj a odlož bokom na plnenie a posypanie.",
+      "Vykysnuté cesto rozdeľ na 8 rovnakých kúskov. Každý roztlač na kruh, do stredu daj cibuľovo-krémovú zmes a časť nastrúhaného syra. Okraje dôkladne spoj a vytvaruj žemličku so spojom naspodku.",
+      "Žemličky poukladaj na plech s papierom na pečenie, prikry a nechaj podkysnúť 15–20 minút. Rúru predhrej na 190 °C.",
+      "Na vrch rozdeľ zvyšný nastrúhaný syr a parmezán. Peč 16–19 minút, kým sú žemličky zlatisté a prepečené.",
+      "Po upečení nechaj aspoň 5 minút odpočívať. Podávaj teplé, keď je náplň ešte krémová. Jedna porcia sú 2 žemličky."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia cibuľovo-syrových buns inšpirovaná Waitrose a tradičnými cheese & onion rolls.",
+    "sourceUrl": "https://www.waitrose.com/ecom/recipe/cheese-and-onion-buns",
+    "photo": "Tomiz – fotografia malých cibuľovo-syrových žemličiek s roztopeným syrom; zodpovedá typu pečiva a povrchovej úprave. Plnka v SAVOR verzii je odlišná. Práva na opätovné použitie fotografie nie sú potvrdené.",
+    "portionGrams": 150,
+    "batchWeight": 600,
+    "nutritionStatus": "Odhad podľa generických nutričných hodnôt; 1 porcia = 2 z 8 buns.",
+    "nutritionExtras": {
+      "fiber": 2.2,
+      "sugars": 4.2,
+      "saturatedFat": 2.7,
+      "salt": 1,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet odhadovaných hodnôt cesta, cibule a syrovej náplne vydelený 4 porciami po dvoch žemličkách.",
+      "reviewFlags": [
+        "Nutričné hodnoty sa líšia podľa značky light syra a krémového syra.",
+        "Hmotnosť porcie je odhad po upečení."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a lepok."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Mäkké kysnuté žemličky s jemne sladkou cibuľou, krémovým syrom a zlatistou syrovou vrstvou.",
+    "difficulty": "Stredne náročné",
+    "prepTime": 25,
+    "cookTime": 20,
+    "tips": "Cibuľu nechaj pred plnením úplne vychladnúť, inak zmäkčí cesto a môže spôsobiť jeho roztrhnutie. Plnku dávkuj rovnomerne a okraje dobre uzavri. Cibuľu opeč pomaly, aby bola sladká, nie spálená.",
+    "variations": "Pre výraznejšiu chuť pridaj do plnky trochu dijonskej horčice alebo nasekanú pažítku. Podávaj k paradajkovej alebo zeleninovej polievke.",
+    "storage": "V uzavretej nádobe v chladničke do 2 dní. Pred podávaním zohrej 4–5 minút v rúre alebo air fryeri. Možno zamraziť po vychladnutí.",
+    "testStatus": "untested",
+    "yieldCount": 8,
+    "yieldUnit": "žemličiek",
+    "portionServings": 2,
+    "tryOnly": false,
+    "isPublic": true
   }
 ]
