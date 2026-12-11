@@ -61926,8 +61926,8 @@
     "tips": "Ak je pistáciová pasta hustá, krátko ju zohrej medzi prstami alebo vo vodnom kúpeli.",
     "variations": "Maliny môžeš nahradiť černicami; pistáciovú pastu nevynechávaj.",
     "storage": "Najlepšie chutí čerstvé. Vychladnutú porciu skladuj zakrytú v chladničke do 2 dní.",
-    "tryOnly": true,
-    "isPublic": false,
+    "tryOnly": false,
+    "isPublic": true,
     "testStatus": "untested"
   },
   {
@@ -62035,8 +62035,8 @@
     "tips": "Matchu vždy preosej a najprv rozmiešaj v malom množstve tekutiny, aby nevznikli hrudky.",
     "variations": "Použi kvalitnú matchu; množstvo nezvyšuj prudko, aby výsledok nebol trpký.",
     "storage": "Najlepšie čerstvé. Vychladnutú porciu skladuj zakrytú v chladničke do 2 dní; krém pridaj až pri podávaní.",
-    "tryOnly": true,
-    "isPublic": false,
+    "tryOnly": false,
+    "isPublic": true,
     "testStatus": "untested"
   },
   {
@@ -62158,8 +62158,8 @@
     "tips": "Lososa pred opekaním dobre osušíš a panvicu nepreplňuj, inak sa začne dusiť. Ryžu vždy váž v suchom stave.",
     "variations": "Ak chceš jemnejšiu omáčku, zníž srirachu na 2 g a pridaj 2 g vody navyše.",
     "storage": "Ryžu, lososa a zeleninu skladuj oddelene v chladničke najviac 1 deň; dresing pridaj až pred podávaním. Lososa dôkladne tepelne uprav.",
-    "tryOnly": true,
-    "isPublic": false,
+    "tryOnly": false,
+    "isPublic": true,
     "testStatus": "untested"
   }
 ]
