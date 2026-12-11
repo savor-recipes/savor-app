@@ -19687,104 +19687,99 @@
   {
     "id": "savor-light-bryndzove-halusky",
     "name": "Odľahčené bryndzové halušky s chrumkavou morčacou šunkou",
-    "kcal": 388,
-    "p": 23.1,
-    "c": 52.3,
-    "f": 9.1,
+    "kcal": 365,
+    "p": 20,
+    "c": 52,
+    "f": 8,
     "time": 30,
-    "tag": "Naše klasiky",
+    "tag": "Traditional Slovak",
     "cats": [
-      "Naše klasiky",
-      "Obed",
-      "Hlavné jedlá",
-      "Tradičné",
+      "Traditional Slovak",
+      "Creative Meals",
+      "Everyday Food",
+      "Lunch",
       "High Protein"
     ],
-    "img": "https://eu.tastescdn.net/thumbor/HL0G0nJ1Uuv-nnU8f9ums8Tdcz4%3D/1050x1050/filters%3Aquality%2865%29%3Abrightness%282%29%3Acontrast%282%29%3Argb%282%2C-2%2C0%29%3Asharpen%280.2%2C0.2%2Ctrue%29/sk/recipe/XfXeHDn7omD5I6E02RSG/a85d9496abbb937014b6cd87ab31b9.jpeg",
-    "desc": "Domáce zemiakové halušky s výrazným krémom z pravej ovčej bryndze a skyru, doplnené trochou chrumkavej slaninky. Kalórie sa znižujú pomerom zemiakov a múky a krémovou zmesou, nie vynechaním typickej chuti.",
+    "img": "https://menucka.sk/img/photo_of_carte/stefankabypulitzer/Cestoviny_halusky.jpg",
+    "desc": "Slovenská klasika v menšej, ale plnohodnotnej porcii: zemiakové halušky, výrazná bryndza zjemnená skyrom a chrumkavá morčacia šunka namiesto veľkej dávky slaniny.",
     "ingredients": [
       [
         "Zemiaky, očistené",
         "150 g"
       ],
       [
-        "Polohrubá múka",
-        "28 g"
-      ],
-      [
-        "Ovčia bryndza",
+        "Hladká alebo polohrubá múka",
         "30 g"
       ],
       [
+        "Bryndza",
+        "25 g"
+      ],
+      [
         "Skyr biely",
-        "100 g"
+        "60 g"
       ],
       [
-        "Údená slanina",
-        "5 g"
+        "Morčacia šunka",
+        "25 g"
       ],
       [
-        "Pažítka",
+        "Jarná cibuľka alebo pažítka",
         "5 g"
       ],
       [
         "Soľ",
         "podľa chuti"
-      ],
-      [
-        "Voda z varenia halušiek",
-        "20–30 ml"
       ]
     ],
     "steps": [
-      "Vo veľkom hrnci priveď do varu dostatok vody a osoľ ju. Zemiaky ošúp a najemno nastrúhaj. Ak pustia veľa vody, nechaj ich chvíľu postáť a zlej iba prebytočnú tekutinu; usadený škrob vráť k zemiakom.",
-      "K zemiakom postupne zapracuj 28 g polohrubej múky a štipku soli. Cesto má byť husté, lepkavé a má pomaly padať z lyžice. Nepridávaj múku automaticky navyše; ak je cesto príliš riedke, nechaj ho krátko postáť, aby zemiaky pustili škrob.",
-      "Cesto pretlač cez haluškovač do mierne vriacej osolenej vody. Jemne premiešaj, aby sa halušky neprichytili ku dnu. Keď vyplávajú, povar ich ešte 1–2 minúty. Vyber ich dierovanou naberačkou a nechaj krátko odkvapkať; neoplachuj ich.",
-      "Slaninu nakrájaj na drobné kocky a pomaly opeč na suchej nepriľnavej panvici. Vyškvar ju do chrumkava a odlož na papierovú utierku; výpek do jedla nepridávaj.",
-      "Bryndzu najprv rozmiešaj s dvoma lyžicami skyru. Postupne vmiešaj zvyšný skyr a 20–30 ml horúcej vody z halušiek. Vznikne hustý krém, v ktorom bude bryndza stále chuťovo výrazná.",
-      "Horúce halušky premiešaj s bryndzovým krémom mimo prudkého ohňa. Ak je krém príliš hustý, pridaj ešte lyžicu vody z varenia. Navrch rozdeľ slaninku a pažítku a podávaj ihneď."
+      "Zemiaky najemno nastrúhaj, jemne osoľ a postupne vmiešaj múku. Cesto má byť husté, ale stále mäkké.",
+      "Cez haluškovač pretlač cesto do vriacej osolenej vody. Keď halušky vyplávajú, povar ich ešte približne 1 minútu a sceď.",
+      "Bryndzu rozmiešaj so skyrom a 2–3 lyžicami horúcej vody z halušiek na hladký krém.",
+      "Morčaciu šunku nakrájaj na malé kúsky a nasucho opeč dochrumkava.",
+      "Halušky premiešaj s bryndzovým krémom, posyp šunkou a pažítkou. Podávaj hneď."
     ],
-    "source": "SAVOR – ľahšia domáca adaptácia tradičných bryndzových halušiek",
-    "sourceUrl": "https://www.tastelist.sk/recept/domace-bryndzove-halusky-ktore-si-zamilujete/XfXeHDn7omD5I6E02RSG",
+    "source": "SAVOR ľahšia adaptácia tradičných bryndzových halušiek",
+    "sourceUrl": "https://slovakia.travel/bryndzove-halusky",
     "yieldCount": 1,
     "yieldUnit": "porcie",
-    "portionGrams": 350,
-    "batchWeight": 350,
-    "nutritionStatus": "Orientačný výpočet podľa generických nutričných hodnôt a uvedených gramáží. Najviac sa môže líšiť podľa konkrétnej bryndze a slaniny; skontroluj etikety použitých výrobkov.",
-    "photo": "Tastelist.sk · fotografia bryndzových halušiek so slaninkou a pažítkou",
+    "portionGrams": 330,
+    "batchWeight": 330,
+    "nutritionStatus": "Orientačný odhad podľa gramáží; závisí od obsahu tuku a zloženia bryndze, skyru a morčacej šunky.",
+    "photo": "Štefánka by Pulitzer · bryndzové halušky",
     "nutritionExtras": {
-      "fiber": 4.2,
-      "sugars": 6.1,
-      "saturatedFat": 4.1,
-      "salt": 1.7,
+      "fiber": 4.69,
+      "sugars": 5.81,
+      "saturatedFat": 3.65,
+      "salt": 1.28,
       "per100g": {
-        "fiber": 1.2,
-        "sugars": 1.74,
-        "saturatedFat": 1.17,
-        "salt": 0.49
+        "fiber": 1.42,
+        "sugars": 1.76,
+        "saturatedFat": 1.11,
+        "salt": 0.39
       },
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Orientačný výpočet pre 150 g zemiakov, 28 g múky, 30 g bryndze, 100 g skyru a 5 g slaniny. Hodnoty bryndze a slaniny sa líšia podľa výrobcu.",
+      "method": "Orientačný výpočet z gramáží a generických hodnôt surovín. Vývar, omáčky, značky a nepresné množstvá môžu výsledok ovplyvniť.",
       "reviewFlags": []
     },
     "dietaryFlags": {
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Obsahuje ovčiu bryndzu a údenú slaninu; skontroluj etiketu konkrétnych výrobkov."
+      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
     },
     "isMealPrep": false,
     "isSingleServe": true,
-    "about": "Zemiakové halušky s výrazným krémom z pravej ovčej bryndze a skyru, doplnené chrumkavou slaninkou. Skyr zväčší objem krému a pridá bielkoviny, pričom bryndza zostáva hlavnou chuťou.",
+    "about": "Slovenská klasika v menšej, ale plnohodnotnej porcii: zemiakové halušky, výrazná bryndza zjemnená skyrom a chrumkavá morčacia šunka namiesto veľkej dávky slaniny.",
     "difficulty": "Stredné",
-    "cookTime": 5,
-    "prepTime": 25,
-    "timeSplitStatus": "odhad podľa jednotlivých krokov",
-    "tips": "Múku zapracuj postupne a nepridávaj ju zbytočne navyše. Bryndzu rozmiešaj najprv s malou časťou skyru, aby vznikol hladký krém. Halušky po uvarení neoplachuj.",
-    "variations": "Ak chceš výraznejšiu bryndzovú chuť, môžeš použiť 35 g bryndze a 95 g skyru; výsledné kcal a tuky sa mierne zvýšia. Slaninku opekaj nasucho a výpek nepridávaj.",
-    "storage": "Najlepšie sú čerstvé. Zvyšok rýchlo schlaď, uzavri a skladuj v chladničke najviac 1 deň. Pri ohrievaní pridaj lyžicu vody a zohrievaj pomaly."
+    "cookTime": 1,
+    "prepTime": 29,
+    "timeSplitStatus": "odhad rozdelený podľa času uvedeného v postupe",
+    "tips": "Panvicu alebo rúru dobre predhrej, suroviny neprepĺňaj a mäso po tepelnej úprave nechaj krátko odpočinúť.",
+    "variations": "Podľa chuti môžeš použiť inú chudú bielkovinovú surovinu; pri zámene mäsa za tofu alebo strukoviny uprav čas tepelnej úpravy.",
+    "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote."
   },
   {
     "id": "savor-slovak-holubky",
