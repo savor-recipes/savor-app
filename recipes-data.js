@@ -60631,5 +60631,261 @@ window.SAVOR_RECIPE_DATA = [
     "yieldUnit": "porcie",
     "tryOnly": false,
     "isPublic": true
+  },
+  {
+    "id": "savor-kuraci-paprikas-domaca-knedla",
+    "name": "Kurací paprikáš s krémovou jogurtovo-smotanovou omáčkou a knedľou",
+    "kcal": 374,
+    "p": 39.4,
+    "c": 36.3,
+    "f": 8.1,
+    "time": 40,
+    "tag": "Naše klasiky",
+    "cats": [
+      "Naše klasiky",
+      "Obed",
+      "Hlavné jedlá",
+      "Tradičné",
+      "High Protein"
+    ],
+    "img": "https://d50-a.sdn.cz/d_50/c_img_QN_1/2hkDY/kure-omacka-paprika-knedlik-kure-na-paprice-slepice-na-paprice.jpeg?fl=cro%2C280%2C0%2C2664%2C1998%7Cres%2C1200%2C%2C1%7Cjpg%2C80%2C%2C1",
+    "desc": "Kurací paprikáš s poriadnou porciou mäsa, hustou paprikovou omáčkou a domácou žemľovou knedľou. Menšie množstvo kyslej smotany sa spojí s gréckym jogurtom; chuť aj krémovosť zostanú, pričom porcia a príloha sú primerane nastavené na kalorický cieľ SAVOR.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "120 g"
+      ],
+      [
+        "Cibuľa",
+        "45 g"
+      ],
+      [
+        "Červená paprika",
+        "70 g"
+      ],
+      [
+        "Olej",
+        "2 g"
+      ],
+      [
+        "Sladká mletá paprika",
+        "3 g"
+      ],
+      [
+        "Paradajkový pretlak",
+        "8 g"
+      ],
+      [
+        "Kurací vývar",
+        "130 ml"
+      ],
+      [
+        "Kyslá smotana 10 %",
+        "10 g"
+      ],
+      [
+        "Grécky jogurt 2 %",
+        "50 g"
+      ],
+      [
+        "Hladká múka",
+        "3 g"
+      ],
+      [
+        "Domáca žemľová knedľa, uvarená",
+        "65 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Kuracie prsia osušíš, nakrájaj na rovnomerné kúsky a osoľ. Cibuľu nakrájaj nadrobno a červenú papriku na menšie kocky.",
+      "V nepriľnavej panvici alebo menšom hrnci rozohrej 2 g oleja. Mäso krátko opeč z oboch strán, aby získalo farbu, potom ho vyber na tanier.",
+      "Do hrnca pridaj cibuľu a papriku. Restuj 5–7 minút na miernom ohni; ak sa prichytávajú, podlej lyžicou vývaru. Zelenina má zmäknúť a vytvoriť základ omáčky.",
+      "Hrniec odstav z ohňa, vmiešaj sladkú papriku a paradajkový pretlak a hneď podlej časťou vývaru, aby paprika nezhorkla. Pridaj zvyšný vývar a vlož späť mäso aj šťavu z taniera.",
+      "Prikry a duste na miernom ohni približne 8–12 minút podľa veľkosti kúskov, kým mäso dosiahne v strede aspoň 74 °C. Mäso vyber, aby sa pri dokončovaní omáčky nevysušilo.",
+      "Zeleninový základ rozmixuj do hladka. Múku rozmiešaj v troche studenej vody, vlej do omáčky a za stáleho miešania povar aspoň 3 minúty. Ak chceš rustikálnejšiu omáčku, rozmixuj len polovicu zeleniny.",
+      "Kyslú smotanu a grécky jogurt premiešaj v miske. Pridaj 2–3 lyžice horúcej omáčky, premiešaj a až potom zmes vlej do hrnca. Už len jemne prehrievaj, prudko nevar, aby sa jogurt nezrazil.",
+      "Vlož mäso späť do omáčky a nechaj krátko prehriať. Ochutnaj, dolaď soľou a korením. Knedľu nakrájaj na plátky a zohrej nad parou. Podávaj mäso s celou porciou omáčky a knedľou."
+    ],
+    "source": "SAVOR – ľahšia domáca adaptácia kuracieho paprikáša; inšpirácia tradičným slovenským a českým postupom",
+    "sourceUrl": "https://www.prozeny.cz/clanek/babicciny-recepty-skvele-kure-na-paprice-22173",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 430,
+    "batchWeight": 430,
+    "nutritionStatus": "Orientačný výpočet podľa generických hodnôt potravín. Počítané je 120 g surových kuracích pŕs a 65 g už uvarenej knedle; výsledok závisí od receptúry knedle, jogurtu a smotany.",
+    "photo": "ProŽeny.cz · foto Alena Hrbková – kurča na paprike s knedľou",
+    "nutritionExtras": {
+      "fiber": 4.5,
+      "sugars": 8.4,
+      "saturatedFat": 3.2,
+      "salt": 1.5,
+      "per100g": {
+        "fiber": 1.05,
+        "sugars": 1.95,
+        "saturatedFat": 0.74,
+        "salt": 0.35
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet pre 120 g kuracích pŕs, 65 g uvarenej knedle, 50 g gréckeho jogurtu, 10 g kyslej smotany a zeleninový základ.",
+      "reviewFlags": []
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje kuracie mäso, mliečne výrobky, vajce a pšeničnú múku v knedli."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Kuracie mäso v hustej paprikovej omáčke z cibule a červenej papriky, zjemnenej kyslou smotanou a gréckym jogurtom. Podáva sa s domácou žemľovou knedľou.",
+    "difficulty": "Stredné",
+    "cookTime": 20,
+    "prepTime": 20,
+    "timeSplitStatus": "odhad podľa jednotlivých krokov",
+    "tips": "Paprikovú koreninu pridaj mimo priameho ohňa a hneď podlej. Jogurt temperuj horúcou omáčkou a po jeho pridaní už omáčku prudko nevar. Omáčku zahusťuje aj rozmixovaná cibuľa s paprikou.",
+    "variations": "Pre plnšiu chuť môžeš použiť kuracie stehno bez kože; výsledné kcal a tuky sa zvýšia. Ak chceš viac bielkovín, nahraď grécky jogurt rovnakým množstvom skyru a uprav dochutenie.",
+    "storage": "Omáčku s mäsom skladuj v uzavretej nádobe v chladničke najviac 2 dni. Knedľu skladuj oddelene. Pri ohrievaní pridaj trochu vody a prehrievaj pomaly."
+  },
+  {
+    "id": "savor-svieckova-domaca-knedla",
+    "name": "Sviečková na smotane s koreňovou zeleninou, jogurtom a knedľou",
+    "kcal": 395,
+    "p": 30.4,
+    "c": 42.2,
+    "f": 11.6,
+    "time": 180,
+    "tag": "Naše klasiky",
+    "cats": [
+      "Naše klasiky",
+      "Obed",
+      "Hlavné jedlá",
+      "Tradičné",
+      "High Protein"
+    ],
+    "img": "https://www.czechspecials.cz/getattachment/085f2903-5b22-486e-913d-fd7eeb72cac0/Kopie-souboru-svickova.jpg?ext=.jpg&lang=cs-CZ",
+    "desc": "Sviečková s chudým hovädzím, bohatou koreňovou zeleninovou omáčkou a domácou žemľovou knedľou. Omáčku zahustí rozmixovaná zelenina, zjemní ju menšie množstvo smotany a gréckeho jogurtu; porcia je nastavená tak, aby sa zmestila do kalorického cieľa.",
+    "ingredients": [
+      [
+        "Chudé hovädzie zadné, surové",
+        "95 g"
+      ],
+      [
+        "Mrkva",
+        "65 g"
+      ],
+      [
+        "Zeler buľvový",
+        "35 g"
+      ],
+      [
+        "Petržlenový koreň",
+        "40 g"
+      ],
+      [
+        "Cibuľa",
+        "25 g"
+      ],
+      [
+        "Olej",
+        "2 g"
+      ],
+      [
+        "Dijonská horčica",
+        "5 g"
+      ],
+      [
+        "Hovädzí vývar",
+        "130 ml"
+      ],
+      [
+        "Smotana na varenie 10 %",
+        "10 ml"
+      ],
+      [
+        "Grécky jogurt 2 %",
+        "40 g"
+      ],
+      [
+        "Hladká múka",
+        "3 g"
+      ],
+      [
+        "Cukor",
+        "1 g"
+      ],
+      [
+        "Domáca žemľová knedľa, uvarená",
+        "55 g"
+      ],
+      [
+        "Brusnicový džem",
+        "5 g"
+      ],
+      [
+        "Bobkový list, nové korenie, celé čierne korenie, soľ",
+        "podľa chuti"
+      ],
+      [
+        "Citrónová šťava a ocot",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Hovädzie mäso osušíš, očisti od blán a osoľ. Mrkvu, zeler, petržlen a cibuľu očisti a nakrájaj na menšie kúsky. Celé koreniny vlož do čajového sitka alebo gázy, aby sa dali pred mixovaním ľahko vybrať.",
+      "V menšom hrnci s hrubším dnom rozohrej olej a mäso opeč zo všetkých strán dohneda. Mäso vyber bokom.",
+      "Do hrnca vlož koreňovú zeleninu a cibuľu. Restuj približne 5–7 minút, podľa potreby podlej trochou vývaru. Vmiešaj horčicu, vráť mäso, pridaj vývar a celé koreniny.",
+      "Prikry a pomaly duste na veľmi miernom ohni približne 2–2,5 hodiny, podľa kusa mäsa. Mäso občas otoč a podľa potreby podlej vodou. Hotové je, keď sa dá ľahko prepichnúť vidličkou.",
+      "Mäso vyber a voľne prikry. Odstráň bobkový list a celé koreniny. Zeleninu s výpekom rozmixuj do úplne hladkej omáčky. Zelenina dodá omáčke objem a prirodzenú hustotu.",
+      "Múku rozmiešaj v troche studenej vody a vmiešaj do omáčky. Na miernom ohni povar aspoň 3 minúty. Pridaj smotanu a cukor. Grécky jogurt najprv temperuj niekoľkými lyžicami horúcej omáčky a až potom ho vmiešaj do hrnca.",
+      "Omáčku už len jemne prehrievaj, prudko ju nevar. Dochucuj citrónovou šťavou a octom po malých dávkach, aby bola jemne sladkokyslá. Ak je príliš hustá, pridaj trochu vývaru.",
+      "Mäso nakrájaj naprieč vláknami na plátky a vlož späť do omáčky, aby sa prehrialo. Knedľu nakrájaj a zohrej nad parou. Podávaj s omáčkou a 5 g brusnicového džemu."
+    ],
+    "source": "SAVOR – ľahšia domáca adaptácia českej sviečkovej; inšpirácia tradičným postupom s koreňovou zeleninou a domácou knedľou",
+    "sourceUrl": "https://www.czechspecials.cz/recepty/hlavni-jidla/hovezi-maso/svickova-na-smetane",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 410,
+    "batchWeight": 410,
+    "nutritionStatus": "Orientačný výpočet podľa generických nutričných hodnôt. Počítané je 95 g surového chudého hovädzieho a 55 g už uvarenej knedle; hodnoty sa líšia podľa kusa mäsa, knedle, jogurtu a smotany.",
+    "photo": "CzechSpecials.cz · sviečková s hovädzím mäsom, smotanovou omáčkou, knedľou a brusnicami",
+    "nutritionExtras": {
+      "fiber": 7,
+      "sugars": 17,
+      "saturatedFat": 5.1,
+      "salt": 1.8,
+      "per100g": {
+        "fiber": 1.71,
+        "sugars": 4.15,
+        "saturatedFat": 1.24,
+        "salt": 0.44
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet pre 95 g chudého hovädzieho, 55 g uvarenej knedle, koreňovú zeleninu, 10 ml smotany a 40 g gréckeho jogurtu.",
+      "reviewFlags": []
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje hovädzie mäso, mliečne výrobky a pšeničnú múku v knedli."
+    },
+    "isMealPrep": true,
+    "isSingleServe": true,
+    "about": "Chudé hovädzie pomaly dusené s koreňovou zeleninou, ktorá sa rozmixuje na hladkú, jemne sladkokyslú omáčku. Smotana a grécky jogurt dodajú krémovosť; podáva sa s domácou knedľou a brusnicami.",
+    "difficulty": "Stredné",
+    "cookTime": 145,
+    "prepTime": 35,
+    "timeSplitStatus": "odhad podľa jednotlivých krokov",
+    "tips": "Omáčku zahusťuj najmä koreňovou zeleninou. Koreniny pred mixovaním vyber. Jogurt temperuj a po jeho pridaní omáčku prudko nevar. Mäso krájaj naprieč vláknami.",
+    "variations": "Pre výraznejšiu smotanovú chuť môžeš zvýšiť smotanu na 15 ml a znížiť jogurt na 35 g; kalórie mierne stúpnu. Brusnicový džem odváž, pretože jeho energetická hodnota sa medzi značkami líši.",
+    "storage": "Mäso a omáčku skladuj spolu v uzavretej nádobe v chladničke najviac 2 dni. Knedľu skladuj oddelene. Omáčku pri ohrievaní zrieď trochou vody alebo vývaru."
   }
 ];
