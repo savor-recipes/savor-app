@@ -59673,8 +59673,8 @@ window.SAVOR_RECIPE_DATA = [
     "portionGrams": 205,
     "batchWeight": 205,
     "source": "SAVOR · vlastná odľahčená úprava",
-    "sourceUrl": "https://www.tastefrance.com/de/rezepte",
-    "photo": "Taste France Magazine · fotografia zemiakových rösti s bylinkovým dipom; vizuálna referencia, dip v recepte SAVOR je zo skyru.",
+    "sourceUrl": "https://www.tastefrance.com/de/rezepte/kartoffel-kaese-roesti-mit-kraeuterquark",
+    "photo": "Taste France Magazine / veggielicious · fotografia zemiakovo-syrových rösti s bylinkovým tvarohom; vizuálna referencia, v recepte SAVOR je ľahší skyr dip.",
     "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží a generických hodnôt surovín; presná hodnota závisí najmä od druhu zemiakov a skyru.",
     "nutritionExtras": {
       "fiber": 2.5,
