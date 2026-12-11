@@ -60887,5 +60887,117 @@ window.SAVOR_RECIPE_DATA = [
     "tips": "Omáčku zahusťuj najmä koreňovou zeleninou. Koreniny pred mixovaním vyber. Jogurt temperuj a po jeho pridaní omáčku prudko nevar. Mäso krájaj naprieč vláknami.",
     "variations": "Pre výraznejšiu smotanovú chuť môžeš zvýšiť smotanu na 15 ml a znížiť jogurt na 35 g; kalórie mierne stúpnu. Brusnicový džem odváž, pretože jeho energetická hodnota sa medzi značkami líši.",
     "storage": "Mäso a omáčku skladuj spolu v uzavretej nádobe v chladničke najviac 2 dni. Knedľu skladuj oddelene. Omáčku pri ohrievaní zrieď trochou vody alebo vývaru."
+  },
+  {
+    "id": "savor-vanilkove-tvarohovo-cottage-wafle",
+    "name": "Vanilkové tvarohovo-cottage wafle s jahodami",
+    "kcal": 242,
+    "p": 25.9,
+    "c": 24.2,
+    "f": 5.2,
+    "time": 20,
+    "tag": "Wafle",
+    "cats": [
+      "Breakfast",
+      "High Protein",
+      "Single Serve",
+      "Sweet"
+    ],
+    "course": "Breakfast",
+    "method": [
+      "waffle-maker"
+    ],
+    "img": "https://cdn2.egglandsbest.com/assets/images/recipes/_recipeImage/Cottage-cheese-protein-waffles.jpg",
+    "desc": "Mäkké voňavé wafle z cottage syra, jemného tvarohu a ovsených vločiek, doplnené jahodami a lyžicou skyru. Bez proteínového prášku; sladkosť a vanilková chuť zostávajú jemné.",
+    "ingredients": [
+      [
+        "Cottage cheese light",
+        "80 g"
+      ],
+      [
+        "Jemný nízkotučný tvaroh",
+        "50 g"
+      ],
+      [
+        "Vaječný bielok",
+        "30 g"
+      ],
+      [
+        "Ovsená múka",
+        "20 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "2 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "2 ml"
+      ],
+      [
+        "Sladidlo podľa chuti",
+        "podľa chuti"
+      ],
+      [
+        "Jahody",
+        "80 g"
+      ],
+      [
+        "Skyr natural",
+        "30 g"
+      ],
+      [
+        "Olej na potretie vaflovača",
+        "1 g"
+      ],
+      [
+        "Soľ",
+        "malá štipka"
+      ]
+    ],
+    "steps": [
+      "Vaflovač zapni a nechaj ho úplne predhriať podľa návodu výrobcu. Odváž si presne 1 g oleja a rozotri ho po platniach tenkou vrstvou; celé množstvo je započítané v nutričných hodnotách.",
+      "V miske rozmixuj cottage cheese, tvaroh a bielok do hladka. Ak chceš jemnejšiu štruktúru bez kúskov cottage syra, použi tyčový mixér.",
+      "Primiešaj ovsenú múku, prášok do pečiva, vanilkový extrakt, štipku soli a sladidlo. Cesto nechaj 3–4 minúty postáť, aby ovsená múka nasiakla tekutinu. Má byť husté, ale stále roztierateľné; ak je príliš tuhé, pridaj 1–2 čajové lyžičky vody, ktoré nie sú nutrične významné.",
+      "Do predhriateho vaflovača daj cesto a rozotri ho tak, aby pokrylo plochu bez preplnenia okrajov. Peč podľa výkonu prístroja približne 4–6 minút. Prvých pár minút vaflovač neotváraj, aby sa wafle neroztrhli.",
+      "Keď sú wafle zlatisté a povrch je pevný, opatrne ich vyber a nechaj 1 minútu odpočívať na mriežke. Na mriežke sa spodok nezaparí a zostane pevnejší.",
+      "Jahody očisti a nakrájaj. Skyr premiešaj s kvapkou vanilky alebo sladidla a podávaj ho na wafliach spolu s jahodami."
+    ],
+    "source": "SAVOR · vlastná ľahšia adaptácia cottage-cheese waffles podľa Eggland’s Best; upravené bez proteínového prášku a s tvarohom.",
+    "sourceUrl": "https://www.egglandsbest.com/recipes/cottage-cheese-protein-waffles",
+    "photo": "Eggland’s Best · fotografia cottage-cheese waffles s čerstvými jahodami a čučoriedkami; zodpovedá typu cesta aj ovocnému servírovaniu.",
+    "portionGrams": 270,
+    "batchWeight": 270,
+    "nutritionStatus": "Orientačný výpočet podľa generických hodnôt použitých surovín. Počíta sa 1 g oleja na potretie vaflovača; konkrétne cottage, tvaroh a skyr môžu výsledok mierne zmeniť.",
+    "nutritionExtras": {
+      "fiber": 2.8,
+      "sugars": 8.4,
+      "saturatedFat": 1.5,
+      "salt": 0.5,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhadovaný súčet 80 g cottage cheese light, 50 g nízkotučného tvarohu, 30 g bielka, 20 g ovsenej múky, 80 g jahôd, 30 g skyru a 1 g oleja."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a vajce. Ovsená múka môže obsahovať stopy lepku; pri celiakii použi certifikovanú bezlepkovú."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Jedna sýta sladká raňajková porcia bez proteínového prášku. Cottage a tvaroh dodajú bielkoviny, ovsená múka pomôže udržať wafle mäkké vo vnútri.",
+    "difficulty": "Jednoduché",
+    "prepTime": 8,
+    "cookTime": 12,
+    "tips": "Vaflovač musí byť dobre predhriaty a prvé minúty ho neotváraj. Wafle nechaj po upečení na mriežke, nie na tanieri, aby nezvlhli.",
+    "variations": "Jahody môžeš vymeniť za maliny alebo čučoriedky; pri zmene ovocia sa mierne zmenia kcal a sacharidy. Na extra vanilkovú chuť pridaj vanilkový prášok alebo extrakt, nie ďalší tuk.",
+    "storage": "Najlepšie chutia čerstvé. Vychladnuté wafle môžeš uložiť do chladničky na 1 deň a znovu zohriať vo vaflovači alebo hriankovači.",
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "tryOnly": false,
+    "isPublic": true
   }
 ];
