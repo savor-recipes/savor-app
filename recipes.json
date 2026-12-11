@@ -63550,11 +63550,11 @@
   {
     "id": "savor-french-onion-turkey-meatballs",
     "name": "French onion morčacie guľky s karamelizovanou cibuľovou omáčkou",
-    "kcal": 374,
-    "p": 34.2,
-    "c": 34,
-    "f": 11.9,
-    "time": 45,
+    "kcal": 365,
+    "p": 35.7,
+    "c": 35.4,
+    "f": 9.7,
+    "time": 50,
     "tag": "French onion morčacie guľky",
     "cats": [
       "Lunch",
@@ -63569,7 +63569,7 @@
       "oven",
       "pan"
     ],
-    "img": "https://oursaltykitchen.com/wp-content/uploads/2018/11/turkey-meatballs-1.jpg",
+    "img": "https://oursaltykitchen.com/wp-content/uploads/2018/11/turkey-meatballs-6.jpg",
     "desc": "Jemné morčacie guľky pečené dozlatista, podávané s pomaly karamelizovanou cibuľovou omáčkou, trochou parmezánu, zemiakmi a zelenými fazuľkami. Chuť francúzskej cibuľačky v ľahšej večernej verzii.",
     "ingredients": [
       [
@@ -63630,20 +63630,20 @@
       ]
     ],
     "steps": [
-      "Rúru predhrej na 200 °C, teplovzdušnú na 190 °C. Zemiaky nakrájaj na malé kocky, osoľ a daj variť do osolenej vody na 12–15 minút. Zelené fazuľky očisti a priprav na pare alebo vo vriacej vode.",
-      "Morčacie mäso zmiešaj so strúhankou, bielkom, polovicou cesnaku, štipkou tymianu, soľou a korením. Miešaj iba krátko, aby guľky po upečení neboli tuhé.",
+      "Rúru predhrej na 200 °C, teplovzdušnú na 190 °C. Zemiaky nakrájaj na malé kocky a uvar v osolenej vode 12–15 minút. Zelené fazuľky priprav na pare alebo ich krátko povar.",
+      "Morčacie mäso zmiešaj so strúhankou, bielkom, polovicou cesnaku, štipkou tymianu, soľou a korením. Miešaj iba krátko, aby guľky neboli tuhé.",
       "Zmes rozdeľ na 5–6 menších guliek. Ulož ich na plech s papierom na pečenie a peč 14–17 minút, podľa veľkosti, kým vnútorná teplota nedosiahne 74 °C.",
-      "Cibuľu nakrájaj na tenké prúžky. Na nepriľnavej panvici rozohrej odvážené 2 g oleja, pridaj cibuľu a štipku soli. Restuj na miernom ohni 12–15 minút; keď sa začne prichytávať, pridaj po lyžiciach vodu.",
-      "Pridaj zvyšný cesnak a tymian, krátko rozvoňaj. Zalej vývarom a Worcesterskou omáčkou, premiešaj a nechaj 3–4 minúty zredukovať, aby vznikla tmavšia sladkastá cibuľová šťava.",
-      "Panvicu odstav. Jogurt rozmiešaj s lyžicou teplej omáčky a potom ho vmiešaj späť – omáčka bude krémovejšia, ale jogurt sa nezrazí. Už prudko nevar.",
-      "Uvarené zemiaky sceď a krátko nechaj odpariť. Fazuľky dochuť soľou a korením. Guľky vlož do omáčky a otoč, aby sa obalili.",
+      "Cibuľu nakrájaj na tenké prúžky. Na nepriľnavej panvici rozohrej odvážené 2 g oleja, pridaj cibuľu a štipku soli. Restuj na miernom až nízkom ohni 20–25 minút. Keď sa začne prichytávať alebo vysychať, pridaj po lyžiciach vodu alebo trochu vývaru; cieľom je mäkká, tmavozlatá cibuľa, nie spálené kúsky.",
+      "Pridaj zvyšný cesnak a tymian, krátko rozvoňaj. Zalej vývarom a Worcesterskou omáčkou, premiešaj a nechaj 3–4 minúty zredukovať.",
+      "Panvicu odstav. Jogurt rozmiešaj s lyžicou teplej omáčky a potom ho vmiešaj späť. Už prudko nevar, aby sa jogurt nezrazil.",
+      "Zemiaky sceď a nechaj odpariť. Fazuľky dochuť soľou a korením. Guľky vlož do omáčky a otoč, aby sa obalili.",
       "Podávaj guľky s cibuľovou omáčkou, zemiakmi a fazuľkami. Navrch nastrúhaj odvážený parmezán."
     ],
     "source": "SAVOR – odľahčená vlastná adaptácia; technika morčacích guliek a karamelizovanej cibuľovej omáčky inšpirovaná Our Salty Kitchen.",
     "sourceUrl": "https://oursaltykitchen.com/baked-turkey-meatballs/",
-    "photo": "Our Salty Kitchen – fotografia morčacích guliek s cibuľovou omáčkou; fotografia zobrazuje guľky a omáčku, nie presne finálnu zeleninovú prílohu.",
-    "portionGrams": 420,
-    "batchWeight": 420,
+    "photo": "Our Salty Kitchen – fotografia morčacích guliek s cibuľovou omáčkou; príloha na fotografii je iná než v recepte SAVOR.",
+    "portionGrams": 410,
+    "batchWeight": 410,
     "nutritionStatus": "Odhadnuté prepočítanie všetkých uvedených surovín podľa generických nutričných hodnôt; započítaná je celá gramáž oleja, strúhanky, parmezánu aj omáčky.",
     "nutritionExtras": {
       "fiber": 5.8,
@@ -63669,8 +63669,8 @@
     "about": "Francúzsky comfort-food profil v ľahšej porcii: sladkastá cibuľa, tymian, šťavnaté morčacie guľky a parmezán.",
     "difficulty": "Stredné",
     "prepTime": 15,
-    "cookTime": 30,
-    "tips": "Cibuľu neponáhľaj – pomalé opekanie vytvorí chuť bez potreby pridávať cukor. Jogurt vmiešaj až po odstavení panvice.",
+    "cookTime": 35,
+    "tips": "Na skutočne sladkastú cibuľovú chuť potrebuje cibuľa 20–25 minút pomalého opekania; vodu pridávaj po lyžiciach, nie naraz. Jogurt vmiešaj až po odstavení panvice.",
     "variations": "Namiesto zemiakov môžeš použiť karfiolové pyré; zmena prílohy zmení makrá.",
     "storage": "V uzavretej nádobe v chladničke do 3 dní. Omáčku pri ohrievaní zrieď lyžicou vody.",
     "testStatus": "untested",
@@ -63682,10 +63682,10 @@
   {
     "id": "savor-chicken-cordon-bleu-light",
     "name": "Kuracie cordon bleu s chrumkavou panko krustou",
-    "kcal": 387,
-    "p": 41.9,
-    "c": 26.9,
-    "f": 12,
+    "kcal": 390,
+    "p": 44.2,
+    "c": 25.2,
+    "f": 12.2,
     "time": 40,
     "tag": "Kuracie cordon bleu",
     "cats": [
@@ -63701,7 +63701,7 @@
       "oven"
     ],
     "img": "https://www.rachelcooks.com/wp-content/uploads/2022/06/Baked-Chicken-Cordon-Bleu022_webjpg.jpg",
-    "desc": "Kuracie prsia plnené šunkou a švajčiarskym syrom, obalené v tenkej chrumkavej panko vrstve a upečené v rúre. Podávané s dijonským dipom, zemiakmi a zelenými fazuľkami.",
+    "desc": "Kuracie prsia plnené šunkou a švajčiarskym syrom, obalené v tenkej chrumkavej panko vrstve a upečené v rúre. Podávané s malou porciou pečených zemiakov, zelenými fazuľkami a rýchlym dijonským jogurtovým dipom.",
     "ingredients": [
       [
         "Kuracie prsia, surové",
@@ -63724,8 +63724,16 @@
         "12 g"
       ],
       [
-        "Dijonská horčica",
+        "Dijonská horčica do obalu",
         "5 g"
+      ],
+      [
+        "Grécky jogurt 0 % na dip",
+        "20 g"
+      ],
+      [
+        "Dijonská horčica do dipu",
+        "3 g"
       ],
       [
         "Olivový olej",
@@ -63733,7 +63741,7 @@
       ],
       [
         "Zemiaky, surové",
-        "70 g"
+        "55 g"
       ],
       [
         "Zelené fazuľky",
@@ -63749,20 +63757,21 @@
       ]
     ],
     "steps": [
-      "Rúru predhrej na 200 °C. Zemiaky nakrájaj na malé mesiačiky, osoľ a peč na papieri na pečenie 20–25 minút; bez ďalšieho oleja.",
+      "Rúru predhrej na 200 °C. Zemiaky nakrájaj na malé mesiačiky, osoľ a peč na papieri na pečenie 20–25 minút; ďalší olej nepridávaj.",
       "Kuracie prsia rozrež pozdĺžne tak, aby vznikla kapsa, alebo ich opatrne rozklep medzi dvoma papiermi na približne 7 mm. Osoľ a okoreň z oboch strán.",
       "Šunku prelož na menší obdĺžnik a do stredu vlož syr. Šunku so syrom zabaľ do balíčka – syr tak pri pečení menej vytečie.",
-      "Balíček vlož do stredu kuracieho mäsa, mäso pevne prelož a okraje uzavri špáradlami. Špáradlá si pred pečením spočítaj, aby si ich po upečení všetky vybrala.",
-      "Vajce rozšľahaj s dijonskou horčicou. Panko zmiešaj s cesnakovým práškom, korením a presne odváženými 2 g oleja. Mäso najprv potri vajcom a potom dôkladne pritlač panko.",
+      "Balíček vlož do stredu kuracieho mäsa, mäso pevne prelož a okraje uzavri špáradlami. Spočítaj si ich, aby si ich po upečení všetky vybrala.",
+      "Vajce rozšľahaj s 5 g dijonskej horčice. Panko zmiešaj s cesnakovým práškom, korením a presne odváženými 2 g oleja. Mäso najprv potri vajcom a potom dôkladne pritlač panko.",
       "Cordon bleu polož spojom nadol na plech a peč približne 20–24 minút. V najhrubšej časti musí kuracie mäso dosiahnuť 74 °C. Ak krusta bledne, na posledné 2 minúty zapni horný ohrev.",
-      "Zelené fazuľky krátko spar, sceď a dochuť soľou a korením. Nepridávaj ďalší olej, pretože je už započítaný v kruste.",
-      "Mäso nechaj 4–5 minút odpočívať, vyber všetky špáradlá a prekroj. Podávaj s pečenými zemiakmi a fazuľkami."
+      "Grécky jogurt zmiešaj s 3 g dijonskej horčice a trochou čierneho korenia. Dip nechaj do podávania v chladničke.",
+      "Zelené fazuľky krátko spar, sceď a dochuť soľou a korením. Mäso nechaj 4–5 minút odpočívať, vyber všetky špáradlá a prekroj.",
+      "Podávaj s pečenými zemiakmi, fazuľkami a dijonským dipom."
     ],
     "source": "SAVOR – odľahčená vlastná adaptácia; technika plnenia a pečenia inšpirovaná Rachel Cooks.",
     "sourceUrl": "https://www.rachelcooks.com/healthier-chicken-cordon-bleu/",
     "photo": "Rachel Cooks – fotografia rozkrojeného pečeného cordon bleu s viditeľnou šunkou a syrom.",
-    "portionGrams": 355,
-    "batchWeight": 355,
+    "portionGrams": 340,
+    "batchWeight": 340,
     "nutritionStatus": "Odhadnuté prepočítanie všetkých surovín podľa generických hodnôt; započítané sú syr, šunka, panko, vajce, olej, zemiaky aj fazuľky.",
     "nutritionExtras": {
       "fiber": 3.2,
@@ -63801,10 +63810,10 @@
   {
     "id": "savor-chicken-parmesan-light",
     "name": "Chicken parmesan s paradajkovou omáčkou a mozzarellou",
-    "kcal": 392,
-    "p": 45.4,
-    "c": 28,
-    "f": 10.3,
+    "kcal": 385,
+    "p": 43.8,
+    "c": 26.8,
+    "f": 11,
     "time": 35,
     "tag": "Chicken parmesan",
     "cats": [
@@ -63824,7 +63833,7 @@
     "ingredients": [
       [
         "Kuracie prsia, surové",
-        "130 g"
+        "120 g"
       ],
       [
         "Panko strúhanka",
@@ -63840,7 +63849,7 @@
       ],
       [
         "Paradajková passata",
-        "90 g"
+        "100 g"
       ],
       [
         "Mozzarella light",
@@ -63856,7 +63865,7 @@
       ],
       [
         "Zemiaky, surové",
-        "60 g"
+        "45 g"
       ],
       [
         "Cesnak",
@@ -63888,8 +63897,8 @@
     "source": "SAVOR – odľahčená vlastná adaptácia klasickej Chicken Parmigiana podľa RecipeTin Eats.",
     "sourceUrl": "https://www.recipetineats.com/chicken-parmigiana/",
     "photo": "RecipeTin Eats – detail hotovej Chicken Parmigiana s paradajkovou omáčkou, roztopeným syrom a bazalkou.",
-    "portionGrams": 395,
-    "batchWeight": 395,
+    "portionGrams": 390,
+    "batchWeight": 390,
     "nutritionStatus": "Odhadnuté prepočítanie všetkých ingrediencií podľa generických nutričných hodnôt; započítané sú obe syrové zložky, obal, olej aj príloha.",
     "nutritionExtras": {
       "fiber": 4.8,
@@ -63928,10 +63937,10 @@
   {
     "id": "savor-pork-tenderloin-cognac-mustard",
     "name": "Bravčová panenka v horčicovo-koňakovej omáčke",
-    "kcal": 353,
-    "p": 36.2,
-    "c": 29.6,
-    "f": 10.9,
+    "kcal": 376,
+    "p": 34.5,
+    "c": 26.1,
+    "f": 12.8,
     "time": 30,
     "tag": "Panenka s horčicovo-koňakovou omáčkou",
     "cats": [
@@ -63947,7 +63956,7 @@
       "pan"
     ],
     "img": "https://img.sndimg.com/food/image/upload/f_auto%2Cc_thumb%2Cq_55%2Cw_744%2Car_5%3A4/v1/img/recipes/32/77/93/picUDRJGA.jpg",
-    "desc": "Jemné medailónky z bravčovej panenky s výraznou dijonsko-koňakovou omáčkou z redukovanej šalotky, vývaru a malého množstva smotany. Podávané so zemiakmi a zelenými fazuľkami.",
+    "desc": "Jemné medailónky z bravčovej panenky s výraznou dijonsko-koňakovou omáčkou z redukovanej šalotky, vývaru a malého množstva smotany. Podávané s menšou porciou zemiakov a zelenými fazuľkami.",
     "ingredients": [
       [
         "Bravčová panenka, očistená",
@@ -63955,11 +63964,11 @@
       ],
       [
         "Zemiaky, surové",
-        "100 g"
+        "80 g"
       ],
       [
         "Smotana na varenie 12 %",
-        "20 g"
+        "15 g"
       ],
       [
         "Dijonská horčica",
@@ -63979,7 +63988,7 @@
       ],
       [
         "Olivový olej",
-        "3 g"
+        "2 g"
       ],
       [
         "Zelené fazuľky",
@@ -64007,8 +64016,8 @@
     "source": "SAVOR – odľahčená vlastná adaptácia; chuťová kombinácia dijonskej horčice, koňaku a smotanovej omáčky podľa Food.com.",
     "sourceUrl": "https://www.food.com/recipe/dijon-pork-loin-with-cognac-cream-sauce-327793",
     "photo": "Food.com – fotografia bravčových medailónkov v krémovej koňakovo-horčicovej omáčke.",
-    "portionGrams": 430,
-    "batchWeight": 430,
+    "portionGrams": 405,
+    "batchWeight": 405,
     "nutritionStatus": "Odhadnuté prepočítanie všetkých ingrediencií podľa generických nutričných hodnôt; započítaná je smotana, koňak, olej aj príloha.",
     "nutritionExtras": {
       "fiber": 4.4,
@@ -64035,7 +64044,7 @@
     "difficulty": "Stredné",
     "prepTime": 10,
     "cookTime": 20,
-    "tips": "Panenku neprepekaj. Koňak nechaj krátko zredukovať ešte pred pridaním smotany, aby omáčka mala hĺbku a nebola alkoholovo ostrá.",
+    "tips": "Panenku neprepekaj. Opeč ju do zlatista a do omáčky vráť len na krátke dokončenie; cieľová bezpečná teplota v strede je 63 °C s následným aspoň 3-minútovým odpočinkom. Koňak nechaj krátko zredukovať pred pridaním smotany.",
     "variations": "Ak nechceš použiť alkohol, nahraď koňak vývarom a pár kvapkami jablčného octu; chuť nebude úplne rovnaká.",
     "storage": "V chladničke do 2 dní. Ohrievaj veľmi jemne na panvici s lyžicou vody.",
     "testStatus": "untested",
@@ -64047,9 +64056,9 @@
   {
     "id": "savor-orange-ricotta-cake-light",
     "name": "Ricottový pomarančový koláč s mandľami",
-    "kcal": 194,
-    "p": 8.3,
-    "c": 22.6,
+    "kcal": 196,
+    "p": 8.4,
+    "c": 22.8,
     "f": 7.8,
     "time": 55,
     "tag": "Ricottový pomarančový koláč",
@@ -64063,7 +64072,7 @@
     "method": [
       "oven"
     ],
-    "img": "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2010/11/1/1/FNM_120110-Edible-Gifts-019_s4x3.jpg.rend.hgtvcom.826.620.suffix/1382539598568.webp",
+    "img": "https://cooksmartsapp.s3-us-west-2.amazonaws.com/meal_photos/2003/orange_card_ricotta_cake__1_.jpg",
     "desc": "Vláčny taliansky koláč s ricottou, pomarančovou kôrou a jemnou mandľovou chuťou. Ľahšia úprava s ricottou a skyrom, rozdelená na osem menších, ale plnohodnotných kúskov.",
     "ingredients": [
       [
@@ -64123,9 +64132,9 @@
     ],
     "source": "SAVOR – odľahčená vlastná adaptácia Ricotta Orange Pound Cake od Giada De Laurentiis / Food Network.",
     "sourceUrl": "https://www.foodnetwork.com/recipes/giada-de-laurentiis/ricotta-orange-pound-cake-recipe-1973073",
-    "photo": "Food Network – fotografia ricottového pomarančového koláča; recept SAVOR má ľahšiu receptúru a mandľový akcent.",
-    "portionGrams": 78,
-    "batchWeight": 624,
+    "photo": "Cook Smarts – Orange Cardamom Ricotta Cake; fotografia zobrazuje skutočný nakrájaný pomarančovo-ricottový bochník bez polevy, podobný výslednému SAVOR koláču.",
+    "portionGrams": 77,
+    "batchWeight": 616,
     "nutritionStatus": "Odhadnuté prepočítanie celej dávky podľa generických nutričných hodnôt; celá dávka je rozdelená na 8 rovnakých kúskov.",
     "nutritionExtras": {
       "fiber": 1.5,
@@ -64164,10 +64173,10 @@
   {
     "id": "savor-greek-beef-keftedes-whipped-feta",
     "name": "Grécke hovädzie keftedes s našľahanou fetou",
-    "kcal": 384,
-    "p": 35.4,
-    "c": 31.6,
-    "f": 12.1,
+    "kcal": 387,
+    "p": 35.9,
+    "c": 32.8,
+    "f": 12.2,
     "time": 35,
     "tag": "Grécke hovädzie keftedes",
     "cats": [
@@ -64268,8 +64277,8 @@
     "source": "SAVOR – odľahčená vlastná adaptácia tradičných gréckych keftedes podľa The Mediterranean Dish; doplnená o našľahanú fetu.",
     "sourceUrl": "https://www.themediterraneandish.com/greek-meatballs-recipe-keftedes-lemon-sauce/",
     "photo": "The Mediterranean Dish – fotografia gréckych keftedes s pita chlebom, šalátom a jogurtovým dipom; SAVOR verzia používa našľahanú fetu a pečené zemiaky.",
-    "portionGrams": 410,
-    "batchWeight": 410,
+    "portionGrams": 415,
+    "batchWeight": 415,
     "nutritionStatus": "Odhadnuté prepočítanie všetkých ingrediencií podľa generických hodnôt; započítané sú feta, jogurt, strúhanka, olej aj príloha.",
     "nutritionExtras": {
       "fiber": 4.7,
@@ -64308,10 +64317,10 @@
   {
     "id": "savor-steak-chimichurri-potatoes-light",
     "name": "Steak s chimichurri a chrumkavými zemiakmi",
-    "kcal": 378,
-    "p": 37.7,
-    "c": 27.2,
-    "f": 13.1,
+    "kcal": 380,
+    "p": 36.4,
+    "c": 28.2,
+    "f": 13,
     "time": 35,
     "tag": "Steak s chimichurri",
     "cats": [
@@ -64327,7 +64336,7 @@
       "pan",
       "oven"
     ],
-    "img": "https://steakadvisor.com/wp-content/uploads/steak-served-with-chimichurri-on-a-wood-cutting-board.jpg",
+    "img": "https://images.pexels.com/photos/30112336/pexels-photo-30112336/free-photo-of-gourmet-steak-dish-with-chimichurri-sauce.jpeg?auto=compress&dpr=1&h=750&w=1260",
     "desc": "Šťavnatý steak z chudšieho hovädzieho stehna s výraznou domácou chimichurri omáčkou z petržlenu, cesnaku a červeného vínneho octu. K tomu malé chrumkavé zemiaky a svieža paradajková príloha.",
     "ingredients": [
       [
@@ -64387,9 +64396,9 @@
     ],
     "source": "SAVOR – odľahčená vlastná adaptácia argentínskeho steaku s chimichurri podľa Steak Advisor.",
     "sourceUrl": "https://steakadvisor.com/steak-recipes/chimichurri-steak/",
-    "photo": "Steak Advisor – fotografia nakrájaného steaku s čerstvou chimichurri omáčkou.",
-    "portionGrams": 455,
-    "batchWeight": 455,
+    "photo": "Deane Bayas / Pexels – skutočná fotografia steaku s chimichurri; Pexels uvádza bezplatnú licenciu. Príloha na fotografii sa líši od zemiakov v recepte.",
+    "portionGrams": 405,
+    "batchWeight": 405,
     "nutritionStatus": "Odhadnuté prepočítanie všetkých ingrediencií podľa generických nutričných hodnôt; započítaný je celý olej v chimichurri aj zemiaky.",
     "nutritionExtras": {
       "fiber": 4.6,
@@ -64428,10 +64437,10 @@
   {
     "id": "savor-cajun-salmon-corn-puree",
     "name": "Cajun losos s jemným kukuričným krémom",
-    "kcal": 390,
-    "p": 29.7,
-    "c": 24,
-    "f": 20.3,
+    "kcal": 394,
+    "p": 30.5,
+    "c": 25,
+    "f": 20.6,
     "time": 25,
     "tag": "Cajun losos s kukuričným krémom",
     "cats": [
@@ -64446,7 +64455,7 @@
     "method": [
       "pan"
     ],
-    "img": "",
+    "img": "https://images.getbento.com/accounts/a88e9e401f6a61c1e7865cf8003e6dbf/media/JCiUxyhaTYuEK9uTTfqG_WBC_4508.jpg?auto=compress%2Cformat&cs=origin&fit=crop&h=562&w=1000",
     "desc": "Pan-seared losos s výrazným cajun korením na hladkom kukuričnom kréme s karfiolom, cesnakom a trochou jogurtu. Krém je sladkastý, jemný a nezaťažuje porciu smotanou.",
     "ingredients": [
       [
@@ -64508,11 +64517,11 @@
       "Na tanier rozotri kukuričný krém do širokého kruhu. Navrch polož lososa a pridaj pár kvapiek citróna.",
       "Podávaj ihneď. Všetok olej aj maslo sú započítané; ďalšie maslo ani olej na panvicu nepridávaj."
     ],
-    "source": "SAVOR – vlastná odľahčená adaptácia Cajun Salmon; technika opekania a cajun korenenia inšpirovaná NOAA Fisheries.",
-    "sourceUrl": "https://www.fisheries.noaa.gov/insight/main-dish-recipes",
-    "photo": "Fotografia nebola pridaná: dostupné fotografie Cajun lososa zobrazujú inú prílohu (zemiaky alebo orzo), nie kukuričný krém. Radšej bez fotografie než s nesúvisiacim obrázkom.",
-    "portionGrams": 395,
-    "batchWeight": 395,
+    "source": "SAVOR – vlastný odľahčený recept s cajun korením a kukurično-karfiolovým krémom.",
+    "sourceUrl": "https://www.firebyforge.com/press/",
+    "photo": "Fire by Forge – fotografia opečeného lososa s kukuričným succotash a hladkým kukuričným pyré; nejde o presne rovnaké cajun dochutenie, ale zobrazuje zhodný typ jedla a prílohy.",
+    "portionGrams": 365,
+    "batchWeight": 365,
     "nutritionStatus": "Odhadnuté prepočítanie všetkých ingrediencií podľa generických nutričných hodnôt; započítané je maslo, olej aj jogurtový kukuričný krém.",
     "nutritionExtras": {
       "fiber": 4.6,
@@ -64551,10 +64560,10 @@
   {
     "id": "savor-pear-hazelnut-chocolate-fondant",
     "name": "Hruškovo-lieskovcový čokoládový fondant",
-    "kcal": 169,
-    "p": 5.2,
-    "c": 18.2,
-    "f": 8.7,
+    "kcal": 176,
+    "p": 5.4,
+    "c": 18,
+    "f": 9.5,
     "time": 25,
     "tag": "Hruškovo-lieskovcový fondant",
     "cats": [
@@ -64665,10 +64674,10 @@
   {
     "id": "savor-mini-basque-cheesecake-light",
     "name": "Mini Basque cheesecake",
-    "kcal": 174,
+    "kcal": 176,
     "p": 7.9,
-    "c": 12.5,
-    "f": 10.5,
+    "c": 13.7,
+    "f": 10.2,
     "time": 35,
     "tag": "Mini Basque cheesecake",
     "cats": [
@@ -64682,7 +64691,7 @@
     "method": [
       "oven"
     ],
-    "img": "https://thebakeologie.com/wp-content/uploads/2022/03/Mini-Basque-Cheesecake-2w.jpg",
+    "img": "https://littlegracebakery.com/cdn/shop/products/20201214GRACESTREET30882_1200x1200.jpg?v=1608596772",
     "desc": "Malé baskické cheesecaky s typickou tmavou karamelizovanou vrchnou vrstvou a jemným krémovým stredom. Ľahšia zmes z cream cheese, skyru a menšieho množstva smotany, upečená bez korpusu.",
     "ingredients": [
       [
@@ -64734,9 +64743,9 @@
     ],
     "source": "SAVOR – odľahčená vlastná adaptácia mini Basque cheesecake podľa Bakeologie.",
     "sourceUrl": "https://thebakeologie.com/mini-basque-cheesecake/",
-    "photo": "Bakeologie – fotografia mini Basque cheesecaku s typickou tmavou karamelizovanou vrchnou vrstvou.",
-    "portionGrams": 95,
-    "batchWeight": 570,
+    "photo": "Little Grace Bakery – fotografia viacerých samostatných mini Basque cheesecakov v papierových formách; fotografia zodpovedá mini formátu receptu.",
+    "portionGrams": 90,
+    "batchWeight": 540,
     "nutritionStatus": "Odhadnuté prepočítanie celej dávky podľa generických nutričných hodnôt; celá dávka je rozdelená na 6 rovnakých mini cheesecakov.",
     "nutritionExtras": {
       "fiber": 0.2,
