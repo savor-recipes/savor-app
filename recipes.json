@@ -64780,5 +64780,815 @@
     "yieldUnit": "mini cheesecakov",
     "tryOnly": false,
     "isPublic": true
+  },
+  {
+    "id": "savor-vietnamese-caramel-pork-bowl-light",
+    "name": "Vietnamese caramel pork bowl s jazmínovou ryžou",
+    "kcal": 425,
+    "p": 32.8,
+    "c": 48.2,
+    "f": 11.2,
+    "time": 25,
+    "tag": "Vietnamese caramel pork",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Asian",
+      "Vietnamese",
+      "High protein"
+    ],
+    "course": "Main",
+    "method": [
+      "stovetop"
+    ],
+    "img": "https://www.kitchenfrau.com/wp-content/uploads/2021/01/IMG_9558est1.jpg",
+    "desc": "Sladko-slané vietnamské karamelizované bravčové mäso s rybou omáčkou, cesnakom, chilli a zázvorom. Podávané s jazmínovou ryžou, chrumkavou uhorkou, mrkvou a limetkou.",
+    "ingredients": [
+      [
+        "Bravčové mleté mäso, 5 % tuku",
+        "130 g"
+      ],
+      [
+        "Jazmínová ryža, suchá",
+        "45 g"
+      ],
+      [
+        "Uhorka",
+        "100 g"
+      ],
+      [
+        "Mrkva",
+        "50 g"
+      ],
+      [
+        "Šalotka",
+        "25 g"
+      ],
+      [
+        "Cesnak",
+        "5 g"
+      ],
+      [
+        "Čerstvý zázvor",
+        "5 g"
+      ],
+      [
+        "Rybacia omáčka",
+        "12 g"
+      ],
+      [
+        "Trstinový cukor",
+        "6 g"
+      ],
+      [
+        "Olej",
+        "3 g"
+      ],
+      [
+        "Jarná cibuľka",
+        "10 g"
+      ],
+      [
+        "Červené chilli",
+        "3 g"
+      ],
+      [
+        "Limetková šťava",
+        "10 g"
+      ],
+      [
+        "Čierne korenie",
+        "0.5 g"
+      ]
+    ],
+    "steps": [
+      "Ryžu niekoľkokrát prepláchni studenou vodou, kým voda nebude takmer číra. Uvar ju podľa návodu v mierne osolenej vode a nechaj prikrytú dôjsť.",
+      "Uhorku nakrájaj na tenké polmesiačiky alebo stužky. Mrkvu nastrúhaj na hrubom strúhadle alebo nakrájaj na tenké prúžky. Zmiešaj ich s limetkovou šťavou a odlož.",
+      "Šalotku, cesnak a zázvor nasekaj nadrobno. Chilli nakrájaj na tenké kolieska; množstvo uprav podľa pálivosti.",
+      "Na malej panvici rozohrej cukor s 1 čajovou lyžičkou vody na strednom ohni. Nechaj ho rozpustiť a zmeniť na svetlý jantárový karamel. Neodchádzaj od panvice, karamel sa môže rýchlo spáliť.",
+      "Opatrne pridaj olej a mleté mäso. Karamel môže prudko bublať. Mäso rozdeľ vareškou na malé kúsky a opekaj, kým sa zatiahne.",
+      "Pridaj šalotku, cesnak, zázvor a chilli. Opekaj približne minútu, potom vmiešaj rybaciu omáčku a čierne korenie.",
+      "Mäso nechaj na panvici krátko bez miešania, aby sa na spodku vytvorili tmavšie karamelizované kúsky. Premiešaj a opakuj, kým sa tekutina odparí a mäso bude lesklé a lepkavé.",
+      "Do misky daj ryžu, navrch karamelizované mäso a vedľa čerstvú uhorku s mrkvou. Posyp jarnou cibuľkou a podávaj s limetkou."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia vietnamského caramelized pork rice bowl.",
+    "sourceUrl": "https://www.kitchenfrau.com/vietnamese-caramelized-pork-bowls/",
+    "photo": "Kitchen Frau – skutočná fotografia karamelizovaného mletého bravčového mäsa s ryžou, uhorkou, mrkvou a bylinkami; zodpovedá typu jedla.",
+    "portionGrams": 465,
+    "batchWeight": 465,
+    "nutritionStatus": "Odhadnuté podľa generických nutričných hodnôt; hodnoty sa líšia podľa tuku v mletom mäse a značky ryže.",
+    "nutritionExtras": {
+      "fiber": 3.8,
+      "sugars": 9.1,
+      "saturatedFat": 3.2,
+      "salt": 1.6,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad súčtu všetkých surovín na jednu porciu vrátane suchého množstva ryže a oleja.",
+      "reviewFlags": [
+        "Použiť mleté bravčové s približne 5 % tuku; tučnejšie mäso výrazne zvýši energiu."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje rybaciu omáčku."
+    },
+    "isMealPrep": true,
+    "isSingleServe": true,
+    "about": "Rýchla vietnamsky ladená miska s intenzívnou sladko-slanou chuťou a čerstvou zeleninou.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 15,
+    "tips": "Karamel pripravuj na strednom ohni a sleduj farbu. Má byť jantárový, nie tmavohnedý až horký. Mäso nechaj krátko opiecť bez miešania, aby získalo karamelizované okraje.",
+    "variations": "Mleté bravčové možno nahradiť mletým morčacím; chuť bude jemnejšia a makrá sa zmenia podľa použitého mäsa.",
+    "storage": "Mäso s ryžou skladuj oddelene od čerstvej zeleniny v chladničke do 2 dní.",
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-turkey-kofta-flatbread",
+    "name": "Kofta flatbread s morčacím mäsom a cesnakovým jogurtom",
+    "kcal": 432,
+    "p": 39.5,
+    "c": 43.1,
+    "f": 11.8,
+    "time": 35,
+    "tag": "Kofta flatbread",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Middle Eastern",
+      "High protein"
+    ],
+    "course": "Main",
+    "method": [
+      "oven",
+      "stovetop"
+    ],
+    "img": "https://digitalcontent.api.tesco.com/v2/media/realfood/943e673f-5af6-4eda-975f-8bf30d248698/1400x919%2BTurkeyKoftaFlatbreads.jpeg",
+    "desc": "Šťavnaté morčacie kofty s mätou, petržlenom a rímskou rascou v mäkkej celozrnnej placke. Dopĺňa ich cesnakový jogurt, paradajkový šalát a trochu fety.",
+    "ingredients": [
+      [
+        "Mleté morčacie mäso, 5 % tuku",
+        "130 g"
+      ],
+      [
+        "Celozrnná mini pita/flatbread",
+        "60 g"
+      ],
+      [
+        "Cuketa, najemno nastrúhaná a vyžmýkaná",
+        "50 g"
+      ],
+      [
+        "Bielok",
+        "20 g"
+      ],
+      [
+        "Cibuľa",
+        "20 g"
+      ],
+      [
+        "Cesnak",
+        "6 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "70 g"
+      ],
+      [
+        "Feta",
+        "15 g"
+      ],
+      [
+        "Paradajky",
+        "100 g"
+      ],
+      [
+        "Uhorka",
+        "50 g"
+      ],
+      [
+        "Čerstvá mäta",
+        "3 g"
+      ],
+      [
+        "Petržlenová vňať",
+        "3 g"
+      ],
+      [
+        "Rímska rasca",
+        "1 g"
+      ],
+      [
+        "Mletá paprika",
+        "1 g"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Citrónová šťava",
+        "8 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Cuketu nastrúhaj najemno, jemne osoľ a nechaj 5 minút postáť. Potom ju dôkladne vyžmýkaj v čistej utierke, aby zmes kofty nebola vodnatá.",
+      "Mleté morčacie mäso zmiešaj s cuketou, najemno nasekanou cibuľou, polovicou cesnaku, bielkom, rímskou rascou, paprikou, nasekanou mätou, petržlenom, soľou a korením.",
+      "Zmes rozdeľ na 3–4 rovnaké časti a vytvaruj podlhovasté kofty. Navlhči si ruky, aby sa mäso nelepilo.",
+      "Rozohrej nepriľnavú panvicu, potri ju odváženým olejom a kofty opekaj na strednom ohni približne 8–10 minút, priebežne otáčaj. V strede musia byť úplne prepečené; bezpečná vnútorná teplota mletého morčacieho mäsa je 74 °C.",
+      "Jogurt zmiešaj so zvyšným pretlačeným cesnakom, citrónovou šťavou, štipkou soli a korením. Nechaj chvíľu odležať.",
+      "Paradajky a uhorku nakrájaj na malé kúsky. Dochuti ich nasekanou petržlenovou vňaťou a trochou citrónovej šťavy.",
+      "Flatbread krátko zohrej nasucho na panvici alebo v rúre, aby zmäkol. Potri ho cesnakovým jogurtom, pridaj šalát, kofty a rozdrobenú fetu.",
+      "Podávaj ihneď, prípadne zvyšný jogurt daj bokom ako dip."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia turkey kofta flatbread podľa Tesco Recipes a NHS turkey koftas.",
+    "sourceUrl": "https://www.tesco.com/recipes/en-GB/recipe/turkey-kofta-with-flatbreads/ingredients",
+    "photo": "Tesco Recipes – fotografia morčacích kofta placiek s jogurtom, zeleninou a flatbreadom; vizuálne zodpovedá jedlu.",
+    "portionGrams": 520,
+    "batchWeight": 520,
+    "nutritionStatus": "Odhadnuté podľa generických nutričných hodnôt; výsledok závisí od značky flatbreadu, fety a tuku v mäse.",
+    "nutritionExtras": {
+      "fiber": 5.7,
+      "sugars": 8.4,
+      "saturatedFat": 3.5,
+      "salt": 1.8,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad všetkých surovín jednej porcie vrátane placky, fety a oleja.",
+      "reviewFlags": [
+        "Nutričné hodnoty flatbreadov sa medzi značkami výrazne líšia."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a vajce."
+    },
+    "isMealPrep": true,
+    "isSingleServe": true,
+    "about": "Stredomorsko-blízkovýchodná placka s voňavými morčacími koftami a sviežim cesnakovým jogurtom.",
+    "difficulty": "Jednoduché",
+    "prepTime": 15,
+    "cookTime": 20,
+    "tips": "Cuketu vždy vyžmýkaj, inak kofty pustia vodu a budú sa dusiť namiesto opekania. Mäso neprepekaj dlhšie, než je potrebné.",
+    "variations": "Pre výraznejšiu chuť pridaj štipku sumaku alebo chilli. Fetu môžeš vynechať, no makrá sa zmenia.",
+    "storage": "Kofty a placku skladuj oddelene v chladničke do 2 dní. Jogurtový dip uchovávaj zvlášť.",
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "plnená placka",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-spinach-ricotta-garlic-rolls",
+    "name": "Špenátovo-ricottové cesnakové rolls",
+    "kcal": 248,
+    "p": 14.2,
+    "c": 34.1,
+    "f": 6.4,
+    "time": 100,
+    "tag": "Spinach ricotta garlic rolls",
+    "cats": [
+      "Snack",
+      "Breakfast",
+      "Vegetarian",
+      "Baking",
+      "Italian"
+    ],
+    "course": "Snack",
+    "method": [
+      "oven"
+    ],
+    "img": "https://www.abakingjourney.com/wp-content/uploads/2019/08/Spinach-Ricotta-Rolls1-745x1024.jpg",
+    "desc": "Mäkké kysnuté slané rolky so špenátom, ricottou, cesnakom a oreganom. Vláčne cesto s jogurtom a mliekom, výrazná bylinková náplň a jemne zlatý povrch.",
+    "ingredients": [
+      [
+        "Pšeničná múka hladká",
+        "180 g"
+      ],
+      [
+        "Skyr natural",
+        "70 g"
+      ],
+      [
+        "Mlieko polotučné",
+        "55 g"
+      ],
+      [
+        "Sušené droždie",
+        "4 g"
+      ],
+      [
+        "Cukor",
+        "4 g"
+      ],
+      [
+        "Soľ",
+        "3 g"
+      ],
+      [
+        "Olivový olej",
+        "5 g"
+      ],
+      [
+        "Ricotta light",
+        "100 g"
+      ],
+      [
+        "Čerstvý špenát",
+        "100 g"
+      ],
+      [
+        "Cesnak",
+        "8 g"
+      ],
+      [
+        "Vajce",
+        "25 g"
+      ],
+      [
+        "Parmezán",
+        "12 g"
+      ],
+      [
+        "Oregano",
+        "1 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Mlieko zohrej na vlažnú teplotu, približne 35–38 °C. Rozmiešaj v ňom cukor a droždie a nechaj 5–10 minút aktivovať, kým sa na povrchu vytvorí pena.",
+      "V mise zmiešaj múku so soľou. Pridaj skyr, olej a aktivované droždie s mliekom. Vypracuj mäkké, mierne lepivé cesto; mies približne 8–10 minút. Ak je veľmi suché, pridaj po lyžičkách trochu vody, nie ďalšiu múku.",
+      "Cesto prikry a nechaj kysnúť na teplom mieste približne 50–60 minút, kým viditeľne zväčší objem.",
+      "Špenát krátko podus na suchej panvici, kým zvädne. Nechaj vychladnúť a veľmi dôkladne z neho vytlač tekutinu, potom ho nasekaj.",
+      "Ricottu zmiešaj s vajcom, pretlačeným cesnakom, parmezánom, oreganom, čiernym korením a nasekaným špenátom. Náplň má byť hustá, nie tekutá.",
+      "Vykysnuté cesto vyvaľkaj na obdĺžnik približne 30 × 22 cm. Rovnomerne rozotri náplň, pričom na jednom dlhšom okraji nechaj asi 1 cm voľný pás.",
+      "Cesto pevne zroluj od dlhšej strany. Ostrým zúbkovaným nožom nakrájaj na 8 rovnakých roliek a ulož ich reznou stranou nahor do formy s papierom na pečenie.",
+      "Rolky prikry a nechaj ešte 15–20 minút podkysnúť. Medzitým predhrej rúru na 185 °C.",
+      "Peč približne 18–22 minút, kým sú rolky zlatisté a cesto prepečené aj v strede. Ak vrch hnedne príliš rýchlo, voľne ho prikry papierom na pečenie.",
+      "Nechaj 10 minút odpočívať. Jedna porcia sú 2 rolky; podávaj teplé alebo pri izbovej teplote."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia kysnutých spinach and ricotta rolls podľa A Baking Journey.",
+    "sourceUrl": "https://www.abakingjourney.com/spinach-and-ricotta-rolls/",
+    "photo": "A Baking Journey – fotografia skutočných špenátovo-ricottových kysnutých roliek; náplň a tvar zodpovedajú receptu.",
+    "portionGrams": 125,
+    "batchWeight": 500,
+    "nutritionStatus": "Odhadnuté podľa generických nutričných hodnôt celej dávky; jedna porcia sú 2 z 8 roliek.",
+    "nutritionExtras": {
+      "fiber": 2.2,
+      "sugars": 3.1,
+      "saturatedFat": 2.4,
+      "salt": 0.9,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad celej dávky rozdelenej na štyri porcie po dvoch rolkách.",
+      "reviewFlags": [
+        "Ricotta light a skyr sa líšia podľa značky; hmotnosť hotových roliek je orientačná."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko, vajce a lepok."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Vláčne slané kysnuté rolky s cesnakovým špenátovo-ricottovým stredom.",
+    "difficulty": "Stredne náročné",
+    "prepTime": 25,
+    "cookTime": 22,
+    "tips": "Najdôležitejšie je dôkladne vyžmýkať špenát a nepreplniť cesto náplňou. Cesto má zostať mäkké a trochu lepivé; priveľa dosypanej múky by rolky vysušilo.",
+    "variations": "Do náplne môžeš pridať 15 g fety a znížiť ricottu o rovnaké množstvo. Chuť bude slanšia a výraznejšia.",
+    "storage": "V uzavretej nádobe v chladničke do 3 dní. Zohrej krátko v rúre alebo air fryeri.",
+    "testStatus": "untested",
+    "yieldCount": 8,
+    "yieldUnit": "roliek",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-cheese-garlic-stuffed-rolls-light",
+    "name": "Cheese garlic rolls s ťahavou mozzarellou",
+    "kcal": 252,
+    "p": 15.8,
+    "c": 31.6,
+    "f": 7.1,
+    "time": 95,
+    "tag": "Cheese garlic rolls",
+    "cats": [
+      "Snack",
+      "Side dish",
+      "Vegetarian",
+      "Baking",
+      "Italian"
+    ],
+    "course": "Snack",
+    "method": [
+      "oven"
+    ],
+    "img": "https://www.savoryexperiments.com/wp-content/uploads/2014/05/Cheese-Stuffed-Garlic-Rolls-FB.jpg",
+    "desc": "Mäkké cesnakové kysnuté žemličky s kúskom mozzarelly ukrytým v strede, potreté cesnakom, petržlenom a trochou parmezánu. Jedna porcia sú dve menšie rolky.",
+    "ingredients": [
+      [
+        "Pšeničná múka hladká",
+        "180 g"
+      ],
+      [
+        "Skyr natural",
+        "65 g"
+      ],
+      [
+        "Mlieko polotučné",
+        "55 g"
+      ],
+      [
+        "Sušené droždie",
+        "4 g"
+      ],
+      [
+        "Cukor",
+        "4 g"
+      ],
+      [
+        "Soľ",
+        "3 g"
+      ],
+      [
+        "Olivový olej",
+        "5 g"
+      ],
+      [
+        "Mozzarella light, nízkovlhkostná",
+        "100 g"
+      ],
+      [
+        "Cesnak",
+        "10 g"
+      ],
+      [
+        "Petržlenová vňať",
+        "5 g"
+      ],
+      [
+        "Maslo",
+        "8 g"
+      ],
+      [
+        "Parmezán",
+        "10 g"
+      ],
+      [
+        "Oregano",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Mlieko zohrej na vlažnú teplotu. Rozmiešaj v ňom cukor a sušené droždie a nechaj 5–10 minút aktivovať.",
+      "Múku zmiešaj so soľou. Pridaj skyr, olej a drožďovú zmes. Vypracuj hladké, mäkké cesto a mies približne 8 minút.",
+      "Cesto prikry a nechaj kysnúť 50–60 minút, kým približne zdvojnásobí objem.",
+      "Mozzarellu nakrájaj na 8 rovnakých kúskov a osušíš papierovou utierkou. Cesnak pretlač, petržlen nasekaj nadrobno.",
+      "Vykysnuté cesto rozdeľ na 8 rovnakých častí. Každú roztlač na malý kruh, do stredu vlož kúsok mozzarelly a okraje dôkladne spoj nad syrom. Spoj otoč nadol a vytvaruj hladkú guľôčku.",
+      "Rolky poukladaj na plech s papierom na pečenie s dostatočnými rozostupmi. Prikry a nechaj ešte 15 minút podkysnúť.",
+      "Rúru predhrej na 185 °C. Rolky peč 16–20 minút dozlatista. Ak sa na povrchu objaví malá prasklinka, nevadí, ale syr by nemal voľne vytekať.",
+      "Maslo rozpusti a zmiešaj s cesnakom, petržlenom a oreganom. Po vytiahnutí z rúry rolky ešte horúce jemne potri odváženou cesnakovou zmesou.",
+      "Posyp parmezánom a podávaj teplé, keď je mozzarella ešte mäkká a ťahavá. Jedna porcia sú 2 rolky."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia cheese-stuffed garlic rolls podľa Savory Experiments.",
+    "sourceUrl": "https://www.savoryexperiments.com/cheese-stuffed-garlic-rolls/",
+    "photo": "Savory Experiments – fotografia cesnakových žemličiek plnených roztopenou mozzarellou; zodpovedá tvaru a náplni.",
+    "portionGrams": 115,
+    "batchWeight": 460,
+    "nutritionStatus": "Odhadnuté podľa generických nutričných hodnôt; jedna porcia sú 2 z 8 roliek.",
+    "nutritionExtras": {
+      "fiber": 1.8,
+      "sugars": 2.5,
+      "saturatedFat": 3.2,
+      "salt": 1.1,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad celej dávky vydelený štyrmi porciami po dvoch rolkách.",
+      "reviewFlags": [
+        "Hmotnosť a obsah tuku v light mozzarelle sa líšia podľa výrobcu."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a lepok."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Mäkké cesnakové pečivo s roztopenou mozzarellou uprostred a bylinkovým maslovým potretím.",
+    "difficulty": "Stredne náročné",
+    "prepTime": 20,
+    "cookTime": 20,
+    "tips": "Použi nízkovlhkostnú mozzarellu a pred plnením ju osušíš. Ak je príliš mokrá, môže počas pečenia vytiecť. Spoj cesta vždy dobre uzavri.",
+    "variations": "Pre ostrejšiu verziu pridaj do cesnakového masla chilli vločky. Môžeš podávať s 20 g hustej paradajkovej omáčky na namáčanie; započítaj ju navyše.",
+    "storage": "Najlepšie sú čerstvé. V chladničke vydržia 2 dni; krátko ich ohrievaj v rúre, nie v mikrovlnke, aby cesto nezvlhlo.",
+    "testStatus": "untested",
+    "yieldCount": 8,
+    "yieldUnit": "roliek",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-fluffy-pizza-rolls-light",
+    "name": "Nadýchané plnené pizza rolls",
+    "kcal": 265,
+    "p": 16.2,
+    "c": 34.8,
+    "f": 7,
+    "time": 100,
+    "tag": "Pizza rolls",
+    "cats": [
+      "Snack",
+      "Lunch",
+      "Italian",
+      "Baking"
+    ],
+    "course": "Snack",
+    "method": [
+      "oven"
+    ],
+    "img": "https://preppykitchen.com/wp-content/uploads/2026/02/pizza-rolls-feature-1140x1710.jpg",
+    "desc": "Nadýchané kysnuté pizza rolky s tenkou vrstvou paradajkovej omáčky, morčacou pepperoni, mozzarellou a bazalkou. Menšie kúsky s plnou pizza chuťou, nie suché fit slimáky.",
+    "ingredients": [
+      [
+        "Pšeničná múka hladká",
+        "180 g"
+      ],
+      [
+        "Skyr natural",
+        "65 g"
+      ],
+      [
+        "Mlieko polotučné",
+        "55 g"
+      ],
+      [
+        "Sušené droždie",
+        "4 g"
+      ],
+      [
+        "Cukor",
+        "4 g"
+      ],
+      [
+        "Soľ",
+        "3 g"
+      ],
+      [
+        "Olivový olej",
+        "5 g"
+      ],
+      [
+        "Paradajková pizza omáčka hustá",
+        "55 g"
+      ],
+      [
+        "Morčacia pepperoni",
+        "45 g"
+      ],
+      [
+        "Mozzarella light, nízkovlhkostná",
+        "75 g"
+      ],
+      [
+        "Parmezán",
+        "8 g"
+      ],
+      [
+        "Oregano",
+        "1 g"
+      ],
+      [
+        "Cesnakový prášok",
+        "1 g"
+      ],
+      [
+        "Kukuričná krupica na spodok",
+        "5 g"
+      ],
+      [
+        "Bazalka",
+        "3 g"
+      ]
+    ],
+    "steps": [
+      "Mlieko zohrej na vlažnú teplotu. Rozmiešaj v ňom cukor a droždie a nechaj 5–10 minút aktivovať.",
+      "Múku zmiešaj so soľou. Pridaj skyr, olej a drožďovú zmes. Vypracuj pružné mäkké cesto a mies približne 8–10 minút.",
+      "Cesto vlož do jemne naolejovanej misy, prikry a nechaj kysnúť 50–60 minút, kým viditeľne zväčší objem.",
+      "Rúru predhrej na 190 °C. Morčaciu pepperoni nakrájaj na malé kúsky a mozzarellu nastrúhaj alebo nakrájaj nadrobno.",
+      "Cesto vyvaľkaj na obdĺžnik približne 30 × 22 cm. Rozotri naň tenkú vrstvu hustej pizza omáčky, nechaj 1 cm okraj voľný. Príliš veľa omáčky by spôsobilo surový, mokrý stred.",
+      "Posyp oreganom, cesnakovým práškom, mozzarellou, pepperoni a parmezánom. Cesto pevne zroluj od dlhšej strany a spoj jemne pritlač.",
+      "Ostrým zúbkovaným nožom nakrájaj na 8 rovnakých roliek. Spodok každej jemne pritlač do kukuričnej krupice, aby sa neprilepili a mali ľahko chrumkavú spodnú stranu.",
+      "Rolky poukladaj na plech s papierom na pečenie, nechaj medzi nimi priestor a prikry ich na 15–20 minút, aby podkysli.",
+      "Peč 16–20 minút, kým sú nafúknuté, zlatisté a syr sa roztopí. Ak sa okraje rýchlo farbia, zníž teplotu na 180 °C.",
+      "Po upečení posyp nasekanou bazalkou. Jedna porcia sú 2 rolky; podávaj s odváženou porciou paradajkovej omáčky na namáčanie, ak ju chceš navyše."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia kysnutých pizza rolls podľa Preppy Kitchen.",
+    "sourceUrl": "https://preppykitchen.com/pizza-rolls/",
+    "photo": "Preppy Kitchen – skutočná fotografia upečených pizza roliek s paradajkovou omáčkou; fotografia zobrazuje rovnaký typ roliek.",
+    "portionGrams": 125,
+    "batchWeight": 500,
+    "nutritionStatus": "Odhadnuté podľa generických nutričných hodnôt; jedna porcia sú 2 z 8 roliek.",
+    "nutritionExtras": {
+      "fiber": 2.1,
+      "sugars": 3.4,
+      "saturatedFat": 2.8,
+      "salt": 1.4,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad celej dávky vydelený štyrmi porciami po dvoch rolkách; započítaná je aj kukuričná krupica.",
+      "reviewFlags": [
+        "Morčacia pepperoni sa medzi značkami líši v tuku a soli."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a lepok."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "isPublic": true,
+    "tryOnly": false,
+    "about": "Mäkké kysnuté pizza rolky s paradajkovou omáčkou, morčacou pepperoni a roztopenou mozzarellou.",
+    "difficulty": "Stredne náročné",
+    "prepTime": 25,
+    "cookTime": 20,
+    "tips": "Nedávaj príliš veľa omáčky a použi nízkovlhkostnú mozzarellu. Krátke druhé kysnutie je dôležité pre nadýchaný výsledok. Na spodok môžeš použiť trochu kukuričnej krupice.",
+    "variations": "Namiesto morčacej pepperoni použi šampiňóny, ktoré najprv krátko opeč a zbav vody. Môžeš pridať aj olivy alebo jalapeño.",
+    "storage": "V uzavretej nádobe v chladničke do 3 dní. Zamrazené upečené rolky zohrej v rúre alebo air fryeri.",
+    "testStatus": "untested",
+    "yieldCount": 8,
+    "yieldUnit": "roliek",
+    "portionServings": 2
+  },
+  {
+    "id": "savor-hot-honey-pepperoni-rolls-light",
+    "name": "Hot honey pepperoni rolls",
+    "kcal": 278,
+    "p": 16.1,
+    "c": 36.4,
+    "f": 7.4,
+    "time": 105,
+    "tag": "Hot honey pizza rolls",
+    "cats": [
+      "Snack",
+      "Lunch",
+      "Italian",
+      "Baking",
+      "Spicy"
+    ],
+    "course": "Snack",
+    "method": [
+      "oven"
+    ],
+    "img": "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2021/05/03/0/FNM_060121-Pepperoni-Pizza-Rolls-with-Hot-Honey_s4x3.jpg.rend.hgtvcom.826.620.suffix/1620051346466.webp",
+    "desc": "Nadýchané pizza rolky s morčacou pepperoni, mozzarellou, chilli vločkami a tenkou vrstvou pikantného medu. Sladko-pikantný finiš inšpirovaný Food Network, ale s ľahším množstvom masla a syra.",
+    "ingredients": [
+      [
+        "Pšeničná múka hladká",
+        "180 g"
+      ],
+      [
+        "Skyr natural",
+        "65 g"
+      ],
+      [
+        "Mlieko polotučné",
+        "55 g"
+      ],
+      [
+        "Sušené droždie",
+        "4 g"
+      ],
+      [
+        "Cukor",
+        "4 g"
+      ],
+      [
+        "Soľ",
+        "3 g"
+      ],
+      [
+        "Olivový olej",
+        "5 g"
+      ],
+      [
+        "Paradajková pizza omáčka hustá",
+        "45 g"
+      ],
+      [
+        "Morčacia pepperoni",
+        "45 g"
+      ],
+      [
+        "Mozzarella light, nízkovlhkostná",
+        "75 g"
+      ],
+      [
+        "Parmezán",
+        "6 g"
+      ],
+      [
+        "Med",
+        "12 g"
+      ],
+      [
+        "Chilli vločky",
+        "0.5 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Maslo",
+        "4 g"
+      ],
+      [
+        "Oregano",
+        "1 g"
+      ],
+      [
+        "Kukuričná krupica na spodok",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "Mlieko zohrej na vlažnú teplotu, rozmiešaj v ňom cukor a droždie a nechaj 5–10 minút aktivovať.",
+      "Múku zmiešaj so soľou. Pridaj skyr, olej a drožďovú zmes. Vypracuj mäkké pružné cesto a mies približne 8–10 minút.",
+      "Cesto prikry a nechaj kysnúť približne 50–60 minút, kým zväčší objem.",
+      "Rúru predhrej na 190 °C. Morčaciu pepperoni nakrájaj na malé kúsky a mozzarellu nastrúhaj.",
+      "Cesto vyvaľkaj na obdĺžnik približne 30 × 22 cm. Rozotri tenkú vrstvu hustej pizza omáčky a nechaj okraj voľný.",
+      "Pridaj oregano, mozzarellu, pepperoni a parmezán. Zroluj od dlhšej strany do pevného valca a spoj pritlač.",
+      "Nakrájaj na 8 rovnakých roliek. Spodnú stranu jemne pritlač do kukuričnej krupice a rolky ulož na plech s papierom na pečenie.",
+      "Prikry a nechaj 15–20 minút podkysnúť. Peč 16–20 minút dozlatista, kým je cesto prepečené a syr roztopený.",
+      "Med zmiešaj s chilli vločkami. Maslo rozpusti a zmiešaj s pretlačeným cesnakom. Po upečení rolky najprv jemne potri cesnakovým maslom a potom ich tenko pokvapkaj chilli medom.",
+      "Podávaj teplé. Jedna porcia sú 2 rolky; sladko-pikantný med dávkuj rovnomerne a celý uvedený objem je započítaný v makrách."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia Pepperoni Pizza Rolls with Hot Honey podľa Food Network Kitchen.",
+    "sourceUrl": "https://www.foodnetwork.com/recipes/food-network-kitchen/pepperoni-pizza-rolls-with-hot-honey-11165776",
+    "photo": "Food Network Kitchen – fotografia pepperoni pizza rolls s hot honey; presne zodpovedá sladko-pikantnej verzii receptu.",
+    "portionGrams": 128,
+    "batchWeight": 512,
+    "nutritionStatus": "Odhadnuté podľa generických nutričných hodnôt; jedna porcia sú 2 z 8 roliek.",
+    "nutritionExtras": {
+      "fiber": 2,
+      "sugars": 6,
+      "saturatedFat": 3,
+      "salt": 1.5,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad celej dávky vydelený štyrmi porciami po dvoch rolkách vrátane medu, masla a chilli.",
+      "reviewFlags": [
+        "Energia a tuk závisia od konkrétnej morčacej pepperoni a mozzarelly."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a lepok."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Sladko-pikantná verzia pizza rolls s jemným medovým finišom a cesnakovým maslom.",
+    "difficulty": "Stredne náročné",
+    "prepTime": 25,
+    "cookTime": 20,
+    "tips": "Med pridávaj až po upečení, aby sa nespálil. Stačí tenká vrstva – chuť bude výrazná aj bez veľkého množstva. Použi hustú omáčku a nízkovlhkostnú mozzarellu.",
+    "variations": "Ak nechceš med, vynechaj ho a zvýš chilli; výsledkom budú pikantné cesnakové pepperoni rolls. Makrá sa znížia približne o 9 kcal na porciu.",
+    "storage": "V uzavretej nádobe v chladničke do 3 dní. Najlepšie sa ohrievajú v rúre alebo air fryeri.",
+    "testStatus": "untested",
+    "yieldCount": 8,
+    "yieldUnit": "roliek",
+    "portionServings": 2
   }
 ]
