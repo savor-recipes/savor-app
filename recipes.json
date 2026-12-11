@@ -63037,7 +63037,7 @@
   },
   {
     "id": "savor-spinach-feta-stuffed-chicken-breast",
-    "name": "Plnené kuracie prsia so špenátom, fetou a sušenými paradajkami",
+    "name": "Plnené kuracie prsia so špenátom a fetou",
     "kcal": 410,
     "p": 38.6,
     "c": 26.9,
@@ -63407,10 +63407,10 @@
   {
     "id": "savor-mexican-beef-picadillo-stuffed-sweet-potato",
     "name": "Mexický beef picadillo v plnenom batate",
-    "kcal": 434,
-    "p": 35.5,
-    "c": 45,
-    "f": 12.2,
+    "kcal": 439,
+    "p": 36.1,
+    "c": 45.7,
+    "f": 12.3,
     "time": 45,
     "tag": "Mexický beef picadillo",
     "cats": [
@@ -63514,8 +63514,8 @@
     "batchWeight": 410,
     "nutritionStatus": "Odhadnuté prepočítanie všetkých ingrediencií podľa generických nutričných hodnôt. Započítaný je celý olej, batat, olivy, kapary aj hrozienka.",
     "nutritionExtras": {
-      "fiber": 8.1,
-      "sugars": 11.1,
+      "fiber": 8.5,
+      "sugars": 11.2,
       "saturatedFat": 4.6,
       "salt": 0.4,
       "status": "estimated",
