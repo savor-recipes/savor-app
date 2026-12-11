@@ -64784,10 +64784,10 @@
   {
     "id": "savor-vietnamese-caramel-pork-bowl-light",
     "name": "Vietnamese caramel pork bowl s jazmínovou ryžou",
-    "kcal": 425,
-    "p": 32.8,
-    "c": 48.2,
-    "f": 11.2,
+    "kcal": 392,
+    "p": 28.6,
+    "c": 43.5,
+    "f": 10.1,
     "time": 25,
     "tag": "Vietnamese caramel pork",
     "cats": [
@@ -64806,11 +64806,11 @@
     "ingredients": [
       [
         "Bravčové mleté mäso, 5 % tuku",
-        "130 g"
+        "110 g"
       ],
       [
         "Jazmínová ryža, suchá",
-        "45 g"
+        "40 g"
       ],
       [
         "Uhorka",
@@ -64838,11 +64838,11 @@
       ],
       [
         "Trstinový cukor",
-        "6 g"
+        "4 g"
       ],
       [
         "Olej",
-        "3 g"
+        "2 g"
       ],
       [
         "Jarná cibuľka",
@@ -64874,7 +64874,7 @@
     "source": "SAVOR – odľahčená vlastná adaptácia vietnamského caramelized pork rice bowl.",
     "sourceUrl": "https://www.kitchenfrau.com/vietnamese-caramelized-pork-bowls/",
     "photo": "Kitchen Frau – skutočná fotografia karamelizovaného mletého bravčového mäsa s ryžou, uhorkou, mrkvou a bylinkami; zodpovedá typu jedla.",
-    "portionGrams": 465,
+    "portionGrams": 425,
     "batchWeight": 465,
     "nutritionStatus": "Odhadnuté podľa generických nutričných hodnôt; hodnoty sa líšia podľa tuku v mletom mäse a značky ryže.",
     "nutritionExtras": {
@@ -64914,10 +64914,10 @@
   {
     "id": "savor-turkey-kofta-flatbread",
     "name": "Kofta flatbread s morčacím mäsom a cesnakovým jogurtom",
-    "kcal": 432,
-    "p": 39.5,
-    "c": 43.1,
-    "f": 11.8,
+    "kcal": 397,
+    "p": 35.8,
+    "c": 39.1,
+    "f": 10.2,
     "time": 35,
     "tag": "Kofta flatbread",
     "cats": [
@@ -64936,11 +64936,11 @@
     "ingredients": [
       [
         "Mleté morčacie mäso, 5 % tuku",
-        "130 g"
+        "110 g"
       ],
       [
         "Celozrnná mini pita/flatbread",
-        "60 g"
+        "50 g"
       ],
       [
         "Cuketa, najemno nastrúhaná a vyžmýkaná",
@@ -64964,7 +64964,7 @@
       ],
       [
         "Feta",
-        "15 g"
+        "10 g"
       ],
       [
         "Paradajky",
@@ -64992,7 +64992,7 @@
       ],
       [
         "Olivový olej",
-        "3 g"
+        "2 g"
       ],
       [
         "Citrónová šťava",
@@ -65016,7 +65016,7 @@
     "source": "SAVOR – odľahčená vlastná adaptácia turkey kofta flatbread podľa Tesco Recipes a NHS turkey koftas.",
     "sourceUrl": "https://www.tesco.com/recipes/en-GB/recipe/turkey-kofta-with-flatbreads/ingredients",
     "photo": "Tesco Recipes – fotografia morčacích kofta placiek s jogurtom, zeleninou a flatbreadom; vizuálne zodpovedá jedlu.",
-    "portionGrams": 520,
+    "portionGrams": 485,
     "batchWeight": 520,
     "nutritionStatus": "Odhadnuté podľa generických nutričných hodnôt; výsledok závisí od značky flatbreadu, fety a tuku v mäse.",
     "nutritionExtras": {
@@ -65589,6 +65589,7 @@
     "testStatus": "untested",
     "yieldCount": 8,
     "yieldUnit": "roliek",
-    "portionServings": 2
+    "portionServings": 2,
+    "isPublic": true
   }
 ]
