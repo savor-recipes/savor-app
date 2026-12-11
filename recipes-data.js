@@ -59005,7 +59005,7 @@ window.SAVOR_RECIPE_DATA = [
     "method": [
       "no-bake"
     ],
-    "img": "",
+    "img": "https://tout-gourmand.fr/media/cache/filter1200x630/media/images/seo/tout-gourmand-creme-pistache.webp",
     "desc": "Hladký svetlozelený pistáciový krém z vanilkového pudingu a tvarohu s malou dávkou pistáciovej pasty a nasekanými pistáciami.",
     "ingredients": [
       [
@@ -59040,8 +59040,8 @@ window.SAVOR_RECIPE_DATA = [
       "Krém prelož do pohára a navrch daj nasekané pistácie. Nechaj chladiť 15–20 minút."
     ],
     "source": "SAVOR · vlastná úprava",
-    "sourceUrl": "https://cdn.shopify.com/s/files/1/0032/8161/7008/files/fcd8abc057a56407f567e2fd1f2e439e_1024x1024.jpg?v=1653989322",
-    "photo": "Fotografia zatiaľ nepriradená: dostupné fotografie obsahovali ovocie alebo vrstvy, ktoré v tomto recepte nie sú; radšej bez fotky než s nezhodným vizuálom.",
+    "sourceUrl": "https://tout-gourmand.fr/recette/entremets-glaces/creme-pistache",
+    "photo": "Tout Gourmand · fotografia pistáciového krému v pohároch s nasekanými pistáciami; vizuálna referencia, nie presná fotografia verzie SAVOR.",
     "yieldCount": 1,
     "yieldUnit": "pohára",
     "portionGrams": 202,
@@ -59172,7 +59172,7 @@ window.SAVOR_RECIPE_DATA = [
   {
     "id": "zucchini-cottage-waffles",
     "name": "Cuketové cottage wafle s bylinkovým dipom",
-    "kcal": 236,
+    "kcal": 239,
     "p": 26.3,
     "c": 22.3,
     "f": 4.9,
@@ -59189,8 +59189,8 @@ window.SAVOR_RECIPE_DATA = [
     "method": [
       "waffle-iron"
     ],
-    "img": "https://images.kptncook.com/69524fc24300005e00dd7844.png",
-    "photoUrl": "https://images.kptncook.com/69524fc24300005e00dd7844.png",
+    "img": "https://cdn.sita.sk/sites/32/2025/08/shutterstock_2438344111-1200x800.jpg",
+    "photoUrl": "https://cdn.sita.sk/sites/32/2025/08/shutterstock_2438344111-1200x800.jpg",
     "desc": "Dve malé slané wafle z cottage syra a cukety, podávané s ľahkým bylinkovým dipom, uhorkou a klíčkami.",
     "ingredients": [
       [
@@ -59247,7 +59247,7 @@ window.SAVOR_RECIPE_DATA = [
     "batchWeight": 290,
     "source": "SAVOR · vlastná odľahčená úprava",
     "sourceUrl": "https://app.kptncook.com/en/recipes/cottage-cheese-waffles/e0c518df",
-    "photo": "KptnCook · fotografia cottage-zucchini waflí s dipom a klíčkami; vizuálna referencia, nie presná fotografia gramážovej verzie SAVOR.",
+    "photo": "SITA.sk / Shutterstock · fotografia cuketových syrových vaflí s jogurtovým dipom; vizuálna referencia, nie presná fotografia gramážovej verzie SAVOR.",
     "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží a generických hodnôt surovín; konkrétne značky cottage syra a skyru môžu hodnoty zmeniť.",
     "nutritionExtras": {
       "fiber": 3,
@@ -59288,7 +59288,7 @@ window.SAVOR_RECIPE_DATA = [
   {
     "id": "miso-mushroom-toast-light",
     "name": "Miso mushroom toast s jemnými bielkami",
-    "kcal": 195,
+    "kcal": 202,
     "p": 15.5,
     "c": 24.2,
     "f": 4.8,
@@ -59400,7 +59400,7 @@ window.SAVOR_RECIPE_DATA = [
   {
     "id": "mini-breakfast-quesadilla",
     "name": "Mini chrumkavá raňajková quesadilla",
-    "kcal": 200,
+    "kcal": 205,
     "p": 16.3,
     "c": 23.8,
     "f": 4.9,
@@ -59504,7 +59504,7 @@ window.SAVOR_RECIPE_DATA = [
   {
     "id": "caprese-breakfast-toast-light",
     "name": "Caprese breakfast toast s cottage krémom",
-    "kcal": 196,
+    "kcal": 199,
     "p": 16.5,
     "c": 23.9,
     "f": 4.1,
@@ -59608,7 +59608,7 @@ window.SAVOR_RECIPE_DATA = [
   {
     "id": "potato-rosti-herb-dip-light",
     "name": "Zemiakové rösti s bylinkovým skyr dipom",
-    "kcal": 189,
+    "kcal": 188,
     "p": 12.9,
     "c": 26.4,
     "f": 3.4,
@@ -59715,7 +59715,7 @@ window.SAVOR_RECIPE_DATA = [
   {
     "id": "cocoa-crepes-vanilla-quark",
     "name": "Kakaové palacinky s vanilkovým tvarohom",
-    "kcal": 214,
+    "kcal": 216,
     "p": 23.4,
     "c": 15.7,
     "f": 6.6,
