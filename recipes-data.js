@@ -60972,7 +60972,7 @@ window.SAVOR_RECIPE_DATA = [
     ],
     "source": "SAVOR · vysokoproteínová adaptácia podľa Feel Good Foodie",
     "sourceUrl": "https://feelgoodfoodie.net/recipe/cottage-cheese-waffles/",
-    "photo": "Yandex Open Kitchen · fotografia obyčajných cottage/tvarohových waflí; SAVOR verzia má jahody a skyr ako samostatný topping.",
+    "photo": "Feel Good Foodie · fotografia cottage cheese waflí; zodpovedá základnému typu waflí, SAVOR verzia pridáva jahody a skyr.",
     "portionGrams": 250,
     "batchWeight": 250,
     "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží a generických nutričných hodnôt; nejde o laboratórne overené hodnoty. Výsledok sa môže meniť podľa značky cottage cheese, tvarohu, skyru, fety, lososa a ďalších výrobkov. Presne 1 g oleja na vaflovač je započítaný.",
@@ -61195,6 +61195,10 @@ window.SAVOR_RECIPE_DATA = [
       [
         "Olej na potretie vaflovača",
         "1 g"
+      ],
+      [
+        "Soľ na cuketu",
+        "0,5 g"
       ]
     ],
     "steps": [
