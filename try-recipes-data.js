@@ -18,7 +18,7 @@ window.SAVOR_TRY_RECIPES = [
     "method": [
       "pan"
     ],
-    "img": "https://public.keskofiles.com/f/recipe/KR1_18_ohra-paaryna?ar=4%3A3&auto=format&fit=crop&fm=jpg&q=60&w=1440",
+    "img": "https://true-north-kitchen.com/wp-content/uploads/2021/10/barley-porridge-6.jpg",
     "desc": "Jemné jačmenné krúpy s mäkkou hruškou, škoricou, vanilkovým skyrom a malým slaným karamelovým zakončením.",
     "ingredients": [
       [
@@ -70,8 +70,8 @@ window.SAVOR_TRY_RECIPES = [
       "Navrch daj vanilkový skyr a tenký prúžok karamelovej omáčky. Ak je karamel slaný, ďalšiu soľ už nepridávaj."
     ],
     "source": "SAVOR · vlastná adaptácia",
-    "sourceUrl": "https://www.k-ruoka.fi/reseptit/ohra-paaryna-kaneliuunipuuro",
-    "photo": "K-Ruoka · jačmenná kaša s hruškou; ilustračná fotografia podobného jedla, nie presná fotografia tejto verzie.",
+    "sourceUrl": "https://true-north-kitchen.com/creamy-barley-breakfast-porridge/",
+    "photo": "True North Kitchen · skutočná fotografia krémovej jačmennej kaše; SAVOR verzia má namiesto brusníc hrušku a skyr.",
     "yieldCount": 1,
     "yieldUnit": "misky",
     "portionGrams": 440,
@@ -122,7 +122,7 @@ window.SAVOR_TRY_RECIPES = [
     "method": [
       "pan"
     ],
-    "img": "https://www.okokorecepten.nl/i/recepten/kookboeken/2015/eet-jezelf-gezond/havermoutpap-kardemom-pistachenootjes-600.jpg",
+    "img": "https://asset.jamieoliver.com/images/cq7w2e71/production/73118a44362682d82103cbcc70398321128eb693-958x1280.png/51137595.webp?auto=format&fit=crop&fm=webp&h=725&q=80&rect=0%2C2%2C958%2C1277&w=544",
     "desc": "Tmavá kakaová krúpová kaša s kávou, skyr krémom a malou dávkou lieskovcového masla.",
     "ingredients": [
       [
@@ -174,8 +174,8 @@ window.SAVOR_TRY_RECIPES = [
       "Ak chceš výraznejšiu chuť, pridaj štipku instantnej kávy alebo trochu nastrúhanej horkej čokolády; jej množstvo započítaj navyše."
     ],
     "source": "SAVOR · vlastná adaptácia",
-    "sourceUrl": "https://true-north-kitchen.com/creamy-barley-breakfast-porridge/",
-    "photo": "Okoko Recepten · pistáciová kaša; ilustračná fotografia textúry kaše, nie čokoládovej verzie.",
+    "sourceUrl": "https://www.jamieoliver.com/recipes/healthy-breakfast-ideas/chocolate-porridge/",
+    "photo": "Jamie Oliver · skutočná fotografia kakaovej kaše; zodpovedá čokoládovému základu, SAVOR verzia pridáva espresso a lieskovce.",
     "yieldCount": 1,
     "yieldUnit": "misky",
     "portionGrams": 390,
@@ -226,7 +226,7 @@ window.SAVOR_TRY_RECIPES = [
     "method": [
       "pan"
     ],
-    "img": "https://www.okokorecepten.nl/i/recepten/kookboeken/2015/eet-jezelf-gezond/havermoutpap-kardemom-pistachenootjes-600.jpg",
+    "img": null,
     "desc": "Voňavá krúpová kaša s kardamómom, kvapkou ružovej vody, pistáciami a sviežim jogurtovým krémom.",
     "ingredients": [
       [
@@ -279,7 +279,7 @@ window.SAVOR_TRY_RECIPES = [
     ],
     "source": "SAVOR · vlastná adaptácia",
     "sourceUrl": "https://www.okokorecepten.nl/recept/meer-groepen/havermoutpap/havermoutpap-kardemom-pistachenootjes",
-    "photo": "Okoko Recepten · kardamómová pistáciová kaša; podobná chuťová inšpirácia, nie fotografia jačmenných krúp.",
+    "photo": "Fotografia dočasne odstránená: dostupný obrázok zobrazoval inú kašu bez jačmenného základu a bez ruže. Doplniť až po nájdení zodpovedajúcej fotografie.",
     "yieldCount": 1,
     "yieldUnit": "misky",
     "portionGrams": 370,
