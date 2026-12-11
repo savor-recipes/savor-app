@@ -2268,10 +2268,10 @@ window.SAVOR_TRY_RECIPES = [
   {
     "id": "waffle-vanilla-cottage",
     "name": "Vanilkové tvarohovo-cottage wafle s jahodami",
-    "kcal": 242,
+    "kcal": 243,
     "p": 23,
-    "c": 24,
-    "f": 6,
+    "c": 22.5,
+    "f": 7,
     "time": 15,
     "tag": "Sladké raňajky",
     "cats": [
@@ -2330,12 +2330,16 @@ window.SAVOR_TRY_RECIPES = [
       [
         "Štipka soli",
         "1 g"
+      ],
+      [
+        "Olej na potretie vaflovača",
+        "1 g"
       ]
     ],
     "steps": [
       "Cottage cheese, tvaroh, vajce a bielok rozmixuj do hladka. Ak má cottage väčšie hrudky, mixovanie je dôležité pre rovnomerné cesto.",
       "Primiešaj ovsenú múku, prášok do pečiva, vanilku, sladidlo a štipku soli. Nechaj 3–4 minúty postáť, aby ovos absorboval vlhkosť.",
-      "Vaflovač dobre predhrej a podľa potreby zľahka potri olejom; olej navyše nie je započítaný, ak ho použiješ, pridaj ho do výpočtu.",
+      "Vaflovač úplne predhrej a odváž presne 1 g oleja. Rozotri ho po platniach tenkou vrstvou; toto množstvo je zahrnuté v kcal aj tukoch.",
       "Cesto rozdeľ do vaflovača podľa jeho veľkosti. Peč približne 4–6 minút, kým sa wafle spevnia a zľahka zhnednú. Neotváraj ho priskoro, mäkké cesto by sa mohlo roztrhnúť.",
       "Jahody nakrájaj a skyr premiešaj s vanilkou. Wafle nechaj minútu odpočívať na mriežke, aby para nezmäkčila spodok. Podávaj s ovocím a krémom."
     ],
@@ -2344,7 +2348,7 @@ window.SAVOR_TRY_RECIPES = [
     "photo": "Yandex Open Kitchen · fotografia obyčajných cottage/tvarohových waflí; SAVOR verzia má jahody a skyr ako samostatný topping.",
     "portionGrams": 250,
     "batchWeight": 250,
-    "nutritionStatus": "Orientačný výpočet; závisí od cottage cheese, tvarohu a skyru. Olej na vaflovač nie je zahrnutý.",
+    "nutritionStatus": "Orientačný výpočet po započítaní presne 1 g oleja na potretie vaflovača (9 kcal, 1 g tuku). Výsledok sa môže mierne líšiť podľa značiek použitých surovín.",
     "nutritionExtras": {
       "fiber": 2.8,
       "sugars": 7.1,
@@ -2353,7 +2357,7 @@ window.SAVOR_TRY_RECIPES = [
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Odhad podľa gramáží a generických hodnôt; topping je zahrnutý."
+      "method": "Pôvodný orientačný výpočet upravený o 1 g oleja na vaflovač."
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -2378,10 +2382,10 @@ window.SAVOR_TRY_RECIPES = [
   {
     "id": "waffle-chocolate-cottage",
     "name": "Čokoládové cottage wafle s malinami",
-    "kcal": 238,
+    "kcal": 247,
     "p": 23,
     "c": 23,
-    "f": 6,
+    "f": 7,
     "time": 15,
     "tag": "Sladké raňajky",
     "cats": [
@@ -2440,12 +2444,16 @@ window.SAVOR_TRY_RECIPES = [
       [
         "Soľ",
         "štipka"
+      ],
+      [
+        "Olej na potretie vaflovača",
+        "1 g"
       ]
     ],
     "steps": [
       "Cottage cheese, bielok a vajce rozmixuj do hladkej zmesi.",
       "V miske premiešaj ovsenú múku, kakao, prášok do pečiva a štipku soli. Suchú zmes vmiešaj do mokrej a doslaď podľa chuti.",
-      "Cesto nechaj 3 minúty postáť. Ak je príliš husté, pridaj 5–10 ml vody; ak je riedke, pridaj 3 g ovsených vločiek a nechaj ich napučať.",
+      "Vaflovač úplne predhrej a odváž presne 1 g oleja. Rozotri ho po platniach tenkou vrstvou; toto množstvo je zahrnuté v kcal aj tukoch.",
       "Vaflovač predhrej a zľahka potri olejom, ak sa cesto zvykne lepiť. Peč 4–6 minút podľa výkonu prístroja, kým sa wafle dajú ľahko vybrať.",
       "Podávaj s malinami a skyrom. Nechaj wafle pred servírovaním chvíľu na mriežke, aby povrch zostal pevnejší."
     ],
@@ -2454,7 +2462,7 @@ window.SAVOR_TRY_RECIPES = [
     "photo": "Ovkuse · čokoládové tvarohové wafle s malinami; vizuálne zodpovedajú kakaovej waflovej verzii.",
     "portionGrams": 230,
     "batchWeight": 230,
-    "nutritionStatus": "Orientačný výpočet; výsledok závisí od cottage cheese a použitého kakaa. Olej na vaflovač nie je započítaný.",
+    "nutritionStatus": "Orientačný výpočet po započítaní presne 1 g oleja na potretie vaflovača (9 kcal, 1 g tuku). Výsledok sa môže mierne líšiť podľa značiek použitých surovín.",
     "nutritionExtras": {
       "fiber": 4,
       "sugars": 5.2,
@@ -2463,7 +2471,7 @@ window.SAVOR_TRY_RECIPES = [
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Odhad z uvedených gramáží; topping z malín a skyru je započítaný."
+      "method": "Pôvodný orientačný výpočet upravený o 1 g oleja na vaflovač."
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -2488,10 +2496,10 @@ window.SAVOR_TRY_RECIPES = [
   {
     "id": "waffle-zucchini-feta",
     "name": "Slané cuketovo-fetové wafle s cottage dipom",
-    "kcal": 232,
+    "kcal": 241,
     "p": 23,
     "c": 17,
-    "f": 8,
+    "f": 9,
     "time": 20,
     "tag": "Slané raňajky",
     "cats": [
@@ -2554,12 +2562,16 @@ window.SAVOR_TRY_RECIPES = [
       [
         "Čierne korenie",
         "podľa chuti"
+      ],
+      [
+        "Olej na potretie vaflovača",
+        "1 g"
       ]
     ],
     "steps": [
       "Cuketu nastrúhaj nahrubo, jemne osoľ a nechaj 5 minút postáť. Potom ju dôkladne vyžmýkaj v čistej utierke; prebytočná voda by spôsobila, že wafle budú mäkké.",
       "Cottage cheese, bielok a vajce krátko rozmixuj. Vmiešaj ovsenú múku, prášok do pečiva, rozdrobenú fetu, kôpor, cesnak a korenie.",
-      "Do cesta vmiešaj vyžmýkanú cuketu. Zmes má byť hustá a držať tvar; ak je stále vodová, pridaj 3–5 g múky a započítaj ju do makier.",
+      "Vaflovač úplne predhrej a odváž presne 1 g oleja. Rozotri ho po platniach tenkou vrstvou; toto množstvo je zahrnuté v kcal aj tukoch.",
       "Vaflovač dôkladne predhrej a podľa potreby zľahka potri olejom. Cesto rozdeľ do formy a peč 5–7 minút, kým sa wafle odlepia a okraje zhnednú.",
       "Na dip premiešaj cottage cheese s citrónom, kôprom a korením. Podávaj vedľa teplých waflí."
     ],
@@ -2568,7 +2580,7 @@ window.SAVOR_TRY_RECIPES = [
     "photo": "ichkoche.at · cuketové wafle s bylinkami; fotografia zodpovedá slanej cuketovej verzii, SAVOR pridáva cottage dip.",
     "portionGrams": 260,
     "batchWeight": 260,
-    "nutritionStatus": "Orientačný výpočet; závisí od fety a cottage cheese. Olej na vaflovač nie je zahrnutý.",
+    "nutritionStatus": "Orientačný výpočet po započítaní presne 1 g oleja na potretie vaflovača (9 kcal, 1 g tuku). Výsledok sa môže mierne líšiť podľa značiek použitých surovín.",
     "nutritionExtras": {
       "fiber": 2.4,
       "sugars": 4,
@@ -2577,7 +2589,7 @@ window.SAVOR_TRY_RECIPES = [
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Odhad z gramáží; množstvo múky treba upraviť podľa toho, koľko vody cuketa pustí."
+      "method": "Pôvodný orientačný výpočet upravený o 1 g oleja na vaflovač."
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -2602,10 +2614,10 @@ window.SAVOR_TRY_RECIPES = [
   {
     "id": "waffle-carrot-cake",
     "name": "Carrot cake wafle s vanilkovým krémom",
-    "kcal": 258,
+    "kcal": 267,
     "p": 24,
     "c": 27,
-    "f": 6,
+    "f": 7,
     "time": 20,
     "tag": "Sladké raňajky",
     "cats": [
@@ -2664,12 +2676,16 @@ window.SAVOR_TRY_RECIPES = [
       [
         "Vlašské orechy",
         "3 g"
+      ],
+      [
+        "Olej na potretie vaflovača",
+        "1 g"
       ]
     ],
     "steps": [
       "Mrkvu nastrúhaj najemno. Ak je veľmi šťavnatá, jemne ju vytlač, ale nevysuš ju úplne.",
       "Cottage cheese, bielok a vajce rozmixuj. Vmiešaj ovsenú múku, prášok do pečiva, škoricu, vanilku a sladidlo.",
-      "Pridaj mrkvu a premiešaj. Nechaj 3–4 minúty postáť; cesto má byť husté, aby sa vo vaflovači neroztekalo.",
+      "Vaflovač úplne predhrej a odváž presne 1 g oleja. Rozotri ho po platniach tenkou vrstvou; toto množstvo je zahrnuté v kcal aj tukoch.",
       "Vaflovač predhrej, podľa potreby potri minimom oleja a peč 5–7 minút do zlatista. Neotváraj ho, kým sa wafle neoddelia od platní.",
       "Skyr premiešaj s vanilkou a sladidlom. Wafle podávaj s krémom a jemne nasekanými orechmi."
     ],
@@ -2678,7 +2694,7 @@ window.SAVOR_TRY_RECIPES = [
     "photo": "Tasting Table · carrot cake wafle s krémom a orechmi; SAVOR používa ľahší skyr krém a menšie množstvo orechov.",
     "portionGrams": 270,
     "batchWeight": 270,
-    "nutritionStatus": "Orientačný výpočet; závisí od cottage cheese a skyru. Olej na vaflovač nie je zahrnutý.",
+    "nutritionStatus": "Orientačný výpočet po započítaní presne 1 g oleja na potretie vaflovača (9 kcal, 1 g tuku). Výsledok sa môže mierne líšiť podľa značiek použitých surovín.",
     "nutritionExtras": {
       "fiber": 3.8,
       "sugars": 8.4,
@@ -2687,7 +2703,7 @@ window.SAVOR_TRY_RECIPES = [
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Odhad z gramáží; topping z vanilkového skyru je zahrnutý."
+      "method": "Pôvodný orientačný výpočet upravený o 1 g oleja na vaflovač."
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -3646,234 +3662,6 @@ window.SAVOR_TRY_RECIPES = [
     "tryOnly": true
   },
   {
-    "id": "savor-vanilkove-tvarohovo-cottage-wafle",
-    "name": "Vanilkové tvarohovo-cottage wafle s jahodami",
-    "kcal": 242,
-    "p": 25.9,
-    "c": 24.2,
-    "f": 5.2,
-    "time": 20,
-    "tag": "Wafle",
-    "cats": [
-      "Breakfast",
-      "High Protein",
-      "Single Serve",
-      "Sweet"
-    ],
-    "course": "Breakfast",
-    "method": [
-      "waffle-maker"
-    ],
-    "img": "https://cdn2.egglandsbest.com/assets/images/recipes/_recipeImage/Cottage-cheese-protein-waffles.jpg",
-    "desc": "Mäkké voňavé wafle z cottage syra, jemného tvarohu a ovsených vločiek, doplnené jahodami a lyžicou skyru. Bez proteínového prášku; sladkosť a vanilková chuť zostávajú jemné.",
-    "ingredients": [
-      [
-        "Cottage cheese light",
-        "80 g"
-      ],
-      [
-        "Jemný nízkotučný tvaroh",
-        "50 g"
-      ],
-      [
-        "Vaječný bielok",
-        "30 g"
-      ],
-      [
-        "Ovsená múka",
-        "20 g"
-      ],
-      [
-        "Prášok do pečiva",
-        "2 g"
-      ],
-      [
-        "Vanilkový extrakt",
-        "2 ml"
-      ],
-      [
-        "Sladidlo podľa chuti",
-        "podľa chuti"
-      ],
-      [
-        "Jahody",
-        "80 g"
-      ],
-      [
-        "Skyr natural",
-        "30 g"
-      ],
-      [
-        "Olej na potretie vaflovača",
-        "1 g"
-      ],
-      [
-        "Soľ",
-        "malá štipka"
-      ]
-    ],
-    "steps": [
-      "Vaflovač zapni a nechaj ho úplne predhriať podľa návodu výrobcu. Odváž si presne 1 g oleja a rozotri ho po platniach tenkou vrstvou; celé množstvo je započítané v nutričných hodnotách.",
-      "V miske rozmixuj cottage cheese, tvaroh a bielok do hladka. Ak chceš jemnejšiu štruktúru bez kúskov cottage syra, použi tyčový mixér.",
-      "Primiešaj ovsenú múku, prášok do pečiva, vanilkový extrakt, štipku soli a sladidlo. Cesto nechaj 3–4 minúty postáť, aby ovsená múka nasiakla tekutinu. Má byť husté, ale stále roztierateľné; ak je príliš tuhé, pridaj 1–2 čajové lyžičky vody, ktoré nie sú nutrične významné.",
-      "Do predhriateho vaflovača daj cesto a rozotri ho tak, aby pokrylo plochu bez preplnenia okrajov. Peč podľa výkonu prístroja približne 4–6 minút. Prvých pár minút vaflovač neotváraj, aby sa wafle neroztrhli.",
-      "Keď sú wafle zlatisté a povrch je pevný, opatrne ich vyber a nechaj 1 minútu odpočívať na mriežke. Na mriežke sa spodok nezaparí a zostane pevnejší.",
-      "Jahody očisti a nakrájaj. Skyr premiešaj s kvapkou vanilky alebo sladidla a podávaj ho na wafliach spolu s jahodami."
-    ],
-    "source": "SAVOR · vlastná ľahšia adaptácia cottage-cheese waffles podľa Eggland’s Best; upravené bez proteínového prášku a s tvarohom.",
-    "sourceUrl": "https://www.egglandsbest.com/recipes/cottage-cheese-protein-waffles",
-    "photo": "Eggland’s Best · fotografia cottage-cheese waffles s čerstvými jahodami a čučoriedkami; zodpovedá typu cesta aj ovocnému servírovaniu.",
-    "portionGrams": 270,
-    "batchWeight": 270,
-    "nutritionStatus": "Orientačný výpočet podľa generických hodnôt použitých surovín. Počíta sa 1 g oleja na potretie vaflovača; konkrétne cottage, tvaroh a skyr môžu výsledok mierne zmeniť.",
-    "nutritionExtras": {
-      "fiber": 2.8,
-      "sugars": 8.4,
-      "saturatedFat": 1.5,
-      "salt": 0.5,
-      "status": "estimated",
-      "coverage": 100,
-      "missingIngredients": [],
-      "method": "Odhadovaný súčet 80 g cottage cheese light, 50 g nízkotučného tvarohu, 30 g bielka, 20 g ovsenej múky, 80 g jahôd, 30 g skyru a 1 g oleja."
-    },
-    "dietaryFlags": {
-      "vegetarian": true,
-      "vegan": false,
-      "verifiedAgainstIngredients": true,
-      "note": "Obsahuje mlieko a vajce. Ovsená múka môže obsahovať stopy lepku; pri celiakii použi certifikovanú bezlepkovú."
-    },
-    "isMealPrep": false,
-    "isSingleServe": true,
-    "about": "Jedna sýta sladká raňajková porcia bez proteínového prášku. Cottage a tvaroh dodajú bielkoviny, ovsená múka pomôže udržať wafle mäkké vo vnútri.",
-    "difficulty": "Jednoduché",
-    "prepTime": 8,
-    "cookTime": 12,
-    "tips": "Vaflovač musí byť dobre predhriaty a prvé minúty ho neotváraj. Wafle nechaj po upečení na mriežke, nie na tanieri, aby nezvlhli.",
-    "variations": "Jahody môžeš vymeniť za maliny alebo čučoriedky; pri zmene ovocia sa mierne zmenia kcal a sacharidy. Na extra vanilkovú chuť pridaj vanilkový prášok alebo extrakt, nie ďalší tuk.",
-    "storage": "Najlepšie chutia čerstvé. Vychladnuté wafle môžeš uložiť do chladničky na 1 deň a znovu zohriať vo vaflovači alebo hriankovači.",
-    "testStatus": "untested",
-    "yieldCount": 1,
-    "yieldUnit": "porcie",
-    "tryOnly": true,
-    "isPublic": true
-  },
-  {
-    "id": "savor-brownie-cottage-wafle",
-    "name": "Brownie cottage wafle s kakaom a višňami",
-    "kcal": 234,
-    "p": 23.2,
-    "c": 25.1,
-    "f": 4.8,
-    "time": 20,
-    "tag": "Wafle · High Protein",
-    "cats": [
-      "Breakfast",
-      "High Protein",
-      "Single Serve",
-      "Sweet"
-    ],
-    "course": "Breakfast",
-    "method": [
-      "waffle-maker"
-    ],
-    "img": "https://healthbeet.org/wp-content/uploads/2023/01/best-ever-chocolate-protein-waffles-without-protein-powder.jpg",
-    "desc": "Čokoládové wafle s výraznou kakaovou chuťou, višňami a sviežim skyr krémom. Bez proteínového prášku.",
-    "ingredients": [
-      [
-        "Cottage cheese light",
-        "80 g"
-      ],
-      [
-        "Vaječné bielky",
-        "50 g"
-      ],
-      [
-        "Ovsená múka",
-        "18 g"
-      ],
-      [
-        "Kakao",
-        "6 g"
-      ],
-      [
-        "Skyr natural",
-        "40 g"
-      ],
-      [
-        "Višne, odkôstkované",
-        "60 g"
-      ],
-      [
-        "Horká čokoláda 70 %",
-        "2 g"
-      ],
-      [
-        "Prášok do pečiva",
-        "2 g"
-      ],
-      [
-        "Vanilkový extrakt",
-        "2 ml"
-      ],
-      [
-        "Olej na potretie vaflovača",
-        "1 g"
-      ],
-      [
-        "Sladidlo podľa chuti",
-        "podľa chuti"
-      ],
-      [
-        "Soľ",
-        "štipka"
-      ]
-    ],
-    "steps": [
-      "Vaflovač predhrej a odváž presne 1 g oleja. Rozotri ho po platniach tenkou vrstvou; olej je započítaný v nutričných hodnotách.",
-      "Cottage cheese, bielky a skyr rozmixuj dohladka. Vmiešaj ovsenú múku, kakao, prášok do pečiva, vanilku, sladidlo a štipku soli.",
-      "Cesto nechaj 3–4 minúty postáť. Ak je príliš husté, pridaj 1–2 čajové lyžičky vody.",
-      "Cesto rozotri do predhriateho vaflovača a peč približne 4–6 minút. Neotváraj ho, kým para výrazne neustúpi a povrch sa nespevní.",
-      "Višne krátko zohrej v malom kastróliku s lyžicou vody, len kým pustia šťavu a zmäknú. Nepridávaj cukor; doslaď podľa chuti.",
-      "Wafle nechaj minútu na mriežke, polej višňami a posyp najemno nasekanou horkou čokoládou."
-    ],
-    "source": "SAVOR · vlastná odľahčená adaptácia; inšpirácia a fotografia uvedené pri zdroji.",
-    "sourceUrl": "https://healthbeet.org/chocolate-protein-waffle-without-protein-powder/",
-    "photo": "Health Beet · skutočná fotografia čokoládových cottage waflí; v SAVOR verzii sa podávajú s višňami a skyr krémom.",
-    "portionGrams": 270,
-    "batchWeight": 270,
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží a generických nutričných hodnôt. Olej na potretie vaflovača je presne započítaný (1 g); konkrétne značky mliečnych výrobkov a údeného lososa môžu výsledok mierne zmeniť.",
-    "nutritionExtras": {
-      "status": "estimated",
-      "coverage": 100,
-      "missingIngredients": [],
-      "fiber": 3,
-      "sugars": 5,
-      "saturatedFat": 1.5,
-      "salt": 0.8,
-      "method": "Odhadovaný súčet všetkých uvedených surovín vrátane 1 g oleja na vaflovač."
-    },
-    "dietaryFlags": {
-      "vegetarian": true,
-      "vegan": false,
-      "verifiedAgainstIngredients": true,
-      "note": "Obsahuje mlieko a vajce; lososová verzia obsahuje aj rybu."
-    },
-    "isMealPrep": false,
-    "isSingleServe": true,
-    "about": "Jedna sladká porcia v štýle brownie; cottage a bielky zvyšujú obsah bielkovín bez proteínového prášku.",
-    "difficulty": "Jednoduché",
-    "prepTime": 8,
-    "cookTime": 12,
-    "tips": "Na výraznejšiu brownie chuť použi kvalitné nesladené kakao. Wafle nechaj po upečení na mriežke, aby nezvlhli.",
-    "variations": "Višne možno nahradiť malinami; pri mrazenom ovocí ho najprv rozmraz a zlej prebytočnú šťavu.",
-    "storage": "Najlepšie chutia čerstvé. Upečené a vychladnuté wafle bez čerstvého dipu možno uchovať v chladničke do 24 hodín a znovu zohriať vo vaflovači.",
-    "testStatus": "untested",
-    "yieldCount": 1,
-    "yieldUnit": "porcia",
-    "tryOnly": true,
-    "isPublic": true
-  },
-  {
     "id": "savor-zemiakove-cottage-wafle",
     "name": "Chrumkavé zemiakové cottage wafle s bylinkovým dipom",
     "kcal": 321,
@@ -3949,7 +3737,7 @@ window.SAVOR_TRY_RECIPES = [
     "photo": "NÖM · fotografia zemiakových cottage waflí s cottage toppingom; použitá ako vizuálne zodpovedajúca referencia.",
     "portionGrams": 310,
     "batchWeight": 310,
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží a generických nutričných hodnôt. Olej na potretie vaflovača je presne započítaný (1 g); konkrétne značky mliečnych výrobkov a údeného lososa môžu výsledok mierne zmeniť.",
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt; 1 g oleja na vaflovač je započítaný.",
     "nutritionExtras": {
       "status": "estimated",
       "coverage": 100,
@@ -3964,7 +3752,7 @@ window.SAVOR_TRY_RECIPES = [
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Obsahuje mlieko a vajce; lososová verzia obsahuje aj rybu."
+      "note": "Obsahuje mlieko a vajce."
     },
     "isMealPrep": false,
     "isSingleServe": true,
@@ -3974,122 +3762,6 @@ window.SAVOR_TRY_RECIPES = [
     "cookTime": 12,
     "tips": "Použi vychladnuté, nie horúce zemiaky. Vaflovač otváraj až keď sa wafle samé ľahko oddeľujú od platní.",
     "variations": "Do cesta môžeš pridať 20 g najemno nastrúhanej cukety, ale po nastrúhaní ju dôkladne vyžmýkaj.",
-    "storage": "Najlepšie chutia čerstvé. Upečené a vychladnuté wafle bez čerstvého dipu možno uchovať v chladničke do 24 hodín a znovu zohriať vo vaflovači.",
-    "testStatus": "untested",
-    "yieldCount": 1,
-    "yieldUnit": "porcia",
-    "tryOnly": true,
-    "isPublic": true
-  },
-  {
-    "id": "savor-carrot-cake-wafle",
-    "name": "Carrot cake wafle s vanilkovým skyr krémom",
-    "kcal": 238,
-    "p": 24.1,
-    "c": 26.8,
-    "f": 4.9,
-    "time": 20,
-    "tag": "Wafle · High Protein",
-    "cats": [
-      "Breakfast",
-      "High Protein",
-      "Single Serve",
-      "Sweet"
-    ],
-    "course": "Breakfast",
-    "method": [
-      "waffle-maker"
-    ],
-    "img": "https://ginacaputo.com/cdn/shop/articles/carrot_cake_protein_waffles_large.jpg?v=1650572267",
-    "desc": "Voňavé mrkvové wafle so škoricou, zázvorom a vanilkovým krémom; chuť carrot cake v ľahšej raňajkovej verzii.",
-    "ingredients": [
-      [
-        "Cottage cheese light",
-        "70 g"
-      ],
-      [
-        "Vaječné bielky",
-        "60 g"
-      ],
-      [
-        "Ovsená múka",
-        "20 g"
-      ],
-      [
-        "Mrkva, najemno nastrúhaná",
-        "40 g"
-      ],
-      [
-        "Skyr natural",
-        "40 g"
-      ],
-      [
-        "Javorový sirup",
-        "5 g"
-      ],
-      [
-        "Prášok do pečiva",
-        "2 g"
-      ],
-      [
-        "Škorica",
-        "1 g"
-      ],
-      [
-        "Mletý zázvor",
-        "0.3 g"
-      ],
-      [
-        "Vanilkový extrakt",
-        "2 ml"
-      ],
-      [
-        "Olej na potretie vaflovača",
-        "1 g"
-      ],
-      [
-        "Sladidlo podľa chuti",
-        "podľa chuti"
-      ]
-    ],
-    "steps": [
-      "Vaflovač predhrej. Odváž 1 g oleja a rovnomerne ním potri platne.",
-      "Cottage cheese a bielky rozmixuj dohladka. Primiešaj ovsenú múku, prášok do pečiva, škoricu, zázvor, vanilku a javorový sirup.",
-      "Mrkvu nastrúhaj najemno. Ak je veľmi šťavnatá, jemne ju stlač v dlani, potom ju vmiešaj do cesta.",
-      "Cesto nechaj 3 minúty odpočívať a potom ho rozdeľ do vaflovača. Peč približne 4–6 minút, kým sú wafle pevné a zlatisté.",
-      "Skyr ochuť vanilkou a sladidlom. Ak chceš redší krém, pridaj čajovú lyžičku vody.",
-      "Wafle nechaj krátko vychladnúť na mriežke a podávaj s vanilkovým skyr krémom."
-    ],
-    "source": "SAVOR · vlastná odľahčená adaptácia; inšpirácia a fotografia uvedené pri zdroji.",
-    "sourceUrl": "https://ginacaputo.com/blogs/one-bowl-wonders/carrot-cake-protein-waffles",
-    "photo": "Gina Caputo · originálna fotografia carrot cake protein waffles.",
-    "portionGrams": 280,
-    "batchWeight": 280,
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží a generických nutričných hodnôt. Olej na potretie vaflovača je presne započítaný (1 g); konkrétne značky mliečnych výrobkov a údeného lososa môžu výsledok mierne zmeniť.",
-    "nutritionExtras": {
-      "status": "estimated",
-      "coverage": 100,
-      "missingIngredients": [],
-      "fiber": 3,
-      "sugars": 5,
-      "saturatedFat": 1.5,
-      "salt": 0.8,
-      "method": "Odhadovaný súčet všetkých uvedených surovín vrátane 1 g oleja na vaflovač."
-    },
-    "dietaryFlags": {
-      "vegetarian": true,
-      "vegan": false,
-      "verifiedAgainstIngredients": true,
-      "note": "Obsahuje mlieko a vajce; lososová verzia obsahuje aj rybu."
-    },
-    "isMealPrep": false,
-    "isSingleServe": true,
-    "about": "Jedna porcia s mrkvou a korením, bez proteínového prášku a s krémom zo skyru.",
-    "difficulty": "Jednoduché",
-    "prepTime": 8,
-    "cookTime": 12,
-    "tips": "Mrkvu strúhaj najemno, aby sa stihla počas pečenia zmäkčiť. Vaflovač neotváraj predčasne.",
-    "variations": "Pre výraznejšiu chuť pridaj trochu pomarančovej kôry; orechy by zvýšili kalorickú hodnotu.",
     "storage": "Najlepšie chutia čerstvé. Upečené a vychladnuté wafle bez čerstvého dipu možno uchovať v chladničke do 24 hodín a znovu zohriať vo vaflovači.",
     "testStatus": "untested",
     "yieldCount": 1,
@@ -4176,7 +3848,7 @@ window.SAVOR_TRY_RECIPES = [
     "photo": "Wikimedia Commons · Attonio, CC BY-SA 4.0; fotografia pistáciovo-malinovej waffle.",
     "portionGrams": 260,
     "batchWeight": 260,
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží a generických nutričných hodnôt. Olej na potretie vaflovača je presne započítaný (1 g); konkrétne značky mliečnych výrobkov a údeného lososa môžu výsledok mierne zmeniť.",
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt; 1 g oleja na vaflovač je započítaný.",
     "nutritionExtras": {
       "status": "estimated",
       "coverage": 100,
@@ -4191,7 +3863,7 @@ window.SAVOR_TRY_RECIPES = [
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Obsahuje mlieko a vajce; lososová verzia obsahuje aj rybu."
+      "note": "Obsahuje mlieko, vajce, ovos a pistácie."
     },
     "isMealPrep": false,
     "isSingleServe": true,
@@ -4288,7 +3960,7 @@ window.SAVOR_TRY_RECIPES = [
     "photo": "Elizabeth’s Kitchen Diary · originálna fotografia tmavých čokoládových waflí s čerešňovým kompótom a krémom.",
     "portionGrams": 290,
     "batchWeight": 290,
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží a generických nutričných hodnôt. Olej na potretie vaflovača je presne započítaný (1 g); konkrétne značky mliečnych výrobkov a údeného lososa môžu výsledok mierne zmeniť.",
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt; 1 g oleja na vaflovač je započítaný.",
     "nutritionExtras": {
       "status": "estimated",
       "coverage": 100,
@@ -4303,7 +3975,7 @@ window.SAVOR_TRY_RECIPES = [
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Obsahuje mlieko a vajce; lososová verzia obsahuje aj rybu."
+      "note": "Obsahuje mlieko, vajce, ovos a kakao."
     },
     "isMealPrep": false,
     "isSingleServe": true,
@@ -4322,11 +3994,11 @@ window.SAVOR_TRY_RECIPES = [
   },
   {
     "id": "savor-slané-wafle-losos-vajce",
-    "name": "Slané wafle s údeným lososom, vajíčkom a kôprom",
-    "kcal": 298,
-    "p": 28.4,
+    "name": "Slané wafle s údeným lososom a vajíčkom",
+    "kcal": 314,
+    "p": 27.6,
     "c": 24.5,
-    "f": 9.1,
+    "f": 11.2,
     "time": 20,
     "tag": "Wafle · High Protein",
     "cats": [
@@ -4340,11 +4012,11 @@ window.SAVOR_TRY_RECIPES = [
       "waffle-maker"
     ],
     "img": "https://www.savoryonline.com/app/uploads/recipes/99864/latke-waffles-with-smoked-salmon-640x640-c-center.jpg",
-    "desc": "Slané špenátové wafle s údeným lososom, citrónovo-kôprovým krémom a jemným cottage základom.",
+    "desc": "Slané špenátové wafle s údeným lososom, vajíčkom a ľahkým citrónovo-kôprovým krémom.",
     "ingredients": [
       [
         "Cottage cheese light",
-        "60 g"
+        "40 g"
       ],
       [
         "Vaječné bielky",
@@ -4360,15 +4032,19 @@ window.SAVOR_TRY_RECIPES = [
       ],
       [
         "Údený losos",
+        "35 g"
+      ],
+      [
+        "Vajce",
         "50 g"
       ],
       [
         "Light cream cheese",
-        "20 g"
+        "10 g"
       ],
       [
         "Skyr natural",
-        "30 g"
+        "20 g"
       ],
       [
         "Citrónová šťava",
@@ -4392,38 +4068,38 @@ window.SAVOR_TRY_RECIPES = [
       ]
     ],
     "steps": [
-      "Vaflovač predhrej a odváž 1 g oleja na potretie platní.",
-      "Cottage cheese rozmixuj s bielkami a ovsenou múkou. Vmiešaj prášok do pečiva a čierne korenie.",
-      "Špenát nasekaj nadrobno, krátko ho spar alebo nechaj zvädnúť na suchej panvici a nechaj vychladnúť. Vmiešaj ho do cesta.",
-      "Cesto rozdeľ do vaflovača a peč 4–6 minút, kým sú wafle pevné. Vaflovač neotváraj priskoro.",
-      "Cream cheese premiešaj so skyrom, citrónovou šťavou a nasekaným kôprom. Ak je dip príliš hustý, pridaj pár kvapiek vody.",
-      "Wafle podávaj s kôprovým krémom a plátkami údeného lososa. Ak chceš vajíčko, použi 1 malé vajce namiesto časti cream cheese a uprav kcal podľa zmeny."
+      "Vaflovač úplne predhrej a odváž presne 1 g oleja. Rozotri ho po platniach tenkou vrstvou; olej je započítaný v nutričných hodnotách.",
+      "Cottage cheese rozmixuj s bielkami. Vmiešaj ovsenú múku, prášok do pečiva a čierne korenie.",
+      "Špenát nasekaj nadrobno, krátko ho spar alebo nechaj zvädnúť na suchej panvici. Nechaj vychladnúť a vmiešaj do cesta.",
+      "Cesto rozdeľ do vaflovača a peč približne 4–6 minút, kým sú wafle pevné. Vaflovač neotváraj priskoro.",
+      "Vajce priprav na mäkko alebo pošíruj vo vode bez oleja. Cream cheese premiešaj so skyrom, citrónovou šťavou a nasekaným kôprom.",
+      "Wafle podávaj s kôprovým krémom, údeným lososom a vajíčkom. Vajce je zahrnuté v nutričných hodnotách."
     ],
     "source": "SAVOR · vlastná odľahčená adaptácia; inšpirácia a fotografia uvedené pri zdroji.",
     "sourceUrl": "https://www.savoryonline.com/recipes/latke-waffles-with-smoked-salmon/",
-    "photo": "Savory Online · originálna fotografia zemiakových waflí s údeným lososom a krémovým dipom.",
-    "portionGrams": 300,
-    "batchWeight": 300,
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží a generických nutričných hodnôt. Olej na potretie vaflovača je presne započítaný (1 g); konkrétne značky mliečnych výrobkov a údeného lososa môžu výsledok mierne zmeniť.",
+    "photo": "Savory Online · originálna fotografia zemiakových waflí s údeným lososom a vajcovým toppingom.",
+    "portionGrams": 320,
+    "batchWeight": 320,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží; zahŕňa 1 g oleja na vaflovač, 35 g údeného lososa a 50 g vajca. Obsah soli sa líši podľa údeného lososa a cream cheese.",
     "nutritionExtras": {
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
       "fiber": 3,
-      "sugars": 5,
-      "saturatedFat": 1.5,
-      "salt": 0.8,
-      "method": "Odhadovaný súčet všetkých uvedených surovín vrátane 1 g oleja na vaflovač."
+      "sugars": 3,
+      "saturatedFat": 2.5,
+      "salt": 1.6,
+      "method": "Odhadovaný súčet všetkých ingrediencií vrátane vajca a 1 g oleja."
     },
     "dietaryFlags": {
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Obsahuje mlieko a vajce; lososová verzia obsahuje aj rybu."
+      "note": "Obsahuje mlieko, vajce, ovos a rybu."
     },
     "isMealPrep": false,
     "isSingleServe": true,
-    "about": "Jedna kompletná slaná porcia s lososom a mliečnym dipom; bez vyprážania na panvici.",
+    "about": "Jedna kompletná slaná porcia s lososom a vajíčkom; vajce sa pripravuje bez tuku a olej na vaflovač je presne započítaný.",
     "difficulty": "Jednoduché",
     "prepTime": 8,
     "cookTime": 12,
