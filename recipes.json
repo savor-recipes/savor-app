@@ -62161,5 +62161,745 @@
     "tryOnly": false,
     "isPublic": true,
     "testStatus": "untested"
+  },
+  {
+    "id": "savor-orange-chicken-light",
+    "name": "Orange chicken s jazmínovou ryžou",
+    "kcal": 426,
+    "p": 38.1,
+    "c": 51.2,
+    "f": 6.8,
+    "time": 35,
+    "tag": "Orange chicken",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Single Serve",
+      "Asian",
+      "Chinese"
+    ],
+    "course": "Main",
+    "method": [
+      "pan",
+      "air-fryer"
+    ],
+    "img": "https://www.recipetineats.com/tachyon/2026/06/Orange-chicken-0.jpg?fit=900%2C1350",
+    "desc": "Chrumkavé kúsky kuracích pŕs v lesklej pomarančovo-zázvorovej omáčke s cesnakom, podávané s menšou porciou jazmínovej ryže a brokolicou. Olej, škrob aj sladidlo sú započítané.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "140 g"
+      ],
+      [
+        "Jazmínová ryža, suchá",
+        "25 g"
+      ],
+      [
+        "Kukuričný škrob",
+        "12 g"
+      ],
+      [
+        "Olej na opekanie",
+        "4 g"
+      ],
+      [
+        "Čerstvá pomarančová šťava",
+        "50 g"
+      ],
+      [
+        "Pomarančová kôra, najemno",
+        "1 g"
+      ],
+      [
+        "Med",
+        "8 g"
+      ],
+      [
+        "Svetlá sójová omáčka",
+        "10 ml"
+      ],
+      [
+        "Ryžový ocot",
+        "10 ml"
+      ],
+      [
+        "Cesnak",
+        "4 g"
+      ],
+      [
+        "Čerstvý zázvor",
+        "5 g"
+      ],
+      [
+        "Brokolica",
+        "100 g"
+      ],
+      [
+        "Sezamové semienka",
+        "1 g"
+      ],
+      [
+        "Biele alebo čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Ryžu prepláchni, daj do malého hrnca s približne 50 ml vody a štipkou soli. Prikry a var na miernom ohni 10–12 minút; potom nechaj 5 minút dôjsť pod pokrievkou.",
+      "Brokolicu rozdeľ na malé ružičky. Uvar ju v pare 4–5 minút alebo krátko podus s lyžicou vody, aby zostala svieža a pevná.",
+      "Kuracie prsia nakrájaj na rovnomerné kúsky. Premiešaj ich s polovicou sójovej omáčky, polovicou zázvoru a korením. Prisyp škrob a dôkladne premiešaj, aby sa vytvoril tenký súvislý povlak. Nepoužívaj ďalší škrob navyše.",
+      "Na kvalitnej nepriľnavej panvici rozohrej presne odvážené 4 g oleja. Kuracie kúsky rozlož v jednej vrstve a opekaj na stredne vyššom ohni približne 3–4 minúty, potom otoč a dopeč ďalšie 3–4 minúty. Ak sa nezmestia, priprav ich na dve dávky; nepridávaj ďalší olej.",
+      "V malej miske rozmiešaj pomarančovú šťavu, med, zvyšnú sójovú omáčku, ocot a zvyšný zázvor. Pridaj nastrúhanú pomarančovú kôru až na konci, aby zostala vôňa svieža.",
+      "Keď je kurča prepečené (vnútorná teplota aspoň 74 °C), vyber ho na tanier. Do tej istej panvice daj nasekaný cesnak a krátko ho rozvoňaj 15–20 sekúnd. Vlej pomarančovú zmes a nechaj 1–2 minúty prebublať, kým sa leskne a mierne zhustne.",
+      "Vráť kurča do panvice a rýchlo premiešaj, aby sa každý kúsok obalil omáčkou. Podávaj s odváženou ryžou a brokolicou, posypané sezamom."
+    ],
+    "source": "SAVOR · odľahčená domáca adaptácia; technika a chuťová inšpirácia RecipeTin Eats.",
+    "sourceUrl": "https://www.recipetineats.com/orange-chicken/",
+    "photo": "RecipeTin Eats · fotografia orange chicken s lesklou pomarančovou omáčkou, ryžou a pomarančom; ilustruje konkrétne jedlo.",
+    "portionGrams": 370,
+    "batchWeight": 370,
+    "nutritionStatus": "Odhadnutý prepočet podľa uvedených gramáží a generických nutričných hodnôt; všetok olej, škrob, med aj ryža sú započítané. Ryža je uvedená v suchej hmotnosti.",
+    "nutritionExtras": {
+      "fiber": 4.2,
+      "sugars": 11.5,
+      "saturatedFat": 1.2,
+      "salt": 1.1,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet všetkých uvedených surovín vrátane 4 g oleja, 12 g škrobu, medu, pomarančovej omáčky, suchej ryže a brokolice."
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje sóju a sezam; skontroluj zloženie sójovej omáčky."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Pomarančové kura v štýle obľúbeného čínsko-amerického take-away jedla, s výraznou citrusovou vôňou a menšou porciou ryže.",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 20,
+    "tips": "Pomarančovú kôru pridaj až do omáčky tesne pred dokončením. Kúsky nepreplň panvicu, inak sa budú dusiť namiesto opekania.",
+    "variations": "Pre ostrejšiu verziu pridaj chilli vločky. Pri bezlepkovej verzii použi tamari a skontroluj ostatné omáčky.",
+    "storage": "Kurča, ryžu a brokolicu skladuj oddelene v uzavretej nádobe v chladničke do 2 dní. Pri ohrievaní pridaj lyžicu vody.",
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-sticky-honey-garlic-chicken",
+    "name": "Sticky honey garlic chicken s ryžou a zelenými fazuľkami",
+    "kcal": 404,
+    "p": 42.5,
+    "c": 44.1,
+    "f": 5.6,
+    "time": 25,
+    "tag": "Honey garlic",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Single Serve",
+      "Asian"
+    ],
+    "course": "Main",
+    "method": [
+      "pan"
+    ],
+    "img": "https://www.recipetineats.com/tachyon/2018/09/Honey-Garlic-Chicken-Breast_5.jpg",
+    "desc": "Šťavnaté kuracie prsia s lepkavou medovo-cesnakovou glazúrou, malou porciou ryže a zelenými fazuľkami. Omáčka je výrazná, no množstvo medu a oleja je presne odvážené.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "160 g"
+      ],
+      [
+        "Jazmínová ryža, suchá",
+        "30 g"
+      ],
+      [
+        "Zelené fazuľky",
+        "120 g"
+      ],
+      [
+        "Med",
+        "8 g"
+      ],
+      [
+        "Hladká múka",
+        "5 g"
+      ],
+      [
+        "Olej",
+        "3 g"
+      ],
+      [
+        "Svetlá sójová omáčka",
+        "8 ml"
+      ],
+      [
+        "Jablčný alebo ryžový ocot",
+        "10 ml"
+      ],
+      [
+        "Cesnak",
+        "5 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Ryžu prepláchni a uvar v približne 60 ml vody pod pokrievkou 10–12 minút. Po dovarení nechaj 5 minút odstáť.",
+      "Zelené fazuľky očisti. Vlož ich do vriacej osolenej vody na 3–4 minúty, potom sceď. Môžeš ich tiež pripraviť v pare.",
+      "Kuracie prsia osušíš papierovou utierkou a rozrež pozdĺžne na tenšie plátky rovnakej hrúbky. Osoľ, okoreň a zľahka popráš 5 g múky; prebytočnú múku stras.",
+      "Na nepriľnavej panvici rozohrej 3 g oleja. Kurča opekaj približne 3 minúty z každej strany, podľa hrúbky až do úplného prepečenia. Odlož na tanier.",
+      "Do panvice pridaj nadrobno nasekaný cesnak a krátko ho rozvoňaj. Prilej ocot, sójovú omáčku, med a 1–2 lyžice vody. Miešaj na miernom ohni, kým sa med rozpustí a omáčka začne jemne bublať.",
+      "Vráť kurča do panvice a obracaj ho v glazúre približne 30–60 sekúnd. Ak omáčka príliš zhustne, pridaj trochu vody; nenechaj med pripáliť.",
+      "Podávaj s ryžou a fazuľkami. Zvyšnú glazúru rozdeľ rovnomerne na porciu, aby sa jej množstvo započítané v makrách nestratilo."
+    ],
+    "source": "SAVOR · odľahčená domáca adaptácia; inšpirácia RecipeTin Eats.",
+    "sourceUrl": "https://www.recipetineats.com/honey-garlic-chicken/",
+    "photo": "RecipeTin Eats · fotografia kuracích pŕs s hustou medovo-cesnakovou glazúrou.",
+    "portionGrams": 350,
+    "batchWeight": 350,
+    "nutritionStatus": "Odhadnutý prepočet podľa uvedených gramáží a generických nutričných hodnôt; započítaný je celý olej, múka aj med. Ryža je suchá hmotnosť.",
+    "nutritionExtras": {
+      "fiber": 4.4,
+      "sugars": 10.1,
+      "saturatedFat": 1.1,
+      "salt": 1.1,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet všetkých surovín vrátane 3 g oleja, 5 g múky, 8 g medu, ryže a fazuliek."
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje pšenicu a sóju."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Rýchle kuracie prsia s lesklou medovo-cesnakovou omáčkou, ktorá sa zachytí na jemnej múčnej vrstvičke.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 15,
+    "tips": "Med pridávaj až po opečení kurčaťa a omáčku var krátko na miernom ohni, aby nestmavla a nezhorkla.",
+    "variations": "Ryžu môžeš vymeniť za väčšiu porciu dusenej zeleniny; v takom prípade sa zmení energetická hodnota.",
+    "storage": "V chladničke skladuj do 2 dní. Omáčka pri chladení zhustne; pri ohrievaní pridaj lyžicu vody.",
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-pad-kra-pao-gai-light",
+    "name": "Pad kra pao gai s thajskou bazalkou a ryžou",
+    "kcal": 438,
+    "p": 45.2,
+    "c": 37.5,
+    "f": 10.9,
+    "time": 25,
+    "tag": "Thai",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Single Serve",
+      "Asian",
+      "Thai"
+    ],
+    "course": "Main",
+    "method": [
+      "pan"
+    ],
+    "img": "https://cdn-akamai.lkk.com/-/media/pad-kra-pao-thai-basil-chicken.jpg?h=465&hash=84BBEC005E8A497DCA4900F689079661&iar=0&w=600",
+    "desc": "Thajské kuracie mäso restované s cesnakom, chilli a aromatickou bazalkou, s ryžou a vajíčkom. Olej je obmedzený a presne započítaný; chuť zostáva výrazná vďaka rybacej a ustricovej omáčke.",
+    "ingredients": [
+      [
+        "Kuracie mleté mäso, chudé",
+        "150 g"
+      ],
+      [
+        "Jazmínová ryža, suchá",
+        "30 g"
+      ],
+      [
+        "Zelené fazuľky",
+        "70 g"
+      ],
+      [
+        "Vajce",
+        "1 ks (50 g)"
+      ],
+      [
+        "Šalotka",
+        "15 g"
+      ],
+      [
+        "Cesnak",
+        "6 g"
+      ],
+      [
+        "Čerstvé chilli",
+        "5 g"
+      ],
+      [
+        "Thajská bazalka alebo holy basil",
+        "8 g"
+      ],
+      [
+        "Ustricová omáčka",
+        "8 g"
+      ],
+      [
+        "Svetlá sójová omáčka",
+        "5 ml"
+      ],
+      [
+        "Rybacia omáčka",
+        "5 ml"
+      ],
+      [
+        "Cukor",
+        "2 g"
+      ],
+      [
+        "Olej",
+        "3 g"
+      ]
+    ],
+    "steps": [
+      "Ryžu prepláchni a uvar v približne 60 ml vody. Prikrytú ju nechaj na miernom ohni 10–12 minút a potom 5 minút dôjsť.",
+      "Cesnak a chilli nasekaj nadrobno alebo ich spolu nahrubo rozdrv v mažiari. Šalotku nakrájaj na drobné kúsky, fazuľky na krátke kúsky a bazalku oddeľ od stoniek.",
+      "V malej miske premiešaj ustricovú omáčku, sójovú omáčku, rybaciu omáčku, cukor a 1 lyžicu vody.",
+      "Na nepriľnavej panvici rozohrej odvážené 3 g oleja. Pridaj cesnak, chilli a šalotku; restuj približne 30 sekúnd, aby sa rozvoňali, ale nezhnedli.",
+      "Pridaj mleté kuracie mäso a rozdeľ ho vareškou na malé kúsky. Opekaj na vyššom ohni 4–5 minút, kým sa úplne prepečie. Pridaj fazuľky a restuj ďalšie 2 minúty.",
+      "Vlej pripravenú omáčku a miešaj, kým sa mäso rovnomerne obalí a tekutina sa čiastočne odparí. Vypni oheň, vmiešaj bazalku a nechaj ju len zvädnúť.",
+      "Na malej nepriľnavej panvici priprav vajce. Ak použiješ olej, ktorý nie je uvedený v surovinách, musíš ho odvážiť a pripočítať; ideálne použi kvalitnú nepriľnavú panvicu bez ďalšieho tuku.",
+      "Podávaj kuracie mäso s ryžou a vajíčkom. Bazalka sa pridáva až na konci, aby si zachovala svoju typickú vôňu."
+    ],
+    "source": "SAVOR · odľahčená domáca adaptácia; chuťový základ a technika podľa Lee Kum Kee.",
+    "sourceUrl": "https://usa.lkk.com/en/recipes/pad-kra-pao-recipe---thai-basil-chicken",
+    "photo": "Lee Kum Kee · fotografia pad kra pao s kuracím mäsom, bazalkou a vajíčkom.",
+    "portionGrams": 357,
+    "batchWeight": 357,
+    "nutritionStatus": "Odhadnutý prepočet podľa uvedených gramáží a generických nutričných hodnôt; započítané sú 3 g oleja a celé vajce. Ryža je suchá hmotnosť.",
+    "nutritionExtras": {
+      "fiber": 2.7,
+      "sugars": 3.1,
+      "saturatedFat": 2.6,
+      "salt": 2,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet všetkých surovín vrátane vajca, 3 g oleja, omáčok a suchej ryže."
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje vajce, sóju, ryby a mäkkýše (ustrice); pálivosť závisí od chilli."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Jedna z najznámejších thajských rýchlych panvicových klasík: cesnak, chilli, kuracie mäso a výrazná holy basil.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 15,
+    "tips": "Panvicu poriadne rozohrej a mäso restuj po menších dávkach, ak je panvica malá. Bazalku vždy vmiešaj až po vypnutí ohňa.",
+    "variations": "Ak nemáš holy basil, použi thajskú bazalku. Bežná talianska bazalka má inú chuť, ale poslúži ako núdzová náhrada.",
+    "storage": "Najlepšie chutí čerstvé. Zvyšok skladuj v chladničke do 1 dňa; vajce a mäso ohrievaj dôkladne.",
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-dakgangjeong-light",
+    "name": "Dakgangjeong – chrumkavé kórejské kura v sladko-pikantnej glazúre",
+    "kcal": 409,
+    "p": 38.5,
+    "c": 46,
+    "f": 8.7,
+    "time": 35,
+    "tag": "Korean",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Single Serve",
+      "Asian",
+      "Korean"
+    ],
+    "course": "Main",
+    "method": [
+      "air-fryer",
+      "pan"
+    ],
+    "img": "https://koreancuisinerecipes.com/wp-content/uploads/2022/03/Dakgangjeong-%EB%8B%AD%EA%B0%95%EC%A0%95.jpg",
+    "desc": "Kúsky kuracích pŕs s tenkou zemiakovou škrobovou krustou, obalené v lepkavej gochujangovo-medovej glazúre. Odľahčená verzia používa teplovzdušnú fritézu alebo malé odvážené množstvo oleja.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "150 g"
+      ],
+      [
+        "Zemiakový škrob",
+        "10 g"
+      ],
+      [
+        "Olej",
+        "4 g"
+      ],
+      [
+        "Jazmínová ryža, suchá",
+        "25 g"
+      ],
+      [
+        "Gochujang",
+        "10 g"
+      ],
+      [
+        "Med",
+        "7 g"
+      ],
+      [
+        "Svetlá sójová omáčka",
+        "8 ml"
+      ],
+      [
+        "Ryžový ocot",
+        "5 ml"
+      ],
+      [
+        "Cesnak",
+        "5 g"
+      ],
+      [
+        "Čerstvý zázvor",
+        "3 g"
+      ],
+      [
+        "Sezamové semienka",
+        "2 g"
+      ],
+      [
+        "Uhorka",
+        "100 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Ryžu prepláchni a uvar v približne 50 ml vody. Po dovarení ju nechaj 5 minút prikrytú.",
+      "Kuracie prsia osušíš a nakrájaj na kúsky veľké približne 2–3 cm. Osoľ, okoreň a premiešaj so zemiakovým škrobom tak, aby bol každý kúsok pokrytý tenkou vrstvou.",
+      "Pri príprave v teplovzdušnej fritéze predhrej zariadenie na 200 °C. Kúsky rozlož do košíka v jednej vrstve a rovnomerne ich potri presne 4 g oleja. Peč 10–13 minút, v polovici pretrep; kurča musí dosiahnuť aspoň 74 °C.",
+      "Ak pripravuješ na panvici, použi nepriľnavú panvicu a všetky 4 g oleja. Opekaj kúsky v jednej vrstve zo všetkých strán, približne 7–9 minút podľa veľkosti; podľa potreby pracuj na dávky.",
+      "V miske premiešaj gochujang, med, sójovú omáčku, ryžový ocot, pretlačený cesnak, nastrúhaný zázvor a 1 lyžicu vody.",
+      "Omáčku nalej do malej panvice a na miernom ohni ju krátko zohrej, kým sa spojí a začne byť lesklá. Nevar ju dlho, aby sa med nepripálil.",
+      "Pridaj upečené kuracie kúsky a rýchlo premiešaj, aby sa obalili tenkou vrstvou glazúry. Posyp sezamom.",
+      "Uhorku nakrájaj na tenké plátky a podávaj ju vedľa kuraťa s ryžou. Kura podávaj ihneď, kým je povrch najchrumkavejší."
+    ],
+    "source": "SAVOR · odľahčená domáca adaptácia; technika a charakter jedla podľa Maangchi.",
+    "sourceUrl": "https://www.maangchi.com/recipe/boneless-dakgangjeong",
+    "photo": "Cathlyn's Korean Kitchen · fotografia dakgangjeong s lesklou sladko-pikantnou glazúrou, sezamom a arašidmi; skutočná fotografia hotového jedla.",
+    "portionGrams": 324,
+    "batchWeight": 324,
+    "nutritionStatus": "Odhadnutý prepočet podľa uvedených gramáží a generických nutričných hodnôt; započítané sú všetky 4 g oleja, škrob, glazúra aj suchá ryža.",
+    "nutritionExtras": {
+      "fiber": 2.4,
+      "sugars": 9.2,
+      "saturatedFat": 1.3,
+      "salt": 1.4,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet všetkých surovín vrátane 4 g oleja, škrobu, gochujang, medu, sezamu, uhorky a suchej ryže."
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje sóju a sezam; gochujang môže obsahovať sóju a obilniny."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Kórejské chrumkavé kura s výraznou sladko-pikantnou omáčkou. Malá porcia ryže a uhorkový šalát vyvažujú lepkavú glazúru.",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 20,
+    "tips": "Kúsky nepreplň košík fritézy. Omáčkou ich obaľ až tesne pred podávaním, inak krusta rýchlo zmäkne.",
+    "variations": "Pre jemnejšiu chuť zníž gochujang na 6 g a pridaj 1–2 lyžice vody. Arašidy môžeš pridať, ale ich množstvo treba započítať.",
+    "storage": "Skladuj oddelene od ryže a uhorky do 2 dní. Pri ohrievaní použi teplovzdušnú fritézu; glazúra však už nebude taká chrumkavá.",
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-black-pepper-beef-light",
+    "name": "Black pepper beef s paprikou a jazmínovou ryžou",
+    "kcal": 428,
+    "p": 35,
+    "c": 36,
+    "f": 14.3,
+    "time": 25,
+    "tag": "Black pepper",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Single Serve",
+      "Asian",
+      "Chinese"
+    ],
+    "course": "Main",
+    "method": [
+      "pan"
+    ],
+    "img": "https://s3.us-east-2.amazonaws.com/pfimg1/013/aa/93/aa93a2772d5b2e79fd16117de60b7cfe_1280m.jpg",
+    "desc": "Tenké plátky chudého hovädzieho mäsa restované s cibuľou a farebnou paprikou v intenzívnej omáčke z čierneho korenia, sóje a ustricovej omáčky. Podávané s menšou porciou jazmínovej ryže.",
+    "ingredients": [
+      [
+        "Chudé hovädzie zadné alebo sirloin, surové",
+        "130 g"
+      ],
+      [
+        "Jazmínová ryža, suchá",
+        "25 g"
+      ],
+      [
+        "Červená paprika",
+        "40 g"
+      ],
+      [
+        "Zelená paprika",
+        "40 g"
+      ],
+      [
+        "Cibuľa",
+        "40 g"
+      ],
+      [
+        "Brokolica",
+        "60 g"
+      ],
+      [
+        "Kukuričný škrob",
+        "5 g"
+      ],
+      [
+        "Olej",
+        "2 g"
+      ],
+      [
+        "Svetlá sójová omáčka",
+        "8 ml"
+      ],
+      [
+        "Ustricová omáčka",
+        "8 g"
+      ],
+      [
+        "Cesnak",
+        "4 g"
+      ],
+      [
+        "Čerstvý zázvor",
+        "3 g"
+      ],
+      [
+        "Čerstvo mleté čierne korenie",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Ryžu prepláchni a uvar v približne 50 ml vody pod pokrievkou. Po dovarení nechaj 5 minút odstáť.",
+      "Hovädzie mäso nakrájaj naprieč vláknom na tenké plátky. Premiešaj ho so sójovou omáčkou, polovicou čierneho korenia a kukuričným škrobom. Nechaj 10 minút odležať.",
+      "Papriky a cibuľu nakrájaj na prúžky, brokolicu na malé ružičky. Cesnak a zázvor nasekaj nadrobno.",
+      "V malej miske rozmiešaj ustricovú omáčku s 2 lyžicami vody a zvyšným čiernym korením.",
+      "Rozohrej wok alebo veľkú nepriľnavú panvicu. Pridaj presne 2 g oleja a mäso rozlož v jednej vrstve. Opekaj na vysokom ohni približne 1–2 minúty, len kým sa zatiahne; ak treba, priprav ho na dve dávky. Odlož bokom.",
+      "Do panvice vlož cibuľu, papriky a brokolicu. Restuj 2–3 minúty, aby zelenina zmäkla, ale zostala chrumkavá. Ak sa prichytáva, pridaj lyžicu vody, nie ďalší olej.",
+      "Pridaj cesnak a zázvor, premiešaj asi 20 sekúnd. Vráť mäso aj so šťavou, vlej pripravenú omáčku a krátko premiešaj, kým sa všetko leskne a omáčka obalí suroviny.",
+      "Podávaj ihneď s odváženou ryžou. Mäso neprepekaj dlho, aby zostalo mäkké."
+    ],
+    "source": "SAVOR · odľahčená domáca adaptácia; inšpirácia čínskym black pepper beef a receptom Ching He-Huang.",
+    "sourceUrl": "https://www.foodnetwork.com/recipes/black-pepper-beef-and-stir-fry-2125577",
+    "photo": "Jo Cooks cez Punchfork · fotografia black pepper beef s hovädzím mäsom, cibuľou a paprikou v lesklej omáčke.",
+    "portionGrams": 366,
+    "batchWeight": 366,
+    "nutritionStatus": "Odhadnutý prepočet podľa uvedených gramáží a generických nutričných hodnôt; započítaný je celý olej, škrob aj omáčka. Ryža je suchá hmotnosť.",
+    "nutritionExtras": {
+      "fiber": 3.8,
+      "sugars": 5.2,
+      "saturatedFat": 3.4,
+      "salt": 1.5,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet všetkých surovín vrátane 2 g oleja, 5 g škrobu, sójovej a ustricovej omáčky, zeleniny a suchej ryže."
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje sóju, mäkkýše (ustrice) a prípadne lepok podľa omáčok."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Rýchla čínska panvica s výrazným čiernym korením, jemným hovädzím mäsom a chrumkavou zeleninou.",
+    "difficulty": "Jednoduché",
+    "prepTime": 15,
+    "cookTime": 10,
+    "tips": "Mäso krájaj naprieč vláknom a restuj krátko na veľmi horúcej panvici. Zeleninu nepripravuj príliš dlho.",
+    "variations": "Ak chceš ešte viac zeleniny, pridaj šampiňóny alebo cuketu; ich gramáž a výživové hodnoty treba doplniť do prepočtu.",
+    "storage": "V chladničke skladuj do 2 dní. Mäso ohrievaj krátko, aby nestvrdlo.",
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-sesame-chicken-light",
+    "name": "Sezamové kura s brokolicou a jazmínovou ryžou",
+    "kcal": 420,
+    "p": 42.2,
+    "c": 43,
+    "f": 8.5,
+    "time": 30,
+    "tag": "Sesame chicken",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Single Serve",
+      "Asian",
+      "Chinese"
+    ],
+    "course": "Main",
+    "method": [
+      "oven",
+      "air-fryer"
+    ],
+    "img": "https://thewoksoflife.com/wp-content/uploads/2015/10/baked-sesame-chicken-8.jpg",
+    "desc": "Jemné kúsky kuracích pŕs s ľahkou chrumkavou vrstvou a lesklou sezamovo-sójovou omáčkou, doplnené brokolicou a menšou porciou ryže. Pečená verzia bez fritovania.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "150 g"
+      ],
+      [
+        "Jazmínová ryža, suchá",
+        "25 g"
+      ],
+      [
+        "Brokolica",
+        "100 g"
+      ],
+      [
+        "Kukuričný škrob",
+        "10 g"
+      ],
+      [
+        "Vaječný bielok",
+        "20 g"
+      ],
+      [
+        "Olej",
+        "3 g"
+      ],
+      [
+        "Med",
+        "6 g"
+      ],
+      [
+        "Svetlá sójová omáčka",
+        "10 ml"
+      ],
+      [
+        "Ryžový ocot",
+        "8 ml"
+      ],
+      [
+        "Sezamový olej",
+        "1 g"
+      ],
+      [
+        "Sezamové semienka",
+        "3 g"
+      ],
+      [
+        "Cesnak",
+        "4 g"
+      ],
+      [
+        "Čerstvý zázvor",
+        "3 g"
+      ]
+    ],
+    "steps": [
+      "Ryžu prepláchni a uvar v približne 50 ml vody. Po dovarení ju nechaj prikrytú 5 minút.",
+      "Rúru predhrej na 210 °C alebo teplovzdušnú fritézu na 200 °C. Plech vylož papierom na pečenie alebo priprav košík fritézy.",
+      "Kuracie prsia nakrájaj na kúsky veľké 2–3 cm a osušíš. Premiešaj ich s vaječným bielkom, potom pridaj kukuričný škrob a miešaj, aby sa vytvorila tenká vrstva.",
+      "Kúsky rozlož na plech s medzerami. Potri ich odváženými 3 g oleja alebo olej rozdeľ štetcom. Peč 12–15 minút, v polovici otoč; vo fritéze približne 9–12 minút. Kurča musí byť úplne prepečené (aspoň 74 °C).",
+      "Brokolicu uvar v pare 4–5 minút alebo ju krátko podus s trochou vody.",
+      "V malej panvici zmiešaj med, sójovú omáčku, ryžový ocot, sezamový olej, pretlačený cesnak, nastrúhaný zázvor a 1–2 lyžice vody. Krátko zahrievaj, kým sa med rozpustí.",
+      "Ak chceš hustejšiu glazúru, odober lyžičku tekutiny, rozmiešaj v nej štipku škrobu navyše iba vtedy, ak ho aj odvážiš a doplníš do makier. V základnom recepte omáčku len krátko zredukuj.",
+      "Upečené kura premiešaj s omáčkou až tesne pred podávaním. Posyp sezamovými semienkami a podávaj s ryžou a brokolicou."
+    ],
+    "source": "SAVOR · odľahčená domáca adaptácia; technika pečeného sezamového kuraťa podľa The Woks of Life.",
+    "sourceUrl": "https://thewoksoflife.com/sesame-chicken/",
+    "photo": "The Woks of Life · fotografia hotového pečeného sezamového kuraťa s lesklou omáčkou a sezamom.",
+    "portionGrams": 343,
+    "batchWeight": 343,
+    "nutritionStatus": "Odhadnutý prepočet podľa uvedených gramáží a generických nutričných hodnôt; započítaný je olej, bielok, škrob, med a oba druhy sezamu. Ryža je suchá hmotnosť.",
+    "nutritionExtras": {
+      "fiber": 4.1,
+      "sugars": 7.8,
+      "saturatedFat": 1.5,
+      "salt": 1.2,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet všetkých surovín vrátane 3 g oleja, vaječného bielka, škrobu, medu, sezamového oleja, sezamu, brokolice a suchej ryže."
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje vajce, sóju a sezam."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Čínsko-americká klasika v ľahšej pečenej verzii: jemné kura, sezamová glazúra, brokolica a ryža.",
+    "difficulty": "Jednoduché",
+    "prepTime": 12,
+    "cookTime": 18,
+    "tips": "Kura nepreplň plech a omáčkou ho obaľ až tesne pred servírovaním, aby povrch zostal čo najchrumkavejší.",
+    "variations": "Pre výraznejšiu chuť pridaj chilli vločky. Ak chceš viac omáčky, navýšené množstvo surovín treba započítať.",
+    "storage": "Kura, ryžu a brokolicu skladuj oddelene do 2 dní. Pri ohrievaní použi rúru alebo fritézu, aby povrch nebol mäkký.",
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "tryOnly": false,
+    "isPublic": true
   }
 ]
