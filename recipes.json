@@ -19686,46 +19686,46 @@
   },
   {
     "id": "savor-light-bryndzove-halusky",
-    "name": "Odľahčené bryndzové halušky s chrumkavou morčacou šunkou",
-    "kcal": 365,
-    "p": 20,
-    "c": 52,
-    "f": 8,
+    "name": "Domáce bryndzové halušky s pravou bryndzou a chrumkavou slaninkou",
+    "kcal": 405,
+    "p": 24.5,
+    "c": 50.2,
+    "f": 11.2,
     "time": 30,
-    "tag": "Traditional Slovak",
+    "tag": "Naše klasiky",
     "cats": [
-      "Traditional Slovak",
-      "Creative Meals",
-      "Everyday Food",
-      "Lunch",
+      "Naše klasiky",
+      "Obed",
+      "Hlavné jedlá",
+      "Tradičné",
       "High Protein"
     ],
-    "img": "https://menucka.sk/img/photo_of_carte/stefankabypulitzer/Cestoviny_halusky.jpg",
-    "desc": "Slovenská klasika v menšej, ale plnohodnotnej porcii: zemiakové halušky, výrazná bryndza zjemnená skyrom a chrumkavá morčacia šunka namiesto veľkej dávky slaniny.",
+    "img": "https://img.aktuality.sk/foto/MTE3NHg4MDAvc21hcnQvaW1n/yKGrgJgMTAfe_pxwFnw2KQ.jpg?e=0&st=kO3h8_w7BMyHwAw49E6CFUpeghPch7nqP0yEH87ZXgI&ts=1646039968",
+    "desc": "Poctivé domáce zemiakové halušky z čerstvo nastrúhaných zemiakov, obalené výraznou ovčou bryndzou zjemnenou skyrom. Navrchu je malé, ale chuťovo výrazné množstvo chrumkavej slaninky.",
     "ingredients": [
       [
         "Zemiaky, očistené",
-        "150 g"
+        "110 g"
       ],
       [
-        "Hladká alebo polohrubá múka",
-        "30 g"
+        "Polohrubá múka",
+        "35 g"
       ],
       [
-        "Bryndza",
-        "25 g"
+        "Ovčia bryndza",
+        "40 g"
       ],
       [
         "Skyr biely",
-        "60 g"
+        "100 g"
       ],
       [
-        "Morčacia šunka",
-        "25 g"
+        "Údená slanina",
+        "10 g"
       ],
       [
-        "Jarná cibuľka alebo pažítka",
-        "5 g"
+        "Pažítka",
+        "3 g"
       ],
       [
         "Soľ",
@@ -19733,53 +19733,54 @@
       ]
     ],
     "steps": [
-      "Zemiaky najemno nastrúhaj, jemne osoľ a postupne vmiešaj múku. Cesto má byť husté, ale stále mäkké.",
-      "Cez haluškovač pretlač cesto do vriacej osolenej vody. Keď halušky vyplávajú, povar ich ešte približne 1 minútu a sceď.",
-      "Bryndzu rozmiešaj so skyrom a 2–3 lyžicami horúcej vody z halušiek na hladký krém.",
-      "Morčaciu šunku nakrájaj na malé kúsky a nasucho opeč dochrumkava.",
-      "Halušky premiešaj s bryndzovým krémom, posyp šunkou a pažítkou. Podávaj hneď."
+      "Vo väčšom hrnci priveď do varu dostatok vody a osoľ ju. Zemiaky ošúp a najemno nastrúhaj. Ak pustia veľa vody, nechaj ich krátko postáť a zlej iba prebytočnú vodu; škrob, ktorý sa usadil na dne, vráť k zemiakom.",
+      "K zemiakom postupne zapracuj 35 g polohrubej múky a štipku soli. Cesto má byť husté, lepkavé a má pomaly padať z lyžice. Nenechávaj ho dlho stáť, pretože zemiaky ďalej púšťajú vodu.",
+      "Cesto pretlač cez haluškovač priamo do mierne vriacej osolenej vody. Halušky jemne premiešaj, aby sa neprichytili ku dnu. Keď vyplávajú, povar ich ešte 1–2 minúty. Vyber ich dierovanou naberačkou a nechaj krátko odkvapkať. Neoplachuj ich.",
+      "Slaninu nakrájaj na veľmi malé kocky a opekaj ju na suchej nepriľnavej panvici na miernom ohni, kým nebude chrumkavá. Odlož ju bokom; výpek do receptu nepridávaj.",
+      "Bryndzu rozmiešaj so skyrom. Pridaj 1–2 lyžice horúcej vody z halušiek a miešaj, kým vznikne hladký krém. Ak je príliš hustý, pridávaj vodu po lyžiciach.",
+      "Ešte horúce halušky premiešaj s bryndzovým krémom. Navrch rozdeľ chrumkavú slaninku a pažítku. Podávaj ihneď, kým je omáčka krémová."
     ],
-    "source": "SAVOR ľahšia adaptácia tradičných bryndzových halušiek",
-    "sourceUrl": "https://slovakia.travel/bryndzove-halusky",
+    "source": "SAVOR – ľahšia domáca adaptácia tradičných bryndzových halušiek",
+    "sourceUrl": "https://dobruchut.aktuality.sk/recept/76560/bryndzove-halusky/",
     "yieldCount": 1,
-    "yieldUnit": "porcie",
-    "portionGrams": 330,
-    "batchWeight": 330,
-    "nutritionStatus": "Orientačný odhad podľa gramáží; závisí od obsahu tuku a zloženia bryndze, skyru a morčacej šunky.",
-    "photo": "Štefánka by Pulitzer · bryndzové halušky",
+    "yieldUnit": "plnohodnotnej porcie",
+    "portionGrams": 300,
+    "batchWeight": 300,
+    "nutritionStatus": "Orientačný prepočet z uvedených gramáží a generických hodnôt potravín; najviac sa môže líšiť podľa konkrétnej bryndze a slaniny.",
+    "photo": "Dobruchut.sk · fotografia tradičných bryndzových halušiek so slaninkou",
     "nutritionExtras": {
-      "fiber": 4.69,
-      "sugars": 5.81,
-      "saturatedFat": 3.65,
-      "salt": 1.28,
+      "fiber": 4.1,
+      "sugars": 5.2,
+      "saturatedFat": 5.1,
+      "salt": 1.7,
       "per100g": {
-        "fiber": 1.42,
-        "sugars": 1.76,
-        "saturatedFat": 1.11,
-        "salt": 0.39
+        "fiber": 1.37,
+        "sugars": 1.73,
+        "saturatedFat": 1.7,
+        "salt": 0.57
       },
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Orientačný výpočet z gramáží a generických hodnôt surovín. Vývar, omáčky, značky a nepresné množstvá môžu výsledok ovplyvniť.",
+      "method": "Orientačný výpočet podľa gramáží a generických hodnôt surovín. Bryndza a údená slanina sa medzi značkami výrazne líšia; pri inom výrobku sa zmenia najmä tuky, soľ a energia.",
       "reviewFlags": []
     },
     "dietaryFlags": {
       "vegetarian": false,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
+      "note": "Obsahuje ovčiu bryndzu a údenú slaninu; skontroluj etiketu konkrétnych výrobkov."
     },
     "isMealPrep": false,
     "isSingleServe": true,
-    "about": "Slovenská klasika v menšej, ale plnohodnotnej porcii: zemiakové halušky, výrazná bryndza zjemnená skyrom a chrumkavá morčacia šunka namiesto veľkej dávky slaniny.",
+    "about": "Poctivé domáce zemiakové halušky z čerstvo nastrúhaných zemiakov, obalené výraznou ovčou bryndzou zjemnenou skyrom. Navrchu je malé, ale chuťovo výrazné množstvo chrumkavej slaninky.",
     "difficulty": "Stredné",
-    "cookTime": 1,
-    "prepTime": 29,
-    "timeSplitStatus": "odhad rozdelený podľa času uvedeného v postupe",
-    "tips": "Panvicu alebo rúru dobre predhrej, suroviny neprepĺňaj a mäso po tepelnej úprave nechaj krátko odpočinúť.",
-    "variations": "Podľa chuti môžeš použiť inú chudú bielkovinovú surovinu; pri zámene mäsa za tofu alebo strukoviny uprav čas tepelnej úpravy.",
-    "storage": "Po uvarení rýchlo schlaď, ulož do uzavretej nádoby v chladničke a spotrebuj do 1–2 dní. Pri ryži ju nenechávaj dlho stáť pri izbovej teplote."
+    "cookTime": 5,
+    "prepTime": 25,
+    "timeSplitStatus": "odhad podľa jednotlivých krokov",
+    "tips": "Múku pridávaj postupne, ale drž sa uvedenej gramáže. Ak sú zemiaky veľmi vodnaté, zlej iba prebytočnú tekutinu. Halušky po uvarení neoplachuj – bryndzový krém sa na nich lepšie zachytí.",
+    "variations": "Pre výraznejšiu tradičnú chuť môžeš použiť 45 g bryndze a znížiť skyr na 90 g; výsledné kcal sa mierne zvýšia. Slaninku nevynechávaj úplne – aj malé množstvo dodá typickú chuť.",
+    "storage": "Najlepšie sú čerstvé. Zvyšok rýchlo schlaď, uzavri a skladuj v chladničke najviac 1 deň. Pri ohrievaní pridaj lyžicu vody a zohrievaj pomaly."
   },
   {
     "id": "savor-slovak-holubky",
@@ -59818,389 +59819,639 @@
     "tips": "Palacinky rob tenké a neprepekaj ich; pri dlhom opekaní sa ovsené cesto vysušuje a môže praskať pri rolovaní.",
     "variations": "Pre výraznejšiu chuť pridaj do tvarohu trochu instantnej kávy alebo pomarančovú kôru; prepočet sa zmení len nepatrne.",
     "storage": "Naplnené palacinky uchovávaj v uzavretej nádobe v chladničke a spotrebuj do 24 hodín."
+  },
+  {
+    "id": "curry-chicken-tikka-light",
+    "name": "Kuracie tikka masala s basmati ryžou",
+    "kcal": 392,
+    "p": 43.5,
+    "c": 40.1,
+    "f": 4.9,
+    "time": 35,
+    "tag": "Kari",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Single Serve"
+    ],
+    "course": "Main",
+    "method": [
+      "pan"
+    ],
+    "img": "https://www.bhf.org.uk/-/media/images/information-support/support/healthy-living/recipes/chicken-tikka-masala-620x400.png?hash=54341A8D29B2AF73C3F9AB633A973EDF&rev=84dc06bb490a4f1d84dd415a75d2104c",
+    "desc": "Kuracie tikka masala v hustej paradajkovo-jogurtovej omáčke s basmati ryžou. Výrazná chuť garam masaly, zázvoru a cesnaku bez smotany.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "140 g"
+      ],
+      [
+        "Basmati ryža, suchá",
+        "30 g"
+      ],
+      [
+        "Biely grécky jogurt 0 %",
+        "60 g"
+      ],
+      [
+        "Passata",
+        "120 g"
+      ],
+      [
+        "Cibuľa",
+        "30 g"
+      ],
+      [
+        "Cesnak",
+        "4 g"
+      ],
+      [
+        "Čerstvý zázvor",
+        "5 g"
+      ],
+      [
+        "Olej",
+        "2 g"
+      ],
+      [
+        "Kukuričný škrob",
+        "2 g"
+      ],
+      [
+        "Garam masala",
+        "2 g"
+      ],
+      [
+        "Mletá rasca",
+        "1 g"
+      ],
+      [
+        "Mletý koriander",
+        "1 g"
+      ],
+      [
+        "Sladká paprika",
+        "1 g"
+      ],
+      [
+        "Kurkuma",
+        "0,5 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ],
+      [
+        "Čerstvý koriander",
+        "3 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Ryžu niekoľkokrát prepláchni studenou vodou. Daj ju do malého hrnca so 60 ml vody a štipkou soli. Priveď do varu, prikry, stíš na minimum a var približne 10–12 minút. Odstav a nechaj ešte 5 minút prikrytú; potom ju načechraj vidličkou.",
+      "Kuracie prsia osušíš a nakrájaj na rovnomerné 2–3 cm kúsky. V miske zmiešaj polovicu jogurtu (30 g), garam masalu, rascu, mletý koriander, papriku, kurkumu, polovicu cesnaku, polovicu zázvoru a citrónovú šťavu. Pridaj kurča, premiešaj a nechaj marinovať aspoň 10–15 minút.",
+      "Na nepriľnavej panvici rozohrej odvážené 2 g oleja. Kurča vyber z prebytočnej marinády a opeč v jednej vrstve zo všetkých strán 3–4 minúty. Nemusí byť vnútri hotové; dopečie sa v omáčke. Vyber ho na tanier.",
+      "Do tej istej panvice pridaj nadrobno nakrájanú cibuľu a 1–2 lyžice vody. Opekaj 4–5 minút na strednom ohni, kým zmäkne. Pridaj zvyšný cesnak a zázvor a miešaj približne 30 sekúnd, aby sa rozvoňali.",
+      "Prilej passatu a 40 ml vody. Premiešaj, jemne osoľ a nechaj 4–5 minút prebublávať. Vráť kurča aj šťavu z taniera a na miernom ohni var ďalších 6–8 minút, kým je mäso úplne prepečené.",
+      "Zvyšných 30 g jogurtu rozmiešaj s kukuričným škrobom dohladka. Pridaj k nemu lyžicu horúcej omáčky a premiešaj, potom zmes pomaly vlej do panvice. Stiahni plameň na minimum a zahrievaj už len 1–2 minúty; omáčku prudko nevar, aby sa jogurt nezrazil.",
+      "Ochutnaj a dolaď soľou, korením alebo pár kvapkami citróna. Podávaj s basmati ryžou a nasekaným čerstvým koriandrom."
+    ],
+    "source": "SAVOR · ľahšia vysokoproteínová adaptácia podľa British Heart Foundation",
+    "sourceUrl": "https://www.bhf.org.uk/informationsupport/support/healthy-living/healthy-eating/recipe-finder/chicken-tikka-masala",
+    "photo": "British Heart Foundation · fotografia kuracieho tikka masala s ryžou; zobrazuje rovnaký typ jedla a zodpovedá receptu.",
+    "portionGrams": 390,
+    "batchWeight": 390,
+    "nutritionStatus": "Odhad podľa uvedených gramáží a generických nutričných hodnôt; ryža je suchá hmotnosť a kuracie mäso surová hmotnosť.",
+    "nutritionExtras": {
+      "fiber": 3.8,
+      "sugars": 8.1,
+      "saturatedFat": 1.2,
+      "salt": 0.8,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Prepočet zahŕňa všetky uvedené suroviny vrátane oleja, škrobu, jogurtu a korenín. Skutočné hodnoty sa mierne líšia podľa značky jogurtu a passaty."
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko. Skontroluj zloženie koreniacich zmesí."
+    },
+    "isMealPrep": true,
+    "isSingleServe": true,
+    "about": "Jedna plnohodnotná porcia indického kari s presne odváženou ryžou a krémovou omáčkou bez smotany.",
+    "difficulty": "Jednoduché",
+    "prepTime": 15,
+    "cookTime": 20,
+    "tips": "Jogurt nechaj pred varením chvíľu temperovať. Po jeho pridaní omáčku už nevar prudko. Kurča neopekaj príliš dlho na začiatku, aby zostalo šťavnaté.",
+    "variations": "Pre jemnejšiu chuť uber trochu garam masaly; ryžu možno vymeniť za inú prílohu, ale nutričné hodnoty sa zmenia.",
+    "storage": "Kari skladuj v uzavretej nádobe v chladničke do 2 dní. Ryžu skladuj oddelene a pri ohrievaní obe časti dôkladne prehrej.",
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "curry-thai-red-chicken",
+    "name": "Thajské červené kari s kuracím mäsom a jazmínovou ryžou",
+    "kcal": 400,
+    "p": 38.9,
+    "c": 44.5,
+    "f": 6.8,
+    "time": 30,
+    "tag": "Kari",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Single Serve"
+    ],
+    "course": "Main",
+    "method": [
+      "pan"
+    ],
+    "img": "https://images.production.immediate.co.uk/volatile/sites/30/2023/09/Thai-red-chicken-curry-62a4caf.jpg?quality=90&resize=708%2C643",
+    "desc": "Aromatické thajské červené kari s kuracím mäsom, paprikou, cuketou a bambusovými výhonkami. Menšie množstvo kokosového mlieka vytvorí krémovú omáčku, limeta a bazalka ju osviežia.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "140 g"
+      ],
+      [
+        "Jazmínová ryža, suchá",
+        "35 g"
+      ],
+      [
+        "Shan’shi kokosové mlieko Light",
+        "55 ml"
+      ],
+      [
+        "Exotic Food červená kari pasta",
+        "8 g"
+      ],
+      [
+        "Červená paprika",
+        "60 g"
+      ],
+      [
+        "Cuketa",
+        "70 g"
+      ],
+      [
+        "Bambusové výhonky, scedené",
+        "40 g"
+      ],
+      [
+        "Šalotka",
+        "20 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Čerstvý zázvor",
+        "4 g"
+      ],
+      [
+        "Rybacia omáčka",
+        "2 ml"
+      ],
+      [
+        "Limeta, šťava",
+        "8 ml"
+      ],
+      [
+        "Thajská bazalka",
+        "4 g"
+      ]
+    ],
+    "steps": [
+      "Jazmínovú ryžu prepláchni, kým voda nebude takmer číra. Daj ju do malého hrnca so 70 ml vody, prikry a priveď do varu. Stíš na minimum a var 10–12 minút. Odstav a nechaj ešte 5 minút prikrytú.",
+      "Kuracie prsia osušíš a nakrájaj na tenké sústa. Papriku a cuketu nakrájaj na približne rovnako veľké kúsky, šalotku nadrobno. Bambusové výhonky sceď a krátko opláchni.",
+      "Na nepriľnavej panvici rozohrej červenú kari pastu s lyžicou vody. Miešaj 30–45 sekúnd, kým sa rozvonia. Pridaj šalotku, cesnak a zázvor a restuj ďalšiu minútu; ak sa zmes prichytáva, pridaj ešte trochu vody, nie olej.",
+      "Pridaj kuracie kúsky a premiešaj, aby sa obalili pastou. Opekaj 2–3 minúty, potom vlej kokosové mlieko a 40 ml vody. Premiešaj a priveď len k miernemu prebublávaniu.",
+      "Pridaj papriku, cuketu a bambusové výhonky. Jemne var 7–9 minút, podľa veľkosti kúskov, kým je kurča úplne prepečené a zelenina zmäkne, ale stále drží tvar. Ak je omáčka príliš hustá, pridaj 1–2 lyžice vody.",
+      "Dochuť rybacou omáčkou a limetovou šťavou. Vmiešaj natrhanú thajskú bazalku až po odstavení, aby si zachovala arómu. Ochutnaj pred ďalším solením, pretože kari pasta aj rybacia omáčka sú slané.",
+      "Podávaj horúce s odváženou jazmínovou ryžou a všetkou omáčkou z panvice."
+    ],
+    "source": "SAVOR · ľahšia adaptácia thajského červeného kari; nutričný výpočet používa údaje výrobcu pre Shan’shi Light a Exotic Food red curry paste",
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/thai-red-chicken-curry",
+    "photo": "BBC Good Food · fotografia thajského červeného kuracieho kari; zobrazuje rovnaký typ kari s kokosovou omáčkou a zeleninou.",
+    "portionGrams": 500,
+    "batchWeight": 500,
+    "nutritionStatus": "Odhad podľa gramáží; kokosové mlieko a kari pasta sú vypočítané podľa údajov konkrétnych výrobkov. Ryža je suchá hmotnosť, kuracie mäso surová hmotnosť.",
+    "nutritionExtras": {
+      "fiber": 4.4,
+      "sugars": 7.2,
+      "saturatedFat": 4.1,
+      "salt": 1.4,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Prepočet používa Shan’shi kokosové mlieko Light (76 kcal/100 ml) a Exotic Food červenú kari pastu (152 kcal/100 g). Soľ sa môže líšiť podľa šarže kari pasty a rybacej omáčky."
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje ryby; kari pasta môže obsahovať sóju a môže obsahovať pšenicu, arašidy a sezam. Skontroluj etiketu."
+    },
+    "isMealPrep": true,
+    "isSingleServe": true,
+    "about": "Plnohodnotná jednoporcová miska s kuracím mäsom, zeleninou a ryžou. Kari zostáva krémové a výrazné, no množstvo kokosového mlieka je kontrolované.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 20,
+    "tips": "Kari pastu najprv krátko rozvoňaj, ale nepripaľ ju. Jej pálivosť sa líši podľa balenia; 8 g je miernejšia, stále výrazná dávka. Pred dosolením ochutnaj omáčku.",
+    "variations": "Ak chceš viac pálivosti, pridaj čerstvé chilli. Pri výmene kokosového mlieka alebo kari pasty treba prepočítať makrá.",
+    "storage": "Kari skladuj v chladničke do 2 dní. Ryžu skladuj oddelene a pri ohrievaní ju dôkladne prehrej.",
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "curry-japanese-chicken",
+    "name": "Japonské kuracie kare raisu s domácou kari omáčkou",
+    "kcal": 447,
+    "p": 37.5,
+    "c": 58,
+    "f": 7,
+    "time": 40,
+    "tag": "Kari",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Single Serve"
+    ],
+    "course": "Main",
+    "method": [
+      "pan"
+    ],
+    "img": "https://cdn.justonecookbook.com/spai/q_glossy+ret_img+to_auto/www.justonecookbook.com/wp-content/uploads/2021/10/Japanese-Chicken-Curry-3769-II.jpg",
+    "desc": "Japonské domáce kari s kuracím mäsom, mrkvou, zemiakom a jablkom. Hustá omáčka je pripravená od základu, bez kupovanej kari kocky.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "130 g"
+      ],
+      [
+        "Ryža, suchá",
+        "35 g"
+      ],
+      [
+        "Zemiak",
+        "70 g"
+      ],
+      [
+        "Mrkva",
+        "60 g"
+      ],
+      [
+        "Cibuľa",
+        "35 g"
+      ],
+      [
+        "Jablko",
+        "25 g"
+      ],
+      [
+        "Kurací vývar s nízkym obsahom soli",
+        "140 ml"
+      ],
+      [
+        "Hladká múka",
+        "5 g"
+      ],
+      [
+        "Olej",
+        "3 g"
+      ],
+      [
+        "Curry powder",
+        "2 g"
+      ],
+      [
+        "Garam masala",
+        "1 g"
+      ],
+      [
+        "Sójová omáčka",
+        "5 ml"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Zázvor",
+        "3 g"
+      ]
+    ],
+    "steps": [
+      "Ryžu prepláchni studenou vodou. Daj ju do malého hrnca so 70 ml vody a štipkou soli. Priveď do varu, prikry, stíš na minimum a var podľa druhu približne 10–12 minút. Odstav a nechaj ešte 5 minút prikrytú.",
+      "Kuracie prsia nakrájaj na rovnomerné kúsky. Zemiak a mrkvu ošúp a nakrájaj na menšie kocky, cibuľu nadrobno. Jablko nastrúhaj najemno. Cesnak a zázvor nasekaj.",
+      "V menšom hrnci rozohrej polovicu odváženého oleja, pridaj cibuľu a restuj 3–4 minúty, kým zmäkne. Pridaj cesnak a zázvor a miešaj asi 30 sekúnd. Vlož kurča a krátko ho opeč zo všetkých strán.",
+      "Pridaj mrkvu, zemiak, nastrúhané jablko, sójovú omáčku a vývar. Priveď k miernemu varu, prikry a var 10–13 minút, kým zelenina takmer nezmäkne a kurča je úplne prepečené.",
+      "V malej nepriľnavej panvičke rozohrej zvyšok oleja. Prisyp múku a na miernom ohni miešaj 1–2 minúty, aby vznikla svetlá zápražka. Pridaj kari korenie a garam masalu a miešaj ešte 20–30 sekúnd, aby sa rozvoňali, ale nepripálili.",
+      "Do zápražky postupne zašľahaj 2–3 lyžice horúcej tekutiny z hrnca, aby vznikla hladká pasta bez hrudiek. Potom ju po častiach vmiešaj do kari. Na miernom ohni povar 2–3 minúty, kým omáčka zhustne a stratí surovú múčnu chuť. Ak je príliš hustá, pridaj trochu vody.",
+      "Dochuť čiernym korením a podľa potreby malým množstvom soli. Podávaj s odváženou ryžou. Výsledkom má byť hustá, jemne sladkastá japonská kari omáčka, nie riedka polievka."
+    ],
+    "source": "SAVOR · odľahčená domáca verzia inšpirovaná Just One Cookbook",
+    "sourceUrl": "https://www.justonecookbook.com/simple-chicken-curry/",
+    "photo": "Just One Cookbook · Japanese Chicken Curry; fotografia zobrazuje kuracie kari so zemiakmi, mrkvou a ryžou, teda zhodný typ jedla.",
+    "portionGrams": 540,
+    "batchWeight": 540,
+    "nutritionStatus": "Odhad prepočítaný zo všetkých uvedených surovín; ryža a kuracie mäso sú uvedené v suchej, resp. surovej hmotnosti.",
+    "nutritionExtras": {
+      "fiber": 5.1,
+      "sugars": 8.4,
+      "saturatedFat": 1.3,
+      "salt": 1,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad zahŕňa kuracie prsia, 35 g suchej ryže, zeleninu, jablko, vývar, 5 g múky, 3 g oleja, kari korenie, sójovú omáčku, cesnak a zázvor. Hodnoty sa môžu líšiť podľa vývaru a sójovej omáčky."
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje sóju a lepok."
+    },
+    "isMealPrep": true,
+    "isSingleServe": true,
+    "about": "Jemné japonské kare raisu s kuracím mäsom, mrkvou, zemiakom a jablkom. Domáca kari zápražka zahustí omáčku bez kupovanej kari kocky.",
+    "difficulty": "Stredné",
+    "prepTime": 12,
+    "cookTime": 28,
+    "tips": "Múku s olejom opraž krátko a na miernom ohni. Horúcu tekutinu do nej zašľahávaj postupne, aby sa nevytvorili hrudky.",
+    "variations": "Pre výraznejšiu chuť pridaj trochu viac kari korenia; pri zmene množstva oleja, ryže alebo múky sa zmenia aj makrá.",
+    "storage": "V chladničke do 2 dní. Kari omáčka po odstátí zhustne; pri ohrievaní pridaj 1–2 lyžice vody.",
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-kuraci-paprikas-domaca-knedla",
+    "name": "Kurací paprikáš s domácou žemľovou knedľou",
+    "kcal": 402,
+    "p": 40.1,
+    "c": 38.7,
+    "f": 8.7,
+    "time": 40,
+    "tag": "Naše klasiky",
+    "cats": [
+      "Naše klasiky",
+      "Obed",
+      "Hlavné jedlá",
+      "Tradičné",
+      "High Protein"
+    ],
+    "img": "https://cz2.staticac.cz/foto/admin/novinkyil/000446/il-magazin-uvodni-foto-2026-02-19t142015-635.png",
+    "desc": "Jemné kuracie prsia v poctivej paprikovej omáčke z cibule, sladkej papriky a smotany. Podávané s malou porciou domácej kysnutej žemľovej knedle.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "130 g"
+      ],
+      [
+        "Cibuľa",
+        "40 g"
+      ],
+      [
+        "Červená paprika",
+        "40 g"
+      ],
+      [
+        "Olej",
+        "2 g"
+      ],
+      [
+        "Sladká mletá paprika",
+        "4 g"
+      ],
+      [
+        "Paradajkový pretlak",
+        "8 g"
+      ],
+      [
+        "Kurací vývar",
+        "80 ml"
+      ],
+      [
+        "Kyslá smotana 10 %",
+        "30 g"
+      ],
+      [
+        "Hladká múka",
+        "3 g"
+      ],
+      [
+        "Skyr biely",
+        "25 g"
+      ],
+      [
+        "Domáca žemľová knedľa, uvarená",
+        "60 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Kuracie prsia osušíš a nakrájaj na väčšie kúsky alebo jeden menší plátok. Osoľ a okoreň. Cibuľu nakrájaj nadrobno, červenú papriku na malé kocky.",
+      "V hrnci alebo hlbšej nepriľnavej panvici rozohrej 2 g oleja. Kuracie mäso krátko opeč z oboch strán, iba aby sa zatiahlo a jemne zafarbilo. Vyber ho na tanier.",
+      "Do toho istého hrnca pridaj cibuľu a papriku. Na miernom ohni ich restuj 4–5 minút; ak sa začínajú prichytávať, pridaj lyžicu vody. Hrniec na chvíľu odstav z ohňa, vmiešaj mletú papriku a paradajkový pretlak. Papriku nenechaj prihorieť, zhorkla by.",
+      "Prilej vývar, premiešaj a vlož späť kuracie mäso aj šťavu, ktorú pustilo. Prikry a na miernom ohni duste približne 8–12 minút podľa hrúbky mäsa, kým je v strede úplne prepečené (minimálne 74 °C).",
+      "Kyslú smotanu, skyr a múku vymiešaj v malej miske dohladka. Pridaj 2 lyžice horúcej omáčky a premiešaj, aby sa zmes temperovala. Potom ju za stáleho miešania vlej do hrnca.",
+      "Omáčku už len veľmi jemne prehrievaj 2–3 minúty; prudko ju nevar, aby sa smotana nezrazila. Ak je príliš hustá, pridaj trochu horúcej vody alebo vývaru. Ochutnaj a dolaď soľou a korením.",
+      "Domácu žemľovú knedľu nakrájaj na plátky a krátko ju zohrej nad parou. Podávaj 60 g uvarenej knedle s kuracím mäsom a paprikovou omáčkou."
+    ],
+    "source": "SAVOR – ľahšia domáca adaptácia kuracieho paprikáša; inšpirácia tradičným slovenským a českým postupom",
+    "sourceUrl": "https://cookslovak.com/2021/02/27/chicken-paprikash/",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 380,
+    "batchWeight": 380,
+    "nutritionStatus": "Orientačný prepočet z gramáží; použité sú kuracie prsia bez kože, 10 % kyslá smotana a 60 g už uvarenej domácej knedle.",
+    "photo": "iLetaky.cz · kurací paprikáš s knedľou",
+    "nutritionExtras": {
+      "fiber": 2.4,
+      "sugars": 5.6,
+      "saturatedFat": 2.5,
+      "salt": 1.4,
+      "per100g": {
+        "fiber": 0.63,
+        "sugars": 1.47,
+        "saturatedFat": 0.66,
+        "salt": 0.37
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z uvedených gramáží a generických nutričných hodnôt. Skutočné hodnoty sa môžu líšiť podľa vývaru, smotany a konkrétnej domácej knedle.",
+      "reviewFlags": []
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje kuracie mäso, mliečne výrobky, vajce a pšeničnú múku v knedli."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Jemné kuracie prsia v poctivej paprikovej omáčke z cibule, sladkej papriky a smotany. Podávané s malou porciou domácej kysnutej žemľovej knedle.",
+    "difficulty": "Stredné",
+    "cookTime": 20,
+    "prepTime": 20,
+    "timeSplitStatus": "odhad podľa jednotlivých krokov",
+    "tips": "Mletú papriku vždy vmiešaj mimo priameho plameňa a hneď ju podlej, aby nezhorkla. Smotanovú zmes najprv temperuj horúcou omáčkou a po pridaní ju už prudko nevar.",
+    "variations": "Pre tradičnejšiu, výraznejšiu chuť môžeš použiť kuracie stehno bez kože; kcal a tuky sa zvýšia. Knedľu môžeš pripraviť podľa samostatného receptu Domáca žemľová knedľa v SAVOR.",
+    "storage": "Omáčku s mäsom skladuj v uzavretej nádobe v chladničke najviac 2 dni. Knedľu skladuj oddelene. Pri ohrievaní pridaj trochu vody a prehrievaj pomaly."
+  },
+  {
+    "id": "savor-svieckova-domaca-knedla",
+    "name": "Sviečková na smotane s domácou žemľovou knedľou",
+    "kcal": 418,
+    "p": 34.5,
+    "c": 42.5,
+    "f": 12.8,
+    "time": 180,
+    "tag": "Naše klasiky",
+    "cats": [
+      "Naše klasiky",
+      "Obed",
+      "Hlavné jedlá",
+      "Tradičné",
+      "High Protein"
+    ],
+    "img": "https://cdn.rohlik.cz/images/meals/large/recipe_661_1778666370699_czech-beef-sirloin-in-cream-sauce-with-dumplings-and-cranber_754537fe.jpg",
+    "desc": "Pomaly dusené chudé hovädzie s koreňovou zeleninou rozmixovanou na hladkú, jemne sladkokyslú omáčku. Klasická chuť sviečkovej v odľahčenej porcii s domácou žemľovou knedľou a brusnicami.",
+    "ingredients": [
+      [
+        "Chudé hovädzie zadné (surové)",
+        "130 g"
+      ],
+      [
+        "Mrkva",
+        "70 g"
+      ],
+      [
+        "Zeler buľvový",
+        "40 g"
+      ],
+      [
+        "Petržlenový koreň",
+        "35 g"
+      ],
+      [
+        "Cibuľa",
+        "30 g"
+      ],
+      [
+        "Olej",
+        "1 g"
+      ],
+      [
+        "Dijonská horčica",
+        "5 g"
+      ],
+      [
+        "Hovädzí vývar",
+        "100 ml"
+      ],
+      [
+        "Smotana na varenie 10 %",
+        "25 ml"
+      ],
+      [
+        "Hladká múka",
+        "3 g"
+      ],
+      [
+        "Cukor",
+        "1 g"
+      ],
+      [
+        "Citrónová šťava a ocot",
+        "podľa chuti"
+      ],
+      [
+        "Domáca žemľová knedľa, uvarená",
+        "45 g"
+      ],
+      [
+        "Brusnicový džem",
+        "5 g"
+      ],
+      [
+        "Bobkový list, nové korenie, celé čierne korenie, soľ",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Hovädzie mäso osušíš a osolíš. Mrkvu, zeler, petržlen a cibuľu očisti a nakrájaj na menšie kúsky. Priprav bobkový list, nové korenie a celé čierne korenie; celé koreniny je praktické vložiť do čajového sitka alebo gázy.",
+      "V hrnci s hrubším dnom rozohrej 1 g oleja a mäso krátko opeč zo všetkých strán, aby sa zatiahlo a získalo farbu. Vyber ho bokom.",
+      "Do hrnca vlož koreňovú zeleninu a cibuľu. Restuj 4–5 minút, podľa potreby podlej lyžicou vody. Vmiešaj horčicu, vráť mäso, pridaj vývar a celé koreniny.",
+      "Prikry a na veľmi miernom ohni pomaly duste približne 2–2,5 hodiny, podľa konkrétneho kusa mäsa. Mäso občas otoč a podľa potreby podlej trochou vody. Hotové je vtedy, keď sa dá ľahko prerezať vidličkou.",
+      "Mäso vyber a prikry, aby nevychladlo. Odstráň bobkový list a celé koreniny. Zeleninu s výpekom rozmixuj do úplne hladkej omáčky. Ak je príliš hustá, zrieď ju trochou vývaru alebo vody.",
+      "Smotanu rozmiešaj s 3 g múky a trochou studenej vody. Vmiešaj ju do omáčky a na miernom ohni krátko povar 3–4 minúty, aby sa múka tepelne upravila. Pridaj cukor, citrónovú šťavu a pár kvapiek octu; chuť má byť jemne sladkokyslá, nie výrazne kyslá.",
+      "Mäso nakrájaj naprieč vláknami na tenké plátky a vlož späť do omáčky, aby sa prehrialo. Podľa chuti dolaď soľ.",
+      "Domácu žemľovú knedľu nakrájaj na tenké plátky a krátko zohrej nad parou. Podávaj s mäsom, omáčkou a odváženými 5 g brusnicového džemu."
+    ],
+    "source": "SAVOR – ľahšia domáca adaptácia českej sviečkovej; inšpirácia tradičným postupom s koreňovou zeleninou a domácou knedľou",
+    "sourceUrl": "https://www.matguiden.no/en/recipes/czech-svickova/",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "portionGrams": 420,
+    "batchWeight": 420,
+    "nutritionStatus": "Orientačný prepočet z gramáží; použité je chudé hovädzie zadné, 10 % smotana, 45 g už uvarenej domácej knedle a 5 g brusnicového džemu.",
+    "photo": "Rohlík.cz · hovädzie v koreňovej smotanovej omáčke s knedľou",
+    "nutritionExtras": {
+      "fiber": 5.1,
+      "sugars": 10.4,
+      "saturatedFat": 4.2,
+      "salt": 1.5,
+      "per100g": {
+        "fiber": 1.21,
+        "sugars": 2.48,
+        "saturatedFat": 1,
+        "salt": 0.36
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z uvedených gramáží a generických nutričných hodnôt. Výsledok závisí najmä od tučnosti hovädzieho mäsa, smotany, vývaru a domácej knedle.",
+      "reviewFlags": []
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje hovädzie mäso, mliečne výrobky a pšeničnú múku v knedli."
+    },
+    "isMealPrep": true,
+    "isSingleServe": true,
+    "about": "Pomaly dusené chudé hovädzie s koreňovou zeleninou rozmixovanou na hladkú, jemne sladkokyslú omáčku. Klasická chuť sviečkovej v odľahčenej porcii s domácou žemľovou knedľou a brusnicami.",
+    "difficulty": "Stredné",
+    "cookTime": 145,
+    "prepTime": 35,
+    "timeSplitStatus": "odhad podľa jednotlivých krokov",
+    "tips": "Najdôležitejšie je pomalé dusenie a dokonale hladká zeleninová omáčka. Koreniny pred mixovaním vždy vyber. Mäso krájaj až po krátkom odpočinutí a naprieč vláknami.",
+    "variations": "Ak chceš viac omáčky, pridaj trochu vývaru a zeleniny, nie ďalšiu smotanu. Klasickú domácu žemľovú knedľu nájdeš v SAVOR ako samostatný recept.",
+    "storage": "Mäso a omáčku skladuj spolu v uzavretej nádobe v chladničke najviac 2 dni. Knedľu skladuj oddelene. Omáčku pri ohrievaní zrieď trochou vody alebo vývaru."
   }
-  ,
-{
-  "id": "curry-chicken-tikka-light",
-  "name": "Kuracie tikka masala s basmati ryžou",
-  "kcal": 392,
-  "p": 43.5,
-  "c": 40.1,
-  "f": 4.9,
-  "time": 35,
-  "tag": "Kari",
-  "cats": [
-    "Lunch",
-    "Dinner",
-    "High Protein",
-    "Single Serve"
-  ],
-  "course": "Main",
-  "method": [
-    "pan"
-  ],
-  "img": "https://www.bhf.org.uk/-/media/images/information-support/support/healthy-living/recipes/chicken-tikka-masala-620x400.png?hash=54341A8D29B2AF73C3F9AB633A973EDF&rev=84dc06bb490a4f1d84dd415a75d2104c",
-  "desc": "Kuracie tikka masala v hustej paradajkovo-jogurtovej omáčke s basmati ryžou. Výrazná chuť garam masaly, zázvoru a cesnaku bez smotany.",
-  "ingredients": [
-    [
-      "Kuracie prsia, surové",
-      "140 g"
-    ],
-    [
-      "Basmati ryža, suchá",
-      "30 g"
-    ],
-    [
-      "Biely grécky jogurt 0 %",
-      "60 g"
-    ],
-    [
-      "Passata",
-      "120 g"
-    ],
-    [
-      "Cibuľa",
-      "30 g"
-    ],
-    [
-      "Cesnak",
-      "4 g"
-    ],
-    [
-      "Čerstvý zázvor",
-      "5 g"
-    ],
-    [
-      "Olej",
-      "2 g"
-    ],
-    [
-      "Kukuričný škrob",
-      "2 g"
-    ],
-    [
-      "Garam masala",
-      "2 g"
-    ],
-    [
-      "Mletá rasca",
-      "1 g"
-    ],
-    [
-      "Mletý koriander",
-      "1 g"
-    ],
-    [
-      "Sladká paprika",
-      "1 g"
-    ],
-    [
-      "Kurkuma",
-      "0,5 g"
-    ],
-    [
-      "Citrónová šťava",
-      "5 ml"
-    ],
-    [
-      "Čerstvý koriander",
-      "3 g"
-    ],
-    [
-      "Soľ a čierne korenie",
-      "podľa chuti"
-    ]
-  ],
-  "steps": [
-    "Ryžu niekoľkokrát prepláchni studenou vodou. Daj ju do malého hrnca so 60 ml vody a štipkou soli. Priveď do varu, prikry, stíš na minimum a var približne 10–12 minút. Odstav a nechaj ešte 5 minút prikrytú; potom ju načechraj vidličkou.",
-    "Kuracie prsia osušíš a nakrájaj na rovnomerné 2–3 cm kúsky. V miske zmiešaj polovicu jogurtu (30 g), garam masalu, rascu, mletý koriander, papriku, kurkumu, polovicu cesnaku, polovicu zázvoru a citrónovú šťavu. Pridaj kurča, premiešaj a nechaj marinovať aspoň 10–15 minút.",
-    "Na nepriľnavej panvici rozohrej odvážené 2 g oleja. Kurča vyber z prebytočnej marinády a opeč v jednej vrstve zo všetkých strán 3–4 minúty. Nemusí byť vnútri hotové; dopečie sa v omáčke. Vyber ho na tanier.",
-    "Do tej istej panvice pridaj nadrobno nakrájanú cibuľu a 1–2 lyžice vody. Opekaj 4–5 minút na strednom ohni, kým zmäkne. Pridaj zvyšný cesnak a zázvor a miešaj približne 30 sekúnd, aby sa rozvoňali.",
-    "Prilej passatu a 40 ml vody. Premiešaj, jemne osoľ a nechaj 4–5 minút prebublávať. Vráť kurča aj šťavu z taniera a na miernom ohni var ďalších 6–8 minút, kým je mäso úplne prepečené.",
-    "Zvyšných 30 g jogurtu rozmiešaj s kukuričným škrobom dohladka. Pridaj k nemu lyžicu horúcej omáčky a premiešaj, potom zmes pomaly vlej do panvice. Stiahni plameň na minimum a zahrievaj už len 1–2 minúty; omáčku prudko nevar, aby sa jogurt nezrazil.",
-    "Ochutnaj a dolaď soľou, korením alebo pár kvapkami citróna. Podávaj s basmati ryžou a nasekaným čerstvým koriandrom."
-  ],
-  "source": "SAVOR · ľahšia vysokoproteínová adaptácia podľa British Heart Foundation",
-  "sourceUrl": "https://www.bhf.org.uk/informationsupport/support/healthy-living/healthy-eating/recipe-finder/chicken-tikka-masala",
-  "photo": "British Heart Foundation · fotografia kuracieho tikka masala s ryžou; zobrazuje rovnaký typ jedla a zodpovedá receptu.",
-  "portionGrams": 390,
-  "batchWeight": 390,
-  "nutritionStatus": "Odhad podľa uvedených gramáží a generických nutričných hodnôt; ryža je suchá hmotnosť a kuracie mäso surová hmotnosť.",
-  "nutritionExtras": {
-    "fiber": 3.8,
-    "sugars": 8.1,
-    "saturatedFat": 1.2,
-    "salt": 0.8,
-    "status": "estimated",
-    "coverage": 100,
-    "missingIngredients": [],
-    "method": "Prepočet zahŕňa všetky uvedené suroviny vrátane oleja, škrobu, jogurtu a korenín. Skutočné hodnoty sa mierne líšia podľa značky jogurtu a passaty."
-  },
-  "dietaryFlags": {
-    "vegetarian": false,
-    "vegan": false,
-    "verifiedAgainstIngredients": true,
-    "note": "Obsahuje mlieko. Skontroluj zloženie koreniacich zmesí."
-  },
-  "isMealPrep": true,
-  "isSingleServe": true,
-  "about": "Jedna plnohodnotná porcia indického kari s presne odváženou ryžou a krémovou omáčkou bez smotany.",
-  "difficulty": "Jednoduché",
-  "prepTime": 15,
-  "cookTime": 20,
-  "tips": "Jogurt nechaj pred varením chvíľu temperovať. Po jeho pridaní omáčku už nevar prudko. Kurča neopekaj príliš dlho na začiatku, aby zostalo šťavnaté.",
-  "variations": "Pre jemnejšiu chuť uber trochu garam masaly; ryžu možno vymeniť za inú prílohu, ale nutričné hodnoty sa zmenia.",
-  "storage": "Kari skladuj v uzavretej nádobe v chladničke do 2 dní. Ryžu skladuj oddelene a pri ohrievaní obe časti dôkladne prehrej.",
-  "testStatus": "untested",
-  "yieldCount": 1,
-  "yieldUnit": "porcie",
-  "tryOnly": false,
-  "isPublic": true
-},
-{
-  "id": "curry-thai-red-chicken",
-  "name": "Thajské červené kari s kuracím mäsom a jazmínovou ryžou",
-  "kcal": 400,
-  "p": 38.9,
-  "c": 44.5,
-  "f": 6.8,
-  "time": 30,
-  "tag": "Kari",
-  "cats": [
-    "Lunch",
-    "Dinner",
-    "High Protein",
-    "Single Serve"
-  ],
-  "course": "Main",
-  "method": [
-    "pan"
-  ],
-  "img": "https://images.production.immediate.co.uk/volatile/sites/30/2023/09/Thai-red-chicken-curry-62a4caf.jpg?quality=90&resize=708%2C643",
-  "desc": "Aromatické thajské červené kari s kuracím mäsom, paprikou, cuketou a bambusovými výhonkami. Menšie množstvo kokosového mlieka vytvorí krémovú omáčku, limeta a bazalka ju osviežia.",
-  "ingredients": [
-    [
-      "Kuracie prsia, surové",
-      "140 g"
-    ],
-    [
-      "Jazmínová ryža, suchá",
-      "35 g"
-    ],
-    [
-      "Shan’shi kokosové mlieko Light",
-      "55 ml"
-    ],
-    [
-      "Exotic Food červená kari pasta",
-      "8 g"
-    ],
-    [
-      "Červená paprika",
-      "60 g"
-    ],
-    [
-      "Cuketa",
-      "70 g"
-    ],
-    [
-      "Bambusové výhonky, scedené",
-      "40 g"
-    ],
-    [
-      "Šalotka",
-      "20 g"
-    ],
-    [
-      "Cesnak",
-      "3 g"
-    ],
-    [
-      "Čerstvý zázvor",
-      "4 g"
-    ],
-    [
-      "Rybacia omáčka",
-      "2 ml"
-    ],
-    [
-      "Limeta, šťava",
-      "8 ml"
-    ],
-    [
-      "Thajská bazalka",
-      "4 g"
-    ]
-  ],
-  "steps": [
-    "Jazmínovú ryžu prepláchni, kým voda nebude takmer číra. Daj ju do malého hrnca so 70 ml vody, prikry a priveď do varu. Stíš na minimum a var 10–12 minút. Odstav a nechaj ešte 5 minút prikrytú.",
-    "Kuracie prsia osušíš a nakrájaj na tenké sústa. Papriku a cuketu nakrájaj na približne rovnako veľké kúsky, šalotku nadrobno. Bambusové výhonky sceď a krátko opláchni.",
-    "Na nepriľnavej panvici rozohrej červenú kari pastu s lyžicou vody. Miešaj 30–45 sekúnd, kým sa rozvonia. Pridaj šalotku, cesnak a zázvor a restuj ďalšiu minútu; ak sa zmes prichytáva, pridaj ešte trochu vody, nie olej.",
-    "Pridaj kuracie kúsky a premiešaj, aby sa obalili pastou. Opekaj 2–3 minúty, potom vlej kokosové mlieko a 40 ml vody. Premiešaj a priveď len k miernemu prebublávaniu.",
-    "Pridaj papriku, cuketu a bambusové výhonky. Jemne var 7–9 minút, podľa veľkosti kúskov, kým je kurča úplne prepečené a zelenina zmäkne, ale stále drží tvar. Ak je omáčka príliš hustá, pridaj 1–2 lyžice vody.",
-    "Dochuť rybacou omáčkou a limetovou šťavou. Vmiešaj natrhanú thajskú bazalku až po odstavení, aby si zachovala arómu. Ochutnaj pred ďalším solením, pretože kari pasta aj rybacia omáčka sú slané.",
-    "Podávaj horúce s odváženou jazmínovou ryžou a všetkou omáčkou z panvice."
-  ],
-  "source": "SAVOR · ľahšia adaptácia thajského červeného kari; nutričný výpočet používa údaje výrobcu pre Shan’shi Light a Exotic Food red curry paste",
-  "sourceUrl": "https://www.bbcgoodfood.com/recipes/thai-red-chicken-curry",
-  "photo": "BBC Good Food · fotografia thajského červeného kuracieho kari; zobrazuje rovnaký typ kari s kokosovou omáčkou a zeleninou.",
-  "portionGrams": 500,
-  "batchWeight": 500,
-  "nutritionStatus": "Odhad podľa gramáží; kokosové mlieko a kari pasta sú vypočítané podľa údajov konkrétnych výrobkov. Ryža je suchá hmotnosť, kuracie mäso surová hmotnosť.",
-  "nutritionExtras": {
-    "fiber": 4.4,
-    "sugars": 7.2,
-    "saturatedFat": 4.1,
-    "salt": 1.4,
-    "status": "estimated",
-    "coverage": 100,
-    "missingIngredients": [],
-    "method": "Prepočet používa Shan’shi kokosové mlieko Light (76 kcal/100 ml) a Exotic Food červenú kari pastu (152 kcal/100 g). Soľ sa môže líšiť podľa šarže kari pasty a rybacej omáčky."
-  },
-  "dietaryFlags": {
-    "vegetarian": false,
-    "vegan": false,
-    "verifiedAgainstIngredients": true,
-    "note": "Obsahuje ryby; kari pasta môže obsahovať sóju a môže obsahovať pšenicu, arašidy a sezam. Skontroluj etiketu."
-  },
-  "isMealPrep": true,
-  "isSingleServe": true,
-  "about": "Plnohodnotná jednoporcová miska s kuracím mäsom, zeleninou a ryžou. Kari zostáva krémové a výrazné, no množstvo kokosového mlieka je kontrolované.",
-  "difficulty": "Jednoduché",
-  "prepTime": 10,
-  "cookTime": 20,
-  "tips": "Kari pastu najprv krátko rozvoňaj, ale nepripaľ ju. Jej pálivosť sa líši podľa balenia; 8 g je miernejšia, stále výrazná dávka. Pred dosolením ochutnaj omáčku.",
-  "variations": "Ak chceš viac pálivosti, pridaj čerstvé chilli. Pri výmene kokosového mlieka alebo kari pasty treba prepočítať makrá.",
-  "storage": "Kari skladuj v chladničke do 2 dní. Ryžu skladuj oddelene a pri ohrievaní ju dôkladne prehrej.",
-  "testStatus": "untested",
-  "yieldCount": 1,
-  "yieldUnit": "porcie",
-  "tryOnly": false,
-  "isPublic": true
-},
-{
-  "id": "curry-japanese-chicken",
-  "name": "Japonské kuracie kare raisu s domácou kari omáčkou",
-  "kcal": 447,
-  "p": 37.5,
-  "c": 58,
-  "f": 7,
-  "time": 40,
-  "tag": "Kari",
-  "cats": [
-    "Lunch",
-    "Dinner",
-    "High Protein",
-    "Single Serve"
-  ],
-  "course": "Main",
-  "method": [
-    "pan"
-  ],
-  "img": "https://cdn.justonecookbook.com/spai/q_glossy+ret_img+to_auto/www.justonecookbook.com/wp-content/uploads/2021/10/Japanese-Chicken-Curry-3769-II.jpg",
-  "desc": "Japonské domáce kari s kuracím mäsom, mrkvou, zemiakom a jablkom. Hustá omáčka je pripravená od základu, bez kupovanej kari kocky.",
-  "ingredients": [
-    [
-      "Kuracie prsia, surové",
-      "130 g"
-    ],
-    [
-      "Ryža, suchá",
-      "35 g"
-    ],
-    [
-      "Zemiak",
-      "70 g"
-    ],
-    [
-      "Mrkva",
-      "60 g"
-    ],
-    [
-      "Cibuľa",
-      "35 g"
-    ],
-    [
-      "Jablko",
-      "25 g"
-    ],
-    [
-      "Kurací vývar s nízkym obsahom soli",
-      "140 ml"
-    ],
-    [
-      "Hladká múka",
-      "5 g"
-    ],
-    [
-      "Olej",
-      "3 g"
-    ],
-    [
-      "Curry powder",
-      "2 g"
-    ],
-    [
-      "Garam masala",
-      "1 g"
-    ],
-    [
-      "Sójová omáčka",
-      "5 ml"
-    ],
-    [
-      "Cesnak",
-      "3 g"
-    ],
-    [
-      "Zázvor",
-      "3 g"
-    ]
-  ],
-  "steps": [
-    "Ryžu prepláchni studenou vodou. Daj ju do malého hrnca so 70 ml vody a štipkou soli. Priveď do varu, prikry, stíš na minimum a var podľa druhu približne 10–12 minút. Odstav a nechaj ešte 5 minút prikrytú.",
-    "Kuracie prsia nakrájaj na rovnomerné kúsky. Zemiak a mrkvu ošúp a nakrájaj na menšie kocky, cibuľu nadrobno. Jablko nastrúhaj najemno. Cesnak a zázvor nasekaj.",
-    "V menšom hrnci rozohrej polovicu odváženého oleja, pridaj cibuľu a restuj 3–4 minúty, kým zmäkne. Pridaj cesnak a zázvor a miešaj asi 30 sekúnd. Vlož kurča a krátko ho opeč zo všetkých strán.",
-    "Pridaj mrkvu, zemiak, nastrúhané jablko, sójovú omáčku a vývar. Priveď k miernemu varu, prikry a var 10–13 minút, kým zelenina takmer nezmäkne a kurča je úplne prepečené.",
-    "V malej nepriľnavej panvičke rozohrej zvyšok oleja. Prisyp múku a na miernom ohni miešaj 1–2 minúty, aby vznikla svetlá zápražka. Pridaj kari korenie a garam masalu a miešaj ešte 20–30 sekúnd, aby sa rozvoňali, ale nepripálili.",
-    "Do zápražky postupne zašľahaj 2–3 lyžice horúcej tekutiny z hrnca, aby vznikla hladká pasta bez hrudiek. Potom ju po častiach vmiešaj do kari. Na miernom ohni povar 2–3 minúty, kým omáčka zhustne a stratí surovú múčnu chuť. Ak je príliš hustá, pridaj trochu vody.",
-    "Dochuť čiernym korením a podľa potreby malým množstvom soli. Podávaj s odváženou ryžou. Výsledkom má byť hustá, jemne sladkastá japonská kari omáčka, nie riedka polievka."
-  ],
-  "source": "SAVOR · odľahčená domáca verzia inšpirovaná Just One Cookbook",
-  "sourceUrl": "https://www.justonecookbook.com/simple-chicken-curry/",
-  "photo": "Just One Cookbook · Japanese Chicken Curry; fotografia zobrazuje kuracie kari so zemiakmi, mrkvou a ryžou, teda zhodný typ jedla.",
-  "portionGrams": 540,
-  "batchWeight": 540,
-  "nutritionStatus": "Odhad prepočítaný zo všetkých uvedených surovín; ryža a kuracie mäso sú uvedené v suchej, resp. surovej hmotnosti.",
-  "nutritionExtras": {
-    "fiber": 5.1,
-    "sugars": 8.4,
-    "saturatedFat": 1.3,
-    "salt": 1,
-    "status": "estimated",
-    "coverage": 100,
-    "missingIngredients": [],
-    "method": "Odhad zahŕňa kuracie prsia, 35 g suchej ryže, zeleninu, jablko, vývar, 5 g múky, 3 g oleja, kari korenie, sójovú omáčku, cesnak a zázvor. Hodnoty sa môžu líšiť podľa vývaru a sójovej omáčky."
-  },
-  "dietaryFlags": {
-    "vegetarian": false,
-    "vegan": false,
-    "verifiedAgainstIngredients": true,
-    "note": "Obsahuje sóju a lepok."
-  },
-  "isMealPrep": true,
-  "isSingleServe": true,
-  "about": "Jemné japonské kare raisu s kuracím mäsom, mrkvou, zemiakom a jablkom. Domáca kari zápražka zahustí omáčku bez kupovanej kari kocky.",
-  "difficulty": "Stredné",
-  "prepTime": 12,
-  "cookTime": 28,
-  "tips": "Múku s olejom opraž krátko a na miernom ohni. Horúcu tekutinu do nej zašľahávaj postupne, aby sa nevytvorili hrudky.",
-  "variations": "Pre výraznejšiu chuť pridaj trochu viac kari korenia; pri zmene množstva oleja, ryže alebo múky sa zmenia aj makrá.",
-  "storage": "V chladničke do 2 dní. Kari omáčka po odstátí zhustne; pri ohrievaní pridaj 1–2 lyžice vody.",
-  "testStatus": "untested",
-  "yieldCount": 1,
-  "yieldUnit": "porcie",
-  "tryOnly": false,
-  "isPublic": true
-}
 ]
