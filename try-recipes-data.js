@@ -2453,8 +2453,8 @@ window.SAVOR_TRY_RECIPES = [
     "steps": [
       "Cottage cheese, bielok a vajce rozmixuj do hladkej zmesi.",
       "V miske premiešaj ovsenú múku, kakao, prášok do pečiva a štipku soli. Suchú zmes vmiešaj do mokrej a doslaď podľa chuti.",
-      "Vaflovač úplne predhrej a odváž presne 1 g oleja. Rozotri ho po platniach tenkou vrstvou; toto množstvo je zahrnuté v kcal aj tukoch.",
-      "Vaflovač predhrej a zľahka potri olejom, ak sa cesto zvykne lepiť. Peč 4–6 minút podľa výkonu prístroja, kým sa wafle dajú ľahko vybrať.",
+      "Cesto nechaj 3 minúty postáť, aby ovsená múka nasiakla tekutinu. Ak je príliš husté, pridaj 5–10 ml vody.",
+      "Vaflovač úplne predhrej a odváž presne 1 g oleja. Rozotri ho po platniach tenkou vrstvou; toto množstvo je zahrnuté v kcal aj tukoch. Peč 4–6 minút, kým sa wafle dajú ľahko vybrať.",
       "Podávaj s malinami a skyrom. Nechaj wafle pred servírovaním chvíľu na mriežke, aby povrch zostal pevnejší."
     ],
     "source": "SAVOR · vlastná vysokoproteínová adaptácia",
@@ -2571,8 +2571,8 @@ window.SAVOR_TRY_RECIPES = [
     "steps": [
       "Cuketu nastrúhaj nahrubo, jemne osoľ a nechaj 5 minút postáť. Potom ju dôkladne vyžmýkaj v čistej utierke; prebytočná voda by spôsobila, že wafle budú mäkké.",
       "Cottage cheese, bielok a vajce krátko rozmixuj. Vmiešaj ovsenú múku, prášok do pečiva, rozdrobenú fetu, kôpor, cesnak a korenie.",
-      "Vaflovač úplne predhrej a odváž presne 1 g oleja. Rozotri ho po platniach tenkou vrstvou; toto množstvo je zahrnuté v kcal aj tukoch.",
-      "Vaflovač dôkladne predhrej a podľa potreby zľahka potri olejom. Cesto rozdeľ do formy a peč 5–7 minút, kým sa wafle odlepia a okraje zhnednú.",
+      "Do cesta vmiešaj dôkladne vyžmýkanú cuketu. Zmes má byť hustá a držať tvar; ak je stále vodová, pridaj 3–5 g múky a započítaj ju do makier.",
+      "Vaflovač úplne predhrej a odváž presne 1 g oleja. Rozotri ho po platniach tenkou vrstvou. Cesto rozdeľ do formy a peč 5–7 minút, kým sa wafle odlepia a okraje zhnednú.",
       "Na dip premiešaj cottage cheese s citrónom, kôprom a korením. Podávaj vedľa teplých waflí."
     ],
     "source": "SAVOR · adaptácia podľa cuketových waflí s fetou",
@@ -2685,8 +2685,8 @@ window.SAVOR_TRY_RECIPES = [
     "steps": [
       "Mrkvu nastrúhaj najemno. Ak je veľmi šťavnatá, jemne ju vytlač, ale nevysuš ju úplne.",
       "Cottage cheese, bielok a vajce rozmixuj. Vmiešaj ovsenú múku, prášok do pečiva, škoricu, vanilku a sladidlo.",
-      "Vaflovač úplne predhrej a odváž presne 1 g oleja. Rozotri ho po platniach tenkou vrstvou; toto množstvo je zahrnuté v kcal aj tukoch.",
-      "Vaflovač predhrej, podľa potreby potri minimom oleja a peč 5–7 minút do zlatista. Neotváraj ho, kým sa wafle neoddelia od platní.",
+      "Pridaj najemno nastrúhanú mrkvu a premiešaj. Nechaj 3–4 minúty postáť; cesto má byť husté, aby sa vo vaflovači neroztekalo.",
+      "Vaflovač úplne predhrej a odváž presne 1 g oleja. Rozotri ho po platniach tenkou vrstvou; toto množstvo je zahrnuté v kcal aj tukoch. Peč 5–7 minút do zlatista a neotváraj, kým sa wafle neoddelia.",
       "Skyr premiešaj s vanilkou a sladidlom. Wafle podávaj s krémom a jemne nasekanými orechmi."
     ],
     "source": "SAVOR · ľahšia adaptácia podľa Tasting Table",
@@ -4104,7 +4104,7 @@ window.SAVOR_TRY_RECIPES = [
     "prepTime": 8,
     "cookTime": 12,
     "tips": "Lososa pridaj až po upečení, aby zostal jemný. Wafle nechaj krátko na mriežke, aby spodok nezvlhol.",
-    "variations": "Pre sýtejšiu verziu môžeš pridať vajce, ale jeho energia nie je zahrnutá v uvedených hodnotách.",
+    "variations": "Lososa môžeš vymeniť za 50 g údeného pstruha; nutričné hodnoty sa mierne zmenia.",
     "storage": "Najlepšie chutia čerstvé. Upečené a vychladnuté wafle bez čerstvého dipu možno uchovať v chladničke do 24 hodín a znovu zohriať vo vaflovači.",
     "testStatus": "untested",
     "yieldCount": 1,
