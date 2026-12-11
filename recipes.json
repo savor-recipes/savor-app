@@ -59827,9 +59827,9 @@
   {
     "id": "curry-chicken-tikka-light",
     "name": "Kuracie tikka masala s basmati ryžou",
-    "kcal": 413,
-    "p": 43,
-    "c": 42.8,
+    "kcal": 395,
+    "p": 42.6,
+    "c": 38.9,
     "f": 7.2,
     "time": 35,
     "tag": "Kari",
@@ -59852,7 +59852,7 @@
       ],
       [
         "Basmati ryža, suchá",
-        "30 g"
+        "25 g"
       ],
       [
         "Biely grécky jogurt 0 %",
@@ -59916,7 +59916,7 @@
       ]
     ],
     "steps": [
-      "Ryžu niekoľkokrát prepláchni studenou vodou. Daj ju do malého hrnca so 60 ml vody a štipkou soli. Priveď do varu, prikry, stíš na minimum a var približne 10–12 minút. Odstav a nechaj ešte 5 minút prikrytú; potom ju načechraj vidličkou.",
+      "Ryžu niekoľkokrát prepláchni studenou vodou. Daj ju do malého hrnca so 50 ml vody a štipkou soli. Priveď do varu, prikry, stíš na minimum a var približne 10–12 minút. Odstav a nechaj ešte 5 minút prikrytú; potom ju načechraj vidličkou.",
       "Kuracie prsia osušíš a nakrájaj na rovnomerné 2–3 cm kúsky. V miske zmiešaj polovicu jogurtu (30 g), garam masalu, rascu, mletý koriander, papriku, kurkumu, polovicu cesnaku, polovicu zázvoru a citrónovú šťavu. Pridaj kurča, premiešaj a nechaj marinovať aspoň 10–15 minút.",
       "Na nepriľnavej panvici rozohrej odvážené 2 g oleja. Kurča vyber z prebytočnej marinády a opeč v jednej vrstve zo všetkých strán 3–4 minúty. Nemusí byť vnútri hotové; dopečie sa v omáčke. Vyber ho na tanier.",
       "Do tej istej panvice pridaj nadrobno nakrájanú cibuľu a 1–2 lyžice vody. Opekaj 4–5 minút na strednom ohni, kým zmäkne. Pridaj zvyšný cesnak a zázvor a miešaj približne 30 sekúnd, aby sa rozvoňali.",
@@ -59927,18 +59927,18 @@
     "source": "SAVOR · ľahšia vysokoproteínová adaptácia podľa British Heart Foundation",
     "sourceUrl": "https://www.bhf.org.uk/informationsupport/support/healthy-living/healthy-eating/recipe-finder/chicken-tikka-masala",
     "photo": "British Heart Foundation · fotografia kuracieho tikka masala s ryžou; zobrazuje rovnaký typ jedla a zodpovedá receptu.",
-    "portionGrams": 390,
-    "batchWeight": 390,
-    "nutritionStatus": "Prepočítané podľa uvedených gramáží a generických nutričných hodnôt. Ryža je uvedená v suchej hmotnosti; hodnoty sa môžu mierne líšiť podľa jogurtu a passaty.",
+    "portionGrams": 380,
+    "batchWeight": 380,
+    "nutritionStatus": "Prepočítané po úprave suchej basmati ryže na 25 g. Hodnoty sú orientačné podľa generických údajov; konkrétny jogurt a passata môžu výsledok mierne zmeniť.",
     "nutritionExtras": {
-      "fiber": 4.7,
-      "sugars": 8.6,
-      "saturatedFat": 1.5,
+      "fiber": 4.6,
+      "sugars": 8,
+      "saturatedFat": 1.2,
       "salt": 0.8,
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Opätovný súčet všetkých uvedených surovín vrátane marinády, oleja, škrobu, korenín a ryže."
+      "method": "Nový súčet všetkých uvedených surovín po úprave ryže na 25 g."
     },
     "dietaryFlags": {
       "vegetarian": false,
@@ -59964,10 +59964,10 @@
   {
     "id": "curry-thai-red-chicken",
     "name": "Thajské červené kari s kuracím mäsom a jazmínovou ryžou",
-    "kcal": 416,
-    "p": 38.2,
-    "c": 44.3,
-    "f": 9,
+    "kcal": 394,
+    "p": 37.8,
+    "c": 40.2,
+    "f": 8.6,
     "time": 30,
     "tag": "Kari",
     "cats": [
@@ -59989,11 +59989,11 @@
       ],
       [
         "Jazmínová ryža, suchá",
-        "35 g"
+        "30 g"
       ],
       [
         "Shan’shi kokosové mlieko Light",
-        "55 ml"
+        "50 ml"
       ],
       [
         "Exotic Food červená kari pasta",
@@ -60037,7 +60037,7 @@
       ]
     ],
     "steps": [
-      "Jazmínovú ryžu prepláchni, kým voda nebude takmer číra. Daj ju do malého hrnca so 70 ml vody, prikry a priveď do varu. Stíš na minimum a var 10–12 minút. Odstav a nechaj ešte 5 minút prikrytú.",
+      "Jazmínovú ryžu prepláchni, kým voda nebude takmer číra. Daj ju do malého hrnca so 60 ml vody, prikry a priveď do varu. Stíš na minimum a var 10–12 minút. Odstav a nechaj ešte 5 minút prikrytú.",
       "Kuracie prsia osušíš a nakrájaj na tenké sústa. Papriku a cuketu nakrájaj na približne rovnako veľké kúsky, šalotku nadrobno. Bambusové výhonky sceď a krátko opláchni.",
       "Na nepriľnavej panvici rozohrej červenú kari pastu s lyžicou vody. Miešaj 30–45 sekúnd, kým sa rozvonia. Pridaj šalotku, cesnak a zázvor a restuj ďalšiu minútu; ak sa zmes prichytáva, pridaj ešte trochu vody, nie olej.",
       "Pridaj kuracie kúsky a premiešaj, aby sa obalili pastou. Opekaj 2–3 minúty, potom vlej kokosové mlieko a 40 ml vody. Premiešaj a priveď len k miernemu prebublávaniu.",
@@ -60048,18 +60048,18 @@
     "source": "SAVOR · ľahšia adaptácia thajského červeného kari; nutričný výpočet používa údaje výrobcu pre Shan’shi Light a Exotic Food red curry paste",
     "sourceUrl": "https://www.bbcgoodfood.com/recipes/thai-red-chicken-curry",
     "photo": "BBC Good Food · fotografia thajského červeného kuracieho kari; zobrazuje rovnaký typ kari s kokosovou omáčkou a zeleninou.",
-    "portionGrams": 500,
-    "batchWeight": 500,
-    "nutritionStatus": "Prepočítané podľa uvedených gramáží a generických nutričných hodnôt. Ryža je uvedená v suchej hmotnosti; výsledok sa môže líšiť podľa značky kokosového mlieka a kari pasty.",
+    "portionGrams": 490,
+    "batchWeight": 490,
+    "nutritionStatus": "Prepočítané po úprave porcie: 30 g suchej jazmínovej ryže a 50 ml light kokosového mlieka. Hodnoty sú orientačné podľa generických údajov; pri kokosovom mlieku a kari paste rozhoduje etiketa.",
     "nutritionExtras": {
-      "fiber": 4.9,
-      "sugars": 7.8,
-      "saturatedFat": 4.9,
+      "fiber": 4.8,
+      "sugars": 7.3,
+      "saturatedFat": 4.5,
       "salt": 1.4,
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Opätovný súčet všetkých ingrediencií podľa uvedených gramáží; pri kokosovom mlieku a kari paste treba použiť etiketu konkrétnej značky."
+      "method": "Nový súčet všetkých ingrediencií po úprave ryže na 30 g a light kokosového mlieka na 50 ml."
     },
     "dietaryFlags": {
       "vegetarian": false,
@@ -60085,10 +60085,10 @@
   {
     "id": "curry-japanese-chicken",
     "name": "Japonské kuracie kare raisu s domácou kari omáčkou",
-    "kcal": 452,
-    "p": 36.1,
-    "c": 58.8,
-    "f": 7.3,
+    "kcal": 406,
+    "p": 33.3,
+    "c": 53.3,
+    "f": 6,
     "time": 40,
     "tag": "Kari",
     "cats": [
@@ -60106,15 +60106,15 @@
     "ingredients": [
       [
         "Kuracie prsia, surové",
-        "130 g"
+        "120 g"
       ],
       [
         "Ryža, suchá",
-        "35 g"
+        "30 g"
       ],
       [
         "Zemiak",
-        "70 g"
+        "65 g"
       ],
       [
         "Mrkva",
@@ -60134,11 +60134,11 @@
       ],
       [
         "Hladká múka",
-        "5 g"
+        "4 g"
       ],
       [
         "Olej",
-        "3 g"
+        "2 g"
       ],
       [
         "Curry powder",
@@ -60162,7 +60162,7 @@
       ]
     ],
     "steps": [
-      "Ryžu prepláchni studenou vodou. Daj ju do malého hrnca so 70 ml vody a štipkou soli. Priveď do varu, prikry, stíš na minimum a var podľa druhu približne 10–12 minút. Odstav a nechaj ešte 5 minút prikrytú.",
+      "Ryžu prepláchni studenou vodou. Daj ju do malého hrnca so 60 ml vody a štipkou soli. Priveď do varu, prikry, stíš na minimum a var podľa druhu približne 10–12 minút. Odstav a nechaj ešte 5 minút prikrytú.",
       "Kuracie prsia nakrájaj na rovnomerné kúsky. Zemiak a mrkvu ošúp a nakrájaj na menšie kocky, cibuľu nadrobno. Jablko nastrúhaj najemno. Cesnak a zázvor nasekaj.",
       "V menšom hrnci rozohrej polovicu odváženého oleja, pridaj cibuľu a restuj 3–4 minúty, kým zmäkne. Pridaj cesnak a zázvor a miešaj asi 30 sekúnd. Vlož kurča a krátko ho opeč zo všetkých strán.",
       "Pridaj mrkvu, zemiak, nastrúhané jablko, sójovú omáčku a vývar. Priveď k miernemu varu, prikry a var 10–13 minút, kým zelenina takmer nezmäkne a kurča je úplne prepečené.",
@@ -60173,18 +60173,18 @@
     "source": "SAVOR · odľahčená domáca verzia inšpirovaná Just One Cookbook",
     "sourceUrl": "https://www.justonecookbook.com/simple-chicken-curry/",
     "photo": "Just One Cookbook · Japanese Chicken Curry; fotografia zobrazuje kuracie kari so zemiakmi, mrkvou a ryžou, teda zhodný typ jedla.",
-    "portionGrams": 540,
-    "batchWeight": 540,
-    "nutritionStatus": "Prepočítané podľa uvedených gramáží a generických nutričných hodnôt. Ryža je uvedená v suchej hmotnosti; vývar a sójová omáčka môžu meniť najmä obsah soli.",
+    "portionGrams": 520,
+    "batchWeight": 520,
+    "nutritionStatus": "Prepočítané po úprave kuracieho mäsa na 120 g, suchej ryže na 30 g, zemiaka na 65 g, múky na 4 g a oleja na 2 g. Hodnoty sú orientačné podľa generických údajov.",
     "nutritionExtras": {
-      "fiber": 5.4,
-      "sugars": 9.3,
-      "saturatedFat": 1.5,
+      "fiber": 5.2,
+      "sugars": 9.1,
+      "saturatedFat": 1.3,
       "salt": 1.1,
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Opätovný súčet všetkých uvedených surovín vrátane ryže, zeleniny, jablka, zápražky, oleja a dochucovadiel."
+      "method": "Nový súčet všetkých surovín po znížení mäsa, ryže, múky a oleja."
     },
     "dietaryFlags": {
       "vegetarian": false,
