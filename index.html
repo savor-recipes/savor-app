@@ -888,6 +888,34 @@ body.cook-mode-open{overflow:hidden}
 @media(max-width:380px){#exploreGrid{gap:13px 9px!important}#exploreGrid .recipe-compact{padding:5px;border-radius:16px}#exploreGrid .recipe-compact .explore-photo-image{border-radius:11px;aspect-ratio:4/3.45}#exploreGrid .recipe-compact h3{font-size:13px;margin-bottom:7px}#exploreGrid .recipe-compact .explore-card-meta b{font-size:10px}#exploreGrid .recipe-compact .explore-card-meta .metric-kcal b{font-size:13px}#exploreGrid .recipe-compact .explore-card-meta small{font-size:7px}}
 @media(hover:hover) and (pointer:fine){#exploreGrid .recipe-compact:hover{transform:translateY(-3px);border-color:rgba(176,132,119,.38);box-shadow:0 12px 28px rgba(72,53,42,.10)}#exploreGrid .recipe-compact:hover .explore-photo-image img{transform:scale(1.045)}}
 @media(prefers-reduced-motion:reduce){#exploreGrid .recipe-compact,#exploreGrid .recipe-compact .explore-photo-image img{transition:none!important}}
+
+/* Mobile layout safety — prevent accidental page-width overflow while preserving intentional chip scrolling. */
+@media(max-width:699px){
+  html,body{width:100%;max-width:100%}
+  html{overflow-x:clip}
+  @supports not (overflow:clip){html{overflow-x:hidden}}
+  .app,main,.page,.section{width:100%;max-width:100%;min-width:0}
+  .page>* , .section>* , .sectionhead>* , .top>* , .hero>*{min-width:0}
+  img,video,canvas,svg{max-width:100%}
+  .top{gap:10px}
+  .top-actions{flex:0 0 auto;min-width:0}
+  .brand,.tagline{max-width:100%;overflow-wrap:anywhere}
+  .filter-panel,.filter-layout,.filter-controls,.filter-toolbar,.filter-toolbar-actions,.filter-field{min-width:0;max-width:100%}
+  .filter-toolbar-actions{width:100%}
+  .filter-sort{width:100%;min-width:0}
+  .filter-controls>* ,.filter-field>*{min-width:0;max-width:100%}
+  .ingredient-filter{width:100%;min-width:0!important;max-width:100%}
+  .smallform,.helperform,.collection-create,.pantry-form{width:100%;max-width:100%;min-width:0;flex-wrap:wrap}
+  .smallform>*,.helperform>*,.collection-create>*,.pantry-form>*{min-width:0;max-width:100%}
+  .smallform input,.helperform input,.collection-create input,.pantry-form input{flex:1 1 145px;width:100%;min-width:0}
+  .planner-weekbar,.planner-weekbar>* ,.planner-summary-head>* ,.planner-meal>*{min-width:0;max-width:100%}
+  .planner-weeklabel,.planner-meal-main strong,.listitem>*{overflow-wrap:anywhere}
+  .listitem>*{min-width:0}
+  .recipe h3,.detailtitle,.pageintro h1,.sectionhead h2{overflow-wrap:anywhere}
+  .rowactions>*{max-width:100%;min-width:0}
+  .bottomnav,.navinner{max-width:100%;min-width:0}
+}
+
 </style>
 <!-- GitHub Pages deployment refresh 2026-12-10 10:31 UTC -->
 </head>
@@ -996,7 +1024,7 @@ body.cook-mode-open{overflow:hidden}
 <script src="savor-config.js?v=20261210-1405"></script>
 <script src="recipes-data.js?v=20261212-0845"></script>
 <script src="try-recipes-data.js?v=20261212-1035"></script>
-<script src="savor-app.js?v=20261212-explore-visual-rebuild-1"></script>
+<script src="savor-app.js?v=20261212-mobile-overflow-fix-1"></script>
 <script type="module" src="firebase-auth.js?v=20261210-1405"></script>
 <script>
 /* Emergency recovery is only for a failed app runtime; never duplicate an active feed request. */
