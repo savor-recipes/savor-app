@@ -388,7 +388,7 @@ document.addEventListener('keydown',event=>{if(!savorCookSession)return;if(event
 (()=>{
  const $d=(s)=>document.querySelector(s);
  const seen=new Set();
- let current=null, pointerStart=null, discoveryPool=[];
+ let current=null, pointerStart=null, discoveryPool=[],suppressClickUntil=0;
  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const en=()=>currentLanguage==='en';
  function labels(){
@@ -465,12 +465,14 @@ document.addEventListener('keydown',event=>{if(!savorCookSession)return;if(event
    if(!pointerStart)return;
    const dx=e.clientX-pointerStart.x,card=pointerStart.card;pointerStart=null;
    card.classList.remove('is-dragging');card.style.transform='';
-   if(Math.abs(dx)>75)advance(dx>0);
+   if(Math.abs(dx)>75){suppressClickUntil=Date.now()+450;advance(dx>0)}
   };
   deck.addEventListener('pointerup',finish);deck.addEventListener('pointercancel',finish);
  }
  function init(){
   labels();bindSwipe();
+  $d('#homeChips')?.addEventListener('click',()=>{seen.clear();pick(false)});
+  $d('#discoveryDeck')?.addEventListener('click',e=>{if(Date.now()<suppressClickUntil){e.preventDefault();e.stopPropagation()}},true);
   $d('#discoverySkip')?.addEventListener('click',()=>advance(false));
   $d('#discoverySave')?.addEventListener('click',()=>advance(true));
   $d('#discoveryNext')?.addEventListener('click',()=>pick(true));
