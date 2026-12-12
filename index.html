@@ -789,6 +789,35 @@ body.cook-mode-open{overflow:hidden}
 @media(max-width:380px){.mood-option{padding:10px 8px;gap:7px}.mood-emoji{flex-basis:30px;width:30px;height:30px}.mood-copy b{font-size:14px}}
 @media(prefers-reduced-motion:reduce){.mood-spark{animation:none}.mood-option,.mood-arrow{transition:none}}
 
+
+/* SAVOR discovery deck — first interactive discovery feature. */
+.discovery-section{margin:24px 22px 10px;padding:22px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(135deg,rgba(250,244,235,.9),rgba(247,235,229,.76));}
+.discovery-head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:14px}
+.discovery-kicker{font-size:9px;letter-spacing:2px;color:#a47770}
+.discovery-head h2{font:26px Georgia,serif;margin:5px 0 3px;color:var(--ink)}
+.discovery-head p{font-size:11px;color:var(--muted);margin:0;line-height:1.5}
+.discovery-count{font-size:10px;color:var(--muted);white-space:nowrap}
+.discovery-card{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);min-height:230px;overflow:hidden;border:1px solid rgba(220,205,192,.8);border-radius:19px;background:var(--paper);box-shadow:0 10px 26px rgba(67,52,39,.07);touch-action:pan-y;user-select:none;transition:transform .18s ease,opacity .18s ease}
+.discovery-card.is-dragging{transition:none}
+.discovery-photo{width:100%;height:100%;min-height:230px;object-fit:cover;background:var(--oat)}
+.discovery-copy{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:20px;min-width:0}
+.discovery-tag{font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:#a47770;margin-bottom:8px}
+.discovery-copy h3{font:clamp(18px,2.1vw,25px)/1.15 Georgia,serif;margin:0 0 9px;color:var(--ink)}
+.discovery-meta{display:flex;flex-wrap:wrap;gap:6px 12px;color:var(--muted);font-size:10px;line-height:1.5}
+.discovery-open{margin-top:15px;border:0;border-bottom:1px solid #cba69b;padding:0 0 4px;background:none;color:var(--ink);font:13px Georgia,serif;cursor:pointer}
+.discovery-actions{display:flex;justify-content:center;align-items:center;gap:10px;margin-top:13px}
+.discovery-action{border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink);padding:10px 17px;font-size:11px;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.discovery-action:hover{transform:translateY(-2px);box-shadow:0 6px 15px rgba(67,52,39,.08)}
+.discovery-action.primary{background:#ead8d1;border-color:#ead8d1;color:#624c45}
+.discovery-action:active{transform:scale(.97)}
+.discovery-hint{text-align:center;color:var(--muted);font-size:9px;margin:10px 0 0}
+.dark .discovery-section{background:linear-gradient(135deg,#39312c,#40332f);border-color:var(--line)}
+.dark .discovery-card{background:#302b27;border-color:var(--line)}
+.dark .discovery-action{background:#39332e;border-color:var(--line);color:var(--ink)}
+.dark .discovery-action.primary{background:#66504a;border-color:#66504a;color:#fff4ed}
+@media(max-width:620px){.discovery-section{margin:18px 15px 8px;padding:16px}.discovery-card{grid-template-columns:1fr;min-height:0}.discovery-photo{height:190px;min-height:190px;max-height:230px}.discovery-copy{padding:16px}.discovery-copy h3{font-size:22px}.discovery-actions{gap:7px}.discovery-action{padding:10px 13px}}
+@media(prefers-reduced-motion:reduce){.discovery-card,.discovery-action{transition:none}}
+
 </style>
 <!-- GitHub Pages deployment refresh 2026-12-10 10:31 UTC -->
 </head>
@@ -821,6 +850,12 @@ body.cook-mode-open{overflow:hidden}
     <button class="mood-option mood-sweet" type="button" onclick="filterTo('Sweet Treats')"><span class="mood-emoji" aria-hidden="true">✧</span><span class="mood-copy"><b data-mood-en="Something sweet" data-mood-sk="Niečo sladké">Something sweet</b><small data-mood-en="A little treat" data-mood-sk="Malá sladká odmena">A little treat</small></span><span class="mood-arrow" aria-hidden="true">↗</span></button>
     <button class="mood-option mood-protein" type="button" onclick="filterTo('High Protein')"><span class="mood-emoji" aria-hidden="true">↗</span><span class="mood-copy"><b data-mood-en="Protein boost" data-mood-sk="Viac bielkovín">Protein boost</b><small data-mood-en="Feel-good fuel" data-mood-sk="Výživné a sýte">Feel-good fuel</small></span><span class="mood-arrow" aria-hidden="true">↗</span></button>
   </div>
+</section>
+<section class="discovery-section" aria-labelledby="discoveryTitle">
+  <div class="discovery-head"><div><span class="discovery-kicker" data-discovery-kicker>THE LITTLE RECIPE DETOUR</span><h2 id="discoveryTitle" data-discovery-title>Meet your next favourite</h2><p data-discovery-subtitle>One recipe at a time. Keep the ones you love.</p></div><span class="discovery-count" id="discoveryCount">01 / 01</span></div>
+  <div id="discoveryDeck" aria-live="polite"></div>
+  <div class="discovery-actions"><button class="discovery-action" id="discoverySkip" type="button">↶ <span data-discovery-skip>Skip</span></button><button class="discovery-action primary" id="discoverySave" type="button">♡ <span data-discovery-save>Save it</span></button><button class="discovery-action" id="discoveryNext" type="button"><span data-discovery-next>Surprise me</span> ↗</button></div>
+  <p class="discovery-hint" data-discovery-hint>Swipe right to save · swipe left to skip · tap the card to open</p>
 </section>
 <div class="section"><div class="sectionhead"><div><div class="section-kicker">A COLLECTION, JUST FOR YOU</div><h2>Picked for you</h2></div><button onclick="showPage('explore')">Explore all ↗</button></div><div class="grid" id="homeGrid"></div></div>
 <div class="section home-sweet-section"><div class="sectionhead"><div><div class="section-kicker">A LITTLE SOMETHING TO LOOK FORWARD TO</div><h2>Something sweet</h2></div><button onclick="filterTo('Sweet Treats')">See more ↗</button></div><div class="grid" id="sweetGrid"></div></div>

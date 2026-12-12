@@ -382,3 +382,105 @@ function enhanceSavorRecipeDetail(id){
 const originalSavorOpenRecipe=window.openRecipe;
 if(typeof originalSavorOpenRecipe==='function'){window.openRecipe=function(id){originalSavorOpenRecipe(id);enhanceSavorRecipeDetail(id)}}
 document.addEventListener('keydown',event=>{if(!savorCookSession)return;if(event.key==='Escape'){closeSavorCookMode();return}if(event.key==='ArrowRight')moveSavorCookStep(1);if(event.key==='ArrowLeft')moveSavorCookStep(-1)});
+
+
+/* SAVOR interactive discovery deck. Uses the existing recipe and favourites stores only. */
+(()=>{
+ const $d=(s)=>document.querySelector(s);
+ const seen=new Set();
+ let current=null, pointerStart=null, discoveryPool=[],suppressClickUntil=0;
+ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const en=()=>currentLanguage==='en';
+ function labels(){
+  const map={
+   '[data-discovery-kicker]':en()?'THE LITTLE RECIPE DETOUR':'MALÁ RECEPTOVÁ ZÁCHÁDZKA',
+   '[data-discovery-title]':en()?'Meet your next favourite':'Objav svoj ďalší obľúbený recept',
+   '[data-discovery-subtitle]':en()?'One recipe at a time. Keep the ones you love.':'Jeden recept po druhom. Ulož si tie, ktoré ťa zaujmú.',
+   '[data-discovery-skip]':en()?'Skip':'Preskočiť',
+   '[data-discovery-save]':en()?'Save it':'Uložiť',
+   '[data-discovery-next]':en()?'Surprise me':'Prekvap ma',
+   '[data-discovery-hint]':en()?'Swipe right to save · swipe left to skip · tap the card to open':'Potiahni doprava a ulož · doľava preskoč · ťuknutím otvor recept'
+  };
+  Object.entries(map).forEach(([s,v])=>{const el=$d(s);if(el)el.textContent=v});
+ }
+ function matchesFilter(r){
+  return !r.tryOnly&&(currentFilter==='All'||
+   (Array.isArray(r.cats)&&r.cats.some(c=>normalizeAssistantText(c)===normalizeAssistantText(currentFilter)))||
+   normalizeAssistantText(r.tag)===normalizeAssistantText(currentFilter)||
+   (currentFilter==='Low Calorie'&&Number(r.kcal)<=300)||
+   (currentFilter==='Plant Based'&&!!r.dietaryFlags?.vegan)||
+   (currentFilter==='Meal Prep'&&!!r.isMealPrep));
+ }
+ function refreshPool(){
+  discoveryPool=(Array.isArray(recipes)?recipes:[]).filter(matchesFilter);
+  if(current&&!discoveryPool.some(r=>r.id===current.id))current=null;
+  if(seen.size>=discoveryPool.length)seen.clear();
+ }
+ function pick(excludeCurrent=true){
+  refreshPool();
+  const candidates=discoveryPool.filter(r=>!seen.has(r.id)&&(!excludeCurrent||r.id!==current?.id));
+  const pool=candidates.length?candidates:discoveryPool.filter(r=>r.id!==current?.id);
+  if(!pool.length){current=null;renderEmpty();return}
+  current=pool[Math.floor(Math.random()*pool.length)];
+  seen.add(current.id);
+  renderCard();
+ }
+ function renderEmpty(){
+  const deck=$d('#discoveryDeck');if(deck)deck.innerHTML='<p class="discovery-hint">'+(en()?'No recipes in this selection yet. Try another category.':'V tomto výbere zatiaľ nie sú recepty. Skús inú kategóriu.')+'</p>';
+  const count=$d('#discoveryCount');if(count)count.textContent='—';
+ }
+ function renderCard(){
+  const deck=$d('#discoveryDeck');if(!deck)return;
+  if(!current){renderEmpty();return}
+  const img=current.img?'<img class="discovery-photo" alt="'+esc(current.name)+'" src="'+esc(recipeImageUrl(current.img))+'">':'<div class="discovery-photo photo-pending" style="display:grid;place-items:center;padding:20px;text-align:center;color:var(--muted)">'+(en()?'Photo coming soon':'Fotografia sa pripravuje')+'</div>';
+  deck.innerHTML='<article class="discovery-card" id="discoveryCard" tabindex="0" role="button" aria-label="'+esc(en()?'Open recipe ':'Otvoriť recept ')+esc(current.name)+'">'+img+'<div class="discovery-copy"><span class="discovery-tag">'+esc(current.tag||'SAVOR')+'</span><h3>'+esc(current.name)+'</h3><div class="discovery-meta"><span>◷ '+esc(current.time)+' min</span><span>'+esc(current.kcal)+' kcal / '+esc(portionLabel(current))+'</span><span>↗ '+esc(current.p)+' g '+(en()?'protein':'bielkovín')+'</span></div><button class="discovery-open" type="button" id="discoveryOpen">'+(en()?'Open recipe':'Otvoriť recept')+' ↗</button></div></article>';
+  const photo=deck.querySelector('.discovery-photo[src]');
+  if(photo){photo.onerror=()=>handleRecipeImageError(photo,current.id);if(current.img)photo.dataset.fallbackSrc=recipeImageFallbackUrl(current.img)}
+  const card=$d('#discoveryCard');
+  const open=()=>openRecipe(current.id);
+  card?.addEventListener('click',open);
+  card?.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}});
+  $d('#discoveryOpen')?.addEventListener('click',e=>{e.stopPropagation();open()});
+  const index=seen.size, total=Math.max(discoveryPool.length,1);
+  const count=$d('#discoveryCount');if(count)count.textContent=String(index).padStart(2,'0')+' / '+String(total).padStart(2,'0');
+ }
+ function advance(save){
+  if(!current)return;
+  if(save&&!favorites.includes(current.id)){toggleFavorite(current.id)}
+  pick(true);
+ }
+ function bindSwipe(){
+  const deck=$d('#discoveryDeck');if(!deck)return;
+  deck.addEventListener('pointerdown',e=>{
+   if(e.target.closest('button'))return;
+   const card=e.target.closest('.discovery-card');if(!card)return;
+   pointerStart={x:e.clientX,y:e.clientY,card};card.classList.add('is-dragging');
+  });
+  deck.addEventListener('pointermove',e=>{
+   if(!pointerStart)return;
+   const dx=e.clientX-pointerStart.x,dy=e.clientY-pointerStart.y;
+   if(Math.abs(dx)>Math.abs(dy))pointerStart.card.style.transform='translateX('+dx+'px) rotate('+(dx/24)+'deg)';
+  });
+  const finish=e=>{
+   if(!pointerStart)return;
+   const dx=e.clientX-pointerStart.x,card=pointerStart.card;pointerStart=null;
+   card.classList.remove('is-dragging');card.style.transform='';
+   if(Math.abs(dx)>75){suppressClickUntil=Date.now()+450;advance(dx>0)}
+  };
+  deck.addEventListener('pointerup',finish);deck.addEventListener('pointercancel',finish);
+ }
+ function init(){
+  labels();bindSwipe();
+  $d('#homeChips')?.addEventListener('click',()=>{seen.clear();pick(false)});
+  $d('#discoveryDeck')?.addEventListener('click',e=>{if(Date.now()<suppressClickUntil){e.preventDefault();e.stopPropagation()}},true);
+  $d('#discoverySkip')?.addEventListener('click',()=>advance(false));
+  $d('#discoverySave')?.addEventListener('click',()=>advance(true));
+  $d('#discoveryNext')?.addEventListener('click',()=>pick(true));
+  pick(false);
+ }
+ const originalFilterTo=window.filterTo;
+ if(typeof originalFilterTo==='function')window.filterTo=function(f){originalFilterTo(f);seen.clear();pick(false)};
+ const originalApplyLanguage=window.applyLanguage;
+ if(typeof originalApplyLanguage==='function')window.applyLanguage=function(){originalApplyLanguage();labels();renderCard()};
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
