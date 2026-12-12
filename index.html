@@ -227,7 +227,7 @@ body.cook-mode-open{overflow:hidden}
 #saved .test-actions label{display:grid;gap:6px;font-size:12px;color:var(--muted)}
 #saved .test-actions select{width:100%;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink)}
 @media(min-width:700px){#saved .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 18px}}
-.close{position:sticky;top:calc(10px + env(safe-area-inset-top));float:none;display:grid;place-items:center;margin:10px 0 -48px auto;width:40px;height:40px;min-width:40px;border:1px solid var(--line);box-shadow:0 3px 14px #493b2920;font-size:25px;line-height:1;z-index:10;touch-action:manipulation}.sheet{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}</style>
+.close{position:sticky;top:calc(10px + env(safe-area-inset-top));float:none;display:grid;place-items:center;margin:10px 0 -48px auto;width:40px;height:40px;min-width:40px;border:1px solid var(--line);box-shadow:0 3px 14px #493b2920;font-size:25px;line-height:1;z-index:10;touch-action:manipulation}.sheet{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}@media(max-width:699px){.sheet{padding-bottom:calc(104px + env(safe-area-inset-bottom))}.sheet .close{position:fixed;top:auto;bottom:calc(14px + env(safe-area-inset-bottom));left:16px;right:16px;width:auto;height:54px;min-width:0;margin:0;padding:0 20px;display:flex;align-items:center;justify-content:center;gap:10px;border:1px solid var(--ink);border-radius:30px;background:var(--ink);color:var(--bg);box-shadow:0 5px 24px #211b1640;font-size:15px;line-height:1;z-index:55;touch-action:manipulation;-webkit-tap-highlight-color:transparent}.sheet .close-symbol{font-size:23px;font-weight:300}.sheet .close-label{font-size:13px;letter-spacing:.2px;font-weight:600}}@media(min-width:700px){.sheet .close-label{display:none}}</style>
 <!-- GitHub Pages deployment refresh 2026-12-10 10:31 UTC -->
 </head>
 <body><div class="app">
@@ -296,7 +296,7 @@ body.cook-mode-open{overflow:hidden}
 </main>
 </div>
 
-<div class="modal" id="recipeModal"><article class="sheet" id="recipeSheet"><button class="close" id="recipeClose" type="button" aria-label="Zavrieť recept" title="Zavrieť recept" onclick="closeRecipe()">×</button><div id="recipeDetail"></div></article></div><div class="toast" id="toast"></div>
+<div class="modal" id="recipeModal"><article class="sheet" id="recipeSheet"><button class="close" id="recipeClose" type="button" aria-label="Zavrieť recept" title="Zavrieť recept" onclick="closeRecipe()"><span class="close-symbol">×</span><span class="close-label">Zavrieť recept</span></button><div id="recipeDetail"></div></article></div><div class="toast" id="toast"></div>
 <script src="savor-config.js?v=20261210-1405"></script>
 <script src="recipes-data.js?v=20261212-0845"></script>
 <script src="try-recipes-data.js?v=20261212-1035"></script>
