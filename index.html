@@ -916,6 +916,84 @@ body.cook-mode-open{overflow:hidden}
   .bottomnav,.navinner{max-width:100%;min-width:0}
 }
 
+
+/* SAVOR responsive layout normalization — shared rules for phone, tablet and desktop. */
+html,body{width:100%;max-width:100%;min-width:0;overflow-x:clip}
+body{min-height:100vh}
+.app{width:100%;max-width:1240px;min-width:0;margin-inline:auto}
+main,.page,.page.active,.section,.pageintro,.planner-wrap,.helperbox{min-width:0;max-width:100%}
+main{width:100%}
+.page>*{min-width:0}
+.sectionhead,.sectionhead>*,.filter-toolbar,.filter-toolbar>*,.filter-toolbar-actions,
+.filter-layout,.filter-group,.filter-controls,.filter-field,.filter-field>*,
+.planner-weekbar,.planner-weekbar>*,.planner-summary-head,.planner-summary-head>*,
+.planner-slothead,.planner-slothead>*,.planner-meal,.planner-meal>*,
+.journal-card,.journal-card>*,.collection-card,.collection-card>*{min-width:0}
+img,video,canvas,svg{max-width:100%}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid>*{min-width:0;max-width:100%}
+.recipe,.recipe-compact,.recipe-compact>*{min-width:0}
+.recipe h3,.detailtitle,.pageintro h1,.sectionhead h2,.planner-meal-main strong{overflow-wrap:anywhere}
+.filter-toolbar{flex-wrap:wrap}
+.filter-toolbar-actions{display:flex;flex-wrap:wrap;min-width:0;max-width:100%}
+.filter-sort{width:min(260px,100%);min-width:0;max-width:100%}
+.filter-reset{flex:0 0 auto}
+.filter-layout{grid-template-columns:repeat(2,minmax(0,1fr))}
+.filter-controls{grid-template-columns:repeat(2,minmax(0,1fr))}
+.filter-field .filterselect{width:100%;min-width:0;max-width:100%}
+.categorylist{grid-template-columns:repeat(2,minmax(0,1fr))}
+.helperresults{grid-template-columns:repeat(2,minmax(0,1fr))}
+.mood-options{grid-template-columns:repeat(2,minmax(0,1fr))}
+.planner-wrap{width:100%}
+.planner-days{grid-template-columns:repeat(7,minmax(0,1fr))}
+.planner-day{min-width:0;overflow-wrap:anywhere}
+#exploreGrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+#exploreGrid .recipe-compact{min-width:0;max-width:100%}
+#explore .filter-panel{min-width:0;max-width:calc(100% - 56px)}
+#explore .section:has(#exploreGrid){min-width:0}
+.discovery-section,.mood-picker{min-width:0;max-width:calc(100% - 44px)}
+@media(min-width:700px) and (max-width:899px){
+  #home .hero{grid-template-columns:minmax(0,1fr);min-height:0;padding:34px 32px}
+  #home .hero-art{position:absolute;right:10px;top:10px;width:220px;height:220px;opacity:.28;pointer-events:none}
+  #home .hero-copy{max-width:620px}
+  #home .hero h1{max-width:500px}
+  .mood-options{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .filter-layout{grid-template-columns:minmax(0,1fr)}
+}
+@media(min-width:900px) and (max-width:1199px){
+  #home .hero{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);padding-inline:clamp(28px,4vw,48px)}
+  #home .hero-art{width:min(100%,300px)}
+  #categoryList{grid-template-columns:repeat(3,minmax(0,1fr))}
+  #exploreGrid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+}
+@media(min-width:1200px){
+  #exploreGrid{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+  .categorylist{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(max-width:699px){
+  .app{padding-bottom:100px}
+  .filter-layout,.filter-controls{grid-template-columns:minmax(0,1fr)}
+  .filter-toolbar-actions{width:100%}
+  .filter-sort{flex:1 1 160px;width:auto}
+  #explore .filter-panel{max-width:calc(100% - 30px)}
+  .discovery-section,.mood-picker{max-width:calc(100% - 30px)}
+  .categorylist{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .helperresults{grid-template-columns:minmax(0,1fr)}
+  .planner-formgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .journal-card,.collection-card{align-items:flex-start}
+  .planner-weekbar{flex-wrap:wrap}
+}
+@media(max-width:420px){
+  .planner-formgrid{grid-template-columns:minmax(0,1fr)}
+  .planner-days{gap:3px}
+  .planner-day{padding-inline:1px;font-size:9px}
+  .planner-day small{font-size:8px}
+  .mood-options{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+}
+
 </style>
 <!-- GitHub Pages deployment refresh 2026-12-10 10:31 UTC -->
 </head>
