@@ -66032,10 +66032,10 @@
       "Dochuť cesnakovým práškom, korením a soľou. Ochutnaj a podľa potreby pridaj pár kvapiek octu.",
       "Prelej do čistej uzatvárateľnej nádoby a ihneď vlož do chladničky. Pred použitím premiešaj."
     ],
-    "source": "SAVOR – vlastný odľahčený recept; fotografia: Sweet Balance – honey mustard dressing photo",
+    "source": "SAVOR – vlastný odľahčený recept; fotografia: JeffreyW – Simple salad with honey mustard vinaigrette; licencia CC BY 2.0.",
     "sourceUrl": "https://www.medlineplus.gov/recipes/honey-mustard-dressing/",
-    "img": "https://cdn-optimized.imweb.me/thumbnail/20241206/11ed1856d455a.jpg?w=750",
-    "photo": "Sweet Balance – honey mustard dressing photo",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Simple_salad%2C_honey_mustard_vinaigrette_%284322931349%29.jpg",
+    "photo": "JeffreyW – Simple salad with honey mustard vinaigrette",
     "portionGrams": 30,
     "batchWeight": 168.5,
     "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
@@ -66091,7 +66091,11 @@
     "yieldUnit": "g",
     "testStatus": "untested",
     "tryOnly": false,
-    "isPublic": true
+    "isPublic": true,
+    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Simple_salad,_honey_mustard_vinaigrette_(4322931349).jpg",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "photoStatus": "photo-licensed"
   },
   {
     "id": "savor-sauce-korean-sweet-spicy",
@@ -66150,10 +66154,10 @@
       "Zvyšnou vodou uprav hustotu. Ak chceš lesklejšiu, hustejšiu glazúru, zmes 1–2 minúty jemne povar a potom rýchlo schlaď.",
       "Naplň čistú nádobku, uzavri a skladuj v chladničke."
     ],
-    "source": "SAVOR – vlastný odľahčený recept; fotografia: The Daily Meal – gochujang sauce photo",
+    "source": "SAVOR – vlastný odľahčený recept; vhodná fotografia s overenou licenciou zatiaľ nenájdená.",
     "sourceUrl": "https://www.thedailymeal.com/1325050/gochujang-packed-sauce-add-spicy-tang-any-meal/",
-    "img": "https://www.thedailymeal.com/img/gallery/the-gochujang-packed-sauce-thatll-add-a-spicy-tang-to-any-meal/intro-1687897910.jpg",
-    "photo": "The Daily Meal – gochujang sauce photo",
+    "img": "",
+    "photo": null,
     "portionGrams": 30,
     "batchWeight": 170,
     "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
@@ -66209,7 +66213,11 @@
     "yieldUnit": "g",
     "testStatus": "untested",
     "tryOnly": false,
-    "isPublic": true
+    "isPublic": true,
+    "photoSourceUrl": null,
+    "photoLicense": null,
+    "photoLicenseUrl": null,
+    "photoStatus": "pending"
   },
   {
     "id": "savor-sauce-light-chimichurri",
@@ -66268,10 +66276,10 @@
       "Pridaj vodu, premiešaj a nechaj 10–15 minút postáť, aby sa chute spojili.",
       "Prelož do malej čistej nádoby. Pred každým použitím premiešaj; olej môže v chlade stuhnúť."
     ],
-    "source": "SAVOR – vlastný odľahčený recept; fotografia: The Grounded Kitchen – chimichurri photo",
+    "source": "SAVOR – vlastný odľahčený recept; fotografia: Dominic Lockyer – Chimichurri sauce preparation; licencia CC BY 2.0.",
     "sourceUrl": "https://www.cspi.org/recipe/chimichurri",
-    "img": "https://thegroundedkitchen.ca/cdn/shop/articles/classic-chimichurri-sauce_1dca81e8-b5cf-490e-8c05-72696feaef60.png?v=1776602958&width=1100",
-    "photo": "The Grounded Kitchen – chimichurri photo",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Chimichurri_Sauce_Recipe_%2813294229785%29.jpg",
+    "photo": "Dominic Lockyer – Chimichurri sauce preparation",
     "portionGrams": 20,
     "batchWeight": 94.5,
     "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
@@ -66327,7 +66335,11 @@
     "yieldUnit": "g",
     "testStatus": "untested",
     "tryOnly": false,
-    "isPublic": true
+    "isPublic": true,
+    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Chimichurri_Sauce_Recipe_(13294229785).jpg",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "photoStatus": "photo-licensed"
   },
   {
     "id": "savor-sauce-ginger-sesame-light",
@@ -66386,10 +66398,10 @@
       "Pridaj zázvor, med a sezamový olej. Premiešaj a podľa chuti uprav kyslosť alebo sladkosť.",
       "Prelej do uzatvárateľnej nádoby. Pred použitím pretrep alebo premiešaj, pretože sezamová zložka sa môže oddeľovať."
     ],
-    "source": "SAVOR – vlastný odľahčený recept; fotografia: SnapCalorie – ginger sesame dressing image",
+    "source": "SAVOR – vlastný odľahčený recept; fotografia: Nikolaj Potanin – Sesame sauce; licencia CC BY-SA 2.0.",
     "sourceUrl": "https://www.thekitchn.com/sesame-ginger-dressing-recipe-23765535",
-    "img": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/recipe_pics_v2/medium/ginger_sesame_dressing.jpg",
-    "photo": "SnapCalorie – ginger sesame dressing image",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/0/00/Sesame_sauce_%2811052534453%29.jpg",
+    "photo": "Nikolaj Potanin – Sesame sauce",
     "portionGrams": 30,
     "batchWeight": 131,
     "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
@@ -66445,7 +66457,11 @@
     "yieldUnit": "g",
     "testStatus": "untested",
     "tryOnly": false,
-    "isPublic": true
+    "isPublic": true,
+    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Sesame_sauce_(11052534453).jpg",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "photoStatus": "photo-licensed"
   },
   {
     "id": "savor-sauce-smoky-chipotle",
@@ -66504,10 +66520,10 @@
       "Pre výraznejšiu chuť prelej omáčku do malého hrnca a 3–4 minúty mierne povar za občasného miešania.",
       "Rýchlo schlaď v plytkej nádobe, prelož do čistého pohára a ulož do chladničky."
     ],
-    "source": "SAVOR – vlastný odľahčený recept; fotografia: My Recipe Time – chipotle adobo sauce photo",
+    "source": "SAVOR – vlastný odľahčený recept; vhodná fotografia s overenou licenciou zatiaľ nenájdená.",
     "sourceUrl": "https://www.myrecipetime.com/adobo-sauce-recipe/",
-    "img": "https://myrecipetime.com/wp-content/uploads/2025/06/adobo_sauce_chipotle_lymoaa.webp",
-    "photo": "My Recipe Time – chipotle adobo sauce photo",
+    "img": "",
+    "photo": null,
     "portionGrams": 30,
     "batchWeight": 173.5,
     "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
@@ -66563,7 +66579,11 @@
     "yieldUnit": "g",
     "testStatus": "untested",
     "tryOnly": false,
-    "isPublic": true
+    "isPublic": true,
+    "photoSourceUrl": null,
+    "photoLicense": null,
+    "photoLicenseUrl": null,
+    "photoStatus": "pending"
   },
   {
     "id": "savor-sauce-green-goddess-light",
@@ -66622,10 +66642,10 @@
       "Podľa potreby pridaj zvyšnú vodu. Ochutnaj a dolaď citrónom, soľou a korením.",
       "Ulož do čistej uzatvárateľnej nádoby a ihneď schlaď."
     ],
-    "source": "SAVOR – vlastný odľahčený recept; fotografia: Tasty Gusto – green goddess dressing photo",
+    "source": "SAVOR – vlastný odľahčený recept; fotografia: HarshLight – Baby Gem lettuce with Green Goddess dressing; licencia CC BY 2.0.",
     "sourceUrl": "https://tastygusto.com/recipes/green-goddess-dressing",
-    "img": "https://tastygusto.com/assets/images/1745511704206-shhtxuvl.webp",
-    "photo": "Tasty Gusto – green goddess dressing photo",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/0/00/Classic_Tea_at_the_Disneyland_Hotel_-_28239297131.jpg",
+    "photo": "HarshLight – Baby Gem lettuce with Green Goddess dressing",
     "portionGrams": 30,
     "batchWeight": 171,
     "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
@@ -66681,7 +66701,11 @@
     "yieldUnit": "g",
     "testStatus": "untested",
     "tryOnly": false,
-    "isPublic": true
+    "isPublic": true,
+    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Classic_Tea_at_the_Disneyland_Hotel_-_28239297131.jpg",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "photoStatus": "photo-licensed"
   },
   {
     "id": "savor-sauce-dark-chocolate-light",
@@ -66736,10 +66760,10 @@
       "Odstav, vmiešaj vanilku a štipku soli. Ak je príliš hustá, pridaj lyžičku vody.",
       "Prelej do čistej nádoby, nechaj rýchlo vychladnúť a ulož do chladničky. Po vychladení ešte zhustne."
     ],
-    "source": "SAVOR – vlastný odľahčený recept; fotografia: Detik Food – chocolate sauce photo",
+    "source": "SAVOR – vlastný odľahčený recept; fotografia: normanack – Vanilla ice cream with homemade chocolate sauce; licencia CC BY 2.0.",
     "sourceUrl": "https://food.detik.com/cooking-tips/d-3350595/ini-cara-mudah-bikin-saus-cokelat-yang-legit-enak",
-    "img": "https://awsimages.detik.net.id/community/media/visual/2016/11/21/2e331dee-3e0e-47ae-b0a1-b81077a0729c.jpg?w=1200",
-    "photo": "Detik Food – chocolate sauce photo",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Chocolate_sauce_and_vanilla_icrecream.jpg",
+    "photo": "normanack – Vanilla ice cream with homemade chocolate sauce",
     "portionGrams": 20,
     "batchWeight": 121.2,
     "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
@@ -66795,7 +66819,11 @@
     "yieldUnit": "g",
     "testStatus": "untested",
     "tryOnly": false,
-    "isPublic": true
+    "isPublic": true,
+    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Chocolate_sauce_and_vanilla_icrecream.jpg",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "photoStatus": "photo-licensed"
   },
   {
     "id": "savor-sauce-berry-coulis-light",
@@ -66838,10 +66866,10 @@
       "Ak chceš úplne hladké coulis, prepasíruj ho cez jemné sitko, aby si odstránila semienka.",
       "Podľa kyslosti ovocia pridaj sladidlo. Rýchlo schlaď a ulož do čistej nádoby."
     ],
-    "source": "SAVOR – vlastný odľahčený recept; fotografia: Tesco Recipes – berry coulis photo",
+    "source": "SAVOR – vlastný odľahčený recept; vhodná fotografia s overenou licenciou zatiaľ nenájdená.",
     "sourceUrl": "https://www.tesco.com/recipes/en-GB/recipe/best-ever-berry-coulis",
-    "img": "https://www.tesco.com/recipes/en-GB/recipe/best-ever-berry-coulis",
-    "photo": "Tesco Recipes – berry coulis photo",
+    "img": "",
+    "photo": null,
     "portionGrams": 30,
     "batchWeight": 185,
     "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
@@ -66897,7 +66925,11 @@
     "yieldUnit": "g",
     "testStatus": "untested",
     "tryOnly": false,
-    "isPublic": true
+    "isPublic": true,
+    "photoSourceUrl": null,
+    "photoLicense": null,
+    "photoLicenseUrl": null,
+    "photoStatus": "pending"
   },
   {
     "id": "savor-sauce-apple-cinnamon",
@@ -66948,10 +66980,10 @@
       "Ochutnaj a podľa sladkosti jablka pridaj sladidlo. Ak je zmes príliš riedka, krátko ju povar bez pokrievky.",
       "Prelož do čistej nádoby, rýchlo schlaď a ulož do chladničky."
     ],
-    "source": "SAVOR – vlastný odľahčený recept; fotografia: The Nutr – applesauce photo",
+    "source": "SAVOR – vlastný odľahčený recept; fotografia: David Benbennick – Applesauce; licencia CC BY-SA 3.0.",
     "sourceUrl": "https://www.kingarthurbaking.com/recipes/cinnamon-applesauce-recipe",
-    "img": "https://thenutr.com/cdn/shop/articles/Applesauce_1500x_92b44a35-10a4-42ba-8de5-967678e8cb98.jpg?v=1767036052&width=900",
-    "photo": "The Nutr – applesauce photo",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Applesauce.jpg",
+    "photo": "David Benbennick – Applesauce",
     "portionGrams": 30,
     "batchWeight": 222.5,
     "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
@@ -67007,7 +67039,11 @@
     "yieldUnit": "g",
     "testStatus": "untested",
     "tryOnly": false,
-    "isPublic": true
+    "isPublic": true,
+    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Applesauce.jpg",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "photoStatus": "photo-licensed"
   },
   {
     "id": "savor-sauce-vanilla-pudding-light",
@@ -67054,10 +67090,10 @@
       "Odstav, vmiešaj vanilku, sladidlo a štipku soli.",
       "Prelej do čistej nádoby. Povrch prikry fóliou priamo na dotyk, rýchlo schlaď a ulož do chladničky."
     ],
-    "source": "SAVOR – vlastný odľahčený recept; fotografia: ZauberTopf – vanilla pudding photo",
+    "source": "SAVOR – vlastný odľahčený recept; fotografia: CNEcija12345 – Vanilla sauce; licencia CC BY-SA 4.0.",
     "sourceUrl": "https://www.creationsbykara.com/vanilla-pudding-sauce/",
-    "img": "https://www.zaubertopf-club.de/files/styles/mainimage_share/public/images/recipes/2025/11/vanilleglueck_-_cremiger_pudding_thermomix.jpg?itok=pFMkdYqQ",
-    "photo": "ZauberTopf – vanilla pudding photo",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/3/30/Vanilla_sauce_dip.jpg",
+    "photo": "CNEcija12345 – Vanilla sauce",
     "portionGrams": 30,
     "batchWeight": 138.2,
     "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
@@ -67113,7 +67149,11 @@
     "yieldUnit": "g",
     "testStatus": "untested",
     "tryOnly": false,
-    "isPublic": true
+    "isPublic": true,
+    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Vanilla_sauce_dip.jpg",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "photoStatus": "photo-licensed"
   },
   {
     "id": "savor-sauce-creamy-jalapeno",
@@ -67168,10 +67208,10 @@
       "Pridaj vodu po lyžičkách, kým dosiahneš konzistenciu vhodnú na polievanie alebo dip.",
       "Ochutnaj, dosoľ a ihneď prelož do čistej uzatvárateľnej nádoby."
     ],
-    "source": "SAVOR – vlastný odľahčený recept; fotografia: Ízek és Illatok – jalapeño sauce photo",
+    "source": "SAVOR – vlastný odľahčený recept; vhodná fotografia s overenou licenciou zatiaľ nenájdená.",
     "sourceUrl": "https://izekesillatok.hu/receptek/jalapeno-szosz",
-    "img": "https://izekesillatok.hu/uploads/recipe/58/jalapeno-szosz-fekvo-1200w.webp",
-    "photo": "Ízek és Illatok – jalapeño sauce photo",
+    "img": "",
+    "photo": null,
     "portionGrams": 30,
     "batchWeight": 152.5,
     "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
@@ -67227,7 +67267,11 @@
     "yieldUnit": "g",
     "testStatus": "untested",
     "tryOnly": false,
-    "isPublic": true
+    "isPublic": true,
+    "photoSourceUrl": null,
+    "photoLicense": null,
+    "photoLicenseUrl": null,
+    "photoStatus": "pending"
   },
   {
     "id": "savor-sauce-jalapeno-ranch",
@@ -67290,10 +67334,10 @@
       "Vodu pridávaj postupne, aby dressing zostal krémový, nie vodnatý.",
       "Dochuť soľou, prelož do čistej nádoby a ihneď schlaď."
     ],
-    "source": "SAVOR – vlastný odľahčený recept; fotografia: Slender Kitchen – jalapeño ranch photo",
+    "source": "SAVOR – vlastný odľahčený recept; vhodná fotografia s overenou licenciou zatiaľ nenájdená.",
     "sourceUrl": "https://www.slenderkitchen.com/rice-bowl-sauces-to-make-your-bowls-even-better",
-    "img": "https://www.slenderkitchen.com/sites/default/files/styles/featured_square_1440/public/recipe_images/jalapeno-ranch.jpg",
-    "photo": "Slender Kitchen – jalapeño ranch photo",
+    "img": "",
+    "photo": null,
     "portionGrams": 30,
     "batchWeight": 165.5,
     "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
@@ -67349,6 +67393,10 @@
     "yieldUnit": "g",
     "testStatus": "untested",
     "tryOnly": false,
-    "isPublic": true
+    "isPublic": true,
+    "photoSourceUrl": null,
+    "photoLicense": null,
+    "photoLicenseUrl": null,
+    "photoStatus": "pending"
   }
 ]
