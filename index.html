@@ -169,6 +169,47 @@ input,textarea,select{max-width:100%}
 .dark .filter-group{background:var(--paper)}
 .dark .active-filter-chip{background:#51403b;color:var(--ink)}
 @media(max-width:680px){.filter-panel{margin:0 15px 16px;padding:13px}.filter-toolbar{align-items:flex-start;flex-direction:column}.filter-toolbar-actions{width:100%;justify-content:space-between}.filter-sort{flex:1}.filter-layout{grid-template-columns:1fr}.filter-group summary{padding:12px}.filter-controls{padding:0 11px 12px}.filter-field .filterselect{font-size:11px}}
+
+/* SAVOR upgrade phase 1 */
+.cook-overlay{position:fixed;inset:0;z-index:90;background:var(--bg);overflow:auto}
+.cook-overlay[hidden]{display:none}
+.cook-shell{width:min(820px,100%);min-height:100%;margin:auto;padding:clamp(18px,4vw,38px);display:flex;flex-direction:column;gap:22px}
+.cook-header{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.cook-header h2{font:clamp(25px,5vw,38px) Georgia,serif;margin:8px 0 0}
+.cook-progress{display:grid;gap:9px;color:var(--muted);font-size:12px}
+.cook-progress-track{height:7px;border-radius:20px;background:var(--oat);overflow:hidden}
+.cook-progress-track span{display:block;height:100%;width:0;background:var(--accent);transition:width .2s}
+.cook-step-card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,5vw,44px);min-height:220px;display:flex;flex-direction:column;justify-content:center;box-shadow:var(--shadow)}
+.cook-step-kicker{font-size:10px;letter-spacing:2px;color:var(--accent);font-weight:700}
+.cook-step-card p{font:clamp(23px,4vw,34px)/1.35 Georgia,serif;margin:16px 0 0}
+.cook-ingredients{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:18px}
+.cook-ingredients h3{font:20px Georgia,serif;margin:0 0 12px}
+.cook-ingredient{display:flex;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line);font-size:13px}
+.cook-ingredient input{width:18px;height:18px;accent-color:var(--green)}
+.cook-ingredient small{display:block;color:var(--muted);margin-top:3px}
+.cook-controls{display:flex;justify-content:space-between;gap:10px;margin-top:auto}
+.cook-controls .action{min-width:105px}
+body.cook-mode-open{overflow:hidden}
+.savor-journal-panel,.savor-collection-panel{margin:16px 0;padding:16px;background:var(--paper);border:1px solid var(--line);border-radius:16px}
+.savor-journal-panel h3{font:22px Georgia,serif;margin:0 0 6px}
+.savor-collection-panel{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.savor-collection-panel label{font-size:12px;color:var(--muted)}
+.journal-stars{display:flex;gap:5px;margin:8px 0}
+.journal-stars button{border:0;background:transparent;color:#b78654;font-size:23px;padding:1px 3px}
+.journal-list,.collection-list{display:grid;gap:10px;margin-top:15px}
+.journal-card,.collection-card{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px;background:var(--paper);border:1px solid var(--line);border-radius:15px}
+.journal-card b,.collection-card b{display:block;font:18px Georgia,serif}
+.journal-card small,.collection-card small{display:block;color:var(--muted);font-size:11px;margin-top:5px}
+.collection-create{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}
+.collection-create input{flex:1;min-width:180px;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink)}
+.collection-actions{display:flex;gap:7px;flex-wrap:wrap}
+.pantry-form{flex-wrap:wrap}
+.pantry-form input{flex:1 1 140px;min-width:0}
+.pantry-expiry-label{display:flex;align-items:center;gap:7px;color:var(--muted);font-size:11px}
+.pantry-expiry-label input{min-width:135px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink)}
+.pantry-hint{margin:10px 0 0}
+@media(max-width:520px){.cook-shell{padding:18px}.journal-card,.collection-card{align-items:flex-start;flex-direction:column}.savor-collection-panel{align-items:flex-start;flex-direction:column}}
+.dark .cook-step-card,.dark .cook-ingredients,.dark .savor-journal-panel,.dark .savor-collection-panel,.dark .journal-card,.dark .collection-card{background:var(--paper);border-color:var(--line)}
 </style>
 <!-- GitHub Pages deployment refresh 2026-12-10 10:31 UTC -->
 </head>
@@ -231,9 +272,9 @@ input,textarea,select{max-width:100%}
 <div class="section"><div class="grid" id="exploreGrid"></div></div>
 </section>
 <section id="search" class="page"><div class="pageintro"><div class="eyebrow">SEARCH YOUR CRAVING</div><h1>Find something delicious.</h1><p class="muted">Hľadaj podľa názvu, ingrediencie alebo nálady.</p><label class="searchbox"><span>⌕</span><input id="searchInput" placeholder="e.g. chocolate, tofu, cheesecake…"></label></div><div class="section"><div class="sectionhead"><h2>Results</h2><span class="muted" id="searchCount"></span></div><div class="grid" id="searchGrid"></div></div></section>
-<section id="saved" class="page"><div class="pageintro"><div class="eyebrow">YOUR PERSONAL COOKBOOK</div><h1>Saved</h1><p class="muted">Recepty, ku ktorým sa chceš vrátiť.</p></div><div class="chips"><button class="chip active" data-saved="favorites">Favorites</button><button class="chip" data-saved="try">Want to Try <span id="wantCount"></span></button><button class="chip" data-saved="ai">Na vyskúšanie</button><button class="chip" data-saved="mine">Moje recepty</button></div><p class="muted saved-storage-note">Want to Try a Favorites sa ukladajú v tomto prehliadači a zariadení; zatiaľ sa nesynchronizujú medzi rôznymi prehliadačmi.</p><div class="section"><div class="grid" id="savedGrid"></div><div id="savedEmpty" class="empty" hidden><h2>Zatiaľ je tu prázdno.</h2><p>Ulož si recept, ktorý ťa zaujal.</p></div></div></section>
+<section id="saved" class="page"><div class="pageintro"><div class="eyebrow">YOUR PERSONAL COOKBOOK</div><h1>Saved</h1><p class="muted">Recepty, ku ktorým sa chceš vrátiť.</p></div><div class="chips"><button class="chip active" data-saved="favorites">Favorites</button><button class="chip" data-saved="try">Want to Try <span id="wantCount"></span></button><button class="chip" data-saved="ai">Na vyskúšanie</button><button class="chip" data-saved="mine">Moje recepty</button><button class="chip" data-saved="cooked">Uvarené</button></div><p class="muted saved-storage-note">Want to Try a Favorites sa ukladajú v tomto prehliadači a zariadení; zatiaľ sa nesynchronizujú medzi rôznymi prehliadačmi.</p><div class="section"><div class="grid" id="savedGrid"></div><div id="savedEmpty" class="empty" hidden><h2>Zatiaľ je tu prázdno.</h2><p>Ulož si recept, ktorý ťa zaujal.</p></div></div></section>
 <section id="assistant" class="page"><div class="pageintro"><div class="eyebrow">YOUR PERSONAL COOKING COMPANION</div><h1>Ask SAVOR.</h1><p class="muted">Napíš, na čo máš chuť alebo čo máš v chladničke.</p></div><div class="helperbox"><div class="eyebrow">YOUR LITTLE KITCHEN COMPANION</div><h2>SAVOR Assistant</h2><p>Opýtaj sa, čo si pripraviť, alebo napíš, čo máš doma. Po pripojení bezpečného AI servera bude vedieť vytvárať aj nové recepty, ktoré najprv uloží do Na vyskúšanie.</p><p id="aiConnectionStatus" class="helper-note">AI server ešte nie je pripojený. Zatiaľ môžeš vyhľadávať v existujúcej knižnici. <a href="https://github.com/savor-recipes/savor-app/blob/main/AI_SETUP.md" target="_blank" rel="noopener">Návod na pripojenie AI</a></p><div class="assistant-prompts"><button type="button" class="chip" onclick="askSavor('Čo si mám dať na večeru?')">Čo na večeru?</button><button type="button" class="chip" onclick="askSavor('Chcem niečo sladké')">Niečo sladké</button><button type="button" class="chip" onclick="askSavor('Mám doma tofu a zeleninu')">Mám tofu a zeleninu</button></div><div id="helperConversation" class="assistant-conversation" aria-live="polite" style="display:flex;flex-direction:column;gap:10px;max-height:360px;overflow:auto;margin:16px 0"></div><form class="helperform" id="helperForm"><input id="helperInput" placeholder="Napíš, na čo máš chuť alebo čo máš doma…" autocomplete="off"><button class="action">Odoslať</button></form><div id="helperReply" class="assistant-reply" aria-live="polite">Ahoj! Pomôžem ti vybrať niečo dobré z receptov, ktoré už máme v SAVORe. ✨</div><div id="helperResults" class="helperresults"></div></div></section>
-<section id="kitchen" class="page"><div class="pageintro"><div class="eyebrow">YOUR LITTLE KITCHEN</div><h1>My Kitchen</h1><p class="muted">Všetko, čo potrebuješ na svoje malé kuchynské dobrodružstvá.</p></div><div class="categorylist"><button class="category" onclick="showKitchen('shopping')"><b>Shopping List</b><span>Build a list from your meal plan ↗</span></button><button class="category" onclick="showKitchen('pantry')"><b>My Pantry</b><span>Keep track of what you have at home ↗</span></button><button class="category" onclick="showKitchen('mealprep')"><b>Meal Prep</b><span>Organize your make-ahead meals ↗</span></button><button class="category" onclick="showKitchen('history')"><b>Recently Viewed</b><span>Your recently opened recipes ↗</span></button><button class="category" onclick="showKitchen('collections')"><b>My Collections</b><span>Your saved recipe collections ↗</span></button><button class="category" onclick="showKitchen('about')"><b>About SAVOR</b><span>About your recipe space ↗</span></button></div><div id="kitchenContent" class="section"></div></section>
+<section id="kitchen" class="page"><div class="pageintro"><div class="eyebrow">YOUR LITTLE KITCHEN</div><h1>My Kitchen</h1><p class="muted">Všetko, čo potrebuješ na svoje malé kuchynské dobrodružstvá.</p></div><div class="categorylist"><button class="category" onclick="showKitchen('shopping')"><b>Shopping List</b><span>Build a list from your meal plan ↗</span></button><button class="category" onclick="showKitchen('pantry')"><b>My Pantry</b><span>Keep track of what you have at home ↗</span></button><button class="category" onclick="showKitchen('mealprep')"><b>Meal Prep</b><span>Organize your make-ahead meals ↗</span></button><button class="category" onclick="showKitchen('history')"><b>Recently Viewed</b><span>Your recently opened recipes ↗</span></button><button class="category" onclick="showKitchen('collections')"><b>My Collections</b><span>Your saved recipe collections ↗</span></button><button class="category" onclick="showKitchen('journal')"><b>Recipe Journal</b><span>Remember what you cooked ↗</span></button><button class="category" onclick="showKitchen('about')"><b>About SAVOR</b><span>About your recipe space ↗</span></button></div><div id="kitchenContent" class="section"></div></section>
 <section id="planner" class="page"><div class="pageintro"><div class="eyebrow">YOUR WEEK, YOUR WAY</div><h1>Meal planner</h1><p class="muted">Naplánuj si jedlá na celý týždeň a maj prehľad o ich výživových hodnotách.</p></div><div id="plannerContent" class="planner-wrap"></div></section>
 </main>
 </div>
@@ -242,7 +283,7 @@ input,textarea,select{max-width:100%}
 <script src="savor-config.js?v=20261210-1405"></script>
 <script src="recipes-data.js?v=20261212-0845"></script>
 <script src="try-recipes-data.js?v=20261212-1035"></script>
-<script src="savor-app.js?v=20261212-filters-hotfix-3"></script>
+<script src="savor-app.js?v=20261212-upgrade-phase-1"></script>
 <script type="module" src="firebase-auth.js?v=20261210-1405"></script>
 <script>
 /* Emergency recovery is only for a failed app runtime; never duplicate an active feed request. */

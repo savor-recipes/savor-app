@@ -104,6 +104,11 @@ jobs:
           assert "SAVOR_EXPORT_PERSONAL_DATA" in app and "SAVOR_RESTORE_PERSONAL_DATA" in app, "Personal data export/restore hooks are missing"
           assert "bulkDeleteSuspected" in app and "blocked suspicious bulk recipe deletion" in app, "Published recipe bulk-delete protection is missing"
           assert "userData/{userId}" in rules and "request.auth.uid == userId" in rules, "User data must be restricted to its owner"
+          upgrades = ["function startSavorCookMode", "function renderRecipeJournalPage", "function renderCollectionsPage", "recipeJournal,collections,mealPlan", "savor-recipe-journal", "savor-collections"]
+          for feature in upgrades:
+              assert feature in app, f"SAVOR upgrade feature missing: {feature}"
+          assert 'data-saved="cooked"' in html, "Cooked recipes tab is missing"
+          assert "showKitchen('journal')" in html, "Recipe Journal navigation is missing"
           for i, script in enumerate(parser.inline):
               Path(f"/tmp/savor-inline-{i}.js").write_text(script, encoding="utf-8")
           print(f"Extracted {len(parser.inline)} inline script(s) for syntax checks.")
