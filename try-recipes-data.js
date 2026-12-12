@@ -3201,7 +3201,6 @@ window.SAVOR_TRY_RECIPES = [
     "yieldUnit": "porcie",
     "tryOnly": true
   },
-[
   {
     "id": "pho-bo-savor",
     "name": "Vietnamese Phở Bò",
@@ -3470,9 +3469,9 @@ window.SAVOR_TRY_RECIPES = [
     "id": "greek-lemon-chicken-orzo-soup-savor",
     "name": "Greek Lemon Chicken Orzo Soup",
     "kcal": 430,
-    "p": 36,
-    "c": 38,
-    "f": 9,
+    "p": 39,
+    "c": 45,
+    "f": 10.6,
     "time": 40,
     "tag": "Stredomorská polievka",
     "cats": [
@@ -3601,8 +3600,8 @@ window.SAVOR_TRY_RECIPES = [
     "name": "Chicken Parmesan Orzo Soup",
     "kcal": 390,
     "p": 33,
-    "c": 40,
-    "f": 7,
+    "c": 44,
+    "f": 8.5,
     "time": 35,
     "tag": "Talianska polievka",
     "cats": [
@@ -3849,8 +3848,8 @@ window.SAVOR_TRY_RECIPES = [
     "name": "Bún bò Nam Bộ",
     "kcal": 420,
     "p": 30,
-    "c": 44,
-    "f": 11,
+    "c": 48,
+    "f": 12,
     "time": 35,
     "tag": "Vietnamská miska",
     "cats": [
@@ -3989,8 +3988,8 @@ window.SAVOR_TRY_RECIPES = [
     "name": "Chicken Pad See Ew",
     "kcal": 430,
     "p": 31,
-    "c": 50,
-    "f": 9,
+    "c": 55,
+    "f": 10,
     "time": 25,
     "tag": "Thajské rezance",
     "cats": [
@@ -4222,5 +4221,4 @@ window.SAVOR_TRY_RECIPES = [
     "yieldUnit": "misky",
     "tryOnly": true
   }
-]
 ];
