@@ -994,11 +994,11 @@ img,video,canvas,svg{max-width:100%}
 
 
 
-/* Single source of truth for Explore columns: 2 / 3 / 4 at the agreed viewport widths. */
+/* Explore density: keep two columns on narrow phones, three on tablets/small windows, four on desktop. */
 #exploreGrid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:stretch;min-width:0}
 #exploreGrid>.recipe{width:auto!important;max-width:100%;min-width:0}
-@media(min-width:700px) and (max-width:999px){#exploreGrid{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
-@media(min-width:1000px){#exploreGrid{grid-template-columns:repeat(4,minmax(0,1fr))!important}}
+@media(min-width:520px) and (max-width:899px){#exploreGrid{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media(min-width:900px){#exploreGrid{grid-template-columns:repeat(4,minmax(0,1fr))!important}}
 
 </style>
 <!-- GitHub Pages deployment refresh 2026-12-12 Explore grid breakpoint normalization -->
@@ -1108,7 +1108,7 @@ img,video,canvas,svg{max-width:100%}
 <script src="savor-config.js?v=20261210-1405"></script>
 <script src="recipes-data.js?v=20261212-0845"></script>
 <script src="try-recipes-data.js?v=20261212-1035"></script>
-<script src="savor-app.js?v=20261212-explore-grid-breakpoints-final-1"></script>
+<script src="savor-app.js?v=20261212-explore-grid-density-final-2"></script>
 <script type="module" src="firebase-auth.js?v=20261210-1405"></script>
 <script>
 /* Emergency recovery is only for a failed app runtime; never duplicate an active feed request. */
@@ -1145,6 +1145,6 @@ img,video,canvas,svg{max-width:100%}
 
 <script>
 /* Runtime guard: keep Explore columns aligned with the published 2/3/4 breakpoint contract. */
-(()=>{const apply=()=>{const grid=document.getElementById('exploreGrid');if(!grid)return;const columns=window.innerWidth<700?2:window.innerWidth<1000?3:4;grid.style.setProperty('grid-template-columns',`repeat(${columns},minmax(0,1fr))`,'important')};document.addEventListener('DOMContentLoaded',apply);window.addEventListener('resize',apply,{passive:true});})();
+(()=>{const apply=()=>{const grid=document.getElementById('exploreGrid');if(!grid)return;const columns=window.innerWidth<520?2:window.innerWidth<900?3:4;grid.style.setProperty('grid-template-columns',`repeat(${columns},minmax(0,1fr))`,'important')};document.addEventListener('DOMContentLoaded',apply);window.addEventListener('resize',apply,{passive:true});})();
 </script>
 </body></html>
