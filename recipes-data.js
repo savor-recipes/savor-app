@@ -62902,5 +62902,4509 @@ window.SAVOR_RECIPE_DATA = [
     "yieldUnit": "porcie",
     "tryOnly": false,
     "isPublic": true
+  },
+  {
+    "id": "savor-italian-turkey-meatballs-roasted-pepper",
+    "name": "Talianske morčacie guľky v pečenej paprikovo-paradajkovej omáčke",
+    "kcal": 438,
+    "p": 36.1,
+    "c": 42.9,
+    "f": 12.5,
+    "time": 35,
+    "tag": "Talianske morčacie guľky",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Single Serve",
+      "Italian",
+      "Mediterranean"
+    ],
+    "course": "Main",
+    "method": [
+      "pan"
+    ],
+    "img": "https://www.girlgonegourmet.com/wp-content/uploads/2025/05/Zucchini-Turkey-Meatballs-01.jpg",
+    "desc": "Šťavnaté morčacie guľky so strúhanou cuketou v hustej omáčke z pečenej papriky a paradajok. Podávané s malou porciou ryže a trochou fety.",
+    "ingredients": [
+      [
+        "Morčacie mleté mäso, približne 5 % tuku",
+        "130 g"
+      ],
+      [
+        "Cuketa, najemno nastrúhaná",
+        "50 g"
+      ],
+      [
+        "Vajce, rozšľahané",
+        "12 g"
+      ],
+      [
+        "Strúhanka",
+        "7 g"
+      ],
+      [
+        "Paradajková passata",
+        "100 g"
+      ],
+      [
+        "Pečená červená paprika, odkvapkaná",
+        "70 g"
+      ],
+      [
+        "Cibuľa",
+        "20 g"
+      ],
+      [
+        "Cesnak",
+        "4 g"
+      ],
+      [
+        "Olivový olej",
+        "2 g"
+      ],
+      [
+        "Jazmínová ryža, suchá",
+        "30 g"
+      ],
+      [
+        "Feta",
+        "8 g"
+      ],
+      [
+        "Petržlenová vňať",
+        "3 g"
+      ],
+      [
+        "Sušené oregano",
+        "1 g"
+      ],
+      [
+        "Mletá sladká paprika",
+        "1 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Ryžu prepláchni v sitku, vlož do malého hrnca a zalej približne 60 ml vody. Priveď do varu, prikry a na najnižšom ohni var 10–12 minút. Odstav a nechaj ešte 5 minút prikrytú dôjsť. Voda sa nepočíta do gramáže ryže.",
+      "Cuketu nastrúhaj najemno. Ak je veľmi vodnatá, jemne ju stlač v dlani, ale nevysuš ju úplne. V miske ju zmiešaj s morčacím mäsom, vajcom, strúhankou, oreganom, sladkou paprikou, štipkou soli a korením.",
+      "Zmes rozdeľ na 5–6 menších guliek rovnakej veľkosti. Ruky si môžeš navlhčiť, aby sa mäso nelepilo. Guľky príliš nestláčaj, aby po upečení zostali mäkké.",
+      "Na nepriľnavej panvici rozohrej presne 2 g oleja. Guľky opeč na strednom ohni zo všetkých strán približne 5–6 minút, len aby získali farbu. Ak sa nezmestia, opeč ich v dvoch dávkach bez pridania ďalšieho oleja.",
+      "Medzitým rozmixuj pečenú papriku, passatu, cibuľu a cesnak na hladkú omáčku. Vlej ju ku guľkám, panvicu prikry a na miernom ohni var 8–10 minút. Raz alebo dvakrát guľky opatrne otoč. Morčacie mäso musí byť v strede úplne prepečené; bezpečná vnútorná teplota mletého morčacieho mäsa je 74 °C.",
+      "Odokry panvicu a omáčku nechaj 1–2 minúty zredukovať na hustú konzistenciu. Ochutnaj a dolaď soľou, korením alebo štipkou oregana. Podávaj s odváženou ryžou a rozdrobenou fetou; posyp petržlenovou vňaťou."
+    ],
+    "source": "SAVOR – vlastná odľahčená talianska adaptácia; inšpirácia technikou morčacích guliek a pečenej paprikovo-paradajkovej omáčky z Girl Gone Gourmet.",
+    "sourceUrl": "https://www.girlgonegourmet.com/zucchini-turkey-meatballs/",
+    "photo": "Girl Gone Gourmet / April Anderson – fotografia morčacích guliek v červenej paprikovo-paradajkovej omáčke s ryžou a fetou.",
+    "portionGrams": 390,
+    "batchWeight": 390,
+    "nutritionStatus": "Odhadnuté prepočítanie všetkých uvedených gramáží podľa generických nutričných hodnôt. Ryža je uvedená v suchej hmotnosti; započítaný je celý olej aj feta.",
+    "nutritionExtras": {
+      "fiber": 4.6,
+      "sugars": 9.2,
+      "saturatedFat": 3.9,
+      "salt": 0.7,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet všetkých ingrediencií z gramáže vrátane oleja, strúhanky, suchej ryže a fety; hodnoty sa môžu líšiť podľa značky mletého mäsa, fety a passaty.",
+      "reviewFlags": [
+        "Makrá sú orientačné, nie laboratórne; pri inom percente tuku v morčacom mäse sa zmení energia aj tuk."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje vajce, lepok a mlieko (feta)."
+    },
+    "isMealPrep": true,
+    "isSingleServe": true,
+    "about": "Taliansky ladené morčacie guľky so zeleninou ukrytou priamo v mäse a výraznou omáčkou z pečenej papriky.",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 20,
+    "tips": "Použi morčacie mäso s približne 5 % tuku. Pri tučnejšom mäse sa zvýši kalorická hodnota. Omáčku rozmixuj dohladka, ak chceš jemnú konzistenciu.",
+    "variations": "Namiesto ryže môžeš použiť malé pečené zemiaky; ich hmotnosť a makrá treba prepočítať. Fetu nevynechávaj pri použití tejto fotografie, pretože je na nej viditeľná.",
+    "storage": "V chladničke uchovávaj v uzavretej nádobe do 3 dní. Ryžu skladuj oddelene. Zohrej dôkladne až do horúceho stredu.",
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-spinach-feta-stuffed-chicken-breast",
+    "name": "Plnené kuracie prsia so špenátom a fetou",
+    "kcal": 410,
+    "p": 38.6,
+    "c": 26.9,
+    "f": 15.7,
+    "time": 30,
+    "tag": "Špenátovo-fetové kuracie prsia",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Single Serve",
+      "Mediterranean",
+      "Greek"
+    ],
+    "course": "Main",
+    "method": [
+      "pan",
+      "oven"
+    ],
+    "img": "https://images.production.immediate.co.uk/volatile/sites/30/2020/08/recipe-image-legacy-id-17864_11-fc5dff7.jpg?quality=90&resize=440%2C400",
+    "desc": "Jemné kuracie prsia naplnené špenátom, fetou a opraženými píniovými orieškami. K tomu malá porcia pečených zemiakov.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "130 g"
+      ],
+      [
+        "Čerstvý baby špenát",
+        "60 g"
+      ],
+      [
+        "Feta",
+        "25 g"
+      ],
+      [
+        "Píniové oriešky",
+        "5 g"
+      ],
+      [
+        "Zemiaky, surové",
+        "130 g"
+      ],
+      [
+        "Olivový olej",
+        "4 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Sušené oregano",
+        "1 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 200 °C, teplovzdušnú na 190 °C. Zemiaky umy, nakrájaj na malé mesiačiky alebo kocky a osuší papierovou utierkou.",
+      "Špenát vlož na suchú rozohriatu panvicu a krátko ho nechaj zvädnúť. Prelož ho do sitka a jemne vytlač prebytočnú tekutinu, aby náplň nebola vodnatá. Po vychladnutí ho nasekaj.",
+      "Špenát zmiešaj s rozdrobenou fetou, jemne nasekaným cesnakom, oreganom a čiernym korením. Píniové oriešky krátko nasucho opraž na malej panvici a vmiešaj do náplne. Soľ pridávaj opatrne, feta je už slaná.",
+      "Kuracie prsia osuší. Do najhrubšej strany každého kusa opatrne narež hlboké vrecko, ale neprerež mäso úplne. Náplň natlač dovnútra a otvor zaisti špáradlami. Ak je prso tenké, môžeš ho narezať na motýlika a preložiť cez náplň.",
+      "Zemiaky premiešaj s polovicou odváženého oleja, soľou a korením. Rozlož ich na plech vystlaný papierom na pečenie a peč 10 minút.",
+      "Na nepriľnavej panvici rozohrej zvyšný olej. Kuracie prsia krátko opeč z oboch strán, približne 1–2 minúty na stranu, len aby sa zatiahli. Potom ich polož na plech k zemiakom.",
+      "Peč ďalších približne 12–16 minút podľa hrúbky mäsa. Najhrubšia časť kurčaťa aj stred náplne musia dosiahnuť aspoň 74 °C. Po vybratí nechaj mäso 3–4 minúty odpočívať, až potom odstráň špáradlá a krájaj.",
+      "Podávaj s upečenými zemiakmi a šťavou z plechu. Ak sa náplň pri krájaní trochu uvoľní, rozotri ju po mäse – chuť zostane rovnaká."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia; technika plnenia a kombinácia špenátu s fetou podľa BBC Good Food.",
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/spinach-feta-stuffed-chicken",
+    "photo": "BBC Good Food – fotografia rozkrojených kuracích pŕs s viditeľnou špenátovo-fetovou náplňou.",
+    "portionGrams": 330,
+    "batchWeight": 330,
+    "nutritionStatus": "Odhadnuté prepočítanie všetkých ingrediencií podľa generických nutričných hodnôt. Započítané sú 4 g oleja, zemiaky, feta aj sušené paradajky.",
+    "nutritionExtras": {
+      "fiber": 4.4,
+      "sugars": 2.5,
+      "saturatedFat": 5.1,
+      "salt": 1,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet všetkých ingrediencií podľa gramáže; hodnoty závisia najmä od slanosti a tuku použitej fety.",
+      "reviewFlags": [
+        "Započítané sú 4 g oleja a 5 g píniových orieškov."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko (feta)."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Kuracie prsia s výraznou stredomorskou náplňou zo špenátu, slanej fety a sladkastých sušených paradajok.",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 15,
+    "tips": "Špenát po zvädnutí dobre vytlač. V opačnom prípade pustí pri pečení vodu a náplň bude vytekať. Píniové oriešky krátko nasucho opraž, aby zvýraznili chuť.",
+    "variations": "Píniové oriešky môžeš vynechať, ale zmení sa kalorická hodnota aj textúra.",
+    "storage": "V chladničke uchovávaj do 2 dní. Pri ohrievaní prikry a pridaj lyžičku vody, aby sa kurča nevysušilo.",
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-french-tarragon-chicken-mushroom-potatoes",
+    "name": "Francúzske kurča na estragóne s dijonskou omáčkou",
+    "kcal": 434,
+    "p": 41,
+    "c": 32.6,
+    "f": 12.5,
+    "time": 35,
+    "tag": "Kurča na estragóne",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Single Serve",
+      "French",
+      "European"
+    ],
+    "course": "Main",
+    "method": [
+      "pan"
+    ],
+    "img": "https://savorthebest.com/wp-content/uploads/2025/02/chicken-in-tarragon-cream-sauce_9137-683x1024.jpg",
+    "desc": "Opečené kuracie prsia v jemnej omáčke z estragónu, dijonskej horčice, bieleho vína a smotany. Podávané s varenými zemiakmi a sviežim listovým šalátom.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "150 g"
+      ],
+      [
+        "Šalotka",
+        "25 g"
+      ],
+      [
+        "Smotana na varenie 12 %",
+        "35 ml"
+      ],
+      [
+        "Kurací vývar",
+        "50 ml"
+      ],
+      [
+        "Dijonská horčica",
+        "8 g"
+      ],
+      [
+        "Suché biele víno",
+        "25 ml"
+      ],
+      [
+        "Maslo",
+        "3 g"
+      ],
+      [
+        "Olivový olej",
+        "2 g"
+      ],
+      [
+        "Čerstvý estragón",
+        "3 g"
+      ],
+      [
+        "Zemiaky, surové",
+        "130 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Zmiešaný listový šalát",
+        "50 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Zemiaky ošúp alebo dôkladne umy, nakrájaj na rovnomerné kúsky a uvar v osolenej vode 12–15 minút domäkka. Sceď ich a nechaj krátko odpariť.",
+      "Kuracie prsia osuší a podľa potreby ich jemne naklep cez potravinovú fóliu, aby mali rovnomernú hrúbku. Osoľ a okoreň z oboch strán.",
+      "Na panvici rozohrej 2 g oleja. Kurča opeč na stredne vyššom ohni približne 3–4 minúty z každej strany podľa hrúbky. Keď dosiahne v strede 74 °C, prelož ho na tanier a voľne prikry.",
+      "Do tej istej panvice pridaj 3 g masla a nadrobno nakrájanú šalotku. Opekaj 2–3 minúty do zmäknutia. Pridaj cesnak a miešaj asi 20 sekúnd.",
+      "Prilej biele víno a vareškou uvoľni všetky pripečené kúsky zo dna panvice. Nechaj 1–2 minúty mierne redukovať. Alkohol sa nemusí úplne odpariť; ak sa mu chceš vyhnúť, nahraď víno rovnakým množstvom vývaru a dochuť kvapkou citrónu.",
+      "Pridaj vývar a dijonskú horčicu, premiešaj a nechaj 2 minúty prebublávať. Stíš oheň, vlej smotanu a krátko prehrej, aby omáčka zhustla. Prudko ju nevar, aby sa smotana nezrazila.",
+      "Vypni oheň a vmiešaj najemno nasekaný estragón. Vráť kurča aj prípadnú šťavu z taniera do panvice a obaľ ho omáčkou. Podávaj s uvarenými zemiakmi a čerstvým listovým šalátom."
+    ],
+    "source": "SAVOR – ľahšia domáca adaptácia klasického francúzskeho kurčaťa na estragóne; chuťový základ a technika podľa Savor the Best.",
+    "sourceUrl": "https://savorthebest.com/chicken-in-tarragon-sauce/",
+    "photo": "Savor the Best – fotografia kuracích pŕs s krémovou estragónovou omáčkou; fotografia zobrazuje hotové hlavné jedlo.",
+    "portionGrams": 430,
+    "batchWeight": 430,
+    "nutritionStatus": "Odhadnuté prepočítanie všetkých ingrediencií podľa generických nutričných hodnôt. Započítané sú maslo, olej, smotana, horčica aj víno.",
+    "nutritionExtras": {
+      "fiber": 4.8,
+      "sugars": 5.7,
+      "saturatedFat": 5.5,
+      "salt": 1,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet uvedených gramáží; energia zahŕňa aj víno. Pri varení sa časť alkoholu odparí, ale nie je možné garantovať jeho úplné odstránenie.",
+      "reviewFlags": [
+        "Makrá sa menia podľa použitého vývaru, smotany a množstva vína, ktoré sa počas redukcie odparí."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko, horčicu a víno; pri vývare skontroluj zloženie."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Elegantné francúzsky ladené kurča s jemnou omáčkou, v ktorej vyniká svieža anízovo-bylinková chuť estragónu.",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 20,
+    "tips": "Estragón pridávaj až po vypnutí ohňa, aby si zachoval vôňu. Omáčku nevar prudko po pridaní smotany.",
+    "variations": "Šampiňóny môžeš vynechať a pridať viac šalotky; v takom prípade sa zmenia makrá. Víno môžeš nahradiť vývarom.",
+    "storage": "Kurča s omáčkou skladuj v uzavretej nádobe do 2 dní. Ohrievaj pomaly na miernom ohni; ak omáčka zhustne, pridaj trochu vody alebo vývaru.",
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-turkey-meatloaf-mozzarella",
+    "name": "Morčací meatloaf s mozzarellovým stredom a paradajkovou glazúrou",
+    "kcal": 412,
+    "p": 45,
+    "c": 21.1,
+    "f": 16.1,
+    "time": 60,
+    "tag": "Morčací meatloaf s mozzarellou",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Meal Prep",
+      "European",
+      "American"
+    ],
+    "course": "Main",
+    "method": [
+      "oven"
+    ],
+    "img": "https://asset.homechef.com/cdn-cgi/image/w%3D75%2Cblur%3D50%2Cq%3D0%2Cf%3Dauto/uploads/meal/plated/21483/646784.001.01Mozzarella-StuffedTurkeyMeatloaf_Ecomm1.jpg",
+    "desc": "Šťavnatý morčací bochník s roztopenou mozzarellou ukrytou v strede, jemnou zeleninou v mäsovej zmesi a paradajkovou glazúrou. Recept je na 2 porcie.",
+    "ingredients": [
+      [
+        "Morčacie mleté mäso, približne 5 % tuku",
+        "300 g"
+      ],
+      [
+        "Mozzarella light alebo klasická mozzarella",
+        "50 g"
+      ],
+      [
+        "Vajce, rozšľahané",
+        "30 g"
+      ],
+      [
+        "Strúhanka",
+        "20 g"
+      ],
+      [
+        "Cuketa, najemno nastrúhaná a vytlačená",
+        "80 g"
+      ],
+      [
+        "Cibuľa, najemno nasekaná",
+        "50 g"
+      ],
+      [
+        "Paradajková passata",
+        "100 g"
+      ],
+      [
+        "Zelené fazuľky",
+        "200 g"
+      ],
+      [
+        "Olivový olej",
+        "4 g"
+      ],
+      [
+        "Cesnak",
+        "4 g"
+      ],
+      [
+        "Dijonská horčica",
+        "10 g"
+      ],
+      [
+        "Sušené oregano",
+        "2 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 190 °C, teplovzdušnú na 180 °C. Menšiu formu na chlieb alebo menší pekáč vylož papierom na pečenie. Cuketu nastrúhaj a pevne vytlač prebytočnú vodu.",
+      "V miske zmiešaj morčacie mäso, vajce, strúhanku, cuketu, cibuľu, polovicu cesnaku, dijonskú horčicu, oregano, soľ a korenie. Premiešaj len dovtedy, kým sa suroviny spoja; príliš dlhé miesenie by vytvorilo hutný bochník.",
+      "Polovicu mäsovej zmesi rozotri do formy a vytvor v strede pozdĺžny plytký žliabok. Mozzarellu nakrájaj na pásiky a ulož ju do žliabku, pričom po bokoch nechaj aspoň 1 cm okraj.",
+      "Zakry syr zvyšnou mäsovou zmesou a dôkladne spoj okraje aj konce. Mozzarella nesmie zostať odkrytá, inak pri pečení vytečie. Povrch vytvaruj do rovnomerného bochníka.",
+      "Passatu zmiešaj so zvyšným cesnakom, štipkou oregana a trochou korenia. Polovicu glazúry natri na vrch bochníka; druhú polovicu odlož na podávanie.",
+      "Peč približne 40–50 minút podľa hrúbky. V najhrubšej časti musí morčacie mäso dosiahnuť aspoň 74 °C. Ak povrch príliš tmavne, voľne ho prikry papierom na pečenie alebo alobalom.",
+      "Kým sa meatloaf dopeká, zelené fazuľky očisti a krátko podus na panvici s 2–3 lyžicami vody. Keď zmäknú, pridaj odvážené 4 g oleja, osoľ a premiešaj. Nepridávaj ďalší tuk.",
+      "Hotový bochník nechaj 8–10 minút odpočívať, aby sa mozzarella pri krájaní neroztiekla. Nakrájaj ho na dve rovnaké porcie, podávaj so zelenými fazuľkami a zvyšnou zohriatou glazúrou."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia; technika plnenia morčacieho meatloafu mozzarellou vychádza z receptu Home Chef.",
+    "sourceUrl": "https://www.homechef.com/meals/mozzarella-stuffed-turkey-meatloaf",
+    "photo": "Home Chef – fotografia rozkrojeného morčacieho meatloafu s viditeľným roztopeným mozzarellovým stredom.",
+    "portionGrams": 360,
+    "batchWeight": 720,
+    "nutritionStatus": "Odhadnuté prepočítanie všetkých ingrediencií na 1 z 2 porcií podľa generických nutričných hodnôt. Započítané sú syr, vajce, strúhanka, olej, glazúra aj zelené fazuľky.",
+    "nutritionExtras": {
+      "fiber": 5.4,
+      "sugars": 7.9,
+      "saturatedFat": 5.9,
+      "salt": 0.6,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Celá dávka obsahuje 300 g morčacieho mäsa, 50 g mozzarelly a všetky uvedené prísady; výsledné hodnoty sú vydelené dvoma rovnakými porciami.",
+      "reviewFlags": [
+        "Použitá mozzarella light môže mať citeľne nižšiu energiu a tuk než klasická mozzarella; makrá sú vypočítané pre klasickú mozzarellu."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko, vajce, lepok a horčicu."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Rodinný morčací bochník, ktorý po rozkrojení odhalí roztopený syrový stred. Dávka vystačí na dve sýte porcie.",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 45,
+    "tips": "Mäso okolo syra dôkladne uzavri. Pred krájaním nechaj bochník odpočívať aspoň 8 minút. Ak používaš mozzarellu light, skontroluj jej výživové údaje a uprav makrá.",
+    "variations": "Do mäsovej zmesi môžeš pridať nasekaný baby špenát, ale najprv ho zvädni a vytlač. Každá zmena surovín ovplyvní makrá.",
+    "storage": "V chladničke skladuj do 3 dní. Porcie ohrievaj prikryté v rúre alebo mikrovlnke, kým stred nebude horúci.",
+    "testStatus": "untested",
+    "yieldCount": 2,
+    "yieldUnit": "porcie",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-mexican-beef-picadillo-stuffed-sweet-potato",
+    "name": "Mexický beef picadillo v plnenom batate",
+    "kcal": 439,
+    "p": 36.1,
+    "c": 45.7,
+    "f": 12.3,
+    "time": 45,
+    "tag": "Mexický beef picadillo",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Single Serve",
+      "Mexican",
+      "Latin American"
+    ],
+    "course": "Main",
+    "method": [
+      "oven",
+      "pan"
+    ],
+    "img": "https://thefoodolic.com/wp-content/uploads/2023/03/Mexican-stuffed-sweet-potato.jpg",
+    "desc": "Pečený batat naplnený koreneným hovädzím picadillom s paradajkami, čiernou fazuľou a chipotle. Navrchu je trochu gréckeho jogurtu, syra a čerstvého koriandra.",
+    "ingredients": [
+      [
+        "Hovädzie mleté mäso, približne 5 % tuku",
+        "120 g"
+      ],
+      [
+        "Batat, surový",
+        "160 g"
+      ],
+      [
+        "Paradajky, nasekané",
+        "60 g"
+      ],
+      [
+        "Cibuľa",
+        "30 g"
+      ],
+      [
+        "Čierna fazuľa, varená a odkvapkaná",
+        "20 g"
+      ],
+      [
+        "Paradajkový pretlak",
+        "5 g"
+      ],
+      [
+        "Olivový olej",
+        "3 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "25 g"
+      ],
+      [
+        "Čedar",
+        "8 g"
+      ],
+      [
+        "Baby špenát",
+        "20 g"
+      ],
+      [
+        "Čerstvý koriander",
+        "3 g"
+      ],
+      [
+        "Mletá rímska rasca",
+        "1 g"
+      ],
+      [
+        "Chilli prášok",
+        "1 g"
+      ],
+      [
+        "Údená paprika",
+        "1 g"
+      ],
+      [
+        "Sušené oregano",
+        "0,5 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 210 °C. Batat umy, osuší a niekoľkokrát prepichni vidličkou. Polož ho na plech a peč približne 35–45 minút podľa hrúbky, kým sa dá ľahko prepichnúť nožom. Ak chceš skrátiť čas, môžeš ho najprv 4–5 minút predvariť v mikrovlnke a potom dopiecť v rúre.",
+      "Medzitým nakrájaj cibuľu, cesnak a paradajky. Fazuľu prepláchni a dôkladne odkvapkaj. Koriander nasekaj a jogurt nechaj zatiaľ vychladený.",
+      "Na malej panvici rozohrej presne 3 g oleja. Pridaj cibuľu a opekaj 2–3 minúty do zmäknutia. Pridaj cesnak, rímsku rascu, chilli, údenú papriku a oregano; miešaj približne 20 sekúnd, aby sa korenie rozvoňalo.",
+      "Pridaj hovädzie mäso a rozdeľ ho vareškou na malé kúsky. Opekaj 4–5 minút, kým sa zatiahne a stratí ružovú farbu. Ak sa uvoľní veľa tekutiny, nechaj ju odpariť, aby sa mäso restovalo a nie varilo.",
+      "Vmiešaj paradajky, paradajkový pretlak a fazuľu. Zníž teplotu a nechaj 5–7 minút mierne bublať, kým sa zmes spojí do šťavnatého, ale nie vodnatého ragú. Dochuť soľou a čiernym korením.",
+      "Upečený batat pozdĺžne narež, ale nerozdeľ ho úplne. Dužinu vo vnútri jemne roztlač vidličkou, aby vzniklo miesto na náplň. Ak je batat veľmi veľký, odváž si 160 g jedlej časti a zvyšok odlož.",
+      "Naplň batat hovädzím picadillom. Navrch daj baby špenát, grécky jogurt, nastrúhaný čedar a koriander. Podávaj ihneď. Mleté hovädzie musí byť úplne prepečené; bezpečná vnútorná teplota je 71 °C."
+    ],
+    "source": "SAVOR – odľahčená vlastná mexická adaptácia; technika plneného batatu a mexické korenie podľa The FoodOlic.",
+    "sourceUrl": "https://thefoodolic.com/2023/03/27/mexican-stuffed-sweet-potato/",
+    "photo": "The FoodOlic / Marie Breton – fotografia mexického plneného batatu s mäsovou náplňou, čerstvou zeleninou, syrom a jogurtovým toppingom.",
+    "portionGrams": 410,
+    "batchWeight": 410,
+    "nutritionStatus": "Odhadnuté prepočítanie všetkých ingrediencií podľa generických nutričných hodnôt. Započítaný je celý olej, batat, olivy, kapary aj hrozienka.",
+    "nutritionExtras": {
+      "fiber": 8.5,
+      "sugars": 11.2,
+      "saturatedFat": 4.6,
+      "salt": 0.4,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet všetkých uvedených ingrediencií podľa gramáže; výsledok závisí od skutočného percenta tuku v hovädzom mäse a konkrétneho gréckeho jogurtu.",
+      "reviewFlags": [
+        "Započítaný je celý olej, batat, fazuľa, jogurt aj čedar."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Pri bezlepkovej verzii skontroluj zloženie kapár a olív."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Mexický batat plnený voňavým hovädzím picadillom s paradajkami, čiernou fazuľou a chipotle; navrchu svieži jogurt a koriander.",
+    "difficulty": "Stredné",
+    "prepTime": 10,
+    "cookTime": 35,
+    "tips": "Batat môžeš upiecť vopred. Picadillo pripravuj na dostatočne horúcej panvici a nechaj tekutinu z paradajok zredukovať, aby náplň nebola vodnatá.",
+    "variations": "Pre výraznejšiu kubánsku chuť môžeš pridať trochu limetkovej šťavy a čerstvý koriander. Väčšie množstvo olív alebo hrozienok zmení makrá.",
+    "storage": "Picadillo skladuj oddelene od batatu v chladničke do 3 dní. Batat a náplň zohrej oddelene a spoj až pri podávaní.",
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "porcie",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-french-onion-turkey-meatballs",
+    "name": "French onion morčacie guľky s karamelizovanou cibuľovou omáčkou",
+    "kcal": 365,
+    "p": 35.7,
+    "c": 35.4,
+    "f": 9.7,
+    "time": 50,
+    "tag": "French onion morčacie guľky",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Single Serve",
+      "European",
+      "Comfort Food"
+    ],
+    "course": "Main",
+    "method": [
+      "oven",
+      "pan"
+    ],
+    "img": "https://oursaltykitchen.com/wp-content/uploads/2018/11/turkey-meatballs-6.jpg",
+    "desc": "Jemné morčacie guľky pečené dozlatista, podávané s pomaly karamelizovanou cibuľovou omáčkou, trochou parmezánu, zemiakmi a zelenými fazuľkami. Chuť francúzskej cibuľačky v ľahšej večernej verzii.",
+    "ingredients": [
+      [
+        "Morčacie mleté mäso, približne 5 % tuku",
+        "110 g"
+      ],
+      [
+        "Jemná strúhanka",
+        "5 g"
+      ],
+      [
+        "Vaječný bielok",
+        "15 g"
+      ],
+      [
+        "Cibuľa, najemno nasekaná",
+        "90 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "25 g"
+      ],
+      [
+        "Parmezán, najemno nastrúhaný",
+        "5 g"
+      ],
+      [
+        "Zemiaky, surové",
+        "80 g"
+      ],
+      [
+        "Zelené fazuľky",
+        "100 g"
+      ],
+      [
+        "Olivový olej",
+        "2 g"
+      ],
+      [
+        "Kurací alebo hovädzí vývar",
+        "40 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Čerstvý tymian",
+        "1 g"
+      ],
+      [
+        "Worcesterská omáčka",
+        "3 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 200 °C, teplovzdušnú na 190 °C. Zemiaky nakrájaj na malé kocky a uvar v osolenej vode 12–15 minút. Zelené fazuľky priprav na pare alebo ich krátko povar.",
+      "Morčacie mäso zmiešaj so strúhankou, bielkom, polovicou cesnaku, štipkou tymianu, soľou a korením. Miešaj iba krátko, aby guľky neboli tuhé.",
+      "Zmes rozdeľ na 5–6 menších guliek. Ulož ich na plech s papierom na pečenie a peč 14–17 minút, podľa veľkosti, kým vnútorná teplota nedosiahne 74 °C.",
+      "Cibuľu nakrájaj na tenké prúžky. Na nepriľnavej panvici rozohrej odvážené 2 g oleja, pridaj cibuľu a štipku soli. Restuj na miernom až nízkom ohni 20–25 minút. Keď sa začne prichytávať alebo vysychať, pridaj po lyžiciach vodu alebo trochu vývaru; cieľom je mäkká, tmavozlatá cibuľa, nie spálené kúsky.",
+      "Pridaj zvyšný cesnak a tymian, krátko rozvoňaj. Zalej vývarom a Worcesterskou omáčkou, premiešaj a nechaj 3–4 minúty zredukovať.",
+      "Panvicu odstav. Jogurt rozmiešaj s lyžicou teplej omáčky a potom ho vmiešaj späť. Už prudko nevar, aby sa jogurt nezrazil.",
+      "Zemiaky sceď a nechaj odpariť. Fazuľky dochuť soľou a korením. Guľky vlož do omáčky a otoč, aby sa obalili.",
+      "Podávaj guľky s cibuľovou omáčkou, zemiakmi a fazuľkami. Navrch nastrúhaj odvážený parmezán."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia; technika morčacích guliek a karamelizovanej cibuľovej omáčky inšpirovaná Our Salty Kitchen.",
+    "sourceUrl": "https://oursaltykitchen.com/baked-turkey-meatballs/",
+    "photo": "Our Salty Kitchen – fotografia morčacích guliek s cibuľovou omáčkou; príloha na fotografii je iná než v recepte SAVOR.",
+    "portionGrams": 410,
+    "batchWeight": 410,
+    "nutritionStatus": "Odhadnuté prepočítanie všetkých uvedených surovín podľa generických nutričných hodnôt; započítaná je celá gramáž oleja, strúhanky, parmezánu aj omáčky.",
+    "nutritionExtras": {
+      "fiber": 5.8,
+      "sugars": 8.1,
+      "saturatedFat": 3.1,
+      "salt": 0.8,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet odhadovaných nutričných hodnôt všetkých surovín na jednu porciu.",
+      "reviewFlags": [
+        "Hodnota závisí od skutočného percenta tuku v morčacom mäse a slanosti vývaru."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko, vajce a lepok."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Francúzsky comfort-food profil v ľahšej porcii: sladkastá cibuľa, tymian, šťavnaté morčacie guľky a parmezán.",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 35,
+    "tips": "Na skutočne sladkastú cibuľovú chuť potrebuje cibuľa 20–25 minút pomalého opekania; vodu pridávaj po lyžiciach, nie naraz. Jogurt vmiešaj až po odstavení panvice.",
+    "variations": "Namiesto zemiakov môžeš použiť karfiolové pyré; zmena prílohy zmení makrá.",
+    "storage": "V uzavretej nádobe v chladničke do 3 dní. Omáčku pri ohrievaní zrieď lyžicou vody.",
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-chicken-cordon-bleu-light",
+    "name": "Kuracie cordon bleu s chrumkavou panko krustou",
+    "kcal": 390,
+    "p": 44.2,
+    "c": 25.2,
+    "f": 12.2,
+    "time": 40,
+    "tag": "Kuracie cordon bleu",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Single Serve",
+      "European",
+      "French"
+    ],
+    "course": "Main",
+    "method": [
+      "oven"
+    ],
+    "img": "https://www.rachelcooks.com/wp-content/uploads/2022/06/Baked-Chicken-Cordon-Bleu022_webjpg.jpg",
+    "desc": "Kuracie prsia plnené šunkou a švajčiarskym syrom, obalené v tenkej chrumkavej panko vrstve a upečené v rúre. Podávané s malou porciou pečených zemiakov, zelenými fazuľkami a rýchlym dijonským jogurtovým dipom.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "120 g"
+      ],
+      [
+        "Kvalitná kuracia alebo morčacia šunka",
+        "25 g"
+      ],
+      [
+        "Ementál alebo švajčiarsky syr",
+        "15 g"
+      ],
+      [
+        "Panko strúhanka",
+        "10 g"
+      ],
+      [
+        "Vajce, rozšľahané",
+        "12 g"
+      ],
+      [
+        "Dijonská horčica do obalu",
+        "5 g"
+      ],
+      [
+        "Grécky jogurt 0 % na dip",
+        "20 g"
+      ],
+      [
+        "Dijonská horčica do dipu",
+        "3 g"
+      ],
+      [
+        "Olivový olej",
+        "2 g"
+      ],
+      [
+        "Zemiaky, surové",
+        "55 g"
+      ],
+      [
+        "Zelené fazuľky",
+        "100 g"
+      ],
+      [
+        "Cesnakový prášok",
+        "0,5 g"
+      ],
+      [
+        "Soľ, čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 200 °C. Zemiaky nakrájaj na malé mesiačiky, osoľ a peč na papieri na pečenie 20–25 minút; ďalší olej nepridávaj.",
+      "Kuracie prsia rozrež pozdĺžne tak, aby vznikla kapsa, alebo ich opatrne rozklep medzi dvoma papiermi na približne 7 mm. Osoľ a okoreň z oboch strán.",
+      "Šunku prelož na menší obdĺžnik a do stredu vlož syr. Šunku so syrom zabaľ do balíčka – syr tak pri pečení menej vytečie.",
+      "Balíček vlož do stredu kuracieho mäsa, mäso pevne prelož a okraje uzavri špáradlami. Spočítaj si ich, aby si ich po upečení všetky vybrala.",
+      "Vajce rozšľahaj s 5 g dijonskej horčice. Panko zmiešaj s cesnakovým práškom, korením a presne odváženými 2 g oleja. Mäso najprv potri vajcom a potom dôkladne pritlač panko.",
+      "Cordon bleu polož spojom nadol na plech a peč približne 20–24 minút. V najhrubšej časti musí kuracie mäso dosiahnuť 74 °C. Ak krusta bledne, na posledné 2 minúty zapni horný ohrev.",
+      "Grécky jogurt zmiešaj s 3 g dijonskej horčice a trochou čierneho korenia. Dip nechaj do podávania v chladničke.",
+      "Zelené fazuľky krátko spar, sceď a dochuť soľou a korením. Mäso nechaj 4–5 minút odpočívať, vyber všetky špáradlá a prekroj.",
+      "Podávaj s pečenými zemiakmi, fazuľkami a dijonským dipom."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia; technika plnenia a pečenia inšpirovaná Rachel Cooks.",
+    "sourceUrl": "https://www.rachelcooks.com/healthier-chicken-cordon-bleu/",
+    "photo": "Rachel Cooks – fotografia rozkrojeného pečeného cordon bleu s viditeľnou šunkou a syrom.",
+    "portionGrams": 340,
+    "batchWeight": 340,
+    "nutritionStatus": "Odhadnuté prepočítanie všetkých surovín podľa generických hodnôt; započítané sú syr, šunka, panko, vajce, olej, zemiaky aj fazuľky.",
+    "nutritionExtras": {
+      "fiber": 3.2,
+      "sugars": 2.4,
+      "saturatedFat": 4.5,
+      "salt": 1.2,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet nutričných hodnôt všetkých ingrediencií na jednu porciu.",
+      "reviewFlags": [
+        "Syr a šunka sa výrazne líšia obsahom tuku a soli podľa značky."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko, vajce a lepok."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Klasické plnené kuracie prsia s roztopeným syrom a chrumkavým obalom, pripravené v rúre s kontrolovaným množstvom tuku.",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 25,
+    "tips": "Šunku vždy zabaľ okolo syra ešte pred vložením do mäsa. Zabráníš vytekaniu syra a vnútro zostane šťavnatejšie.",
+    "variations": "Ementál môžeš zameniť za Gruyère, no makrá sa zmenia podľa použitého syra.",
+    "storage": "Najlepšie čerstvé. Zvyšok skladuj v chladničke do 2 dní a ohrievaj v teplovzdušnej rúre alebo air fryeri.",
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-chicken-parmesan-light",
+    "name": "Chicken parmesan s paradajkovou omáčkou a mozzarellou",
+    "kcal": 385,
+    "p": 43.8,
+    "c": 26.8,
+    "f": 11,
+    "time": 35,
+    "tag": "Chicken parmesan",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Single Serve",
+      "Italian"
+    ],
+    "course": "Main",
+    "method": [
+      "oven",
+      "pan"
+    ],
+    "img": "https://www.recipetineats.com/tachyon/2020/09/Chicken-Parmigiana_7.jpg",
+    "desc": "Tenký kurací rezeň s ľahkou chrumkavou krustou, domácou paradajkovou omáčkou, parmezánom a roztopenou mozzarellou. Namiesto vyprážania sa dopeká v rúre a podáva s pečenou cuketou a zemiakmi.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "120 g"
+      ],
+      [
+        "Panko strúhanka",
+        "12 g"
+      ],
+      [
+        "Vaječný bielok",
+        "15 g"
+      ],
+      [
+        "Parmezán, najemno nastrúhaný",
+        "8 g"
+      ],
+      [
+        "Paradajková passata",
+        "100 g"
+      ],
+      [
+        "Mozzarella light",
+        "25 g"
+      ],
+      [
+        "Olivový olej",
+        "2 g"
+      ],
+      [
+        "Cuketa",
+        "120 g"
+      ],
+      [
+        "Zemiaky, surové",
+        "45 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Sušené oregano",
+        "1 g"
+      ],
+      [
+        "Čerstvá bazalka",
+        "2 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 210 °C. Zemiaky nakrájaj na malé kocky a cuketu na polmesiačiky. Rozlož ich na plech s papierom na pečenie, osoľ a peč približne 20 minút.",
+      "Kuracie prsia pozdĺžne rozrež na tenší plátok a jemne naklep na rovnomernú hrúbku približne 1 cm. Osoľ, okoreň a posyp časťou oregana.",
+      "Panko zmiešaj s parmezánom. Bielok rozšľahaj vidličkou. Kuracie mäso namoč do bielka a potom obal v panko-parmezánovej zmesi; pritlač ju na povrch.",
+      "Mäso polož na samostatnú časť plechu alebo na mriežku nad plechom. Peč 10–12 minút, kým je krusta zlatistá a mäso takmer hotové.",
+      "Medzitým zohrej passatu s nasekaným cesnakom, zvyšným oreganom, soľou a korením. Varte 5–6 minút, aby omáčka zhustla a nebola vodová.",
+      "Na predpečené kuracie mäso rozotri passatu, posyp mozzarellou a vráť do rúry na 3–5 minút, kým sa syr roztopí. Vnútorná teplota kuracieho mäsa musí dosiahnuť 74 °C.",
+      "Ak chceš výraznejšie zapečený syr, na záver použi krátko horný ohrev; sleduj ho, aby sa mozzarella nevysušila.",
+      "Podávaj s pečenou cuketou a zemiakmi, navrch pridaj čerstvú bazalku. Všetok použitý olej je už započítaný v ingredienciách."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia klasickej Chicken Parmigiana podľa RecipeTin Eats.",
+    "sourceUrl": "https://www.recipetineats.com/chicken-parmigiana/",
+    "photo": "RecipeTin Eats – detail hotovej Chicken Parmigiana s paradajkovou omáčkou, roztopeným syrom a bazalkou.",
+    "portionGrams": 390,
+    "batchWeight": 390,
+    "nutritionStatus": "Odhadnuté prepočítanie všetkých ingrediencií podľa generických nutričných hodnôt; započítané sú obe syrové zložky, obal, olej aj príloha.",
+    "nutritionExtras": {
+      "fiber": 4.8,
+      "sugars": 6.2,
+      "saturatedFat": 3.7,
+      "salt": 1.1,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet nutričných hodnôt všetkých ingrediencií na jednu porciu.",
+      "reviewFlags": [
+        "Mozzarella light sa líši podľa značky; pri klasickej mozzarelle bude výsledok vyšší."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko, vajce a lepok."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Talianska klasika v ľahšej verzii: chrumkavé kuracie mäso, paradajky, parmezán a mozzarella bez hlbokého vyprážania.",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 20,
+    "tips": "Kuracie mäso neprepekaj pred pridaním omáčky – dopečie sa spolu so syrom. Passatu najprv zredukuj, aby krusta nezvlhla.",
+    "variations": "K cukete môžeš pridať baklažán. Pri výmene light mozzarelly za klasickú prepočítaj makrá.",
+    "storage": "Skladuj v chladničke do 2 dní. Na zachovanie krusty ohrievaj v rúre alebo air fryeri.",
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-pork-tenderloin-cognac-mustard",
+    "name": "Bravčová panenka v horčicovo-koňakovej omáčke",
+    "kcal": 376,
+    "p": 34.5,
+    "c": 26.1,
+    "f": 12.8,
+    "time": 30,
+    "tag": "Panenka s horčicovo-koňakovou omáčkou",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Single Serve",
+      "French",
+      "European"
+    ],
+    "course": "Main",
+    "method": [
+      "pan"
+    ],
+    "img": "https://img.sndimg.com/food/image/upload/f_auto%2Cc_thumb%2Cq_55%2Cw_744%2Car_5%3A4/v1/img/recipes/32/77/93/picUDRJGA.jpg",
+    "desc": "Jemné medailónky z bravčovej panenky s výraznou dijonsko-koňakovou omáčkou z redukovanej šalotky, vývaru a malého množstva smotany. Podávané s menšou porciou zemiakov a zelenými fazuľkami.",
+    "ingredients": [
+      [
+        "Bravčová panenka, očistená",
+        "140 g"
+      ],
+      [
+        "Zemiaky, surové",
+        "80 g"
+      ],
+      [
+        "Smotana na varenie 12 %",
+        "15 g"
+      ],
+      [
+        "Dijonská horčica",
+        "10 g"
+      ],
+      [
+        "Šalotka",
+        "25 g"
+      ],
+      [
+        "Kurací vývar",
+        "40 g"
+      ],
+      [
+        "Koňak",
+        "8 g"
+      ],
+      [
+        "Olivový olej",
+        "2 g"
+      ],
+      [
+        "Zelené fazuľky",
+        "100 g"
+      ],
+      [
+        "Čerstvý tymian",
+        "1 g"
+      ],
+      [
+        "Čierne korenie a soľ",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Zemiaky nakrájaj na menšie kocky a uvar v osolenej vode 12–15 minút. Fazuľky priprav na pare alebo ich krátko povar a sceď.",
+      "Panenku očisti od blán a nakrájaj na medailónky hrubé približne 2,5 cm. Mäso osušíš papierovou utierkou, osolíš a okoreníš tesne pred opekaním.",
+      "Na nepriľnavej panvici rozohrej 3 g oleja. Medailónky opeč na stredne vysokom ohni približne 2 minúty z každej strany, podľa hrúbky aj krátko po bokoch. Vyber ich na tanier a nechaj odpočívať.",
+      "Do tej istej panvice pridaj nadrobno nasekanú šalotku. Restuj 2 minúty, potom pridaj tymian a zalej koňakom. Nechaj 30–60 sekúnd prebublať, aby sa odparila väčšina alkoholu.",
+      "Prilej vývar a vareškou uvoľni všetky opečené kúsky zo dna panvice. Zredukuj približne na polovicu, vmiešaj dijonskú horčicu a smotanu.",
+      "Omáčku nechaj jemne prebublávať 2–3 minúty, kým sa spojí a mierne zhustne. Ak je príliš hustá, pridaj lyžicu vody alebo vývaru.",
+      "Panenku vráť do panvice aj so šťavou, ktorú pustila. Krátko ju prehrej v omáčke; neprevar ju, aby zostala šťavnatá. Pri meraní teploty sa riaď bezpečnou teplotou pre bravčové mäso a nechaj ho odpočinúť.",
+      "Podávaj s uvarenými zemiakmi a fazuľkami. Omáčku rozdeľ rovnomerne a nezabudni započítať všetku, ktorá zostala v panvici."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia; chuťová kombinácia dijonskej horčice, koňaku a smotanovej omáčky podľa Food.com.",
+    "sourceUrl": "https://www.food.com/recipe/dijon-pork-loin-with-cognac-cream-sauce-327793",
+    "photo": "Food.com – fotografia bravčových medailónkov v krémovej koňakovo-horčicovej omáčke.",
+    "portionGrams": 405,
+    "batchWeight": 405,
+    "nutritionStatus": "Odhadnuté prepočítanie všetkých ingrediencií podľa generických nutričných hodnôt; započítaná je smotana, koňak, olej aj príloha.",
+    "nutritionExtras": {
+      "fiber": 4.4,
+      "sugars": 3.8,
+      "saturatedFat": 3.7,
+      "salt": 0.9,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet nutričných hodnôt všetkých ingrediencií na jednu porciu.",
+      "reviewFlags": [
+        "Energia závisí od konkrétnej smotany a očistenia panenky."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko, horčicu a alkohol použitý pri varení."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Elegantná francúzsky ladená panenka s intenzívnou omáčkou, ktorá chutí luxusne aj pri rozumnej porcii smotany.",
+    "difficulty": "Stredné",
+    "prepTime": 10,
+    "cookTime": 20,
+    "tips": "Panenku neprepekaj. Opeč ju do zlatista a do omáčky vráť len na krátke dokončenie; cieľová bezpečná teplota v strede je 63 °C s následným aspoň 3-minútovým odpočinkom. Koňak nechaj krátko zredukovať pred pridaním smotany.",
+    "variations": "Ak nechceš použiť alkohol, nahraď koňak vývarom a pár kvapkami jablčného octu; chuť nebude úplne rovnaká.",
+    "storage": "V chladničke do 2 dní. Ohrievaj veľmi jemne na panvici s lyžicou vody.",
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-orange-ricotta-cake-light",
+    "name": "Ricottový pomarančový koláč s mandľami",
+    "kcal": 196,
+    "p": 8.4,
+    "c": 22.8,
+    "f": 7.8,
+    "time": 55,
+    "tag": "Ricottový pomarančový koláč",
+    "cats": [
+      "Dessert",
+      "Sweet",
+      "Italian",
+      "Baking"
+    ],
+    "course": "Dessert",
+    "method": [
+      "oven"
+    ],
+    "img": "https://cooksmartsapp.s3-us-west-2.amazonaws.com/meal_photos/2003/orange_card_ricotta_cake__1_.jpg",
+    "desc": "Vláčny taliansky koláč s ricottou, pomarančovou kôrou a jemnou mandľovou chuťou. Ľahšia úprava s ricottou a skyrom, rozdelená na osem menších, ale plnohodnotných kúskov.",
+    "ingredients": [
+      [
+        "Ricotta",
+        "200 g"
+      ],
+      [
+        "Skyr natural",
+        "150 g"
+      ],
+      [
+        "Vajcia",
+        "100 g"
+      ],
+      [
+        "Pšeničná hladká múka",
+        "120 g"
+      ],
+      [
+        "Cukor",
+        "60 g"
+      ],
+      [
+        "Pomarančová dužina a kôra",
+        "120 g"
+      ],
+      [
+        "Olivový olej jemnej chuti",
+        "20 g"
+      ],
+      [
+        "Mleté mandle",
+        "10 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "6 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "3 g"
+      ],
+      [
+        "Soľ",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 170 °C, teplovzdušnú na 160 °C. Menšiu okrúhlu formu s priemerom približne 18 cm vylož papierom na pečenie alebo jemne vystriekaj nepriľnavým sprejom.",
+      "Pomaranč dôkladne umy. Nastrúhaj iba oranžovú časť kôry a z dužiny odstráň blany aj semienka. Dužinu nakrájaj na drobné kúsky a nechaj odkvapkať.",
+      "Ricottu premiešaj so skyrom do hladka. Pridaj cukor, vajcia, olej a vanilku. Miešaj metličkou, kým vznikne jednotká krémová zmes.",
+      "Vmiešaj pomarančovú kôru a odkvapkanú dužinu. Ak je ricotta veľmi vodnatá, pred použitím ju nechaj 15–20 minút odkvapkať cez jemné sitko.",
+      "V druhej miske zmiešaj múku, mleté mandle, prášok do pečiva a soľ. Suchú zmes preosej do ricottového základu a stierkou ju zapracuj iba do spojenia.",
+      "Cesto nalej do formy, povrch zarovnaj a formou jemne poklep o pracovnú dosku, aby unikli väčšie vzduchové bubliny.",
+      "Peč približne 35–42 minút. Stred má byť pevný, ale stále vláčny; špajľa zapichnutá do stredu môže mať pár vlhkých omrviniek, nesmie však byť obalená surovým cestom.",
+      "Koláč nechaj 15 minút chladnúť vo forme, potom ho prenes na mriežku. Po úplnom vychladnutí rozdeľ na 8 rovnakých kúskov. Makrá sú uvedené na jeden kúsok."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia Ricotta Orange Pound Cake od Giada De Laurentiis / Food Network.",
+    "sourceUrl": "https://www.foodnetwork.com/recipes/giada-de-laurentiis/ricotta-orange-pound-cake-recipe-1973073",
+    "photo": "Cook Smarts – Orange Cardamom Ricotta Cake; fotografia zobrazuje skutočný nakrájaný pomarančovo-ricottový bochník bez polevy, podobný výslednému SAVOR koláču.",
+    "portionGrams": 77,
+    "batchWeight": 616,
+    "nutritionStatus": "Odhadnuté prepočítanie celej dávky podľa generických nutričných hodnôt; celá dávka je rozdelená na 8 rovnakých kúskov.",
+    "nutritionExtras": {
+      "fiber": 1.5,
+      "sugars": 8.7,
+      "saturatedFat": 2.1,
+      "salt": 0.3,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet všetkých ingrediencií v celej dávke vydelený ôsmimi rovnakými kúskami.",
+      "reviewFlags": [
+        "Ricotta a skyr majú medzi značkami rozdielne hodnoty; skontroluj etikety pri presnom trackingu."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko, vajcia, lepok a mandle."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Jemný, vláčny koláč s výraznou pomarančovou vôňou a ricottovou štruktúrou; nie je to suchý proteínový koláč.",
+    "difficulty": "Jednoduché",
+    "prepTime": 15,
+    "cookTime": 40,
+    "tips": "Pomarančovú dužinu nechaj odkvapkať, inak môže byť stred príliš mokrý. Koláč krájaj až po úplnom vychladnutí.",
+    "variations": "Časť pomaranča môžeš nahradiť krvavým pomarančom alebo mandarínkou. Pri pridaní polevy treba prepočítať kalórie.",
+    "storage": "V uzavretej nádobe v chladničke do 4 dní. Pred podávaním nechaj 10 minút pri izbovej teplote.",
+    "testStatus": "untested",
+    "yieldCount": 8,
+    "yieldUnit": "kúskov",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-greek-beef-keftedes-whipped-feta",
+    "name": "Grécke hovädzie keftedes s našľahanou fetou",
+    "kcal": 387,
+    "p": 35.9,
+    "c": 32.8,
+    "f": 12.2,
+    "time": 35,
+    "tag": "Grécke hovädzie keftedes",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Single Serve",
+      "Greek",
+      "Mediterranean"
+    ],
+    "course": "Main",
+    "method": [
+      "oven",
+      "pan"
+    ],
+    "img": "https://www.themediterraneandish.com/wp-content/uploads/2025/11/TMD-Greek-Meatballs-Leads-04-1.jpg",
+    "desc": "Šťavnaté grécke hovädzie guľky s mätou, oreganom a cesnakom, podávané s našľahanou fetou, paradajkovo-uhorkovým šalátom a malou porciou pečených zemiakov.",
+    "ingredients": [
+      [
+        "Chudé hovädzie mleté mäso, približne 5 % tuku",
+        "110 g"
+      ],
+      [
+        "Strúhanka",
+        "6 g"
+      ],
+      [
+        "Vaječný bielok",
+        "10 g"
+      ],
+      [
+        "Cibuľa, najemno nastrúhaná",
+        "20 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "45 g"
+      ],
+      [
+        "Feta",
+        "18 g"
+      ],
+      [
+        "Paradajka",
+        "80 g"
+      ],
+      [
+        "Uhorka",
+        "80 g"
+      ],
+      [
+        "Zemiaky, surové",
+        "100 g"
+      ],
+      [
+        "Olivový olej",
+        "2 g"
+      ],
+      [
+        "Čerstvá mäta",
+        "2 g"
+      ],
+      [
+        "Petržlenová vňať",
+        "3 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Sušené oregano",
+        "1 g"
+      ],
+      [
+        "Mletá rímska rasca",
+        "0,5 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 210 °C. Zemiaky nakrájaj na malé mesiačiky, osoľ a rozlož na papier na pečenie. Peč 20–25 minút do zlatista; ďalší olej nepridávaj.",
+      "Hovädzie mäso zmiešaj so strúhankou, bielkom, nastrúhanou cibuľou, pretlačeným cesnakom, nasekanou mätou, petržlenom, oreganom, rascou, soľou a korením.",
+      "Zmes rozdeľ na 4–5 menších guliek. Netlač ich príliš pevne, aby zostali šťavnaté. Ulož ich na plech vedľa zemiakov alebo ich opeč na nepriľnavej panvici.",
+      "Ak ich pečieš v rúre, peč 12–15 minút podľa veľkosti, kým dosiahnu bezpečnú vnútornú teplotu pre mleté hovädzie mäso. Na panvici ich opekaj zo všetkých strán a potom krátko prikry, aby sa prepiekli.",
+      "Fetu rozmixuj s gréckym jogurtom a citrónovou šťavou na hladký, nadýchaný krém. Ak je príliš hustý, pridaj 1–2 čajové lyžičky studenej vody.",
+      "Paradajku a uhorku nakrájaj na malé kúsky. Osoľ až tesne pred podávaním, aby šalát nepustil priveľa vody. Môžeš pridať trochu mäty alebo petržlenu.",
+      "Upečené guľky nechaj 2 minúty odpočinúť. Zemiaky vyber z rúry, keď majú zlaté okraje.",
+      "Na tanier daj našľahanú fetu, na ňu keftedes, vedľa šalát a pečené zemiaky. Všetky suroviny vrátane oleja sú započítané v jednej porcii."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia tradičných gréckych keftedes podľa The Mediterranean Dish; doplnená o našľahanú fetu.",
+    "sourceUrl": "https://www.themediterraneandish.com/greek-meatballs-recipe-keftedes-lemon-sauce/",
+    "photo": "The Mediterranean Dish – fotografia gréckych keftedes s pita chlebom, šalátom a jogurtovým dipom; SAVOR verzia používa našľahanú fetu a pečené zemiaky.",
+    "portionGrams": 415,
+    "batchWeight": 415,
+    "nutritionStatus": "Odhadnuté prepočítanie všetkých ingrediencií podľa generických hodnôt; započítané sú feta, jogurt, strúhanka, olej aj príloha.",
+    "nutritionExtras": {
+      "fiber": 4.7,
+      "sugars": 5.5,
+      "saturatedFat": 4.4,
+      "salt": 1.1,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet nutričných hodnôt všetkých ingrediencií na jednu porciu.",
+      "reviewFlags": [
+        "Výsledok závisí od percenta tuku v hovädzom mäse a slanosti fety."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a lepok."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Grécka chuť mäty, oregana, cesnaku a citróna v šťavnatých hovädzích guľkách s krémovou fetou.",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 20,
+    "tips": "Mäso miešaj len krátko. Fetu mixuj so studeným jogurtom a citrónom, aby vznikol hladký krém bez hrudiek.",
+    "variations": "Pre výraznejšiu chuť môžeš pridať citrónovú kôru alebo trochu chilli. Viac fety zvýši kalórie aj soľ.",
+    "storage": "Guľky a prílohy skladuj v chladničke do 3 dní. Fetu skladuj oddelene a pridaj až pri podávaní.",
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-steak-chimichurri-potatoes-light",
+    "name": "Steak s chimichurri a chrumkavými zemiakmi",
+    "kcal": 380,
+    "p": 36.4,
+    "c": 28.2,
+    "f": 13,
+    "time": 35,
+    "tag": "Steak s chimichurri",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Single Serve",
+      "Argentinian",
+      "South American"
+    ],
+    "course": "Main",
+    "method": [
+      "pan",
+      "oven"
+    ],
+    "img": "https://images.pexels.com/photos/30112336/pexels-photo-30112336/free-photo-of-gourmet-steak-dish-with-chimichurri-sauce.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Šťavnatý steak z chudšieho hovädzieho stehna s výraznou domácou chimichurri omáčkou z petržlenu, cesnaku a červeného vínneho octu. K tomu malé chrumkavé zemiaky a svieža paradajková príloha.",
+    "ingredients": [
+      [
+        "Chudý hovädzí steak, očistený",
+        "150 g"
+      ],
+      [
+        "Zemiaky, surové",
+        "100 g"
+      ],
+      [
+        "Čerstvá petržlenová vňať",
+        "12 g"
+      ],
+      [
+        "Olivový olej",
+        "5 g"
+      ],
+      [
+        "Paradajka",
+        "100 g"
+      ],
+      [
+        "Zelené fazuľky",
+        "80 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Červený vínny ocot",
+        "8 g"
+      ],
+      [
+        "Sušené oregano",
+        "0,5 g"
+      ],
+      [
+        "Chilli vločky",
+        "0,3 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 220 °C. Zemiaky nakrájaj na malé mesiačiky alebo kocky, osušíš ich a rozlož na papier na pečenie. Osoľ a peč 20–25 minút do chrumkava; nepridávaj ďalší olej.",
+      "Petržlen nasekaj veľmi najemno. Zmiešaj ho s pretlačeným cesnakom, červeným vínnym octom, oreganom, chilli a presne odváženými 5 g olivového oleja. Nechaj chimichurri aspoň 10 minút postáť.",
+      "Steak vyber z chladničky približne 15 minút pred prípravou. Dôkladne ho osušíš papierovou utierkou a tesne pred opekaním osolíš a okoreníš.",
+      "Rozohrej ťažkú panvicu na vysokú teplotu. Steak polož na suchú panvicu a opekaj podľa hrúbky približne 2–3 minúty z každej strany. Neotáčaj ho každých pár sekúnd, aby sa vytvorila kôrka.",
+      "Steak prelož na dosku a nechaj 5–7 minút odpočívať. Pri krájaní ho rež naprieč vláknami. Čas a vnútornú teplotu prispôsob hrúbke a preferovanému stupňu prepečenia.",
+      "Zelené fazuľky krátko spar, sceď a dochuť soľou. Paradajku nakrájaj na mesiačiky a jemne osoľ tesne pred servírovaním.",
+      "Steak nakrájaj na plátky a prelej odváženou chimichurri omáčkou. Ak je omáčka hustá, pridaj čajovú lyžičku vody alebo octu, nie ďalší olej.",
+      "Podávaj s chrumkavými zemiakmi, fazuľkami a paradajkou. Rozdeľ všetku pripravenú chimichurri rovnomerne na jednu porciu."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia argentínskeho steaku s chimichurri podľa Steak Advisor.",
+    "sourceUrl": "https://steakadvisor.com/steak-recipes/chimichurri-steak/",
+    "photo": "Deane Bayas / Pexels – skutočná fotografia steaku s chimichurri; Pexels uvádza bezplatnú licenciu. Príloha na fotografii sa líši od zemiakov v recepte.",
+    "portionGrams": 405,
+    "batchWeight": 405,
+    "nutritionStatus": "Odhadnuté prepočítanie všetkých ingrediencií podľa generických nutričných hodnôt; započítaný je celý olej v chimichurri aj zemiaky.",
+    "nutritionExtras": {
+      "fiber": 4.6,
+      "sugars": 4.8,
+      "saturatedFat": 3.8,
+      "salt": 0.8,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet nutričných hodnôt všetkých ingrediencií na jednu porciu.",
+      "reviewFlags": [
+        "Hodnota sa mení podľa konkrétneho rezu steaku a množstva odstráneného tuku."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Bez lepku a mlieka; obsahuje horčicové? Nie, bez horčice."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Argentínsky steak s čerstvou bylinkovou omáčkou, ktorá dodá výraznú chuť bez maslovej omáčky.",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 20,
+    "tips": "Steak pred opekaním naozaj dobre osušíš a panvicu poriadne rozohrej. Chimichurri priprav vopred, aby sa chute spojili.",
+    "variations": "Použi flank steak alebo rump steak. Tučný ribeye by mal citeľne viac kalórií.",
+    "storage": "Steak je najlepší čerstvý. Zvyšnú chimichurri môžeš skladovať v uzavretej nádobe v chladničke do 2 dní.",
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-cajun-salmon-corn-puree",
+    "name": "Cajun losos s jemným kukuričným krémom",
+    "kcal": 394,
+    "p": 30.5,
+    "c": 25,
+    "f": 20.6,
+    "time": 25,
+    "tag": "Cajun losos s kukuričným krémom",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Single Serve",
+      "Seafood",
+      "American",
+      "High Protein"
+    ],
+    "course": "Main",
+    "method": [
+      "pan"
+    ],
+    "img": "https://images.getbento.com/accounts/a88e9e401f6a61c1e7865cf8003e6dbf/media/JCiUxyhaTYuEK9uTTfqG_WBC_4508.jpg?auto=compress%2Cformat&cs=origin&fit=crop&h=562&w=1000",
+    "desc": "Pan-seared losos s výrazným cajun korením na hladkom kukuričnom kréme s karfiolom, cesnakom a trochou jogurtu. Krém je sladkastý, jemný a nezaťažuje porciu smotanou.",
+    "ingredients": [
+      [
+        "Losos, surový filet bez kože",
+        "110 g"
+      ],
+      [
+        "Kukurica, mrazená alebo čerstvá",
+        "80 g"
+      ],
+      [
+        "Karfiol",
+        "120 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "25 g"
+      ],
+      [
+        "Maslo",
+        "3 g"
+      ],
+      [
+        "Olivový olej",
+        "2 g"
+      ],
+      [
+        "Cibuľa",
+        "20 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Cajun korenie",
+        "2 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 g"
+      ],
+      [
+        "Zeleninový vývar",
+        "30 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Karfiol rozdeľ na malé ružičky a uvar ho spolu s kukuricou a cibuľou v malom množstve osolenej vody alebo vývaru približne 8–10 minút, kým úplne nezmäkne.",
+      "Zeleninu sceď, ale odlož si trochu tekutiny. Rozmixuj ju s jogurtom, maslom a cesnakom na hladký krém. Ak je príliš hustý, pridaj po lyžiciach odložený vývar. Dochuť soľou, korením a citrónovou šťavou.",
+      "Lososa osušíš papierovou utierkou. Z oboch strán ho posyp cajun korením a štipkou soli. Korenie jemne pritlač, aby sa pri opekaní neoddelilo.",
+      "Na nepriľnavej panvici rozohrej 2 g oleja. Lososa polož najprv kožou nadol, ak ju má, a opekaj 3–4 minúty. Otoč a dopeč ďalšie 2–3 minúty podľa hrúbky.",
+      "Losos je hotový, keď sa mäso ľahko oddeľuje na lupienky a dosiahne bezpečnú vnútornú teplotu. Neprepekaj ho, aby zostal šťavnatý.",
+      "Kukuričný krém ešte raz krátko prehrej na miernom ohni. Po pridaní jogurtu ho už prudko nevar, aby sa nezrazil.",
+      "Na tanier rozotri kukuričný krém do širokého kruhu. Navrch polož lososa a pridaj pár kvapiek citróna.",
+      "Podávaj ihneď. Všetok olej aj maslo sú započítané; ďalšie maslo ani olej na panvicu nepridávaj."
+    ],
+    "source": "SAVOR – vlastný odľahčený recept s cajun korením a kukurično-karfiolovým krémom.",
+    "sourceUrl": "https://www.firebyforge.com/press/",
+    "photo": "Fire by Forge – fotografia opečeného lososa s kukuričným succotash a hladkým kukuričným pyré; nejde o presne rovnaké cajun dochutenie, ale zobrazuje zhodný typ jedla a prílohy.",
+    "portionGrams": 365,
+    "batchWeight": 365,
+    "nutritionStatus": "Odhadnuté prepočítanie všetkých ingrediencií podľa generických nutričných hodnôt; započítané je maslo, olej aj jogurtový kukuričný krém.",
+    "nutritionExtras": {
+      "fiber": 4.6,
+      "sugars": 6.5,
+      "saturatedFat": 5.4,
+      "salt": 0.9,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet nutričných hodnôt všetkých ingrediencií na jednu porciu.",
+      "reviewFlags": [
+        "Losos prirodzene kolíše v obsahu tuku; presné hodnoty závisia od konkrétneho filetu."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a ryby."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Jemný kukuričný krém vyvažuje pikantný cajun losos. Krémovosť zabezpečuje rozmixovaná zelenina a jogurt, nie veľké množstvo smotany.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 15,
+    "tips": "Krém mixuj dlhšie, aby bol naozaj hladký. Lososa opeč krátko a nechaj ho po opečení minútu odpočívať.",
+    "variations": "Ak chceš krém sladší, pridaj 10 g kukurice a uber rovnakú gramáž karfiolu; makrá sa mierne zmenia.",
+    "storage": "Najlepšie čerstvé. Uvareného lososa skladuj v chladničke maximálne 1 deň a jemne zohrej.",
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-pear-hazelnut-chocolate-fondant",
+    "name": "Hruškovo-lieskovcový čokoládový fondant",
+    "kcal": 176,
+    "p": 5.4,
+    "c": 18,
+    "f": 9.5,
+    "time": 25,
+    "tag": "Hruškovo-lieskovcový fondant",
+    "cats": [
+      "Dessert",
+      "Sweet",
+      "Chocolate",
+      "Baking",
+      "European"
+    ],
+    "course": "Dessert",
+    "method": [
+      "oven"
+    ],
+    "img": "https://thecryermagazine.co.uk/wp-content/uploads/2026/10/iStock-1754850944.jpg",
+    "desc": "Malé čokoládové fondanty s mäkkým hruškovým stredom, kúskami lieskovcov a jemným kakaovým povrchom. Odľahčená dávka na šesť malých dezertov, ktoré sa podávajú ešte teplé.",
+    "ingredients": [
+      [
+        "Horká čokoláda 70 %",
+        "90 g"
+      ],
+      [
+        "Vajcia",
+        "100 g"
+      ],
+      [
+        "Vaječné bielky",
+        "60 g"
+      ],
+      [
+        "Hladká múka",
+        "25 g"
+      ],
+      [
+        "Hruška, očistená",
+        "150 g"
+      ],
+      [
+        "Lieskovce, nasekané",
+        "12 g"
+      ],
+      [
+        "Cukor",
+        "20 g"
+      ],
+      [
+        "Kakao",
+        "5 g"
+      ],
+      [
+        "Mletá škorica",
+        "0,5 g"
+      ],
+      [
+        "Soľ",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 200 °C, teplovzdušnú na 190 °C. Priprav 6 menších keramických formičiek alebo silikónových foriem. Dno a boky jemne vytri tukom alebo použi papierové košíčky; tuk na vymazanie nie je zahrnutý, preto uprednostni nepriľnavé formy.",
+      "Hrušku ošúp, odstráň jadrovník a nakrájaj na veľmi malé kocky. Na suchej panvici ju 2–3 minúty krátko podus so škoricou a lyžičkou vody, aby zmäkla, ale nerozpadla sa. Nechaj vychladnúť.",
+      "Čokoládu nasekaj a rozpusti nad parou alebo v mikrovlnke v krátkych intervaloch. Odlož ju bokom, aby nebola horúca.",
+      "Vajcia, bielky a cukor šľahaj 2–3 minúty, kým zmes zosvetlie a mierne zväčší objem. Nepotrebuješ úplne tuhý sneh.",
+      "Do vajcovej zmesi tenkým prúdom vmiešaj rozpustenú čokoládu. Potom preosej múku, kakao a soľ a stierkou jemne zapracuj, aby cesto nestratilo vzdušnosť.",
+      "Cesto rozdeľ do šiestich formičiek. Do stredu každej vlož malé množstvo hrušky a niekoľko kúskov lieskovcov; zvyškom cesta zakry náplň.",
+      "Peč 8–10 minút podľa veľkosti formičiek. Okraje majú byť pevné, stred sa má pri jemnom pohybe ešte trochu chvieť. Ak ich prepečieš, vznikne skôr brownie než fondant.",
+      "Nechaj 1 minútu postáť a opatrne vyklop alebo podávaj priamo vo formičkách. Najlepšie chutia teplé, keď je čokoládový stred mäkký."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia hruškovo-čokoládových fondantov podľa The Cryer Magazine; znížené množstvo tuku a cukru, pridané lieskovce.",
+    "sourceUrl": "https://thecryermagazine.co.uk/pear-chocolate-fondants/",
+    "photo": "The Cryer Magazine – fotografia malých čokoládových fondantov s hruškovým stredom.",
+    "portionGrams": 72,
+    "batchWeight": 432,
+    "nutritionStatus": "Odhadnuté prepočítanie celej dávky podľa generických nutričných hodnôt; celá dávka je rozdelená na 6 rovnakých fondantov.",
+    "nutritionExtras": {
+      "fiber": 2.3,
+      "sugars": 13.4,
+      "saturatedFat": 4.2,
+      "salt": 0.1,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet všetkých ingrediencií v celej dávke vydelený šiestimi rovnakými dezertmi.",
+      "reviewFlags": [
+        "Použitá čokoláda môže mať výrazne odlišný obsah tuku a cukru podľa značky."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko, vajcia, lepok a lieskovce."
+    },
+    "isMealPrep": false,
+    "isSingleServe": false,
+    "about": "Malý teplý dezert s kontrastom horkej čokolády, sladkej hrušky a opečených lieskovcov.",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 10,
+    "tips": "Čas pečenia je rozhodujúci – prvú várku radšej skontroluj už po 8 minútach. Hrušky musia byť vychladnuté pred vložením do cesta.",
+    "variations": "Lieskovce môžeš nahradiť pekanovými orechmi. Pri použití čokolády s nižším obsahom kakaa bude dezert sladší.",
+    "storage": "Cesto môžeš pripraviť a schladiť niekoľko hodín vopred. Upečené fondanty sú najlepšie čerstvé; zvyšky skladuj v chladničke do 2 dní.",
+    "testStatus": "untested",
+    "yieldCount": 6,
+    "yieldUnit": "fondantov",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-mini-basque-cheesecake-light",
+    "name": "Mini Basque cheesecake",
+    "kcal": 176,
+    "p": 7.9,
+    "c": 13.7,
+    "f": 10.2,
+    "time": 35,
+    "tag": "Mini Basque cheesecake",
+    "cats": [
+      "Dessert",
+      "Sweet",
+      "Cheesecake",
+      "Baking",
+      "Spanish"
+    ],
+    "course": "Dessert",
+    "method": [
+      "oven"
+    ],
+    "img": "https://littlegracebakery.com/cdn/shop/products/20201214GRACESTREET30882_1200x1200.jpg?v=1608596772",
+    "desc": "Malé baskické cheesecaky s typickou tmavou karamelizovanou vrchnou vrstvou a jemným krémovým stredom. Ľahšia zmes z cream cheese, skyru a menšieho množstva smotany, upečená bez korpusu.",
+    "ingredients": [
+      [
+        "Cream cheese light",
+        "250 g"
+      ],
+      [
+        "Skyr natural",
+        "150 g"
+      ],
+      [
+        "Vajcia",
+        "100 g"
+      ],
+      [
+        "Cukor",
+        "45 g"
+      ],
+      [
+        "Kukuričný škrob",
+        "10 g"
+      ],
+      [
+        "Smotana na varenie 12 %",
+        "30 g"
+      ],
+      [
+        "Citrónová kôra",
+        "1 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "3 g"
+      ],
+      [
+        "Soľ",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 220 °C, teplovzdušnú na 210 °C. Priprav 6 menších formičiek s priemerom približne 7–8 cm a vylož ich pokrčeným papierom na pečenie tak, aby papier presahoval okraje.",
+      "Cream cheese nechaj zmäknúť pri izbovej teplote. Vymiešaj ho dohladka, aby v zmesi nezostali hrudky.",
+      "Pridaj skyr, cukor a soľ. Miešaj na nízkych otáčkach, iba kým sa zmes spojí. Potom po jednom zašľahaj vajcia.",
+      "Kukuričný škrob preosej do malej misky a rozmiešaj ho so smotanou na hladkú kašičku. Vlej do syrovej zmesi spolu s vanilkou a citrónovou kôrou.",
+      "Zmes rozdeľ rovnomerne do šiestich pripravených formičiek. Formičkami jemne poklep o pracovnú dosku, aby unikli veľké bubliny.",
+      "Peč približne 14–18 minút. Povrch má byť výrazne tmavohnedý až miestami takmer čierny, okraje pevné a stred sa má pri pohybe formou ešte jemne triasť.",
+      "Cheesecaky nechaj úplne vychladnúť vo formičkách. Potom ich daj aspoň na 3 hodiny do chladničky, aby sa stred ustálil a dal sa čisto vybrať.",
+      "Podávaj vychladené alebo ich nechaj 10 minút pri izbovej teplote pre mäkšiu textúru. Jedna formička predstavuje jednu porciu."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia mini Basque cheesecake podľa Bakeologie.",
+    "sourceUrl": "https://thebakeologie.com/mini-basque-cheesecake/",
+    "photo": "Little Grace Bakery – fotografia viacerých samostatných mini Basque cheesecakov v papierových formách; fotografia zodpovedá mini formátu receptu.",
+    "portionGrams": 90,
+    "batchWeight": 540,
+    "nutritionStatus": "Odhadnuté prepočítanie celej dávky podľa generických nutričných hodnôt; celá dávka je rozdelená na 6 rovnakých mini cheesecakov.",
+    "nutritionExtras": {
+      "fiber": 0.2,
+      "sugars": 10.2,
+      "saturatedFat": 6.1,
+      "salt": 0.4,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet všetkých ingrediencií v celej dávke vydelený šiestimi rovnakými mini cheesecakmi.",
+      "reviewFlags": [
+        "Cream cheese light sa medzi značkami líši; hodnoty treba upraviť podľa použitého výrobku."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a vajcia."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Mini verzia baskického cheesecaku s karamelizovaným povrchom a jemným stredom, bez sušienkového korpusu.",
+    "difficulty": "Jednoduché",
+    "prepTime": 15,
+    "cookTime": 18,
+    "tips": "Tmavý vrch je pre Basque cheesecake typický, nie je spálený omylom. Stred musí po vybratí z rúry zostať mierne trasľavý.",
+    "variations": "Do časti cesta môžeš pridať 3 g kakaa alebo trochu citrónovej kôry navyše; zmena ovplyvní makrá len mierne.",
+    "storage": "V chladničke v uzavretej nádobe do 4 dní. Neodporúča sa skladovať pri izbovej teplote.",
+    "testStatus": "untested",
+    "yieldCount": 6,
+    "yieldUnit": "mini cheesecakov",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-vietnamese-caramel-pork-bowl-light",
+    "name": "Vietnamese caramel pork bowl s jazmínovou ryžou",
+    "kcal": 392,
+    "p": 28.6,
+    "c": 43.5,
+    "f": 10.1,
+    "time": 25,
+    "tag": "Vietnamese caramel pork",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Asian",
+      "Vietnamese",
+      "High protein"
+    ],
+    "course": "Main",
+    "method": [
+      "stovetop"
+    ],
+    "img": "https://www.kitchenfrau.com/wp-content/uploads/2021/01/IMG_9558est1.jpg",
+    "desc": "Sladko-slané vietnamské karamelizované bravčové mäso s rybou omáčkou, cesnakom, chilli a zázvorom. Podávané s jazmínovou ryžou, chrumkavou uhorkou, mrkvou a limetkou.",
+    "ingredients": [
+      [
+        "Bravčové mleté mäso, 5 % tuku",
+        "110 g"
+      ],
+      [
+        "Jazmínová ryža, suchá",
+        "40 g"
+      ],
+      [
+        "Uhorka",
+        "100 g"
+      ],
+      [
+        "Mrkva",
+        "50 g"
+      ],
+      [
+        "Šalotka",
+        "25 g"
+      ],
+      [
+        "Cesnak",
+        "5 g"
+      ],
+      [
+        "Čerstvý zázvor",
+        "5 g"
+      ],
+      [
+        "Rybacia omáčka",
+        "12 g"
+      ],
+      [
+        "Trstinový cukor",
+        "4 g"
+      ],
+      [
+        "Olej",
+        "2 g"
+      ],
+      [
+        "Jarná cibuľka",
+        "10 g"
+      ],
+      [
+        "Červené chilli",
+        "3 g"
+      ],
+      [
+        "Limetková šťava",
+        "10 g"
+      ],
+      [
+        "Čierne korenie",
+        "0.5 g"
+      ]
+    ],
+    "steps": [
+      "Ryžu niekoľkokrát prepláchni studenou vodou, kým voda nebude takmer číra. Uvar ju podľa návodu v mierne osolenej vode a nechaj prikrytú dôjsť.",
+      "Uhorku nakrájaj na tenké polmesiačiky alebo stužky. Mrkvu nastrúhaj na hrubom strúhadle alebo nakrájaj na tenké prúžky. Zmiešaj ich s limetkovou šťavou a odlož.",
+      "Šalotku, cesnak a zázvor nasekaj nadrobno. Chilli nakrájaj na tenké kolieska; množstvo uprav podľa pálivosti.",
+      "Na malej panvici rozohrej cukor s 1 čajovou lyžičkou vody na strednom ohni. Nechaj ho rozpustiť a zmeniť na svetlý jantárový karamel. Neodchádzaj od panvice, karamel sa môže rýchlo spáliť.",
+      "Opatrne pridaj olej a mleté mäso. Karamel môže prudko bublať. Mäso rozdeľ vareškou na malé kúsky a opekaj, kým sa zatiahne.",
+      "Pridaj šalotku, cesnak, zázvor a chilli. Opekaj približne minútu, potom vmiešaj rybaciu omáčku a čierne korenie.",
+      "Mäso nechaj na panvici krátko bez miešania, aby sa na spodku vytvorili tmavšie karamelizované kúsky. Premiešaj a opakuj, kým sa tekutina odparí a mäso bude lesklé a lepkavé.",
+      "Do misky daj ryžu, navrch karamelizované mäso a vedľa čerstvú uhorku s mrkvou. Posyp jarnou cibuľkou a podávaj s limetkou."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia vietnamského caramelized pork rice bowl.",
+    "sourceUrl": "https://www.kitchenfrau.com/vietnamese-caramelized-pork-bowls/",
+    "photo": "Kitchen Frau – skutočná fotografia karamelizovaného mletého bravčového mäsa s ryžou, uhorkou, mrkvou a bylinkami; zodpovedá typu jedla.",
+    "portionGrams": 425,
+    "batchWeight": 465,
+    "nutritionStatus": "Odhadnuté podľa generických nutričných hodnôt; hodnoty sa líšia podľa tuku v mletom mäse a značky ryže.",
+    "nutritionExtras": {
+      "fiber": 3.8,
+      "sugars": 9.1,
+      "saturatedFat": 3.2,
+      "salt": 1.6,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad súčtu všetkých surovín na jednu porciu vrátane suchého množstva ryže a oleja.",
+      "reviewFlags": [
+        "Použiť mleté bravčové s približne 5 % tuku; tučnejšie mäso výrazne zvýši energiu."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje rybaciu omáčku."
+    },
+    "isMealPrep": true,
+    "isSingleServe": true,
+    "about": "Rýchla vietnamsky ladená miska s intenzívnou sladko-slanou chuťou a čerstvou zeleninou.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 15,
+    "tips": "Karamel pripravuj na strednom ohni a sleduj farbu. Má byť jantárový, nie tmavohnedý až horký. Mäso nechaj krátko opiecť bez miešania, aby získalo karamelizované okraje.",
+    "variations": "Mleté bravčové možno nahradiť mletým morčacím; chuť bude jemnejšia a makrá sa zmenia podľa použitého mäsa.",
+    "storage": "Mäso s ryžou skladuj oddelene od čerstvej zeleniny v chladničke do 2 dní.",
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-turkey-kofta-flatbread",
+    "name": "Kofta flatbread s morčacím mäsom a cesnakovým jogurtom",
+    "kcal": 397,
+    "p": 35.8,
+    "c": 39.1,
+    "f": 10.2,
+    "time": 35,
+    "tag": "Kofta flatbread",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Middle Eastern",
+      "High protein"
+    ],
+    "course": "Main",
+    "method": [
+      "oven",
+      "stovetop"
+    ],
+    "img": "https://digitalcontent.api.tesco.com/v2/media/realfood/943e673f-5af6-4eda-975f-8bf30d248698/1400x919%2BTurkeyKoftaFlatbreads.jpeg",
+    "desc": "Šťavnaté morčacie kofty s mätou, petržlenom a rímskou rascou v mäkkej celozrnnej placke. Dopĺňa ich cesnakový jogurt, paradajkový šalát a trochu fety.",
+    "ingredients": [
+      [
+        "Mleté morčacie mäso, 5 % tuku",
+        "110 g"
+      ],
+      [
+        "Celozrnná mini pita/flatbread",
+        "50 g"
+      ],
+      [
+        "Cuketa, najemno nastrúhaná a vyžmýkaná",
+        "50 g"
+      ],
+      [
+        "Bielok",
+        "20 g"
+      ],
+      [
+        "Cibuľa",
+        "20 g"
+      ],
+      [
+        "Cesnak",
+        "6 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "70 g"
+      ],
+      [
+        "Feta",
+        "10 g"
+      ],
+      [
+        "Paradajky",
+        "100 g"
+      ],
+      [
+        "Uhorka",
+        "50 g"
+      ],
+      [
+        "Čerstvá mäta",
+        "3 g"
+      ],
+      [
+        "Petržlenová vňať",
+        "3 g"
+      ],
+      [
+        "Rímska rasca",
+        "1 g"
+      ],
+      [
+        "Mletá paprika",
+        "1 g"
+      ],
+      [
+        "Olivový olej",
+        "2 g"
+      ],
+      [
+        "Citrónová šťava",
+        "8 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Cuketu nastrúhaj najemno, jemne osoľ a nechaj 5 minút postáť. Potom ju dôkladne vyžmýkaj v čistej utierke, aby zmes kofty nebola vodnatá.",
+      "Mleté morčacie mäso zmiešaj s cuketou, najemno nasekanou cibuľou, polovicou cesnaku, bielkom, rímskou rascou, paprikou, nasekanou mätou, petržlenom, soľou a korením.",
+      "Zmes rozdeľ na 3–4 rovnaké časti a vytvaruj podlhovasté kofty. Navlhči si ruky, aby sa mäso nelepilo.",
+      "Rozohrej nepriľnavú panvicu, potri ju odváženým olejom a kofty opekaj na strednom ohni približne 8–10 minút, priebežne otáčaj. V strede musia byť úplne prepečené; bezpečná vnútorná teplota mletého morčacieho mäsa je 74 °C.",
+      "Jogurt zmiešaj so zvyšným pretlačeným cesnakom, citrónovou šťavou, štipkou soli a korením. Nechaj chvíľu odležať.",
+      "Paradajky a uhorku nakrájaj na malé kúsky. Dochuti ich nasekanou petržlenovou vňaťou a trochou citrónovej šťavy.",
+      "Flatbread krátko zohrej nasucho na panvici alebo v rúre, aby zmäkol. Potri ho cesnakovým jogurtom, pridaj šalát, kofty a rozdrobenú fetu.",
+      "Podávaj ihneď, prípadne zvyšný jogurt daj bokom ako dip."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia turkey kofta flatbread podľa Tesco Recipes a NHS turkey koftas.",
+    "sourceUrl": "https://www.tesco.com/recipes/en-GB/recipe/turkey-kofta-with-flatbreads/ingredients",
+    "photo": "Tesco Recipes – fotografia morčacích kofta placiek s jogurtom, zeleninou a flatbreadom; vizuálne zodpovedá jedlu.",
+    "portionGrams": 485,
+    "batchWeight": 520,
+    "nutritionStatus": "Odhadnuté podľa generických nutričných hodnôt; výsledok závisí od značky flatbreadu, fety a tuku v mäse.",
+    "nutritionExtras": {
+      "fiber": 5.7,
+      "sugars": 8.4,
+      "saturatedFat": 3.5,
+      "salt": 1.8,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad všetkých surovín jednej porcie vrátane placky, fety a oleja.",
+      "reviewFlags": [
+        "Nutričné hodnoty flatbreadov sa medzi značkami výrazne líšia."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a vajce."
+    },
+    "isMealPrep": true,
+    "isSingleServe": true,
+    "about": "Stredomorsko-blízkovýchodná placka s voňavými morčacími koftami a sviežim cesnakovým jogurtom.",
+    "difficulty": "Jednoduché",
+    "prepTime": 15,
+    "cookTime": 20,
+    "tips": "Cuketu vždy vyžmýkaj, inak kofty pustia vodu a budú sa dusiť namiesto opekania. Mäso neprepekaj dlhšie, než je potrebné.",
+    "variations": "Pre výraznejšiu chuť pridaj štipku sumaku alebo chilli. Fetu môžeš vynechať, no makrá sa zmenia.",
+    "storage": "Kofty a placku skladuj oddelene v chladničke do 2 dní. Jogurtový dip uchovávaj zvlášť.",
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "plnená placka",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-spinach-ricotta-garlic-rolls",
+    "name": "Špenátovo-ricottové cesnakové rolls",
+    "kcal": 248,
+    "p": 14.2,
+    "c": 34.1,
+    "f": 6.4,
+    "time": 100,
+    "tag": "Spinach ricotta garlic rolls",
+    "cats": [
+      "Snack",
+      "Breakfast",
+      "Vegetarian",
+      "Baking",
+      "Italian"
+    ],
+    "course": "Snack",
+    "method": [
+      "oven"
+    ],
+    "img": "https://www.abakingjourney.com/wp-content/uploads/2019/08/Spinach-Ricotta-Rolls1-745x1024.jpg",
+    "desc": "Mäkké kysnuté slané rolky so špenátom, ricottou, cesnakom a oreganom. Vláčne cesto s jogurtom a mliekom, výrazná bylinková náplň a jemne zlatý povrch.",
+    "ingredients": [
+      [
+        "Pšeničná múka hladká",
+        "180 g"
+      ],
+      [
+        "Skyr natural",
+        "70 g"
+      ],
+      [
+        "Mlieko polotučné",
+        "55 g"
+      ],
+      [
+        "Sušené droždie",
+        "4 g"
+      ],
+      [
+        "Cukor",
+        "4 g"
+      ],
+      [
+        "Soľ",
+        "3 g"
+      ],
+      [
+        "Olivový olej",
+        "5 g"
+      ],
+      [
+        "Ricotta light",
+        "100 g"
+      ],
+      [
+        "Čerstvý špenát",
+        "100 g"
+      ],
+      [
+        "Cesnak",
+        "8 g"
+      ],
+      [
+        "Vajce",
+        "25 g"
+      ],
+      [
+        "Parmezán",
+        "12 g"
+      ],
+      [
+        "Oregano",
+        "1 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Mlieko zohrej na vlažnú teplotu, približne 35–38 °C. Rozmiešaj v ňom cukor a droždie a nechaj 5–10 minút aktivovať, kým sa na povrchu vytvorí pena.",
+      "V mise zmiešaj múku so soľou. Pridaj skyr, olej a aktivované droždie s mliekom. Vypracuj mäkké, mierne lepivé cesto; mies približne 8–10 minút. Ak je veľmi suché, pridaj po lyžičkách trochu vody, nie ďalšiu múku.",
+      "Cesto prikry a nechaj kysnúť na teplom mieste približne 50–60 minút, kým viditeľne zväčší objem.",
+      "Špenát krátko podus na suchej panvici, kým zvädne. Nechaj vychladnúť a veľmi dôkladne z neho vytlač tekutinu, potom ho nasekaj.",
+      "Ricottu zmiešaj s vajcom, pretlačeným cesnakom, parmezánom, oreganom, čiernym korením a nasekaným špenátom. Náplň má byť hustá, nie tekutá.",
+      "Vykysnuté cesto vyvaľkaj na obdĺžnik približne 30 × 22 cm. Rovnomerne rozotri náplň, pričom na jednom dlhšom okraji nechaj asi 1 cm voľný pás.",
+      "Cesto pevne zroluj od dlhšej strany. Ostrým zúbkovaným nožom nakrájaj na 8 rovnakých roliek a ulož ich reznou stranou nahor do formy s papierom na pečenie.",
+      "Rolky prikry a nechaj ešte 15–20 minút podkysnúť. Medzitým predhrej rúru na 185 °C.",
+      "Peč približne 18–22 minút, kým sú rolky zlatisté a cesto prepečené aj v strede. Ak vrch hnedne príliš rýchlo, voľne ho prikry papierom na pečenie.",
+      "Nechaj 10 minút odpočívať. Jedna porcia sú 2 rolky; podávaj teplé alebo pri izbovej teplote."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia kysnutých spinach and ricotta rolls podľa A Baking Journey.",
+    "sourceUrl": "https://www.abakingjourney.com/spinach-and-ricotta-rolls/",
+    "photo": "A Baking Journey – fotografia skutočných špenátovo-ricottových kysnutých roliek; náplň a tvar zodpovedajú receptu.",
+    "portionGrams": 125,
+    "batchWeight": 500,
+    "nutritionStatus": "Odhadnuté podľa generických nutričných hodnôt celej dávky; jedna porcia sú 2 z 8 roliek.",
+    "nutritionExtras": {
+      "fiber": 2.2,
+      "sugars": 3.1,
+      "saturatedFat": 2.4,
+      "salt": 0.9,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad celej dávky rozdelenej na štyri porcie po dvoch rolkách.",
+      "reviewFlags": [
+        "Ricotta light a skyr sa líšia podľa značky; hmotnosť hotových roliek je orientačná."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko, vajce a lepok."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Vláčne slané kysnuté rolky s cesnakovým špenátovo-ricottovým stredom.",
+    "difficulty": "Stredne náročné",
+    "prepTime": 25,
+    "cookTime": 22,
+    "tips": "Najdôležitejšie je dôkladne vyžmýkať špenát a nepreplniť cesto náplňou. Cesto má zostať mäkké a trochu lepivé; priveľa dosypanej múky by rolky vysušilo.",
+    "variations": "Do náplne môžeš pridať 15 g fety a znížiť ricottu o rovnaké množstvo. Chuť bude slanšia a výraznejšia.",
+    "storage": "V uzavretej nádobe v chladničke do 3 dní. Zohrej krátko v rúre alebo air fryeri.",
+    "testStatus": "untested",
+    "yieldCount": 8,
+    "yieldUnit": "roliek",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-cheese-garlic-stuffed-rolls-light",
+    "name": "Cheese garlic rolls s ťahavou mozzarellou",
+    "kcal": 252,
+    "p": 15.8,
+    "c": 31.6,
+    "f": 7.1,
+    "time": 95,
+    "tag": "Cheese garlic rolls",
+    "cats": [
+      "Snack",
+      "Side dish",
+      "Vegetarian",
+      "Baking",
+      "Italian"
+    ],
+    "course": "Snack",
+    "method": [
+      "oven"
+    ],
+    "img": "https://www.savoryexperiments.com/wp-content/uploads/2014/05/Cheese-Stuffed-Garlic-Rolls-FB.jpg",
+    "desc": "Mäkké cesnakové kysnuté žemličky s kúskom mozzarelly ukrytým v strede, potreté cesnakom, petržlenom a trochou parmezánu. Jedna porcia sú dve menšie rolky.",
+    "ingredients": [
+      [
+        "Pšeničná múka hladká",
+        "180 g"
+      ],
+      [
+        "Skyr natural",
+        "65 g"
+      ],
+      [
+        "Mlieko polotučné",
+        "55 g"
+      ],
+      [
+        "Sušené droždie",
+        "4 g"
+      ],
+      [
+        "Cukor",
+        "4 g"
+      ],
+      [
+        "Soľ",
+        "3 g"
+      ],
+      [
+        "Olivový olej",
+        "5 g"
+      ],
+      [
+        "Mozzarella light, nízkovlhkostná",
+        "100 g"
+      ],
+      [
+        "Cesnak",
+        "10 g"
+      ],
+      [
+        "Petržlenová vňať",
+        "5 g"
+      ],
+      [
+        "Maslo",
+        "8 g"
+      ],
+      [
+        "Parmezán",
+        "10 g"
+      ],
+      [
+        "Oregano",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Mlieko zohrej na vlažnú teplotu. Rozmiešaj v ňom cukor a sušené droždie a nechaj 5–10 minút aktivovať.",
+      "Múku zmiešaj so soľou. Pridaj skyr, olej a drožďovú zmes. Vypracuj hladké, mäkké cesto a mies približne 8 minút.",
+      "Cesto prikry a nechaj kysnúť 50–60 minút, kým približne zdvojnásobí objem.",
+      "Mozzarellu nakrájaj na 8 rovnakých kúskov a osušíš papierovou utierkou. Cesnak pretlač, petržlen nasekaj nadrobno.",
+      "Vykysnuté cesto rozdeľ na 8 rovnakých častí. Každú roztlač na malý kruh, do stredu vlož kúsok mozzarelly a okraje dôkladne spoj nad syrom. Spoj otoč nadol a vytvaruj hladkú guľôčku.",
+      "Rolky poukladaj na plech s papierom na pečenie s dostatočnými rozostupmi. Prikry a nechaj ešte 15 minút podkysnúť.",
+      "Rúru predhrej na 185 °C. Rolky peč 16–20 minút dozlatista. Ak sa na povrchu objaví malá prasklinka, nevadí, ale syr by nemal voľne vytekať.",
+      "Maslo rozpusti a zmiešaj s cesnakom, petržlenom a oreganom. Po vytiahnutí z rúry rolky ešte horúce jemne potri odváženou cesnakovou zmesou.",
+      "Posyp parmezánom a podávaj teplé, keď je mozzarella ešte mäkká a ťahavá. Jedna porcia sú 2 rolky."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia cheese-stuffed garlic rolls podľa Savory Experiments.",
+    "sourceUrl": "https://www.savoryexperiments.com/cheese-stuffed-garlic-rolls/",
+    "photo": "Savory Experiments – fotografia cesnakových žemličiek plnených roztopenou mozzarellou; zodpovedá tvaru a náplni.",
+    "portionGrams": 115,
+    "batchWeight": 460,
+    "nutritionStatus": "Odhadnuté podľa generických nutričných hodnôt; jedna porcia sú 2 z 8 roliek.",
+    "nutritionExtras": {
+      "fiber": 1.8,
+      "sugars": 2.5,
+      "saturatedFat": 3.2,
+      "salt": 1.1,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad celej dávky vydelený štyrmi porciami po dvoch rolkách.",
+      "reviewFlags": [
+        "Hmotnosť a obsah tuku v light mozzarelle sa líšia podľa výrobcu."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a lepok."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Mäkké cesnakové pečivo s roztopenou mozzarellou uprostred a bylinkovým maslovým potretím.",
+    "difficulty": "Stredne náročné",
+    "prepTime": 20,
+    "cookTime": 20,
+    "tips": "Použi nízkovlhkostnú mozzarellu a pred plnením ju osušíš. Ak je príliš mokrá, môže počas pečenia vytiecť. Spoj cesta vždy dobre uzavri.",
+    "variations": "Pre ostrejšiu verziu pridaj do cesnakového masla chilli vločky. Môžeš podávať s 20 g hustej paradajkovej omáčky na namáčanie; započítaj ju navyše.",
+    "storage": "Najlepšie sú čerstvé. V chladničke vydržia 2 dni; krátko ich ohrievaj v rúre, nie v mikrovlnke, aby cesto nezvlhlo.",
+    "testStatus": "untested",
+    "yieldCount": 8,
+    "yieldUnit": "roliek",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-fluffy-pizza-rolls-light",
+    "name": "Nadýchané plnené pizza rolls",
+    "kcal": 265,
+    "p": 16.2,
+    "c": 34.8,
+    "f": 7,
+    "time": 100,
+    "tag": "Pizza rolls",
+    "cats": [
+      "Snack",
+      "Lunch",
+      "Italian",
+      "Baking"
+    ],
+    "course": "Snack",
+    "method": [
+      "oven"
+    ],
+    "img": "https://preppykitchen.com/wp-content/uploads/2026/02/pizza-rolls-feature-1140x1710.jpg",
+    "desc": "Nadýchané kysnuté pizza rolky s tenkou vrstvou paradajkovej omáčky, morčacou pepperoni, mozzarellou a bazalkou. Menšie kúsky s plnou pizza chuťou, nie suché fit slimáky.",
+    "ingredients": [
+      [
+        "Pšeničná múka hladká",
+        "180 g"
+      ],
+      [
+        "Skyr natural",
+        "65 g"
+      ],
+      [
+        "Mlieko polotučné",
+        "55 g"
+      ],
+      [
+        "Sušené droždie",
+        "4 g"
+      ],
+      [
+        "Cukor",
+        "4 g"
+      ],
+      [
+        "Soľ",
+        "3 g"
+      ],
+      [
+        "Olivový olej",
+        "5 g"
+      ],
+      [
+        "Paradajková pizza omáčka hustá",
+        "55 g"
+      ],
+      [
+        "Morčacia pepperoni",
+        "45 g"
+      ],
+      [
+        "Mozzarella light, nízkovlhkostná",
+        "75 g"
+      ],
+      [
+        "Parmezán",
+        "8 g"
+      ],
+      [
+        "Oregano",
+        "1 g"
+      ],
+      [
+        "Cesnakový prášok",
+        "1 g"
+      ],
+      [
+        "Kukuričná krupica na spodok",
+        "5 g"
+      ],
+      [
+        "Bazalka",
+        "3 g"
+      ]
+    ],
+    "steps": [
+      "Mlieko zohrej na vlažnú teplotu. Rozmiešaj v ňom cukor a droždie a nechaj 5–10 minút aktivovať.",
+      "Múku zmiešaj so soľou. Pridaj skyr, olej a drožďovú zmes. Vypracuj pružné mäkké cesto a mies približne 8–10 minút.",
+      "Cesto vlož do jemne naolejovanej misy, prikry a nechaj kysnúť 50–60 minút, kým viditeľne zväčší objem.",
+      "Rúru predhrej na 190 °C. Morčaciu pepperoni nakrájaj na malé kúsky a mozzarellu nastrúhaj alebo nakrájaj nadrobno.",
+      "Cesto vyvaľkaj na obdĺžnik približne 30 × 22 cm. Rozotri naň tenkú vrstvu hustej pizza omáčky, nechaj 1 cm okraj voľný. Príliš veľa omáčky by spôsobilo surový, mokrý stred.",
+      "Posyp oreganom, cesnakovým práškom, mozzarellou, pepperoni a parmezánom. Cesto pevne zroluj od dlhšej strany a spoj jemne pritlač.",
+      "Ostrým zúbkovaným nožom nakrájaj na 8 rovnakých roliek. Spodok každej jemne pritlač do kukuričnej krupice, aby sa neprilepili a mali ľahko chrumkavú spodnú stranu.",
+      "Rolky poukladaj na plech s papierom na pečenie, nechaj medzi nimi priestor a prikry ich na 15–20 minút, aby podkysli.",
+      "Peč 16–20 minút, kým sú nafúknuté, zlatisté a syr sa roztopí. Ak sa okraje rýchlo farbia, zníž teplotu na 180 °C.",
+      "Po upečení posyp nasekanou bazalkou. Jedna porcia sú 2 rolky; podávaj s odváženou porciou paradajkovej omáčky na namáčanie, ak ju chceš navyše."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia kysnutých pizza rolls podľa Preppy Kitchen.",
+    "sourceUrl": "https://preppykitchen.com/pizza-rolls/",
+    "photo": "Preppy Kitchen – skutočná fotografia upečených pizza roliek s paradajkovou omáčkou; fotografia zobrazuje rovnaký typ roliek.",
+    "portionGrams": 125,
+    "batchWeight": 500,
+    "nutritionStatus": "Odhadnuté podľa generických nutričných hodnôt; jedna porcia sú 2 z 8 roliek.",
+    "nutritionExtras": {
+      "fiber": 2.1,
+      "sugars": 3.4,
+      "saturatedFat": 2.8,
+      "salt": 1.4,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad celej dávky vydelený štyrmi porciami po dvoch rolkách; započítaná je aj kukuričná krupica.",
+      "reviewFlags": [
+        "Morčacia pepperoni sa medzi značkami líši v tuku a soli."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a lepok."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "isPublic": true,
+    "tryOnly": false,
+    "about": "Mäkké kysnuté pizza rolky s paradajkovou omáčkou, morčacou pepperoni a roztopenou mozzarellou.",
+    "difficulty": "Stredne náročné",
+    "prepTime": 25,
+    "cookTime": 20,
+    "tips": "Nedávaj príliš veľa omáčky a použi nízkovlhkostnú mozzarellu. Krátke druhé kysnutie je dôležité pre nadýchaný výsledok. Na spodok môžeš použiť trochu kukuričnej krupice.",
+    "variations": "Namiesto morčacej pepperoni použi šampiňóny, ktoré najprv krátko opeč a zbav vody. Môžeš pridať aj olivy alebo jalapeño.",
+    "storage": "V uzavretej nádobe v chladničke do 3 dní. Zamrazené upečené rolky zohrej v rúre alebo air fryeri.",
+    "testStatus": "untested",
+    "yieldCount": 8,
+    "yieldUnit": "roliek",
+    "portionServings": 2
+  },
+  {
+    "id": "savor-hot-honey-pepperoni-rolls-light",
+    "name": "Hot honey pepperoni rolls",
+    "kcal": 278,
+    "p": 16.1,
+    "c": 36.4,
+    "f": 7.4,
+    "time": 105,
+    "tag": "Hot honey pizza rolls",
+    "cats": [
+      "Snack",
+      "Lunch",
+      "Italian",
+      "Baking",
+      "Spicy"
+    ],
+    "course": "Snack",
+    "method": [
+      "oven"
+    ],
+    "img": "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2021/05/03/0/FNM_060121-Pepperoni-Pizza-Rolls-with-Hot-Honey_s4x3.jpg.rend.hgtvcom.826.620.suffix/1620051346466.webp",
+    "desc": "Nadýchané pizza rolky s morčacou pepperoni, mozzarellou, chilli vločkami a tenkou vrstvou pikantného medu. Sladko-pikantný finiš inšpirovaný Food Network, ale s ľahším množstvom masla a syra.",
+    "ingredients": [
+      [
+        "Pšeničná múka hladká",
+        "180 g"
+      ],
+      [
+        "Skyr natural",
+        "65 g"
+      ],
+      [
+        "Mlieko polotučné",
+        "55 g"
+      ],
+      [
+        "Sušené droždie",
+        "4 g"
+      ],
+      [
+        "Cukor",
+        "4 g"
+      ],
+      [
+        "Soľ",
+        "3 g"
+      ],
+      [
+        "Olivový olej",
+        "5 g"
+      ],
+      [
+        "Paradajková pizza omáčka hustá",
+        "45 g"
+      ],
+      [
+        "Morčacia pepperoni",
+        "45 g"
+      ],
+      [
+        "Mozzarella light, nízkovlhkostná",
+        "75 g"
+      ],
+      [
+        "Parmezán",
+        "6 g"
+      ],
+      [
+        "Med",
+        "12 g"
+      ],
+      [
+        "Chilli vločky",
+        "0.5 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Maslo",
+        "4 g"
+      ],
+      [
+        "Oregano",
+        "1 g"
+      ],
+      [
+        "Kukuričná krupica na spodok",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "Mlieko zohrej na vlažnú teplotu, rozmiešaj v ňom cukor a droždie a nechaj 5–10 minút aktivovať.",
+      "Múku zmiešaj so soľou. Pridaj skyr, olej a drožďovú zmes. Vypracuj mäkké pružné cesto a mies približne 8–10 minút.",
+      "Cesto prikry a nechaj kysnúť približne 50–60 minút, kým zväčší objem.",
+      "Rúru predhrej na 190 °C. Morčaciu pepperoni nakrájaj na malé kúsky a mozzarellu nastrúhaj.",
+      "Cesto vyvaľkaj na obdĺžnik približne 30 × 22 cm. Rozotri tenkú vrstvu hustej pizza omáčky a nechaj okraj voľný.",
+      "Pridaj oregano, mozzarellu, pepperoni a parmezán. Zroluj od dlhšej strany do pevného valca a spoj pritlač.",
+      "Nakrájaj na 8 rovnakých roliek. Spodnú stranu jemne pritlač do kukuričnej krupice a rolky ulož na plech s papierom na pečenie.",
+      "Prikry a nechaj 15–20 minút podkysnúť. Peč 16–20 minút dozlatista, kým je cesto prepečené a syr roztopený.",
+      "Med zmiešaj s chilli vločkami. Maslo rozpusti a zmiešaj s pretlačeným cesnakom. Po upečení rolky najprv jemne potri cesnakovým maslom a potom ich tenko pokvapkaj chilli medom.",
+      "Podávaj teplé. Jedna porcia sú 2 rolky; sladko-pikantný med dávkuj rovnomerne a celý uvedený objem je započítaný v makrách."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia Pepperoni Pizza Rolls with Hot Honey podľa Food Network Kitchen.",
+    "sourceUrl": "https://www.foodnetwork.com/recipes/food-network-kitchen/pepperoni-pizza-rolls-with-hot-honey-11165776",
+    "photo": "Food Network Kitchen – fotografia pepperoni pizza rolls s hot honey; presne zodpovedá sladko-pikantnej verzii receptu.",
+    "portionGrams": 128,
+    "batchWeight": 512,
+    "nutritionStatus": "Odhadnuté podľa generických nutričných hodnôt; jedna porcia sú 2 z 8 roliek.",
+    "nutritionExtras": {
+      "fiber": 2,
+      "sugars": 6,
+      "saturatedFat": 3,
+      "salt": 1.5,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad celej dávky vydelený štyrmi porciami po dvoch rolkách vrátane medu, masla a chilli.",
+      "reviewFlags": [
+        "Energia a tuk závisia od konkrétnej morčacej pepperoni a mozzarelly."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a lepok."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Sladko-pikantná verzia pizza rolls s jemným medovým finišom a cesnakovým maslom.",
+    "difficulty": "Stredne náročné",
+    "prepTime": 25,
+    "cookTime": 20,
+    "tips": "Med pridávaj až po upečení, aby sa nespálil. Stačí tenká vrstva – chuť bude výrazná aj bez veľkého množstva. Použi hustú omáčku a nízkovlhkostnú mozzarellu.",
+    "variations": "Ak nechceš med, vynechaj ho a zvýš chilli; výsledkom budú pikantné cesnakové pepperoni rolls. Makrá sa znížia približne o 9 kcal na porciu.",
+    "storage": "V uzavretej nádobe v chladničke do 3 dní. Najlepšie sa ohrievajú v rúre alebo air fryeri.",
+    "testStatus": "untested",
+    "yieldCount": 8,
+    "yieldUnit": "roliek",
+    "portionServings": 2,
+    "isPublic": true
+  },
+  {
+    "id": "savor-spinach-ricotta-focaccia-pockets-light",
+    "name": "Špenátovo-ricottové focaccia pockets",
+    "kcal": 302,
+    "p": 15.5,
+    "c": 45.8,
+    "f": 5.8,
+    "time": 105,
+    "tag": "Focaccia pockets",
+    "cats": [
+      "Snack",
+      "Lunch",
+      "Vegetarian",
+      "Italian",
+      "Baking"
+    ],
+    "course": "Lunch",
+    "method": [
+      "oven"
+    ],
+    "img": "https://www.kingarthurbaking.com/sites/default/files/styles/featured_image_sm/public/2022-07/Cheese-Herb-Stuffed-Focaccia-22-3_04_2.jpg?itok=SVW8X9Yj",
+    "desc": "Mäkké malé focaccia taštičky s vláčnym špenátovo-ricottovým stredom, mozzarellou a parmezánom. Cesto je kysnuté, jemne olivové a po upečení zostáva mäkké. Jedna porcia sú 2 pockets.",
+    "ingredients": [
+      [
+        "Pšeničná múka hladká",
+        "220 g"
+      ],
+      [
+        "Skyr natural",
+        "85 g"
+      ],
+      [
+        "Voda vlažná",
+        "75 g"
+      ],
+      [
+        "Sušené droždie",
+        "4 g"
+      ],
+      [
+        "Cukor",
+        "3 g"
+      ],
+      [
+        "Olivový olej",
+        "6 g"
+      ],
+      [
+        "Soľ",
+        "3 g"
+      ],
+      [
+        "Špenát čerstvý",
+        "80 g"
+      ],
+      [
+        "Ricotta light",
+        "75 g"
+      ],
+      [
+        "Mozzarella light, nízkovlhkostná",
+        "60 g"
+      ],
+      [
+        "Parmezán",
+        "8 g"
+      ],
+      [
+        "Cesnak",
+        "4 g"
+      ],
+      [
+        "Čierne korenie",
+        "0,5 g"
+      ],
+      [
+        "Muškátový oriešok",
+        "0,2 g"
+      ]
+    ],
+    "steps": [
+      "Múku zmiešaj so soľou. V samostatnej miske rozmiešaj droždie a cukor vo vlažnej vode a nechaj 5–8 minút aktivovať.",
+      "Pridaj skyr a olivový olej, potom tekutú zmes vlej k múke. Mies 8–10 minút, kým vznikne mäkké, pružné cesto. Ak je veľmi suché, pridaj po lyžičkách trochu vody; cesto má byť mäkké, nie tuhé.",
+      "Cesto vlož do misy, prikry a nechaj kysnúť približne 50–60 minút, kým viditeľne zväčší objem.",
+      "Špenát krátko podus na suchej panvici, kým zvädne. Nechaj vychladnúť a dôkladne z neho vytlač prebytočnú tekutinu. Toto je dôležité, aby plnka nepremočila cesto.",
+      "Špenát nasekaj a premiešaj s ricottou, nastrúhanou mozzarellou, parmezánom, pretlačeným cesnakom, korením a muškátovým orieškom.",
+      "Vykysnuté cesto rozdeľ na 8 rovnakých častí. Každú roztlač na kruh s priemerom približne 10–11 cm. Do stredu daj rovnomerne rozdelenú plnku, okraje prelož cez seba a dôkladne stlač. Spoj otoč nadol.",
+      "Taštičky poukladaj na plech s papierom na pečenie. Prikry a nechaj ešte 15–20 minút podkysnúť. Rúru predhrej na 200 °C.",
+      "Vrchnú časť jemne potri vodou alebo trochou mlieka (ďalšie množstvo nie je potrebné, ak použiješ len vodu). Peč 16–20 minút dozlatista. Pred rozkrojením nechaj 5 minút odpočinúť, aby sa plnka ustálila."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia plnenej focaccie inšpirovaná King Arthur Baking.",
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/cheese-stuffed-focaccia-recipe",
+    "photo": "King Arthur Baking – fotografia syrovo-bylinkovej plnenej focaccie; zobrazuje rovnaký typ kysnutého syrového pečiva, nie presne malé špenátovo-ricottové taštičky. Práva na opätovné použitie fotografie nie sú potvrdené.",
+    "portionGrams": 155,
+    "batchWeight": 620,
+    "nutritionStatus": "Odhad podľa generických nutričných hodnôt; 1 porcia = 2 z 8 pockets.",
+    "nutritionExtras": {
+      "fiber": 2.2,
+      "sugars": 2.4,
+      "saturatedFat": 2.6,
+      "salt": 1,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet odhadovaných hodnôt všetkých surovín vydelený 4 porciami po dvoch taštičkách.",
+      "reviewFlags": [
+        "Hodnoty sa môžu líšiť podľa konkrétnej ricotty, skyru a mozzarelly.",
+        "Hmotnosť porcie je odhad po upečení, nie odvážený výsledok testu."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a lepok."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Malé kysnuté focaccia taštičky s krémovou špenátovo-ricottovou plnkou a roztopeným syrom.",
+    "difficulty": "Stredne náročné",
+    "prepTime": 25,
+    "cookTime": 20,
+    "tips": "Špenát musí byť po podusení dobre vyžmýkaný. Plnku nedávaj až k okrajom a spoje naozaj pevne uzavri; inak sa počas pečenia otvoria. Cesto má byť mäkké a mierne pružné.",
+    "variations": "Do plnky môžeš pridať sušené paradajky alebo bazalku. Podávaj s paradajkovým dipom; dip treba započítať samostatne.",
+    "storage": "V uzavretej nádobe v chladničke do 2 dní. Zohrej 4–6 minút v rúre alebo air fryeri pri 160 °C. Upečené pockets možno zamraziť.",
+    "testStatus": "untested",
+    "yieldCount": 8,
+    "yieldUnit": "pockets",
+    "portionServings": 2,
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-cheese-stuffed-pretzel-bites-light",
+    "name": "Cheese-stuffed pretzel bites",
+    "kcal": 294,
+    "p": 12.3,
+    "c": 47.6,
+    "f": 5.4,
+    "time": 90,
+    "tag": "Pretzel bites",
+    "cats": [
+      "Snack",
+      "Side dish",
+      "Vegetarian",
+      "Baking"
+    ],
+    "course": "Snack",
+    "method": [
+      "oven"
+    ],
+    "img": "https://spicedblog.com/wp-content/uploads/2019/08/Cheesy-Stuffed-Pretzel-Bites2-600x400.jpg",
+    "desc": "Mäkké, žuvacie praclíkové guľôčky s roztopenou syrovou náplňou a jemne maslovým povrchom. Typická praclíková chuť vznikne krátkym kúpeľom v jedlej sóde. Jedna porcia sú 4 malé kúsky.",
+    "ingredients": [
+      [
+        "Pšeničná múka hladká",
+        "240 g"
+      ],
+      [
+        "Voda vlažná",
+        "145 g"
+      ],
+      [
+        "Sušené droždie",
+        "4 g"
+      ],
+      [
+        "Trstinový cukor",
+        "4 g"
+      ],
+      [
+        "Olivový olej",
+        "4 g"
+      ],
+      [
+        "Soľ",
+        "3 g"
+      ],
+      [
+        "Mozzarella light, nízkovlhkostná",
+        "65 g"
+      ],
+      [
+        "Čedar light",
+        "25 g"
+      ],
+      [
+        "Jedlá sóda na kúpeľ",
+        "25 g"
+      ],
+      [
+        "Voda na kúpeľ",
+        "1,5 l"
+      ],
+      [
+        "Maslo",
+        "5 g"
+      ],
+      [
+        "Hrubozrnná soľ na posyp",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Múku, droždie, cukor a soľ premiešaj vo veľkej mise. Pridaj vlažnú vodu a olivový olej a vypracuj hladké, pevnejšie cesto. Mies približne 7–8 minút.",
+      "Cesto prikry a nechaj kysnúť 35–45 minút. Nemusí zdvojnásobiť objem, ale má byť viditeľne nadýchanejšie.",
+      "Mozzarellu a čedar nastrúhaj najemno a premiešaj. Syrovú zmes rozdeľ na 16 rovnakých malých porcií. Ak je mozzarella vlhká, najprv ju osušíš papierovou utierkou.",
+      "Cesto rozdeľ na 16 rovnakých kúskov. Každý roztlač na malý kruh, do stredu vlož syrovú porciu a okraje dôkladne spoj. Vytvaruj guľôčku so spojom naspodku.",
+      "Rúru predhrej na 210 °C. V hrnci zohrej 1,5 litra vody takmer k varu, odstav a opatrne v nej rozpusti jedlú sódu. Použi dostatočne veľký hrniec a sódu prisypávaj postupne, pretože môže peniť.",
+      "Každú guľôčku ponor do sódového kúpeľa približne na 15–20 sekúnd, potom ju vyber dierovanou naberačkou a nechaj odkvapkať. Dlhé máčanie by mohlo zanechať príliš výraznú sódovú chuť.",
+      "Guľôčky ukladaj na plech s papierom na pečenie. Na vrchu každej urob malý plytký zárez, posyp trochou hrubozrnnej soli a nechaj 5 minút postáť.",
+      "Peč 12–15 minút dozlatista. Ak sa syr začne objavovať v drobných škárach, je to v poriadku; pri otvorených spojoch by však mohol vytiecť celý.",
+      "Maslo rozpusti a ešte teplé kúsky ním veľmi jemne potri. Nechaj 3–4 minúty vychladnúť, aby sa syrový stred trochu ustálil. Jedna porcia sú 4 kúsky."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia syrom plnených pretzel bites podľa Spiced Blog.",
+    "sourceUrl": "https://spicedblog.com/cheesy-stuffed-pretzel-bites/",
+    "photo": "Spiced Blog – fotografia syrom plnených pretzel bites v liatinovej panvici; zodpovedá tvaru aj syrovej náplni. Práva na opätovné použitie fotografie nie sú potvrdené.",
+    "portionGrams": 112,
+    "batchWeight": 448,
+    "nutritionStatus": "Odhad podľa generických nutričných hodnôt; 1 porcia = 4 zo 16 kúskov.",
+    "nutritionExtras": {
+      "fiber": 1.9,
+      "sugars": 1.4,
+      "saturatedFat": 2.6,
+      "salt": 1.1,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet odhadovaných hodnôt múky, syrov, oleja a masla vydelený 4 porciami po štyroch kusoch; sódový kúpeľ má zanedbateľný energetický príspevok.",
+      "reviewFlags": [
+        "Obsah tuku a bielkovín závisí od zvoleného light syra.",
+        "Hmotnosť porcie je odhad po upečení."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a lepok."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Mäkké praclíkové guľôčky so syrovým stredom a typickou tmavšou kôrkou zo sódového kúpeľa.",
+    "difficulty": "Stredne náročné",
+    "prepTime": 25,
+    "cookTime": 15,
+    "tips": "Použi nízkovlhkostnú mozzarellu a spoje dôkladne uzavri. Sódový kúpeľ nechaj len krátky, približne 15–20 sekúnd na kus. Najlepšie chutia teplé, keď je syr ešte mäkký.",
+    "variations": "Do syra môžeš pridať štipku údenej papriky alebo sušeného cesnaku. Podávaj s horčicovým dipom, ktorý nie je započítaný v makrách.",
+    "storage": "Najlepšie sú v deň prípravy. V uzavretej nádobe vydržia v chladničke 2 dni; pred podávaním ich krátko zohrej v rúre alebo air fryeri.",
+    "testStatus": "untested",
+    "yieldCount": 16,
+    "yieldUnit": "kúskov",
+    "portionServings": 4,
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-soft-onion-cheese-buns-light",
+    "name": "Mäkké cibuľovo-syrové buns",
+    "kcal": 306,
+    "p": 14.4,
+    "c": 48,
+    "f": 5.8,
+    "time": 110,
+    "tag": "Onion cheese buns",
+    "cats": [
+      "Snack",
+      "Side dish",
+      "Vegetarian",
+      "Baking"
+    ],
+    "course": "Snack",
+    "method": [
+      "oven"
+    ],
+    "img": "https://d3d7exujemgi7m.cloudfront.net/upload/recipe/2024/04/6625fb5a90b90.JPG",
+    "desc": "Mäkké malé kysnuté žemličky plnené pomaly opečenou cibuľkou, jemným krémovým syrom a roztopeným syrom navrchu. Vláčne, výrazné a vhodné k polievke aj ako samostatný snack. Jedna porcia sú 2 buns.",
+    "ingredients": [
+      [
+        "Pšeničná múka hladká",
+        "220 g"
+      ],
+      [
+        "Skyr natural",
+        "80 g"
+      ],
+      [
+        "Mlieko polotučné",
+        "60 g"
+      ],
+      [
+        "Sušené droždie",
+        "4 g"
+      ],
+      [
+        "Cukor",
+        "4 g"
+      ],
+      [
+        "Olivový olej",
+        "5 g"
+      ],
+      [
+        "Soľ",
+        "3 g"
+      ],
+      [
+        "Cibuľa žltá",
+        "100 g"
+      ],
+      [
+        "Syr light, dobre taviteľný",
+        "60 g"
+      ],
+      [
+        "Krémový syr light",
+        "35 g"
+      ],
+      [
+        "Parmezán",
+        "5 g"
+      ],
+      [
+        "Čierne korenie",
+        "0,5 g"
+      ],
+      [
+        "Tymián sušený",
+        "0,5 g"
+      ]
+    ],
+    "steps": [
+      "Cibuľu nakrájaj nadrobno. Na nepriľnavej panvici ju pomaly opeč na miernom ohni s lyžicou vody, kým zmäkne a zosladne, približne 10–12 minút. Ak sa začne prichytávať, pridaj ďalšiu lyžicu vody. Nechaj úplne vychladnúť.",
+      "Múku zmiešaj so soľou. Droždie a cukor rozmiešaj vo vlažnom mlieku a nechaj 5–8 minút aktivovať.",
+      "K múke pridaj skyr, olivový olej a drožďové mlieko. Vypracuj mäkké, hladké cesto a mies 8–10 minút. Prikry a nechaj kysnúť 50–60 minút, kým zväčší objem.",
+      "Vychladnutú cibuľu premiešaj s krémovým syrom, čiernym korením a tymianom. Taviteľný syr nastrúhaj a odlož bokom na plnenie a posypanie.",
+      "Vykysnuté cesto rozdeľ na 8 rovnakých kúskov. Každý roztlač na kruh, do stredu daj cibuľovo-krémovú zmes a časť nastrúhaného syra. Okraje dôkladne spoj a vytvaruj žemličku so spojom naspodku.",
+      "Žemličky poukladaj na plech s papierom na pečenie, prikry a nechaj podkysnúť 15–20 minút. Rúru predhrej na 190 °C.",
+      "Na vrch rozdeľ zvyšný nastrúhaný syr a parmezán. Peč 16–19 minút, kým sú žemličky zlatisté a prepečené.",
+      "Po upečení nechaj aspoň 5 minút odpočívať. Podávaj teplé, keď je náplň ešte krémová. Jedna porcia sú 2 žemličky."
+    ],
+    "source": "SAVOR – odľahčená vlastná adaptácia cibuľovo-syrových buns inšpirovaná Waitrose a tradičnými cheese & onion rolls.",
+    "sourceUrl": "https://www.waitrose.com/ecom/recipe/cheese-and-onion-buns",
+    "photo": "Tomiz – fotografia malých cibuľovo-syrových žemličiek s roztopeným syrom; zodpovedá typu pečiva a povrchovej úprave. Plnka v SAVOR verzii je odlišná. Práva na opätovné použitie fotografie nie sú potvrdené.",
+    "portionGrams": 150,
+    "batchWeight": 600,
+    "nutritionStatus": "Odhad podľa generických nutričných hodnôt; 1 porcia = 2 z 8 buns.",
+    "nutritionExtras": {
+      "fiber": 2.2,
+      "sugars": 4.2,
+      "saturatedFat": 2.7,
+      "salt": 1,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet odhadovaných hodnôt cesta, cibule a syrovej náplne vydelený 4 porciami po dvoch žemličkách.",
+      "reviewFlags": [
+        "Nutričné hodnoty sa líšia podľa značky light syra a krémového syra.",
+        "Hmotnosť porcie je odhad po upečení."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a lepok."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Mäkké kysnuté žemličky s jemne sladkou cibuľou, krémovým syrom a zlatistou syrovou vrstvou.",
+    "difficulty": "Stredne náročné",
+    "prepTime": 25,
+    "cookTime": 20,
+    "tips": "Cibuľu nechaj pred plnením úplne vychladnúť, inak zmäkčí cesto a môže spôsobiť jeho roztrhnutie. Plnku dávkuj rovnomerne a okraje dobre uzavri. Cibuľu opeč pomaly, aby bola sladká, nie spálená.",
+    "variations": "Pre výraznejšiu chuť pridaj do plnky trochu dijonskej horčice alebo nasekanú pažítku. Podávaj k paradajkovej alebo zeleninovej polievke.",
+    "storage": "V uzavretej nádobe v chladničke do 2 dní. Pred podávaním zohrej 4–5 minút v rúre alebo air fryeri. Možno zamraziť po vychladnutí.",
+    "testStatus": "untested",
+    "yieldCount": 8,
+    "yieldUnit": "žemličiek",
+    "portionServings": 2,
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-sauce-honey-mustard-light",
+    "name": "Honey Mustard – ľahký medovo-horčicový dressing",
+    "kcal": 15,
+    "p": 1,
+    "c": 2.2,
+    "f": 0.3,
+    "time": 10,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sauces & Dressings",
+      "Meal Prep"
+    ],
+    "course": "Omáčka / dressing",
+    "desc": "Sladko-kyslý krémový dressing na šaláty, wrapy, kuracie mäso aj zeleninové hranolčeky.",
+    "about": "Sladko-kyslý krémový dressing na šaláty, wrapy, kuracie mäso aj zeleninové hranolčeky.",
+    "ingredients": [
+      [
+        "Dijonská horčica",
+        "42 g"
+      ],
+      [
+        "Skyr 0 %",
+        "35 g"
+      ],
+      [
+        "Med",
+        "10 g"
+      ],
+      [
+        "Jablčný ocot",
+        "25 g"
+      ],
+      [
+        "Voda",
+        "55 g"
+      ],
+      [
+        "Cesnakový prášok",
+        "0.5 g"
+      ],
+      [
+        "Čierne korenie",
+        "0.5 g"
+      ],
+      [
+        "Soľ",
+        "0.5 g"
+      ]
+    ],
+    "steps": [
+      "V malej miske rozmiešaj horčicu s medom, kým sa med úplne nespojí s horčicou.",
+      "Pridaj skyr a ocot a metličkou vyšľahaj do hladkej omáčky.",
+      "Po častiach zašľahaj studenú vodu, kým dosiahneš konzistenciu hustejšieho dressingu.",
+      "Dochuť cesnakovým práškom, korením a soľou. Ochutnaj a podľa potreby pridaj pár kvapiek octu.",
+      "Prelej do čistej uzatvárateľnej nádoby a ihneď vlož do chladničky. Pred použitím premiešaj."
+    ],
+    "source": "SAVOR – vlastný odľahčený recept; fotografia: JeffreyW – Simple salad with honey mustard vinaigrette; licencia CC BY 2.0.",
+    "sourceUrl": "https://www.medlineplus.gov/recipes/honey-mustard-dressing/",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Simple_salad%2C_honey_mustard_vinaigrette_%284322931349%29.jpg",
+    "photo": "JeffreyW – Simple salad with honey mustard vinaigrette",
+    "portionGrams": 30,
+    "batchWeight": 168.5,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
+    "nutritionExtras": {
+      "batchKcal": 87,
+      "batchProtein": 5.6,
+      "batchCarbs": 12.6,
+      "batchFat": 1.6,
+      "per30g": {
+        "kcal": 15,
+        "p": 1,
+        "c": 2.2,
+        "f": 0.3
+      },
+      "per15g": {
+        "kcal": 8,
+        "p": 0.5,
+        "c": 1.1,
+        "f": 0.1
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
+      "reviewFlags": [],
+      "perServing": {
+        "grams": 30,
+        "kcal": 15,
+        "p": 1,
+        "c": 2.2,
+        "f": 0.3
+      },
+      "per20g": {
+        "kcal": 10,
+        "p": 0.7,
+        "c": 1.5,
+        "f": 0.2
+      }
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "storage": "Uchovávaj pri ≤4 °C a spotrebuj do 3 dní, pretože obsahuje skyr. Nemraz.",
+    "tips": "Používaj čistú lyžičku a skladuj v uzavretej nádobe pri teplote najviac 4 °C. Pri zmene vône, farby alebo tvorbe plynu omáčku vyhoď.",
+    "variations": "Hustotu uprav malým množstvom vody; dochucuj postupne, aby omáčka nebola presolená.",
+    "yieldCount": 168.5,
+    "yieldUnit": "g",
+    "testStatus": "untested",
+    "tryOnly": false,
+    "isPublic": true,
+    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Simple_salad,_honey_mustard_vinaigrette_(4322931349).jpg",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "photoStatus": "photo-licensed",
+    "photoUrl": "https://commons.wikimedia.org/wiki/File:Simple_salad,_honey_mustard_vinaigrette_(4322931349).jpg"
+  },
+  {
+    "id": "savor-sauce-korean-sweet-spicy",
+    "name": "Korean Sweet-Spicy – kórejská sladko-pikantná omáčka",
+    "kcal": 18,
+    "p": 0.5,
+    "c": 3.4,
+    "f": 0.1,
+    "time": 10,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sauces & Dressings",
+      "Meal Prep"
+    ],
+    "course": "Omáčka / dressing",
+    "desc": "Umami, sladká a pikantná omáčka na ryžu, tofu, kuracie mäso, rezance aj pečenú zeleninu.",
+    "about": "Umami, sladká a pikantná omáčka na ryžu, tofu, kuracie mäso, rezance aj pečenú zeleninu.",
+    "ingredients": [
+      [
+        "Gochujang",
+        "25 g"
+      ],
+      [
+        "Sójová omáčka",
+        "20 g"
+      ],
+      [
+        "Ryžový ocot",
+        "45 g"
+      ],
+      [
+        "Med",
+        "7 g"
+      ],
+      [
+        "Voda",
+        "65 g"
+      ],
+      [
+        "Cesnak, najemno nastrúhaný",
+        "3 g"
+      ],
+      [
+        "Čerstvý zázvor",
+        "3 g"
+      ],
+      [
+        "Sladidlo",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Gochujang rozmiešaj s trochou vody na hladkú pastu.",
+      "Pridaj sójovú omáčku, ryžový ocot a med a dôkladne premiešaj.",
+      "Vmiešaj pretlačený cesnak, nastrúhaný zázvor a sladidlo.",
+      "Zvyšnou vodou uprav hustotu. Ak chceš lesklejšiu, hustejšiu glazúru, zmes 1–2 minúty jemne povar a potom rýchlo schlaď.",
+      "Naplň čistú nádobku, uzavri a skladuj v chladničke."
+    ],
+    "source": "SAVOR – vlastný odľahčený recept; vhodná fotografia s overenou licenciou zatiaľ nenájdená.",
+    "sourceUrl": "https://www.thedailymeal.com/1325050/gochujang-packed-sauce-add-spicy-tang-any-meal/",
+    "img": "",
+    "photo": null,
+    "portionGrams": 30,
+    "batchWeight": 170,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
+    "nutritionExtras": {
+      "batchKcal": 102,
+      "batchProtein": 3.1,
+      "batchCarbs": 19.5,
+      "batchFat": 0.7,
+      "per30g": {
+        "kcal": 18,
+        "p": 0.5,
+        "c": 3.4,
+        "f": 0.1
+      },
+      "per15g": {
+        "kcal": 9,
+        "p": 0.3,
+        "c": 1.7,
+        "f": 0.1
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
+      "reviewFlags": [],
+      "perServing": {
+        "grams": 30,
+        "kcal": 18,
+        "p": 0.5,
+        "c": 3.4,
+        "f": 0.1
+      },
+      "per20g": {
+        "kcal": 12,
+        "p": 0.4,
+        "c": 2.3,
+        "f": 0.1
+      }
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "storage": "Pri ≤4 °C spotrebuj do 4 dní. Na dlhšie skladovanie rozdeľ do malých porcií a zamraz; rozmrazuj v chladničke.",
+    "tips": "Používaj čistú lyžičku a skladuj v uzavretej nádobe pri teplote najviac 4 °C. Pri zmene vône, farby alebo tvorbe plynu omáčku vyhoď.",
+    "variations": "Hustotu uprav malým množstvom vody; dochucuj postupne, aby omáčka nebola presolená.",
+    "yieldCount": 170,
+    "yieldUnit": "g",
+    "testStatus": "untested",
+    "tryOnly": false,
+    "isPublic": true,
+    "photoSourceUrl": null,
+    "photoLicense": null,
+    "photoLicenseUrl": null,
+    "photoStatus": "pending"
+  },
+  {
+    "id": "savor-sauce-light-chimichurri",
+    "name": "Light Chimichurri – bylinková argentínska omáčka",
+    "kcal": 28,
+    "p": 0.3,
+    "c": 0.8,
+    "f": 2.6,
+    "time": 10,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sauces & Dressings",
+      "Meal Prep"
+    ],
+    "course": "Omáčka / dressing",
+    "desc": "Svieža, cesnaková bylinková omáčka na steak, kuracie mäso, zemiaky, ryby a strukoviny.",
+    "about": "Svieža, cesnaková bylinková omáčka na steak, kuracie mäso, zemiaky, ryby a strukoviny.",
+    "ingredients": [
+      [
+        "Petržlenová vňať",
+        "35 g"
+      ],
+      [
+        "Červený vínny ocot",
+        "30 g"
+      ],
+      [
+        "Olivový olej",
+        "12 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Sušené oregano",
+        "1 g"
+      ],
+      [
+        "Chilli vločky",
+        "0.5 g"
+      ],
+      [
+        "Soľ",
+        "1 g"
+      ],
+      [
+        "Voda",
+        "12 g"
+      ]
+    ],
+    "steps": [
+      "Petržlenovú vňať umy, dôkladne osuší a nasekaj veľmi najemno.",
+      "Cesnak nastrúhaj alebo pretlač. V miske ho spoj s octom, oreganom, chilli a soľou.",
+      "Vmiešaj petržlenovú vňať a olivový olej.",
+      "Pridaj vodu, premiešaj a nechaj 10–15 minút postáť, aby sa chute spojili.",
+      "Prelož do malej čistej nádoby. Pred každým použitím premiešaj; olej môže v chlade stuhnúť."
+    ],
+    "source": "SAVOR – vlastný odľahčený recept; fotografia: Dominic Lockyer – Chimichurri sauce preparation; licencia CC BY 2.0.",
+    "sourceUrl": "https://www.cspi.org/recipe/chimichurri",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Chimichurri_Sauce_Recipe_%2813294229785%29.jpg",
+    "photo": "Dominic Lockyer – Chimichurri sauce preparation",
+    "portionGrams": 20,
+    "batchWeight": 94.5,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
+    "nutritionExtras": {
+      "batchKcal": 133,
+      "batchProtein": 1.6,
+      "batchCarbs": 3.9,
+      "batchFat": 12.4,
+      "per30g": {
+        "kcal": 42,
+        "p": 0.5,
+        "c": 1.2,
+        "f": 3.9
+      },
+      "per15g": {
+        "kcal": 21,
+        "p": 0.3,
+        "c": 0.6,
+        "f": 2
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
+      "reviewFlags": [],
+      "perServing": {
+        "grams": 20,
+        "kcal": 28,
+        "p": 0.3,
+        "c": 0.8,
+        "f": 2.6
+      },
+      "per20g": {
+        "kcal": 28,
+        "p": 0.3,
+        "c": 0.8,
+        "f": 2.6
+      }
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "storage": "Pri ≤4 °C spotrebuj do 3 dní. Zvyšok možno zamraziť v malých dávkach. Neuchovávaj pri izbovej teplote.",
+    "tips": "Používaj čistú lyžičku a skladuj v uzavretej nádobe pri teplote najviac 4 °C. Pri zmene vône, farby alebo tvorbe plynu omáčku vyhoď.",
+    "variations": "Hustotu uprav malým množstvom vody; dochucuj postupne, aby omáčka nebola presolená.",
+    "yieldCount": 94.5,
+    "yieldUnit": "g",
+    "testStatus": "untested",
+    "tryOnly": false,
+    "isPublic": true,
+    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Chimichurri_Sauce_Recipe_(13294229785).jpg",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "photoStatus": "photo-licensed",
+    "photoUrl": "https://commons.wikimedia.org/wiki/File:Chimichurri_Sauce_Recipe_(13294229785).jpg"
+  },
+  {
+    "id": "savor-sauce-ginger-sesame-light",
+    "name": "Ginger Sesame – zázvorovo-sezamový dressing",
+    "kcal": 29,
+    "p": 0.8,
+    "c": 2,
+    "f": 2,
+    "time": 10,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sauces & Dressings",
+      "Meal Prep"
+    ],
+    "course": "Omáčka / dressing",
+    "desc": "Ľahko orieškový, slano-kyslý dressing na ázijské šaláty, tofu, ryžu a rezance.",
+    "about": "Ľahko orieškový, slano-kyslý dressing na ázijské šaláty, tofu, ryžu a rezance.",
+    "ingredients": [
+      [
+        "Sójová omáčka",
+        "22 g"
+      ],
+      [
+        "Ryžový ocot",
+        "38 g"
+      ],
+      [
+        "Tahini",
+        "8 g"
+      ],
+      [
+        "Čerstvý zázvor",
+        "8 g"
+      ],
+      [
+        "Sezamový olej",
+        "3 g"
+      ],
+      [
+        "Med",
+        "5 g"
+      ],
+      [
+        "Voda",
+        "45 g"
+      ],
+      [
+        "Sezam",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Zázvor ošúp a nastrúhaj najemno.",
+      "V miske rozmiešaj tahini s ryžovým octom; najprv vznikne hustá pasta.",
+      "Postupne zašľahaj sójovú omáčku a vodu, aby sa tahini hladko rozriedilo.",
+      "Pridaj zázvor, med a sezamový olej. Premiešaj a podľa chuti uprav kyslosť alebo sladkosť.",
+      "Prelej do uzatvárateľnej nádoby. Pred použitím pretrep alebo premiešaj, pretože sezamová zložka sa môže oddeľovať."
+    ],
+    "source": "SAVOR – vlastný odľahčený recept; fotografia: Nikolaj Potanin – Sesame sauce; licencia CC BY-SA 2.0.",
+    "sourceUrl": "https://www.thekitchn.com/sesame-ginger-dressing-recipe-23765535",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/0/00/Sesame_sauce_%2811052534453%29.jpg",
+    "photo": "Nikolaj Potanin – Sesame sauce",
+    "portionGrams": 30,
+    "batchWeight": 131,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
+    "nutritionExtras": {
+      "batchKcal": 126,
+      "batchProtein": 3.6,
+      "batchCarbs": 8.7,
+      "batchFat": 8.6,
+      "per30g": {
+        "kcal": 29,
+        "p": 0.8,
+        "c": 2,
+        "f": 2
+      },
+      "per15g": {
+        "kcal": 14,
+        "p": 0.4,
+        "c": 1,
+        "f": 1
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
+      "reviewFlags": [],
+      "perServing": {
+        "grams": 30,
+        "kcal": 29,
+        "p": 0.8,
+        "c": 2,
+        "f": 2
+      },
+      "per20g": {
+        "kcal": 19,
+        "p": 0.5,
+        "c": 1.3,
+        "f": 1.3
+      }
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "storage": "Pri ≤4 °C spotrebuj do 4 dní, keďže obsahuje čerstvý zázvor a vodu. Nemraz kvôli možnej zmene emulzie.",
+    "tips": "Používaj čistú lyžičku a skladuj v uzavretej nádobe pri teplote najviac 4 °C. Pri zmene vône, farby alebo tvorbe plynu omáčku vyhoď.",
+    "variations": "Hustotu uprav malým množstvom vody; dochucuj postupne, aby omáčka nebola presolená.",
+    "yieldCount": 131,
+    "yieldUnit": "g",
+    "testStatus": "untested",
+    "tryOnly": false,
+    "isPublic": true,
+    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Sesame_sauce_(11052534453).jpg",
+    "photoLicense": "CC BY-SA 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "photoStatus": "photo-licensed",
+    "photoUrl": "https://commons.wikimedia.org/wiki/File:Sesame_sauce_(11052534453).jpg"
+  },
+  {
+    "id": "savor-sauce-smoky-chipotle",
+    "name": "Smoky Chipotle – údená chipotle omáčka",
+    "kcal": 13,
+    "p": 0.5,
+    "c": 2.6,
+    "f": 0.3,
+    "time": 10,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sauces & Dressings",
+      "Meal Prep"
+    ],
+    "course": "Omáčka / dressing",
+    "desc": "Údená, jemne pikantná omáčka na burgre, wrapy, pečené zemiaky, mäso a fazuľu.",
+    "about": "Údená, jemne pikantná omáčka na burgre, wrapy, pečené zemiaky, mäso a fazuľu.",
+    "ingredients": [
+      [
+        "Pečená červená paprika, odkvapkaná",
+        "90 g"
+      ],
+      [
+        "Paradajkový pretlak",
+        "18 g"
+      ],
+      [
+        "Chipotle v adobo omáčke",
+        "8 g"
+      ],
+      [
+        "Jablčný ocot",
+        "18 g"
+      ],
+      [
+        "Limeta – šťava",
+        "12 g"
+      ],
+      [
+        "Cesnak",
+        "2 g"
+      ],
+      [
+        "Rímska rasca",
+        "0.5 g"
+      ],
+      [
+        "Voda",
+        "25 g"
+      ]
+    ],
+    "steps": [
+      "Pečenú papriku nechaj dobre odkvapkať a nakrájaj na menšie kúsky.",
+      "Vlož ju do mixéra spolu s paradajkovým pretlakom, chipotle, octom, limetkovou šťavou a cesnakom.",
+      "Pridaj rascu a vodu. Rozmixuj do hladkej, hustej omáčky.",
+      "Pre výraznejšiu chuť prelej omáčku do malého hrnca a 3–4 minúty mierne povar za občasného miešania.",
+      "Rýchlo schlaď v plytkej nádobe, prelož do čistého pohára a ulož do chladničky."
+    ],
+    "source": "SAVOR – vlastný odľahčený recept; vhodná fotografia s overenou licenciou zatiaľ nenájdená.",
+    "sourceUrl": "https://www.myrecipetime.com/adobo-sauce-recipe/",
+    "img": "",
+    "photo": null,
+    "portionGrams": 30,
+    "batchWeight": 173.5,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
+    "nutritionExtras": {
+      "batchKcal": 77,
+      "batchProtein": 3.1,
+      "batchCarbs": 15.1,
+      "batchFat": 1.5,
+      "per30g": {
+        "kcal": 13,
+        "p": 0.5,
+        "c": 2.6,
+        "f": 0.3
+      },
+      "per15g": {
+        "kcal": 7,
+        "p": 0.3,
+        "c": 1.3,
+        "f": 0.1
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
+      "reviewFlags": [],
+      "perServing": {
+        "grams": 30,
+        "kcal": 13,
+        "p": 0.5,
+        "c": 2.6,
+        "f": 0.3
+      },
+      "per20g": {
+        "kcal": 9,
+        "p": 0.4,
+        "c": 1.7,
+        "f": 0.2
+      }
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "storage": "Po tepelnej úprave a rýchlom schladení skladuj pri ≤4 °C najviac 4 dni. Časť zamraz v malých porciách.",
+    "tips": "Používaj čistú lyžičku a skladuj v uzavretej nádobe pri teplote najviac 4 °C. Pri zmene vône, farby alebo tvorbe plynu omáčku vyhoď.",
+    "variations": "Hustotu uprav malým množstvom vody; dochucuj postupne, aby omáčka nebola presolená.",
+    "yieldCount": 173.5,
+    "yieldUnit": "g",
+    "testStatus": "untested",
+    "tryOnly": false,
+    "isPublic": true,
+    "photoSourceUrl": null,
+    "photoLicense": null,
+    "photoLicenseUrl": null,
+    "photoStatus": "pending"
+  },
+  {
+    "id": "savor-sauce-green-goddess-light",
+    "name": "Green Goddess – ľahký bylinkový dressing",
+    "kcal": 14,
+    "p": 2.2,
+    "c": 1.3,
+    "f": 0.1,
+    "time": 10,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sauces & Dressings",
+      "Meal Prep"
+    ],
+    "course": "Omáčka / dressing",
+    "desc": "Svieži krémový dressing s bylinkami, vhodný na šaláty, zeleninu, zemiaky a kuracie mäso.",
+    "about": "Svieži krémový dressing s bylinkami, vhodný na šaláty, zeleninu, zemiaky a kuracie mäso.",
+    "ingredients": [
+      [
+        "Skyr 0 %",
+        "100 g"
+      ],
+      [
+        "Petržlenová vňať",
+        "12 g"
+      ],
+      [
+        "Pažítka",
+        "8 g"
+      ],
+      [
+        "Kôpor",
+        "5 g"
+      ],
+      [
+        "Citrónová šťava",
+        "12 g"
+      ],
+      [
+        "Dijonská horčica",
+        "8 g"
+      ],
+      [
+        "Voda",
+        "25 g"
+      ],
+      [
+        "Cesnak",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Bylinky umy a dôkladne osuší, aby dressing nebol zbytočne vodnatý.",
+      "Do mixéra daj skyr, petržlen, pažítku, kôpor, citrónovú šťavu a horčicu.",
+      "Pridaj cesnak a časť vody. Rozmixuj do hladkej svetlozelenej omáčky.",
+      "Podľa potreby pridaj zvyšnú vodu. Ochutnaj a dolaď citrónom, soľou a korením.",
+      "Ulož do čistej uzatvárateľnej nádoby a ihneď schlaď."
+    ],
+    "source": "SAVOR – vlastný odľahčený recept; fotografia: HarshLight – Baby Gem lettuce with Green Goddess dressing; licencia CC BY 2.0.",
+    "sourceUrl": "https://tastygusto.com/recipes/green-goddess-dressing",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/0/00/Classic_Tea_at_the_Disneyland_Hotel_-_28239297131.jpg",
+    "photo": "HarshLight – Baby Gem lettuce with Green Goddess dressing",
+    "portionGrams": 30,
+    "batchWeight": 171,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
+    "nutritionExtras": {
+      "batchKcal": 82,
+      "batchProtein": 12.3,
+      "batchCarbs": 7.3,
+      "batchFat": 0.7,
+      "per30g": {
+        "kcal": 14,
+        "p": 2.2,
+        "c": 1.3,
+        "f": 0.1
+      },
+      "per15g": {
+        "kcal": 7,
+        "p": 1.1,
+        "c": 0.6,
+        "f": 0.1
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
+      "reviewFlags": [],
+      "perServing": {
+        "grams": 30,
+        "kcal": 14,
+        "p": 2.2,
+        "c": 1.3,
+        "f": 0.1
+      },
+      "per20g": {
+        "kcal": 10,
+        "p": 1.4,
+        "c": 0.9,
+        "f": 0.1
+      }
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "storage": "Pri ≤4 °C spotrebuj do 3 dní. Obsahuje čerstvé bylinky a skyr; nemraz, textúra sa môže po rozmrazení zmeniť.",
+    "tips": "Používaj čistú lyžičku a skladuj v uzavretej nádobe pri teplote najviac 4 °C. Pri zmene vône, farby alebo tvorbe plynu omáčku vyhoď.",
+    "variations": "Hustotu uprav malým množstvom vody; dochucuj postupne, aby omáčka nebola presolená.",
+    "yieldCount": 171,
+    "yieldUnit": "g",
+    "testStatus": "untested",
+    "tryOnly": false,
+    "isPublic": true,
+    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Classic_Tea_at_the_Disneyland_Hotel_-_28239297131.jpg",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "photoStatus": "photo-licensed",
+    "photoUrl": "https://commons.wikimedia.org/wiki/File:Classic_Tea_at_the_Disneyland_Hotel_-_28239297131.jpg"
+  },
+  {
+    "id": "savor-sauce-dark-chocolate-light",
+    "name": "Dark Chocolate Sauce – ľahká kakaová omáčka",
+    "kcal": 11,
+    "p": 0.7,
+    "c": 2,
+    "f": 0.4,
+    "time": 10,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sauces & Dressings",
+      "Meal Prep"
+    ],
+    "course": "Omáčka / dressing",
+    "desc": "Hladká intenzívna kakaová omáčka na palacinky, lievance, ovocie, jogurtové misky a dezerty.",
+    "about": "Hladká intenzívna kakaová omáčka na palacinky, lievance, ovocie, jogurtové misky a dezerty.",
+    "ingredients": [
+      [
+        "Nesladené kakao",
+        "10 g"
+      ],
+      [
+        "Polotučné mlieko",
+        "70 g"
+      ],
+      [
+        "Voda",
+        "35 g"
+      ],
+      [
+        "Kukuričný škrob",
+        "3 g"
+      ],
+      [
+        "Sladidlo",
+        "2 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "1 g"
+      ],
+      [
+        "Soľ",
+        "0.2 g"
+      ]
+    ],
+    "steps": [
+      "V malom hrnci nasucho premiešaj kakao, kukuričný škrob a sladidlo, aby v zmesi nezostali hrudky.",
+      "Prilej studené mlieko a vodu po častiach a metličkou rozmiešaj dohladka.",
+      "Zahrievaj na miernom ohni za stáleho miešania, kým omáčka nezačne jemne hustnúť; po zhustnutí ju ešte krátko povar.",
+      "Odstav, vmiešaj vanilku a štipku soli. Ak je príliš hustá, pridaj lyžičku vody.",
+      "Prelej do čistej nádoby, nechaj rýchlo vychladnúť a ulož do chladničky. Po vychladení ešte zhustne."
+    ],
+    "source": "SAVOR – vlastný odľahčený recept; fotografia: normanack – Vanilla ice cream with homemade chocolate sauce; licencia CC BY 2.0.",
+    "sourceUrl": "https://food.detik.com/cooking-tips/d-3350595/ini-cara-mudah-bikin-saus-cokelat-yang-legit-enak",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Chocolate_sauce_and_vanilla_icrecream.jpg",
+    "photo": "normanack – Vanilla ice cream with homemade chocolate sauce",
+    "portionGrams": 20,
+    "batchWeight": 121.2,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
+    "nutritionExtras": {
+      "batchKcal": 69,
+      "batchProtein": 4.4,
+      "batchCarbs": 12,
+      "batchFat": 2.5,
+      "per30g": {
+        "kcal": 17,
+        "p": 1.1,
+        "c": 3,
+        "f": 0.6
+      },
+      "per15g": {
+        "kcal": 9,
+        "p": 0.5,
+        "c": 1.5,
+        "f": 0.3
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
+      "reviewFlags": [],
+      "perServing": {
+        "grams": 20,
+        "kcal": 11,
+        "p": 0.7,
+        "c": 2,
+        "f": 0.4
+      },
+      "per20g": {
+        "kcal": 11,
+        "p": 0.7,
+        "c": 2,
+        "f": 0.4
+      }
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "storage": "Pri ≤4 °C spotrebuj do 3 dní. Pred použitím premiešaj; znovu zohrievaj len potrebnú porciu.",
+    "tips": "Používaj čistú lyžičku a skladuj v uzavretej nádobe pri teplote najviac 4 °C. Pri zmene vône, farby alebo tvorbe plynu omáčku vyhoď.",
+    "variations": "Hustotu uprav malým množstvom vody; dochucuj postupne, aby omáčka nebola presolená.",
+    "yieldCount": 121.2,
+    "yieldUnit": "g",
+    "testStatus": "untested",
+    "tryOnly": false,
+    "isPublic": true,
+    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Chocolate_sauce_and_vanilla_icrecream.jpg",
+    "photoLicense": "CC BY 2.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "photoStatus": "photo-licensed",
+    "photoUrl": "https://commons.wikimedia.org/wiki/File:Chocolate_sauce_and_vanilla_icrecream.jpg"
+  },
+  {
+    "id": "savor-sauce-berry-coulis-light",
+    "name": "Berry Coulis – malinovo-lesná ovocná omáčka",
+    "kcal": 12,
+    "p": 0.2,
+    "c": 2.7,
+    "f": 0.1,
+    "time": 10,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sauces & Dressings",
+      "Meal Prep"
+    ],
+    "course": "Omáčka / dressing",
+    "desc": "Jemná ovocná omáčka bez pridaného cukru na tvaroh, skyr, kaše, palacinky a dezerty.",
+    "about": "Jemná ovocná omáčka bez pridaného cukru na tvaroh, skyr, kaše, palacinky a dezerty.",
+    "ingredients": [
+      [
+        "Mrazené lesné ovocie",
+        "160 g"
+      ],
+      [
+        "Citrónová šťava",
+        "8 g"
+      ],
+      [
+        "Sladidlo",
+        "2 g"
+      ],
+      [
+        "Voda",
+        "15 g"
+      ]
+    ],
+    "steps": [
+      "Mrazené ovocie vlož do malého hrnca spolu s vodou a citrónovou šťavou.",
+      "Na miernom ohni zahrievaj 6–8 minút, kým ovocie zmäkne a pustí šťavu. Občas premiešaj.",
+      "Odstav a rozmixuj ponorným mixérom dohladka.",
+      "Ak chceš úplne hladké coulis, prepasíruj ho cez jemné sitko, aby si odstránila semienka.",
+      "Podľa kyslosti ovocia pridaj sladidlo. Rýchlo schlaď a ulož do čistej nádoby."
+    ],
+    "source": "SAVOR – vlastný odľahčený recept; vhodná fotografia s overenou licenciou zatiaľ nenájdená.",
+    "sourceUrl": "https://www.tesco.com/recipes/en-GB/recipe/best-ever-berry-coulis",
+    "img": "",
+    "photo": null,
+    "portionGrams": 30,
+    "batchWeight": 185,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
+    "nutritionExtras": {
+      "batchKcal": 74,
+      "batchProtein": 1.4,
+      "batchCarbs": 16.7,
+      "batchFat": 0.5,
+      "per30g": {
+        "kcal": 12,
+        "p": 0.2,
+        "c": 2.7,
+        "f": 0.1
+      },
+      "per15g": {
+        "kcal": 6,
+        "p": 0.1,
+        "c": 1.4,
+        "f": 0
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
+      "reviewFlags": [],
+      "perServing": {
+        "grams": 30,
+        "kcal": 12,
+        "p": 0.2,
+        "c": 2.7,
+        "f": 0.1
+      },
+      "per20g": {
+        "kcal": 8,
+        "p": 0.2,
+        "c": 1.8,
+        "f": 0.1
+      }
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "storage": "Pri ≤4 °C spotrebuj do 3 dní. Na dlhšie skladovanie rozdeľ do formičiek a zamraz; po rozmrazení premiešaj.",
+    "tips": "Používaj čistú lyžičku a skladuj v uzavretej nádobe pri teplote najviac 4 °C. Pri zmene vône, farby alebo tvorbe plynu omáčku vyhoď.",
+    "variations": "Hustotu uprav malým množstvom vody; dochucuj postupne, aby omáčka nebola presolená.",
+    "yieldCount": 185,
+    "yieldUnit": "g",
+    "testStatus": "untested",
+    "tryOnly": false,
+    "isPublic": true,
+    "photoSourceUrl": null,
+    "photoLicense": null,
+    "photoLicenseUrl": null,
+    "photoStatus": "pending"
+  },
+  {
+    "id": "savor-sauce-apple-cinnamon",
+    "name": "Apple Cinnamon – jablkovo-škoricová omáčka",
+    "kcal": 13,
+    "p": 0.1,
+    "c": 3.5,
+    "f": 0.1,
+    "time": 10,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sauces & Dressings",
+      "Meal Prep"
+    ],
+    "course": "Omáčka / dressing",
+    "desc": "Jemná jablková omáčka so škoricou a vanilkou, vhodná do kaší, na lievance aj k pečenému mäsu.",
+    "about": "Jemná jablková omáčka so škoricou a vanilkou, vhodná do kaší, na lievance aj k pečenému mäsu.",
+    "ingredients": [
+      [
+        "Jablko, očistené a nakrájané",
+        "180 g"
+      ],
+      [
+        "Voda",
+        "35 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 g"
+      ],
+      [
+        "Škorica",
+        "0.5 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "1 g"
+      ],
+      [
+        "Sladidlo",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Jablko ošúp, odstráň jadrovník a nakrájaj na malé kocky.",
+      "Vlož ho do hrnca s vodou a citrónovou šťavou. Prikry a na miernom ohni var 8–12 minút, kým úplne nezmäkne.",
+      "Pridaj škoricu a vanilku. Jablká roztlač vidličkou alebo rozmixuj podľa toho, či chceš hladkú alebo rustikálnu omáčku.",
+      "Ochutnaj a podľa sladkosti jablka pridaj sladidlo. Ak je zmes príliš riedka, krátko ju povar bez pokrievky.",
+      "Prelož do čistej nádoby, rýchlo schlaď a ulož do chladničky."
+    ],
+    "source": "SAVOR – vlastný odľahčený recept; fotografia: David Benbennick – Applesauce; licencia CC BY-SA 3.0.",
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/cinnamon-applesauce-recipe",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Applesauce.jpg",
+    "photo": "David Benbennick – Applesauce",
+    "portionGrams": 30,
+    "batchWeight": 222.5,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
+    "nutritionExtras": {
+      "batchKcal": 100,
+      "batchProtein": 0.7,
+      "batchCarbs": 26,
+      "batchFat": 0.5,
+      "per30g": {
+        "kcal": 13,
+        "p": 0.1,
+        "c": 3.5,
+        "f": 0.1
+      },
+      "per15g": {
+        "kcal": 7,
+        "p": 0,
+        "c": 1.8,
+        "f": 0
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
+      "reviewFlags": [],
+      "perServing": {
+        "grams": 30,
+        "kcal": 13,
+        "p": 0.1,
+        "c": 3.5,
+        "f": 0.1
+      },
+      "per20g": {
+        "kcal": 9,
+        "p": 0.1,
+        "c": 2.3,
+        "f": 0
+      }
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "storage": "Pri ≤4 °C spotrebuj do 3–4 dní. Zamrazenie v malých dávkach je vhodné; po rozmrazení premiešaj.",
+    "tips": "Používaj čistú lyžičku a skladuj v uzavretej nádobe pri teplote najviac 4 °C. Pri zmene vône, farby alebo tvorbe plynu omáčku vyhoď.",
+    "variations": "Hustotu uprav malým množstvom vody; dochucuj postupne, aby omáčka nebola presolená.",
+    "yieldCount": 222.5,
+    "yieldUnit": "g",
+    "testStatus": "untested",
+    "tryOnly": false,
+    "isPublic": true,
+    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Applesauce.jpg",
+    "photoLicense": "CC BY-SA 3.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "photoStatus": "photo-licensed",
+    "photoUrl": "https://commons.wikimedia.org/wiki/File:Applesauce.jpg"
+  },
+  {
+    "id": "savor-sauce-vanilla-pudding-light",
+    "name": "Vanilla Pudding Sauce – ľahká vanilková pudingová omáčka",
+    "kcal": 18,
+    "p": 1,
+    "c": 2.2,
+    "f": 0.4,
+    "time": 10,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sauces & Dressings",
+      "Meal Prep"
+    ],
+    "course": "Omáčka / dressing",
+    "desc": "Jemná vanilková omáčka na ovocie, palacinky, lievance, kaše a teplé dezerty.",
+    "about": "Jemná vanilková omáčka na ovocie, palacinky, lievance, kaše a teplé dezerty.",
+    "ingredients": [
+      [
+        "Polotučné mlieko",
+        "130 g"
+      ],
+      [
+        "Kukuričný škrob",
+        "4 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "2 g"
+      ],
+      [
+        "Sladidlo",
+        "2 g"
+      ],
+      [
+        "Soľ",
+        "0.2 g"
+      ]
+    ],
+    "steps": [
+      "V hrnci rozmiešaj kukuričný škrob s približne 30 g studeného mlieka na hladkú kašičku.",
+      "Prilej zvyšné mlieko a metličkou dôkladne premiešaj.",
+      "Zahrievaj na miernom ohni za stáleho miešania, kým omáčka nezhustne do konzistencie riedkeho pudingu.",
+      "Odstav, vmiešaj vanilku, sladidlo a štipku soli.",
+      "Prelej do čistej nádoby. Povrch prikry fóliou priamo na dotyk, rýchlo schlaď a ulož do chladničky."
+    ],
+    "source": "SAVOR – vlastný odľahčený recept; fotografia: CNEcija12345 – Vanilla sauce; licencia CC BY-SA 4.0.",
+    "sourceUrl": "https://www.creationsbykara.com/vanilla-pudding-sauce/",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/3/30/Vanilla_sauce_dip.jpg",
+    "photo": "CNEcija12345 – Vanilla sauce",
+    "portionGrams": 30,
+    "batchWeight": 138.2,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
+    "nutritionExtras": {
+      "batchKcal": 81,
+      "batchProtein": 4.4,
+      "batchCarbs": 10.1,
+      "batchFat": 2,
+      "per30g": {
+        "kcal": 18,
+        "p": 1,
+        "c": 2.2,
+        "f": 0.4
+      },
+      "per15g": {
+        "kcal": 9,
+        "p": 0.5,
+        "c": 1.1,
+        "f": 0.2
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
+      "reviewFlags": [],
+      "perServing": {
+        "grams": 30,
+        "kcal": 18,
+        "p": 1,
+        "c": 2.2,
+        "f": 0.4
+      },
+      "per20g": {
+        "kcal": 12,
+        "p": 0.6,
+        "c": 1.5,
+        "f": 0.3
+      }
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "storage": "Pri ≤4 °C spotrebuj do 3 dní. Pred podávaním premiešaj; pri skladovaní sa môže vytvoriť jemná škrobová vrstva.",
+    "tips": "Používaj čistú lyžičku a skladuj v uzavretej nádobe pri teplote najviac 4 °C. Pri zmene vône, farby alebo tvorbe plynu omáčku vyhoď.",
+    "variations": "Hustotu uprav malým množstvom vody; dochucuj postupne, aby omáčka nebola presolená.",
+    "yieldCount": 138.2,
+    "yieldUnit": "g",
+    "testStatus": "untested",
+    "tryOnly": false,
+    "isPublic": true,
+    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Vanilla_sauce_dip.jpg",
+    "photoLicense": "CC BY-SA 4.0",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "photoStatus": "photo-licensed",
+    "photoUrl": "https://commons.wikimedia.org/wiki/File:Vanilla_sauce_dip.jpg"
+  },
+  {
+    "id": "savor-sauce-creamy-jalapeno",
+    "name": "Creamy Jalapeño Sauce – krémová jalapeño omáčka",
+    "kcal": 15,
+    "p": 2.3,
+    "c": 1.4,
+    "f": 0.1,
+    "time": 10,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sauces & Dressings",
+      "Meal Prep"
+    ],
+    "course": "Omáčka / dressing",
+    "desc": "Svieža krémová zelená omáčka s jalapeño a limetkou. Výborná na tacos, burgre, wrapy a kuracie mäso.",
+    "about": "Svieža krémová zelená omáčka s jalapeño a limetkou. Výborná na tacos, burgre, wrapy a kuracie mäso.",
+    "ingredients": [
+      [
+        "Skyr 0 %",
+        "100 g"
+      ],
+      [
+        "Jalapeño, bez semienok",
+        "18 g"
+      ],
+      [
+        "Limeta – šťava",
+        "12 g"
+      ],
+      [
+        "Koriander alebo petržlen",
+        "6 g"
+      ],
+      [
+        "Cesnak",
+        "1 g"
+      ],
+      [
+        "Voda",
+        "15 g"
+      ],
+      [
+        "Soľ",
+        "0.5 g"
+      ]
+    ],
+    "steps": [
+      "Jalapeño prekroj, odstráň semienka a bielu blanu, ak chceš miernejšiu pálivosť. Použi rukavice a po práci si umy ruky.",
+      "Do mixéra vlož skyr, jalapeño, limetkovú šťavu, bylinky a cesnak.",
+      "Rozmixuj do úplne hladkej, svetlozelenej omáčky.",
+      "Pridaj vodu po lyžičkách, kým dosiahneš konzistenciu vhodnú na polievanie alebo dip.",
+      "Ochutnaj, dosoľ a ihneď prelož do čistej uzatvárateľnej nádoby."
+    ],
+    "source": "SAVOR – vlastný odľahčený recept; vhodná fotografia s overenou licenciou zatiaľ nenájdená.",
+    "sourceUrl": "https://izekesillatok.hu/receptek/jalapeno-szosz",
+    "img": "",
+    "photo": null,
+    "portionGrams": 30,
+    "batchWeight": 152.5,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
+    "nutritionExtras": {
+      "batchKcal": 75,
+      "batchProtein": 11.5,
+      "batchCarbs": 7.1,
+      "batchFat": 0.3,
+      "per30g": {
+        "kcal": 15,
+        "p": 2.3,
+        "c": 1.4,
+        "f": 0.1
+      },
+      "per15g": {
+        "kcal": 7,
+        "p": 1.1,
+        "c": 0.7,
+        "f": 0
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
+      "reviewFlags": [],
+      "perServing": {
+        "grams": 30,
+        "kcal": 15,
+        "p": 2.3,
+        "c": 1.4,
+        "f": 0.1
+      },
+      "per20g": {
+        "kcal": 10,
+        "p": 1.5,
+        "c": 0.9,
+        "f": 0
+      }
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "storage": "Pri ≤4 °C spotrebuj do 2–3 dní. Obsahuje čerstvé chilli, bylinky a skyr; nepripravuj veľkú zásobu.",
+    "tips": "Používaj čistú lyžičku a skladuj v uzavretej nádobe pri teplote najviac 4 °C. Pri zmene vône, farby alebo tvorbe plynu omáčku vyhoď.",
+    "variations": "Hustotu uprav malým množstvom vody; dochucuj postupne, aby omáčka nebola presolená.",
+    "yieldCount": 152.5,
+    "yieldUnit": "g",
+    "testStatus": "untested",
+    "tryOnly": false,
+    "isPublic": true,
+    "photoSourceUrl": null,
+    "photoLicense": null,
+    "photoLicenseUrl": null,
+    "photoStatus": "pending"
+  },
+  {
+    "id": "savor-sauce-jalapeno-ranch",
+    "name": "Jalapeño Ranch – ľahký pikantný ranch dressing",
+    "kcal": 16,
+    "p": 2.5,
+    "c": 1.3,
+    "f": 0.1,
+    "time": 10,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sauces & Dressings",
+      "Meal Prep"
+    ],
+    "course": "Omáčka / dressing",
+    "desc": "Krémový ranch s kôprom, pažítkou, limetkou a jemnou pálivosťou jalapeño.",
+    "about": "Krémový ranch s kôprom, pažítkou, limetkou a jemnou pálivosťou jalapeño.",
+    "ingredients": [
+      [
+        "Skyr 0 %",
+        "90 g"
+      ],
+      [
+        "Biely grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "Jalapeño, bez semienok",
+        "12 g"
+      ],
+      [
+        "Limeta – šťava",
+        "8 g"
+      ],
+      [
+        "Pažítka",
+        "4 g"
+      ],
+      [
+        "Kôpor",
+        "3 g"
+      ],
+      [
+        "Cesnak",
+        "1 g"
+      ],
+      [
+        "Voda",
+        "12 g"
+      ],
+      [
+        "Soľ",
+        "0.5 g"
+      ]
+    ],
+    "steps": [
+      "Jalapeño zbav semienok a nakrájaj na menšie kúsky. Pri manipulácii sa nedotýkaj očí a umy si ruky.",
+      "Do mixéra vlož skyr, jogurt, jalapeño, limetkovú šťavu, pažítku, kôpor a cesnak.",
+      "Rozmixuj dohladka. Ak chceš rustikálnejšiu textúru, časť byliniek vmiešaj až na konci ručne.",
+      "Vodu pridávaj postupne, aby dressing zostal krémový, nie vodnatý.",
+      "Dochuť soľou, prelož do čistej nádoby a ihneď schlaď."
+    ],
+    "source": "SAVOR – vlastný odľahčený recept; vhodná fotografia s overenou licenciou zatiaľ nenájdená.",
+    "sourceUrl": "https://www.slenderkitchen.com/rice-bowl-sauces-to-make-your-bowls-even-better",
+    "img": "",
+    "photo": null,
+    "portionGrams": 30,
+    "batchWeight": 165.5,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
+    "nutritionExtras": {
+      "batchKcal": 87,
+      "batchProtein": 13.9,
+      "batchCarbs": 7.2,
+      "batchFat": 0.5,
+      "per30g": {
+        "kcal": 16,
+        "p": 2.5,
+        "c": 1.3,
+        "f": 0.1
+      },
+      "per15g": {
+        "kcal": 8,
+        "p": 1.3,
+        "c": 0.7,
+        "f": 0
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
+      "reviewFlags": [],
+      "perServing": {
+        "grams": 30,
+        "kcal": 16,
+        "p": 2.5,
+        "c": 1.3,
+        "f": 0.1
+      },
+      "per20g": {
+        "kcal": 11,
+        "p": 1.7,
+        "c": 0.9,
+        "f": 0.1
+      }
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "storage": "Pri ≤4 °C spotrebuj do 2–3 dní. Pre čerstvosť priprav radšej menšiu dávku; nemraz.",
+    "tips": "Používaj čistú lyžičku a skladuj v uzavretej nádobe pri teplote najviac 4 °C. Pri zmene vône, farby alebo tvorbe plynu omáčku vyhoď.",
+    "variations": "Hustotu uprav malým množstvom vody; dochucuj postupne, aby omáčka nebola presolená.",
+    "yieldCount": 165.5,
+    "yieldUnit": "g",
+    "testStatus": "untested",
+    "tryOnly": false,
+    "isPublic": true,
+    "photoSourceUrl": null,
+    "photoLicense": null,
+    "photoLicenseUrl": null,
+    "photoStatus": "pending"
   }
 ];
