@@ -646,6 +646,10 @@ body.cook-mode-open{overflow:hidden}
   50%{transform:translateY(-7px) rotate(1deg)}
 }
 @keyframes savor-orbit{to{transform:rotate(360deg)}}
+@keyframes savor-sticker-float{
+  0%,100%{transform:translateY(0) rotate(9deg)}
+  50%{transform:translateY(-5px) rotate(11deg)}
+}
 @keyframes savor-sparkle{
   0%,100%{opacity:.55;transform:scale(.88) rotate(-8deg)}
   50%{opacity:1;transform:scale(1.13) rotate(10deg)}
@@ -664,7 +668,7 @@ body.cook-mode-open{overflow:hidden}
 #home .hero-art-orbit-two{animation:savor-orbit 46s linear infinite reverse}
 #home .hero-art-spark{animation:savor-sparkle 3.8s ease-in-out infinite}
 #home .hero-art-spark-two{animation-delay:1.3s}
-#home .hero-art-sticker{animation:savor-float 7.5s ease-in-out infinite reverse}
+#home .hero-art-sticker{animation:savor-sticker-float 7.5s ease-in-out infinite}
 /* Soft editorial highlights and more tactile chips. */
 .home-discover-label{position:relative}
 .home-discover-label:after{
