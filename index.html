@@ -137,6 +137,38 @@ input,textarea,select{max-width:100%}
 .serving-control>span{width:100%}.serving-stepper span{width:auto}.serving-stepper strong{min-width:22px;text-align:center;font-size:16px;font-variant-numeric:tabular-nums}
 .serving-stepper .serving-btn{width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--paper);color:var(--ink);font-size:20px;line-height:1;display:inline-grid;place-items:center}
 .serving-stepper .serving-btn:disabled{opacity:.35;cursor:not-allowed!important}
+
+/* Refined Explore filters */
+.filter-panel{display:block;margin:0 22px 18px;padding:17px;background:rgba(255,253,249,.72);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow)}
+.filter-toolbar{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:15px}
+.filter-kicker{font-size:9px;letter-spacing:2px;color:var(--accent);font-weight:700}
+.filter-hint{margin:5px 0 0;color:var(--muted);font-size:12px}
+.filter-toolbar-actions{display:flex;align-items:center;gap:8px}
+.filter-sort{min-width:145px}
+.filter-reset{border:0;background:transparent;color:var(--accent);font-size:11px;text-decoration:underline;text-underline-offset:3px;padding:9px 3px}
+.filter-layout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.filter-group{min-width:0;border:1px solid var(--line);border-radius:14px;background:var(--paper);overflow:hidden}
+.filter-group summary{cursor:pointer;list-style:none;padding:13px 15px;font:17px Georgia,serif;display:flex;align-items:center;gap:10px}
+.filter-group summary::-webkit-details-marker{display:none}
+.filter-group summary:after{content:"＋";margin-left:auto;color:var(--muted);font:14px sans-serif}
+.filter-group[open] summary:after{content:"−"}
+.filter-group summary span{font:9px Inter,sans-serif;letter-spacing:1px;color:var(--accent)}
+.filter-controls{padding:0 13px 14px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.filter-field{min-width:0;display:flex;flex-direction:column;gap:6px;color:var(--muted);font-size:10px}
+.filter-field>span{display:flex;flex-direction:column;gap:3px}
+.filter-field b{font-size:11px;color:var(--ink);font-weight:600}
+.filter-field small{font-size:9px;line-height:1.35;color:var(--muted)}
+.filter-field .filterselect{width:100%;min-width:0}
+.ingredient-controls{grid-template-columns:1fr}
+.ingredient-field .ingredient-filter{width:100%;min-height:44px;font-size:12px}
+.active-filters{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.active-filter-chip{border:1px solid var(--line);border-radius:30px;background:#f4e9e3;color:var(--ink);padding:6px 10px;font-size:10px}
+.active-filter-chip span{color:var(--accent);font-weight:700;margin-left:6px}
+.filter-disclaimer{margin:11px 2px 0;line-height:1.45}
+.dark .filter-panel{background:rgba(55,48,42,.75)}
+.dark .filter-group{background:var(--paper)}
+.dark .active-filter-chip{background:#51403b;color:var(--ink)}
+@media(max-width:680px){.filter-panel{margin:0 15px 16px;padding:13px}.filter-toolbar{align-items:flex-start;flex-direction:column}.filter-toolbar-actions{width:100%;justify-content:space-between}.filter-sort{flex:1}.filter-layout{grid-template-columns:1fr}.filter-group summary{padding:12px}.filter-controls{padding:0 11px 12px}.filter-field .filterselect{font-size:11px}}
 </style>
 <!-- GitHub Pages deployment refresh 2026-12-10 10:31 UTC -->
 </head>
@@ -145,7 +177,57 @@ input,textarea,select{max-width:100%}
 <nav class="bottomnav"><div class="navinner"><button class="navbtn active" data-page="home"><span class="ico">⌂</span>Home</button><button class="navbtn" data-page="explore"><span class="ico">◫</span>Explore</button><button class="navbtn" data-page="search"><span class="ico">⌕</span>Search</button><button class="navbtn" data-page="planner"><span class="ico">▦</span>Planner</button><button class="navbtn" data-page="saved"><span class="ico">♡</span>Saved</button><button class="navbtn" data-page="assistant"><span class="ico">✧</span>Assistant</button><button class="navbtn" data-page="kitchen"><span class="ico">♧</span>My Kitchen</button></div></nav>
 <main>
 <section id="home" class="page active"><div class="hero"><div class="eyebrow">A LITTLE INSPIRATION FOR TODAY</div><h1>What are you<br>craving?</h1><label class="searchbox"><span>⌕</span><input id="homeSearch" placeholder="Something chocolatey, creamy…" autocomplete="off"></label></div><div class="chips" id="homeChips"><button class="chip active" data-filter="All">For You</button><button class="chip" data-filter="Light & Fresh">Light & Fresh</button><button class="chip" data-filter="High Protein">High Protein</button><button class="chip" data-filter="Sweet Treats">Sweet Treats</button><button class="chip" data-filter="Air Fryer">Air Fryer</button></div><div class="section"><div class="sectionhead"><h2>Picked for you</h2><button onclick="showPage('explore')">Explore all ↗</button></div><div class="grid" id="homeGrid"></div></div><div class="section"><div class="sectionhead"><h2>Something sweet</h2><button onclick="filterTo('Sweet Treats')">See more ↗</button></div><div class="grid" id="sweetGrid"></div></div><div class="footer">SAVOR · A personal recipe collection · 446 recipes</div></section>
-<section id="explore" class="page"><div class="pageintro"><div class="eyebrow">FIND YOUR NEXT FAVORITE</div><h1>Explore</h1><p class="muted">Od rýchlych jedál po malé sladké radosti.</p></div><div class="categorylist" id="categoryList"></div><div class="section"><div class="sectionhead"><h2>All recipes</h2><span class="muted" id="resultCount"></span></div></div><div class="filters"><input class="filterselect ingredient-filter" id="ingredientFilter" placeholder="Čo máš doma? (napr. tofu, cuketa)"><input class="filterselect ingredient-filter" id="excludeIngredientFilter" placeholder="Bez suroviny (napr. arašidy, huby)"><select class="filterselect" id="calFilter"><option value="all">Všetky kalórie</option><option value="200">Do 200 kcal</option><option value="300">Do 300 kcal</option><option value="400">Do 400 kcal</option><option value="500">Do 500 kcal</option></select><select class="filterselect" id="proteinFilter"><option value="all">Bielkoviny</option><option value="15">15 g+</option><option value="20">20 g+</option><option value="30">30 g+</option></select><select class="filterselect" id="carbFilter"><option value="all">Max. sacharidy</option><option value="20">Do 20 g</option><option value="30">Do 30 g</option><option value="40">Do 40 g</option><option value="50">Do 50 g</option></select><select class="filterselect" id="fatFilter"><option value="all">Max. tuky</option><option value="10">Do 10 g</option><option value="15">Do 15 g</option><option value="20">Do 20 g</option><option value="30">Do 30 g</option></select><select class="filterselect" id="timeFilter"><option value="all">Čas prípravy</option><option value="15">Do 15 min</option><option value="30">Do 30 min</option><option value="45">Do 45 min</option></select><select class="filterselect" id="courseFilter"><option value="all">Typ jedla</option><option value="Breakfast">Raňajky</option><option value="Main">Hlavné jedlo</option><option value="Lunch">Obed</option><option value="Snack">Snack</option><option value="Dessert">Dezert</option></select><select class="filterselect" id="flavorFilter"><option value="all">Sladké aj slané</option><option value="sweet">Sladké</option><option value="savory">Slané</option></select><select class="filterselect" id="difficultyFilter"><option value="all">Náročnosť</option><option value="Jednoduché">Jednoduché</option><option value="Stredné">Stredné</option><option value="Náročnejšie">Náročnejšie</option></select><select class="filterselect" id="methodFilter"><option value="all">Spôsob prípravy</option><option value="airfryer">Air fryer</option><option value="oven">Rúra</option><option value="pan">Panvica</option><option value="microwave">Mikrovlnka</option><option value="no-cook">Bez varenia</option></select><select class="filterselect" id="dietFilter"><option value="all">Stravovanie</option><option value="vegetarian">Vegetariánske</option><option value="vegan">Vegánske</option></select><select class="filterselect" id="proteinSourceFilter"><option value="all">Zdroj bielkovín</option><option value="plant">Rastlinný</option><option value="animal">Mäso a ryby</option><option value="dairy">Mliečne a vajcia</option></select><select class="filterselect" id="fiberFilter"><option value="all">Vláknina</option><option value="5">5 g+ / porcia</option><option value="8">8 g+ / porcia</option></select><select class="filterselect" id="servingFilter"><option value="all">Počet porcií</option><option value="single">Jedna porcia</option><option value="multi">Viac porcií</option></select><select class="filterselect" id="mealPrepFilter"><option value="all">Meal prep</option><option value="yes">Vhodné na prípravu vopred</option></select><p class="nutrition-missing" style="flex:1 1 100%">Vegetariánske a vegánske označenia sú automaticky kontrolované podľa názvov ingrediencií; pri spracovaných výrobkoch vždy over etiketu. Bezlepkové a bezlaktózové filtre pridáme až po overení surovín.</p></div><div class="section"><div class="grid" id="exploreGrid"></div></div></section>
+<section id="explore" class="page"><div class="pageintro"><div class="eyebrow">FIND YOUR NEXT FAVORITE</div><h1>Explore</h1><p class="muted">Od rýchlych jedál po malé sladké radosti.</p></div><div class="categorylist" id="categoryList"></div><div class="section"><div class="sectionhead"><h2>All recipes</h2><span class="muted" id="resultCount"></span></div></div><div class="filters filter-panel">
+ <div class="filter-toolbar">
+  <div><span class="filter-kicker">SAVOR FILTERS</span><p class="filter-hint" id="filterIntro">Nastav si, na čo máš chuť a čo máš doma.</p></div>
+  <div class="filter-toolbar-actions">
+   <select class="filterselect filter-sort" id="sortFilter" aria-label="Sort recipes">
+    <option value="recommended">Odporúčané</option><option value="calories">Najmenej kcal</option><option value="protein">Najviac bielkovín</option><option value="time">Najrýchlejšie</option><option value="newest">Najnovšie</option>
+   </select>
+   <button class="filter-reset" id="clearExploreFilters" type="button">Vymazať filtre</button>
+  </div>
+ </div>
+ <div class="filter-layout">
+  <details class="filter-group" open>
+   <summary><span>01</span> Výživa</summary>
+   <div class="filter-controls">
+    <label class="filter-field"><span>Kalórie / porcia</span><select class="filterselect" id="calFilter"><option value="all">Bez limitu</option><option value="200">Do 200 kcal</option><option value="300">Do 300 kcal</option><option value="400">Do 400 kcal</option><option value="500">Do 500 kcal</option></select></label>
+    <label class="filter-field"><span>Bielkoviny</span><select class="filterselect" id="proteinFilter"><option value="all">Bez minima</option><option value="15">15 g+</option><option value="20">20 g+</option><option value="30">30 g+</option></select></label>
+    <label class="filter-field"><span>Sacharidy</span><select class="filterselect" id="carbFilter"><option value="all">Bez limitu</option><option value="20">Do 20 g</option><option value="30">Do 30 g</option><option value="40">Do 40 g</option><option value="50">Do 50 g</option></select></label>
+    <label class="filter-field"><span>Tuky</span><select class="filterselect" id="fatFilter"><option value="all">Bez limitu</option><option value="10">Do 10 g</option><option value="15">Do 15 g</option><option value="20">Do 20 g</option><option value="30">Do 30 g</option></select></label>
+    <label class="filter-field"><span>Vláknina</span><select class="filterselect" id="fiberFilter"><option value="all">Bez minima</option><option value="5">5 g+ / porcia</option><option value="8">8 g+ / porcia</option></select></label>
+   </div>
+  </details>
+  <details class="filter-group" open>
+   <summary><span>02</span> Suroviny</summary>
+   <div class="filter-controls ingredient-controls">
+    <label class="filter-field ingredient-field"><span><b>Čo máš doma?</b><small>Recept musí obsahovať všetky zadané suroviny.</small></span><input class="filterselect ingredient-filter" id="ingredientFilter" placeholder="napr. tofu, cuketa, ryža"></label>
+    <label class="filter-field ingredient-field"><span><b>Čomu sa chceš vyhnúť?</b><small>Recepty s týmito surovinami skryjem.</small></span><input class="filterselect ingredient-filter" id="excludeIngredientFilter" placeholder="napr. arašidy, huby"></label>
+   </div>
+  </details>
+  <details class="filter-group">
+   <summary><span>03</span> Typ jedla</summary>
+   <div class="filter-controls">
+    <label class="filter-field"><span>Kategória</span><select class="filterselect" id="courseFilter"><option value="all">Všetky typy</option><option value="Breakfast">Raňajky</option><option value="Main">Hlavné jedlo</option><option value="Lunch">Obed</option><option value="Snack">Snack</option><option value="Dessert">Dezert</option></select></label>
+    <label class="filter-field"><span>Chuť</span><select class="filterselect" id="flavorFilter"><option value="all">Sladké aj slané</option><option value="sweet">Sladké</option><option value="savory">Slané</option></select></label>
+    <label class="filter-field"><span>Stravovanie</span><select class="filterselect" id="dietFilter"><option value="all">Všetky</option><option value="vegetarian">Vegetariánske</option><option value="vegan">Vegánske</option></select></label>
+    <label class="filter-field"><span>Zdroj bielkovín</span><select class="filterselect" id="proteinSourceFilter"><option value="all">Všetky zdroje</option><option value="plant">Rastlinný</option><option value="animal">Mäso a ryby</option><option value="dairy">Mliečne a vajcia</option></select></label>
+   </div>
+  </details>
+  <details class="filter-group">
+   <summary><span>04</span> Príprava a porcie</summary>
+   <div class="filter-controls">
+    <label class="filter-field"><span>Čas prípravy</span><select class="filterselect" id="timeFilter"><option value="all">Bez limitu</option><option value="15">Do 15 min</option><option value="30">Do 30 min</option><option value="45">Do 45 min</option></select></label>
+    <label class="filter-field"><span>Náročnosť</span><select class="filterselect" id="difficultyFilter"><option value="all">Všetky úrovne</option><option value="Jednoduché">Jednoduché</option><option value="Stredné">Stredné</option><option value="Náročnejšie">Náročnejšie</option></select></label>
+    <label class="filter-field"><span>Spôsob prípravy</span><select class="filterselect" id="methodFilter"><option value="all">Všetky spôsoby</option><option value="airfryer">Air fryer</option><option value="oven">Rúra</option><option value="pan">Panvica</option><option value="microwave">Mikrovlnka</option><option value="no-cook">Bez varenia</option></select></label>
+    <label class="filter-field"><span>Počet porcií</span><select class="filterselect" id="servingFilter"><option value="all">Všetky</option><option value="single">Jedna porcia</option><option value="multi">Viac porcií</option></select></label>
+    <label class="filter-field"><span>Meal prep</span><select class="filterselect" id="mealPrepFilter"><option value="all">Nezáleží</option><option value="yes">Vhodné na prípravu vopred</option></select></label>
+   </div>
+  </details>
+ </div>
+ <div class="active-filters" id="activeFilterChips" aria-live="polite"></div>
+ <p class="nutrition-missing filter-disclaimer" id="filterDisclaimer">Výživové filtre pracujú s uvedenými hodnotami na porciu. Pri vláknine sa zobrazia iba recepty s dostupným odhadom.</p>
+</div></section>
 <section id="search" class="page"><div class="pageintro"><div class="eyebrow">SEARCH YOUR CRAVING</div><h1>Find something delicious.</h1><p class="muted">Hľadaj podľa názvu, ingrediencie alebo nálady.</p><label class="searchbox"><span>⌕</span><input id="searchInput" placeholder="e.g. chocolate, tofu, cheesecake…"></label></div><div class="section"><div class="sectionhead"><h2>Results</h2><span class="muted" id="searchCount"></span></div><div class="grid" id="searchGrid"></div></div></section>
 <section id="saved" class="page"><div class="pageintro"><div class="eyebrow">YOUR PERSONAL COOKBOOK</div><h1>Saved</h1><p class="muted">Recepty, ku ktorým sa chceš vrátiť.</p></div><div class="chips"><button class="chip active" data-saved="favorites">Favorites</button><button class="chip" data-saved="try">Want to Try <span id="wantCount"></span></button><button class="chip" data-saved="ai">Na vyskúšanie</button><button class="chip" data-saved="mine">Moje recepty</button></div><p class="muted saved-storage-note">Want to Try a Favorites sa ukladajú v tomto prehliadači a zariadení; zatiaľ sa nesynchronizujú medzi rôznymi prehliadačmi.</p><div class="section"><div class="grid" id="savedGrid"></div><div id="savedEmpty" class="empty" hidden><h2>Zatiaľ je tu prázdno.</h2><p>Ulož si recept, ktorý ťa zaujal.</p></div></div></section>
 <section id="assistant" class="page"><div class="pageintro"><div class="eyebrow">YOUR PERSONAL COOKING COMPANION</div><h1>Ask SAVOR.</h1><p class="muted">Napíš, na čo máš chuť alebo čo máš v chladničke.</p></div><div class="helperbox"><div class="eyebrow">YOUR LITTLE KITCHEN COMPANION</div><h2>SAVOR Assistant</h2><p>Opýtaj sa, čo si pripraviť, alebo napíš, čo máš doma. Po pripojení bezpečného AI servera bude vedieť vytvárať aj nové recepty, ktoré najprv uloží do Na vyskúšanie.</p><p id="aiConnectionStatus" class="helper-note">AI server ešte nie je pripojený. Zatiaľ môžeš vyhľadávať v existujúcej knižnici. <a href="https://github.com/savor-recipes/savor-app/blob/main/AI_SETUP.md" target="_blank" rel="noopener">Návod na pripojenie AI</a></p><div class="assistant-prompts"><button type="button" class="chip" onclick="askSavor('Čo si mám dať na večeru?')">Čo na večeru?</button><button type="button" class="chip" onclick="askSavor('Chcem niečo sladké')">Niečo sladké</button><button type="button" class="chip" onclick="askSavor('Mám doma tofu a zeleninu')">Mám tofu a zeleninu</button></div><div id="helperConversation" class="assistant-conversation" aria-live="polite" style="display:flex;flex-direction:column;gap:10px;max-height:360px;overflow:auto;margin:16px 0"></div><form class="helperform" id="helperForm"><input id="helperInput" placeholder="Napíš, na čo máš chuť alebo čo máš doma…" autocomplete="off"><button class="action">Odoslať</button></form><div id="helperReply" class="assistant-reply" aria-live="polite">Ahoj! Pomôžem ti vybrať niečo dobré z receptov, ktoré už máme v SAVORe. ✨</div><div id="helperResults" class="helperresults"></div></div></section>
