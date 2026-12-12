@@ -918,6 +918,12 @@ body.cook-mode-open{overflow:hidden}
 
 
 
+/* Filtering should not replay entrance animations; keep image tiles dimensionally stable. */
+#exploreGrid>.recipe,#searchGrid>.recipe{animation:none!important}
+#exploreGrid .explore-photo-image,#searchGrid .photo{overflow:hidden;contain:layout paint}
+#exploreGrid .explore-photo-image{aspect-ratio:4/3.55}
+#exploreGrid .explore-photo-image img,#searchGrid .photo img{display:block;width:100%;height:100%;object-fit:cover}
+
 /* Homepage recipe density: keep this independent from Explore and other grids. */
 #home #homeGrid,#home #sweetGrid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:stretch}
 #home #homeGrid>.recipe,#home #sweetGrid>.recipe{width:auto!important;max-width:100%;min-width:0}
