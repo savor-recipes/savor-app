@@ -994,6 +994,18 @@ img,video,canvas,svg{max-width:100%}
   html{scroll-behavior:auto}
 }
 
+
+/* Explore grid density restore — keep cards compact on desktop and prevent oversized two-column layouts. */
+@media(min-width:700px){
+  #exploreGrid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:22px 17px!important}
+}
+@media(min-width:900px){
+  #exploreGrid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:23px 18px!important}
+}
+@media(min-width:1250px){
+  #exploreGrid{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:22px 16px!important}
+}
+
 </style>
 <!-- GitHub Pages deployment refresh 2026-12-10 10:31 UTC -->
 </head>
