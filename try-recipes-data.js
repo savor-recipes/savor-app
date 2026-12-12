@@ -3468,10 +3468,10 @@ window.SAVOR_TRY_RECIPES = [
   {
     "id": "greek-lemon-chicken-orzo-soup-savor",
     "name": "Greek Lemon Chicken Orzo Soup",
-    "kcal": 430,
-    "p": 39,
+    "kcal": 418,
+    "p": 38,
     "c": 45,
-    "f": 10.6,
+    "f": 9.5,
     "time": 40,
     "tag": "Stredomorská polievka",
     "cats": [
@@ -3534,10 +3534,6 @@ window.SAVOR_TRY_RECIPES = [
         "2 g"
       ],
       [
-        "Parmezán",
-        "3 g"
-      ],
-      [
         "Čerstvý kôpor",
         "3 g"
       ],
@@ -3568,7 +3564,7 @@ window.SAVOR_TRY_RECIPES = [
     "nutritionExtras": {
       "fiber": 2.8,
       "sugars": 4.4,
-      "saturatedFat": 2.3,
+      "saturatedFat": 2,
       "salt": 1.8,
       "status": "estimated",
       "coverage": 100,
@@ -3738,7 +3734,7 @@ window.SAVOR_TRY_RECIPES = [
     "method": [
       "soup"
     ],
-    "img": "https://static.wixstatic.com/media/1496b1_ca18b779b05f485fb2811006e4e7aebd~mv2.jpg/v1/fill/w_980%2Ch_1016%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/1496b1_ca18b779b05f485fb2811006e4e7aebd~mv2.jpg",
+    "img": "https://cdn-uploads.mealime.com/cdn-cgi/image/width%3D3840/uploads/recipe_variant/thumbnail/27983/presentation_4afa511c-a178-4128-917c-7e32e32a1ddc.jpeg",
     "desc": "Hustejšia toskánska polievka s cannellini fazuľou, orzom, špenátom, paradajkami, bylinkami a parmezánom.",
     "ingredients": [
       [
@@ -3758,7 +3754,7 @@ window.SAVOR_TRY_RECIPES = [
         "80 g"
       ],
       [
-        "Baby špenát",
+        "Kale, bez tvrdých stoniek",
         "40 g"
       ],
       [
@@ -3799,14 +3795,14 @@ window.SAVOR_TRY_RECIPES = [
       "V hrnci zohrej odvážený olivový olej. Pridaj cibuľu a mrkvu a restuj 3–4 minúty. Pridaj cesnak, rozmarín, oregano a chilli a krátko premiešaj.",
       "Prilej zeleninový vývar a paradajky. Priveď k miernemu varu a pridaj suché orzo. Varte podľa návodu približne 8–10 minút; často miešaj, aby sa cestovina neprichytila.",
       "Pridaj scedenú fazuľu. Približne tretinu fazule môžeš v hrnci roztlačiť zadnou stranou lyžice – vývar bude prirodzene hustejší a krémovejší bez smotany.",
-      "Vmiešaj špenát a var ešte 1–2 minúty, kým zvädne. Ak je polievka príliš hustá, pridaj 30–50 ml horúcej vody a krátko prehrej.",
+      "Vmiešaj kel a var ešte 1–2 minúty, kým zvädne. Ak je polievka príliš hustá, pridaj 30–50 ml horúcej vody a krátko prehrej.",
       "Vypni plameň, vmiešaj parmezán a dochuť čiernym korením. Soľ pridávaj až po ochutnaní, pretože vývar aj syr už môžu byť slané.",
       "Podávaj horúce s trochou čerstvého rozmarínu alebo petržlenovej vňate."
     ],
     "source": "SAVOR · jednoporcová adaptácia toskánskej fazuľovej polievky s orzom",
     "sourceUrl": "https://www.cocinadecoco.com/post/white-bean-orzo-spinach-soup",
-    "photo": "Cocina de Coco · skutočná fotografia polievky s bielou fazuľou, orzom a špenátom",
-    "photoSourceUrl": "https://www.cocinadecoco.com/post/white-bean-orzo-spinach-soup",
+    "photo": "Safeway / Mealime · fotografia paradajkovej polievky s bielou fazuľou, orzom a kelom",
+    "photoSourceUrl": "https://www.safeway.com/meal-plans-recipes/shop/tomato-white-bean-soup-orzo-kale-4",
     "photoLicense": null,
     "photoLicenseUrl": null,
     "photoStatus": "source-attributed-license-unverified",
