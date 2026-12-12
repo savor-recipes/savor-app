@@ -947,7 +947,7 @@ img,video,canvas,svg{max-width:100%}
 .planner-wrap{width:100%}
 .planner-days{grid-template-columns:repeat(7,minmax(0,1fr))}
 .planner-day{min-width:0;overflow-wrap:anywhere}
-#exploreGrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+@media(max-width:699px){#exploreGrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 #exploreGrid .recipe-compact{min-width:0;max-width:100%}
 #explore .filter-panel{min-width:0;max-width:calc(100% - 56px)}
 #explore .section:has(#exploreGrid){min-width:0}
@@ -1004,6 +1004,17 @@ img,video,canvas,svg{max-width:100%}
 }
 @media(min-width:1250px){
   #exploreGrid{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:22px 16px!important}
+}
+
+
+/* Canonical Explore grid breakpoints — overrides legacy layout rules intentionally. */
+#exploreGrid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:stretch}
+#exploreGrid>.recipe{width:auto!important;max-width:100%;min-width:0}
+@media(min-width:700px){
+  #exploreGrid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+}
+@media(min-width:1000px){
+  #exploreGrid{grid-template-columns:repeat(4,minmax(0,1fr))!important}
 }
 
 </style>
