@@ -917,6 +917,17 @@ body.cook-mode-open{overflow:hidden}
 }
 
 
+
+/* Homepage recipe density: keep this independent from Explore and other grids. */
+#home #homeGrid,#home #sweetGrid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:stretch}
+#home #homeGrid>.recipe,#home #sweetGrid>.recipe{width:auto!important;max-width:100%;min-width:0}
+@media(min-width:520px){
+  #home #homeGrid,#home #sweetGrid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+}
+@media(min-width:900px){
+  #home #homeGrid,#home #sweetGrid{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+}
+
 /* SAVOR responsive layout normalization — shared rules for phone, tablet and desktop. */
 html,body{width:100%;max-width:100%;min-width:0;overflow-x:clip}
 body{min-height:100vh}
