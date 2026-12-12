@@ -65974,5 +65974,1225 @@
     "portionServings": 2,
     "tryOnly": false,
     "isPublic": true
+  },
+  {
+    "id": "savor-sauce-honey-mustard-light",
+    "name": "Honey Mustard – ľahký medovo-horčicový dressing",
+    "kcal": 87,
+    "p": 5.6,
+    "c": 12.6,
+    "f": 1.6,
+    "time": 10,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sauces & Dressings",
+      "Meal Prep"
+    ],
+    "course": "Omáčka / dressing",
+    "desc": "Sladko-kyslý krémový dressing na šaláty, wrapy, kuracie mäso aj zeleninové hranolčeky.",
+    "about": "Sladko-kyslý krémový dressing na šaláty, wrapy, kuracie mäso aj zeleninové hranolčeky.",
+    "ingredients": [
+      [
+        "Dijonská horčica",
+        "42 g"
+      ],
+      [
+        "Skyr 0 %",
+        "35 g"
+      ],
+      [
+        "Med",
+        "10 g"
+      ],
+      [
+        "Jablčný ocot",
+        "25 g"
+      ],
+      [
+        "Voda",
+        "55 g"
+      ],
+      [
+        "Cesnakový prášok",
+        "0.5 g"
+      ],
+      [
+        "Čierne korenie",
+        "0.5 g"
+      ],
+      [
+        "Soľ",
+        "0.5 g"
+      ]
+    ],
+    "steps": [
+      "V malej miske rozmiešaj horčicu s medom, kým sa med úplne nespojí s horčicou.",
+      "Pridaj skyr a ocot a metličkou vyšľahaj do hladkej omáčky.",
+      "Po častiach zašľahaj studenú vodu, kým dosiahneš konzistenciu hustejšieho dressingu.",
+      "Dochuť cesnakovým práškom, korením a soľou. Ochutnaj a podľa potreby pridaj pár kvapiek octu.",
+      "Prelej do čistej uzatvárateľnej nádoby a ihneď vlož do chladničky. Pred použitím premiešaj."
+    ],
+    "source": "SAVOR – vlastný odľahčený recept; fotografia: Sweet Balance – honey mustard dressing photo",
+    "sourceUrl": "https://www.medlineplus.gov/recipes/honey-mustard-dressing/",
+    "img": "https://cdn-optimized.imweb.me/thumbnail/20241206/11ed1856d455a.jpg?w=750",
+    "photo": "Sweet Balance – honey mustard dressing photo",
+    "portionGrams": 30,
+    "batchWeight": 168.5,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
+    "nutritionExtras": {
+      "batchKcal": 87,
+      "batchProtein": 5.6,
+      "batchCarbs": 12.6,
+      "batchFat": 1.6,
+      "per30g": {
+        "kcal": 15,
+        "p": 1,
+        "c": 2.2,
+        "f": 0.3
+      },
+      "per15g": {
+        "kcal": 8,
+        "p": 0.5,
+        "c": 1.1,
+        "f": 0.1
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
+      "reviewFlags": []
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "storage": "Uchovávaj pri ≤4 °C a spotrebuj do 3 dní, pretože obsahuje skyr. Nemraz.",
+    "tips": "Používaj čistú lyžičku a skladuj v uzavretej nádobe pri teplote najviac 4 °C. Pri zmene vône, farby alebo tvorbe plynu omáčku vyhoď.",
+    "variations": "Hustotu uprav malým množstvom vody; dochucuj postupne, aby omáčka nebola presolená.",
+    "yieldCount": 168.5,
+    "yieldUnit": "g",
+    "testStatus": "untested",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-sauce-korean-sweet-spicy",
+    "name": "Korean Sweet-Spicy – kórejská sladko-pikantná omáčka",
+    "kcal": 102,
+    "p": 3.1,
+    "c": 19.5,
+    "f": 0.7,
+    "time": 10,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sauces & Dressings",
+      "Meal Prep"
+    ],
+    "course": "Omáčka / dressing",
+    "desc": "Umami, sladká a pikantná omáčka na ryžu, tofu, kuracie mäso, rezance aj pečenú zeleninu.",
+    "about": "Umami, sladká a pikantná omáčka na ryžu, tofu, kuracie mäso, rezance aj pečenú zeleninu.",
+    "ingredients": [
+      [
+        "Gochujang",
+        "25 g"
+      ],
+      [
+        "Sójová omáčka",
+        "20 g"
+      ],
+      [
+        "Ryžový ocot",
+        "45 g"
+      ],
+      [
+        "Med",
+        "7 g"
+      ],
+      [
+        "Voda",
+        "65 g"
+      ],
+      [
+        "Cesnak, najemno nastrúhaný",
+        "3 g"
+      ],
+      [
+        "Čerstvý zázvor",
+        "3 g"
+      ],
+      [
+        "Sladidlo",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Gochujang rozmiešaj s trochou vody na hladkú pastu.",
+      "Pridaj sójovú omáčku, ryžový ocot a med a dôkladne premiešaj.",
+      "Vmiešaj pretlačený cesnak, nastrúhaný zázvor a sladidlo.",
+      "Zvyšnou vodou uprav hustotu. Ak chceš lesklejšiu, hustejšiu glazúru, zmes 1–2 minúty jemne povar a potom rýchlo schlaď.",
+      "Naplň čistú nádobku, uzavri a skladuj v chladničke."
+    ],
+    "source": "SAVOR – vlastný odľahčený recept; fotografia: The Daily Meal – gochujang sauce photo",
+    "sourceUrl": "https://www.thedailymeal.com/1325050/gochujang-packed-sauce-add-spicy-tang-any-meal/",
+    "img": "https://www.thedailymeal.com/img/gallery/the-gochujang-packed-sauce-thatll-add-a-spicy-tang-to-any-meal/intro-1687897910.jpg",
+    "photo": "The Daily Meal – gochujang sauce photo",
+    "portionGrams": 30,
+    "batchWeight": 170,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
+    "nutritionExtras": {
+      "batchKcal": 102,
+      "batchProtein": 3.1,
+      "batchCarbs": 19.5,
+      "batchFat": 0.7,
+      "per30g": {
+        "kcal": 18,
+        "p": 0.5,
+        "c": 3.4,
+        "f": 0.1
+      },
+      "per15g": {
+        "kcal": 9,
+        "p": 0.3,
+        "c": 1.7,
+        "f": 0.1
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
+      "reviewFlags": []
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "storage": "Pri ≤4 °C spotrebuj do 4 dní. Na dlhšie skladovanie rozdeľ do malých porcií a zamraz; rozmrazuj v chladničke.",
+    "tips": "Používaj čistú lyžičku a skladuj v uzavretej nádobe pri teplote najviac 4 °C. Pri zmene vône, farby alebo tvorbe plynu omáčku vyhoď.",
+    "variations": "Hustotu uprav malým množstvom vody; dochucuj postupne, aby omáčka nebola presolená.",
+    "yieldCount": 170,
+    "yieldUnit": "g",
+    "testStatus": "untested",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-sauce-light-chimichurri",
+    "name": "Light Chimichurri – bylinková argentínska omáčka",
+    "kcal": 133,
+    "p": 1.6,
+    "c": 3.9,
+    "f": 12.4,
+    "time": 10,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sauces & Dressings",
+      "Meal Prep"
+    ],
+    "course": "Omáčka / dressing",
+    "desc": "Svieža, cesnaková bylinková omáčka na steak, kuracie mäso, zemiaky, ryby a strukoviny.",
+    "about": "Svieža, cesnaková bylinková omáčka na steak, kuracie mäso, zemiaky, ryby a strukoviny.",
+    "ingredients": [
+      [
+        "Petržlenová vňať",
+        "35 g"
+      ],
+      [
+        "Červený vínny ocot",
+        "30 g"
+      ],
+      [
+        "Olivový olej",
+        "12 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Sušené oregano",
+        "1 g"
+      ],
+      [
+        "Chilli vločky",
+        "0.5 g"
+      ],
+      [
+        "Soľ",
+        "1 g"
+      ],
+      [
+        "Voda",
+        "12 g"
+      ]
+    ],
+    "steps": [
+      "Petržlenovú vňať umy, dôkladne osuší a nasekaj veľmi najemno.",
+      "Cesnak nastrúhaj alebo pretlač. V miske ho spoj s octom, oreganom, chilli a soľou.",
+      "Vmiešaj petržlenovú vňať a olivový olej.",
+      "Pridaj vodu, premiešaj a nechaj 10–15 minút postáť, aby sa chute spojili.",
+      "Prelož do malej čistej nádoby. Pred každým použitím premiešaj; olej môže v chlade stuhnúť."
+    ],
+    "source": "SAVOR – vlastný odľahčený recept; fotografia: The Grounded Kitchen – chimichurri photo",
+    "sourceUrl": "https://www.cspi.org/recipe/chimichurri",
+    "img": "https://thegroundedkitchen.ca/cdn/shop/articles/classic-chimichurri-sauce_1dca81e8-b5cf-490e-8c05-72696feaef60.png?v=1776602958&width=1100",
+    "photo": "The Grounded Kitchen – chimichurri photo",
+    "portionGrams": 30,
+    "batchWeight": 94.5,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
+    "nutritionExtras": {
+      "batchKcal": 133,
+      "batchProtein": 1.6,
+      "batchCarbs": 3.9,
+      "batchFat": 12.4,
+      "per30g": {
+        "kcal": 42,
+        "p": 0.5,
+        "c": 1.2,
+        "f": 3.9
+      },
+      "per15g": {
+        "kcal": 21,
+        "p": 0.3,
+        "c": 0.6,
+        "f": 2
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
+      "reviewFlags": []
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "storage": "Pri ≤4 °C spotrebuj do 3 dní. Zvyšok možno zamraziť v malých dávkach. Neuchovávaj pri izbovej teplote.",
+    "tips": "Používaj čistú lyžičku a skladuj v uzavretej nádobe pri teplote najviac 4 °C. Pri zmene vône, farby alebo tvorbe plynu omáčku vyhoď.",
+    "variations": "Hustotu uprav malým množstvom vody; dochucuj postupne, aby omáčka nebola presolená.",
+    "yieldCount": 94.5,
+    "yieldUnit": "g",
+    "testStatus": "untested",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-sauce-ginger-sesame-light",
+    "name": "Ginger Sesame – zázvorovo-sezamový dressing",
+    "kcal": 126,
+    "p": 3.6,
+    "c": 8.7,
+    "f": 8.6,
+    "time": 10,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sauces & Dressings",
+      "Meal Prep"
+    ],
+    "course": "Omáčka / dressing",
+    "desc": "Ľahko orieškový, slano-kyslý dressing na ázijské šaláty, tofu, ryžu a rezance.",
+    "about": "Ľahko orieškový, slano-kyslý dressing na ázijské šaláty, tofu, ryžu a rezance.",
+    "ingredients": [
+      [
+        "Sójová omáčka",
+        "22 g"
+      ],
+      [
+        "Ryžový ocot",
+        "38 g"
+      ],
+      [
+        "Tahini",
+        "8 g"
+      ],
+      [
+        "Čerstvý zázvor",
+        "8 g"
+      ],
+      [
+        "Sezamový olej",
+        "3 g"
+      ],
+      [
+        "Med",
+        "5 g"
+      ],
+      [
+        "Voda",
+        "45 g"
+      ],
+      [
+        "Sezam",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Zázvor ošúp a nastrúhaj najemno.",
+      "V miske rozmiešaj tahini s ryžovým octom; najprv vznikne hustá pasta.",
+      "Postupne zašľahaj sójovú omáčku a vodu, aby sa tahini hladko rozriedilo.",
+      "Pridaj zázvor, med a sezamový olej. Premiešaj a podľa chuti uprav kyslosť alebo sladkosť.",
+      "Prelej do uzatvárateľnej nádoby. Pred použitím pretrep alebo premiešaj, pretože sezamová zložka sa môže oddeľovať."
+    ],
+    "source": "SAVOR – vlastný odľahčený recept; fotografia: SnapCalorie – ginger sesame dressing image",
+    "sourceUrl": "https://www.thekitchn.com/sesame-ginger-dressing-recipe-23765535",
+    "img": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/recipe_pics_v2/medium/ginger_sesame_dressing.jpg",
+    "photo": "SnapCalorie – ginger sesame dressing image",
+    "portionGrams": 30,
+    "batchWeight": 131,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
+    "nutritionExtras": {
+      "batchKcal": 126,
+      "batchProtein": 3.6,
+      "batchCarbs": 8.7,
+      "batchFat": 8.6,
+      "per30g": {
+        "kcal": 29,
+        "p": 0.8,
+        "c": 2,
+        "f": 2
+      },
+      "per15g": {
+        "kcal": 14,
+        "p": 0.4,
+        "c": 1,
+        "f": 1
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
+      "reviewFlags": []
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "storage": "Pri ≤4 °C spotrebuj do 4 dní, keďže obsahuje čerstvý zázvor a vodu. Nemraz kvôli možnej zmene emulzie.",
+    "tips": "Používaj čistú lyžičku a skladuj v uzavretej nádobe pri teplote najviac 4 °C. Pri zmene vône, farby alebo tvorbe plynu omáčku vyhoď.",
+    "variations": "Hustotu uprav malým množstvom vody; dochucuj postupne, aby omáčka nebola presolená.",
+    "yieldCount": 131,
+    "yieldUnit": "g",
+    "testStatus": "untested",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-sauce-smoky-chipotle",
+    "name": "Smoky Chipotle – údená chipotle omáčka",
+    "kcal": 77,
+    "p": 3.1,
+    "c": 15.1,
+    "f": 1.5,
+    "time": 10,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sauces & Dressings",
+      "Meal Prep"
+    ],
+    "course": "Omáčka / dressing",
+    "desc": "Údená, jemne pikantná omáčka na burgre, wrapy, pečené zemiaky, mäso a fazuľu.",
+    "about": "Údená, jemne pikantná omáčka na burgre, wrapy, pečené zemiaky, mäso a fazuľu.",
+    "ingredients": [
+      [
+        "Pečená červená paprika, odkvapkaná",
+        "90 g"
+      ],
+      [
+        "Paradajkový pretlak",
+        "18 g"
+      ],
+      [
+        "Chipotle v adobo omáčke",
+        "8 g"
+      ],
+      [
+        "Jablčný ocot",
+        "18 g"
+      ],
+      [
+        "Limeta – šťava",
+        "12 g"
+      ],
+      [
+        "Cesnak",
+        "2 g"
+      ],
+      [
+        "Rímska rasca",
+        "0.5 g"
+      ],
+      [
+        "Voda",
+        "25 g"
+      ]
+    ],
+    "steps": [
+      "Pečenú papriku nechaj dobre odkvapkať a nakrájaj na menšie kúsky.",
+      "Vlož ju do mixéra spolu s paradajkovým pretlakom, chipotle, octom, limetkovou šťavou a cesnakom.",
+      "Pridaj rascu a vodu. Rozmixuj do hladkej, hustej omáčky.",
+      "Pre výraznejšiu chuť prelej omáčku do malého hrnca a 3–4 minúty mierne povar za občasného miešania.",
+      "Rýchlo schlaď v plytkej nádobe, prelož do čistého pohára a ulož do chladničky."
+    ],
+    "source": "SAVOR – vlastný odľahčený recept; fotografia: My Recipe Time – chipotle adobo sauce photo",
+    "sourceUrl": "https://www.myrecipetime.com/adobo-sauce-recipe/",
+    "img": "https://myrecipetime.com/wp-content/uploads/2025/06/adobo_sauce_chipotle_lymoaa.webp",
+    "photo": "My Recipe Time – chipotle adobo sauce photo",
+    "portionGrams": 30,
+    "batchWeight": 173.5,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
+    "nutritionExtras": {
+      "batchKcal": 77,
+      "batchProtein": 3.1,
+      "batchCarbs": 15.1,
+      "batchFat": 1.5,
+      "per30g": {
+        "kcal": 13,
+        "p": 0.5,
+        "c": 2.6,
+        "f": 0.3
+      },
+      "per15g": {
+        "kcal": 7,
+        "p": 0.3,
+        "c": 1.3,
+        "f": 0.1
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
+      "reviewFlags": []
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "storage": "Po tepelnej úprave a rýchlom schladení skladuj pri ≤4 °C najviac 4 dni. Časť zamraz v malých porciách.",
+    "tips": "Používaj čistú lyžičku a skladuj v uzavretej nádobe pri teplote najviac 4 °C. Pri zmene vône, farby alebo tvorbe plynu omáčku vyhoď.",
+    "variations": "Hustotu uprav malým množstvom vody; dochucuj postupne, aby omáčka nebola presolená.",
+    "yieldCount": 173.5,
+    "yieldUnit": "g",
+    "testStatus": "untested",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-sauce-green-goddess-light",
+    "name": "Green Goddess – ľahký bylinkový dressing",
+    "kcal": 82,
+    "p": 12.3,
+    "c": 7.3,
+    "f": 0.7,
+    "time": 10,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sauces & Dressings",
+      "Meal Prep"
+    ],
+    "course": "Omáčka / dressing",
+    "desc": "Svieži krémový dressing s bylinkami, vhodný na šaláty, zeleninu, zemiaky a kuracie mäso.",
+    "about": "Svieži krémový dressing s bylinkami, vhodný na šaláty, zeleninu, zemiaky a kuracie mäso.",
+    "ingredients": [
+      [
+        "Skyr 0 %",
+        "100 g"
+      ],
+      [
+        "Petržlenová vňať",
+        "12 g"
+      ],
+      [
+        "Pažítka",
+        "8 g"
+      ],
+      [
+        "Kôpor",
+        "5 g"
+      ],
+      [
+        "Citrónová šťava",
+        "12 g"
+      ],
+      [
+        "Dijonská horčica",
+        "8 g"
+      ],
+      [
+        "Voda",
+        "25 g"
+      ],
+      [
+        "Cesnak",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Bylinky umy a dôkladne osuší, aby dressing nebol zbytočne vodnatý.",
+      "Do mixéra daj skyr, petržlen, pažítku, kôpor, citrónovú šťavu a horčicu.",
+      "Pridaj cesnak a časť vody. Rozmixuj do hladkej svetlozelenej omáčky.",
+      "Podľa potreby pridaj zvyšnú vodu. Ochutnaj a dolaď citrónom, soľou a korením.",
+      "Ulož do čistej uzatvárateľnej nádoby a ihneď schlaď."
+    ],
+    "source": "SAVOR – vlastný odľahčený recept; fotografia: Tasty Gusto – green goddess dressing photo",
+    "sourceUrl": "https://tastygusto.com/recipes/green-goddess-dressing",
+    "img": "https://tastygusto.com/assets/images/1745511704206-shhtxuvl.webp",
+    "photo": "Tasty Gusto – green goddess dressing photo",
+    "portionGrams": 30,
+    "batchWeight": 171,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
+    "nutritionExtras": {
+      "batchKcal": 82,
+      "batchProtein": 12.3,
+      "batchCarbs": 7.3,
+      "batchFat": 0.7,
+      "per30g": {
+        "kcal": 14,
+        "p": 2.2,
+        "c": 1.3,
+        "f": 0.1
+      },
+      "per15g": {
+        "kcal": 7,
+        "p": 1.1,
+        "c": 0.6,
+        "f": 0.1
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
+      "reviewFlags": []
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "storage": "Pri ≤4 °C spotrebuj do 3 dní. Obsahuje čerstvé bylinky a skyr; nemraz, textúra sa môže po rozmrazení zmeniť.",
+    "tips": "Používaj čistú lyžičku a skladuj v uzavretej nádobe pri teplote najviac 4 °C. Pri zmene vône, farby alebo tvorbe plynu omáčku vyhoď.",
+    "variations": "Hustotu uprav malým množstvom vody; dochucuj postupne, aby omáčka nebola presolená.",
+    "yieldCount": 171,
+    "yieldUnit": "g",
+    "testStatus": "untested",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-sauce-dark-chocolate-light",
+    "name": "Dark Chocolate Sauce – ľahká kakaová omáčka",
+    "kcal": 69,
+    "p": 4.4,
+    "c": 12,
+    "f": 2.5,
+    "time": 10,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sauces & Dressings",
+      "Meal Prep"
+    ],
+    "course": "Omáčka / dressing",
+    "desc": "Hladká intenzívna kakaová omáčka na palacinky, lievance, ovocie, jogurtové misky a dezerty.",
+    "about": "Hladká intenzívna kakaová omáčka na palacinky, lievance, ovocie, jogurtové misky a dezerty.",
+    "ingredients": [
+      [
+        "Nesladené kakao",
+        "10 g"
+      ],
+      [
+        "Polotučné mlieko",
+        "70 g"
+      ],
+      [
+        "Voda",
+        "35 g"
+      ],
+      [
+        "Kukuričný škrob",
+        "3 g"
+      ],
+      [
+        "Sladidlo",
+        "2 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "1 g"
+      ],
+      [
+        "Soľ",
+        "0.2 g"
+      ]
+    ],
+    "steps": [
+      "V malom hrnci nasucho premiešaj kakao, kukuričný škrob a sladidlo, aby v zmesi nezostali hrudky.",
+      "Prilej studené mlieko a vodu po častiach a metličkou rozmiešaj dohladka.",
+      "Zahrievaj na miernom ohni za stáleho miešania, kým omáčka nezačne jemne hustnúť; po zhustnutí ju ešte krátko povar.",
+      "Odstav, vmiešaj vanilku a štipku soli. Ak je príliš hustá, pridaj lyžičku vody.",
+      "Prelej do čistej nádoby, nechaj rýchlo vychladnúť a ulož do chladničky. Po vychladení ešte zhustne."
+    ],
+    "source": "SAVOR – vlastný odľahčený recept; fotografia: Detik Food – chocolate sauce photo",
+    "sourceUrl": "https://food.detik.com/cooking-tips/d-3350595/ini-cara-mudah-bikin-saus-cokelat-yang-legit-enak",
+    "img": "https://awsimages.detik.net.id/community/media/visual/2016/11/21/2e331dee-3e0e-47ae-b0a1-b81077a0729c.jpg?w=1200",
+    "photo": "Detik Food – chocolate sauce photo",
+    "portionGrams": 30,
+    "batchWeight": 121.2,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
+    "nutritionExtras": {
+      "batchKcal": 69,
+      "batchProtein": 4.4,
+      "batchCarbs": 12,
+      "batchFat": 2.5,
+      "per30g": {
+        "kcal": 17,
+        "p": 1.1,
+        "c": 3,
+        "f": 0.6
+      },
+      "per15g": {
+        "kcal": 9,
+        "p": 0.5,
+        "c": 1.5,
+        "f": 0.3
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
+      "reviewFlags": []
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "storage": "Pri ≤4 °C spotrebuj do 3 dní. Pred použitím premiešaj; znovu zohrievaj len potrebnú porciu.",
+    "tips": "Používaj čistú lyžičku a skladuj v uzavretej nádobe pri teplote najviac 4 °C. Pri zmene vône, farby alebo tvorbe plynu omáčku vyhoď.",
+    "variations": "Hustotu uprav malým množstvom vody; dochucuj postupne, aby omáčka nebola presolená.",
+    "yieldCount": 121.2,
+    "yieldUnit": "g",
+    "testStatus": "untested",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-sauce-berry-coulis-light",
+    "name": "Berry Coulis – malinovo-lesná ovocná omáčka",
+    "kcal": 74,
+    "p": 1.4,
+    "c": 16.7,
+    "f": 0.5,
+    "time": 10,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sauces & Dressings",
+      "Meal Prep"
+    ],
+    "course": "Omáčka / dressing",
+    "desc": "Jemná ovocná omáčka bez pridaného cukru na tvaroh, skyr, kaše, palacinky a dezerty.",
+    "about": "Jemná ovocná omáčka bez pridaného cukru na tvaroh, skyr, kaše, palacinky a dezerty.",
+    "ingredients": [
+      [
+        "Mrazené lesné ovocie",
+        "160 g"
+      ],
+      [
+        "Citrónová šťava",
+        "8 g"
+      ],
+      [
+        "Sladidlo",
+        "2 g"
+      ],
+      [
+        "Voda",
+        "15 g"
+      ]
+    ],
+    "steps": [
+      "Mrazené ovocie vlož do malého hrnca spolu s vodou a citrónovou šťavou.",
+      "Na miernom ohni zahrievaj 6–8 minút, kým ovocie zmäkne a pustí šťavu. Občas premiešaj.",
+      "Odstav a rozmixuj ponorným mixérom dohladka.",
+      "Ak chceš úplne hladké coulis, prepasíruj ho cez jemné sitko, aby si odstránila semienka.",
+      "Podľa kyslosti ovocia pridaj sladidlo. Rýchlo schlaď a ulož do čistej nádoby."
+    ],
+    "source": "SAVOR – vlastný odľahčený recept; fotografia: Tesco Recipes – berry coulis photo",
+    "sourceUrl": "https://www.tesco.com/recipes/en-GB/recipe/best-ever-berry-coulis",
+    "img": "https://www.tesco.com/recipes/en-GB/recipe/best-ever-berry-coulis",
+    "photo": "Tesco Recipes – berry coulis photo",
+    "portionGrams": 30,
+    "batchWeight": 185,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
+    "nutritionExtras": {
+      "batchKcal": 74,
+      "batchProtein": 1.4,
+      "batchCarbs": 16.7,
+      "batchFat": 0.5,
+      "per30g": {
+        "kcal": 12,
+        "p": 0.2,
+        "c": 2.7,
+        "f": 0.1
+      },
+      "per15g": {
+        "kcal": 6,
+        "p": 0.1,
+        "c": 1.4,
+        "f": 0
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
+      "reviewFlags": []
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "storage": "Pri ≤4 °C spotrebuj do 3 dní. Na dlhšie skladovanie rozdeľ do formičiek a zamraz; po rozmrazení premiešaj.",
+    "tips": "Používaj čistú lyžičku a skladuj v uzavretej nádobe pri teplote najviac 4 °C. Pri zmene vône, farby alebo tvorbe plynu omáčku vyhoď.",
+    "variations": "Hustotu uprav malým množstvom vody; dochucuj postupne, aby omáčka nebola presolená.",
+    "yieldCount": 185,
+    "yieldUnit": "g",
+    "testStatus": "untested",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-sauce-apple-cinnamon",
+    "name": "Apple Cinnamon – jablkovo-škoricová omáčka",
+    "kcal": 100,
+    "p": 0.7,
+    "c": 26,
+    "f": 0.5,
+    "time": 10,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sauces & Dressings",
+      "Meal Prep"
+    ],
+    "course": "Omáčka / dressing",
+    "desc": "Jemná jablková omáčka so škoricou a vanilkou, vhodná do kaší, na lievance aj k pečenému mäsu.",
+    "about": "Jemná jablková omáčka so škoricou a vanilkou, vhodná do kaší, na lievance aj k pečenému mäsu.",
+    "ingredients": [
+      [
+        "Jablko, očistené a nakrájané",
+        "180 g"
+      ],
+      [
+        "Voda",
+        "35 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 g"
+      ],
+      [
+        "Škorica",
+        "0.5 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "1 g"
+      ],
+      [
+        "Sladidlo",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Jablko ošúp, odstráň jadrovník a nakrájaj na malé kocky.",
+      "Vlož ho do hrnca s vodou a citrónovou šťavou. Prikry a na miernom ohni var 8–12 minút, kým úplne nezmäkne.",
+      "Pridaj škoricu a vanilku. Jablká roztlač vidličkou alebo rozmixuj podľa toho, či chceš hladkú alebo rustikálnu omáčku.",
+      "Ochutnaj a podľa sladkosti jablka pridaj sladidlo. Ak je zmes príliš riedka, krátko ju povar bez pokrievky.",
+      "Prelož do čistej nádoby, rýchlo schlaď a ulož do chladničky."
+    ],
+    "source": "SAVOR – vlastný odľahčený recept; fotografia: The Nutr – applesauce photo",
+    "sourceUrl": "https://www.kingarthurbaking.com/recipes/cinnamon-applesauce-recipe",
+    "img": "https://thenutr.com/cdn/shop/articles/Applesauce_1500x_92b44a35-10a4-42ba-8de5-967678e8cb98.jpg?v=1767036052&width=900",
+    "photo": "The Nutr – applesauce photo",
+    "portionGrams": 30,
+    "batchWeight": 222.5,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
+    "nutritionExtras": {
+      "batchKcal": 100,
+      "batchProtein": 0.7,
+      "batchCarbs": 26,
+      "batchFat": 0.5,
+      "per30g": {
+        "kcal": 13,
+        "p": 0.1,
+        "c": 3.5,
+        "f": 0.1
+      },
+      "per15g": {
+        "kcal": 7,
+        "p": 0,
+        "c": 1.8,
+        "f": 0
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
+      "reviewFlags": []
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "storage": "Pri ≤4 °C spotrebuj do 3–4 dní. Zamrazenie v malých dávkach je vhodné; po rozmrazení premiešaj.",
+    "tips": "Používaj čistú lyžičku a skladuj v uzavretej nádobe pri teplote najviac 4 °C. Pri zmene vône, farby alebo tvorbe plynu omáčku vyhoď.",
+    "variations": "Hustotu uprav malým množstvom vody; dochucuj postupne, aby omáčka nebola presolená.",
+    "yieldCount": 222.5,
+    "yieldUnit": "g",
+    "testStatus": "untested",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-sauce-vanilla-pudding-light",
+    "name": "Vanilla Pudding Sauce – ľahká vanilková pudingová omáčka",
+    "kcal": 81,
+    "p": 4.4,
+    "c": 10.1,
+    "f": 2,
+    "time": 10,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sauces & Dressings",
+      "Meal Prep"
+    ],
+    "course": "Omáčka / dressing",
+    "desc": "Jemná vanilková omáčka na ovocie, palacinky, lievance, kaše a teplé dezerty.",
+    "about": "Jemná vanilková omáčka na ovocie, palacinky, lievance, kaše a teplé dezerty.",
+    "ingredients": [
+      [
+        "Polotučné mlieko",
+        "130 g"
+      ],
+      [
+        "Kukuričný škrob",
+        "4 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "2 g"
+      ],
+      [
+        "Sladidlo",
+        "2 g"
+      ],
+      [
+        "Soľ",
+        "0.2 g"
+      ]
+    ],
+    "steps": [
+      "V hrnci rozmiešaj kukuričný škrob s približne 30 g studeného mlieka na hladkú kašičku.",
+      "Prilej zvyšné mlieko a metličkou dôkladne premiešaj.",
+      "Zahrievaj na miernom ohni za stáleho miešania, kým omáčka nezhustne do konzistencie riedkeho pudingu.",
+      "Odstav, vmiešaj vanilku, sladidlo a štipku soli.",
+      "Prelej do čistej nádoby. Povrch prikry fóliou priamo na dotyk, rýchlo schlaď a ulož do chladničky."
+    ],
+    "source": "SAVOR – vlastný odľahčený recept; fotografia: ZauberTopf – vanilla pudding photo",
+    "sourceUrl": "https://www.creationsbykara.com/vanilla-pudding-sauce/",
+    "img": "https://www.zaubertopf-club.de/files/styles/mainimage_share/public/images/recipes/2025/11/vanilleglueck_-_cremiger_pudding_thermomix.jpg?itok=pFMkdYqQ",
+    "photo": "ZauberTopf – vanilla pudding photo",
+    "portionGrams": 30,
+    "batchWeight": 138.2,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
+    "nutritionExtras": {
+      "batchKcal": 81,
+      "batchProtein": 4.4,
+      "batchCarbs": 10.1,
+      "batchFat": 2,
+      "per30g": {
+        "kcal": 18,
+        "p": 1,
+        "c": 2.2,
+        "f": 0.4
+      },
+      "per15g": {
+        "kcal": 9,
+        "p": 0.5,
+        "c": 1.1,
+        "f": 0.2
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
+      "reviewFlags": []
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "storage": "Pri ≤4 °C spotrebuj do 3 dní. Pred podávaním premiešaj; pri skladovaní sa môže vytvoriť jemná škrobová vrstva.",
+    "tips": "Používaj čistú lyžičku a skladuj v uzavretej nádobe pri teplote najviac 4 °C. Pri zmene vône, farby alebo tvorbe plynu omáčku vyhoď.",
+    "variations": "Hustotu uprav malým množstvom vody; dochucuj postupne, aby omáčka nebola presolená.",
+    "yieldCount": 138.2,
+    "yieldUnit": "g",
+    "testStatus": "untested",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-sauce-creamy-jalapeno",
+    "name": "Creamy Jalapeño Sauce – krémová jalapeño omáčka",
+    "kcal": 75,
+    "p": 11.5,
+    "c": 7.1,
+    "f": 0.3,
+    "time": 10,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sauces & Dressings",
+      "Meal Prep"
+    ],
+    "course": "Omáčka / dressing",
+    "desc": "Svieža krémová zelená omáčka s jalapeño a limetkou. Výborná na tacos, burgre, wrapy a kuracie mäso.",
+    "about": "Svieža krémová zelená omáčka s jalapeño a limetkou. Výborná na tacos, burgre, wrapy a kuracie mäso.",
+    "ingredients": [
+      [
+        "Skyr 0 %",
+        "100 g"
+      ],
+      [
+        "Jalapeño, bez semienok",
+        "18 g"
+      ],
+      [
+        "Limeta – šťava",
+        "12 g"
+      ],
+      [
+        "Koriander alebo petržlen",
+        "6 g"
+      ],
+      [
+        "Cesnak",
+        "1 g"
+      ],
+      [
+        "Voda",
+        "15 g"
+      ],
+      [
+        "Soľ",
+        "0.5 g"
+      ]
+    ],
+    "steps": [
+      "Jalapeño prekroj, odstráň semienka a bielu blanu, ak chceš miernejšiu pálivosť. Použi rukavice a po práci si umy ruky.",
+      "Do mixéra vlož skyr, jalapeño, limetkovú šťavu, bylinky a cesnak.",
+      "Rozmixuj do úplne hladkej, svetlozelenej omáčky.",
+      "Pridaj vodu po lyžičkách, kým dosiahneš konzistenciu vhodnú na polievanie alebo dip.",
+      "Ochutnaj, dosoľ a ihneď prelož do čistej uzatvárateľnej nádoby."
+    ],
+    "source": "SAVOR – vlastný odľahčený recept; fotografia: Ízek és Illatok – jalapeño sauce photo",
+    "sourceUrl": "https://izekesillatok.hu/receptek/jalapeno-szosz",
+    "img": "https://izekesillatok.hu/uploads/recipe/58/jalapeno-szosz-fekvo-1200w.webp",
+    "photo": "Ízek és Illatok – jalapeño sauce photo",
+    "portionGrams": 30,
+    "batchWeight": 152.5,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
+    "nutritionExtras": {
+      "batchKcal": 75,
+      "batchProtein": 11.5,
+      "batchCarbs": 7.1,
+      "batchFat": 0.3,
+      "per30g": {
+        "kcal": 15,
+        "p": 2.3,
+        "c": 1.4,
+        "f": 0.1
+      },
+      "per15g": {
+        "kcal": 7,
+        "p": 1.1,
+        "c": 0.7,
+        "f": 0
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
+      "reviewFlags": []
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "storage": "Pri ≤4 °C spotrebuj do 2–3 dní. Obsahuje čerstvé chilli, bylinky a skyr; nepripravuj veľkú zásobu.",
+    "tips": "Používaj čistú lyžičku a skladuj v uzavretej nádobe pri teplote najviac 4 °C. Pri zmene vône, farby alebo tvorbe plynu omáčku vyhoď.",
+    "variations": "Hustotu uprav malým množstvom vody; dochucuj postupne, aby omáčka nebola presolená.",
+    "yieldCount": 152.5,
+    "yieldUnit": "g",
+    "testStatus": "untested",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "savor-sauce-jalapeno-ranch",
+    "name": "Jalapeño Ranch – ľahký pikantný ranch dressing",
+    "kcal": 87,
+    "p": 13.9,
+    "c": 7.2,
+    "f": 0.5,
+    "time": 10,
+    "tag": "Low Calorie",
+    "cats": [
+      "Sauces & Dressings",
+      "Meal Prep"
+    ],
+    "course": "Omáčka / dressing",
+    "desc": "Krémový ranch s kôprom, pažítkou, limetkou a jemnou pálivosťou jalapeño.",
+    "about": "Krémový ranch s kôprom, pažítkou, limetkou a jemnou pálivosťou jalapeño.",
+    "ingredients": [
+      [
+        "Skyr 0 %",
+        "90 g"
+      ],
+      [
+        "Biely grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "Jalapeño, bez semienok",
+        "12 g"
+      ],
+      [
+        "Limeta – šťava",
+        "8 g"
+      ],
+      [
+        "Pažítka",
+        "4 g"
+      ],
+      [
+        "Kôpor",
+        "3 g"
+      ],
+      [
+        "Cesnak",
+        "1 g"
+      ],
+      [
+        "Voda",
+        "12 g"
+      ],
+      [
+        "Soľ",
+        "0.5 g"
+      ]
+    ],
+    "steps": [
+      "Jalapeño zbav semienok a nakrájaj na menšie kúsky. Pri manipulácii sa nedotýkaj očí a umy si ruky.",
+      "Do mixéra vlož skyr, jogurt, jalapeño, limetkovú šťavu, pažítku, kôpor a cesnak.",
+      "Rozmixuj dohladka. Ak chceš rustikálnejšiu textúru, časť byliniek vmiešaj až na konci ručne.",
+      "Vodu pridávaj postupne, aby dressing zostal krémový, nie vodnatý.",
+      "Dochuť soľou, prelož do čistej nádoby a ihneď schlaď."
+    ],
+    "source": "SAVOR – vlastný odľahčený recept; fotografia: Slender Kitchen – jalapeño ranch photo",
+    "sourceUrl": "https://www.slenderkitchen.com/rice-bowl-sauces-to-make-your-bowls-even-better",
+    "img": "https://www.slenderkitchen.com/sites/default/files/styles/featured_square_1440/public/recipe_images/jalapeno-ranch.jpg",
+    "photo": "Slender Kitchen – jalapeño ranch photo",
+    "portionGrams": 30,
+    "batchWeight": 165.5,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
+    "nutritionExtras": {
+      "batchKcal": 87,
+      "batchProtein": 13.9,
+      "batchCarbs": 7.2,
+      "batchFat": 0.5,
+      "per30g": {
+        "kcal": 16,
+        "p": 2.5,
+        "c": 1.3,
+        "f": 0.1
+      },
+      "per15g": {
+        "kcal": 8,
+        "p": 1.3,
+        "c": 0.7,
+        "f": 0
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
+      "reviewFlags": []
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "storage": "Pri ≤4 °C spotrebuj do 2–3 dní. Pre čerstvosť priprav radšej menšiu dávku; nemraz.",
+    "tips": "Používaj čistú lyžičku a skladuj v uzavretej nádobe pri teplote najviac 4 °C. Pri zmene vône, farby alebo tvorbe plynu omáčku vyhoď.",
+    "variations": "Hustotu uprav malým množstvom vody; dochucuj postupne, aby omáčka nebola presolená.",
+    "yieldCount": 165.5,
+    "yieldUnit": "g",
+    "testStatus": "untested",
+    "tryOnly": false,
+    "isPublic": true
   }
 ]
