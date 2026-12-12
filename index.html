@@ -759,6 +759,36 @@ body.cook-mode-open{overflow:hidden}
   }
 }
 
+
+/* Interactive mood picker — quick discovery shortcuts using existing recipe filters. */
+.mood-picker{margin:20px 22px 4px;padding:21px;border:1px solid #eadfd5;border-radius:22px;background:linear-gradient(125deg,rgba(255,253,249,.94),rgba(248,238,231,.78));box-shadow:0 10px 28px rgba(67,52,39,.045)}
+.mood-picker-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:15px}
+.mood-kicker{font-size:9px;letter-spacing:2px;color:#a47770}
+.mood-picker-heading h2{font:25px Georgia,serif;letter-spacing:-.4px;margin:6px 0}
+.mood-picker-heading p{font-size:11px;color:var(--muted);margin:0;line-height:1.5}
+.mood-spark{font-size:25px;color:#c18c83;animation:mood-sparkle 3.2s ease-in-out infinite}
+.mood-options{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+.mood-option{display:flex;align-items:center;gap:10px;min-width:0;text-align:left;border:1px solid rgba(220,205,192,.8);border-radius:15px;padding:12px 11px;background:rgba(255,255,255,.62);color:var(--ink);transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease,background .2s ease}
+.mood-option:hover{transform:translateY(-3px);border-color:#d6aaa2;box-shadow:0 8px 18px rgba(83,61,49,.08);background:var(--paper)}
+.mood-option:active{transform:scale(.975)}
+.mood-emoji{display:grid;place-items:center;flex:0 0 34px;width:34px;height:34px;border-radius:12px;font-size:17px}
+.mood-fresh .mood-emoji{background:#e8eee3;color:#71816c}
+.mood-cozy .mood-emoji{background:#f3e5df;color:#a47770}
+.mood-sweet .mood-emoji{background:#f6edcf;color:#a58b4f}
+.mood-protein .mood-emoji{background:#e8e4ef;color:#82749b}
+.mood-copy{display:flex;flex-direction:column;gap:3px;min-width:0}
+.mood-copy b{font:15px Georgia,serif;font-weight:400;line-height:1.1}
+.mood-copy small{font-size:9px;color:var(--muted);line-height:1.2}
+.mood-arrow{margin-left:auto;color:#a88b80;font-size:15px;transition:transform .2s}
+.mood-option:hover .mood-arrow{transform:translate(2px,-2px)}
+.dark .mood-picker{background:linear-gradient(125deg,#39312c,#40332f);border-color:var(--line)}
+.dark .mood-option{background:rgba(255,255,255,.035);border-color:var(--line);color:var(--ink)}
+.dark .mood-option:hover{background:#494039;border-color:#80645b}
+@keyframes mood-sparkle{0%,100%{transform:rotate(0) scale(1);opacity:.75}50%{transform:rotate(18deg) scale(1.12);opacity:1}}
+@media(max-width:760px){.mood-picker{margin:17px 15px 3px;padding:17px}.mood-options{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:380px){.mood-option{padding:10px 8px;gap:7px}.mood-emoji{flex-basis:30px;width:30px;height:30px}.mood-copy b{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.mood-spark{animation:none}.mood-option,.mood-arrow{transition:none}}
+
 </style>
 <!-- GitHub Pages deployment refresh 2026-12-10 10:31 UTC -->
 </head>
@@ -783,6 +813,15 @@ body.cook-mode-open{overflow:hidden}
 </div>
 <div class="home-discover-label"><span>FIND YOUR NEXT FAVOURITE</span><span>01 — EXPLORE</span></div>
 <div class="chips" id="homeChips"><button class="chip active" data-filter="All">For You</button><button class="chip" data-filter="Light & Fresh">Light & Fresh</button><button class="chip" data-filter="High Protein">High Protein</button><button class="chip" data-filter="Sweet Treats">Sweet Treats</button><button class="chip" data-filter="Air Fryer">Air Fryer</button></div>
+<section class="mood-picker" aria-labelledby="moodPickerTitle">
+  <div class="mood-picker-heading"><div><span class="mood-kicker">A LITTLE MOODBOARD</span><h2 id="moodPickerTitle">What sounds good right now?</h2><p id="moodPickerHint">Pick a mood and let SAVOR find your next bite.</p></div><span class="mood-spark" aria-hidden="true">✳</span></div>
+  <div class="mood-options">
+    <button class="mood-option mood-fresh" type="button" onclick="filterTo('Light & Fresh')"><span class="mood-emoji" aria-hidden="true">✿</span><span class="mood-copy"><b data-mood-en="Fresh & light" data-mood-sk="Ľahké a svieže">Fresh & light</b><small data-mood-en="Something bright" data-mood-sk="Niečo svieže">Something bright</small></span><span class="mood-arrow" aria-hidden="true">↗</span></button>
+    <button class="mood-option mood-cozy" type="button" onclick="filterTo('Everyday Food')"><span class="mood-emoji" aria-hidden="true">♡</span><span class="mood-copy"><b data-mood-en="Cozy comfort" data-mood-sk="Niečo útulné">Cozy comfort</b><small data-mood-en="A little comfort" data-mood-sk="Pre dobrú náladu">A little comfort</small></span><span class="mood-arrow" aria-hidden="true">↗</span></button>
+    <button class="mood-option mood-sweet" type="button" onclick="filterTo('Sweet Treats')"><span class="mood-emoji" aria-hidden="true">✧</span><span class="mood-copy"><b data-mood-en="Something sweet" data-mood-sk="Niečo sladké">Something sweet</b><small data-mood-en="A little treat" data-mood-sk="Malá sladká odmena">A little treat</small></span><span class="mood-arrow" aria-hidden="true">↗</span></button>
+    <button class="mood-option mood-protein" type="button" onclick="filterTo('High Protein')"><span class="mood-emoji" aria-hidden="true">↗</span><span class="mood-copy"><b data-mood-en="Protein boost" data-mood-sk="Viac bielkovín">Protein boost</b><small data-mood-en="Feel-good fuel" data-mood-sk="Výživné a sýte">Feel-good fuel</small></span><span class="mood-arrow" aria-hidden="true">↗</span></button>
+  </div>
+</section>
 <div class="section"><div class="sectionhead"><div><div class="section-kicker">A COLLECTION, JUST FOR YOU</div><h2>Picked for you</h2></div><button onclick="showPage('explore')">Explore all ↗</button></div><div class="grid" id="homeGrid"></div></div>
 <div class="section home-sweet-section"><div class="sectionhead"><div><div class="section-kicker">A LITTLE SOMETHING TO LOOK FORWARD TO</div><h2>Something sweet</h2></div><button onclick="filterTo('Sweet Treats')">See more ↗</button></div><div class="grid" id="sweetGrid"></div></div>
 <div class="footer">SAVOR · A personal recipe collection</div>
