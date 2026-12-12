@@ -862,8 +862,8 @@ body.cook-mode-open{overflow:hidden}
 #exploreGrid .recipe-compact .tag{margin-top:8px;padding:4px 8px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 #exploreGrid .recipe-compact .save{width:34px;height:34px}
 @media(max-width:520px){#exploreGrid{gap:16px 10px}#exploreGrid .recipe-compact .photo{aspect-ratio:4/4.12;border-radius:13px}#exploreGrid .recipe-compact h3{font-size:14px;min-height:2.4em}#exploreGrid .explore-card-meta{gap:3px}#exploreGrid .explore-card-meta b{font-size:10px}#exploreGrid .explore-card-meta small{font-size:8px}}
-@media(min-width:700px) and (max-width:999px){#exploreGrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:21px 15px}}
-@media(min-width:1000px){#exploreGrid{grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 16px}}
+@media(min-width:700px) and (max-width:999px){#exploreGrid{gap:21px 15px}}
+@media(min-width:1000px){#exploreGrid{gap:22px 16px}}
 
 /* SAVOR Explore visual rebuild — deliberately stronger than previous compact pass */
 #exploreGrid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:17px 12px!important;align-items:stretch}
@@ -882,9 +882,9 @@ body.cook-mode-open{overflow:hidden}
 #exploreGrid .recipe-compact .explore-card-meta b{overflow:hidden;color:var(--ink,#302923);font-size:11px;font-weight:650;line-height:1.1;text-overflow:ellipsis;white-space:nowrap}
 #exploreGrid .recipe-compact .explore-card-meta .metric-kcal b{font-size:14px}
 #exploreGrid .recipe-compact .explore-card-meta small{overflow:hidden;color:var(--muted,#85786f);font-size:8px;line-height:1.15;text-overflow:ellipsis;white-space:nowrap}
-@media(min-width:650px){#exploreGrid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:21px 16px!important}#exploreGrid .recipe-compact{padding:8px;border-radius:22px}#exploreGrid .recipe-compact .explore-photo-image{aspect-ratio:4/3.35}#exploreGrid .recipe-compact h3{font-size:16px}}
-@media(min-width:1050px){#exploreGrid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:23px 18px!important}}
-@media(min-width:1400px){#exploreGrid{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:22px 16px!important}}
+@media(min-width:650px){#exploreGrid{gap:21px 16px!important}#exploreGrid .recipe-compact{padding:8px;border-radius:22px}#exploreGrid .recipe-compact .explore-photo-image{aspect-ratio:4/3.35}#exploreGrid .recipe-compact h3{font-size:16px}}
+@media(min-width:1050px){#exploreGrid{gap:23px 18px!important}}
+@media(min-width:1400px){#exploreGrid{gap:22px 16px!important}}
 @media(max-width:380px){#exploreGrid{gap:13px 9px!important}#exploreGrid .recipe-compact{padding:5px;border-radius:16px}#exploreGrid .recipe-compact .explore-photo-image{border-radius:11px;aspect-ratio:4/3.45}#exploreGrid .recipe-compact h3{font-size:13px;margin-bottom:7px}#exploreGrid .recipe-compact .explore-card-meta b{font-size:10px}#exploreGrid .recipe-compact .explore-card-meta .metric-kcal b{font-size:13px}#exploreGrid .recipe-compact .explore-card-meta small{font-size:7px}}
 @media(hover:hover) and (pointer:fine){#exploreGrid .recipe-compact:hover{transform:translateY(-3px);border-color:rgba(176,132,119,.38);box-shadow:0 12px 28px rgba(72,53,42,.10)}#exploreGrid .recipe-compact:hover .explore-photo-image img{transform:scale(1.045)}}
 @media(prefers-reduced-motion:reduce){#exploreGrid .recipe-compact,#exploreGrid .recipe-compact .explore-photo-image img{transition:none!important}}
@@ -964,10 +964,8 @@ img,video,canvas,svg{max-width:100%}
   #home .hero{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);padding-inline:clamp(28px,4vw,48px)}
   #home .hero-art{width:min(100%,300px)}
   #categoryList{grid-template-columns:repeat(3,minmax(0,1fr))}
-  #exploreGrid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
 }
 @media(min-width:1200px){
-  #exploreGrid{grid-template-columns:repeat(4,minmax(0,1fr))!important}
   .categorylist{grid-template-columns:repeat(4,minmax(0,1fr))}
 }
 @media(max-width:699px){
@@ -995,30 +993,15 @@ img,video,canvas,svg{max-width:100%}
 }
 
 
-/* Explore grid density restore — keep cards compact on desktop and prevent oversized two-column layouts. */
-@media(min-width:700px){
-  #exploreGrid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:22px 17px!important}
-}
-@media(min-width:900px){
-  #exploreGrid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:23px 18px!important}
-}
-@media(min-width:1250px){
-  #exploreGrid{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:22px 16px!important}
-}
 
-
-/* Canonical Explore grid breakpoints — overrides legacy layout rules intentionally. */
-#exploreGrid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:stretch}
+/* Single source of truth for Explore columns: 2 / 3 / 4 at the agreed viewport widths. */
+#exploreGrid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:stretch;min-width:0}
 #exploreGrid>.recipe{width:auto!important;max-width:100%;min-width:0}
-@media(min-width:700px){
-  #exploreGrid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
-}
-@media(min-width:1000px){
-  #exploreGrid{grid-template-columns:repeat(4,minmax(0,1fr))!important}
-}
+@media(min-width:700px) and (max-width:999px){#exploreGrid{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media(min-width:1000px){#exploreGrid{grid-template-columns:repeat(4,minmax(0,1fr))!important}}
 
 </style>
-<!-- GitHub Pages deployment refresh 2026-12-10 10:31 UTC -->
+<!-- GitHub Pages deployment refresh 2026-12-12 Explore grid breakpoint normalization -->
 </head>
 <body><div class="app">
 <header class="top"><div><div class="brand">SAVOR</div><div class="tagline">RECIPES TO SAVOR</div></div><div class="top-actions"><button class="iconbtn" id="langBtn" aria-label="Change language">EN</button><button class="iconbtn" id="themeBtn" aria-label="Dark mode">☾</button><button class="iconbtn" id="profileBtn" aria-label="Profile">♡</button></div></header>
@@ -1125,7 +1108,7 @@ img,video,canvas,svg{max-width:100%}
 <script src="savor-config.js?v=20261210-1405"></script>
 <script src="recipes-data.js?v=20261212-0845"></script>
 <script src="try-recipes-data.js?v=20261212-1035"></script>
-<script src="savor-app.js?v=20261212-mobile-overflow-fix-1"></script>
+<script src="savor-app.js?v=20261212-explore-grid-breakpoints-final-1"></script>
 <script type="module" src="firebase-auth.js?v=20261210-1405"></script>
 <script>
 /* Emergency recovery is only for a failed app runtime; never duplicate an active feed request. */
@@ -1159,4 +1142,9 @@ img,video,canvas,svg{max-width:100%}
     console.error('SAVOR emergency recipe recovery failed:',error);
   }
 })();</script>
+
+<script>
+/* Runtime guard: keep Explore columns aligned with the published 2/3/4 breakpoint contract. */
+(()=>{const apply=()=>{const grid=document.getElementById('exploreGrid');if(!grid)return;const columns=window.innerWidth<700?2:window.innerWidth<1000?3:4;grid.style.setProperty('grid-template-columns',`repeat(${columns},minmax(0,1fr))`,'important')};document.addEventListener('DOMContentLoaded',apply);window.addEventListener('resize',apply,{passive:true});})();
+</script>
 </body></html>
