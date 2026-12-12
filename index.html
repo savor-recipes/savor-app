@@ -536,3 +536,234 @@ body.cook-mode-open{overflow:hidden}
   }
 })();</script>
 </body></html>
+
+
+/* SAVOR Explore editorial refresh — presentation only; existing filters and recipe behavior stay intact. */
+#explore .pageintro{
+  position:relative;
+  padding:42px 30px 25px;
+  overflow:hidden;
+}
+#explore .pageintro:after{
+  content:"";
+  position:absolute;
+  right:clamp(24px,8vw,110px);
+  top:42px;
+  width:82px;height:82px;
+  border:1px solid rgba(183,127,120,.2);
+  border-radius:50%;
+  box-shadow:0 0 0 13px rgba(232,201,199,.09),0 0 0 27px rgba(232,201,199,.055);
+  pointer-events:none;
+}
+#explore .pageintro .eyebrow{
+  display:flex;align-items:center;gap:9px;
+  color:#a57971;font-size:9px;letter-spacing:2.1px;font-weight:700;
+}
+#explore .pageintro .eyebrow:before{
+  content:"";width:7px;height:7px;border-radius:50%;background:#c78f87;
+  box-shadow:0 0 0 4px rgba(199,143,135,.13);
+}
+#explore .pageintro h1{
+  position:relative;z-index:1;
+  max-width:650px;margin:13px 0 9px;
+  font-size:clamp(46px,6vw,68px);line-height:1;letter-spacing:-2px;
+}
+#explore .pageintro .muted{max-width:510px;font:15px/1.65 Georgia,serif}
+#categoryList{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:11px;padding:0 28px;
+}
+#categoryList .category{
+  position:relative;isolation:isolate;overflow:hidden;
+  min-height:132px;padding:18px 17px 16px;
+  border:1px solid #e9ded4;border-radius:18px;
+  background:linear-gradient(145deg,#fffdf9 0%,#f8eee9 100%);
+  box-shadow:0 7px 22px rgba(67,52,39,.035);
+  text-align:left;align-items:flex-start;
+  transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease;
+}
+#categoryList .category:before{
+  content:"";position:absolute;z-index:-1;
+  width:88px;height:88px;right:-25px;top:-28px;border-radius:50%;
+  border:1px solid rgba(183,127,120,.18);
+  box-shadow:0 0 0 11px rgba(255,255,255,.17),0 0 0 23px rgba(183,127,120,.045);
+}
+#categoryList .category:after{
+  content:"↗";position:absolute;right:15px;bottom:13px;
+  color:#a77b72;font-size:14px;transition:transform .2s ease;
+}
+#categoryList .category b{
+  max-width:85%;font:21px/1.12 Georgia,serif;font-weight:400;
+  letter-spacing:-.25px;color:#49403a;
+}
+#categoryList .category span{
+  margin-top:17px;color:#9a8178;font-size:9px;
+  letter-spacing:1.15px;text-transform:uppercase;
+}
+#categoryList .category:nth-child(3n+2){background:linear-gradient(145deg,#fffdf9 0%,#f4f0e2 100%)}
+#categoryList .category:nth-child(3n){background:linear-gradient(145deg,#fffdf9 0%,#f4e8e5 100%)}
+#categoryList .category:active{transform:scale(.985)}
+#explore>.section:first-of-type{padding:34px 28px 13px}
+#explore>.section:first-of-type .sectionhead{align-items:baseline;margin:0}
+#explore>.section:first-of-type .sectionhead h2{
+  font-size:30px;letter-spacing:-.65px;
+}
+#explore #resultCount{
+  padding:6px 10px;border:1px solid var(--line);border-radius:999px;
+  background:var(--paper);font-size:10px;white-space:nowrap;
+}
+#explore .filter-panel{
+  margin:0 28px 23px;padding:19px;
+  border:1px solid #e8ded4;border-radius:21px;
+  background:rgba(255,253,249,.88);
+  box-shadow:0 12px 32px rgba(67,52,39,.045);
+}
+#explore .filter-toolbar{align-items:center;margin-bottom:17px}
+#explore .filter-kicker{font-size:9px;letter-spacing:2.1px}
+#explore .filter-hint{font:13px/1.45 Georgia,serif;margin-top:6px}
+#explore .filter-sort{
+  min-height:42px;min-width:155px;border-radius:12px;
+  font-size:11px;font-weight:600;
+}
+#explore .filter-reset{
+  min-height:40px;padding:8px 10px;border:1px solid var(--line);
+  border-radius:11px;text-decoration:none;background:var(--paper);
+  transition:background .18s,border-color .18s;
+}
+#explore .filter-reset:hover{background:#f5e9e4;border-color:#d9b8ae}
+#explore .filter-layout{gap:11px}
+#explore .filter-group{
+  border-radius:15px;border-color:#ebe2d9;
+  box-shadow:0 2px 8px rgba(67,52,39,.018);
+}
+#explore .filter-group summary{
+  min-height:48px;padding:13px 15px;
+  font-size:18px;transition:background .18s;
+}
+#explore .filter-group summary:hover{background:rgba(244,235,228,.48)}
+#explore .filter-group summary span{
+  display:grid;place-items:center;width:23px;height:23px;
+  border-radius:50%;background:#f4e9e4;color:#a57971;font-size:8px;
+}
+#explore .filter-controls{gap:11px;padding:2px 14px 15px}
+#explore .filter-field{gap:7px;font-size:10px}
+#explore .filter-field>span{min-height:25px;justify-content:flex-end}
+#explore .filter-field b{font-size:11px}
+#explore .filter-field .filterselect{
+  min-height:42px;border-radius:11px;padding:9px 10px;
+  background:#fbf8f2;font-size:11px;
+}
+#explore .ingredient-field>span{min-height:0;justify-content:flex-start}
+#explore .ingredient-field .ingredient-filter{
+  min-height:46px;padding:12px 13px;border-radius:12px;
+}
+#explore .active-filters{gap:7px;margin-top:14px}
+#explore .active-filter-chip{
+  padding:7px 11px;border-color:#e6d2cb;border-radius:999px;
+  background:#f6ebe6;color:#745b54;font-size:10px;
+}
+#explore .filter-disclaimer{
+  padding:10px 12px;border-radius:11px;
+  background:rgba(241,234,225,.55);font-size:10px;
+}
+#explore .section:has(#exploreGrid){padding:0 28px 34px}
+#exploreGrid{gap:28px 19px}
+#exploreGrid .recipe{min-width:0}
+#exploreGrid .photo{
+  aspect-ratio:4/4.75;border-radius:18px;
+  background:#eee5da;box-shadow:0 9px 24px rgba(67,52,39,.055);
+}
+#exploreGrid .photo img{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+#exploreGrid .recipe h3{
+  margin:12px 2px 7px;font-size:18px;line-height:1.22;
+  letter-spacing:-.25px;overflow-wrap:anywhere;
+}
+#exploreGrid .meta{gap:6px 9px;font-size:10px;line-height:1.45}
+#exploreGrid .tag{margin:9px 2px 0}
+#exploreGrid .save{width:39px;height:39px;right:11px;top:11px}
+#exploreLoadMore{
+  display:block;margin:4px auto 42px;min-width:210px;
+  padding:13px 22px;border-radius:999px;
+  border-color:#dfc9c0;background:var(--paper);
+  color:#89675f;font-size:11px;letter-spacing:.3px;
+}
+#exploreLoadMore:hover{background:#f5e9e4}
+.dark #explore .pageintro .eyebrow{color:#d5aaa2}
+.dark #explore .category{color:var(--ink)}
+.dark #categoryList .category{
+  background:linear-gradient(145deg,#403832 0%,#493a36 100%);
+  border-color:var(--line);box-shadow:0 8px 22px rgba(0,0,0,.12);
+}
+.dark #categoryList .category b{color:var(--ink)}
+.dark #categoryList .category span,#categoryList .category:after{color:#d0a49b}
+.dark #categoryList .category:before{border-color:rgba(212,161,154,.2)}
+.dark #explore .filter-panel{background:rgba(55,48,42,.88);border-color:var(--line)}
+.dark #explore .filter-group{border-color:var(--line)}
+.dark #explore .filter-field .filterselect{background:#302923;color:var(--ink)}
+.dark #explore .filter-group summary span{background:#51403b;color:#e0aaa1}
+.dark #explore .filter-disclaimer{background:rgba(74,63,54,.55)}
+.dark #explore .filter-reset{background:var(--paper);border-color:var(--line)}
+.dark #explore .filter-reset:hover,#explore .active-filter-chip{background:#51403b}
+.dark #explore .active-filter-chip{background:#51403b;color:var(--ink);border-color:#66534b}
+.dark #explore #resultCount{background:var(--paper);border-color:var(--line)}
+.dark #exploreLoadMore{background:var(--paper);color:var(--ink);border-color:var(--line)}
+@media(min-width:700px){
+  #categoryList{grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+  #categoryList .category{min-height:145px;padding:21px}
+  #explore .filter-layout{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #exploreGrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 22px}
+}
+@media(min-width:1000px){
+  #categoryList{grid-template-columns:repeat(4,minmax(0,1fr))}
+  #exploreGrid{grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 22px}
+}
+@media(max-width:680px){
+  #explore .pageintro{padding:29px 18px 19px}
+  #explore .pageintro:after{right:13px;top:30px;width:62px;height:62px;opacity:.65}
+  #explore .pageintro h1{font-size:48px;letter-spacing:-1.7px}
+  #explore .pageintro .muted{max-width:290px;font-size:14px}
+  #categoryList{padding:0 15px;gap:9px}
+  #categoryList .category{min-height:116px;padding:15px 13px;border-radius:16px}
+  #categoryList .category b{font-size:18px}
+  #categoryList .category span{font-size:8px;letter-spacing:.8px;margin-top:13px}
+  #categoryList .category:after{right:12px;bottom:10px}
+  #explore>.section:first-of-type{padding:28px 15px 12px}
+  #explore>.section:first-of-type .sectionhead h2{font-size:27px}
+  #explore .filter-panel{margin:0 15px 18px;padding:13px;border-radius:18px}
+  #explore .filter-toolbar{gap:10px}
+  #explore .filter-toolbar-actions{gap:7px}
+  #explore .filter-sort{min-width:0}
+  #explore .filter-reset{font-size:10px;white-space:nowrap}
+  #explore .filter-layout{grid-template-columns:1fr;gap:8px}
+  #explore .filter-controls{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;padding:1px 10px 12px}
+  #explore .ingredient-controls{grid-template-columns:1fr}
+  #explore .filter-field .filterselect{font-size:11px;min-height:42px}
+  #explore .filter-field>span{min-height:25px}
+  #explore .ingredient-field>span{min-height:0}
+  #explore .filter-group summary{min-height:46px;padding:11px 12px}
+  #explore .section:has(#exploreGrid){padding:0 15px 30px}
+  #exploreGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 11px}
+  #exploreGrid .photo{border-radius:15px;aspect-ratio:4/4.8}
+  #exploreGrid .recipe h3{font-size:15px;line-height:1.2;margin:10px 1px 6px}
+  #exploreGrid .meta{font-size:9px;gap:5px 7px}
+  #exploreGrid .tag{font-size:8px;padding:5px 8px}
+  #exploreGrid .save{width:35px;height:35px;right:8px;top:8px}
+}
+@media(max-width:360px){
+  #categoryList .category{min-height:108px;padding:13px 11px}
+  #categoryList .category b{font-size:16px}
+  #explore .filter-controls{grid-template-columns:1fr}
+  #explore .filter-field>span{min-height:0}
+  #exploreGrid .recipe h3{font-size:14px}
+}
+@media(hover:hover){
+  #categoryList .category:hover{
+    transform:translateY(-3px);border-color:#d9b8ae;
+    box-shadow:0 13px 28px rgba(67,52,39,.075);
+  }
+  #categoryList .category:hover:after{transform:translate(2px,-2px)}
+  #exploreGrid .recipe:hover .photo img{transform:scale(1.045)}
+}
+@media(prefers-reduced-motion:reduce){
+  #categoryList .category,#categoryList .category:after,#exploreGrid .photo img{transition:none!important}
+}
