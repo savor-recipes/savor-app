@@ -66158,8 +66158,8 @@ window.SAVOR_RECIPE_DATA = [
     ],
     "source": "SAVOR – vlastný odľahčený recept; vhodná fotografia s overenou licenciou zatiaľ nenájdená.",
     "sourceUrl": "https://www.thedailymeal.com/1325050/gochujang-packed-sauce-add-spicy-tang-any-meal/",
-    "img": "",
-    "photo": null,
+    "img": "https://seoulkoreaasia.com/wp-content/uploads/2024/06/gochujang-sauce-a.jpg",
+    "photo": "Seoul Korea Asia · real homemade gochujang sauce",
     "portionGrams": 30,
     "batchWeight": 170,
     "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
@@ -66216,10 +66216,10 @@ window.SAVOR_RECIPE_DATA = [
     "testStatus": "untested",
     "tryOnly": false,
     "isPublic": true,
-    "photoSourceUrl": null,
+    "photoSourceUrl": "https://seoulkoreaasia.com/gochujang-sauce/",
     "photoLicense": null,
     "photoLicenseUrl": null,
-    "photoStatus": "pending"
+    "photoStatus": "source-attributed-license-unverified"
   },
   {
     "id": "savor-sauce-light-chimichurri",
@@ -66526,8 +66526,8 @@ window.SAVOR_RECIPE_DATA = [
     ],
     "source": "SAVOR – vlastný odľahčený recept; vhodná fotografia s overenou licenciou zatiaľ nenájdená.",
     "sourceUrl": "https://www.myrecipetime.com/adobo-sauce-recipe/",
-    "img": "",
-    "photo": null,
+    "img": "https://www.sidechef.com/recipe/0c63a5a9-9b01-4d02-bdea-194460debf6d.jpeg?d=1408x1120",
+    "photo": "A Hint of Rosemary via SideChef · smoked red pepper and chipotle sauce",
     "portionGrams": 30,
     "batchWeight": 173.5,
     "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
@@ -66584,10 +66584,10 @@ window.SAVOR_RECIPE_DATA = [
     "testStatus": "untested",
     "tryOnly": false,
     "isPublic": true,
-    "photoSourceUrl": null,
+    "photoSourceUrl": "https://www.sidechef.com/recipes/94960/smoked_red_pepper_sauce/",
     "photoLicense": null,
     "photoLicenseUrl": null,
-    "photoStatus": "pending"
+    "photoStatus": "source-attributed-license-unverified"
   },
   {
     "id": "savor-sauce-green-goddess-light",
@@ -66874,8 +66874,8 @@ window.SAVOR_RECIPE_DATA = [
     ],
     "source": "SAVOR – vlastný odľahčený recept; vhodná fotografia s overenou licenciou zatiaľ nenájdená.",
     "sourceUrl": "https://www.tesco.com/recipes/en-GB/recipe/best-ever-berry-coulis",
-    "img": "",
-    "photo": null,
+    "img": "https://images.production.immediate.co.uk/volatile/sites/30/2020/08/raspberry-coulis-f215e08.jpg?quality=90&resize=440%2C400",
+    "photo": "BBC Good Food · real raspberry coulis in jars",
     "portionGrams": 30,
     "batchWeight": 185,
     "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
@@ -66932,10 +66932,10 @@ window.SAVOR_RECIPE_DATA = [
     "testStatus": "untested",
     "tryOnly": false,
     "isPublic": true,
-    "photoSourceUrl": null,
+    "photoSourceUrl": "https://www.bbcgoodfood.com/recipes/raspberry-coulis",
     "photoLicense": null,
     "photoLicenseUrl": null,
-    "photoStatus": "pending"
+    "photoStatus": "source-attributed-license-unverified"
   },
   {
     "id": "savor-sauce-apple-cinnamon",
@@ -67218,8 +67218,8 @@ window.SAVOR_RECIPE_DATA = [
     ],
     "source": "SAVOR – vlastný odľahčený recept; vhodná fotografia s overenou licenciou zatiaľ nenájdená.",
     "sourceUrl": "https://izekesillatok.hu/receptek/jalapeno-szosz",
-    "img": "",
-    "photo": null,
+    "img": "https://www.recipetineats.com/tachyon/2026/05/Creamy-Jalapeno-Sauce-3.jpg",
+    "photo": "RecipeTin Eats · real creamy jalapeño sauce",
     "portionGrams": 30,
     "batchWeight": 152.5,
     "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
@@ -67276,10 +67276,10 @@ window.SAVOR_RECIPE_DATA = [
     "testStatus": "untested",
     "tryOnly": false,
     "isPublic": true,
-    "photoSourceUrl": null,
+    "photoSourceUrl": "https://www.recipetineats.com/jalapeno-sauce/",
     "photoLicense": null,
     "photoLicenseUrl": null,
-    "photoStatus": "pending"
+    "photoStatus": "source-attributed-license-unverified"
   },
   {
     "id": "savor-sauce-jalapeno-ranch",
@@ -67344,8 +67344,8 @@ window.SAVOR_RECIPE_DATA = [
     ],
     "source": "SAVOR – vlastný odľahčený recept; vhodná fotografia s overenou licenciou zatiaľ nenájdená.",
     "sourceUrl": "https://www.slenderkitchen.com/rice-bowl-sauces-to-make-your-bowls-even-better",
-    "img": "",
-    "photo": null,
+    "img": "https://i0.wp.com/aflavorjournal.com/wp-content/uploads/2026/06/Jalapeno-Ranch-Dressing-14.jpg?resize=1024%2C819&ssl=1",
+    "photo": "A Flavor Journal · real creamy jalapeño ranch dressing",
     "portionGrams": 30,
     "batchWeight": 165.5,
     "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
@@ -67402,9 +67402,9 @@ window.SAVOR_RECIPE_DATA = [
     "testStatus": "untested",
     "tryOnly": false,
     "isPublic": true,
-    "photoSourceUrl": null,
+    "photoSourceUrl": "https://aflavorjournal.com/jalapeno-ranch-dressing/",
     "photoLicense": null,
     "photoLicenseUrl": null,
-    "photoStatus": "pending"
+    "photoStatus": "source-attributed-license-unverified"
   }
 ];
