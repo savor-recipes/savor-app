@@ -219,7 +219,16 @@ window.SAVOR_MERGE_CLOUD_RECIPES = base => {
     .filter(r => bulkDeleteSuspected || !byId.get(String(r.id))?.deleted)
     .map(r => {
       const cloudRecipe = byId.get(String(r.id));
-      return cloudRecipe && !cloudRecipe.deleted ? {...r, ...cloudRecipe} : r;
+      if (!cloudRecipe || cloudRecipe.deleted) return r;
+      const mergedRecipe = {...r, ...cloudRecipe};
+      // Never let an incomplete legacy cloud record replace valid published nutrition with zeroes.
+      ['kcal','p','c','f'].forEach(key => {
+        if (Number(mergedRecipe[key]) <= 0 && Number(r[key]) > 0) mergedRecipe[key] = r[key];
+      });
+      if (Number(mergedRecipe.nutritionExtras?.coverage) <= 0 && Number(r.nutritionExtras?.coverage) > 0) {
+        mergedRecipe.nutritionExtras = {...(r.nutritionExtras || {}), ...(cloudRecipe.nutritionExtras || {}), coverage:r.nutritionExtras.coverage};
+      }
+      return mergedRecipe;
     });
   const known = new Set(merged.map(r => String(r.id)));
   cloud.forEach(r => {
