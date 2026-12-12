@@ -638,6 +638,127 @@ body.cook-mode-open{overflow:hidden}
   #categoryList .category,#categoryList .category:after,#exploreGrid .photo img{transition:none!important}
 }
 
+
+
+/* SAVOR lively details — gentle motion and tactile feedback, no behavior changes. */
+@keyframes savor-float{
+  0%,100%{transform:translateY(0) rotate(-1deg)}
+  50%{transform:translateY(-7px) rotate(1deg)}
+}
+@keyframes savor-orbit{to{transform:rotate(360deg)}}
+@keyframes savor-sticker-float{
+  0%,100%{transform:translateY(0) rotate(9deg)}
+  50%{transform:translateY(-5px) rotate(11deg)}
+}
+@keyframes savor-sparkle{
+  0%,100%{opacity:.55;transform:scale(.88) rotate(-8deg)}
+  50%{opacity:1;transform:scale(1.13) rotate(10deg)}
+}
+@keyframes savor-rise{
+  from{opacity:0;transform:translateY(9px)}
+  to{opacity:1;transform:translateY(0)}
+}
+@keyframes savor-soft-glow{
+  0%,100%{box-shadow:0 0 0 0 rgba(198,143,134,0)}
+  50%{box-shadow:0 0 0 5px rgba(198,143,134,.08)}
+}
+/* A little movement in the home illustration makes the landing page feel warm. */
+#home .hero-art-plate{animation:savor-float 6.5s ease-in-out infinite}
+#home .hero-art-orbit-one{animation:savor-orbit 34s linear infinite}
+#home .hero-art-orbit-two{animation:savor-orbit 46s linear infinite reverse}
+#home .hero-art-spark{animation:savor-sparkle 3.8s ease-in-out infinite}
+#home .hero-art-spark-two{animation-delay:1.3s}
+#home .hero-art-sticker{animation:savor-sticker-float 7.5s ease-in-out infinite}
+/* Soft editorial highlights and more tactile chips. */
+.home-discover-label{position:relative}
+.home-discover-label:after{
+  content:"";height:1px;flex:1;max-width:70px;
+  background:linear-gradient(90deg,#d9b7ac,transparent);margin-left:10px;
+}
+.chips .chip{
+  transition:transform .2s ease,background .2s ease,border-color .2s ease,box-shadow .2s ease;
+}
+.chips .chip:hover{
+  transform:translateY(-2px);border-color:#d8b5aa;
+  box-shadow:0 5px 14px rgba(83,61,49,.07);
+}
+.chips .chip.active{box-shadow:0 4px 13px rgba(177,126,116,.13)}
+#home .sectionhead button,#explore .sectionhead button{
+  transition:color .18s ease,transform .18s ease;
+}
+#home .sectionhead button:hover,#explore .sectionhead button:hover{
+  color:#a97870;transform:translateX(3px);
+}
+/* Recipe cards arrive gently and respond to hover without jumping. */
+#homeGrid .recipe,#sweetGrid .recipe,#exploreGrid .recipe{
+  animation:savor-rise .48s both;
+}
+#homeGrid .recipe:nth-child(2),#sweetGrid .recipe:nth-child(2),#exploreGrid .recipe:nth-child(2){animation-delay:.045s}
+#homeGrid .recipe:nth-child(3),#sweetGrid .recipe:nth-child(3),#exploreGrid .recipe:nth-child(3){animation-delay:.09s}
+#homeGrid .recipe:nth-child(4),#sweetGrid .recipe:nth-child(4),#exploreGrid .recipe:nth-child(4){animation-delay:.135s}
+#homeGrid .recipe:nth-child(5),#sweetGrid .recipe:nth-child(5),#exploreGrid .recipe:nth-child(5){animation-delay:.18s}
+#homeGrid .recipe:nth-child(6),#sweetGrid .recipe:nth-child(6),#exploreGrid .recipe:nth-child(6){animation-delay:.225s}
+#homeGrid .photo,#sweetGrid .photo,#exploreGrid .photo{overflow:hidden}
+#homeGrid .recipe .photo img,#sweetGrid .recipe .photo img,#exploreGrid .recipe .photo img{
+  transition:transform .55s cubic-bezier(.2,.7,.2,1),filter .35s ease;
+}
+#homeGrid .recipe:hover .photo img,#sweetGrid .recipe:hover .photo img,#exploreGrid .recipe:hover .photo img{
+  transform:scale(1.045);filter:saturate(1.045);
+}
+#homeGrid .recipe .save,#sweetGrid .recipe .save,#exploreGrid .recipe .save{
+  transition:transform .2s ease,background .2s ease,box-shadow .2s ease;
+}
+#homeGrid .recipe .save:hover,#sweetGrid .recipe .save:hover,#exploreGrid .recipe .save:hover{
+  transform:scale(1.09);box-shadow:0 5px 15px rgba(76,51,43,.13);
+}
+/* Category tiles gain a little personality while staying calm and readable. */
+#categoryList .category{
+  animation:savor-rise .48s both;
+}
+#categoryList .category:nth-child(2){animation-delay:.04s}
+#categoryList .category:nth-child(3){animation-delay:.08s}
+#categoryList .category:nth-child(4){animation-delay:.12s}
+#categoryList .category:nth-child(5){animation-delay:.16s}
+#categoryList .category:nth-child(6){animation-delay:.20s}
+#categoryList .category:nth-child(7){animation-delay:.24s}
+#categoryList .category:nth-child(8){animation-delay:.28s}
+#explore .filter-group{
+  transition:border-color .2s ease,box-shadow .2s ease;
+}
+#explore .filter-group[open]{
+  border-color:#dfc9c0;box-shadow:0 5px 18px rgba(83,61,49,.045);
+}
+#explore .filter-field .filterselect:focus-visible,
+#explore .filter-sort:focus-visible,
+#explore .filter-reset:focus-visible,
+#explore .ingredient-filter:focus-visible{
+  outline:2px solid #c58f85;outline-offset:2px;
+}
+#explore .filter-group summary span{transition:transform .2s ease,background .2s ease}
+#explore .filter-group[open] summary span{transform:rotate(-8deg);background:#eedbd5}
+#explore .filter-reset:hover{transform:translateY(-1px)}
+#exploreLoadMore{transition:transform .2s ease,background .2s ease,box-shadow .2s ease}
+#exploreLoadMore:hover{transform:translateY(-2px);box-shadow:0 7px 18px rgba(83,61,49,.08)}
+/* Dark theme gets the same small details without bright flashes. */
+.dark .chips .chip:hover{border-color:#80645b;box-shadow:0 5px 14px rgba(0,0,0,.15)}
+.dark #explore .filter-group[open]{border-color:#79645b;box-shadow:0 5px 18px rgba(0,0,0,.12)}
+.dark #explore .filter-group[open] summary span{background:#5b443e}
+@media(hover:none){
+  .chips .chip:hover,#explore .filter-reset:hover,#exploreLoadMore:hover{transform:none;box-shadow:none}
+}
+@media(prefers-reduced-motion:reduce){
+  #home .hero-art-plate,#home .hero-art-orbit-one,#home .hero-art-orbit-two,
+  #home .hero-art-spark,#home .hero-art-sticker,
+  #homeGrid .recipe,#sweetGrid .recipe,#exploreGrid .recipe,#categoryList .category{
+    animation:none!important;
+  }
+  .chips .chip,#home .sectionhead button,#explore .sectionhead button,
+  #homeGrid .recipe .photo img,#sweetGrid .recipe .photo img,#exploreGrid .recipe .photo img,
+  #homeGrid .recipe .save,#sweetGrid .recipe .save,#exploreGrid .recipe .save{
+    transition:none!important;
+  }
+}
+
 </style>
 <!-- GitHub Pages deployment refresh 2026-12-10 10:31 UTC -->
 </head>
