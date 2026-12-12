@@ -162,7 +162,7 @@ function renderExplore(keepCount=false){
 ['calFilter','proteinFilter','carbFilter','fatFilter','timeFilter','courseFilter','flavorFilter','difficultyFilter','methodFilter','dietFilter','proteinSourceFilter','fiberFilter','servingFilter','mealPrepFilter','sortFilter'].forEach(id=>$('#'+id).addEventListener('change',()=>renderExplore()));
 $('#ingredientFilter').addEventListener('input',renderExplore);$('#excludeIngredientFilter').addEventListener('input',renderExplore);$('#clearExploreFilters').addEventListener('click',clearExploreFilters);let searchVisibleCount=30;
 function loadMoreSearch(){searchVisibleCount+=30;renderSearch(true)}
-function normalizeSearchText(value){return String(value??'').toLocaleLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/&/g,' and ').replace(/[^a-z0-9]+/g,' ').trim().replace(/\\s+/g,' ')}
+function normalizeSearchText(value){return String(value??'').toLocaleLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/&/g,' and ').replace(/[^a-z0-9]+/g,' ').trim().replace(/\s+/g,' ')}
 const searchSynonyms={
  kuracie:['chicken','chicken breast'],chicken:['kuracie','kuracie prsia'],breast:['prsia'],prsia:['breast'],morcacie:['turkey'],turkey:['morcacie'],
  hovadzie:['beef'],beef:['hovadzie'],bravcove:['pork'],pork:['bravcove'],losos:['salmon'],salmon:['losos'],
