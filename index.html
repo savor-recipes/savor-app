@@ -864,6 +864,30 @@ body.cook-mode-open{overflow:hidden}
 @media(max-width:520px){#exploreGrid{gap:16px 10px}#exploreGrid .recipe-compact .photo{aspect-ratio:4/4.12;border-radius:13px}#exploreGrid .recipe-compact h3{font-size:14px;min-height:2.4em}#exploreGrid .explore-card-meta{gap:3px}#exploreGrid .explore-card-meta b{font-size:10px}#exploreGrid .explore-card-meta small{font-size:8px}}
 @media(min-width:700px) and (max-width:999px){#exploreGrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:21px 15px}}
 @media(min-width:1000px){#exploreGrid{grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 16px}}
+
+/* SAVOR Explore visual rebuild — deliberately stronger than previous compact pass */
+#exploreGrid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:17px 12px!important;align-items:stretch}
+#exploreGrid .recipe-compact{display:flex;flex-direction:column;min-width:0;overflow:hidden;padding:7px;border:1px solid rgba(119,96,79,.14);border-radius:20px;background:var(--paper,#fffdf9);box-shadow:0 5px 18px rgba(72,53,42,.055);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+#exploreGrid .recipe-compact:active{transform:scale(.985)}
+#exploreGrid .recipe-compact .explore-photo{position:relative;isolation:isolate}
+#exploreGrid .recipe-compact .explore-photo-image{position:relative;overflow:hidden;width:100%;aspect-ratio:4/3.55;border-radius:14px;background:var(--oat,#eee5da)}
+#exploreGrid .recipe-compact .explore-photo-image img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .45s ease}
+#exploreGrid .recipe-compact .explore-category{position:absolute;left:9px;top:9px;z-index:2;max-width:calc(100% - 58px);overflow:hidden;padding:5px 8px;border:1px solid rgba(255,255,255,.55);border-radius:99px;background:rgba(255,251,245,.9);color:#6f5c50;font-size:8px;line-height:1;letter-spacing:.8px;text-transform:uppercase;text-overflow:ellipsis;white-space:nowrap;backdrop-filter:blur(8px)}
+#exploreGrid .recipe-compact .save{z-index:3;top:8px;right:8px;display:grid;place-items:center;width:32px;height:32px;border:1px solid rgba(255,255,255,.7);border-radius:50%;background:rgba(255,251,245,.94);color:#493d37;font-size:16px;box-shadow:0 3px 10px rgba(39,29,24,.12);backdrop-filter:blur(8px)}
+#exploreGrid .recipe-compact .save.saved{color:#b66e70}
+#exploreGrid .recipe-compact .explore-card-body{display:flex;flex:1;flex-direction:column;padding:9px 3px 3px}
+#exploreGrid .recipe-compact h3{display:-webkit-box;min-height:2.45em;margin:0 0 9px;overflow:hidden;color:var(--ink,#302923);font-family:Georgia,'Times New Roman',serif;font-size:15px;font-weight:500;line-height:1.22;letter-spacing:-.25px;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+#exploreGrid .recipe-compact .explore-card-meta{display:grid;grid-template-columns:1.05fr 1fr .85fr;gap:3px;margin-top:auto;padding-top:8px;border-top:1px solid rgba(119,96,79,.15)}
+#exploreGrid .recipe-compact .explore-card-meta span{display:flex;min-width:0;flex-direction:column;gap:3px}
+#exploreGrid .recipe-compact .explore-card-meta b{overflow:hidden;color:var(--ink,#302923);font-size:11px;font-weight:650;line-height:1.1;text-overflow:ellipsis;white-space:nowrap}
+#exploreGrid .recipe-compact .explore-card-meta .metric-kcal b{font-size:14px}
+#exploreGrid .recipe-compact .explore-card-meta small{overflow:hidden;color:var(--muted,#85786f);font-size:8px;line-height:1.15;text-overflow:ellipsis;white-space:nowrap}
+@media(min-width:650px){#exploreGrid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:21px 16px!important}#exploreGrid .recipe-compact{padding:8px;border-radius:22px}#exploreGrid .recipe-compact .explore-photo-image{aspect-ratio:4/3.35}#exploreGrid .recipe-compact h3{font-size:16px}}
+@media(min-width:1050px){#exploreGrid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:23px 18px!important}}
+@media(min-width:1400px){#exploreGrid{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:22px 16px!important}}
+@media(max-width:380px){#exploreGrid{gap:13px 9px!important}#exploreGrid .recipe-compact{padding:5px;border-radius:16px}#exploreGrid .recipe-compact .explore-photo-image{border-radius:11px;aspect-ratio:4/3.45}#exploreGrid .recipe-compact h3{font-size:13px;margin-bottom:7px}#exploreGrid .recipe-compact .explore-card-meta b{font-size:10px}#exploreGrid .recipe-compact .explore-card-meta .metric-kcal b{font-size:13px}#exploreGrid .recipe-compact .explore-card-meta small{font-size:7px}}
+@media(hover:hover) and (pointer:fine){#exploreGrid .recipe-compact:hover{transform:translateY(-3px);border-color:rgba(176,132,119,.38);box-shadow:0 12px 28px rgba(72,53,42,.10)}#exploreGrid .recipe-compact:hover .explore-photo-image img{transform:scale(1.045)}}
+@media(prefers-reduced-motion:reduce){#exploreGrid .recipe-compact,#exploreGrid .recipe-compact .explore-photo-image img{transition:none!important}}
 </style>
 <!-- GitHub Pages deployment refresh 2026-12-10 10:31 UTC -->
 </head>
@@ -972,7 +996,7 @@ body.cook-mode-open{overflow:hidden}
 <script src="savor-config.js?v=20261210-1405"></script>
 <script src="recipes-data.js?v=20261212-0845"></script>
 <script src="try-recipes-data.js?v=20261212-1035"></script>
-<script src="savor-app.js?v=20261212-mobile-close-fix-4"></script>
+<script src="savor-app.js?v=20261212-explore-visual-rebuild-1"></script>
 <script type="module" src="firebase-auth.js?v=20261210-1405"></script>
 <script>
 /* Emergency recovery is only for a failed app runtime; never duplicate an active feed request. */
