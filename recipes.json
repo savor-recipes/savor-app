@@ -65978,10 +65978,10 @@
   {
     "id": "savor-sauce-honey-mustard-light",
     "name": "Honey Mustard – ľahký medovo-horčicový dressing",
-    "kcal": 87,
-    "p": 5.6,
-    "c": 12.6,
-    "f": 1.6,
+    "kcal": 15,
+    "p": 1,
+    "c": 2.2,
+    "f": 0.3,
     "time": 10,
     "tag": "Low Calorie",
     "cats": [
@@ -66059,7 +66059,20 @@
       "status": "estimated",
       "coverage": 100,
       "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
-      "reviewFlags": []
+      "reviewFlags": [],
+      "perServing": {
+        "grams": 30,
+        "kcal": 15,
+        "p": 1,
+        "c": 2.2,
+        "f": 0.3
+      },
+      "per20g": {
+        "kcal": 10,
+        "p": 0.7,
+        "c": 1.5,
+        "f": 0.2
+      }
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -66083,10 +66096,10 @@
   {
     "id": "savor-sauce-korean-sweet-spicy",
     "name": "Korean Sweet-Spicy – kórejská sladko-pikantná omáčka",
-    "kcal": 102,
-    "p": 3.1,
-    "c": 19.5,
-    "f": 0.7,
+    "kcal": 18,
+    "p": 0.5,
+    "c": 3.4,
+    "f": 0.1,
     "time": 10,
     "tag": "Low Calorie",
     "cats": [
@@ -66164,7 +66177,20 @@
       "status": "estimated",
       "coverage": 100,
       "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
-      "reviewFlags": []
+      "reviewFlags": [],
+      "perServing": {
+        "grams": 30,
+        "kcal": 18,
+        "p": 0.5,
+        "c": 3.4,
+        "f": 0.1
+      },
+      "per20g": {
+        "kcal": 12,
+        "p": 0.4,
+        "c": 2.3,
+        "f": 0.1
+      }
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -66188,10 +66214,10 @@
   {
     "id": "savor-sauce-light-chimichurri",
     "name": "Light Chimichurri – bylinková argentínska omáčka",
-    "kcal": 133,
-    "p": 1.6,
-    "c": 3.9,
-    "f": 12.4,
+    "kcal": 28,
+    "p": 0.3,
+    "c": 0.8,
+    "f": 2.6,
     "time": 10,
     "tag": "Low Calorie",
     "cats": [
@@ -66246,7 +66272,7 @@
     "sourceUrl": "https://www.cspi.org/recipe/chimichurri",
     "img": "https://thegroundedkitchen.ca/cdn/shop/articles/classic-chimichurri-sauce_1dca81e8-b5cf-490e-8c05-72696feaef60.png?v=1776602958&width=1100",
     "photo": "The Grounded Kitchen – chimichurri photo",
-    "portionGrams": 30,
+    "portionGrams": 20,
     "batchWeight": 94.5,
     "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
     "nutritionExtras": {
@@ -66269,7 +66295,20 @@
       "status": "estimated",
       "coverage": 100,
       "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
-      "reviewFlags": []
+      "reviewFlags": [],
+      "perServing": {
+        "grams": 20,
+        "kcal": 28,
+        "p": 0.3,
+        "c": 0.8,
+        "f": 2.6
+      },
+      "per20g": {
+        "kcal": 28,
+        "p": 0.3,
+        "c": 0.8,
+        "f": 2.6
+      }
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -66293,10 +66332,10 @@
   {
     "id": "savor-sauce-ginger-sesame-light",
     "name": "Ginger Sesame – zázvorovo-sezamový dressing",
-    "kcal": 126,
-    "p": 3.6,
-    "c": 8.7,
-    "f": 8.6,
+    "kcal": 29,
+    "p": 0.8,
+    "c": 2,
+    "f": 2,
     "time": 10,
     "tag": "Low Calorie",
     "cats": [
@@ -66374,7 +66413,20 @@
       "status": "estimated",
       "coverage": 100,
       "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
-      "reviewFlags": []
+      "reviewFlags": [],
+      "perServing": {
+        "grams": 30,
+        "kcal": 29,
+        "p": 0.8,
+        "c": 2,
+        "f": 2
+      },
+      "per20g": {
+        "kcal": 19,
+        "p": 0.5,
+        "c": 1.3,
+        "f": 1.3
+      }
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -66398,10 +66450,10 @@
   {
     "id": "savor-sauce-smoky-chipotle",
     "name": "Smoky Chipotle – údená chipotle omáčka",
-    "kcal": 77,
-    "p": 3.1,
-    "c": 15.1,
-    "f": 1.5,
+    "kcal": 13,
+    "p": 0.5,
+    "c": 2.6,
+    "f": 0.3,
     "time": 10,
     "tag": "Low Calorie",
     "cats": [
@@ -66479,7 +66531,20 @@
       "status": "estimated",
       "coverage": 100,
       "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
-      "reviewFlags": []
+      "reviewFlags": [],
+      "perServing": {
+        "grams": 30,
+        "kcal": 13,
+        "p": 0.5,
+        "c": 2.6,
+        "f": 0.3
+      },
+      "per20g": {
+        "kcal": 9,
+        "p": 0.4,
+        "c": 1.7,
+        "f": 0.2
+      }
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -66503,10 +66568,10 @@
   {
     "id": "savor-sauce-green-goddess-light",
     "name": "Green Goddess – ľahký bylinkový dressing",
-    "kcal": 82,
-    "p": 12.3,
-    "c": 7.3,
-    "f": 0.7,
+    "kcal": 14,
+    "p": 2.2,
+    "c": 1.3,
+    "f": 0.1,
     "time": 10,
     "tag": "Low Calorie",
     "cats": [
@@ -66584,7 +66649,20 @@
       "status": "estimated",
       "coverage": 100,
       "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
-      "reviewFlags": []
+      "reviewFlags": [],
+      "perServing": {
+        "grams": 30,
+        "kcal": 14,
+        "p": 2.2,
+        "c": 1.3,
+        "f": 0.1
+      },
+      "per20g": {
+        "kcal": 10,
+        "p": 1.4,
+        "c": 0.9,
+        "f": 0.1
+      }
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -66608,10 +66686,10 @@
   {
     "id": "savor-sauce-dark-chocolate-light",
     "name": "Dark Chocolate Sauce – ľahká kakaová omáčka",
-    "kcal": 69,
-    "p": 4.4,
-    "c": 12,
-    "f": 2.5,
+    "kcal": 11,
+    "p": 0.7,
+    "c": 2,
+    "f": 0.4,
     "time": 10,
     "tag": "Low Calorie",
     "cats": [
@@ -66662,7 +66740,7 @@
     "sourceUrl": "https://food.detik.com/cooking-tips/d-3350595/ini-cara-mudah-bikin-saus-cokelat-yang-legit-enak",
     "img": "https://awsimages.detik.net.id/community/media/visual/2016/11/21/2e331dee-3e0e-47ae-b0a1-b81077a0729c.jpg?w=1200",
     "photo": "Detik Food – chocolate sauce photo",
-    "portionGrams": 30,
+    "portionGrams": 20,
     "batchWeight": 121.2,
     "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek.",
     "nutritionExtras": {
@@ -66685,7 +66763,20 @@
       "status": "estimated",
       "coverage": 100,
       "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
-      "reviewFlags": []
+      "reviewFlags": [],
+      "perServing": {
+        "grams": 20,
+        "kcal": 11,
+        "p": 0.7,
+        "c": 2,
+        "f": 0.4
+      },
+      "per20g": {
+        "kcal": 11,
+        "p": 0.7,
+        "c": 2,
+        "f": 0.4
+      }
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -66709,10 +66800,10 @@
   {
     "id": "savor-sauce-berry-coulis-light",
     "name": "Berry Coulis – malinovo-lesná ovocná omáčka",
-    "kcal": 74,
-    "p": 1.4,
-    "c": 16.7,
-    "f": 0.5,
+    "kcal": 12,
+    "p": 0.2,
+    "c": 2.7,
+    "f": 0.1,
     "time": 10,
     "tag": "Low Calorie",
     "cats": [
@@ -66774,7 +66865,20 @@
       "status": "estimated",
       "coverage": 100,
       "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
-      "reviewFlags": []
+      "reviewFlags": [],
+      "perServing": {
+        "grams": 30,
+        "kcal": 12,
+        "p": 0.2,
+        "c": 2.7,
+        "f": 0.1
+      },
+      "per20g": {
+        "kcal": 8,
+        "p": 0.2,
+        "c": 1.8,
+        "f": 0.1
+      }
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -66798,10 +66902,10 @@
   {
     "id": "savor-sauce-apple-cinnamon",
     "name": "Apple Cinnamon – jablkovo-škoricová omáčka",
-    "kcal": 100,
-    "p": 0.7,
-    "c": 26,
-    "f": 0.5,
+    "kcal": 13,
+    "p": 0.1,
+    "c": 3.5,
+    "f": 0.1,
     "time": 10,
     "tag": "Low Calorie",
     "cats": [
@@ -66871,7 +66975,20 @@
       "status": "estimated",
       "coverage": 100,
       "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
-      "reviewFlags": []
+      "reviewFlags": [],
+      "perServing": {
+        "grams": 30,
+        "kcal": 13,
+        "p": 0.1,
+        "c": 3.5,
+        "f": 0.1
+      },
+      "per20g": {
+        "kcal": 9,
+        "p": 0.1,
+        "c": 2.3,
+        "f": 0
+      }
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -66895,10 +67012,10 @@
   {
     "id": "savor-sauce-vanilla-pudding-light",
     "name": "Vanilla Pudding Sauce – ľahká vanilková pudingová omáčka",
-    "kcal": 81,
-    "p": 4.4,
-    "c": 10.1,
-    "f": 2,
+    "kcal": 18,
+    "p": 1,
+    "c": 2.2,
+    "f": 0.4,
     "time": 10,
     "tag": "Low Calorie",
     "cats": [
@@ -66964,7 +67081,20 @@
       "status": "estimated",
       "coverage": 100,
       "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
-      "reviewFlags": []
+      "reviewFlags": [],
+      "perServing": {
+        "grams": 30,
+        "kcal": 18,
+        "p": 1,
+        "c": 2.2,
+        "f": 0.4
+      },
+      "per20g": {
+        "kcal": 12,
+        "p": 0.6,
+        "c": 1.5,
+        "f": 0.3
+      }
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -66988,10 +67118,10 @@
   {
     "id": "savor-sauce-creamy-jalapeno",
     "name": "Creamy Jalapeño Sauce – krémová jalapeño omáčka",
-    "kcal": 75,
-    "p": 11.5,
-    "c": 7.1,
-    "f": 0.3,
+    "kcal": 15,
+    "p": 2.3,
+    "c": 1.4,
+    "f": 0.1,
     "time": 10,
     "tag": "Low Calorie",
     "cats": [
@@ -67065,7 +67195,20 @@
       "status": "estimated",
       "coverage": 100,
       "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
-      "reviewFlags": []
+      "reviewFlags": [],
+      "perServing": {
+        "grams": 30,
+        "kcal": 15,
+        "p": 2.3,
+        "c": 1.4,
+        "f": 0.1
+      },
+      "per20g": {
+        "kcal": 10,
+        "p": 1.5,
+        "c": 0.9,
+        "f": 0
+      }
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -67089,10 +67232,10 @@
   {
     "id": "savor-sauce-jalapeno-ranch",
     "name": "Jalapeño Ranch – ľahký pikantný ranch dressing",
-    "kcal": 87,
-    "p": 13.9,
-    "c": 7.2,
-    "f": 0.5,
+    "kcal": 16,
+    "p": 2.5,
+    "c": 1.3,
+    "f": 0.1,
     "time": 10,
     "tag": "Low Calorie",
     "cats": [
@@ -67174,7 +67317,20 @@
       "status": "estimated",
       "coverage": 100,
       "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania.",
-      "reviewFlags": []
+      "reviewFlags": [],
+      "perServing": {
+        "grams": 30,
+        "kcal": 16,
+        "p": 2.5,
+        "c": 1.3,
+        "f": 0.1
+      },
+      "per20g": {
+        "kcal": 11,
+        "p": 1.7,
+        "c": 0.9,
+        "f": 0.1
+      }
     },
     "dietaryFlags": {
       "vegetarian": true,
