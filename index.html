@@ -130,6 +130,13 @@ button:disabled{opacity:.55;cursor:wait!important}
 input,textarea,select{max-width:100%}
 @keyframes savorPulse{0%,100%{opacity:.62}50%{opacity:1}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Per-recipe serving selector */
+.serving-control{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin:12px 0 8px;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.serving-stepper{display:inline-flex;align-items:center;gap:13px;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:5px 8px}
+.serving-stepper strong{min-width:22px;text-align:center;font-size:16px;font-variant-numeric:tabular-nums}
+.serving-stepper .serving-btn{width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--paper);color:var(--ink);font-size:20px;line-height:1;display:inline-grid;place-items:center}
+.serving-stepper .serving-btn:disabled{opacity:.35;cursor:not-allowed!important}
 </style>
 <!-- GitHub Pages deployment refresh 2026-12-10 10:31 UTC -->
 </head>
@@ -151,7 +158,7 @@ input,textarea,select{max-width:100%}
 <script src="savor-config.js?v=20261210-1405"></script>
 <script src="recipes-data.js?v=20261212-0845"></script>
 <script src="try-recipes-data.js?v=20261212-1035"></script>
-<script src="savor-app.js?v=20261211-0940"></script>
+<script src="savor-app.js?v=20261212-portion-selector"></script>
 <script type="module" src="firebase-auth.js?v=20261210-1405"></script>
 <script>
 /* Emergency recovery is only for a failed app runtime; never duplicate an active feed request. */
