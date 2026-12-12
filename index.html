@@ -329,6 +329,85 @@ body.cook-mode-open{overflow:hidden}
   *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
 }
 
+
+/* SAVOR homepage redesign — editorial layout, CSS artwork, existing app behavior preserved. */
+#home .hero{min-height:365px;margin:30px 28px 14px;padding:48px clamp(28px,5vw,62px);display:grid;grid-template-columns:minmax(0,1.08fr) minmax(260px,.92fr);align-items:center;gap:20px;overflow:hidden;border:1px solid #e8d9cf;border-radius:30px;background:linear-gradient(116deg,#f8eae5 0%,#fbf7f0 49%,#f0eadc 100%);box-shadow:0 20px 55px rgba(73,54,42,.075)}
+#home .hero-copy{position:relative;z-index:2;max-width:570px}
+#home .hero .eyebrow{display:flex;align-items:center;gap:9px;color:#98736b;font-size:9px;letter-spacing:2.1px;font-weight:650}
+#home .eyebrow-dot{width:7px;height:7px;border-radius:50%;background:#c78f87;box-shadow:0 0 0 4px rgba(199,143,135,.13)}
+#home .hero h1{font-size:clamp(48px,6.1vw,76px);line-height:.98;letter-spacing:-2.8px;margin:20px 0 14px;max-width:560px}
+#home .hero h1 em{font-weight:400;color:#a8756d}
+#home .hero-description{max-width:370px;margin:0 0 22px;color:#80746b;font:15px/1.65 Georgia,serif}
+#home .hero .searchbox{max-width:500px;min-height:54px;border-radius:16px;border:1px solid #e6d9ce;background:rgba(255,253,249,.94);box-shadow:0 8px 24px rgba(67,52,39,.055)}
+#home .hero .searchbox input{font-size:13px}
+#home .hero-art{position:relative;justify-self:center;width:min(100%,360px);height:270px;display:grid;place-items:center;isolation:isolate}
+#home .hero-art-orbit{position:absolute;border:1px solid rgba(172,125,113,.2);border-radius:50%;transform:rotate(-22deg)}
+#home .hero-art-orbit-one{width:290px;height:215px}
+#home .hero-art-orbit-two{width:245px;height:290px;transform:rotate(34deg);border-color:rgba(172,125,113,.14)}
+#home .hero-art-plate{position:relative;width:205px;height:205px;border-radius:50%;background:radial-gradient(circle at 42% 34%,#fffdf9 0 44%,#f0e5d8 45% 48%,#fffaf2 49% 62%,#e6d7c8 63% 65%,#f9f1e7 66%);box-shadow:0 18px 36px rgba(91,67,51,.14),inset 0 2px 6px #fff}
+#home .hero-art-center{position:absolute;inset:30px;border-radius:50%;background:radial-gradient(circle at 35% 32%,#f2d5a5 0 10%,transparent 11%),radial-gradient(ellipse at 63% 62%,#b5a77d 0 9%,transparent 10%),radial-gradient(ellipse at 47% 54%,#c77f69 0 18%,transparent 19%),radial-gradient(ellipse at 54% 43%,#e6bd8b 0 28%,#f2e3c9 29% 100%);box-shadow:inset 0 0 0 1px rgba(151,111,85,.12)}
+#home .hero-art-leaf{position:absolute;width:58px;height:22px;left:45px;top:56px;border-radius:100% 0 100% 0;background:#899174;transform:rotate(-28deg);box-shadow:20px 20px 0 -7px #a5a17c}
+#home .hero-art-sticker{position:absolute;right:2px;bottom:15px;width:104px;height:104px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(9deg);background:#e8c9c4;color:#79534d;border:5px solid #f8eee7;box-shadow:0 8px 22px rgba(91,67,51,.13)}
+#home .hero-art-sticker span{font-size:7px;letter-spacing:1.6px}
+#home .hero-art-sticker strong{font:29px Georgia,serif;letter-spacing:1px;line-height:1.1}
+#home .hero-art-sticker small{font:italic 9px Georgia,serif;margin-top:3px}
+#home .hero-art-spark{position:absolute;color:#b78478}
+#home .hero-art-spark-one{font-size:29px;left:25px;top:30px}
+#home .hero-art-spark-two{font-size:22px;right:30px;top:38px;color:#b39b60}
+#home .home-discover-label{display:flex;justify-content:space-between;align-items:center;margin:20px 30px 0;padding:0 1px;color:#a18e80;font-size:9px;letter-spacing:1.8px;font-weight:650}
+#home .chips{padding:13px 28px 8px;gap:9px}
+#home .chip{padding:11px 18px;border-radius:999px;background:#fffdf9;border-color:#e8ddd3;color:#6e6259;font-size:11px}
+#home .chip.active{background:#48403a;color:#fffaf3;border-color:#48403a;box-shadow:0 5px 13px rgba(72,64,58,.15)}
+#home .section{padding:35px 28px 0}
+#home .sectionhead{align-items:flex-end;margin-bottom:20px}
+#home .section-kicker{margin-bottom:7px;color:#ad8178;font-size:8px;letter-spacing:1.8px;font-weight:700}
+#home .sectionhead h2{font-size:32px;letter-spacing:-.8px}
+#home .sectionhead button{padding:8px 0 7px 12px;border-bottom:1px solid #d9b8ae;color:#936e66;font-size:11px}
+#home .grid{gap:26px 18px}
+#home .grid .photo{border-radius:19px;box-shadow:0 10px 24px rgba(67,52,39,.065);background:#eee5da}
+#home .grid .recipe h3{font-size:18px;line-height:1.23;margin:13px 2px 7px}
+#home .grid .meta{font-size:10px;color:#8d8177}
+#home .grid .tag{background:#f1e6df;color:#896a61}
+#home .grid .save{width:39px;height:39px;right:12px;top:12px}
+#home .home-sweet-section{margin-top:42px;padding-top:30px;padding-bottom:24px;border-top:1px solid rgba(218,204,190,.7);background:linear-gradient(180deg,rgba(244,235,222,.38),transparent 82%)}
+#home .footer{margin-top:22px}
+.dark #home .hero{background:linear-gradient(116deg,#40312f 0%,#39312b 49%,#3b382e 100%);border-color:#594841}
+.dark #home .hero h1 em{color:#d8a49b}
+.dark #home .hero-description{color:#c6b6a8}
+.dark #home .hero-art-plate{background:radial-gradient(circle at 42% 34%,#f2e9dd 0 44%,#b9a99a 45% 48%,#e7d8c8 49% 62%,#9c8878 63% 65%,#d9c9b8 66%)}
+.dark #home .hero-art-sticker{background:#684b47;color:#f5e5dc;border-color:#40312f}
+.dark #home .chip{background:#37302a;color:var(--ink);border-color:var(--line)}
+.dark #home .chip.active{background:#e8d8ca;color:#352d27;border-color:#e8d8ca}
+.dark #home .sectionhead button{color:#d5aaa2;border-color:rgba(212,161,154,.4)}
+@media(max-width:700px){
+#home .hero{min-height:0;margin:17px 15px 10px;padding:27px 22px 24px;grid-template-columns:minmax(0,1fr);gap:0;border-radius:24px}
+#home .hero h1{font-size:49px;letter-spacing:-2px;margin:16px 0 10px}
+#home .hero-description{font-size:14px;max-width:300px;margin-bottom:18px}
+#home .hero-art{position:absolute;width:142px;height:142px;right:-21px;top:8px;opacity:.34;transform:scale(.88);transform-origin:top right}
+#home .hero-art-orbit-one{width:125px;height:105px}
+#home .hero-art-orbit-two{width:110px;height:140px}
+#home .hero-art-plate{width:100px;height:100px}
+#home .hero-art-center{inset:15px}
+#home .hero-art-leaf{width:28px;height:11px;left:22px;top:27px;box-shadow:10px 10px 0 -4px #a5a17c}
+#home .hero-art-sticker{width:55px;height:55px;right:1px;bottom:8px;border-width:3px}
+#home .hero-art-sticker span{font-size:4px;letter-spacing:.8px}
+#home .hero-art-sticker strong{font-size:15px}
+#home .hero-art-sticker small{font-size:5px}
+#home .hero-art-spark-one{font-size:15px;left:5px;top:15px}
+#home .hero-art-spark-two{font-size:13px;right:15px;top:18px}
+#home .home-discover-label{margin:17px 16px 0;font-size:8px;letter-spacing:1.1px}
+#home .chips{padding:11px 15px 5px}
+#home .chip{padding:10px 14px}
+#home .section{padding:29px 15px 0}
+#home .sectionhead h2{font-size:27px}
+#home .section-kicker{font-size:7px;letter-spacing:1.3px}
+#home .grid{gap:21px 11px}
+#home .grid .photo{border-radius:15px}
+#home .grid .recipe h3{font-size:15px}
+#home .home-sweet-section{margin-top:32px;padding-top:24px}
+}
+@media(min-width:1000px){#home .hero{min-height:390px}#home .hero-art{transform:scale(1.08)}#home .section{padding-left:34px;padding-right:34px}#home .chips{padding-left:34px;padding-right:34px}}
+
 </style>
 <!-- GitHub Pages deployment refresh 2026-12-10 10:31 UTC -->
 </head>
@@ -336,7 +415,27 @@ body.cook-mode-open{overflow:hidden}
 <header class="top"><div><div class="brand">SAVOR</div><div class="tagline">RECIPES TO SAVOR</div></div><div class="top-actions"><button class="iconbtn" id="langBtn" aria-label="Change language">EN</button><button class="iconbtn" id="themeBtn" aria-label="Dark mode">☾</button><button class="iconbtn" id="profileBtn" aria-label="Profile">♡</button></div></header>
 <nav class="bottomnav"><div class="navinner"><button class="navbtn active" data-page="home"><span class="ico">⌂</span>Home</button><button class="navbtn" data-page="explore"><span class="ico">◫</span>Explore</button><button class="navbtn" data-page="search"><span class="ico">⌕</span>Search</button><button class="navbtn" data-page="planner"><span class="ico">▦</span>Planner</button><button class="navbtn" data-page="saved"><span class="ico">♡</span>Saved</button><button class="navbtn" data-page="assistant"><span class="ico">✧</span>Assistant</button><button class="navbtn" data-page="kitchen"><span class="ico">♧</span>My Kitchen</button></div></nav>
 <main>
-<section id="home" class="page active"><div class="hero"><div class="eyebrow">A LITTLE INSPIRATION FOR TODAY</div><h1>What are you<br>craving?</h1><label class="searchbox"><span>⌕</span><input id="homeSearch" placeholder="Something chocolatey, creamy…" autocomplete="off"></label></div><div class="chips" id="homeChips"><button class="chip active" data-filter="All">For You</button><button class="chip" data-filter="Light & Fresh">Light & Fresh</button><button class="chip" data-filter="High Protein">High Protein</button><button class="chip" data-filter="Sweet Treats">Sweet Treats</button><button class="chip" data-filter="Air Fryer">Air Fryer</button></div><div class="section"><div class="sectionhead"><h2>Picked for you</h2><button onclick="showPage('explore')">Explore all ↗</button></div><div class="grid" id="homeGrid"></div></div><div class="section"><div class="sectionhead"><h2>Something sweet</h2><button onclick="filterTo('Sweet Treats')">See more ↗</button></div><div class="grid" id="sweetGrid"></div></div><div class="footer">SAVOR · A personal recipe collection · 446 recipes</div></section>
+<section id="home" class="page active">
+<div class="hero">
+<div class="hero-copy">
+<div class="eyebrow"><span class="eyebrow-dot"></span> A LITTLE INSPIRATION FOR TODAY</div>
+<h1>Good food.<br><em>Good mood.</em></h1>
+<p class="hero-description">Find something lovely to make, one delicious idea at a time.</p>
+<label class="searchbox"><span>⌕</span><input id="homeSearch" placeholder="Something chocolatey, creamy…" autocomplete="off"></label>
+</div>
+<div class="hero-art" aria-hidden="true">
+<div class="hero-art-orbit hero-art-orbit-one"></div><div class="hero-art-orbit hero-art-orbit-two"></div>
+<div class="hero-art-plate"><span class="hero-art-center"></span><span class="hero-art-leaf"></span></div>
+<div class="hero-art-sticker"><span>THE DAILY</span><strong>EDIT</strong><small>made with love</small></div>
+<span class="hero-art-spark hero-art-spark-one">✳</span><span class="hero-art-spark hero-art-spark-two">✦</span>
+</div>
+</div>
+<div class="home-discover-label"><span>FIND YOUR NEXT FAVOURITE</span><span>01 — EXPLORE</span></div>
+<div class="chips" id="homeChips"><button class="chip active" data-filter="All">For You</button><button class="chip" data-filter="Light & Fresh">Light & Fresh</button><button class="chip" data-filter="High Protein">High Protein</button><button class="chip" data-filter="Sweet Treats">Sweet Treats</button><button class="chip" data-filter="Air Fryer">Air Fryer</button></div>
+<div class="section"><div class="sectionhead"><div><div class="section-kicker">A COLLECTION, JUST FOR YOU</div><h2>Picked for you</h2></div><button onclick="showPage('explore')">Explore all ↗</button></div><div class="grid" id="homeGrid"></div></div>
+<div class="section home-sweet-section"><div class="sectionhead"><div><div class="section-kicker">A LITTLE SOMETHING TO LOOK FORWARD TO</div><h2>Something sweet</h2></div><button onclick="filterTo('Sweet Treats')">See more ↗</button></div><div class="grid" id="sweetGrid"></div></div>
+<div class="footer">SAVOR · A personal recipe collection · 446 recipes</div>
+</section>
 <section id="explore" class="page"><div class="pageintro"><div class="eyebrow">FIND YOUR NEXT FAVORITE</div><h1>Explore</h1><p class="muted">Od rýchlych jedál po malé sladké radosti.</p></div><div class="categorylist" id="categoryList"></div><div class="section"><div class="sectionhead"><h2>All recipes</h2><span class="muted" id="resultCount"></span></div></div><div class="filters filter-panel">
  <div class="filter-toolbar">
   <div><span class="filter-kicker">SAVOR FILTERS</span><p class="filter-hint" id="filterIntro">Nastav si, na čo máš chuť a čo máš doma.</p></div>
