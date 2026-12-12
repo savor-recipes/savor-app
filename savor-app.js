@@ -168,14 +168,20 @@ const searchSynonyms={
  hovadzie:['beef'],beef:['hovadzie'],bravcove:['pork'],pork:['bravcove'],losos:['salmon'],salmon:['losos'],
  krevety:['shrimp','prawns'],shrimp:['krevety'],tvaroh:['quark','curd cheese'],quark:['tvaroh'],cottage:['tvaroh','cottage cheese'],
  cuketa:['zucchini','courgette'],zucchini:['cuketa'],courgette:['cuketa'],baklazan:['aubergine','eggplant'],aubergine:['baklazan'],eggplant:['baklazan'],
- zemiaky:['potatoes','potato'],potato:['zemiaky'],ryza:['rice'],rice:['ryza'],ovos:['oats','oatmeal'],oats:['ovos'],vajcia:['eggs','egg'],egg:['vajcia'],
- arasidy:['peanuts','peanut'],peanut:['arasidy'],pistacie:['pistachio'],pistachio:['pistacie'],cokolada:['chocolate','cocoa','kakao'],chocolate:['cokolada','cocoa','kakao'],kakao:['cocoa','chocolate'],cocoa:['kakao','chocolate'],cheese:['syr'],syr:['cheese'],jahody:['strawberry','strawberries'],strawberry:['jahody'],
+ zemiaky:['potatoes','potato'],potato:['zemiaky'],ryza:['rice'],rice:['ryza'],ovos:['oats','oatmeal','oat'],oats:['ovos','ovseny','ovsenna'],oatmeal:['ovos','ovseny','ovsenna'],oat:['ovos','ovseny','ovsenna'],vajcia:['eggs','egg'],egg:['vajcia'],eggs:['vajcia'],
+ arasidy:['peanuts','peanut','peanut butter'],peanut:['arasidy','arasidove'],peanuts:['arasidy','arasidove'],pistacie:['pistachio'],pistachio:['pistacie'],cokolada:['chocolate','cocoa','kakao'],chocolate:['cokolada','cocoa','kakao'],kakao:['cocoa','chocolate'],cocoa:['kakao','chocolate'],cheese:['syr'],syr:['cheese'],jahody:['strawberry','strawberries'],strawberry:['jahody'],
  cucoriedky:['blueberry','blueberries'],blueberry:['cucoriedky'],jablko:['apple'],apple:['jablko'],skyr:['skyr'],tofu:['tofu'],
  ranajky:['breakfast'],breakfast:['ranajky'],obed:['lunch'],lunch:['obed'],vecera:['dinner'],dinner:['vecera'],
  sladke:['sweet','dessert'],sweet:['sladke'],slane:['savory','savoury'],savory:['slane'],savoury:['slane'],
  palacinky:['pancakes'],pancakes:['palacinky'],lievance:['pancakes'],polievka:['soup'],soup:['polievka'],
  cestoviny:['pasta'],pasta:['cestoviny'],kolac:['cake'],cake:['kolac'],dezert:['dessert'],dessert:['dezert']
 };
+function searchFieldHas(field,term){
+ if(field.includes(term))return true;
+ if(term.length<4)return false;
+ const stem=term.slice(0,Math.min(5,term.length));
+ return field.split(' ').some(word=>word.startsWith(stem));
+}
 function searchRecipeScore(recipe,query){
  const name=normalizeSearchText(recipe.name),ingredients=normalizeSearchText((recipe.ingredients||[]).map(x=>x[0]).join(' '));
  const description=normalizeSearchText(recipe.desc||''),categories=normalizeSearchText([...(recipe.cats||[]),recipe.tag||'',recipe.course||'',recipe.flavor||'',recipe.method||[],recipe.mainProtein||'',recipe.source||''].flat().join(' '));
@@ -185,10 +191,10 @@ function searchRecipeScore(recipe,query){
   const alternatives=[token,...(searchSynonyms[token]||[]).map(normalizeSearchText)];
   let matched=false;
   for(const term of alternatives){
-   if(name.includes(term)){score+=term===token?55:38;matched=true;break}
-   if(ingredients.includes(term)){score+=term===token?34:25;matched=true;break}
-   if(categories.includes(term)){score+=term===token?22:17;matched=true;break}
-   if(description.includes(term)){score+=term===token?13:10;matched=true;break}
+   if(searchFieldHas(name,term)){score+=term===token?55:38;matched=true;break}
+   if(searchFieldHas(ingredients,term)){score+=term===token?34:25;matched=true;break}
+   if(searchFieldHas(categories,term)){score+=term===token?22:17;matched=true;break}
+   if(searchFieldHas(description,term)){score+=term===token?13:10;matched=true;break}
   }
   if(!matched){
    const titleWords=name.split(' ');
