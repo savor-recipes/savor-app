@@ -234,6 +234,101 @@ body.cook-mode-open{overflow:hidden}
 #recipeModal>#recipeClose .close-label{display:inline;font-size:14px;font-weight:650;letter-spacing:.2px}
 #recipeSheet{width:min(760px,100%);height:100%;max-height:100vh;max-height:100dvh;padding:0 18px calc(96px + env(safe-area-inset-bottom));overflow-y:auto;overflow-x:hidden;border-radius:22px 22px 0 0;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
 @media(max-width:699px){#recipeSheet{width:100%;height:100vh;height:100dvh;max-height:100vh;max-height:100dvh;border-radius:0}}
+
+/* SAVOR visual polish phase 1 — home, navigation and recipe cards.
+   CSS-only by design: no recipe data, markup, storage, or app logic changes. */
+:root{
+  --savor-cream:#f7f3ed;
+  --savor-card:#fffdf9;
+  --savor-ink:#39332f;
+  --savor-muted:#8b8178;
+  --savor-line:#e9e1d8;
+  --savor-blush:#ead0cc;
+  --savor-butter:#f2e7c4;
+  --savor-shadow:0 14px 36px rgba(67,52,39,.065);
+}
+#home .hero{
+  min-height:252px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  padding-top:39px;
+  padding-bottom:35px;
+}
+#home .hero h1{max-width:570px;text-wrap:balance}
+#home .hero .searchbox{width:100%;transition:border-color .2s,box-shadow .2s,transform .2s}
+#home .hero .searchbox:focus-within{
+  border-color:#c99c94;
+  box-shadow:0 0 0 4px rgba(201,156,148,.13),0 10px 26px rgba(67,52,39,.06);
+  transform:translateY(-1px);
+}
+#homeChips{scroll-snap-type:x proximity;padding-top:17px;padding-bottom:8px}
+#homeChips .chip{scroll-snap-align:start}
+#home .sectionhead{align-items:center}
+#home .sectionhead h2{letter-spacing:-.65px}
+#home .sectionhead button{padding:8px 0 8px 10px;border-bottom:1px solid rgba(183,127,120,.35);color:#98716b}
+#home .grid .recipe{min-width:0}
+#home .grid .photo{isolation:isolate}
+#home .grid .photo:after{
+  content:"";
+  position:absolute;inset:auto 0 0;height:22%;
+  background:linear-gradient(transparent,rgba(35,27,22,.09));
+  pointer-events:none;
+}
+.recipe h3{overflow-wrap:anywhere}
+.meta{align-items:center}
+.meta span{line-height:1.35}
+.save{transition:transform .18s,background .18s,color .18s}
+.save:hover{transform:scale(1.07)}
+.bottomnav{padding-top:9px;padding-bottom:calc(9px + env(safe-area-inset-bottom))}
+.navinner{align-items:stretch}
+.navbtn{
+  position:relative;
+  justify-content:center;
+  min-height:48px;
+  border-radius:14px;
+  font-weight:500;
+  letter-spacing:.005em;
+  -webkit-tap-highlight-color:transparent;
+}
+.navbtn .ico{font-size:20px;transition:transform .18s}
+.navbtn.active{font-weight:650}
+.navbtn.active .ico{transform:translateY(-1px)}
+.navbtn.active:after{
+  content:"";
+  position:absolute;
+  top:1px;
+  left:calc(50% - 11px);
+  width:22px;height:2px;border-radius:4px;
+  background:var(--accent);
+}
+.navbtn:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+@media(max-width:520px){
+  .navinner{gap:1px}
+  .navbtn{flex:1 1 0;min-width:0;padding:5px 1px;font-size:clamp(7.5px,2.25vw,9px);gap:4px}
+  .navbtn .ico{font-size:clamp(16px,4.7vw,19px)}
+  .navbtn.active{background:rgba(243,233,227,.8)}
+  #home .hero{min-height:230px}
+  #home .sectionhead h2{font-size:25px}
+}
+@media(min-width:700px){
+  #home .hero{min-height:290px}
+  #home .grid{gap:25px 19px}
+  #home .recipe h3{font-size:20px}
+  .navbtn{min-height:52px}
+}
+@media(hover:none){
+  .recipe:hover{transform:none}
+  .recipe:hover .photo img{transform:none}
+}
+.dark #home .hero .searchbox:focus-within{border-color:#d4a19a;box-shadow:0 0 0 4px rgba(212,161,154,.12)}
+.dark #home .sectionhead button{color:#d5aaa2;border-color:rgba(212,161,154,.35)}
+.dark .navbtn.active:after{background:#d4a19a}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
+}
+
 </style>
 <!-- GitHub Pages deployment refresh 2026-12-10 10:31 UTC -->
 </head>
