@@ -70320,10 +70320,10 @@
   {
     "id": "single-serve-turkey-lasagna",
     "name": "Jednoporcové morčacie lasagne s cottage syrom",
-    "kcal": 375,
+    "kcal": 365,
     "p": 37,
     "c": 32,
-    "f": 7.5,
+    "f": 9.5,
     "time": 40,
     "tag": "High Protein",
     "cats": [
@@ -70429,7 +70429,7 @@
     "photoStatus": "source-attributed-license-unverified",
     "portionGrams": 390,
     "batchWeight": 390,
-    "nutritionStatus": "Orientačný výpočet podľa uvedených gramáží a generických hodnôt; výsledok závisí najmä od konkrétnej tučnosti morčacieho mäsa, cottage syra, mozzarelly a lasagne plátov.",
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt; cieľová hodnota je približne 365 kcal na porciu. Výsledok závisí najmä od konkrétnej tučnosti morčacieho mäsa, cottage syra, mozzarelly a lasagne plátov.",
     "nutritionExtras": {
       "fiber": 3.2,
       "sugars": 7.1,
@@ -70438,12 +70438,12 @@
       "per100g": {
         "fiber": 0.8,
         "sugars": 1.8,
-        "saturatedFat": 0.6,
+        "saturatedFat": 0.8,
         "salt": 0.38,
-        "kcal": 96.2,
+        "kcal": 93.6,
         "p": 9.5,
         "c": 8.2,
-        "f": 1.9
+        "f": 2.4
       },
       "status": "estimated",
       "coverage": 100,
