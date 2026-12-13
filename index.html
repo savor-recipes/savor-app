@@ -1041,6 +1041,23 @@ img,video,canvas,svg{max-width:100%}
 #exploreGrid>.recipe{width:auto!important;max-width:100%;min-width:0}
 @media(min-width:900px){#exploreGrid{grid-template-columns:repeat(4,minmax(0,1fr))!important}}
 
+
+/* Search results: balanced recipe grid, independent from generic .grid overrides. */
+#searchGrid{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  align-items:stretch;
+  gap:22px 16px;
+  width:100%;
+}
+#searchGrid>.recipe{width:auto!important;max-width:100%;min-width:0}
+#searchGrid .photo{aspect-ratio:4/4.5}
+@media(min-width:700px){
+  #searchGrid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:24px 18px}
+}
+@media(min-width:1100px){
+  #searchGrid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:26px 20px}
+}
 </style>
 <!-- SAVOR Explore grid runtime fix 2026-12-12 -->
 </head>
