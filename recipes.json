@@ -70474,5 +70474,740 @@
     "yieldUnit": "porcia",
     "tryOnly": false,
     "isPublic": true
+  },
+  {
+    "tag": "High Protein",
+    "course": "Main",
+    "difficulty": "Stredné",
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "tryOnly": false,
+    "isPublic": true,
+    "photoLicense": null,
+    "photoLicenseUrl": null,
+    "photoStatus": "source-attributed-license-unverified",
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt; započítaná je pita, celý cícer, bielok, múka, feta aj 1 g oleja.",
+    "nutritionExtras": {
+      "fiber": 8.1,
+      "sugars": 7.2,
+      "saturatedFat": 1.9,
+      "salt": 1.7,
+      "per100g": {
+        "kcal": 115.3,
+        "p": 7.8,
+        "c": 16.9,
+        "f": 1.8
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z uvedených gramáží a generických hodnôt. Cícer je započítaný uvarený a scedený; olej aj feta sú zahrnuté.",
+      "reviewFlags": [
+        "Neoverené praktickým uvarením a odvážením hotovej porcie.",
+        "Fotografia je ilustračná a nemusí zobrazovať presné gramáže receptu."
+      ]
+    },
+    "id": "savor-greek-crispy-falafel-pita",
+    "name": "Greek crispy pita s cícerovými plackami a tzatziki",
+    "kcal": 369,
+    "p": 24.9,
+    "c": 54.1,
+    "f": 5.8,
+    "time": 25,
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Greek",
+      "Mediterranean",
+      "Vegetarian",
+      "High Protein",
+      "Single Serve"
+    ],
+    "method": [
+      "air-fryer",
+      "pan"
+    ],
+    "img": "https://sarahsgreek.com/_next/image/?dpl=dpl_9gSsAvKjYybaX3HmYaB41W6nZW6j&q=75&url=https%3A%2F%2Fgvij5ttcqhroocgh.public.blob.vercel-storage.com%2Fcmkrljitz00023urutr4lvpbu%2Ffalafel-sandwich-1769404954117.jpeg&w=640",
+    "desc": "Teplá pita plnená chrumkavými cícerovými plackami, sviežim domácim tzatziki, paradajkou, uhorkou a trochou fety.",
+    "ingredients": [
+      [
+        "Pita chlieb",
+        "50 g"
+      ],
+      [
+        "Cícer, uvarený a scedený",
+        "55 g"
+      ],
+      [
+        "Vaječný bielok",
+        "25 g"
+      ],
+      [
+        "Hladká múka",
+        "5 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Čerstvá petržlenová vňať",
+        "3 g"
+      ],
+      [
+        "Mletá rímska rasca",
+        "0,5 g"
+      ],
+      [
+        "Sladká mletá paprika",
+        "0,5 g"
+      ],
+      [
+        "Sušené oregano",
+        "0,5 g"
+      ],
+      [
+        "Soľ",
+        "0,8 g"
+      ],
+      [
+        "Čierne korenie",
+        "0,2 g"
+      ],
+      [
+        "Olivový olej",
+        "1 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "100 g"
+      ],
+      [
+        "Uhorka",
+        "35 g"
+      ],
+      [
+        "Paradajka",
+        "35 g"
+      ],
+      [
+        "Červená cibuľa",
+        "10 g"
+      ],
+      [
+        "Feta",
+        "10 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 g"
+      ],
+      [
+        "Čerstvý kôpor",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Cícer sceď, prepláchni a dôkladne osušíš papierovou utierkou. Prebytočná voda by zmes zriedila a placky by sa rozpadávali.",
+      "Cícer roztlač vidličkou alebo krátko premixuj. Nechaj v ňom malé kúsky, aby mali placky štruktúru; nepremieňaj ho na úplne hladké pyré.",
+      "Pridaj vaječný bielok, múku, pretlačený cesnak, nasekanú petržlenovú vňať, rímsku rascu, sladkú papriku, oregano, 0,8 g soli a čierne korenie. Dôkladne premiešaj a nechaj 5 minút postáť.",
+      "Zmes má držať pokope po stlačení v dlani. Ak je stále príliš mokrá, nechaj ju ešte 3 minúty postáť; nepridávaj automaticky ďalšiu múku, aby placky neboli hutné. Vytvaruj 3 malé placky.",
+      "Placky potri alebo jemne postriekaj odváženým 1 g oleja. V air fryeri peč pri 190 °C približne 10–13 minút, v polovici ich opatrne otoč. Majú byť zlatisté, pevné na povrchu a prehriate aj v strede. Na panvici ich opekaj na strednom ohni približne 3–4 minúty z každej strany.",
+      "Uhorku nastrúhaj najemno, nechaj 5 minút postáť a potom z nej rukami vytlač čo najviac tekutiny. Tento krok je dôležitý, aby tzatziki nezriedlo.",
+      "Zmiešaj jogurt, vytlačenú uhorku, citrónovú šťavu a nadrobno nasekaný kôpor. Dochuti malou štipkou čierneho korenia a podľa chuti ešte nepatrnou štipkou soli; počítaj s tým, že feta je slaná.",
+      "Paradajku nakrájaj na malé kúsky, červenú cibuľu na tenké prúžky a fetu rozdroľ. Pitu krátko zohrej na suchej panvici alebo podľa návodu na obale, potom ju opatrne rozrež a vytvor vrecko.",
+      "Vnútro pity potri tzatziki, vlož teplé cícerové placky, paradajku, cibuľu a fetu. Podávaj hneď, aby placky zostali chrumkavé a pita sa nerozmočila."
+    ],
+    "source": "SAVOR · odľahčený jednoporcový recept inšpirovaný kombináciou falafelu, pity a tzatziki.",
+    "sourceUrl": "https://www.tefal.com/medias/Tefal-Fry-Delight-Recipe-Booklets-Main-EN-V3.pdf",
+    "photo": "Sarah's Greek · fotografia falafel pity so zeleninou a jogurtovou omáčkou; ilustračná fotografia, presné zloženie sa môže líšiť.",
+    "photoSourceUrl": "https://sarahsgreek.com/online-order/s/sandwiches--wraps/",
+    "portionGrams": 320,
+    "batchWeight": 320,
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje lepok, vajcia a mlieko. Skontroluj zloženie pity, jogurtu a fety."
+    },
+    "about": "Jednoporcová grécky ladená pita s cícerovými plackami a domácim tzatziki. Placky sú pečené s minimom oleja, nie vyprážané.",
+    "prepTime": 12,
+    "cookTime": 13,
+    "tips": "Cícer musí byť dobre osušený a uhorka do tzatziki dôkladne vytlačená. Placky ukladaj do pity až tesne pred podávaním.",
+    "variations": "Pre sviežejšiu chuť pridaj pár lístkov mäty. Fetu nevynechávaj úplne bez náhrady, pretože dodáva slaný kontrast; množstvo môžeš upraviť podľa chuti.",
+    "storage": "Cícerové placky a tzatziki skladuj oddelene v uzavretých nádobách v chladničke do 2 dní. Pitu naplň až tesne pred podávaním."
+  },
+  {
+    "tag": "High Protein",
+    "course": "Main",
+    "difficulty": "Stredné",
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "tryOnly": false,
+    "isPublic": true,
+    "photoLicense": null,
+    "photoLicenseUrl": null,
+    "photoStatus": "source-attributed-license-unverified",
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt; výsledok závisí od pity, cottage syra, mozzarelly a tuniaka.",
+    "nutritionExtras": {
+      "fiber": 2.4,
+      "sugars": 3.1,
+      "saturatedFat": 2.1,
+      "salt": 1.5,
+      "per100g": {
+        "kcal": 136,
+        "p": 15.9,
+        "c": 12.4,
+        "f": 2.2
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z gramáží a generických hodnôt; tuniak je započítaný scedený a celá mozzarella aj cottage porcia sú zahrnuté.",
+      "reviewFlags": [
+        "Neoverené praktickým uvarením a odvážením hotovej porcie.",
+        "Fotografia je ilustračná a presné množstvo syra sa môže líšiť."
+      ]
+    },
+    "id": "savor-tuna-melt-pita",
+    "name": "Tuna melt pita s cottage syrom a dijonskou horčicou",
+    "kcal": 340,
+    "p": 39.8,
+    "c": 31,
+    "f": 5.5,
+    "time": 15,
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Mediterranean",
+      "Fish",
+      "High Protein",
+      "Single Serve"
+    ],
+    "method": [
+      "oven",
+      "air-fryer"
+    ],
+    "img": "https://brendakookt.nl/app/uploads/2022/02/pita.tunamelt.BK_.600.JoorKitchen.1411-3-500x500.jpg",
+    "desc": "Zapekaná pita s tuniakom, krémovým cottage syrom, dijonskou horčicou, kyslou uhorkou a tenkou vrstvou roztopenej mozzarelly.",
+    "ingredients": [
+      [
+        "Pita chlieb",
+        "50 g"
+      ],
+      [
+        "Tuniak vo vlastnej šťave, scedený",
+        "100 g"
+      ],
+      [
+        "Cottage cheese light",
+        "45 g"
+      ],
+      [
+        "Light mozzarella",
+        "15 g"
+      ],
+      [
+        "Kyslá uhorka",
+        "20 g"
+      ],
+      [
+        "Červená cibuľa",
+        "8 g"
+      ],
+      [
+        "Dijonská horčica",
+        "6 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 g"
+      ],
+      [
+        "Sušený cesnak",
+        "0,3 g"
+      ],
+      [
+        "Čierne korenie",
+        "0,2 g"
+      ],
+      [
+        "Sušené oregano",
+        "0,3 g"
+      ],
+      [
+        "Mletá sladká paprika",
+        "0,2 g"
+      ]
+    ],
+    "steps": [
+      "Tuniaka otvor, dôkladne sceď a vidličkou rozdeľ na menšie kúsky. Ak zostane v náplni tekutina, pita sa môže rozmočiť.",
+      "Cottage cheese roztlač vidličkou. Ak chceš hladšiu náplň, krátko ho premixuj; nemixuj ho však dlho, aby príliš nezredol.",
+      "Kyslú uhorku nakrájaj na drobné kocky a osušíš papierovou utierkou. Cibuľu nasekaj nadrobno.",
+      "V miske zmiešaj cottage, dijonskú horčicu, citrónovú šťavu, sušený cesnak a čierne korenie. Pridaj tuniaka, uhorku a cibuľu a premiešaj. Ochutnaj pred dosolením; tuniak, horčica aj uhorky už môžu byť slané.",
+      "Pitu opatrne otvor a rovnomerne naplň tuniakovou zmesou. Netlač náplň až k okraju, aby pri zapekaní nevytiekla.",
+      "Navrch rozlož najemno nastrúhanú mozzarellu. Posyp oreganom a sladkou paprikou.",
+      "V air fryeri zapekaj pri 180 °C približne 4–6 minút alebo v rúre pri 190 °C približne 6–8 minút. Hotová je, keď sa syr roztopí a okraje pity sú zlatisté. Sleduj ju ku koncu, pretože tenká pita rýchlo tvrdne.",
+      "Po vytiahnutí nechaj 1–2 minúty postáť, potom rozrež a podávaj. Náplň má byť horúca, krémová a nie vodnatá."
+    ],
+    "source": "SAVOR · odľahčená jednoporcová adaptácia tuna melt pity s cottage syrom namiesto majonézy.",
+    "sourceUrl": "https://brendakookt.nl/recepten/tuna-melt-pitas/",
+    "photo": "Brenda Kookt · fotografia tuniakových melt pít; ilustračná fotografia, použitá ako vizuálna referencia pre plnenú zapekanú pitu.",
+    "photoSourceUrl": "https://brendakookt.nl/recepten/tuna-melt-pitas/",
+    "portionGrams": 250,
+    "batchWeight": 250,
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje ryby, mlieko a lepok; horčica je alergén. Skontroluj etikety pity a mliečnych výrobkov."
+    },
+    "about": "Rýchla zapekaná pita s vysokým obsahom bielkovín. Cottage vytvára krémovú náplň bez majonézy a malé množstvo mozzarelly dodá typický tuna-melt efekt.",
+    "prepTime": 8,
+    "cookTime": 7,
+    "tips": "Tuniaka aj kyslú uhorku dôkladne sceď. Pitu nepreplň a zapekaj len dovtedy, kým sa syr roztopí; príliš dlhé pečenie ju vysuší.",
+    "variations": "Pre ostrejšiu chuť pridaj 1–2 g kapár alebo pár kvapiek srirachy; ich výživové hodnoty treba pripočítať.",
+    "storage": "Najlepšia je čerstvá. Ak ju pripravíš vopred, skladuj náplň oddelene v chladničke do 24 hodín a naplň až pred zapekaním."
+  },
+  {
+    "tag": "High Protein",
+    "course": "Main",
+    "difficulty": "Stredné",
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "tryOnly": false,
+    "isPublic": true,
+    "photoLicense": null,
+    "photoLicenseUrl": null,
+    "photoStatus": "source-attributed-license-unverified",
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt; najviac sa líši podľa tučnosti mletého morčacieho mäsa a veľkosti pity.",
+    "nutritionExtras": {
+      "fiber": 3.5,
+      "sugars": 5.4,
+      "saturatedFat": 1.5,
+      "salt": 1.9,
+      "per100g": {
+        "kcal": 111.1,
+        "p": 11,
+        "c": 11.9,
+        "f": 1.7
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z gramáží; mäso je započítané surové, pita podľa hmotnosti z obalu a celý olej aj omáčka sú zahrnuté.",
+      "reviewFlags": [
+        "Neoverené praktickým uvarením a odvážením hotovej porcie.",
+        "Fotografia zobrazuje podobnú köfte pitu, nie presne túto morčaciu verziu."
+      ]
+    },
+    "id": "savor-turkish-kofte-pita",
+    "name": "Turkish köfte pita s cesnakovým jogurtom",
+    "kcal": 350,
+    "p": 34.5,
+    "c": 37.5,
+    "f": 5.2,
+    "time": 25,
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Turkish",
+      "Middle Eastern",
+      "High Protein",
+      "Single Serve"
+    ],
+    "method": [
+      "pan",
+      "air-fryer"
+    ],
+    "img": "https://marleyspoon.com/media/recipes/123011/main_photos/large/kofte_mit_minzejoghurt_und_naan-b6cb73bf8cfde5a080f4667f146046cb.jpeg",
+    "desc": "Šťavnaté morčacie köfte s rímskou rascou a paprikou v teplej pite, doplnené cesnakovým jogurtom, červenou kapustou a pikantnou paradajkovou omáčkou.",
+    "ingredients": [
+      [
+        "Pita chlieb",
+        "55 g"
+      ],
+      [
+        "Mleté morčacie mäso, približne 5 % tuku",
+        "100 g"
+      ],
+      [
+        "Cibuľa",
+        "15 g"
+      ],
+      [
+        "Cesnak",
+        "5 g"
+      ],
+      [
+        "Čerstvá petržlenová vňať",
+        "3 g"
+      ],
+      [
+        "Mletá sladká paprika",
+        "1 g"
+      ],
+      [
+        "Mletá rímska rasca",
+        "0,7 g"
+      ],
+      [
+        "Mletý koriander",
+        "0,3 g"
+      ],
+      [
+        "Sušené oregano",
+        "0,4 g"
+      ],
+      [
+        "Čierne korenie",
+        "0,3 g"
+      ],
+      [
+        "Soľ",
+        "1 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "65 g"
+      ],
+      [
+        "Citrónová šťava",
+        "6 g"
+      ],
+      [
+        "Červená kapusta",
+        "35 g"
+      ],
+      [
+        "Uhorka",
+        "25 g"
+      ],
+      [
+        "Paradajkový pretlak",
+        "8 g"
+      ],
+      [
+        "Voda",
+        "10 g"
+      ],
+      [
+        "Mletá údená paprika",
+        "0,5 g"
+      ],
+      [
+        "Chilli vločky",
+        "0,2 g"
+      ],
+      [
+        "Olivový olej",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Cibuľu nastrúhaj najemno a prebytočnú tekutinu zľahka vytlač. Cesnak rozdeľ: 3 g pôjdu do mäsa a 2 g do jogurtu. Petržlen nasekaj nadrobno.",
+      "Do misky vlož morčacie mäso, cibuľu, 3 g cesnaku, petržlen, sladkú papriku, rímsku rascu, koriander, oregano, čierne korenie a 1 g soli. Premiešaj len dovtedy, kým sa koreniny rovnomerne rozložia; príliš dlhé miesenie by mohlo mäso spevniť.",
+      "Zmes rozdeľ na 3 malé podlhovasté köfte. Navlhči si ruky, aby sa mäso nelepilo, a vytvaruj rovnomerné kúsky s hrúbkou približne 1,5 cm.",
+      "Rozohrej nepriľnavú panvicu, potri ju 1 g oleja a köfte opekaj na strednom ohni približne 8–10 minút, priebežne otáčaj. Vnútorná teplota morčacieho mäsa musí dosiahnuť 74 °C. V air fryeri ich môžeš piecť pri 190 °C približne 9–12 minút podľa veľkosti, v polovici otoč.",
+      "Na cesnakový jogurt zmiešaj grécky jogurt, zvyšné 2 g pretlačeného cesnaku a 4 g citrónovej šťavy. Pridaj štipku čierneho korenia a ochutnaj; soľ pridaj len v prípade potreby. Nechaj aspoň 5 minút odpočívať.",
+      "Na paprikovú omáčku zmiešaj paradajkový pretlak, vodu, údenú papriku, chilli vločky a zvyšné 2 g citrónovej šťavy. Osoľ len malou štipkou, premiešaj a nechaj 2–3 minúty postáť, aby sa chute spojili. Omáčka má byť pikantná, mierne kyslá a roztierateľná.",
+      "Červenú kapustu nakrájaj na veľmi tenké pásiky. Uhorku nakrájaj na tenké plátky. Ak je kapusta tvrdá, krátko ju premies rukami s pár kvapkami citrónovej šťavy, ale nepridávaj ďalšiu soľ.",
+      "Pitu zohrej na suchej panvici alebo podľa návodu na obale a opatrne ju otvor. Vnútro potri cesnakovým jogurtom, pridaj kapustu a uhorku, potom teplé köfte.",
+      "Navrch pridaj pikantnú paprikovú omáčku a podávaj ihneď. Ak chceš, môžeš pridať trochu čerstvej petržlenovej vňate; ďalší olej už nepridávaj."
+    ],
+    "source": "SAVOR · odľahčená jednoporcová adaptácia turecky ladeného köfte pita s morčacím mäsom.",
+    "sourceUrl": "https://marleyspoon.nl/menu/123011-koefte-met-muntyoghurt-en-pita-en-rodekoolsalade-met-gember",
+    "photo": "Marley Spoon · fotografia köfte pity s červenou kapustou a jogurtovou omáčkou; ilustračná fotografia, v recepte je použitá morčacia verzia.",
+    "photoSourceUrl": "https://marleyspoon.nl/menu/123011-koefte-met-muntyoghurt-en-pita-en-rodekoolsalade-met-gember",
+    "portionGrams": 315,
+    "batchWeight": 315,
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a lepok. Skontroluj zloženie pity, jogurtu a morčacieho mäsa."
+    },
+    "about": "Výrazne ochutené morčacie köfte s cesnakovým jogurtom a pikantnou paprikovou omáčkou. Červená kapusta dodáva chrumkavosť a sviežosť.",
+    "prepTime": 12,
+    "cookTime": 13,
+    "tips": "Köfte neprepekaj zbytočne dlho, ale vždy skontroluj vnútornú teplotu 74 °C. Jogurtovú a paprikovú omáčku priprav pred opekaním mäsa, aby sa chute stihli spojiť.",
+    "variations": "Pre tradičnejší bylinkový profil môžeš časť petržlenu nahradiť mätou. Ak použiješ hovädzie alebo jahňacie mäso, výživové hodnoty sa zmenia.",
+    "storage": "Mäso a omáčky skladuj oddelene v chladničke do 2 dní. Pitu naplň až tesne pred podávaním."
+  },
+  {
+    "tag": "High Protein",
+    "course": "Main",
+    "difficulty": "Stredné",
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "tryOnly": false,
+    "isPublic": true,
+    "photoLicense": null,
+    "photoLicenseUrl": null,
+    "photoStatus": "source-attributed-license-unverified",
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt; tofu, pita a sweet chilli omáčky sa líšia podľa značky.",
+    "nutritionExtras": {
+      "fiber": 4.3,
+      "sugars": 8.1,
+      "saturatedFat": 1.5,
+      "salt": 2,
+      "per100g": {
+        "kcal": 125,
+        "p": 9.2,
+        "c": 14.5,
+        "f": 3.1
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z gramáží; tofu je započítané v surovom stave, vrátane škrobu, sweet chilli omáčky, sójovej omáčky a celého oleja.",
+      "reviewFlags": [
+        "Neoverené praktickým uvarením a odvážením hotovej porcie.",
+        "Fotografia zobrazuje podobnú tofu pitu, nie presnú sweet chilli verziu."
+      ]
+    },
+    "id": "savor-sweet-chilli-tofu-pita",
+    "name": "Sweet chilli tofu pita s chrumkavou zeleninou",
+    "kcal": 375,
+    "p": 27.7,
+    "c": 43.5,
+    "f": 9.4,
+    "time": 25,
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Asian Fusion",
+      "Vegetarian",
+      "High Protein",
+      "Single Serve"
+    ],
+    "method": [
+      "air-fryer",
+      "pan"
+    ],
+    "img": "https://cdn.pratico-pratiques.com/app/uploads/sites/4/2023/06/28130917/Pitas-au-tofu-panes.jpg",
+    "desc": "Pita s chrumkavým tofu glazovaným sweet chilli, kapustou, mrkvou a sviežou limetkovo-jogurtovou omáčkou.",
+    "ingredients": [
+      [
+        "Pita chlieb",
+        "45 g"
+      ],
+      [
+        "Pevné tofu",
+        "100 g"
+      ],
+      [
+        "Kukuričný škrob",
+        "4 g"
+      ],
+      [
+        "Sójová omáčka",
+        "7 g"
+      ],
+      [
+        "Sweet chilli omáčka",
+        "10 g"
+      ],
+      [
+        "Limetková šťava",
+        "8 g"
+      ],
+      [
+        "Cesnak",
+        "2 g"
+      ],
+      [
+        "Sušený zázvor",
+        "0,3 g"
+      ],
+      [
+        "Olej",
+        "1 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "60 g"
+      ],
+      [
+        "Červená kapusta",
+        "30 g"
+      ],
+      [
+        "Mrkva",
+        "20 g"
+      ],
+      [
+        "Uhorka",
+        "20 g"
+      ],
+      [
+        "Jarná cibuľka",
+        "5 g"
+      ],
+      [
+        "Čerstvý koriander",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "Tofu vyber z obalu a dôkladne osušíš papierovou utierkou. Ak máš čas, zabaľ ho do čistej utierky a na 10 minút mierne zaťaž, aby sa zbavilo prebytočnej vody.",
+      "Nakrájaj tofu na tenšie pásiky alebo malé kocky. V miske ho premiešaj so sójovou omáčkou, pretlačeným cesnakom a sušeným zázvorom. Nechaj 5 minút marinovať.",
+      "Pridaj kukuričný škrob a premiešaj, aby sa každý kúsok obalil tenkou vrstvou. Škrob má vytvoriť jemný suchý povrch, nie hrubú pastu.",
+      "Tofu rozlož v jednej vrstve do košíka air fryera, jemne potri odváženým 1 g oleja a peč pri 190 °C približne 12–15 minút. V polovici otoč alebo košíkom zatras. Na panvici opekaj na strednom ohni, kým budú všetky strany zlatisté.",
+      "Sweet chilli omáčku zmiešaj so 4 g limetkovej šťavy. Pridaj ju až k hotovému tofu a rýchlo premiešaj, aby sa kúsky obalili. Omáčku nepridávaj pred pečením, pretože cukor by sa mohol pripaľovať a tofu by stratilo chrumkavosť.",
+      "Na jogurtovú omáčku zmiešaj grécky jogurt so zvyšnými 4 g limetkovej šťavy. Dochuti malou štipkou cesnakového prášku alebo čerstvého korenia; ďalšiu soľ pridávaj opatrne, pretože sójová omáčka je slaná.",
+      "Kapustu nakrájaj na tenké pásiky, mrkvu nastrúhaj, uhorku nakrájaj na prúžky a jarnú cibuľku nasekaj. Koriander priprav na záver.",
+      "Pitu krátko zohrej na suchej panvici a otvor ju. Vnútro potri jogurtovou omáčkou, pridaj zeleninu a navrch rozlož glazované tofu.",
+      "Dokonči koriandrom a podávaj ihneď. Ak chceš zachovať chrumkavosť tofu, nenechávaj ho dlho stáť v jogurtovej omáčke."
+    ],
+    "source": "SAVOR · odľahčená jednoporcová adaptácia tofu pita s ázijsky ladenou sweet chilli glazúrou.",
+    "sourceUrl": "https://www.recettesjecuisine.com/fr/recettes/plats-principaux/vege/pitas-au-tofu-pane/",
+    "photo": "Je Cuisine · fotografia pity s chrumkavým tofu a zeleninou; ilustračná fotografia, omáčka a presné zloženie sú v recepte upravené.",
+    "photoSourceUrl": "https://www.recettesjecuisine.com/fr/recettes/plats-principaux/vege/pitas-au-tofu-pane/",
+    "portionGrams": 300,
+    "batchWeight": 300,
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje sóju, mlieko a lepok. Pre vegánsku verziu použi rastlinný jogurt s podobnými výživovými hodnotami."
+    },
+    "about": "Chrumkavé tofu v sladko-pikantnej glazúre s čerstvou zeleninou a limetkovým jogurtom. Glazúra sa pridáva až po upečení, aby tofu nestratilo textúru.",
+    "prepTime": 10,
+    "cookTime": 15,
+    "tips": "Tofu pred pečením dobre osušíš a obalíš len tenkou vrstvou škrobu. Sweet chilli glazúru vmiešaj až po upečení; pita sa plní tesne pred podávaním.",
+    "variations": "Pre výraznejšiu pikantnosť pridaj chilli vločky. Sezam sa hodí ako posyp, ale jeho množstvo treba pripočítať do výživových hodnôt.",
+    "storage": "Tofu skladuj oddelene od pity a jogurtovej omáčky v chladničke do 2 dní. Po opätovnom ohriatí v air fryeri pri 180 °C približne 3–4 minúty získa späť časť chrumkavosti."
+  },
+  {
+    "tag": "Sweet Treats",
+    "course": "dezert",
+    "difficulty": "Stredné",
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "tryOnly": false,
+    "isPublic": true,
+    "photoLicense": null,
+    "photoLicenseUrl": null,
+    "photoStatus": "source-attributed-license-unverified",
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt; ryžový papier a konkrétny tvaroh aj jogurt sa môžu líšiť podľa značky.",
+    "nutritionExtras": {
+      "fiber": 0.6,
+      "sugars": 4.1,
+      "saturatedFat": 1.1,
+      "salt": 0.25,
+      "per100g": {
+        "kcal": 118.6,
+        "p": 10.5,
+        "c": 12.1,
+        "f": 1.4
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z gramáží; ryžový papier je započítaný suchý, biela čokoláda aj tvaroh a jogurt sú zahrnuté. Sladidlo bez energetickej hodnoty.",
+      "reviewFlags": [
+        "Neoverené praktickým vyskúšaním textúry ryžového papiera.",
+        "Fotografia zobrazuje klasické matcha mochi s bielym obalom a zeleným vnútrom, nie túto ryžovopapierovú verziu.",
+        "Ryžový papier nie je tradičné mochi cesto; výsledná textúra je iba mochi-inšpirovaná."
+      ]
+    },
+    "id": "savor-matcha-rice-paper-mochi-bites",
+    "name": "Matcha mochi bites z ryžového papiera",
+    "kcal": 172,
+    "p": 15.2,
+    "c": 17.5,
+    "f": 2,
+    "time": 20,
+    "cats": [
+      "Sweet Treats",
+      "Dessert",
+      "Japanese Inspired",
+      "High Protein",
+      "Single Serve"
+    ],
+    "method": [
+      "no-bake"
+    ],
+    "img": "https://s.otoriyose.net/upload/item/25/00002520/2c33af831d1ad5c.jpg",
+    "desc": "Dve jemne žuvavé rolky z ryžového papiera plnené výrazne zeleným matcha-tvarohovým krémom s trochou bielej čokolády.",
+    "ingredients": [
+      [
+        "Ryžový papier",
+        "2 pláty (18 g)"
+      ],
+      [
+        "Nízkotučný jemný tvaroh",
+        "100 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "20 g"
+      ],
+      [
+        "Matcha prášok",
+        "2 g"
+      ],
+      [
+        "Biela čokoláda",
+        "4 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "1 g"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "úplne malá štipka"
+      ]
+    ],
+    "steps": [
+      "Najprv priprav náplň, aby mala čas vychladiť sa. Tvaroh vlož do malej misky a premiešaj ho s gréckym jogurtom do hladkého, hustého krému.",
+      "Matcha prášok preosej cez jemné sitko priamo do krému. Dôkladne ho zašľahaj, kým bude celá náplň rovnomerne sýto zelená; nesmie zostať iba zelená vrstva na okraji ani biele miesta vo vnútri.",
+      "Pridaj vanilkový extrakt, sladidlo podľa chuti a úplne malú štipku soli. Ochutnaj: matcha má byť zreteľná, ale nie nepríjemne horká. Ak je chuť príliš intenzívna, pridaj ešte 5 g jogurtu, no počítaj s malou zmenou výživových hodnôt.",
+      "Bielu čokoládu nasekaj nadrobno a roztop v krátkych intervaloch v mikrovlnke alebo nad vodným kúpeľom. Nechaj ju 1–2 minúty vychladnúť, aby bola tekutá, ale nie horúca. V tenkom prúde ju vmiešaj do matcha krému; náplň musí zostať celá zelená.",
+      "Krém vlož na 10–15 minút do chladničky, aby spevnel. Rozdeľ ho na dve rovnaké časti.",
+      "Priprav plytký tanier s vlažnou vodou. Jeden plát ryžového papiera ponor približne na 3–5 sekúnd – iba kým povrch zmäkne, nie až kým bude úplne rozmočený. Polož ho na čistú mierne navlhčenú dosku a počkaj pár sekúnd, kým bude poddajný.",
+      "Do stredu plátu polož polovicu zeleného krému. Boky prelož cez náplň a zroluj do kompaktného balíčka. Neťahaj papier príliš silno, aby sa neroztrhol. Rovnakým spôsobom priprav druhú rolku.",
+      "Rolky polož spojom nadol na tanier s papierom na pečenie a nechaj ich 2–3 minúty ustáliť. Ak sa lepia, oddeľ ich od seba a nedovoľ, aby sa dotýkali.",
+      "Každú rolku rozrež ostrým mierne navlhčeným nožom. Vnútro má byť po celom priereze jasne matcha zelené. Podávaj čerstvé; dlhé skladovanie spôsobuje, že ryžový papier mení textúru a môže tvrdnúť alebo príliš lepiť."
+    ],
+    "source": "SAVOR · originálny mochi-inšpirovaný dezert z ryžového papiera; nejde o tradičné mochi z lepkavej ryžovej múky.",
+    "sourceUrl": "https://www.otoriyose.net/kuchikomi/item/2520",
+    "photo": "Otoriyose · fotografia matcha mochi s výrazne zeleným vnútrom; slúži iba ako farebná a prezentačná referencia, nezobrazuje ryžový papier ani presnú náplň receptu.",
+    "photoSourceUrl": "https://www.otoriyose.net/kuchikomi/item/2520",
+    "portionGrams": 145,
+    "batchWeight": 145,
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a ryžu. Ryžový papier môže obsahovať aj tapiokový alebo kukuričný škrob; skontroluj obal."
+    },
+    "about": "Mochi-inšpirovaný dezert bez lepkavej ryžovej múky. Ryžový papier vytvorí pružný obal a vo vnútri je celý krém rovnomerne zafarbený matchou na sýto zeleno.",
+    "prepTime": 15,
+    "cookTime": 0,
+    "tips": "Matchu vždy preosej a dôkladne vmiešaj do celého tvarohového krému. Ryžový papier namáčaj len krátko a dezert podávaj čerstvý; pri dlhom skladovaní stráca ideálnu pružnosť.",
+    "variations": "Pre výraznejšiu matcha chuť môžeš zvýšiť matchu na 2,5 g, no najprv ochutnaj, aby krém nezhorkol. Biela čokoláda je zámerne použitá len v malom množstve.",
+    "storage": "Najlepšie čerstvé do 15–20 minút od prípravy. Neodporúča sa dlhé skladovanie ani mrazenie, pretože ryžový papier mení textúru."
   }
 ]
