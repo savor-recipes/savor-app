@@ -70316,5 +70316,163 @@
     "yieldUnit": "misky",
     "tryOnly": false,
     "isPublic": true
+  },
+  {
+    "id": "single-serve-turkey-lasagna",
+    "name": "Jednoporcové morčacie lasagne s cottage syrom",
+    "kcal": 365,
+    "p": 37,
+    "c": 32,
+    "f": 9.5,
+    "time": 40,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "Italian",
+      "High Protein",
+      "Single Serve"
+    ],
+    "course": "Main",
+    "method": [
+      "oven"
+    ],
+    "img": "https://thecozycook.com/wp-content/uploads/2022/04/Lasagna-Recipe-F5.jpg",
+    "desc": "Ľahké jednoporcové lasagne s ochutenou morčacou paradajkovou omáčkou, jemnou cottage vrstvou a tenkou vrstvou roztopenej mozzarelly.",
+    "ingredients": [
+      [
+        "Mleté morčacie mäso, približne 5 % tuku",
+        "85 g"
+      ],
+      [
+        "Lasagne pláty, suché",
+        "28 g"
+      ],
+      [
+        "Cottage cheese light",
+        "70 g"
+      ],
+      [
+        "Mozzarella light",
+        "15 g"
+      ],
+      [
+        "Paradajková passata",
+        "130 g"
+      ],
+      [
+        "Cibuľa",
+        "25 g"
+      ],
+      [
+        "Paradajkový pretlak",
+        "8 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Olivový olej",
+        "1 g"
+      ],
+      [
+        "Soľ",
+        "1 g alebo podľa slanosti syrov"
+      ],
+      [
+        "Čierne korenie",
+        "0,3 g"
+      ],
+      [
+        "Sladká mletá paprika",
+        "0,5 g"
+      ],
+      [
+        "Sušené oregano",
+        "0,5 g"
+      ],
+      [
+        "Sušená bazalka",
+        "0,3 g"
+      ],
+      [
+        "Sušený tymian",
+        "0,2 g"
+      ],
+      [
+        "Muškátový oriešok",
+        "malá štipka"
+      ],
+      [
+        "Chilli vločky",
+        "voliteľne, malá štipka"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 190 °C (horný/dolný ohrev). Priprav si malú zapekaciu nádobu približne 12 × 15 cm; ak sa do nej lasagne pláty nezmestia, nalám ich na vhodné kúsky. Ak obal prikazuje pláty predvariť, postupuj podľa návodu výrobcu.",
+      "Cibuľu nakrájaj nadrobno a cesnak nasekaj. Na malej nepriľnavej panvici zohrej 1 g olivového oleja, pridaj cibuľu a restuj 3–4 minúty na stredne nízkej teplote, kým zmäkne a zosklovatie. Ak sa prichytáva, pridaj 1–2 lyžice vody.",
+      "Pridaj cesnak a restuj približne 20–30 sekúnd, len kým sa rozvonia. Pridaj mleté morčacie mäso, rozdeľ ho vareškou na malé kúsky a osoľ približne polovicou odváženej soli. Opekaj 4–5 minút, kým sa mäso zatiahne a stratí surovú ružovú farbu.",
+      "Prisyp čierne korenie, sladkú papriku, oregano, bazalku, tymian a prípadne chilli. Premiešaj, pridaj paradajkový pretlak a nechaj ho asi 30–45 sekúnd krátko opiecť, aby sa rozvinula jeho chuť.",
+      "Prilej passatu, premiešaj a priveď k miernemu prebublávaniu. Na nízkej až stredne nízkej teplote var odkryté 8–10 minút, občas premiešaj. Omáčka má zhustnúť, mäso musí byť úplne prepečené a jej chuť má byť výrazne paradajková, slaná a bylinková. Ochutnaj ju; podľa potreby pridaj zvyšnú soľ, korenie alebo štipku sladidla iba vtedy, ak je passata výrazne kyslá.",
+      "Cottage cheese daj do misky a vidličkou ho roztlač alebo krátko rozmixuj do hladšej konzistencie. Dochuť ho muškátovým orieškom, štipkou čierneho korenia a malou štipkou soli. Ochutnaj – má byť jemný, ale nie úplne nevýrazný.",
+      "Na dno nádoby rozotri tenkú vrstvu mäsovej omáčky. Ulož časť suchých lasagne plátov, rozotri časť cottage zmesi a pridaj ďalšiu vrstvu omáčky. Vrstvy zopakuj podľa veľkosti nádoby; skonči mäsovou omáčkou. Pláty musia byť čo najviac pokryté omáčkou, aby počas pečenia zmäkli. Ak je zmes príliš hustá a pláty nie sú zakryté, pridaj 1–2 lyžice vody.",
+      "Navrch rovnomerne rozlož 15 g nastrúhanej alebo natrhanej light mozzarelly. Nádobu voľne prikry alobalom a peč 20 minút. Potom alobal odstráň a dopekaj ďalších 5–8 minút, kým sú pláty mäkké a syr sa roztopí. Ak obal plátov vyžaduje dlhší čas, riaď sa ním a podľa potreby pridaj trochu vody a času.",
+      "Po vytiahnutí nechaj lasagne 5–8 minút odpočívať, aby sa vrstvy spevnili. Pred podávaním skontroluj, že sú pláty úplne mäkké a stred je horúci. Podávaj priamo z malej zapekacej nádoby."
+    ],
+    "source": "SAVOR · redakčne spracovaný jednoporcový recept; výživové hodnoty sú orientačný výpočet",
+    "sourceUrl": "https://thecozycook.com/lasagna/",
+    "photo": "The Cozy Cook · fotografia klasických zapekaných lasagní; ilustračná fotografia, nie presná fotografia tejto morčacej verzie",
+    "photoSourceUrl": "https://thecozycook.com/lasagna/",
+    "photoLicense": null,
+    "photoLicenseUrl": null,
+    "photoStatus": "source-attributed-license-unverified",
+    "portionGrams": 390,
+    "batchWeight": 390,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt; cieľová hodnota je približne 365 kcal na porciu. Výsledok závisí najmä od konkrétnej tučnosti morčacieho mäsa, cottage syra, mozzarelly a lasagne plátov.",
+    "nutritionExtras": {
+      "fiber": 3.2,
+      "sugars": 7.1,
+      "saturatedFat": 2.5,
+      "salt": 1.5,
+      "per100g": {
+        "fiber": 0.8,
+        "sugars": 1.8,
+        "saturatedFat": 0.8,
+        "salt": 0.38,
+        "kcal": 93.6,
+        "p": 9.5,
+        "c": 8.2,
+        "f": 2.4
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z generických výživových hodnôt. Započítané sú všetky suroviny vrátane oleja, syrov, pretlaku a korenín; pri použití výrobkov s inými hodnotami treba prepočítať.",
+      "reviewFlags": [
+        "Neoverené praktickým uvarením a odvážením hotovej porcie.",
+        "Fotografia je ilustračná a nezobrazuje presne túto morčaciu verziu."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a lepok. Skontroluj etikety konkrétnych syrov a cestovín."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Jedna sýta porcia ľahších lasagní s ochutenou morčacou paradajkovou omáčkou a jemnou cottage vrstvou.",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 25,
+    "tips": "Mäsovú omáčku ochutnaj ešte pred vrstvením. Musí byť o trochu výraznejšia, pretože cestoviny a cottage vrstva chuť zjemnia. Cottage vrstvu tiež osoľ a okoreň; nevynechaj muškátový oriešok.",
+    "variations": "Pri zámene morčacieho mäsa, syrov alebo plátov sa výživové hodnoty zmenia. Na zachovanie limitu pod 400 kcal používaj podobne chudé morčacie mäso a odváž všetky suroviny.",
+    "storage": "Najlepšia je čerstvá. Prípadný zvyšok rýchlo schlaď, uzavri a uchovaj v chladničke najviac 2 dni; dôkladne prehrej až do stredu.",
+    "testStatus": "untested",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "tryOnly": false,
+    "isPublic": true
   }
 ]
