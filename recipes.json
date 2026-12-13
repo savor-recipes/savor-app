@@ -70611,7 +70611,7 @@
       ]
     ],
     "steps": [
-      "Cícer sceď, prepláchni a dôkladne osušíš papierovou utierkou. Prebytočná voda by zmes zriedila a placky by sa rozpadávali.",
+      "Cícer sceď, prepláchni a dôkladne osuši papierovou utierkou. Prebytočná voda by zmes zriedila a placky by sa rozpadávali.",
       "Cícer roztlač vidličkou alebo krátko premixuj. Nechaj v ňom malé kúsky, aby mali placky štruktúru; nepremieňaj ho na úplne hladké pyré.",
       "Pridaj vaječný bielok, múku, pretlačený cesnak, nasekanú petržlenovú vňať, rímsku rascu, sladkú papriku, oregano, 0,8 g soli a čierne korenie. Dôkladne premiešaj a nechaj 5 minút postáť.",
       "Zmes má držať pokope po stlačení v dlani. Ak je stále príliš mokrá, nechaj ju ešte 3 minúty postáť; nepridávaj automaticky ďalšiu múku, aby placky neboli hutné. Vytvaruj 3 malé placky.",
@@ -70749,7 +70749,7 @@
     "steps": [
       "Tuniaka otvor, dôkladne sceď a vidličkou rozdeľ na menšie kúsky. Ak zostane v náplni tekutina, pita sa môže rozmočiť.",
       "Cottage cheese roztlač vidličkou. Ak chceš hladšiu náplň, krátko ho premixuj; nemixuj ho však dlho, aby príliš nezredol.",
-      "Kyslú uhorku nakrájaj na drobné kocky a osušíš papierovou utierkou. Cibuľu nasekaj nadrobno.",
+      "Kyslú uhorku nakrájaj na drobné kocky a osuši papierovou utierkou. Cibuľu nasekaj nadrobno.",
       "V miske zmiešaj cottage, dijonskú horčicu, citrónovú šťavu, sušený cesnak a čierne korenie. Pridaj tuniaka, uhorku a cibuľu a premiešaj. Ochutnaj pred dosolením; tuniak, horčica aj uhorky už môžu byť slané.",
       "Pitu opatrne otvor a rovnomerne naplň tuniakovou zmesou. Netlač náplň až k okraju, aby pri zapekaní nevytiekla.",
       "Navrch rozlož najemno nastrúhanú mozzarellu. Posyp oreganom a sladkou paprikou.",
@@ -71062,7 +71062,7 @@
       ]
     ],
     "steps": [
-      "Tofu vyber z obalu a dôkladne osušíš papierovou utierkou. Ak máš čas, zabaľ ho do čistej utierky a na 10 minút mierne zaťaž, aby sa zbavilo prebytočnej vody.",
+      "Tofu vyber z obalu a dôkladne osuši papierovou utierkou. Ak máš čas, zabaľ ho do čistej utierky a na 10 minút mierne zaťaž, aby sa zbavilo prebytočnej vody.",
       "Nakrájaj tofu na tenšie pásiky alebo malé kocky. V miske ho premiešaj so sójovou omáčkou, pretlačeným cesnakom a sušeným zázvorom. Nechaj 5 minút marinovať.",
       "Pridaj kukuričný škrob a premiešaj, aby sa každý kúsok obalil tenkou vrstvou. Škrob má vytvoriť jemný suchý povrch, nie hrubú pastu.",
       "Tofu rozlož v jednej vrstve do košíka air fryera, jemne potri odváženým 1 g oleja a peč pri 190 °C približne 12–15 minút. V polovici otoč alebo košíkom zatras. Na panvici opekaj na strednom ohni, kým budú všetky strany zlatisté.",
@@ -71112,9 +71112,9 @@
       "saturatedFat": 1.1,
       "salt": 0.25,
       "per100g": {
-        "kcal": 118.6,
+        "kcal": 115.2,
         "p": 10.5,
-        "c": 12.1,
+        "c": 15.8,
         "f": 1.4
       },
       "status": "estimated",
@@ -71129,9 +71129,9 @@
     },
     "id": "savor-matcha-rice-paper-mochi-bites",
     "name": "Matcha mochi bites z ryžového papiera",
-    "kcal": 172,
+    "kcal": 167,
     "p": 15.2,
-    "c": 17.5,
+    "c": 22.9,
     "f": 2,
     "time": 20,
     "cats": [
