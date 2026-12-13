@@ -1,5 +1,1794 @@
 [
   {
+    "id": "cilantro-viet-bowl",
+    "name": "Vietnamská kuracia miska s koriandrom",
+    "kcal": 425,
+    "p": 38,
+    "c": 51,
+    "f": 8,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "High Protein"
+    ],
+    "course": "hlavné jedlo",
+    "img": "https://images.pexels.com/photos/8678182/pexels-photo-8678182.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Vietnamská kuracia miska s koriandrom",
+    "ingredients": [
+      [
+        "kuracie prsia",
+        "130 g"
+      ],
+      [
+        "jazmínová ryža suchá",
+        "55 g"
+      ],
+      [
+        "mrkva",
+        "50 g"
+      ],
+      [
+        "uhorka",
+        "60 g"
+      ],
+      [
+        "červená kapusta",
+        "35 g"
+      ],
+      [
+        "koriander",
+        "8 g"
+      ],
+      [
+        "limetková šťava",
+        "15 g"
+      ],
+      [
+        "rybacia omáčka",
+        "8 g"
+      ],
+      [
+        "sójová omáčka",
+        "8 g"
+      ],
+      [
+        "med",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "Ryžu prepláchni a uvar podľa návodu; nechaj 5 minút prikrytú a prekypri.",
+      "Kuracie mäso nakrájaj na pásiky. Zmiešaj sójovú a rybaciu omáčku, polovicu limetky a med; mäso v zmesi obaľ.",
+      "Mäso opeč na nepriľnavej panvici 3–4 minúty z každej strany, až kým je úplne prepečené.",
+      "Mrkvu, uhorku a kapustu nakrájaj na tenké prúžky. Zvyšnú limetku zmiešaj s lyžicou vody.",
+      "Do misky rozdeľ ryžu, zeleninu a kuracie mäso; posyp čerstvým koriandrom a prelej zálievkou."
+    ],
+    "source": "SAVOR – redakčne spracovaný recept; výživové hodnoty sú orientačný odhad",
+    "sourceUrl": "https://www.pexels.com/photo/vegetable-dish-in-white-plastic-bowl-8678182/",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 420,
+    "batchWeight": 420,
+    "nutritionStatus": "Orientačný odhad z gramáží a generických hodnôt potravín; nie laboratórne meranie.",
+    "photo": "Pew Nguyen · Pexels",
+    "photoUrl": "https://images.pexels.com/photos/8678182/pexels-photo-8678182.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/vegetable-dish-in-white-plastic-bowl-8678182/",
+    "photoLicense": "Pexels License – free use; photographer credited as courtesy",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Fotografia zodpovedá hlavnému typu a vzhľadu jedla.",
+    "nutritionExtras": {
+      "fiber": 3,
+      "sugars": 5,
+      "saturatedFat": 3,
+      "salt": 2,
+      "per100g": {
+        "fiber": 0.71,
+        "sugars": 1.19,
+        "saturatedFat": 0.71,
+        "salt": 0.48,
+        "kcal": 101.2,
+        "p": 9,
+        "c": 12.1,
+        "f": 1.9
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z generických hodnôt potravín. Presnosť závisí od značiek, odkvapkania a úbytku vody.",
+      "reviewFlags": [
+        "Neoverené praktickým uvarením a odvážením hotovej dávky."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Skontroluj etikety konkrétnych výrobkov a alergény."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Vietnamská kuracia miska s koriandrom",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 15,
+    "tips": "Dressing ochutnaj pred zmiešaním a dochutenie skontroluj aj po odležaní.",
+    "variations": "Zámeny surovín menia výživové hodnoty; pri výmene surovín treba prepočítať porciu.",
+    "storage": "Podávaj čerstvé; zvyšky rýchlo schlaď a uchovaj v chlade."
+  },
+  {
+    "id": "cilantro-green-curry",
+    "name": "Thajské zelené kari s kuracím mäsom a koriandrom",
+    "kcal": 465,
+    "p": 39,
+    "c": 47,
+    "f": 14,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "High Protein"
+    ],
+    "course": "hlavné jedlo",
+    "img": "https://images.pexels.com/photos/38906797/pexels-photo-38906797/free-photo-of-delicious-thai-green-curry-with-chicken.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Thajské zelené kari s kuracím mäsom a koriandrom",
+    "ingredients": [
+      [
+        "kuracie prsia",
+        "130 g"
+      ],
+      [
+        "jazmínová ryža suchá",
+        "50 g"
+      ],
+      [
+        "light kokosové mlieko",
+        "100 ml"
+      ],
+      [
+        "zelená kari pasta",
+        "18 g"
+      ],
+      [
+        "cuketa",
+        "70 g"
+      ],
+      [
+        "červená paprika",
+        "60 g"
+      ],
+      [
+        "zelené fazuľky",
+        "50 g"
+      ],
+      [
+        "koriander",
+        "8 g"
+      ],
+      [
+        "limetková šťava",
+        "10 g"
+      ],
+      [
+        "rybacia omáčka",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "Ryžu uvar podľa návodu a odlož prikrytú.",
+      "Kari pastu rozvoňaj v hrnci s dvoma lyžicami kokosového mlieka asi minútu.",
+      "Pridaj kuracie mäso na kúsky, premiešaj, zalej zvyšným kokosovým mliekom a 50 ml vody; jemne var 6–8 minút.",
+      "Pridaj cuketu, papriku a fazuľky. Var ďalších 5–7 minút, kým je mäso hotové a zelenina mäkká, ale drží tvar.",
+      "Dochucuj rybacou omáčkou a limetkou. Po odstavení vmiešaj koriander a podávaj s ryžou."
+    ],
+    "source": "SAVOR – redakčne spracovaný recept; výživové hodnoty sú orientačný odhad",
+    "sourceUrl": "https://www.pexels.com/photo/delicious-thai-green-curry-with-chicken-38906797/",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 450,
+    "batchWeight": 450,
+    "nutritionStatus": "Orientačný odhad z gramáží a generických hodnôt potravín; nie laboratórne meranie.",
+    "photo": "Max Griss · Pexels",
+    "photoUrl": "https://images.pexels.com/photos/38906797/pexels-photo-38906797/free-photo-of-delicious-thai-green-curry-with-chicken.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/delicious-thai-green-curry-with-chicken-38906797/",
+    "photoLicense": "Pexels License – free use; photographer credited as courtesy",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Fotografia zodpovedá hlavnému typu a vzhľadu jedla.",
+    "nutritionExtras": {
+      "fiber": 3,
+      "sugars": 5,
+      "saturatedFat": 3,
+      "salt": 2,
+      "per100g": {
+        "fiber": 0.67,
+        "sugars": 1.11,
+        "saturatedFat": 0.67,
+        "salt": 0.44,
+        "kcal": 103.3,
+        "p": 8.7,
+        "c": 10.4,
+        "f": 3.1
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z generických hodnôt potravín. Presnosť závisí od značiek, odkvapkania a úbytku vody.",
+      "reviewFlags": [
+        "Neoverené praktickým uvarením a odvážením hotovej dávky."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Skontroluj etikety konkrétnych výrobkov a alergény."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Thajské zelené kari s kuracím mäsom a koriandrom",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 15,
+    "tips": "Dressing ochutnaj pred zmiešaním a dochutenie skontroluj aj po odležaní.",
+    "variations": "Zámeny surovín menia výživové hodnoty; pri výmene surovín treba prepočítať porciu.",
+    "storage": "Podávaj čerstvé; zvyšky rýchlo schlaď a uchovaj v chlade."
+  },
+  {
+    "id": "cilantro-mex-bowl",
+    "name": "Mexická kuracia miska s limetkou a koriandrom",
+    "kcal": 438,
+    "p": 40,
+    "c": 48,
+    "f": 9,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "High Protein"
+    ],
+    "course": "hlavné jedlo",
+    "img": "https://images.pexels.com/photos/9258726/pexels-photo-9258726.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Mexická kuracia miska s limetkou a koriandrom",
+    "ingredients": [
+      [
+        "kuracie prsia",
+        "130 g"
+      ],
+      [
+        "ryža suchá",
+        "45 g"
+      ],
+      [
+        "čierna fazuľa varená",
+        "55 g"
+      ],
+      [
+        "kukurica",
+        "35 g"
+      ],
+      [
+        "paradajka",
+        "70 g"
+      ],
+      [
+        "červená cibuľa",
+        "15 g"
+      ],
+      [
+        "avokádo",
+        "25 g"
+      ],
+      [
+        "koriander",
+        "8 g"
+      ],
+      [
+        "limetková šťava",
+        "15 g"
+      ],
+      [
+        "grécky jogurt 0 %",
+        "30 g"
+      ]
+    ],
+    "steps": [
+      "Ryžu uvar a fazuľu s kukuricou sceď a opláchni.",
+      "Kuracie mäso nakrájaj na kocky, osoľ, okoreň rascou a údenou paprikou a opeč 5–7 minút do úplného prepečenia.",
+      "Paradajku a cibuľu nakrájaj nadrobno, avokádo na kocky. Jogurt premiešaj s limetkou, soľou a trochou vody.",
+      "Do misky daj ryžu, fazuľu, kukuricu, zeleninu a mäso.",
+      "Pridaj jogurtový dressing, avokádo a nasekaný koriander."
+    ],
+    "source": "SAVOR – redakčne spracovaný recept; výživové hodnoty sú orientačný odhad",
+    "sourceUrl": "https://www.pexels.com/photo/mexican-burrito-bowl-9258726/",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 430,
+    "batchWeight": 430,
+    "nutritionStatus": "Orientačný odhad z gramáží a generických hodnôt potravín; nie laboratórne meranie.",
+    "photo": "Gonzalo Mendiola · Pexels",
+    "photoUrl": "https://images.pexels.com/photos/9258726/pexels-photo-9258726.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/mexican-burrito-bowl-9258726/",
+    "photoLicense": "Pexels License – free use; photographer credited as courtesy",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Fotografia zodpovedá hlavnému typu a vzhľadu jedla.",
+    "nutritionExtras": {
+      "fiber": 3,
+      "sugars": 5,
+      "saturatedFat": 3,
+      "salt": 2,
+      "per100g": {
+        "fiber": 0.7,
+        "sugars": 1.16,
+        "saturatedFat": 0.7,
+        "salt": 0.47,
+        "kcal": 101.9,
+        "p": 9.3,
+        "c": 11.2,
+        "f": 2.1
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z generických hodnôt potravín. Presnosť závisí od značiek, odkvapkania a úbytku vody.",
+      "reviewFlags": [
+        "Neoverené praktickým uvarením a odvážením hotovej dávky."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Skontroluj etikety konkrétnych výrobkov a alergény."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Mexická kuracia miska s limetkou a koriandrom",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 15,
+    "tips": "Dressing ochutnaj pred zmiešaním a dochutenie skontroluj aj po odležaní.",
+    "variations": "Zámeny surovín menia výživové hodnoty; pri výmene surovín treba prepočítať porciu.",
+    "storage": "Podávaj čerstvé; zvyšky rýchlo schlaď a uchovaj v chlade."
+  },
+  {
+    "id": "cilantro-shrimp",
+    "name": "Krevety s limetkou, zeleninou a koriandrom",
+    "kcal": 315,
+    "p": 31,
+    "c": 28,
+    "f": 8,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "High Protein"
+    ],
+    "course": "hlavné jedlo",
+    "img": "https://images.pexels.com/photos/27863236/pexels-photo-27863236/free-photo-of-shrimp-salad.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Krevety s limetkou, zeleninou a koriandrom",
+    "ingredients": [
+      [
+        "krevety olúpané",
+        "150 g"
+      ],
+      [
+        "ryžové rezance suché",
+        "35 g"
+      ],
+      [
+        "uhorka",
+        "60 g"
+      ],
+      [
+        "mrkva",
+        "45 g"
+      ],
+      [
+        "červená paprika",
+        "45 g"
+      ],
+      [
+        "koriander",
+        "10 g"
+      ],
+      [
+        "limetková šťava",
+        "20 g"
+      ],
+      [
+        "rybacia omáčka",
+        "6 g"
+      ],
+      [
+        "med",
+        "4 g"
+      ],
+      [
+        "cesnak",
+        "3 g"
+      ]
+    ],
+    "steps": [
+      "Rezance priprav podľa návodu, sceď a krátko prepláchni studenou vodou.",
+      "Krevety osušíš. Cesnak krátko rozvoňaj na nepriľnavej panvici, pridaj krevety a opekaj 1–2 minúty z každej strany, kým sú nepriehľadné.",
+      "Uhorku, mrkvu a papriku nakrájaj na tenké prúžky. Zmiešaj limetku, rybaciu omáčku a med.",
+      "Rezance premiešaj s polovicou zálievky, pridaj zeleninu a krevety.",
+      "Navrch daj nasekaný koriander a zvyšnú zálievku."
+    ],
+    "source": "SAVOR – redakčne spracovaný recept; výživové hodnoty sú orientačný odhad",
+    "sourceUrl": "https://www.pexels.com/photo/shrimp-salad-27863236/",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 360,
+    "batchWeight": 360,
+    "nutritionStatus": "Orientačný odhad z gramáží a generických hodnôt potravín; nie laboratórne meranie.",
+    "photo": "Ayat Shahin · Pexels",
+    "photoUrl": "https://images.pexels.com/photos/27863236/pexels-photo-27863236/free-photo-of-shrimp-salad.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/shrimp-salad-27863236/",
+    "photoLicense": "Pexels License – free use; photographer credited as courtesy",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Fotografia zodpovedá hlavnému typu a vzhľadu jedla.",
+    "nutritionExtras": {
+      "fiber": 3,
+      "sugars": 5,
+      "saturatedFat": 3,
+      "salt": 2,
+      "per100g": {
+        "fiber": 0.83,
+        "sugars": 1.39,
+        "saturatedFat": 0.83,
+        "salt": 0.56,
+        "kcal": 87.5,
+        "p": 8.6,
+        "c": 7.8,
+        "f": 2.2
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z generických hodnôt potravín. Presnosť závisí od značiek, odkvapkania a úbytku vody.",
+      "reviewFlags": [
+        "Neoverené praktickým uvarením a odvážením hotovej dávky."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Skontroluj etikety konkrétnych výrobkov a alergény."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Krevety s limetkou, zeleninou a koriandrom",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 15,
+    "tips": "Dressing ochutnaj pred zmiešaním a dochutenie skontroluj aj po odležaní.",
+    "variations": "Zámeny surovín menia výživové hodnoty; pri výmene surovín treba prepočítať porciu.",
+    "storage": "Podávaj čerstvé; zvyšky rýchlo schlaď a uchovaj v chlade."
+  },
+  {
+    "id": "larb-gai",
+    "name": "Larb gai – thajský šalát z mletého kuracieho mäsa",
+    "kcal": 305,
+    "p": 39,
+    "c": 16,
+    "f": 8,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "High Protein"
+    ],
+    "course": "hlavné jedlo",
+    "img": "https://images.pexels.com/photos/8678182/pexels-photo-8678182.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Larb gai – thajský šalát z mletého kuracieho mäsa",
+    "ingredients": [
+      [
+        "mleté kuracie prsia",
+        "140 g"
+      ],
+      [
+        "jazmínová ryža suchá",
+        "8 g"
+      ],
+      [
+        "šalotka",
+        "25 g"
+      ],
+      [
+        "jarná cibuľka",
+        "15 g"
+      ],
+      [
+        "koriander",
+        "8 g"
+      ],
+      [
+        "mäta",
+        "5 g"
+      ],
+      [
+        "limetková šťava",
+        "20 g"
+      ],
+      [
+        "rybacia omáčka",
+        "10 g"
+      ],
+      [
+        "uhorka",
+        "80 g"
+      ],
+      [
+        "šalátové listy",
+        "30 g"
+      ]
+    ],
+    "steps": [
+      "Ryžu nasucho opraž 3–4 minúty, nechaj vychladnúť a rozdrv na prášok.",
+      "Mleté mäso var na panvici s 2–3 lyžicami vody, rozdeľuj vareškou a priprav 6–8 minút, kým je úplne prepečené.",
+      "Odstav a vmiešaj rybaciu omáčku, limetku a čili. Chuť má byť výrazne kyslá, slaná a pikantná.",
+      "Pridaj šalotku, jarnú cibuľku, koriander, mätu a opraženú ryžu. Bylinky vmiešaj až po odstavení.",
+      "Podávaj v šalátových listoch s uhorkou; ak je zmes suchá, pridaj lyžicu vody a dolaď limetkou."
+    ],
+    "source": "SAVOR – redakčne spracovaný recept; výživové hodnoty sú orientačný odhad",
+    "sourceUrl": "https://www.pexels.com/photo/vegetable-dish-in-white-plastic-bowl-8678182/",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 330,
+    "batchWeight": 330,
+    "nutritionStatus": "Orientačný odhad z gramáží a generických hodnôt potravín; nie laboratórne meranie.",
+    "photo": "Pew Nguyen · Pexels",
+    "photoUrl": "https://images.pexels.com/photos/8678182/pexels-photo-8678182.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/vegetable-dish-in-white-plastic-bowl-8678182/",
+    "photoLicense": "Pexels License – free use; photographer credited as courtesy",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Reprezentatívna fotografia podobného jedla; presná úprava alebo posýpka sa môže líšiť.",
+    "nutritionExtras": {
+      "fiber": 3,
+      "sugars": 5,
+      "saturatedFat": 3,
+      "salt": 2,
+      "per100g": {
+        "fiber": 0.91,
+        "sugars": 1.52,
+        "saturatedFat": 0.91,
+        "salt": 0.61,
+        "kcal": 92.4,
+        "p": 11.8,
+        "c": 4.8,
+        "f": 2.4
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z generických hodnôt potravín. Presnosť závisí od značiek, odkvapkania a úbytku vody.",
+      "reviewFlags": [
+        "Neoverené praktickým uvarením a odvážením hotovej dávky."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Skontroluj etikety konkrétnych výrobkov a alergény."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Larb gai – thajský šalát z mletého kuracieho mäsa",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 15,
+    "tips": "Dressing ochutnaj pred zmiešaním a dochutenie skontroluj aj po odležaní.",
+    "variations": "Zámeny surovín menia výživové hodnoty; pri výmene surovín treba prepočítať porciu.",
+    "storage": "Podávaj čerstvé; zvyšky rýchlo schlaď a uchovaj v chlade."
+  },
+  {
+    "id": "parizsky-salat-sunka",
+    "name": "Parížsky šalát so šunkou – odľahčená lahôdková verzia",
+    "kcal": 180,
+    "p": 26.5,
+    "c": 7.3,
+    "f": 5.3,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Salads",
+      "Meal Prep"
+    ],
+    "course": "hlavné jedlo",
+    "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Parizsky%20salat.jpg",
+    "desc": "Parížsky šalát so šunkou – odľahčená lahôdková verzia",
+    "ingredients": [
+      [
+        "dusená šunka s vysokým podielom mäsa",
+        "450 g"
+      ],
+      [
+        "hrášok scedený",
+        "60 g"
+      ],
+      [
+        "kyslé uhorky",
+        "110 g"
+      ],
+      [
+        "cibuľa",
+        "15 g"
+      ],
+      [
+        "skyr",
+        "100 g"
+      ],
+      [
+        "light majonéza",
+        "25 g"
+      ],
+      [
+        "plnotučná horčica",
+        "15 g"
+      ],
+      [
+        "uhorkový nálev",
+        "15 g"
+      ],
+      [
+        "Worcesterská omáčka",
+        "5 g"
+      ],
+      [
+        "cukor",
+        "3 g"
+      ],
+      [
+        "čierne korenie",
+        "0.5 g"
+      ]
+    ],
+    "steps": [
+      "Šunku nakrájaj na krátke rezance široké 3–4 mm. Uhorky nakrájaj na drobné kocky a nechaj odkvapkať; hrášok sceď.",
+      "Cibuľu nasekaj najemno. Ak je ostrá, prelej ju v sitku vriacou vodou a nechaj vychladnúť.",
+      "Skyr, majonézu, horčicu, nálev, worcesterskú omáčku, cukor a korenie vymiešaj na dressing. Ochutnaj ho pred pridaním šunky.",
+      "Pridaj šunku, uhorky, hrášok a cibuľu. Premiešaj bez drvenia surovín.",
+      "Chlaď aspoň 3 hodiny. Pred podávaním premiešaj a dolaď kyslosť, soľ a korenie."
+    ],
+    "source": "SAVOR – redakčne spracovaný recept; výživové hodnoty sú orientačný odhad",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parizsky_salat.jpg",
+    "yieldCount": 4,
+    "yieldUnit": "porcie",
+    "portionGrams": 200,
+    "batchWeight": 800,
+    "nutritionStatus": "Orientačný odhad z gramáží a generických hodnôt potravín; nie laboratórne meranie.",
+    "photo": "10xxx01 · Wikimedia Commons · CC0 1.0",
+    "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Parizsky%20salat.jpg",
+    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Parizsky_salat.jpg",
+    "photoLicense": "CC0 1.0",
+    "photoLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "photoStatus": "Fotografia zodpovedá hlavnému typu a vzhľadu jedla.",
+    "nutritionExtras": {
+      "fiber": 3,
+      "sugars": 5,
+      "saturatedFat": 3,
+      "salt": 2,
+      "per100g": {
+        "fiber": 1.5,
+        "sugars": 2.5,
+        "saturatedFat": 1.5,
+        "salt": 1,
+        "kcal": 90,
+        "p": 13.3,
+        "c": 3.6,
+        "f": 2.6
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z generických hodnôt potravín. Presnosť závisí od značiek, odkvapkania a úbytku vody.",
+      "reviewFlags": [
+        "Neoverené praktickým uvarením a odvážením hotovej dávky."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Skontroluj etikety konkrétnych výrobkov a alergény."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Parížsky šalát so šunkou – odľahčená lahôdková verzia",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 15,
+    "tips": "Dressing ochutnaj pred zmiešaním a dochutenie skontroluj aj po odležaní.",
+    "variations": "Zámeny surovín menia výživové hodnoty; pri výmene surovín treba prepočítať porciu.",
+    "storage": "Uchovávaj v uzavretej nádobe pri 0–4 °C a spotrebuj do 2 dní."
+  },
+  {
+    "id": "sunkovo-vajickovy-salat",
+    "name": "Šunkovo-vajíčkový lahôdkový šalát",
+    "kcal": 170,
+    "p": 20,
+    "c": 7.8,
+    "f": 6,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Salads",
+      "Meal Prep"
+    ],
+    "course": "hlavné jedlo",
+    "img": "https://images.pexels.com/photos/24356956/pexels-photo-24356956.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Šunkovo-vajíčkový lahôdkový šalát",
+    "ingredients": [
+      [
+        "dusená šunka",
+        "250 g"
+      ],
+      [
+        "vajcia uvarené natvrdo",
+        "150 g"
+      ],
+      [
+        "kyslé uhorky",
+        "100 g"
+      ],
+      [
+        "hrášok",
+        "50 g"
+      ],
+      [
+        "skyr",
+        "100 g"
+      ],
+      [
+        "light majonéza",
+        "35 g"
+      ],
+      [
+        "Dijonská horčica",
+        "10 g"
+      ],
+      [
+        "uhorkový nálev",
+        "15 g"
+      ],
+      [
+        "pažítka",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "Vajcia var 9–10 minút, schlaď, ošúp a nakrájaj na malé kocky.",
+      "Šunku a uhorky nakrájaj na približne 5 mm kocky; hrášok sceď.",
+      "Skyr premiešaj s majonézou, horčicou, nálevom, korením a soľou.",
+      "Zľahka vmiešaj šunku, vajcia, uhorky a hrášok; nakoniec pridaj pažítku.",
+      "Chlaď 1–2 hodiny. Pred podávaním premiešaj a podľa potreby zjemni lyžičkou nálevu."
+    ],
+    "source": "SAVOR – redakčne spracovaný recept; výživové hodnoty sú orientačný odhad",
+    "sourceUrl": "https://www.pexels.com/photo/egg-salad-24356956/",
+    "yieldCount": 4,
+    "yieldUnit": "porcie",
+    "portionGrams": 190,
+    "batchWeight": 760,
+    "nutritionStatus": "Orientačný odhad z gramáží a generických hodnôt potravín; nie laboratórne meranie.",
+    "photo": "Gülnihalce · Pexels",
+    "photoUrl": "https://images.pexels.com/photos/24356956/pexels-photo-24356956.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/egg-salad-24356956/",
+    "photoLicense": "Pexels License – free use; photographer credited as courtesy",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Reprezentatívna fotografia podobného jedla; presná úprava alebo posýpka sa môže líšiť.",
+    "nutritionExtras": {
+      "fiber": 3,
+      "sugars": 5,
+      "saturatedFat": 3,
+      "salt": 2,
+      "per100g": {
+        "fiber": 1.58,
+        "sugars": 2.63,
+        "saturatedFat": 1.58,
+        "salt": 1.05,
+        "kcal": 89.5,
+        "p": 10.5,
+        "c": 4.1,
+        "f": 3.2
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z generických hodnôt potravín. Presnosť závisí od značiek, odkvapkania a úbytku vody.",
+      "reviewFlags": [
+        "Neoverené praktickým uvarením a odvážením hotovej dávky."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Skontroluj etikety konkrétnych výrobkov a alergény."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Šunkovo-vajíčkový lahôdkový šalát",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 15,
+    "tips": "Dressing ochutnaj pred zmiešaním a dochutenie skontroluj aj po odležaní.",
+    "variations": "Zámeny surovín menia výživové hodnoty; pri výmene surovín treba prepočítať porciu.",
+    "storage": "Uchovávaj v uzavretej nádobe pri 0–4 °C a spotrebuj do 2 dní."
+  },
+  {
+    "id": "kuraci-lahodkovy-salat",
+    "name": "Kurací lahôdkový šalát s jogurtovým dressingom",
+    "kcal": 153,
+    "p": 25.5,
+    "c": 6,
+    "f": 3.5,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Salads",
+      "Meal Prep"
+    ],
+    "course": "hlavné jedlo",
+    "img": "https://images.pexels.com/photos/28698363/pexels-photo-28698363/free-photo-of-delicious-chicken-salad-with-fresh-vegetables.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Kurací lahôdkový šalát s jogurtovým dressingom",
+    "ingredients": [
+      [
+        "kuracie prsia surové",
+        "300 g"
+      ],
+      [
+        "stonkový zeler",
+        "60 g"
+      ],
+      [
+        "kyslé uhorky",
+        "80 g"
+      ],
+      [
+        "jablko",
+        "70 g"
+      ],
+      [
+        "skyr",
+        "140 g"
+      ],
+      [
+        "light majonéza",
+        "25 g"
+      ],
+      [
+        "Dijonská horčica",
+        "10 g"
+      ],
+      [
+        "citrónová šťava",
+        "10 g"
+      ],
+      [
+        "pažítka",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "Kuracie prsia uvar v mierne osolenej vode 12–15 minút podľa hrúbky, kým sú úplne prepečené. Nechaj vychladnúť a nakrájaj.",
+      "Zeler nakrájaj na tenké plátky, uhorky na malé kocky a jablko na drobné kúsky; jablko premiešaj s citrónom.",
+      "Skyr, majonézu a horčicu vymiešaj, osoľ a okoreň.",
+      "Mäso premiešaj so zeleninou a jablkom, pridaj dressing a pažítku.",
+      "Nechaj hodinu odležať v chlade; spotrebuj do 2 dní."
+    ],
+    "source": "SAVOR – redakčne spracovaný recept; výživové hodnoty sú orientačný odhad",
+    "sourceUrl": "https://www.pexels.com/photo/chicken-salad-28698363/",
+    "yieldCount": 4,
+    "yieldUnit": "porcie",
+    "portionGrams": 190,
+    "batchWeight": 760,
+    "nutritionStatus": "Orientačný odhad z gramáží a generických hodnôt potravín; nie laboratórne meranie.",
+    "photo": "Nadin Sh · Pexels",
+    "photoUrl": "https://images.pexels.com/photos/28698363/pexels-photo-28698363/free-photo-of-delicious-chicken-salad-with-fresh-vegetables.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/chicken-salad-28698363/",
+    "photoLicense": "Pexels License – free use; photographer credited as courtesy",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Fotografia zodpovedá hlavnému typu a vzhľadu jedla.",
+    "nutritionExtras": {
+      "fiber": 3,
+      "sugars": 5,
+      "saturatedFat": 3,
+      "salt": 2,
+      "per100g": {
+        "fiber": 1.58,
+        "sugars": 2.63,
+        "saturatedFat": 1.58,
+        "salt": 1.05,
+        "kcal": 80.5,
+        "p": 13.4,
+        "c": 3.2,
+        "f": 1.8
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z generických hodnôt potravín. Presnosť závisí od značiek, odkvapkania a úbytku vody.",
+      "reviewFlags": [
+        "Neoverené praktickým uvarením a odvážením hotovej dávky."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Skontroluj etikety konkrétnych výrobkov a alergény."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Kurací lahôdkový šalát s jogurtovým dressingom",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 15,
+    "tips": "Dressing ochutnaj pred zmiešaním a dochutenie skontroluj aj po odležaní.",
+    "variations": "Zámeny surovín menia výživové hodnoty; pri výmene surovín treba prepočítať porciu.",
+    "storage": "Uchovávaj v uzavretej nádobe pri 0–4 °C a spotrebuj do 2 dní."
+  },
+  {
+    "id": "vajickovy-salat-pazitka",
+    "name": "Vajíčkový šalát s pažítkou",
+    "kcal": 173,
+    "p": 13.8,
+    "c": 4.5,
+    "f": 11,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Salads",
+      "Meal Prep"
+    ],
+    "course": "hlavné jedlo",
+    "img": "https://images.pexels.com/photos/24356956/pexels-photo-24356956.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Vajíčkový šalát s pažítkou",
+    "ingredients": [
+      [
+        "vajcia",
+        "300 g"
+      ],
+      [
+        "skyr",
+        "120 g"
+      ],
+      [
+        "light majonéza",
+        "35 g"
+      ],
+      [
+        "Dijonská horčica",
+        "10 g"
+      ],
+      [
+        "jarná cibuľka",
+        "25 g"
+      ],
+      [
+        "pažítka",
+        "10 g"
+      ],
+      [
+        "citrónová šťava",
+        "8 g"
+      ]
+    ],
+    "steps": [
+      "Vajcia var 9–10 minút, schlaď, ošúp a nechaj úplne vychladnúť.",
+      "Vajcia nakrájaj na kúsky; časť žĺtkov môžeš roztlačiť, aby šalát prirodzene zhustol.",
+      "Skyr zmiešaj s majonézou, horčicou, citrónovou šťavou, soľou a korením.",
+      "Jemne vmiešaj vajcia, nasekanú jarnú cibuľku a pažítku.",
+      "Chlaď 30–60 minút a podávaj posypaný čerstvou pažítkou."
+    ],
+    "source": "SAVOR – redakčne spracovaný recept; výživové hodnoty sú orientačný odhad",
+    "sourceUrl": "https://www.pexels.com/photo/egg-salad-24356956/",
+    "yieldCount": 4,
+    "yieldUnit": "porcie",
+    "portionGrams": 155,
+    "batchWeight": 620,
+    "nutritionStatus": "Orientačný odhad z gramáží a generických hodnôt potravín; nie laboratórne meranie.",
+    "photo": "Gülnihalce · Pexels",
+    "photoUrl": "https://images.pexels.com/photos/24356956/pexels-photo-24356956.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/egg-salad-24356956/",
+    "photoLicense": "Pexels License – free use; photographer credited as courtesy",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Reprezentatívna fotografia podobného jedla; presná úprava alebo posýpka sa môže líšiť.",
+    "nutritionExtras": {
+      "fiber": 3,
+      "sugars": 5,
+      "saturatedFat": 3,
+      "salt": 2,
+      "per100g": {
+        "fiber": 1.94,
+        "sugars": 3.23,
+        "saturatedFat": 1.94,
+        "salt": 1.29,
+        "kcal": 111.6,
+        "p": 8.9,
+        "c": 2.9,
+        "f": 7.1
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z generických hodnôt potravín. Presnosť závisí od značiek, odkvapkania a úbytku vody.",
+      "reviewFlags": [
+        "Neoverené praktickým uvarením a odvážením hotovej dávky."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Skontroluj etikety konkrétnych výrobkov a alergény."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Vajíčkový šalát s pažítkou",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 15,
+    "tips": "Dressing ochutnaj pred zmiešaním a dochutenie skontroluj aj po odležaní.",
+    "variations": "Zámeny surovín menia výživové hodnoty; pri výmene surovín treba prepočítať porciu.",
+    "storage": "Uchovávaj v uzavretej nádobe pri 0–4 °C a spotrebuj do 2 dní."
+  },
+  {
+    "id": "tuniakovy-salat",
+    "name": "Tuniakový lahôdkový šalát s uhorkami",
+    "kcal": 128,
+    "p": 20.8,
+    "c": 6.8,
+    "f": 2.3,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Salads",
+      "Meal Prep"
+    ],
+    "course": "hlavné jedlo",
+    "img": "https://images.pexels.com/photos/19051902/pexels-photo-19051902.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Tuniakový lahôdkový šalát s uhorkami",
+    "ingredients": [
+      [
+        "tuniak vo vlastnej šťave scedený",
+        "240 g"
+      ],
+      [
+        "kyslé uhorky",
+        "100 g"
+      ],
+      [
+        "kukurica",
+        "60 g"
+      ],
+      [
+        "červená cibuľa",
+        "20 g"
+      ],
+      [
+        "skyr",
+        "130 g"
+      ],
+      [
+        "light majonéza",
+        "20 g"
+      ],
+      [
+        "Dijonská horčica",
+        "8 g"
+      ],
+      [
+        "citrónová šťava",
+        "12 g"
+      ]
+    ],
+    "steps": [
+      "Tuniaka dôkladne sceď a rozdeľ vidličkou na menšie kúsky. Uhorky nakrájaj nadrobno a nechaj odkvapkať.",
+      "Cibuľu nasekaj najemno; ak je ostrá, prepláchni ju studenou vodou a osušíš.",
+      "Skyr, majonézu, horčicu a citrón premiešaj; dosoľ až po ochutnaní, tuniak býva slaný.",
+      "Vmiešaj tuniaka, uhorky, kukuricu a cibuľu bez rozdrvenia väčších kúskov.",
+      "Chlaď 30 minút, pred podávaním dolaď citrónom alebo trochou vody."
+    ],
+    "source": "SAVOR – redakčne spracovaný recept; výživové hodnoty sú orientačný odhad",
+    "sourceUrl": "https://www.pexels.com/photo/tuna-salad-19051902/",
+    "yieldCount": 4,
+    "yieldUnit": "porcie",
+    "portionGrams": 163,
+    "batchWeight": 650,
+    "nutritionStatus": "Orientačný odhad z gramáží a generických hodnôt potravín; nie laboratórne meranie.",
+    "photo": "Nadin Sh · Pexels",
+    "photoUrl": "https://images.pexels.com/photos/19051902/pexels-photo-19051902.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/tuna-salad-19051902/",
+    "photoLicense": "Pexels License – free use; photographer credited as courtesy",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Reprezentatívna fotografia podobného jedla; presná úprava alebo posýpka sa môže líšiť.",
+    "nutritionExtras": {
+      "fiber": 3,
+      "sugars": 5,
+      "saturatedFat": 3,
+      "salt": 2,
+      "per100g": {
+        "fiber": 1.84,
+        "sugars": 3.07,
+        "saturatedFat": 1.84,
+        "salt": 1.23,
+        "kcal": 78.5,
+        "p": 12.8,
+        "c": 4.2,
+        "f": 1.4
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z generických hodnôt potravín. Presnosť závisí od značiek, odkvapkania a úbytku vody.",
+      "reviewFlags": [
+        "Neoverené praktickým uvarením a odvážením hotovej dávky."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Skontroluj etikety konkrétnych výrobkov a alergény."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Tuniakový lahôdkový šalát s uhorkami",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 15,
+    "tips": "Dressing ochutnaj pred zmiešaním a dochutenie skontroluj aj po odležaní.",
+    "variations": "Zámeny surovín menia výživové hodnoty; pri výmene surovín treba prepočítať porciu.",
+    "storage": "Uchovávaj v uzavretej nádobe pri 0–4 °C a spotrebuj do 2 dní."
+  },
+  {
+    "id": "zemiakovo-sunkovy-salat",
+    "name": "Zemiakovo-šunkový lahôdkový šalát",
+    "kcal": 190,
+    "p": 18.5,
+    "c": 23.3,
+    "f": 3.3,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Salads",
+      "Meal Prep"
+    ],
+    "course": "hlavné jedlo",
+    "img": "https://images.pexels.com/photos/29929784/pexels-photo-29929784/free-photo-of-traditional-slovak-christmas-potato-salad-on-table.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Zemiakovo-šunkový lahôdkový šalát",
+    "ingredients": [
+      [
+        "zemiaky varný typ A",
+        "500 g"
+      ],
+      [
+        "dusená šunka",
+        "180 g"
+      ],
+      [
+        "kyslé uhorky",
+        "100 g"
+      ],
+      [
+        "hrášok",
+        "60 g"
+      ],
+      [
+        "skyr",
+        "100 g"
+      ],
+      [
+        "light majonéza",
+        "30 g"
+      ],
+      [
+        "horčica",
+        "12 g"
+      ],
+      [
+        "uhorkový nálev",
+        "20 g"
+      ],
+      [
+        "cibuľa",
+        "15 g"
+      ]
+    ],
+    "steps": [
+      "Zemiaky uvar v šupke 18–25 minút, sceď, úplne vychlaď, ošúp a nakrájaj na kocky 1,5 cm.",
+      "Šunku a uhorky nakrájaj na kocky, hrášok sceď a cibuľu nasekaj najemno.",
+      "Skyr zmiešaj s majonézou, horčicou a nálevom; dressing ochutnaj a výraznejšie dochuť, zemiaky chuť zjemnia.",
+      "Všetky suroviny spoj opatrne, aby sa zemiaky nerozpadli. Dressing pridávaj postupne.",
+      "Nechaj chladiť aspoň 2 hodiny, potom jemne premiešaj a dolaď soľou, korením a nálevom."
+    ],
+    "source": "SAVOR – redakčne spracovaný recept; výživové hodnoty sú orientačný odhad",
+    "sourceUrl": "https://www.pexels.com/photo/traditional-slovak-christmas-potato-salad-29929784/",
+    "yieldCount": 4,
+    "yieldUnit": "porcie",
+    "portionGrams": 238,
+    "batchWeight": 950,
+    "nutritionStatus": "Orientačný odhad z gramáží a generických hodnôt potravín; nie laboratórne meranie.",
+    "photo": "Raymond Petrik · Pexels",
+    "photoUrl": "https://images.pexels.com/photos/29929784/pexels-photo-29929784/free-photo-of-traditional-slovak-christmas-potato-salad-on-table.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/traditional-slovak-christmas-potato-salad-29929784/",
+    "photoLicense": "Pexels License – free use; photographer credited as courtesy",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Fotografia zodpovedá hlavnému typu a vzhľadu jedla.",
+    "nutritionExtras": {
+      "fiber": 3,
+      "sugars": 5,
+      "saturatedFat": 3,
+      "salt": 2,
+      "per100g": {
+        "fiber": 1.26,
+        "sugars": 2.1,
+        "saturatedFat": 1.26,
+        "salt": 0.84,
+        "kcal": 79.8,
+        "p": 7.8,
+        "c": 9.8,
+        "f": 1.4
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z generických hodnôt potravín. Presnosť závisí od značiek, odkvapkania a úbytku vody.",
+      "reviewFlags": [
+        "Neoverené praktickým uvarením a odvážením hotovej dávky."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Skontroluj etikety konkrétnych výrobkov a alergény."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Zemiakovo-šunkový lahôdkový šalát",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 15,
+    "tips": "Dressing ochutnaj pred zmiešaním a dochutenie skontroluj aj po odležaní.",
+    "variations": "Zámeny surovín menia výživové hodnoty; pri výmene surovín treba prepočítať porciu.",
+    "storage": "Uchovávaj v uzavretej nádobe pri 0–4 °C a spotrebuj do 2 dní."
+  },
+  {
+    "id": "sulance-mak",
+    "name": "Klasické makové šúľance",
+    "kcal": 520,
+    "p": 16,
+    "c": 87,
+    "f": 12,
+    "time": 60,
+    "tag": "Traditional dessert",
+    "cats": [
+      "Dessert",
+      "Traditional",
+      "Sweet"
+    ],
+    "course": "dezert",
+    "img": "https://images.pexels.com/photos/41063252/pexels-photo-41063252/free-photo-of-close-up-of-homemade-potato-dumplings-on-plate.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Klasické makové šúľance",
+    "ingredients": [
+      [
+        "uvarené vychladnuté zemiaky",
+        "500 g"
+      ],
+      [
+        "polohrubá múka",
+        "160 g"
+      ],
+      [
+        "detská krupica",
+        "30 g"
+      ],
+      [
+        "vajce",
+        "50 g"
+      ],
+      [
+        "soľ",
+        "3 g"
+      ],
+      [
+        "mletý mak",
+        "60 g"
+      ],
+      [
+        "maslo",
+        "20 g"
+      ],
+      [
+        "práškový cukor",
+        "24 g"
+      ]
+    ],
+    "steps": [
+      "Zemiaky uvar v šupke, úplne vychlaď, ošúp a najemno nastrúhaj.",
+      "Pridaj vajce, soľ, krupicu a postupne múku. Spoj len krátko na mäkké cesto; múku pridávaj postupne.",
+      "Na pomúčenej doske vyvaľkaj valčeky hrubé 1–1,5 cm, nakrájaj na kúsky dlhé 3–4 cm a jemne pošúľaj.",
+      "Var po dávkach v mierne vriacej osolenej vode. Po vyplávaní var ešte 1–2 minúty a jeden kus rozkroj na kontrolu stredu.",
+      "Maslo roztop. Mak zmiešaj s cukrom a štipkou soli; horúce šúľance prelej maslom a obaľ v makovej zmesi."
+    ],
+    "source": "SAVOR – redakčne spracovaný recept; výživové hodnoty sú orientačný odhad",
+    "sourceUrl": "https://www.pexels.com/photo/close-up-of-homemade-potato-dumplings-on-plate-41063252/",
+    "yieldCount": 4,
+    "yieldUnit": "porcie",
+    "portionGrams": 65,
+    "batchWeight": 260,
+    "nutritionStatus": "Orientačný odhad z gramáží a generických hodnôt potravín; nie laboratórne meranie.",
+    "photo": "Maroš Markovič · Pexels",
+    "photoUrl": "https://images.pexels.com/photos/41063252/pexels-photo-41063252/free-photo-of-close-up-of-homemade-potato-dumplings-on-plate.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/close-up-of-homemade-potato-dumplings-on-plate-41063252/",
+    "photoLicense": "Pexels License – free use; photographer credited as courtesy",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Fotografia zodpovedá hlavnému typu a vzhľadu jedla.",
+    "nutritionExtras": {
+      "fiber": 3,
+      "sugars": 5,
+      "saturatedFat": 3,
+      "salt": 2,
+      "per100g": {
+        "fiber": 4.62,
+        "sugars": 7.69,
+        "saturatedFat": 4.62,
+        "salt": 3.08,
+        "kcal": 800,
+        "p": 24.6,
+        "c": 133.8,
+        "f": 18.5
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z generických hodnôt potravín. Presnosť závisí od značiek, odkvapkania a úbytku vody.",
+      "reviewFlags": [
+        "Neoverené praktickým uvarením a odvážením hotovej dávky."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Skontroluj etikety konkrétnych výrobkov a alergény."
+    },
+    "isMealPrep": false,
+    "isSingleServe": false,
+    "about": "Klasické makové šúľance",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 35,
+    "tips": "Použi úplne vychladnuté zemiaky a múku pridávaj postupne; cesto dlho nemies.",
+    "variations": "Zámeny surovín menia výživové hodnoty; pri výmene surovín treba prepočítať porciu.",
+    "storage": "Uvarené šúľance skladuj bez posýpky v chladničke najviac 2 dni."
+  },
+  {
+    "id": "sulance-slivky",
+    "name": "Slivkové šúľance s vanilkovým tvarohovým krémom",
+    "kcal": 455,
+    "p": 25,
+    "c": 79,
+    "f": 6,
+    "time": 60,
+    "tag": "Traditional dessert",
+    "cats": [
+      "Dessert",
+      "Traditional",
+      "Sweet"
+    ],
+    "course": "dezert",
+    "img": "https://images.pexels.com/photos/19969457/pexels-photo-19969457.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "desc": "Slivkové šúľance s vanilkovým tvarohovým krémom",
+    "ingredients": [
+      [
+        "zemiakové šúľance uvarené",
+        "600 g"
+      ],
+      [
+        "slivky",
+        "240 g"
+      ],
+      [
+        "nízkotučný tvaroh",
+        "160 g"
+      ],
+      [
+        "skyr",
+        "60 g"
+      ],
+      [
+        "med",
+        "15 g"
+      ],
+      [
+        "citrónová šťava",
+        "8 g"
+      ],
+      [
+        "škorica",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Slivky vykôstkuj a nakrájaj. Zahrievaj ich s citrónom, škoricou a dvoma lyžicami vody 5–7 minút, kým zmäknú a pustia šťavu.",
+      "Tvaroh premiešaj so skyrom, medom a vanilkou do hladkého krému; podľa potreby zrieď lyžicou mlieka.",
+      "Šúľance uvar podľa základného postupu; po vyplávaní ešte 1–2 minúty, potom sceď.",
+      "Rozdeľ ich na taniere, prelej teplými slivkami aj šťavou a podávaj s tvarohovým krémom."
+    ],
+    "source": "SAVOR – redakčne spracovaný recept; výživové hodnoty sú orientačný odhad",
+    "sourceUrl": "https://www.pexels.com/photo/sweet-dumplings-in-sauce-19969457/",
+    "yieldCount": 4,
+    "yieldUnit": "porcie",
+    "portionGrams": 73,
+    "batchWeight": 292,
+    "nutritionStatus": "Orientačný odhad z gramáží a generických hodnôt potravín; nie laboratórne meranie.",
+    "photo": "Valeria Boltneva · Pexels",
+    "photoUrl": "https://images.pexels.com/photos/19969457/pexels-photo-19969457.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "photoSourceUrl": "https://www.pexels.com/photo/sweet-dumplings-in-sauce-19969457/",
+    "photoLicense": "Pexels License – free use; photographer credited as courtesy",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Reprezentatívna fotografia podobného jedla; presná úprava alebo posýpka sa môže líšiť.",
+    "nutritionExtras": {
+      "fiber": 3,
+      "sugars": 5,
+      "saturatedFat": 3,
+      "salt": 2,
+      "per100g": {
+        "fiber": 4.11,
+        "sugars": 6.85,
+        "saturatedFat": 4.11,
+        "salt": 2.74,
+        "kcal": 623.3,
+        "p": 34.2,
+        "c": 108.2,
+        "f": 8.2
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z generických hodnôt potravín. Presnosť závisí od značiek, odkvapkania a úbytku vody.",
+      "reviewFlags": [
+        "Neoverené praktickým uvarením a odvážením hotovej dávky."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Skontroluj etikety konkrétnych výrobkov a alergény."
+    },
+    "isMealPrep": false,
+    "isSingleServe": false,
+    "about": "Slivkové šúľance s vanilkovým tvarohovým krémom",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 35,
+    "tips": "Použi úplne vychladnuté zemiaky a múku pridávaj postupne; cesto dlho nemies.",
+    "variations": "Zámeny surovín menia výživové hodnoty; pri výmene surovín treba prepočítať porciu.",
+    "storage": "Uvarené šúľance skladuj bez posýpky v chladničke najviac 2 dni."
+  },
+  {
+    "id": "sulance-orechy-karamel",
+    "name": "Orechovo-karamelové šúľance",
+    "kcal": 570,
+    "p": 17,
+    "c": 86,
+    "f": 20,
+    "time": 60,
+    "tag": "Traditional dessert",
+    "cats": [
+      "Dessert",
+      "Traditional",
+      "Sweet"
+    ],
+    "course": "dezert",
+    "img": "https://images.pexels.com/photos/8601677/pexels-photo-8601677.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "desc": "Orechovo-karamelové šúľance",
+    "ingredients": [
+      [
+        "zemiakové šúľance uvarené",
+        "600 g"
+      ],
+      [
+        "vlašské orechy",
+        "48 g"
+      ],
+      [
+        "maslo",
+        "16 g"
+      ],
+      [
+        "trstinový cukor",
+        "20 g"
+      ],
+      [
+        "med",
+        "12 g"
+      ],
+      [
+        "soľ",
+        "0.5 g"
+      ]
+    ],
+    "steps": [
+      "Orechy nasekaj nahrubo a nasucho opraž 2–3 minúty, kým sa rozvoňajú; odlož.",
+      "Na panvici roztop maslo, pridaj cukor, med a štipku soli. Zahrievaj 1–2 minúty, kým sa cukor rozpustí a zmes jemne prebubláva.",
+      "Pridaj 1–2 lyžice vody z varenia šúľancov a miešaj na lesklú omáčku. Vmiešaj orechy.",
+      "Pridaj uvarené šúľance a rýchlo ich obaľ v orechovom karameli; podávaj hneď."
+    ],
+    "source": "SAVOR – redakčne spracovaný recept; výživové hodnoty sú orientačný odhad",
+    "sourceUrl": "https://www.pexels.com/photo/close-up-of-dumplings-8601677/",
+    "yieldCount": 4,
+    "yieldUnit": "porcie",
+    "portionGrams": 68,
+    "batchWeight": 272,
+    "nutritionStatus": "Orientačný odhad z gramáží a generických hodnôt potravín; nie laboratórne meranie.",
+    "photo": "Polina Tankilevitch · Pexels",
+    "photoUrl": "https://images.pexels.com/photos/8601677/pexels-photo-8601677.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "photoSourceUrl": "https://www.pexels.com/photo/close-up-of-dumplings-8601677/",
+    "photoLicense": "Pexels License – free use; photographer credited as courtesy",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Reprezentatívna fotografia podobného jedla; presná úprava alebo posýpka sa môže líšiť.",
+    "nutritionExtras": {
+      "fiber": 3,
+      "sugars": 5,
+      "saturatedFat": 3,
+      "salt": 2,
+      "per100g": {
+        "fiber": 4.41,
+        "sugars": 7.35,
+        "saturatedFat": 4.41,
+        "salt": 2.94,
+        "kcal": 838.2,
+        "p": 25,
+        "c": 126.5,
+        "f": 29.4
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z generických hodnôt potravín. Presnosť závisí od značiek, odkvapkania a úbytku vody.",
+      "reviewFlags": [
+        "Neoverené praktickým uvarením a odvážením hotovej dávky."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Skontroluj etikety konkrétnych výrobkov a alergény."
+    },
+    "isMealPrep": false,
+    "isSingleServe": false,
+    "about": "Orechovo-karamelové šúľance",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 35,
+    "tips": "Použi úplne vychladnuté zemiaky a múku pridávaj postupne; cesto dlho nemies.",
+    "variations": "Zámeny surovín menia výživové hodnoty; pri výmene surovín treba prepočítať porciu.",
+    "storage": "Uvarené šúľance skladuj bez posýpky v chladničke najviac 2 dni."
+  },
+  {
+    "id": "sulance-pistacia",
+    "name": "Pistáciové šúľance s tvarohovým krémom",
+    "kcal": 545,
+    "p": 28,
+    "c": 78,
+    "f": 15,
+    "time": 60,
+    "tag": "Traditional dessert",
+    "cats": [
+      "Dessert",
+      "Traditional",
+      "Sweet"
+    ],
+    "course": "dezert",
+    "img": "https://images.pexels.com/photos/16204686/pexels-photo-16204686.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "desc": "Pistáciové šúľance s tvarohovým krémom",
+    "ingredients": [
+      [
+        "zemiakové šúľance uvarené",
+        "600 g"
+      ],
+      [
+        "nízkotučný tvaroh",
+        "160 g"
+      ],
+      [
+        "skyr",
+        "60 g"
+      ],
+      [
+        "pistáciová pasta 100 %",
+        "24 g"
+      ],
+      [
+        "pistácie",
+        "16 g"
+      ],
+      [
+        "med",
+        "12 g"
+      ],
+      [
+        "mlieko",
+        "15 ml"
+      ]
+    ],
+    "steps": [
+      "Tvaroh premiešaj so skyrom, pistáciovou pastou, medom a mliekom do hustého hladkého krému.",
+      "Pistácie nasekaj a krátko nasucho opraž, aby sa zvýraznila ich vôňa.",
+      "Šúľance uvar podľa základného postupu, sceď a rozdeľ na taniere.",
+      "Pridaj pistáciový krém a posyp opraženými pistáciami; podávaj ihneď."
+    ],
+    "source": "SAVOR – redakčne spracovaný recept; výživové hodnoty sú orientačný odhad",
+    "sourceUrl": "https://www.pexels.com/photo/closeup-of-sweet-cheese-dumplings-with-red-fruits-and-coconut-shreds-16204686/",
+    "yieldCount": 4,
+    "yieldUnit": "porcie",
+    "portionGrams": 70,
+    "batchWeight": 280,
+    "nutritionStatus": "Orientačný odhad z gramáží a generických hodnôt potravín; nie laboratórne meranie.",
+    "photo": "Valeria Boltneva · Pexels",
+    "photoUrl": "https://images.pexels.com/photos/16204686/pexels-photo-16204686.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "photoSourceUrl": "https://www.pexels.com/photo/closeup-of-sweet-cheese-dumplings-with-red-fruits-and-coconut-shreds-16204686/",
+    "photoLicense": "Pexels License – free use; photographer credited as courtesy",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Reprezentatívna fotografia podobného jedla; presná úprava alebo posýpka sa môže líšiť.",
+    "nutritionExtras": {
+      "fiber": 3,
+      "sugars": 5,
+      "saturatedFat": 3,
+      "salt": 2,
+      "per100g": {
+        "fiber": 4.29,
+        "sugars": 7.14,
+        "saturatedFat": 4.29,
+        "salt": 2.86,
+        "kcal": 778.6,
+        "p": 40,
+        "c": 111.4,
+        "f": 21.4
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z generických hodnôt potravín. Presnosť závisí od značiek, odkvapkania a úbytku vody.",
+      "reviewFlags": [
+        "Neoverené praktickým uvarením a odvážením hotovej dávky."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Skontroluj etikety konkrétnych výrobkov a alergény."
+    },
+    "isMealPrep": false,
+    "isSingleServe": false,
+    "about": "Pistáciové šúľance s tvarohovým krémom",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 35,
+    "tips": "Použi úplne vychladnuté zemiaky a múku pridávaj postupne; cesto dlho nemies.",
+    "variations": "Zámeny surovín menia výživové hodnoty; pri výmene surovín treba prepočítať porciu.",
+    "storage": "Uvarené šúľance skladuj bez posýpky v chladničke najviac 2 dni."
+  },
+  {
+    "id": "sulance-tvaroh-skorica",
+    "name": "Tvarohovo-škoricové šúľance",
+    "kcal": 475,
+    "p": 29,
+    "c": 77,
+    "f": 7,
+    "time": 60,
+    "tag": "Traditional dessert",
+    "cats": [
+      "Dessert",
+      "Traditional",
+      "Sweet"
+    ],
+    "course": "dezert",
+    "img": "https://images.pexels.com/photos/8601677/pexels-photo-8601677.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "desc": "Tvarohovo-škoricové šúľance",
+    "ingredients": [
+      [
+        "zemiakové šúľance uvarené",
+        "600 g"
+      ],
+      [
+        "nízkotučný tvaroh",
+        "200 g"
+      ],
+      [
+        "skyr",
+        "60 g"
+      ],
+      [
+        "mlieko",
+        "20 ml"
+      ],
+      [
+        "práškový cukor",
+        "24 g"
+      ],
+      [
+        "škorica",
+        "2 g"
+      ],
+      [
+        "vanilka",
+        "1 g"
+      ],
+      [
+        "citrónová kôra",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "Tvaroh, skyr a mlieko vymiešaj s cukrom a vanilkou na hladký krém; mlieko pridávaj postupne.",
+      "Škoricu premiešaj s citrónovou kôrou a malou časťou cukru.",
+      "Šúľance uvar v mierne vriacej vode; po vyplávaní ešte 1–2 minúty a sceď.",
+      "Podávaj s tvarohovým krémom a škoricovou zmesou. Krém podľa potreby zrieď trochou mlieka."
+    ],
+    "source": "SAVOR – redakčne spracovaný recept; výživové hodnoty sú orientačný odhad",
+    "sourceUrl": "https://www.pexels.com/photo/close-up-of-dumplings-8601677/",
+    "yieldCount": 4,
+    "yieldUnit": "porcie",
+    "portionGrams": 71,
+    "batchWeight": 284,
+    "nutritionStatus": "Orientačný odhad z gramáží a generických hodnôt potravín; nie laboratórne meranie.",
+    "photo": "Polina Tankilevitch · Pexels",
+    "photoUrl": "https://images.pexels.com/photos/8601677/pexels-photo-8601677.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "photoSourceUrl": "https://www.pexels.com/photo/close-up-of-dumplings-8601677/",
+    "photoLicense": "Pexels License – free use; photographer credited as courtesy",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Reprezentatívna fotografia podobného jedla; presná úprava alebo posýpka sa môže líšiť.",
+    "nutritionExtras": {
+      "fiber": 3,
+      "sugars": 5,
+      "saturatedFat": 3,
+      "salt": 2,
+      "per100g": {
+        "fiber": 4.23,
+        "sugars": 7.04,
+        "saturatedFat": 4.23,
+        "salt": 2.82,
+        "kcal": 669,
+        "p": 40.8,
+        "c": 108.5,
+        "f": 9.9
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný výpočet z generických hodnôt potravín. Presnosť závisí od značiek, odkvapkania a úbytku vody.",
+      "reviewFlags": [
+        "Neoverené praktickým uvarením a odvážením hotovej dávky."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Skontroluj etikety konkrétnych výrobkov a alergény."
+    },
+    "isMealPrep": false,
+    "isSingleServe": false,
+    "about": "Tvarohovo-škoricové šúľance",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 35,
+    "tips": "Použi úplne vychladnuté zemiaky a múku pridávaj postupne; cesto dlho nemies.",
+    "variations": "Zámeny surovín menia výživové hodnoty; pri výmene surovín treba prepočítať porciu.",
+    "storage": "Uvarené šúľance skladuj bez posýpky v chladničke najviac 2 dni."
+  },
+  {
     "id": "mugcake",
     "name": "Chocolate protein mug cake",
     "kcal": 292,
