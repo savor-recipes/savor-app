@@ -33091,116 +33091,159 @@ window.SAVOR_RECIPE_DATA =
   },
   {
     "id": "savor-matcha-white-chocolate-cottage-cheesecake",
-    "name": "Matcha tvarohový cheesecake s bielou čokoládou",
-    "kcal": 157,
-    "p": 11.4,
-    "c": 15.7,
-    "f": 6.9,
-    "time": 65,
+    "name": "Matcha cheesecake s bielou čokoládou – proteinová verzia",
+    "kcal": 275,
+    "p": 32.3,
+    "c": 19.6,
+    "f": 6.6,
+    "time": 75,
     "tag": "High Protein",
     "cats": [
-      "Sweet Treats",
-      "Baking",
-      "Cheesecake",
-      "High Protein"
+      "Dessert",
+      "High Protein",
+      "Vegetarian"
     ],
-    "img": "https://images.food52.com/BYO_buY6YQEpdV8jMalPuunH9bA%3D/1000x1000/3a8a2824-8573-44df-a0dd-e161ba3fd04e--2016-0920_green-tea-and-white-chocolate-cheesecake_bobbi-lin_5855.jpg",
-    "desc": "Zemitá matcha chuť v krémovom tvarohovom základe, vyvážená tenkou vrstvou bielej čokolády. Jemný, nie presladený dezert s výraznou zelenou farbou.",
+    "img": "https://images.pexels.com/photos/33103709/pexels-photo-33103709/free-photo-of-delicious-matcha-cheesecake-with-glass-teapot.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Jemný zelený matcha cheesecake z nízkotučného tvarohu a skyru s tenkou vrstvou bielej čokolády a chrumkavým sušienkovým základom.",
     "ingredients": [
       [
         "Jemný nízkotučný tvaroh",
         "400 g"
       ],
       [
-        "Skyr biely",
+        "Biely skyr 0 %",
+        "200 g"
+      ],
+      [
+        "Vanilkový whey proteín",
+        "45 g"
+      ],
+      [
+        "Vaječné bielky",
         "150 g"
       ],
       [
-        "Vajcia",
-        "2 ks"
+        "Vajce",
+        "1 ks (približne 50 g bez škrupiny)"
       ],
       [
         "Matcha prášok",
         "5 g"
       ],
       [
-        "Biela čokoláda",
-        "28 g"
-      ],
-      [
-        "Cukor",
-        "32 g"
-      ],
-      [
         "Kukuričný škrob",
-        "16 g"
-      ],
-      [
-        "Maslové sušienky",
-        "60 g"
-      ],
-      [
-        "Maslo",
         "12 g"
       ],
       [
-        "Vanilka",
-        "1/2 ČL"
+        "Biela čokoláda",
+        "20 g"
       ],
       [
-        "Vaječné bielky",
-        "66 g"
+        "Maslové sušienky",
+        "35 g"
+      ],
+      [
+        "Maslo",
+        "6 g"
+      ],
+      [
+        "Nízkotučné mlieko",
+        "30 g"
+      ],
+      [
+        "Sladidlo vhodné na pečenie",
+        "20 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "2 g"
+      ],
+      [
+        "Teplá voda na matcha pastu",
+        "15 g"
+      ],
+      [
+        "Soľ",
+        "0,5 g"
       ]
     ],
     "steps": [
-      "Rúru predhrej na 155 °C a dno 16 cm formy vylož papierom.",
-      "Sušienky rozdrv, spoj s maslom a utlač na dno. Predpeč 8 minút.",
-      "Matchu preosej a rozmiešaj v 1 PL teplej vody na hladkú pastu.",
-      "Tvaroh, skyr, vajcia, cukor, škrob a vanilku rozmixuj. Vmiešaj matcha pastu.",
-      "Nalej na korpus a peč 40–45 minút. Nechaj vychladnúť a vychladiť.",
-      "Bielu čokoládu roztop, rozotri v tenkej vrstve na povrch a nechaj stuhnúť. Nakrájaj na 8 kúskov."
+      "Rúru predhrej na 150 °C, horný/dolný ohrev. Dno 16 cm tortovej formy vylož papierom a boky zľahka potri alebo vylož pásom papiera.",
+      "Sušienky rozdrv najemno. Maslo rozpusti, premiešaj so sušienkami, natlač na dno formy a predpeč 7 minút. Nechaj krátko vychladnúť.",
+      "Matchu preosej do malej misky, zalej 15 g teplej vody a metličkou rozmiešaj na hladkú pastu bez hrudiek.",
+      "Tvaroh so skyrom premiešaj alebo krátko premixuj dohladka. Pridaj whey, kukuričný škrob, sladidlo, vanilku a soľ; premiešaj len do spojenia.",
+      "Vmiešaj matcha pastu. Pridaj celé vajce a bielky, potom po častiach prilievaj mlieko. Neprešľahaj – do zmesi zbytočne nezapracuj vzduch.",
+      "Plnku nalej na predpečený korpus. Formu postav do hlbšieho plechu a nalej doň horúcu vodu približne do výšky 1–2 cm.",
+      "Peč 45–55 minút pri 150 °C. Okraje majú byť pevné a stred sa má pri jemnom zatrasení ešte mierne chvieť; nesmie byť tekutý.",
+      "Rúru vypni, pootvor dvierka a cheesecake v nej nechaj 15 minút. Potom ho vyber, nechaj úplne vychladnúť a chlaď najmenej 5 hodín, ideálne cez noc.",
+      "Bielu čokoládu rozpusti opatrne vo vodnom kúpeli alebo v krátkych intervaloch v mikrovlnke. Rozotri ju v tenkej vrstve na vychladený cheesecake a nechaj stuhnúť.",
+      "Rozdeľ na 4 rovnaké kúsky. Na jednu porciu pripadá štvrtina koláča."
     ],
-    "source": "SAVOR – odľahčená tvarohová verzia matcha white chocolate cheesecaku",
-    "yieldCount": 8,
-    "yieldUnit": "kúskov",
-    "portionGrams": 109,
-    "batchWeight": 871,
-    "sourceUrl": "https://food52.com/recipes/29955-green-tea-and-white-chocolate-cheesecake",
-    "nutritionStatus": "orientačný prepočet z gramáží",
-    "photo": "Food52 · green tea and white chocolate cheesecake",
+    "source": "SAVOR – redakčne spracovaný recept; výživové hodnoty sú orientačný výpočet z generických hodnôt surovín.",
+    "yieldCount": 4,
+    "yieldUnit": "porcie",
+    "portionGrams": 220,
+    "batchWeight": 880,
+    "sourceUrl": "",
+    "nutritionStatus": "Orientačný výpočet z generických výživových hodnôt; konkrétne značky tvarohu, skyru, proteínu, sušienok a čokolády môžu hodnoty zmeniť. Hmotnosť porcie je odhad po upečení.",
+    "photo": "Fotografia matcha cheesecaku s krémovou vrstvou; Pexels, fotograf Thanh Truc Ho.",
     "nutritionExtras": {
-      "fiber": 0,
-      "sugars": 2.13,
-      "saturatedFat": 2.41,
-      "salt": 0.17,
+      "fiber": 0.7,
+      "sugars": 11.5,
+      "saturatedFat": 3.2,
+      "salt": 0.44,
       "per100g": {
-        "fiber": 0,
-        "sugars": 15.65,
-        "saturatedFat": 17.69,
-        "salt": 1.25
+        "fiber": 0.31,
+        "sugars": 5.23,
+        "saturatedFat": 1.46,
+        "salt": 0.2,
+        "kcal": 124.8,
+        "p": 14.7,
+        "c": 8.9,
+        "f": 3
       },
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Orientačný výpočet z gramáží a generických hodnôt surovín. Vývar, omáčky, značky a nepresné množstvá môžu výsledok ovplyvniť.",
-      "reviewFlags": []
+      "method": "Odhad z generických hodnôt potravín. Celá dávka približne 1 099 kcal, 129,2 g bielkovín, 78,3 g sacharidov a 26,5 g tuku; vydelené na 4 porcie.",
+      "reviewFlags": [
+        "Neoverené praktickým upečením a odvážením hotového koláča.",
+        "Výživové hodnoty sa líšia podľa etikiet konkrétnych značiek."
+      ]
     },
     "dietaryFlags": {
       "vegetarian": true,
       "vegan": false,
       "verifiedAgainstIngredients": true,
-      "note": "Automatická kontrola názvov všetkých ingrediencií; pri spracovaných výrobkoch a výrobných stopách treba overiť etiketu."
+      "note": "Obsahuje mlieko, vajcia a lepok; skontroluj alergény na etiketách použitých výrobkov."
     },
-    "isMealPrep": false,
+    "isMealPrep": true,
     "isSingleServe": false,
-    "about": "Zemitá matcha chuť v krémovom tvarohovom základe, vyvážená tenkou vrstvou bielej čokolády. Jemný, nie presladený dezert s výraznou zelenou farbou.",
-    "difficulty": "Stredné",
-    "cookTime": null,
-    "prepTime": null,
-    "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
-    "tips": "",
-    "variations": "Chuť môžeš obmeniť vanilkou, škoricou, citrusovou kôrou alebo iným ovocím; pri výmene mliečnych surovín sa môže zmeniť konzistencia.",
-    "storage": ""
+    "about": "Proteinová verzia matcha cheesecaku s bielou čokoládou.",
+    "difficulty": "stredná",
+    "cookTime": 55,
+    "prepTime": 15,
+    "timeSplitStatus": "prep + baking + chilling; chladenie minimálne 5 hodín",
+    "tips": [
+      "Tvaroh a skyr nech majú pred miešaním podobnú, chladničkovú teplotu.",
+      "Plnku nešľahaj dlho, aby cheesecake pri pečení zbytočne nenarástol a potom nespadol.",
+      "Ak je povrch po 45 minútach stále tekutý, pokračuj po 5 minútach; stred sa má iba jemne triasť.",
+      "Bielu čokoládu dávaj až na úplne vychladený koláč."
+    ],
+    "variations": [
+      "Na výraznejšiu matcha chuť možno zvýšiť matchu na 6 g; výživové hodnoty sa zmenia len minimálne."
+    ],
+    "storage": "Uchovávaj prikrytý v chladničke 3 dni.",
+    "course": "dezert",
+    "method": "Pečený cheesecake",
+    "photoUrl": "https://images.pexels.com/photos/33103709/pexels-photo-33103709/free-photo-of-delicious-matcha-cheesecake-with-glass-teapot.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/delicious-matcha-cheesecake-with-glass-teapot-33103709/",
+    "photoLicense": "Pexels License – free use; attribution appreciated.",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Fotografia zobrazuje matcha cheesecake s krémovou vrstvou a zodpovedá typu hotového dezertu.",
+    "testStatus": "Schválená receptúra – praktické testovanie ešte neprebehlo.",
+    "tryOnly": false,
+    "isPublic": true
   },
   {
     "id": "savor-pecan-maple-cottage-cheesecake",
@@ -75691,5 +75734,150 @@ window.SAVOR_RECIPE_DATA =
         "Výživové hodnoty Savoiardi a tvarohu sa môžu výrazne líšiť podľa značky."
       ]
     }
+  },
+  {
+    "id": "savor-chocolate-orange-protein-pudding",
+    "name": "Čokoládovo-pomarančový proteinový puding",
+    "kcal": 277,
+    "p": 40.3,
+    "c": 22,
+    "f": 3.8,
+    "time": 15,
+    "tag": "High Protein",
+    "cats": [
+      "Dessert",
+      "High Protein",
+      "No Bake"
+    ],
+    "course": "dezert",
+    "method": "Nepečený puding",
+    "isSingleServe": true,
+    "isMealPrep": false,
+    "img": "https://images.pexels.com/photos/11344844/pexels-photo-11344844.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Hustý čokoládový puding z tvarohu a skyru s kúskami čerstvého pomaranča, jemnou pomarančovou kôrou a hoblinkami horkej čokolády.",
+    "ingredients": [
+      [
+        "Jemný nízkotučný tvaroh",
+        "150 g"
+      ],
+      [
+        "Biely skyr 0 %",
+        "100 g"
+      ],
+      [
+        "Čokoládový whey proteín",
+        "12 g"
+      ],
+      [
+        "Nesladené kakao",
+        "5 g"
+      ],
+      [
+        "Čerstvý pomaranč – čistá dužina bez blán",
+        "60 g"
+      ],
+      [
+        "Horká čokoláda",
+        "4 g"
+      ],
+      [
+        "Želatína v prášku",
+        "2 g"
+      ],
+      [
+        "Studená voda na napučanie želatíny",
+        "12 g"
+      ],
+      [
+        "Voda na zriedenie krému",
+        "18 g"
+      ],
+      [
+        "Sladidlo",
+        "8 g alebo podľa chuti"
+      ],
+      [
+        "Jemne nastrúhaná pomarančová kôra",
+        "0,5 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "1 g"
+      ],
+      [
+        "Soľ",
+        "malá štipka"
+      ]
+    ],
+    "steps": [
+      "Želatínu rovnomerne nasyp na 12 g studenej vody a nechaj 5–10 minút napučať. Zatiaľ ju neohrievaj.",
+      "Pomaranč ošúp aj z bielej časti, odstráň blany a prípadné jadierka. Odváž 60 g čistej dužiny, nakrájaj na malé kúsky a nechaj odkvapkať prebytočnú šťavu.",
+      "Tvaroh so skyrom vymiešaj dohladka. Pridaj čokoládový whey, kakao, sladidlo, vanilku a štipku soli.",
+      "Po malých dávkach vmiešaj 18 g vody, len kým vznikne hladký hustý krém. Nemal by byť riedky.",
+      "Napučanú želatínu jemne zohrej, kým sa úplne rozpustí. Nesmie vrieť. Do rozpustenej želatíny najprv vmiešaj dve lyžice krému, aby sa teploty vyrovnali, a potom ju tenkým prúdom vmiešaj do zvyšku krému.",
+      "Do pohára daj polovicu čokoládového krému, rozlož odkvapkané kúsky pomaranča a zakry druhou polovicou krému.",
+      "Horkú čokoládu nastrúhaj najemno a posyp ňou povrch. Pridaj trochu pomarančovej kôry.",
+      "Pohár prikry a nechaj tuhnúť v chladničke najmenej 2 hodiny, ideálne 3 hodiny. Pred podávaním skontroluj, či puding drží tvar a nie je vodnatý."
+    ],
+    "source": "SAVOR – redakčne spracovaný recept; výživové hodnoty sú orientačný výpočet z generických hodnôt surovín.",
+    "sourceUrl": "",
+    "photo": "Fotografia čokoládového mousse s pomarančom; Pexels, fotograf Duygu Kamar.",
+    "photoUrl": "https://images.pexels.com/photos/11344844/pexels-photo-11344844.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/cup-with-chocolate-11344844/",
+    "photoLicense": "Pexels License – free use; attribution appreciated.",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Fotografia zobrazuje čokoládový krémový dezert v pohári s pomarančovým doplnkom; zodpovedá vzhľadu a typu pudingu.",
+    "yieldCount": 1,
+    "yieldUnit": "veľká porcia",
+    "portionGrams": 373,
+    "batchWeight": 373,
+    "nutritionStatus": "Orientačný výpočet z generických hodnôt; výsledok závisí najmä od konkrétneho tvarohu, skyru, whey a horkej čokolády.",
+    "nutritionExtras": {
+      "fiber": 3.7,
+      "sugars": 15.9,
+      "saturatedFat": 1.9,
+      "salt": 0.27,
+      "per100g": {
+        "fiber": 0.99,
+        "sugars": 4.26,
+        "saturatedFat": 0.51,
+        "salt": 0.07,
+        "kcal": 74.4,
+        "p": 10.8,
+        "c": 5.9,
+        "f": 1
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z generických hodnôt potravín. Celá porcia približne 277 kcal, 40,3 g bielkovín, 22,0 g sacharidov a 3,8 g tuku.",
+      "reviewFlags": [
+        "Neoverené praktickým vychladením a kontrolou konzistencie.",
+        "Výživové hodnoty sa líšia podľa etikiet konkrétnych značiek."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Želatína je živočíšneho pôvodu; obsahuje mlieko. Skontroluj alergény na etiketách whey, kakaa a čokolády."
+    },
+    "about": "Nepečený čokoládovo-pomarančový puding s vysokým obsahom bielkovín.",
+    "difficulty": "ľahká",
+    "prepTime": 15,
+    "cookTime": 0,
+    "tips": [
+      "Pomaranč musí byť dobre odkvapkaný, inak pustí do pudingu priveľa tekutiny.",
+      "Želatínu nikdy nelej priamo horúcu do studeného krému; najprv ju temperuj dvoma lyžicami krému.",
+      "Želatínu nevar, stačí ju rozpustiť pri miernom teple.",
+      "Ak chceš výraznejšiu pomarančovú chuť, pridaj viac kôry, nie viac šťavy."
+    ],
+    "variations": [
+      "Na výraznejšiu čokoládovú chuť možno použiť 6 g kakaa a ubrať 1 g whey; makrá treba znovu prepočítať."
+    ],
+    "storage": "Uchovávaj prikrytý v chladničke a spotrebuj do 24 hodín.",
+    "testStatus": "Schválená receptúra – praktické testovanie ešte neprebehlo.",
+    "tryOnly": false,
+    "isPublic": true
   }
 ];
