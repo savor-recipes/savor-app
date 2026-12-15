@@ -76385,5 +76385,491 @@
     "tips": "Zmes neprešľahaj; po pridaní múky ju miešaj len do spojenia. Čas pečenia závisí od veľkosti formičiek.",
     "variations": "Pri zámene značiek alebo surovín treba výživové hodnoty prepočítať.",
     "storage": "Po úplnom vychladnutí uchovaj v uzavretej nádobe v chladničke do 2 dní; pred podávaním dôkladne prehrej."
+  },
+  {
+    "id": "savor-chocolate-banana-overnight-oats",
+    "name": "Čokoládovo-banánové overnight oats",
+    "kcal": 292,
+    "p": 35,
+    "c": 31.7,
+    "f": 4.4,
+    "time": 5,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "High Protein"
+    ],
+    "course": "raňajky",
+    "img": "https://images.pexels.com/photos/27850086/pexels-photo-27850086/free-photo-of-a-bowl-of-oatmeal-with-chocolate-chips-and-nuts.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Husté krémové čokoládové overnight oats so skyrom, banánom a jemnou hoblinkou horkej čokolády.",
+    "ingredients": [
+      [
+        "Biely skyr 0 %",
+        "170 g"
+      ],
+      [
+        "Ovsené vločky",
+        "15 g"
+      ],
+      [
+        "Čokoládový alebo vanilkový srvátkový proteín",
+        "15 g"
+      ],
+      [
+        "Banán",
+        "40 g"
+      ],
+      [
+        "Kakao",
+        "5 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "25 ml"
+      ],
+      [
+        "Horká čokoláda",
+        "2 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "1 ml"
+      ],
+      [
+        "Soľ",
+        "0,2 g"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "V miske najprv rozmiešaj skyr s mliekom, proteínom, kakaom, vanilkou, sladidlom a malou štipkou soli. Miešaj, kým nezmiznú suché kakaové a proteínové hrudky.",
+      "Banán roztlač vidličkou; približne 25 g vmiešaj do čokoládového základu a zvyšok odlož na vrch. Pridaj ovsené vločky a dôkladne premiešaj.",
+      "Zmes prelož do uzatvárateľnej nádoby. Povrch zarovnaj, uzavri a nechaj v chladničke aspoň 6 hodín, ideálne cez noc.",
+      "Ráno zmes premiešaj. Ak je príliš hustá, pridaj 5–10 ml vody alebo mlieka; nemala by byť suchá ani drobivá.",
+      "Navrch rozlož odložený banán a nastrúhaj 2 g horkej čokolády. Podávaj studené."
+    ],
+    "source": "SAVOR – redakčne spracovaný recept; výživové hodnoty sú orientačný výpočet z uvedených gramáží a generických nutričných hodnôt.",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 272,
+    "batchWeight": 272,
+    "nutritionStatus": "Orientačný výpočet z gramáží a generických hodnôt potravín; konkrétne značky skyru a proteínu môžu hodnoty zmeniť. Recept nebol prakticky uvarený a odvážený.",
+    "photo": "Livilla Latini – Pexels; fotografia zobrazuje čokoládové overnight oats s čokoládovými kúskami a orechmi.",
+    "photoUrl": "https://images.pexels.com/photos/27850086/pexels-photo-27850086/free-photo-of-a-bowl-of-oatmeal-with-chocolate-chips-and-nuts.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/a-bowl-of-oatmeal-with-chocolate-chips-and-nuts-27850086/",
+    "photoLicense": "Pexels License – free use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Fotografia zobrazuje čokoládové overnight oats, ale nie banánovú vrstvu ani rovnaké zdobenie. Je tematicky zhodná s hlavným jedlom, nie úplne presná na všetky toppingy.",
+    "nutritionExtras": {
+      "fiber": 4.5,
+      "sugars": 12.4,
+      "saturatedFat": 1.9,
+      "salt": 0.25,
+      "per100g": {
+        "fiber": 1.65,
+        "sugars": 4.56,
+        "saturatedFat": 0.7,
+        "salt": 0.09,
+        "kcal": 107.4,
+        "p": 12.9,
+        "c": 11.65,
+        "f": 1.62
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z generických hodnôt: skyr 0 %, ovsené vločky, srvátkový proteín, banán, kakao, polotučné mlieko a horká čokoláda. Skontrolovať etikety konkrétnych značiek.",
+      "reviewFlags": [
+        "Pred praktickým overením sú makrá orientačné.",
+        "Fotografia nezobrazuje banánový topping presne podľa receptu."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a srvátkový proteín; skontroluj alergény na etikete."
+    },
+    "isMealPrep": true,
+    "isSingleServe": true,
+    "about": "Husté krémové čokoládové overnight oats so skyrom, banánom a jemnou hoblinkou horkej čokolády.",
+    "difficulty": "Jednoduché",
+    "prepTime": 5,
+    "cookTime": 0,
+    "timeSplitStatus": "estimated",
+    "tips": "Kakao najprv rozmiešaj v mlieku a skyre, až potom pridaj vločky. Tak sa vyhneš suchým kakaovým hrudkám. Ak chceš výraznejšiu čokoládovú chuť, použi kvalitné nesladené kakao.",
+    "variations": "Pri použití proteínu s inou príchuťou alebo inou značkou skyru treba hodnoty prepočítať.",
+    "storage": "Uchovávaj uzavreté v chladničke a zjedz do 24 hodín; banán navrchu pridaj až ráno."
+  },
+  {
+    "id": "savor-apple-pie-protein-bowl",
+    "name": "Apple pie protein miska so škoricovými jablkami",
+    "kcal": 289,
+    "p": 33.7,
+    "c": 28,
+    "f": 5.3,
+    "time": 10,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "High Protein"
+    ],
+    "course": "raňajky",
+    "img": "https://images.pexels.com/photos/7839801/pexels-photo-7839801.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Jemný skyr-cottage krém s teplými jablkami, škoricou, opečenými vločkami a trochou vlašských orechov.",
+    "ingredients": [
+      [
+        "Biely skyr 0 %",
+        "150 g"
+      ],
+      [
+        "Cottage cheese light",
+        "80 g"
+      ],
+      [
+        "Vanilkový srvátkový proteín",
+        "7 g"
+      ],
+      [
+        "Jablko",
+        "90 g"
+      ],
+      [
+        "Ovsené vločky",
+        "10 g"
+      ],
+      [
+        "Vlašské orechy",
+        "3 g"
+      ],
+      [
+        "Citrónová šťava",
+        "3 ml"
+      ],
+      [
+        "Škorica",
+        "1 g"
+      ],
+      [
+        "Voda na dusenie",
+        "10 ml"
+      ],
+      [
+        "Soľ",
+        "0,1 g"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Cottage cheese rozmixuj so skyrom a proteínom na hladký krém. Ochutnaj a podľa potreby doslaď; štipka soli zvýrazní chuť.",
+      "Jablko umy, odstráň jadrovník a nakrájaj na malé rovnomerné kocky. Premiešaj ich so škoricou a citrónovou šťavou.",
+      "Jablko vlož do malej panvice, pridaj 10 ml vody a na miernom ohni duste 4–5 minút. Kocky majú zmäknúť, ale držať tvar. Ak sa voda odparí skôr, pridaj ešte lyžičku vody; olej ani maslo netreba.",
+      "Ovsené vločky nasucho opeč na malej panvici 1–2 minúty, stále miešaj, aby sa nespálili. Vlašské orechy nasekaj nadrobno.",
+      "Do misky daj skyr-cottage krém, navrch rozlož teplé jablká, opečené vločky a orechy. Podávaj ihneď."
+    ],
+    "source": "SAVOR – redakčne spracovaný recept; výživové hodnoty sú orientačný výpočet z uvedených gramáží a generických nutričných hodnôt.",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 341,
+    "batchWeight": 341,
+    "nutritionStatus": "Orientačný výpočet z gramáží a generických hodnôt potravín; konkrétne značky cottage, skyru a proteínu môžu hodnoty zmeniť. Recept nebol prakticky uvarený a odvážený.",
+    "photo": "Dimitris Chatzoulis – Pexels; fotografia zobrazuje čerstvé jablká posypané škoricou.",
+    "photoUrl": "https://images.pexels.com/photos/7839801/pexels-photo-7839801.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/sliced-apple-on-bowl-7839801/",
+    "photoLicense": "Pexels License – free use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Fotografia zobrazuje škoricové jablká, nie kompletnú hotovú skyr-cottage misku. Je to fotografia hlavnej prílohy, nie presná fotografia hotového receptu.",
+    "nutritionExtras": {
+      "fiber": 3.5,
+      "sugars": 14.1,
+      "saturatedFat": 1.1,
+      "salt": 0.2,
+      "per100g": {
+        "fiber": 1.03,
+        "sugars": 4.13,
+        "saturatedFat": 0.32,
+        "salt": 0.06,
+        "kcal": 84.8,
+        "p": 9.88,
+        "c": 8.21,
+        "f": 1.55
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z generických hodnôt: skyr 0 %, cottage light, whey, jablko, ovsené vločky a vlašské orechy. Konkrétne etikety môžu výsledok zmeniť.",
+      "reviewFlags": [
+        "Pred praktickým overením sú makrá orientačné.",
+        "Fotografia zobrazuje iba škoricové jablká, nie hotovú misku; nahradiť presným záberom pred finálnym fotografickým QA."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a orechy; skontroluj alergény na etiketách."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Jemný skyr-cottage krém s teplými jablkami, škoricou, opečenými vločkami a trochou vlašských orechov.",
+    "difficulty": "Jednoduché",
+    "prepTime": 5,
+    "cookTime": 5,
+    "timeSplitStatus": "estimated",
+    "tips": "Jablká duste iba do zmäknutia; ak sa rozvaria, stratia kúsky a miska bude menej zaujímavá. Orechy a vločky pridaj až tesne pred podávaním, aby zostali chrumkavé.",
+    "variations": "Môžeš použiť štipku muškátového orieška. Pri výmene cottage alebo proteínu prepočítaj výživové hodnoty.",
+    "storage": "Krém a jablká uchovávaj oddelene v chladničke do 24 hodín; vločky a orechy pridaj až pred jedením."
+  },
+  {
+    "id": "savor-breakfast-tortilla-roll",
+    "name": "Raňajková tortilla s morčacou šunkou a vajíčkom",
+    "kcal": 291,
+    "p": 40.2,
+    "c": 19.6,
+    "f": 6.3,
+    "time": 12,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "High Protein"
+    ],
+    "course": "raňajky",
+    "img": "https://images.pexels.com/photos/40747413/pexels-photo-40747413/free-photo-of-close-up-of-freshly-prepared-breakfast-burrito.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Teplá chrumkavá tortilla plnená jemnými bielkami, morčacou šunkou, špenátom, mozzarellou a salsou.",
+    "ingredients": [
+      [
+        "Pšeničná tortilla",
+        "30 g"
+      ],
+      [
+        "Vaječné bielky",
+        "140 g"
+      ],
+      [
+        "Morčacia šunka, aspoň 20 g bielkovín/100 g",
+        "80 g"
+      ],
+      [
+        "Light mozzarella",
+        "15 g"
+      ],
+      [
+        "Baby špenát",
+        "20 g"
+      ],
+      [
+        "Salsa",
+        "15 g"
+      ],
+      [
+        "Cesnakový prášok",
+        "0,3 g"
+      ],
+      [
+        "Čierne korenie",
+        "0,2 g"
+      ],
+      [
+        "Soľ",
+        "0,2 g"
+      ]
+    ],
+    "steps": [
+      "Morčaciu šunku nakrájaj na malé kúsky a špenát nahrubo nasekaj. Bielky ochuť cesnakovým práškom, korením a malou štipkou soli.",
+      "Na kvalitnej nepriľnavej panvici bez oleja zohrej šunku približne 30–45 sekúnd. Pridaj špenát a nechaj ho zvädnúť.",
+      "Nalej bielky a na miernom ohni ich pomaly miešaj, kým sa úplne nespevnia, ale zostanú vláčne. Odstav z ohňa a vmiešaj nastrúhanú mozzarellu.",
+      "Tortillu krátko zohrej na suchej panvici, aby zmäkla a nepraskala pri rolovaní. Do stredu rozotri salsu a pridaj vajíčkovú plnku.",
+      "Boky tortilly prelož dovnútra a pevne zroluj. Polož spojom nadol na suchú panvicu a opeč z oboch strán približne 1 minútu, kým sa povrch zatiahne a syr sa roztopí.",
+      "Rozkroj šikmo a podávaj hneď. Olej nie je potrebný; ak sa jedlo prichytáva, použi nepriľnavú panvicu, nie ďalší tuk."
+    ],
+    "source": "SAVOR – redakčne spracovaný recept; výživové hodnoty sú orientačný výpočet z uvedených gramáží a generických nutričných hodnôt.",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 300,
+    "batchWeight": 300,
+    "nutritionStatus": "Orientačný výpočet podľa modelových etikiet: tortilla približne 300 kcal/100 g a 9 g bielkovín/100 g; morčacia šunka aspoň 20 g bielkovín/100 g; light mozzarella približne 30 g bielkovín/100 g. Pred použitím treba porovnať skutočné etikety.",
+    "photo": "Arnold Betel – Pexels; fotografia zobrazuje raňajkový burrito wrap s miešanými vajíčkami a salsou.",
+    "photoUrl": "https://images.pexels.com/photos/40747413/pexels-photo-40747413/free-photo-of-close-up-of-freshly-prepared-breakfast-burrito.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/close-up-of-freshly-prepared-breakfast-burrito-40747413/",
+    "photoLicense": "Pexels License – free use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Fotografia zobrazuje raňajkový burrito wrap s vajíčkami a salsou. Zodpovedá tvaru a typu jedla, ale neukazuje presne morčaciu šunku, špenát a mozzarellu z receptu.",
+    "nutritionExtras": {
+      "fiber": 2.4,
+      "sugars": 1.8,
+      "saturatedFat": 2.4,
+      "salt": 1.35,
+      "per100g": {
+        "fiber": 0.8,
+        "sugars": 0.6,
+        "saturatedFat": 0.8,
+        "salt": 0.45,
+        "kcal": 97,
+        "p": 13.4,
+        "c": 6.53,
+        "f": 2.1
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z generických hodnôt a modelových etikiet tortilly, morčacej šunky a light mozzarelly. Skutočné značky môžu hodnoty zmeniť.",
+      "reviewFlags": [
+        "Pri šunke musí etiketa uvádzať aspoň 20 g bielkovín/100 g a pri mozzarelle približne 30 g/100 g, inak treba prepočítať.",
+        "Fotografia neukazuje presne rovnakú plnku."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje lepok, vajcia a mlieko; skontroluj alergény na etiketách."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Teplá chrumkavá tortilla plnená jemnými bielkami, morčacou šunkou, špenátom, mozzarellou a salsou.",
+    "difficulty": "Jednoduché",
+    "prepTime": 5,
+    "cookTime": 7,
+    "timeSplitStatus": "estimated",
+    "tips": "Bielky priprav na miernom ohni a odstav hneď, keď sú pevné; pri dlhom opekaní budú gumové. Tortillu nepreplň, aby sa dala pevne zavinúť.",
+    "variations": "Ak máš inú značku tortilly, šunky alebo syra, skontroluj etikety a prepočítaj makrá. Môžeš pridať paradajku, ale treba ju započítať.",
+    "storage": "Najlepšia čerstvá. Ak ju pripravíš vopred, nechaj vychladnúť a uchovaj v chladničke do 24 hodín; pred jedením dôkladne prehrej."
+  },
+  {
+    "id": "savor-pizza-omelette",
+    "name": "Pizza omeleta s morčacou šunkou a mozzarellou",
+    "kcal": 275,
+    "p": 39.6,
+    "c": 8.4,
+    "f": 10,
+    "time": 12,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "High Protein"
+    ],
+    "course": "raňajky",
+    "img": "https://images.pexels.com/photos/1437268/pexels-photo-1437268.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Šťavnatá omeleta s paradajkovým základom, morčacou šunkou, šampiňónmi a roztopenou mozzarellou v pizza štýle.",
+    "ingredients": [
+      [
+        "Vajce bez škrupiny",
+        "50 g"
+      ],
+      [
+        "Vaječné bielky",
+        "150 g"
+      ],
+      [
+        "Morčacia šunka",
+        "40 g"
+      ],
+      [
+        "Light mozzarella",
+        "20 g"
+      ],
+      [
+        "Passata",
+        "40 g"
+      ],
+      [
+        "Šampiňóny",
+        "50 g"
+      ],
+      [
+        "Červená paprika",
+        "30 g"
+      ],
+      [
+        "Olivový olej",
+        "1 g"
+      ],
+      [
+        "Sušené oregano",
+        "0,5 g"
+      ],
+      [
+        "Cesnakový prášok",
+        "0,5 g"
+      ],
+      [
+        "Čierne korenie",
+        "0,2 g"
+      ],
+      [
+        "Soľ",
+        "0,3 g"
+      ]
+    ],
+    "steps": [
+      "Šampiňóny nakrájaj na tenké plátky, papriku na malé kocky a šunku na prúžky. Mozzarellu nastrúhaj.",
+      "Passatu premiešaj s oreganom, cesnakovým práškom, korením a štipkou soli. Vajce rozšľahaj s bielkami.",
+      "Nepriľnavú panvicu potri presne 1 g olivového oleja. Pridaj šampiňóny a papriku a opekaj 2–3 minúty, aby sa odparila prebytočná voda.",
+      "Zníž teplotu na stredne nízku, zeleninu rozlož po panvici a nalej vaječnú zmes. Prikry pokrievkou a nechaj 3–4 minúty tuhnúť, kým je spodok pevný a vrch takmer hotový.",
+      "Na povrch rozotri ochutenú passatu, rozlož šunku a posyp mozzarellou. Znovu prikry na 2–3 minúty, kým sa syr roztopí a vajcia sú úplne tepelne upravené.",
+      "Omeletu nechaj 1 minútu odpočinúť, potom ju prelož alebo podávaj otvorenú ako mini pizzu. Ak sa v panvici nahromadila voda zo zeleniny, pred naliatím vajec ju nechaj odpariť."
+    ],
+    "source": "SAVOR – redakčne spracovaný recept; výživové hodnoty sú orientačný výpočet z uvedených gramáží a generických nutričných hodnôt.",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 300,
+    "batchWeight": 382,
+    "nutritionStatus": "Orientačný výpočet z gramáží a generických hodnôt potravín; pri morčacej šunke a light mozzarelle sa hodnoty líšia podľa značky. Recept nebol prakticky uvarený a odvážený.",
+    "photo": "Engin Akyurt – Pexels; fotografia zobrazuje omeletu s paradajkami, olivami a syrom.",
+    "photoUrl": "https://images.pexels.com/photos/1437268/pexels-photo-1437268.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/selective-focus-photography-of-omelette-with-toppings-1437268/",
+    "photoLicense": "Pexels License – free use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Fotografia zobrazuje omeletu so syrom a paradajkami, teda rovnaký pizza-omeletový štýl; neukazuje však presne morčaciu šunku a šampiňóny podľa receptu.",
+    "nutritionExtras": {
+      "fiber": 1.7,
+      "sugars": 4.2,
+      "saturatedFat": 3.4,
+      "salt": 1.15,
+      "per100g": {
+        "fiber": 0.57,
+        "sugars": 1.4,
+        "saturatedFat": 1.13,
+        "salt": 0.38,
+        "kcal": 91.7,
+        "p": 13.2,
+        "c": 2.8,
+        "f": 3.33
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z generických hodnôt vajca, bielkov, morčacej šunky, light mozzarelly, passaty, šampiňónov, papriky a 1 g olivového oleja.",
+      "reviewFlags": [
+        "Pred praktickým overením sú makrá orientačné.",
+        "Fotografia zobrazuje omeletu s paradajkami a syrom, nie presne rovnaké množstvo šunky a šampiňónov."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje vajcia a mlieko; skontroluj alergény na etiketách."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Šťavnatá omeleta s paradajkovým základom, morčacou šunkou, šampiňónmi a roztopenou mozzarellou v pizza štýle.",
+    "difficulty": "Jednoduché",
+    "prepTime": 5,
+    "cookTime": 7,
+    "timeSplitStatus": "estimated",
+    "tips": "Šampiňóny najprv opeč samostatne, aby nepustili vodu do vajec. Passatu dávaj až na takmer hotovú omeletu, nie do surových vajec.",
+    "variations": "Pre pikantnejšiu verziu pridaj štipku chilli. Pri zmene šunky alebo mozzarelly prepočítaj výživové hodnoty.",
+    "storage": "Najlepšia čerstvá; zvyšok uchovaj v chladničke do 24 hodín a pred konzumáciou dôkladne prehrej."
   }
 ]
