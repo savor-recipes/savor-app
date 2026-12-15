@@ -74428,5 +74428,635 @@
     "testStatus": "untested",
     "tryOnly": false,
     "isPublic": true
+  },
+  {
+    "id": "chocolate-zucchini-protein-brownie",
+    "name": "Chocolate zucchini protein brownie",
+    "kcal": 294,
+    "p": 40,
+    "c": 20.5,
+    "f": 5.2,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Dessert",
+      "High Protein",
+      "Single Serve"
+    ],
+    "course": "Dessert",
+    "method": [
+      "oven"
+    ],
+    "isSingleServe": true,
+    "isMealPrep": false,
+    "img": "https://images.pexels.com/photos/6441836/pexels-photo-6441836.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "desc": "Vláčne čokoládové brownie s jemne nastrúhanou cuketou, ktorá dodá vlhkosť bez výraznej zeleninovej chuti.",
+    "ingredients": [
+      [
+        "Skyr biely 0 %",
+        "150 g"
+      ],
+      [
+        "Čokoládový whey proteín",
+        "20 g"
+      ],
+      [
+        "Vaječný bielok",
+        "50 g"
+      ],
+      [
+        "Cuketa, najemno nastrúhaná a zľahka vyžmýkaná",
+        "80 g"
+      ],
+      [
+        "Hladká múka",
+        "10 g"
+      ],
+      [
+        "Nesladené kakao",
+        "8 g"
+      ],
+      [
+        "Horká čokoláda",
+        "5 g"
+      ],
+      [
+        "Kypriaci prášok",
+        "2 g"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ],
+      [
+        "Vanilka",
+        "1 ml"
+      ],
+      [
+        "Soľ",
+        "1 malá štipka"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 175 °C, horný a dolný ohrev. Malú formu približne 10 × 15 cm vylož papierom na pečenie; olej netreba.",
+      "Cuketu najemno nastrúhaj a iba jemne vyžmýkaj. Nemá byť úplne suchá.",
+      "Skyr premiešaj s bielkom, vanilkou a sladidlom.",
+      "V druhej miske zmiešaj proteín, múku, kakao, kypriaci prášok a soľ. Suchú zmes vmiešaj do skyr základu.",
+      "Zapracuj cuketu a nasekanú čokoládu. Cesto rozotri do formy.",
+      "Peč 18–22 minút. Okraje majú byť pevné, stred ešte mierne vláčny; neprepekaj.",
+      "Nechaj aspoň 15 minút chladnúť vo forme a až potom nakrájaj na jednu veľkú porciu."
+    ],
+    "source": "SAVOR – vlastná vysokoproteínová adaptácia; výživové hodnoty orientačne vypočítané zo všetkých uvedených surovín.",
+    "sourceUrl": "",
+    "photo": "Pegah Sharifi / Pexels – čokoládové brownie kúsky.",
+    "photoUrl": "https://images.pexels.com/photos/6441836/pexels-photo-6441836.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "photoSourceUrl": "https://www.pexels.com/photo/delicious-brownie-on-metal-tray-6441836/",
+    "photoLicense": "Pexels License – free use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Fotografia zobrazuje brownie; cuketa v ceste nie je viditeľná. Ide o vizuálnu referenciu, nie presný záber receptu.",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 285,
+    "batchWeight": 285,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt surovín; konkrétne značky skyru, cottage a proteínu môžu hodnoty zmeniť.",
+    "nutritionExtras": {
+      "fiber": 4.1,
+      "sugars": 7.8,
+      "saturatedFat": 2.1,
+      "salt": 0.38,
+      "per100g": {
+        "kcal": 103.2,
+        "p": 14,
+        "c": 7.2,
+        "f": 1.8,
+        "fiber": 1.4,
+        "sugars": 2.7,
+        "saturatedFat": 0.7,
+        "salt": 0.13
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet odhadovaných nutričných hodnôt všetkých surovín; hodnoty sa líšia podľa značiek.",
+      "reviewFlags": [
+        "Pred praktickým testom overiť výslednú konzistenciu a hodnoty podľa konkrétnych etikiet."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a podľa použitého proteínu aj ďalšie alergény; skontroluj etikety."
+    },
+    "about": "Vláčne čokoládové brownie s jemne nastrúhanou cuketou, ktorá dodá vlhkosť bez výraznej zeleninovej chuti.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 20,
+    "tips": "Cuketu len zľahka vyžmýkaj; príliš suchá zmes bude drobivá. Brownie po vychladnutí ešte spevnie.",
+    "variations": "Pre výraznejšiu chuť použi štipku instantnej kávy; jej množstvo je zanedbateľné.",
+    "storage": "V uzavretej nádobe v chladničke do 2 dní.",
+    "testStatus": "untested",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "double-chocolate-velvet-protein-mousse",
+    "name": "Double chocolate velvet mousse",
+    "kcal": 277,
+    "p": 43,
+    "c": 17,
+    "f": 4.4,
+    "time": 15,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Dessert",
+      "High Protein",
+      "Single Serve"
+    ],
+    "course": "Dessert",
+    "method": [
+      "no-bake"
+    ],
+    "isSingleServe": true,
+    "isMealPrep": false,
+    "img": "https://images.pexels.com/photos/32080629/pexels-photo-32080629.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "desc": "Hustá dvojitá čokoládová mousse s hladkým skyr základom a tenkou vrstvou horkej čokolády.",
+    "ingredients": [
+      [
+        "Skyr biely 0 %",
+        "200 g"
+      ],
+      [
+        "Čokoládový whey proteín",
+        "20 g"
+      ],
+      [
+        "Light cream cheese",
+        "10 g"
+      ],
+      [
+        "Nesladené kakao",
+        "5 g"
+      ],
+      [
+        "Horká čokoláda",
+        "5 g"
+      ],
+      [
+        "Želatína v prášku",
+        "3 g"
+      ],
+      [
+        "Studená voda na napučanie želatíny",
+        "15 ml"
+      ],
+      [
+        "Vanilka",
+        "1 ml"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "1 malá štipka"
+      ]
+    ],
+    "steps": [
+      "Želatínu rovnomerne nasyp na 15 ml studenej vody a nechaj 5–10 minút napučať.",
+      "Skyr, cream cheese, proteín, kakao, vanilku, sladidlo a soľ rozmixuj do úplne hladkého krému.",
+      "Napučanú želatínu jemne zohrej, kým sa rozpustí; nesmie vrieť.",
+      "Do želatíny vmiešaj jednu lyžicu krému, potom ju tenkým prúdom vmiešaj späť do celej zmesi.",
+      "Horkú čokoládu najemno nasekaj a vmiešaj do krému.",
+      "Rozdeľ do pohára, zakry a nechaj chladiť aspoň 2 hodiny, kým mousse stuhne."
+    ],
+    "source": "SAVOR – vlastná vysokoproteínová adaptácia; výživové hodnoty orientačne vypočítané zo všetkých uvedených surovín.",
+    "sourceUrl": "",
+    "photo": "Esra Afşar / Pexels – čokoládová mousse v sklenenej miske.",
+    "photoUrl": "https://images.pexels.com/photos/32080629/pexels-photo-32080629.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "photoSourceUrl": "https://www.pexels.com/photo/delicious-chocolate-mousse-dessert-on-table-32080629/",
+    "photoLicense": "Pexels License – free use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Fotografia zobrazuje čokoládovú mousse v miske; orechová ozdoba sa v tomto recepte nepoužíva.",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 243,
+    "batchWeight": 243,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt surovín; konkrétne značky skyru, cottage a proteínu môžu hodnoty zmeniť.",
+    "nutritionExtras": {
+      "fiber": 2.8,
+      "sugars": 10.2,
+      "saturatedFat": 2.4,
+      "salt": 0.3,
+      "per100g": {
+        "kcal": 114,
+        "p": 17.7,
+        "c": 7,
+        "f": 1.8,
+        "fiber": 1.2,
+        "sugars": 4.2,
+        "saturatedFat": 1,
+        "salt": 0.12
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet odhadovaných nutričných hodnôt všetkých surovín; hodnoty sa líšia podľa značiek.",
+      "reviewFlags": [
+        "Pred praktickým testom overiť výslednú konzistenciu a hodnoty podľa konkrétnych etikiet."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a podľa použitého proteínu aj ďalšie alergény; skontroluj etikety."
+    },
+    "about": "Hustá dvojitá čokoládová mousse s hladkým skyr základom a tenkou vrstvou horkej čokolády.",
+    "difficulty": "Jednoduché",
+    "prepTime": 15,
+    "cookTime": 0,
+    "tips": "Krém pred pridaním želatíny nechaj chvíľu pri izbovej teplote, aby sa želatína po vmiešaní nezrazila do nitiek.",
+    "variations": "Časť kakaa môžeš nahradiť instantnou kávou pre moka verziu.",
+    "storage": "V uzavretom pohári v chladničke do 24 hodín.",
+    "testStatus": "untested",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "chocolate-peanut-butter-banana-protein-cup",
+    "name": "Chocolate peanut butter banana cup",
+    "kcal": 290,
+    "p": 35,
+    "c": 27,
+    "f": 5.8,
+    "time": 10,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Dessert",
+      "High Protein",
+      "Single Serve"
+    ],
+    "course": "Dessert",
+    "method": [
+      "no-bake"
+    ],
+    "isSingleServe": true,
+    "isMealPrep": false,
+    "img": "https://images.pexels.com/photos/14950906/pexels-photo-14950906.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "desc": "Čokoládový skyr krém s banánom a tenkou vrstvou 100 % arašidového masla.",
+    "ingredients": [
+      [
+        "Skyr biely 0 %",
+        "150 g"
+      ],
+      [
+        "Čokoládový whey proteín",
+        "20 g"
+      ],
+      [
+        "Banán, očistený",
+        "50 g"
+      ],
+      [
+        "Arašidové maslo 100 %",
+        "5 g"
+      ],
+      [
+        "Nesladené kakao",
+        "5 g"
+      ],
+      [
+        "Horká čokoláda",
+        "5 g"
+      ],
+      [
+        "Voda",
+        "10–20 ml podľa hustoty"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "1 malá štipka"
+      ]
+    ],
+    "steps": [
+      "Skyr premiešaj s čokoládovým proteínom, kakaom, sladidlom a štipkou soli.",
+      "Po lyžičkách pridaj vodu, len kým vznikne hladký hustý krém.",
+      "Banán nakrájaj na kolieska.",
+      "Arašidové maslo premiešaj s 1 čajovou lyžičkou teplej vody, aby sa dalo tenko rozotrieť.",
+      "Do pohára navrstvi polovicu krému, banán, zvyšný krém a arašidovú polevu.",
+      "Navrch nastrúhaj horkú čokoládu. Chlaď 30–60 minút."
+    ],
+    "source": "SAVOR – vlastná vysokoproteínová adaptácia; výživové hodnoty orientačne vypočítané zo všetkých uvedených surovín.",
+    "sourceUrl": "",
+    "photo": "Rahib Yaqubov / Pexels – čokoládová miska s banánom.",
+    "photoUrl": "https://images.pexels.com/photos/14950906/pexels-photo-14950906.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "photoSourceUrl": "https://www.pexels.com/photo/dessert-with-peanuts-and-banana-14950906/",
+    "photoLicense": "Pexels License – free use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Fotografia zobrazuje čokoládovo-banánovú misku; arašidové maslo nie je na zábere výrazne viditeľné.",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 235,
+    "batchWeight": 235,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt surovín; konkrétne značky skyru, cottage a proteínu môžu hodnoty zmeniť.",
+    "nutritionExtras": {
+      "fiber": 4.1,
+      "sugars": 15.5,
+      "saturatedFat": 1.9,
+      "salt": 0.25,
+      "per100g": {
+        "kcal": 123.4,
+        "p": 14.9,
+        "c": 11.5,
+        "f": 2.5,
+        "fiber": 1.7,
+        "sugars": 6.6,
+        "saturatedFat": 0.8,
+        "salt": 0.11
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet odhadovaných nutričných hodnôt všetkých surovín; hodnoty sa líšia podľa značiek.",
+      "reviewFlags": [
+        "Pred praktickým testom overiť výslednú konzistenciu a hodnoty podľa konkrétnych etikiet."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a podľa použitého proteínu aj ďalšie alergény; skontroluj etikety."
+    },
+    "about": "Čokoládový skyr krém s banánom a tenkou vrstvou 100 % arašidového masla.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "tips": "Arašidové maslo odváž presne – aj malá lyžička má pomerne veľa energie. Vodu započítavať netreba.",
+    "variations": "Banán môžeš nahradiť jahodami; potom uprav výživové hodnoty.",
+    "storage": "Najlepšie čerstvé, v chladničke najviac 12 hodín.",
+    "testStatus": "untested",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "coconut-bounty-protein-cream",
+    "name": "Coconut Bounty protein cream",
+    "kcal": 259,
+    "p": 37,
+    "c": 15,
+    "f": 5.4,
+    "time": 10,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Dessert",
+      "High Protein",
+      "Single Serve"
+    ],
+    "course": "Dessert",
+    "method": [
+      "no-bake"
+    ],
+    "isSingleServe": true,
+    "isMealPrep": false,
+    "img": "https://images.pexels.com/photos/15352331/pexels-photo-15352331.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "desc": "Jemný kokosový proteínový krém s bielou čokoládou a kakaovým zakončením v štýle Bounty.",
+    "ingredients": [
+      [
+        "Skyr biely 0 %",
+        "180 g"
+      ],
+      [
+        "Vanilkový whey proteín",
+        "20 g"
+      ],
+      [
+        "Strúhaný kokos",
+        "5 g"
+      ],
+      [
+        "Biela čokoláda",
+        "5 g"
+      ],
+      [
+        "Nesladený mandľový nápoj",
+        "10 ml"
+      ],
+      [
+        "Nesladené kakao",
+        "2 g"
+      ],
+      [
+        "Vanilka",
+        "1 ml"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "1 malá štipka"
+      ]
+    ],
+    "steps": [
+      "Skyr premiešaj s vanilkovým proteínom, vanilkou a sladidlom.",
+      "Pridaj kokos a mandľový nápoj. Premiešaj a nechaj 5 minút postáť, aby kokos mierne zmäkol.",
+      "Krém navrstvi do pohára.",
+      "Bielu čokoládu nasekaj najemno a nasyp navrch spolu s preosiatym kakaom a štipkou soli.",
+      "Chlaď aspoň 30 minút."
+    ],
+    "source": "SAVOR – vlastná vysokoproteínová adaptácia; výživové hodnoty orientačne vypočítané zo všetkých uvedených surovín.",
+    "sourceUrl": "",
+    "photo": "Eduardo Krajan / Pexels – kokosovo-čokoládový dezert v pohári.",
+    "photoUrl": "https://images.pexels.com/photos/15352331/pexels-photo-15352331.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "photoSourceUrl": "https://www.pexels.com/photo/dessert-in-glass-15352331/",
+    "photoLicense": "Pexels License – free use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Fotografia zobrazuje kokosovo-čokoládový dezert v pohári; ide o vizuálnu referenciu.",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 220,
+    "batchWeight": 220,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt surovín; konkrétne značky skyru, cottage a proteínu môžu hodnoty zmeniť.",
+    "nutritionExtras": {
+      "fiber": 2.2,
+      "sugars": 9.1,
+      "saturatedFat": 3.2,
+      "salt": 0.25,
+      "per100g": {
+        "kcal": 117.7,
+        "p": 16.8,
+        "c": 6.8,
+        "f": 2.5,
+        "fiber": 1,
+        "sugars": 4.1,
+        "saturatedFat": 1.5,
+        "salt": 0.11
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet odhadovaných nutričných hodnôt všetkých surovín; hodnoty sa líšia podľa značiek.",
+      "reviewFlags": [
+        "Pred praktickým testom overiť výslednú konzistenciu a hodnoty podľa konkrétnych etikiet."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a podľa použitého proteínu aj ďalšie alergény; skontroluj etikety."
+    },
+    "about": "Jemný kokosový proteínový krém s bielou čokoládou a kakaovým zakončením v štýle Bounty.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "tips": "Kokos najprv nechaj hydratovať v kréme; inak bude pri jedení pôsobiť suchšie.",
+    "variations": "Pre výraznejší kokosový tón použi kokosový extrakt namiesto ďalšieho kokosu.",
+    "storage": "V uzavretom pohári v chladničke do 24 hodín.",
+    "testStatus": "untested",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "banana-bread-cheesecake-bowl",
+    "name": "Banana bread cheesecake bowl",
+    "kcal": 299,
+    "p": 39,
+    "c": 29,
+    "f": 4.2,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Dessert",
+      "High Protein",
+      "Single Serve"
+    ],
+    "course": "Dessert",
+    "method": [
+      "oven"
+    ],
+    "isSingleServe": true,
+    "isMealPrep": false,
+    "img": "https://images.pexels.com/photos/20352400/pexels-photo-20352400.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "desc": "Teplá banánovo-škoricová miska s mäkkým cestom a jemnou cheesecake vrstvou.",
+    "ingredients": [
+      [
+        "Skyr biely 0 %",
+        "150 g"
+      ],
+      [
+        "Vanilkový whey proteín",
+        "20 g"
+      ],
+      [
+        "Banán, očistený",
+        "60 g"
+      ],
+      [
+        "Ovsené vločky, jemne pomleté",
+        "10 g"
+      ],
+      [
+        "Cottage cheese light",
+        "30 g"
+      ],
+      [
+        "Vaječný bielok",
+        "20 g"
+      ],
+      [
+        "Kypriaci prášok",
+        "1 g"
+      ],
+      [
+        "Mletá škorica",
+        "1 g"
+      ],
+      [
+        "Vanilka",
+        "1 ml"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "1 malá štipka"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 175 °C. Priprav malú keramickú misku s objemom približne 250 ml a vylož ju papierom na pečenie alebo použi nepriľnavú formu bez oleja.",
+      "Cottage cheese rozmixuj so 50 g skyru do hladkého krému. Odlož bokom.",
+      "Zvyšných 100 g skyru zmiešaj s roztlačeným banánom, proteínom, pomletými vločkami, bielkom, kypriacim práškom, škoricou, vanilkou, sladidlom a soľou.",
+      "Do misky daj polovicu banánového cesta, do stredu rozotri cottage cheesecake krém a zakry zvyšným cestom.",
+      "Peč 18–22 minút, kým okraje spevnejú a stred už nie je tekutý. Nechaj 5–10 minút postáť.",
+      "Podávaj teplé alebo po vychladnutí; pri úplnom vychladnutí cheesecake vrstva ešte spevnie."
+    ],
+    "source": "SAVOR – vlastná vysokoproteínová adaptácia; výživové hodnoty orientačne vypočítané zo všetkých uvedených surovín.",
+    "sourceUrl": "",
+    "photo": "Nadin Sh / Pexels – banánový cheesecake s banánom a čokoládou.",
+    "photoUrl": "https://images.pexels.com/photos/20352400/pexels-photo-20352400.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "photoSourceUrl": "https://www.pexels.com/photo/cheesecake-with-banana-slices-topped-with-chocolate-sauce-20352400/",
+    "photoLicense": "Pexels License – free use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Fotografia zobrazuje banánový cheesecake s banánom; nie je to presný záber jednoporcovej pečenej misky, slúži ako tematická referencia.",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 293,
+    "batchWeight": 293,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt surovín; konkrétne značky skyru, cottage a proteínu môžu hodnoty zmeniť.",
+    "nutritionExtras": {
+      "fiber": 3.5,
+      "sugars": 12.8,
+      "saturatedFat": 1.7,
+      "salt": 0.42,
+      "per100g": {
+        "kcal": 102,
+        "p": 13.3,
+        "c": 9.9,
+        "f": 1.4,
+        "fiber": 1.2,
+        "sugars": 4.4,
+        "saturatedFat": 0.6,
+        "salt": 0.14
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet odhadovaných nutričných hodnôt všetkých surovín; hodnoty sa líšia podľa značiek.",
+      "reviewFlags": [
+        "Pred praktickým testom overiť výslednú konzistenciu a hodnoty podľa konkrétnych etikiet."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a podľa použitého proteínu aj ďalšie alergény; skontroluj etikety."
+    },
+    "about": "Teplá banánovo-škoricová miska s mäkkým cestom a jemnou cheesecake vrstvou.",
+    "difficulty": "Jednoduché",
+    "prepTime": 8,
+    "cookTime": 20,
+    "tips": "Cottage musí byť rozmixovaný úplne dohladka. Misku nepreplň – cesto pri pečení mierne narastie.",
+    "variations": "Pridaj 2 g nasekaných pekanových orechov iba po novom prepočte kalórií.",
+    "storage": "V chladničke v uzavretej nádobe do 24 hodín.",
+    "testStatus": "untested",
+    "tryOnly": false,
+    "isPublic": true
   }
 ]
