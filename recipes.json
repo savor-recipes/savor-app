@@ -73298,7 +73298,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "https://images.pexels.com/photos/4113292/pexels-photo-4113292.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "img": "https://theskinnyfoodco.com/cdn/shop/articles/chocolate-orange-protein-bars-657481_1100x.jpg?v=1659692814",
     "desc": "Horká čokoládová tyčinka s pomarančovou kôrou a jemnou kandizovanou chuťou.",
     "ingredients": [
       [
@@ -73356,18 +73356,18 @@
       "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
     ],
     "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
-    "sourceUrl": "https://www.pexels.com/photo/close-up-shot-of-dark-chocolate-bars-4113292/",
+    "sourceUrl": "https://theskinnyfoodco.com/en-us/blogs/recipes/chocolate-orange-protein-bars",
     "yieldCount": 5,
     "yieldUnit": "tyčiniek",
     "portionGrams": 31.5,
     "batchWeight": 157.3,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
-    "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
-    "photoUrl": "https://images.pexels.com/photos/4113292/pexels-photo-4113292.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
-    "photoSourceUrl": "",
-    "photoLicense": "Externý zdroj; podmienky ďalšieho použitia treba potvrdiť",
-    "photoLicenseUrl": "https://www.pexels.com/photo/close-up-shot-of-dark-chocolate-bars-4113292/",
-    "photoStatus": "Fotografia vybraná podľa príchute; práva na opätovné použitie treba pred verejným použitím potvrdiť.",
+    "photo": "Zdroj fotografie: theskinnyfoodco.com",
+    "photoUrl": "https://theskinnyfoodco.com/cdn/shop/articles/chocolate-orange-protein-bars-657481_1100x.jpg?v=1659692814",
+    "photoSourceUrl": "https://theskinnyfoodco.com/en-us/blogs/recipes/chocolate-orange-protein-bars",
+    "photoLicense": "Externý zdroj; licencia na opätovné použitie treba potvrdiť",
+    "photoLicenseUrl": "https://theskinnyfoodco.com/en-us/blogs/recipes/chocolate-orange-protein-bars",
+    "photoStatus": "Fotografia z receptu Chocolate Orange Protein Bars; licencia na opätovné použitie nie je automaticky potvrdená.",
     "nutritionExtras": {
       "fiber": 1.4,
       "sugars": 5,
@@ -73410,7 +73410,7 @@
     "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
     "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
     "isProteinBar": true,
-    "photoSource": "www.pexels.com"
+    "photoSource": "theskinnyfoodco.com"
   },
   {
     "id": "protein-bar-strawberry-cheesecake",
