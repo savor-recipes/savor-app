@@ -71234,7 +71234,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "https://images.pexels.com/photos/4113293/pexels-photo-4113293.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "img": "https://images.squarespace-cdn.com/content/v1/527a9f09e4b06f059b9bbbaa/912d10f6-7fcb-4654-9c4d-94e56c23c636/Chocolate%2BPeanut%2BButter%2BProtein%2BBars.jpeg",
     "desc": "Kakaová tyčinka s arašidovým maslom, jemne slaným dozvukom a kúskami horkej čokolády.",
     "ingredients": [
       [
@@ -71288,18 +71288,18 @@
       "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
     ],
     "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
-    "sourceUrl": "https://www.pexels.com/photo/chocolate-bars-on-a-white-surface-4113293/",
+    "sourceUrl": "https://www.ashlinakaposta.com/blog/healthy-high-protein-snack-ideas",
     "yieldCount": 5,
     "yieldUnit": "tyčiniek",
     "portionGrams": 33.3,
     "batchWeight": 166.3,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
     "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
-    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "photoUrl": "https://images.squarespace-cdn.com/content/v1/527a9f09e4b06f059b9bbbaa/912d10f6-7fcb-4654-9c4d-94e56c23c636/Chocolate%2BPeanut%2BButter%2BProtein%2BBars.jpeg",
     "photoSourceUrl": "",
-    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
-    "photoLicenseUrl": "",
-    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
+    "photoLicense": "Externý zdroj; podmienky ďalšieho použitia treba potvrdiť",
+    "photoLicenseUrl": "https://www.ashlinakaposta.com/blog/healthy-high-protein-snack-ideas",
+    "photoStatus": "Fotografia vybraná podľa príchute; práva na opätovné použitie treba pred verejným použitím potvrdiť.",
     "nutritionExtras": {
       "fiber": 1.6,
       "sugars": 4.6,
@@ -71341,7 +71341,8 @@
     "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
     "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
     "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
-    "isProteinBar": true
+    "isProteinBar": true,
+    "photoSource": "www.ashlinakaposta.com"
   },
   {
     "id": "protein-bar-cookies-cream",
@@ -71361,7 +71362,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "https://images.pexels.com/photos/5060291/pexels-photo-5060291.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "img": "https://www.hellospoonful.com/wp-content/uploads/2023/08/Cookies-and-Cream-Protein-Bars-1-2-500x500.jpg",
     "desc": "Vanilkovo-krémový základ s kúskami kakaových sušienok a bielou čokoládou.",
     "ingredients": [
       [
@@ -71415,18 +71416,18 @@
       "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
     ],
     "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
-    "sourceUrl": "https://www.pexels.com/photo/close-up-of-a-dessert-and-a-glass-of-milk-5060291/",
+    "sourceUrl": "https://www.hellospoonful.com/cookies-and-cream-protein-bars/",
     "yieldCount": 5,
     "yieldUnit": "tyčiniek",
     "portionGrams": 31.9,
     "batchWeight": 159.3,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
     "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
-    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "photoUrl": "https://www.hellospoonful.com/wp-content/uploads/2023/08/Cookies-and-Cream-Protein-Bars-1-2-500x500.jpg",
     "photoSourceUrl": "",
-    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
-    "photoLicenseUrl": "",
-    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
+    "photoLicense": "Externý zdroj; podmienky ďalšieho použitia treba potvrdiť",
+    "photoLicenseUrl": "https://www.hellospoonful.com/cookies-and-cream-protein-bars/",
+    "photoStatus": "Fotografia vybraná podľa príchute; práva na opätovné použitie treba pred verejným použitím potvrdiť.",
     "nutritionExtras": {
       "fiber": 1.3,
       "sugars": 5.6,
@@ -71468,7 +71469,8 @@
     "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
     "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
     "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
-    "isProteinBar": true
+    "isProteinBar": true,
+    "photoSource": "www.hellospoonful.com"
   },
   {
     "id": "protein-bar-salted-caramel",
@@ -71488,7 +71490,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "https://images.pexels.com/photos/4913389/pexels-photo-4913389.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "img": "https://nuts-n-more.com/cdn/shop/articles/NNM-No-Bake-Protein-Bars_web_800x.jpg?v=1646759199",
     "desc": "Karamelová tyčinka s kúskami praclíkov a jemnými kryštálikmi soli.",
     "ingredients": [
       [
@@ -71542,18 +71544,18 @@
       "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
     ],
     "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
-    "sourceUrl": "https://www.pexels.com/photo/delicious-desserts-in-confectionery-shop-4913389/",
+    "sourceUrl": "https://nuts-n-more.com/blogs/recipes/no-bake-salted-caramel-protein-bars",
     "yieldCount": 5,
     "yieldUnit": "tyčiniek",
     "portionGrams": 31.7,
     "batchWeight": 158.7,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
     "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
-    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "photoUrl": "https://nuts-n-more.com/cdn/shop/articles/NNM-No-Bake-Protein-Bars_web_800x.jpg?v=1646759199",
     "photoSourceUrl": "",
-    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
-    "photoLicenseUrl": "",
-    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
+    "photoLicense": "Externý zdroj; podmienky ďalšieho použitia treba potvrdiť",
+    "photoLicenseUrl": "https://nuts-n-more.com/blogs/recipes/no-bake-salted-caramel-protein-bars",
+    "photoStatus": "Fotografia vybraná podľa príchute; práva na opätovné použitie treba pred verejným použitím potvrdiť.",
     "nutritionExtras": {
       "fiber": 1.3,
       "sugars": 5.5,
@@ -71595,7 +71597,8 @@
     "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
     "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
     "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
-    "isProteinBar": true
+    "isProteinBar": true,
+    "photoSource": "nuts-n-more.com"
   },
   {
     "id": "protein-bar-banana-bread",
@@ -71615,7 +71618,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "https://images.pexels.com/photos/6803031/pexels-photo-6803031.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "img": "https://images.pexels.com/photos/7535119/pexels-photo-7535119.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
     "desc": "Hrejivá chuť banánového chlebíka so škoricou a vlašskými orechmi.",
     "ingredients": [
       [
@@ -71669,18 +71672,18 @@
       "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
     ],
     "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
-    "sourceUrl": "https://www.pexels.com/photo/close-up-of-a-simple-loaf-cake-6803031/",
+    "sourceUrl": "https://www.pexels.com/photo/close-up-of-a-chocolate-bar-7535119/",
     "yieldCount": 5,
     "yieldUnit": "tyčiniek",
     "portionGrams": 31,
     "batchWeight": 155.1,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
     "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
-    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "photoUrl": "https://images.pexels.com/photos/7535119/pexels-photo-7535119.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
     "photoSourceUrl": "",
-    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
-    "photoLicenseUrl": "",
-    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
+    "photoLicense": "Externý zdroj; podmienky ďalšieho použitia treba potvrdiť",
+    "photoLicenseUrl": "https://www.pexels.com/photo/close-up-of-a-chocolate-bar-7535119/",
+    "photoStatus": "Fotografia vybraná podľa príchute; práva na opätovné použitie treba pred verejným použitím potvrdiť.",
     "nutritionExtras": {
       "fiber": 1.6,
       "sugars": 4.9,
@@ -71722,7 +71725,8 @@
     "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
     "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
     "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
-    "isProteinBar": true
+    "isProteinBar": true,
+    "photoSource": "www.pexels.com"
   },
   {
     "id": "protein-bar-brownie-fudge",
@@ -71742,7 +71746,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "https://images.pexels.com/photos/5371405/pexels-photo-5371405.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "img": "https://images.pexels.com/photos/29727285/pexels-photo-29727285.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
     "desc": "Výrazne kakaová tyčinka s kúskami horkej čokolády a espresso podtónom.",
     "ingredients": [
       [
@@ -71796,18 +71800,18 @@
       "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
     ],
     "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
-    "sourceUrl": "https://www.pexels.com/photo/dessert-in-close-up-photography-5371405/",
+    "sourceUrl": "https://www.pexels.com/photo/delicious-homemade-chocolate-hazelnut-brownies-29727285/",
     "yieldCount": 5,
     "yieldUnit": "tyčiniek",
     "portionGrams": 31.5,
     "batchWeight": 157.3,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
     "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
-    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "photoUrl": "https://images.pexels.com/photos/29727285/pexels-photo-29727285.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
     "photoSourceUrl": "",
-    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
-    "photoLicenseUrl": "",
-    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
+    "photoLicense": "Externý zdroj; podmienky ďalšieho použitia treba potvrdiť",
+    "photoLicenseUrl": "https://www.pexels.com/photo/delicious-homemade-chocolate-hazelnut-brownies-29727285/",
+    "photoStatus": "Fotografia vybraná podľa príchute; práva na opätovné použitie treba pred verejným použitím potvrdiť.",
     "nutritionExtras": {
       "fiber": 1.4,
       "sugars": 4.6,
@@ -71849,7 +71853,8 @@
     "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
     "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
     "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
-    "isProteinBar": true
+    "isProteinBar": true,
+    "photoSource": "www.pexels.com"
   },
   {
     "id": "protein-bar-raspberry-white-chocolate",
@@ -71869,7 +71874,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "https://images.pexels.com/photos/10187177/pexels-photo-10187177.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "img": "https://allpurposeveggies.com/wp-content/uploads/2022/03/IMG_3029-1200x1200.jpg",
     "desc": "Malinová tyčinka s kúskami bielej čokolády a citrónovou vôňou.",
     "ingredients": [
       [
@@ -71923,18 +71928,18 @@
       "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
     ],
     "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
-    "sourceUrl": "https://www.pexels.com/photo/close-up-of-a-dessert-made-with-white-chocolate-10187177/",
+    "sourceUrl": "https://allpurposeveggies.com/12622/healthy-white-chocolate-raspberry-protein-bars/",
     "yieldCount": 5,
     "yieldUnit": "tyčiniek",
     "portionGrams": 31.3,
     "batchWeight": 156.3,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
     "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
-    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "photoUrl": "https://allpurposeveggies.com/wp-content/uploads/2022/03/IMG_3029-1200x1200.jpg",
     "photoSourceUrl": "",
-    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
-    "photoLicenseUrl": "",
-    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
+    "photoLicense": "Externý zdroj; podmienky ďalšieho použitia treba potvrdiť",
+    "photoLicenseUrl": "https://allpurposeveggies.com/12622/healthy-white-chocolate-raspberry-protein-bars/",
+    "photoStatus": "Fotografia vybraná podľa príchute; práva na opätovné použitie treba pred verejným použitím potvrdiť.",
     "nutritionExtras": {
       "fiber": 1.6,
       "sugars": 5.9,
@@ -71976,7 +71981,8 @@
     "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
     "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
     "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
-    "isProteinBar": true
+    "isProteinBar": true,
+    "photoSource": "allpurposeveggies.com"
   },
   {
     "id": "protein-bar-cinnamon-roll",
@@ -71996,7 +72002,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "https://images.pexels.com/photos/5507698/pexels-photo-5507698.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "img": "https://cdn.foodfanatic.com/uploads/2016/04/cinnamon-roll-protein-bars-picture-683x1024.jpg",
     "desc": "Škoricová tyčinka s hrozienkami a tenkou vanilkovou krémovou linkou.",
     "ingredients": [
       [
@@ -72050,18 +72056,18 @@
       "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
     ],
     "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
-    "sourceUrl": "https://www.pexels.com/photo/cinnamon-rolls-with-icing-5507698/",
+    "sourceUrl": "https://www.foodfanatic.com/recipes/cinnamon-roll-protein-bars-recipe/",
     "yieldCount": 5,
     "yieldUnit": "tyčiniek",
     "portionGrams": 31.9,
     "batchWeight": 159.5,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
     "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
-    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "photoUrl": "https://cdn.foodfanatic.com/uploads/2016/04/cinnamon-roll-protein-bars-picture-683x1024.jpg",
     "photoSourceUrl": "",
-    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
-    "photoLicenseUrl": "",
-    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
+    "photoLicense": "Externý zdroj; podmienky ďalšieho použitia treba potvrdiť",
+    "photoLicenseUrl": "https://www.foodfanatic.com/recipes/cinnamon-roll-protein-bars-recipe/",
+    "photoStatus": "Fotografia vybraná podľa príchute; práva na opätovné použitie treba pred verejným použitím potvrdiť.",
     "nutritionExtras": {
       "fiber": 1.4,
       "sugars": 5,
@@ -72103,7 +72109,8 @@
     "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
     "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
     "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
-    "isProteinBar": true
+    "isProteinBar": true,
+    "photoSource": "www.foodfanatic.com"
   },
   {
     "id": "protein-bar-coconut-almond",
@@ -72184,11 +72191,11 @@
     "batchWeight": 162.3,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
     "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
-    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "photoUrl": "https://images.pexels.com/photos/32402906/pexels-photo-32402906.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
     "photoSourceUrl": "",
-    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
-    "photoLicenseUrl": "",
-    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
+    "photoLicense": "Externý zdroj; podmienky ďalšieho použitia treba potvrdiť",
+    "photoLicenseUrl": "https://www.pexels.com/photo/assorted-chocolate-bars-with-almonds-and-coconut-32402906/",
+    "photoStatus": "Fotografia vybraná podľa príchute; práva na opätovné použitie treba pred verejným použitím potvrdiť.",
     "nutritionExtras": {
       "fiber": 1.9,
       "sugars": 4.2,
@@ -72230,7 +72237,8 @@
     "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
     "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
     "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
-    "isProteinBar": true
+    "isProteinBar": true,
+    "photoSource": "www.pexels.com"
   },
   {
     "id": "protein-bar-lemon-cheesecake",
@@ -72250,7 +72258,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "https://images.pexels.com/photos/1860203/pexels-photo-1860203.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "img": "https://images.pexels.com/photos/9569401/pexels-photo-9569401.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
     "desc": "Svieža citrónová tyčinka s krémovou cheesecake chuťou a sušienkovou vrstvou.",
     "ingredients": [
       [
@@ -72308,18 +72316,18 @@
       "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
     ],
     "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
-    "sourceUrl": "https://www.pexels.com/photo/shallow-focus-photo-of-sliced-cake-on-black-ceramic-tray-1860203/",
+    "sourceUrl": "https://www.pexels.com/photo/slices-of-cake-on-the-table-9569401/",
     "yieldCount": 5,
     "yieldUnit": "tyčiniek",
     "portionGrams": 33.3,
     "batchWeight": 166.3,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
     "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
-    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "photoUrl": "https://images.pexels.com/photos/9569401/pexels-photo-9569401.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
     "photoSourceUrl": "",
-    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
-    "photoLicenseUrl": "",
-    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
+    "photoLicense": "Externý zdroj; podmienky ďalšieho použitia treba potvrdiť",
+    "photoLicenseUrl": "https://www.pexels.com/photo/slices-of-cake-on-the-table-9569401/",
+    "photoStatus": "Fotografia vybraná podľa príchute; práva na opätovné použitie treba pred verejným použitím potvrdiť.",
     "nutritionExtras": {
       "fiber": 1.4,
       "sugars": 4.4,
@@ -72361,7 +72369,8 @@
     "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
     "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
     "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
-    "isProteinBar": true
+    "isProteinBar": true,
+    "photoSource": "www.pexels.com"
   },
   {
     "id": "protein-bar-pistachio-white-chocolate",
@@ -72381,7 +72390,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "https://images.pexels.com/photos/31306673/pexels-photo-31306673.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "img": "https://images.squarespace-cdn.com/content/v1/5451b54de4b0d0c075728ccb/1469586584357-5J7LUA56SN80BCCGM6V1/image-asset.jpeg",
     "desc": "Pistáciová tyčinka s bielou čokoládou a chrumkavými pistáciami; recept má obmedzené množstvo jogurtu, aby sa hmota neroztekala.",
     "ingredients": [
       [
@@ -72435,18 +72444,18 @@
       "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
     ],
     "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
-    "sourceUrl": "https://www.pexels.com/photo/handcrafted-pistachio-chocolate-bars-on-wooden-surface-31306673/",
+    "sourceUrl": "https://probablythis.com/blog/pistachio-white-chocolate-protein-snacks",
     "yieldCount": 5,
     "yieldUnit": "tyčiniek",
     "portionGrams": 32.1,
     "batchWeight": 160.3,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
     "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
-    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "photoUrl": "https://images.squarespace-cdn.com/content/v1/5451b54de4b0d0c075728ccb/1469586584357-5J7LUA56SN80BCCGM6V1/image-asset.jpeg",
     "photoSourceUrl": "",
-    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
-    "photoLicenseUrl": "",
-    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
+    "photoLicense": "Externý zdroj; podmienky ďalšieho použitia treba potvrdiť",
+    "photoLicenseUrl": "https://probablythis.com/blog/pistachio-white-chocolate-protein-snacks",
+    "photoStatus": "Fotografia vybraná podľa príchute; práva na opätovné použitie treba pred verejným použitím potvrdiť.",
     "nutritionExtras": {
       "fiber": 1.6,
       "sugars": 5,
@@ -72488,7 +72497,8 @@
     "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
     "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
     "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
-    "isProteinBar": true
+    "isProteinBar": true,
+    "photoSource": "probablythis.com"
   },
   {
     "id": "protein-bar-matcha-white-chocolate",
@@ -72508,7 +72518,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "https://images.pexels.com/photos/35393824/pexels-photo-35393824.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "img": "https://i0.wp.com/nourishingamy.com/wp-content/uploads/2025/02/Matcha-White-Chocolate-Protein-Oat-Bars-No-Bake-1-1.jpg?resize=720%2C720&ssl=1",
     "desc": "Jemne čajová matcha tyčinka s bielou čokoládou a kokosovým zakončením.",
     "ingredients": [
       [
@@ -72562,18 +72572,18 @@
       "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
     ],
     "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
-    "sourceUrl": "https://www.pexels.com/photo/close-up-of-matcha-green-tea-chocolate-bars-35393824/",
+    "sourceUrl": "https://nourishingamy.com/2025/02/19/matcha-white-chocolate-protein-oat-bars-vegan-no-bake/",
     "yieldCount": 5,
     "yieldUnit": "tyčiniek",
     "portionGrams": 30.9,
     "batchWeight": 154.3,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
     "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
-    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "photoUrl": "https://i0.wp.com/nourishingamy.com/wp-content/uploads/2025/02/Matcha-White-Chocolate-Protein-Oat-Bars-No-Bake-1-1.jpg?resize=720%2C720&ssl=1",
     "photoSourceUrl": "",
-    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
-    "photoLicenseUrl": "",
-    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
+    "photoLicense": "Externý zdroj; podmienky ďalšieho použitia treba potvrdiť",
+    "photoLicenseUrl": "https://nourishingamy.com/2025/02/19/matcha-white-chocolate-protein-oat-bars-vegan-no-bake/",
+    "photoStatus": "Fotografia vybraná podľa príchute; práva na opätovné použitie treba pred verejným použitím potvrdiť.",
     "nutritionExtras": {
       "fiber": 1.6,
       "sugars": 5.2,
@@ -72615,7 +72625,8 @@
     "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
     "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
     "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
-    "isProteinBar": true
+    "isProteinBar": true,
+    "photoSource": "nourishingamy.com"
   },
   {
     "id": "protein-bar-tiramisu",
@@ -72635,7 +72646,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "https://images.pexels.com/photos/34063078/pexels-photo-34063078.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "img": "https://immigrantstable.com/wp-content/uploads/2025/07/ATIT-Protein-Tiramisu-Bars-Recipe-17.jpg",
     "desc": "Kávovo-kakaová tyčinka s krémovou vrstvou a jemným nádychom piškót.",
     "ingredients": [
       [
@@ -72693,18 +72704,18 @@
       "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
     ],
     "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
-    "sourceUrl": "https://www.pexels.com/photo/delicious-tiramisu-dessert-on-a-plate-34063078/",
+    "sourceUrl": "https://immigrantstable.com/tiramisu-protein-bars/",
     "yieldCount": 5,
     "yieldUnit": "tyčiniek",
     "portionGrams": 33.3,
     "batchWeight": 166.3,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
     "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
-    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "photoUrl": "https://immigrantstable.com/wp-content/uploads/2025/07/ATIT-Protein-Tiramisu-Bars-Recipe-17.jpg",
     "photoSourceUrl": "",
-    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
-    "photoLicenseUrl": "",
-    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
+    "photoLicense": "Externý zdroj; podmienky ďalšieho použitia treba potvrdiť",
+    "photoLicenseUrl": "https://immigrantstable.com/tiramisu-protein-bars/",
+    "photoStatus": "Fotografia vybraná podľa príchute; práva na opätovné použitie treba pred verejným použitím potvrdiť.",
     "nutritionExtras": {
       "fiber": 1.2,
       "sugars": 4.6,
@@ -72746,7 +72757,8 @@
     "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
     "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
     "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
-    "isProteinBar": true
+    "isProteinBar": true,
+    "photoSource": "immigrantstable.com"
   },
   {
     "id": "protein-bar-black-forest",
@@ -72766,7 +72778,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "https://images.pexels.com/photos/29190540/pexels-photo-29190540.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "img": "https://images.squarespace-cdn.com/content/v1/5ec3e9f01aa8591922c815b1/893150dc-411a-4db0-a09e-1d0563ffee61/IMG_8711.JPG",
     "desc": "Čokoládovo-višňová tyčinka s výrazným kakaom a kúskami sušených višní.",
     "ingredients": [
       [
@@ -72820,18 +72832,18 @@
       "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
     ],
     "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
-    "sourceUrl": "https://www.pexels.com/photo/decadent-chocolate-dessert-with-raspberries-29190540/",
+    "sourceUrl": "https://www.eatingwithcj.com/home/black-forest-protein-bars",
     "yieldCount": 5,
     "yieldUnit": "tyčiniek",
     "portionGrams": 32.1,
     "batchWeight": 160.3,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
     "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
-    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "photoUrl": "https://images.squarespace-cdn.com/content/v1/5ec3e9f01aa8591922c815b1/893150dc-411a-4db0-a09e-1d0563ffee61/IMG_8711.JPG",
     "photoSourceUrl": "",
-    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
-    "photoLicenseUrl": "",
-    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
+    "photoLicense": "Externý zdroj; podmienky ďalšieho použitia treba potvrdiť",
+    "photoLicenseUrl": "https://www.eatingwithcj.com/home/black-forest-protein-bars",
+    "photoStatus": "Fotografia vybraná podľa príchute; práva na opätovné použitie treba pred verejným použitím potvrdiť.",
     "nutritionExtras": {
       "fiber": 1.6,
       "sugars": 5.6,
@@ -72873,7 +72885,8 @@
     "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
     "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
     "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
-    "isProteinBar": true
+    "isProteinBar": true,
+    "photoSource": "www.eatingwithcj.com"
   },
   {
     "id": "protein-bar-carrot-cake",
@@ -72893,7 +72906,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "https://images.pexels.com/photos/5742606/pexels-photo-5742606.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "img": "https://zetluna.com/assets/images/1761326026331-6eUTXQa2.webp",
     "desc": "Korenená tyčinka s malým množstvom vytlačenej mrkvy, hrozienkami a vlašskými orechmi.",
     "ingredients": [
       [
@@ -72951,18 +72964,18 @@
       "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
     ],
     "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
-    "sourceUrl": "https://www.pexels.com/photo/a-slice-of-carrot-cake-5742606/",
+    "sourceUrl": "https://zetluna.com/recipes/protein-carrot-oat-bars",
     "yieldCount": 5,
     "yieldUnit": "tyčiniek",
     "portionGrams": 31.6,
     "batchWeight": 158.1,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
     "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
-    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "photoUrl": "https://zetluna.com/assets/images/1761326026331-6eUTXQa2.webp",
     "photoSourceUrl": "",
-    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
-    "photoLicenseUrl": "",
-    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
+    "photoLicense": "Externý zdroj; podmienky ďalšieho použitia treba potvrdiť",
+    "photoLicenseUrl": "https://zetluna.com/recipes/protein-carrot-oat-bars",
+    "photoStatus": "Fotografia vybraná podľa príchute; práva na opätovné použitie treba pred verejným použitím potvrdiť.",
     "nutritionExtras": {
       "fiber": 1.4,
       "sugars": 4.8,
@@ -73004,7 +73017,8 @@
     "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
     "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
     "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
-    "isProteinBar": true
+    "isProteinBar": true,
+    "photoSource": "zetluna.com"
   },
   {
     "id": "protein-bar-blueberry-muffin",
@@ -73024,7 +73038,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "https://images.pexels.com/photos/13600668/pexels-photo-13600668.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "img": "https://www.good-cravings.com/cdn/shop/files/BV_bar_at_an_angle.jpg?v=1760520849",
     "desc": "Vanilková tyčinka s lyofilizovanými čučoriedkami a citrónovou kôrou.",
     "ingredients": [
       [
@@ -73078,18 +73092,18 @@
       "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
     ],
     "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
-    "sourceUrl": "https://www.pexels.com/photo/muffins-with-fresh-blueberries-13600668/",
+    "sourceUrl": "https://www.good-cravings.com/products/blueberry-vanilla-cupcake-with-chia-seeds-raw-vegan-protein-bar",
     "yieldCount": 5,
     "yieldUnit": "tyčiniek",
     "portionGrams": 30.5,
     "batchWeight": 152.3,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
     "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
-    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "photoUrl": "https://www.good-cravings.com/cdn/shop/files/BV_bar_at_an_angle.jpg?v=1760520849",
     "photoSourceUrl": "",
-    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
-    "photoLicenseUrl": "",
-    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
+    "photoLicense": "Externý zdroj; podmienky ďalšieho použitia treba potvrdiť",
+    "photoLicenseUrl": "https://www.good-cravings.com/products/blueberry-vanilla-cupcake-with-chia-seeds-raw-vegan-protein-bar",
+    "photoStatus": "Fotografia vybraná podľa príchute; práva na opätovné použitie treba pred verejným použitím potvrdiť.",
     "nutritionExtras": {
       "fiber": 1.6,
       "sugars": 5.5,
@@ -73131,7 +73145,8 @@
     "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
     "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
     "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
-    "isProteinBar": true
+    "isProteinBar": true,
+    "photoSource": "www.good-cravings.com"
   },
   {
     "id": "protein-bar-apple-crumble",
@@ -73151,7 +73166,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "https://images.pexels.com/photos/5897503/pexels-photo-5897503.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "img": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/recipe_pics_v2/medium/healthy_apple_cinnamon_oatmeal_bars.jpg",
     "desc": "Jablkovo-škoricová tyčinka so sušeným jablkom, ovsenou mrveničkou a vlašskými orechmi.",
     "ingredients": [
       [
@@ -73209,18 +73224,18 @@
       "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
     ],
     "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
-    "sourceUrl": "https://www.pexels.com/photo/sliced-cakes-with-raspberries-on-top-5897503/",
+    "sourceUrl": "https://www.snapcalorie.com/recipes/healthy_apple_cinnamon_oatmeal_bars.html",
     "yieldCount": 5,
     "yieldUnit": "tyčiniek",
     "portionGrams": 31.8,
     "batchWeight": 159.1,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
     "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
-    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "photoUrl": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/recipe_pics_v2/medium/healthy_apple_cinnamon_oatmeal_bars.jpg",
     "photoSourceUrl": "",
-    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
-    "photoLicenseUrl": "",
-    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
+    "photoLicense": "Externý zdroj; podmienky ďalšieho použitia treba potvrdiť",
+    "photoLicenseUrl": "https://www.snapcalorie.com/recipes/healthy_apple_cinnamon_oatmeal_bars.html",
+    "photoStatus": "Fotografia vybraná podľa príchute; práva na opätovné použitie treba pred verejným použitím potvrdiť.",
     "nutritionExtras": {
       "fiber": 1.7,
       "sugars": 5.2,
@@ -73262,7 +73277,8 @@
     "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
     "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
     "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
-    "isProteinBar": true
+    "isProteinBar": true,
+    "photoSource": "www.snapcalorie.com"
   },
   {
     "id": "protein-bar-chocolate-orange",
@@ -73347,11 +73363,11 @@
     "batchWeight": 157.3,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
     "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
-    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "photoUrl": "https://images.pexels.com/photos/4113292/pexels-photo-4113292.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
     "photoSourceUrl": "",
-    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
-    "photoLicenseUrl": "",
-    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
+    "photoLicense": "Externý zdroj; podmienky ďalšieho použitia treba potvrdiť",
+    "photoLicenseUrl": "https://www.pexels.com/photo/close-up-shot-of-dark-chocolate-bars-4113292/",
+    "photoStatus": "Fotografia vybraná podľa príchute; práva na opätovné použitie treba pred verejným použitím potvrdiť.",
     "nutritionExtras": {
       "fiber": 1.4,
       "sugars": 5,
@@ -73393,7 +73409,8 @@
     "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
     "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
     "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
-    "isProteinBar": true
+    "isProteinBar": true,
+    "photoSource": "www.pexels.com"
   },
   {
     "id": "protein-bar-strawberry-cheesecake",
@@ -73413,7 +73430,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "https://images.pexels.com/photos/17498808/pexels-photo-17498808.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "img": "https://images.pexels.com/photos/17498814/pexels-photo-17498814.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
     "desc": "Jahodová tyčinka s krémovou cheesecake chuťou a kúskami bielej čokolády.",
     "ingredients": [
       [
@@ -73467,18 +73484,18 @@
       "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
     ],
     "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
-    "sourceUrl": "https://www.pexels.com/photo/pieces-of-white-chocolate-with-strawberries-and-pistachios-17498808/",
+    "sourceUrl": "https://www.pexels.com/photo/bars-of-chocolate-with-strawberries-17498814/",
     "yieldCount": 5,
     "yieldUnit": "tyčiniek",
     "portionGrams": 32.7,
     "batchWeight": 163.3,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
     "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
-    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "photoUrl": "https://images.pexels.com/photos/17498814/pexels-photo-17498814.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
     "photoSourceUrl": "",
-    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
-    "photoLicenseUrl": "",
-    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
+    "photoLicense": "Externý zdroj; podmienky ďalšieho použitia treba potvrdiť",
+    "photoLicenseUrl": "https://www.pexels.com/photo/bars-of-chocolate-with-strawberries-17498814/",
+    "photoStatus": "Fotografia vybraná podľa príchute; práva na opätovné použitie treba pred verejným použitím potvrdiť.",
     "nutritionExtras": {
       "fiber": 1.4,
       "sugars": 5.5,
@@ -73520,7 +73537,8 @@
     "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
     "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
     "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
-    "isProteinBar": true
+    "isProteinBar": true,
+    "photoSource": "www.pexels.com"
   },
   {
     "id": "protein-bar-chocolate-hazelnut",
@@ -73540,7 +73558,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "https://images.pexels.com/photos/35159780/pexels-photo-35159780.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "img": "https://images.pexels.com/photos/1693027/pexels-photo-1693027.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
     "desc": "Čokoládovo-oriešková tyčinka s lieskovcovým maslom, opečenými lieskovcami a kakaom.",
     "ingredients": [
       [
@@ -73598,18 +73616,18 @@
       "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
     ],
     "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
-    "sourceUrl": "https://www.pexels.com/photo/delicious-pistachio-chocolate-bar-snack-35159780/",
+    "sourceUrl": "https://www.pexels.com/photo/pile-of-chocolate-bar-1693027/",
     "yieldCount": 5,
     "yieldUnit": "tyčiniek",
     "portionGrams": 33.5,
     "batchWeight": 167.3,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
     "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
-    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "photoUrl": "https://images.pexels.com/photos/1693027/pexels-photo-1693027.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
     "photoSourceUrl": "",
-    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
-    "photoLicenseUrl": "",
-    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
+    "photoLicense": "Externý zdroj; podmienky ďalšieho použitia treba potvrdiť",
+    "photoLicenseUrl": "https://www.pexels.com/photo/pile-of-chocolate-bar-1693027/",
+    "photoStatus": "Fotografia vybraná podľa príchute; práva na opätovné použitie treba pred verejným použitím potvrdiť.",
     "nutritionExtras": {
       "fiber": 1.8,
       "sugars": 4.4,
@@ -73651,7 +73669,8 @@
     "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
     "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
     "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
-    "isProteinBar": true
+    "isProteinBar": true,
+    "photoSource": "www.pexels.com"
   },
   {
     "id": "protein-bar-lemon-raspberry",
@@ -73671,7 +73690,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "https://images.pexels.com/photos/41063184/pexels-photo-41063184.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "img": "https://images.pexels.com/photos/9569401/pexels-photo-9569401.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
     "desc": "Svieža citrónovo-malinová tyčinka s ovocnou kyslosťou a kúskami bielej čokolády.",
     "ingredients": [
       [
@@ -73729,18 +73748,18 @@
       "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
     ],
     "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
-    "sourceUrl": "https://www.pexels.com/photo/chocolate-raspberry-tarts-with-white-chocolate-drizzle-41063184/",
+    "sourceUrl": "https://www.pexels.com/photo/slices-of-cake-on-the-table-9569401/",
     "yieldCount": 5,
     "yieldUnit": "tyčiniek",
     "portionGrams": 31,
     "batchWeight": 154.8,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
     "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
-    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "photoUrl": "https://images.pexels.com/photos/9569401/pexels-photo-9569401.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
     "photoSourceUrl": "",
-    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
-    "photoLicenseUrl": "",
-    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
+    "photoLicense": "Externý zdroj; podmienky ďalšieho použitia treba potvrdiť",
+    "photoLicenseUrl": "https://www.pexels.com/photo/slices-of-cake-on-the-table-9569401/",
+    "photoStatus": "Fotografia vybraná podľa príchute; práva na opätovné použitie treba pred verejným použitím potvrdiť.",
     "nutritionExtras": {
       "fiber": 1.6,
       "sugars": 5.2,
@@ -73782,6 +73801,7 @@
     "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
     "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
     "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
-    "isProteinBar": true
+    "isProteinBar": true,
+    "photoSource": "www.pexels.com"
   }
 ]
