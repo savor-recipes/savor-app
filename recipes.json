@@ -76389,10 +76389,10 @@
   {
     "id": "savor-chocolate-banana-overnight-oats",
     "name": "Čokoládovo-banánové overnight oats",
-    "kcal": 294,
+    "kcal": 293,
     "p": 35.1,
-    "c": 32,
-    "f": 4.3,
+    "c": 32.3,
+    "f": 4.1,
     "time": 5,
     "tag": "High Protein",
     "cats": [
@@ -76455,37 +76455,28 @@
     "sourceUrl": "",
     "yieldCount": 1,
     "yieldUnit": "porcia",
-    "portionGrams": 273,
-    "batchWeight": 273,
-    "nutritionStatus": "Prepočet zo štandardných priemerných hodnôt: skyr 0 % (63 kcal/100 g, 11 g bielkovín), vločky, whey (400 kcal/100 g, 80 g bielkovín), banán, kakao, mlieko 1,5 % a horká čokoláda. Hodnoty sa zmenia podľa značky proteínu a skyru. Výživové údaje zostávajú odhadom.",
-    "photo": "Livilla Latini – Pexels; fotografia zobrazuje čokoládové overnight oats s čokoládovými kúskami a orechmi.",
+    "portionGrams": null,
+    "batchWeight": 273.2,
+    "nutritionStatus": "Odhad z uvedených gramáží: skyr 0 % (63 kcal a 11 g bielkovín/100 g), ovsené vločky, srvátkový proteín (400 kcal a 80 g bielkovín/100 g), banán, kakao, mlieko 1,5 % a horká čokoláda. Sladidlo bez energetickej hodnoty nie je započítané; hodnoty sa menia podľa etikiet skyru a proteínu. Hmotnosť v batchWeight je súčet odvážených surovín pred prípravou; hotová porcia nebola fyzicky odvážená. portionGrams preto zostáva null.",
+    "photo": "Pexels fotografia – ilustračné použitie; zobrazuje podobný typ jedla, nie presnú finálnu porciu podľa tohto receptu.",
     "photoUrl": "https://images.pexels.com/photos/27850086/pexels-photo-27850086/free-photo-of-a-bowl-of-oatmeal-with-chocolate-chips-and-nuts.jpeg?auto=compress&dpr=1&h=750&w=1260",
     "photoSourceUrl": "https://www.pexels.com/photo/a-bowl-of-oatmeal-with-chocolate-chips-and-nuts-27850086/",
     "photoLicense": "Pexels License – free use",
     "photoLicenseUrl": "https://www.pexels.com/license/",
-    "photoStatus": "Fotografia zobrazuje čokoládové overnight oats, ale nie banánovú vrstvu ani rovnaké zdobenie. Je tematicky zhodná s hlavným jedlom, nie úplne presná na všetky toppingy.",
+    "photoStatus": "Ilustračná fotografia podobného jedla; neprezentuje sa ako presná fotografia finálneho receptu.",
     "nutritionExtras": {
-      "fiber": 4.6,
-      "sugars": 13.7,
+      "fiber": 4.5,
+      "sugars": 14.2,
       "saturatedFat": 2.1,
-      "salt": 0.25,
-      "per100g": {
-        "fiber": 1.68,
-        "sugars": 5.01,
-        "saturatedFat": 0.77,
-        "salt": 0.09,
-        "kcal": 107.7,
-        "p": 12.86,
-        "c": 11.72,
-        "f": 1.57
-      },
+      "salt": 0.27,
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Prepočet zo štandardných priemerných hodnôt: skyr 0 % (63 kcal/100 g, 11 g bielkovín), vločky, whey (400 kcal/100 g, 80 g bielkovín), banán, kakao, mlieko 1,5 % a horká čokoláda. Hodnoty sa zmenia podľa značky proteínu a skyru.",
+      "method": "Odhad z uvedených gramáží: skyr 0 % (63 kcal a 11 g bielkovín/100 g), ovsené vločky, srvátkový proteín (400 kcal a 80 g bielkovín/100 g), banán, kakao, mlieko 1,5 % a horká čokoláda. Sladidlo bez energetickej hodnoty nie je započítané; hodnoty sa menia podľa etikiet skyru a proteínu.",
       "reviewFlags": [
-        "Hodnoty sú vypočítané, nie prakticky otestované; pri zmene značky skyru alebo proteínu prepočítať.",
-        "Fotografia je ilustračná: nezobrazuje presne finálne množstvo a rozloženie banánu."
+        "Výživové hodnoty sú orientačný výpočet, nie laboratórne meranie; pred použitím porovnaj etikety konkrétnych výrobkov.",
+        "Hmotnosť hotovej porcie nie je zmeraná; uvedená batchWeight je súčet surovín pred prípravou.",
+        "Fotografia je licencovaná ilustračná fotografia podobného jedla, nie fotografia presne pripraveného receptu."
       ]
     },
     "dietaryFlags": {
@@ -76508,10 +76499,10 @@
   {
     "id": "savor-apple-pie-protein-bowl",
     "name": "Apple pie protein miska so škoricovými jablkami",
-    "kcal": 292,
-    "p": 34.2,
-    "c": 28.6,
-    "f": 5.5,
+    "kcal": 287,
+    "p": 34,
+    "c": 28.9,
+    "f": 4.9,
     "time": 10,
     "tag": "High Protein",
     "cats": [
@@ -76544,7 +76535,7 @@
       ],
       [
         "Vlašské orechy",
-        "3 g"
+        "2 g"
       ],
       [
         "Citrónová šťava",
@@ -76578,37 +76569,28 @@
     "sourceUrl": "",
     "yieldCount": 1,
     "yieldUnit": "porcia",
-    "portionGrams": 354,
-    "batchWeight": 354,
-    "nutritionStatus": "Prepočet zo štandardných priemerných hodnôt: skyr 0 %, light cottage (82 kcal/100 g, 12,5 g bielkovín), whey, jablko, vločky a orechy. Skutočné etikety cottage, skyru a proteínu môžu výsledok zmeniť. Výživové údaje zostávajú odhadom.",
-    "photo": "Ecrin – Pexels; fotografia zobrazuje jogurtový parfait s granolou a plátkom jablka v sklenenom pohári.",
+    "portionGrams": null,
+    "batchWeight": 353.1,
+    "nutritionStatus": "Odhad z uvedených gramáží: skyr 0 % (63 kcal a 11 g bielkovín/100 g), cottage light (82 kcal a 12,5 g bielkovín/100 g), srvátkový proteín (400 kcal a 80 g bielkovín/100 g), jablko, vločky a 2 g vlašských orechov. Sladidlo bez energetickej hodnoty nie je započítané; skontroluj etiketu cottage, skyru a proteínu. Hmotnosť v batchWeight je súčet odvážených surovín pred prípravou; hotová porcia nebola fyzicky odvážená. portionGrams preto zostáva null.",
+    "photo": "Pexels fotografia – ilustračné použitie; zobrazuje podobný typ jedla, nie presnú finálnu porciu podľa tohto receptu.",
     "photoUrl": "https://images.pexels.com/photos/7994282/pexels-photo-7994282.jpeg?auto=compress&dpr=1&h=750&w=1260",
     "photoSourceUrl": "https://www.pexels.com/photo/a-dessert-in-a-glass-7994282/",
     "photoLicense": "Pexels License – free use",
     "photoLicenseUrl": "https://www.pexels.com/license/",
-    "photoStatus": "Fotografia zobrazuje jogurtový parfait s jablkom a granolou; zodpovedá krémovému jogurtovému základu a jablkovej chuti, ale neukazuje teplé škoricové jablká ani cottage krém presne podľa receptu.",
+    "photoStatus": "Ilustračná fotografia podobného jedla; neprezentuje sa ako presná fotografia finálneho receptu.",
     "nutritionExtras": {
-      "fiber": 3.4,
-      "sugars": 17.6,
-      "saturatedFat": 2,
-      "salt": 0.2,
-      "per100g": {
-        "fiber": 0.96,
-        "sugars": 4.97,
-        "saturatedFat": 0.56,
-        "salt": 0.06,
-        "kcal": 82.5,
-        "p": 9.66,
-        "c": 8.08,
-        "f": 1.55
-      },
+      "fiber": 3.3,
+      "sugars": 17.8,
+      "saturatedFat": 1.9,
+      "salt": 0.83,
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Prepočet zo štandardných priemerných hodnôt: skyr 0 %, light cottage (82 kcal/100 g, 12,5 g bielkovín), whey, jablko, vločky a orechy. Skutočné etikety cottage, skyru a proteínu môžu výsledok zmeniť.",
+      "method": "Odhad z uvedených gramáží: skyr 0 % (63 kcal a 11 g bielkovín/100 g), cottage light (82 kcal a 12,5 g bielkovín/100 g), srvátkový proteín (400 kcal a 80 g bielkovín/100 g), jablko, vločky a 2 g vlašských orechov. Sladidlo bez energetickej hodnoty nie je započítané; skontroluj etiketu cottage, skyru a proteínu.",
       "reviewFlags": [
-        "Hodnoty sú vypočítané, nie prakticky otestované; konkrétne značky môžu výsledok zmeniť.",
-        "Fotografia je iba tematicky podobná a nezobrazuje presne teplé škoricové jablká a krém podľa receptu."
+        "Výživové hodnoty sú orientačný výpočet, nie laboratórne meranie; pred použitím porovnaj etikety konkrétnych výrobkov.",
+        "Hmotnosť hotovej porcie nie je zmeraná; uvedená batchWeight je súčet surovín pred prípravou.",
+        "Fotografia je licencovaná ilustračná fotografia podobného jedla, nie fotografia presne pripraveného receptu."
       ]
     },
     "dietaryFlags": {
@@ -76631,10 +76613,10 @@
   {
     "id": "savor-breakfast-tortilla-roll",
     "name": "Raňajková tortilla s morčacou šunkou a vajíčkom",
-    "kcal": 284,
-    "p": 39.1,
-    "c": 20.1,
-    "f": 5.1,
+    "kcal": 271,
+    "p": 36.9,
+    "c": 19.5,
+    "f": 4.6,
     "time": 12,
     "tag": "High Protein",
     "cats": [
@@ -76651,15 +76633,15 @@
       ],
       [
         "Vaječné bielky",
-        "140 g"
+        "170 g"
       ],
       [
-        "Morčacia šunka, aspoň 20 g bielkovín/100 g",
-        "80 g"
+        "Morčacia šunka (min. 20 g bielkovín, max. 1 g soli/100 g)",
+        "60 g"
       ],
       [
         "Light mozzarella",
-        "15 g"
+        "10 g"
       ],
       [
         "Baby špenát",
@@ -76676,14 +76658,10 @@
       [
         "Čierne korenie",
         "0,2 g"
-      ],
-      [
-        "Soľ",
-        "0,2 g"
       ]
     ],
     "steps": [
-      "Morčaciu šunku nakrájaj na malé kúsky a špenát nahrubo nasekaj. Bielky ochuť cesnakovým práškom, korením a malou štipkou soli.",
+      "Morčaciu šunku nakrájaj na malé kúsky a špenát nahrubo nasekaj. Bielky ochuť cesnakovým práškom a čiernym korením; soľ nepridávaj, pretože šunka, tortilla a salsa už obsahujú soľ.",
       "Na kvalitnej nepriľnavej panvici bez oleja zohrej šunku približne 30–45 sekúnd. Pridaj špenát a nechaj ho zvädnúť.",
       "Nalej bielky a na miernom ohni ich pomaly miešaj, kým sa úplne nespevnia, ale zostanú vláčne. Odstav z ohňa a vmiešaj nastrúhanú mozzarellu.",
       "Tortillu krátko zohrej na suchej panvici, aby zmäkla a nepraskala pri rolovaní. Do stredu rozotri salsu a pridaj vajíčkovú plnku.",
@@ -76694,38 +76672,28 @@
     "sourceUrl": "",
     "yieldCount": 1,
     "yieldUnit": "porcia",
-    "portionGrams": 300,
-    "batchWeight": 300,
-    "nutritionStatus": "Prepočet s modelovou pšeničnou tortillou (310 kcal/100 g, 8,5 g bielkovín), vaječnými bielkami, morčacou šunkou (105 kcal/100 g, 20 g bielkovín), light mozzarellou (170 kcal/100 g, 30 g bielkovín), špenátom a salsou. Nutné porovnať etikety konkrétnych výrobkov; najmä šunka a mozzarella môžu významne zmeniť výsledok. Výživové údaje zostávajú odhadom.",
-    "photo": "Arnold Betel – Pexels; fotografia zobrazuje raňajkový burrito wrap s miešanými vajíčkami a salsou.",
+    "portionGrams": null,
+    "batchWeight": 305.3,
+    "nutritionStatus": "Odhad z modelových etikiet: tortilla 310 kcal a 8,5 g bielkovín/100 g; vaječné bielky; morčacia šunka najmenej 20 g bielkovín a najviac 1 g soli/100 g; light mozzarella približne 170 kcal a 30 g bielkovín/100 g; špenát a salsa. Recept vyžaduje šunku a tortillu s nízkym obsahom soli; pri inej etikete treba prepočítať. Hmotnosť v batchWeight je súčet odvážených surovín pred prípravou; hotová porcia nebola fyzicky odvážená. portionGrams preto zostáva null.",
+    "photo": "Pexels fotografia – ilustračné použitie; zobrazuje podobný typ jedla, nie presnú finálnu porciu podľa tohto receptu.",
     "photoUrl": "https://images.pexels.com/photos/40747413/pexels-photo-40747413/free-photo-of-close-up-of-freshly-prepared-breakfast-burrito.jpeg?auto=compress&dpr=1&h=750&w=1260",
     "photoSourceUrl": "https://www.pexels.com/photo/close-up-of-freshly-prepared-breakfast-burrito-40747413/",
     "photoLicense": "Pexels License – free use",
     "photoLicenseUrl": "https://www.pexels.com/license/",
-    "photoStatus": "Fotografia zobrazuje raňajkový burrito wrap s vajíčkami a salsou. Zodpovedá tvaru a typu jedla, ale neukazuje presne morčaciu šunku, špenát a mozzarellu z receptu.",
+    "photoStatus": "Ilustračná fotografia podobného jedla; neprezentuje sa ako presná fotografia finálneho receptu.",
     "nutritionExtras": {
       "fiber": 1.6,
-      "sugars": 3.9,
-      "saturatedFat": 1.7,
-      "salt": 1.35,
-      "per100g": {
-        "fiber": 0.52,
-        "sugars": 1.3,
-        "saturatedFat": 0.57,
-        "salt": 0.45,
-        "kcal": 94.8,
-        "p": 13.04,
-        "c": 6.7,
-        "f": 1.71
-      },
+      "sugars": 3.5,
+      "saturatedFat": 1.4,
+      "salt": 1.8,
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Prepočet s modelovou pšeničnou tortillou (310 kcal/100 g, 8,5 g bielkovín), vaječnými bielkami, morčacou šunkou (105 kcal/100 g, 20 g bielkovín), light mozzarellou (170 kcal/100 g, 30 g bielkovín), špenátom a salsou. Nutné porovnať etikety konkrétnych výrobkov; najmä šunka a mozzarella môžu významne zmeniť výsledok.",
+      "method": "Odhad z modelových etikiet: tortilla 310 kcal a 8,5 g bielkovín/100 g; vaječné bielky; morčacia šunka najmenej 20 g bielkovín a najviac 1 g soli/100 g; light mozzarella približne 170 kcal a 30 g bielkovín/100 g; špenát a salsa. Recept vyžaduje šunku a tortillu s nízkym obsahom soli; pri inej etikete treba prepočítať.",
       "reviewFlags": [
-        "Recept spĺňa limit iba pri šunke s približne 20 g bielkovín/100 g a mozzarelle s približne 30 g/100 g; pri inej značke prepočítať.",
-        "Hodnoty sú výpočtové, nie prakticky otestované.",
-        "Fotografia je ilustračná a nie je presnou replikou použitej plnky."
+        "Výživové hodnoty sú orientačný výpočet, nie laboratórne meranie; pred použitím porovnaj etikety konkrétnych výrobkov.",
+        "Hmotnosť hotovej porcie nie je zmeraná; uvedená batchWeight je súčet surovín pred prípravou.",
+        "Fotografia je licencovaná ilustračná fotografia podobného jedla, nie fotografia presne pripraveného receptu."
       ]
     },
     "dietaryFlags": {
@@ -76748,9 +76716,9 @@
   {
     "id": "savor-pizza-omelette",
     "name": "Pizza omeleta s morčacou šunkou a mozzarellou",
-    "kcal": 267,
+    "kcal": 266,
     "p": 39.1,
-    "c": 8.1,
+    "c": 7.9,
     "f": 8.2,
     "time": 12,
     "tag": "High Protein",
@@ -76824,37 +76792,27 @@
     "yieldCount": 1,
     "yieldUnit": "porcia",
     "portionGrams": null,
-    "batchWeight": 382,
-    "nutritionStatus": "Prepočet zo štandardných priemerných hodnôt vajca, bielkov, morčacej šunky (105 kcal/100 g, 20 g bielkovín), light mozzarelly (170 kcal/100 g, 30 g bielkovín), passaty, šampiňónov, papriky a 1 g olivového oleja. Skutočné etikety šunky a syra môžu výsledok zmeniť. Výživové údaje zostávajú odhadom. batchWeight je súčet surovín; hotová hmotnosť nie je zmeraná.",
-    "photo": "Engin Akyurt – Pexels; fotografia zobrazuje omeletu s paradajkami, olivami a syrom.",
+    "batchWeight": 382.5,
+    "nutritionStatus": "Odhad z modelových hodnôt vajca, bielkov, morčacej šunky (105 kcal a 20 g bielkovín/100 g), light mozzarelly (170 kcal a 30 g bielkovín/100 g), passaty, šampiňónov, papriky a presne 1 g olivového oleja. Skutočné hodnoty sa menia podľa etikiet šunky a syra. Hmotnosť v batchWeight je súčet odvážených surovín pred prípravou; hotová porcia nebola fyzicky odvážená. portionGrams preto zostáva null.",
+    "photo": "Pexels fotografia – ilustračné použitie; zobrazuje podobný typ jedla, nie presnú finálnu porciu podľa tohto receptu.",
     "photoUrl": "https://images.pexels.com/photos/1437268/pexels-photo-1437268.jpeg?auto=compress&dpr=1&h=750&w=1260",
     "photoSourceUrl": "https://www.pexels.com/photo/selective-focus-photography-of-omelette-with-toppings-1437268/",
     "photoLicense": "Pexels License – free use",
     "photoLicenseUrl": "https://www.pexels.com/license/",
-    "photoStatus": "Fotografia zobrazuje omeletu so syrom a paradajkami, teda rovnaký pizza-omeletový štýl; neukazuje však presne morčaciu šunku a šampiňóny podľa receptu.",
+    "photoStatus": "Ilustračná fotografia podobného jedla; neprezentuje sa ako presná fotografia finálneho receptu.",
     "nutritionExtras": {
       "fiber": 1.7,
-      "sugars": 5.1,
-      "saturatedFat": 2.7,
-      "salt": 1.15,
-      "per100g": {
-        "fiber": 0.45,
-        "sugars": 1.33,
-        "saturatedFat": 0.71,
-        "salt": 0.3,
-        "kcal": 69.8,
-        "p": 10.24,
-        "c": 2.11,
-        "f": 2.14
-      },
+      "sugars": 5.5,
+      "saturatedFat": 2.6,
+      "salt": 2,
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Prepočet zo štandardných priemerných hodnôt vajca, bielkov, morčacej šunky (105 kcal/100 g, 20 g bielkovín), light mozzarelly (170 kcal/100 g, 30 g bielkovín), passaty, šampiňónov, papriky a 1 g olivového oleja. Skutočné etikety šunky a syra môžu výsledok zmeniť.",
+      "method": "Odhad z modelových hodnôt vajca, bielkov, morčacej šunky (105 kcal a 20 g bielkovín/100 g), light mozzarelly (170 kcal a 30 g bielkovín/100 g), passaty, šampiňónov, papriky a presne 1 g olivového oleja. Skutočné hodnoty sa menia podľa etikiet šunky a syra.",
       "reviewFlags": [
-        "Hodnoty sú vypočítané, nie prakticky otestované; najmä šunka a mozzarella závisia od značky.",
-        "Hmotnosť 382 g predstavuje súčet surovín pred varením, nie hotovú hmotnosť. Po tepelnej úprave ju treba odvážiť.",
-        "Fotografia je tematicky podobná, ale nie je presnou replikou hotovej omelety."
+        "Výživové hodnoty sú orientačný výpočet, nie laboratórne meranie; pred použitím porovnaj etikety konkrétnych výrobkov.",
+        "Hmotnosť hotovej porcie nie je zmeraná; uvedená batchWeight je súčet surovín pred prípravou.",
+        "Fotografia je licencovaná ilustračná fotografia podobného jedla, nie fotografia presne pripraveného receptu."
       ]
     },
     "dietaryFlags": {
