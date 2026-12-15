@@ -1,6 +1,4 @@
-/* SAVOR published recipe data. Keep in sync with recipes.json. */
-window.SAVOR_RECIPE_DATA =
-[
+window.SAVOR_RECIPE_DATA = [
   {
     "id": "cilantro-viet-bowl",
     "name": "Vietnamská kuracia miska s koriandrom",
@@ -77319,5 +77317,453 @@ window.SAVOR_RECIPE_DATA =
     "tips": "Cesto musí byť hladké a skôr tekutejšie, aby sa dalo rozliať do tenkej vrstvy. Kuracie mäso váž v surovom stave; výživové hodnoty sú počítané zo surovej gramáže. Olej aj krémová náplň sú započítané.",
     "variations": "Šampiňóny môžeš nahradiť rovnakým množstvom hlivy.",
     "storage": "Náplň a crêpes skladuj oddelene v chladničke do 24 hodín; pred konzumáciou dôkladne prehrej."
+  },
+  {
+    "id": "tiramisu-protein-overnight-oats",
+    "name": "Tiramisu Protein Overnight Oats",
+    "kcal": 242,
+    "p": 31.8,
+    "c": 23.5,
+    "f": 3.5,
+    "time": 5,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "High Protein",
+      "Sweet"
+    ],
+    "course": "raňajky",
+    "img": "https://images.pexels.com/photos/27850086/pexels-photo-27850086.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "desc": "Kávové overnight oats s jemným vanilkovo-tvarohovým krémom a kakaovou vrstvou v štýle tiramisu.",
+    "ingredients": [
+      [
+        "Jemné ovsené vločky",
+        "18 g"
+      ],
+      [
+        "Silná vychladnutá káva alebo espresso",
+        "40 ml"
+      ],
+      [
+        "Nesladený mandľový nápoj",
+        "30 ml"
+      ],
+      [
+        "Biely skyr natural",
+        "150 g"
+      ],
+      [
+        "Jemný nízkotučný tvaroh",
+        "100 g"
+      ],
+      [
+        "Nesladené kakao",
+        "4 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "2 ml"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "malá štipka"
+      ]
+    ],
+    "steps": [
+      "Vychladnutú kávu zmiešaj s mandľovým nápojom, ovsenými vločkami, polovicou kakaa, vanilkou, sladidlom a malou štipkou soli.",
+      "Zmes nechaj 5 minút postáť a potom ju premiešaj, aby sa vločky rovnomerne nasiakli.",
+      "V druhej miske dôkladne vyšľahaj alebo premiešaj skyr s tvarohom a sladidlom do hladkého krému bez hrudiek.",
+      "Do pohára daj kávové vločky a približne polovicu krému. Navrch rozotri zvyšný krém.",
+      "Zvyšné kakao preosej na povrch. Pohár uzavri a nechaj v chladničke aspoň 6 hodín, ideálne cez noc.",
+      "Pred podávaním skontroluj konzistenciu. Ak sú vločky príliš husté, vmiešaj 1–2 čajové lyžičky mandľového nápoja."
+    ],
+    "source": "SAVOR – vlastný upravený recept",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": null,
+    "batchWeight": null,
+    "nutritionStatus": "Orientačný odhad z uvedených gramáží a generických nutričných hodnôt; konkrétne značky môžu hodnoty zmeniť.",
+    "photo": "Ilustračná fotografia: čokoládové overnight oats v pohári; nezobrazuje presnú kávovú tiramisu verziu. Autorka: Livilla Latini · Pexels.",
+    "photoUrl": "https://images.pexels.com/photos/27850086/pexels-photo-27850086.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "photoSourceUrl": "https://www.pexels.com/photo/a-bowl-of-oatmeal-with-chocolate-chips-and-nuts-27850086/",
+    "photoLicense": "Pexels License – free to use subject to license terms",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "illustrative",
+    "nutritionExtras": {
+      "fiber": 3.8,
+      "sugars": 8.1,
+      "saturatedFat": 0.8,
+      "salt": 0.35,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z generických hodnôt; výsledok závisí najmä od konkrétneho skyru, tvarohu a mandľového nápoja.",
+      "reviewFlags": [
+        "Hodnoty nie sú overené podľa konkrétnych značiek.",
+        "Konzistenciu po nočnom chladení treba prakticky skontrolovať."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mliečne výrobky a ovos; skontroluj alergény na etiketách."
+    },
+    "isMealPrep": true,
+    "isSingleServe": true,
+    "about": "Jednoporcové kávové overnight oats s dvojitou vrstvou jemného proteínového krému a kakaom.",
+    "difficulty": "ľahká",
+    "prepTime": 5,
+    "cookTime": 0,
+    "tips": "Použi úplne vychladnutú silnú kávu. Vločky priprav večer; kakao preosej tesne pred podávaním, ak chceš výraznejší suchý kakaový povrch.",
+    "variations": "Pre výraznejšiu kávovú chuť použi ristretto; mandľový nápoj môžeš nahradiť rovnakým množstvom nízkotučného mlieka a prepočítať výživové hodnoty.",
+    "storage": "V uzavretom pohári skladuj v chladničke do 24 hodín. Pred konzumáciou premiešaj spodnú vrstvu."
+  },
+  {
+    "id": "raspberry-cheesecake-protein-bowl",
+    "name": "Raspberry Cheesecake Protein Bowl",
+    "kcal": 245,
+    "p": 31.1,
+    "c": 27,
+    "f": 2.1,
+    "time": 10,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "High Protein",
+      "Sweet"
+    ],
+    "course": "raňajky",
+    "img": "https://images.pexels.com/photos/4006362/pexels-photo-4006362.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "desc": "Hustý vanilkovo-citrónový cheesecake krém s teplým malinovým prelivom a chrumkavou kukuričnou posýpkou.",
+    "ingredients": [
+      [
+        "Biely skyr natural",
+        "160 g"
+      ],
+      [
+        "Jemný nízkotučný tvaroh",
+        "100 g"
+      ],
+      [
+        "Maliny čerstvé alebo mrazené",
+        "70 g"
+      ],
+      [
+        "Kukuričné lupienky bez pridaného cukru",
+        "10 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ],
+      [
+        "Jemne nastrúhaná citrónová kôra",
+        "podľa chuti"
+      ],
+      [
+        "Vanilkový extrakt",
+        "2 ml"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Maliny vlož do malého kastrólika s citrónovou šťavou a sladidlom. Na miernom ohni ich zahrievaj 3–5 minút, kým pustia šťavu a začnú sa rozpadávať.",
+      "Približne polovicu malín roztlač vidličkou a zvyšok nechaj v menších kúskoch. Ak je preliv príliš riedky, ešte chvíľu ho odparuj. Nechaj vychladnúť.",
+      "Skyr premiešaj s tvarohom, vanilkou, citrónovou kôrou a sladidlom. Miešaj, kým vznikne hladký hustý krém.",
+      "Krém prelož do misky a povrch uhlaď.",
+      "Na krém rozotri vychladnutý malinový preliv.",
+      "Kukuričné lupienky podrv na menšie kúsky a nasyp navrch až tesne pred podávaním, aby zostali chrumkavé."
+    ],
+    "source": "SAVOR – vlastný upravený recept",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": null,
+    "batchWeight": null,
+    "nutritionStatus": "Orientačný odhad z uvedených gramáží a generických nutričných hodnôt; konkrétne značky môžu hodnoty zmeniť.",
+    "photo": "Ilustračná fotografia: krémový jogurt s malinami; nezobrazuje presné cheesecake vrstvenie ani kukuričnú posýpku. Autorka: Jenna Hamra · Pexels.",
+    "photoUrl": "https://images.pexels.com/photos/4006362/pexels-photo-4006362.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "photoSourceUrl": "https://www.pexels.com/photo/red-raspberry-on-clear-glass-bowl-4006362/",
+    "photoLicense": "Pexels License – free to use subject to license terms",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "illustrative",
+    "nutritionExtras": {
+      "fiber": 4.2,
+      "sugars": 13.1,
+      "saturatedFat": 0.7,
+      "salt": 0.3,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z generických hodnôt; skyr a tvaroh sa môžu výrazne líšiť podľa značky.",
+      "reviewFlags": [
+        "Hodnoty nie sú overené podľa konkrétnych značiek.",
+        "Kukuričné lupienky pridávaj až pri servírovaní."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mliečne výrobky a kukuricu; skontroluj alergény na etiketách."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Jednoporcová miska s hladkým cheesecake krémom, malinovým prelivom a chrumkavou vrstvou.",
+    "difficulty": "ľahká",
+    "prepTime": 5,
+    "cookTime": 5,
+    "tips": "Mrazené maliny najskôr rozmrazovať netreba; zahrievaj ich pomaly a nechaj odpariť prebytočnú tekutinu. Lupienky pridaj až tesne pred jedlom.",
+    "variations": "Maliny môžeš nahradiť čučoriedkami alebo jahodami v rovnakej gramáži; výživové hodnoty sa mierne zmenia.",
+    "storage": "Krém s malinovým prelivom skladuj zakrytý v chladničke do 24 hodín. Lupienky uchovávaj oddelene."
+  },
+  {
+    "id": "lemon-blueberry-protein-pancakes",
+    "name": "Lemon Blueberry Protein Pancakes",
+    "kcal": 255,
+    "p": 30.7,
+    "c": 25.4,
+    "f": 3.6,
+    "time": 15,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "High Protein",
+      "Sweet"
+    ],
+    "course": "raňajky",
+    "img": "https://images.pexels.com/photos/11405144/pexels-photo-11405144.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "desc": "Vláčne citrónové proteínové lievance s čučoriedkami a sviežou citrusovou vôňou.",
+    "ingredients": [
+      [
+        "Vaječné bielky",
+        "150 g"
+      ],
+      [
+        "Jemný nízkotučný tvaroh",
+        "100 g"
+      ],
+      [
+        "Hladká špaldová múka",
+        "20 g"
+      ],
+      [
+        "Čučoriedky",
+        "40 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "2 g"
+      ],
+      [
+        "Citrónová kôra",
+        "z ½ citróna"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ],
+      [
+        "Olej na panvicu",
+        "2 g"
+      ],
+      [
+        "Soľ",
+        "malá štipka"
+      ]
+    ],
+    "steps": [
+      "Vaječné bielky premiešaj s tvarohom, citrónovou šťavou, sladidlom a citrónovou kôrou.",
+      "Pridaj múku, prášok do pečiva a štipku soli. Premiešaj len dovtedy, kým sa suroviny spoja; cesto bude hustejšie a mierne hrudkovité od tvarohu.",
+      "Opatrne vmiešaj približne polovicu čučoriedok. Zvyšok odlož na podávanie.",
+      "Nepriľnavú panvicu rozohrej na nízkej až stredne nízkej teplote a rozotri na nej odvážené 2 g oleja.",
+      "Na panvicu dávkuj menšie lievance s priemerom približne 7–8 cm. Opekaj 2–3 minúty, kým okraje spevnejú a na povrchu sa objavia malé bublinky.",
+      "Opatrne ich obráť a dopekaj ďalšie 1–2 minúty. Ak povrch príliš rýchlo tmavne, zníž teplotu. Stred musí byť úplne prepečený.",
+      "Podávaj so zvyšnými čučoriedkami a trochou čerstvej citrónovej kôry."
+    ],
+    "source": "SAVOR – vlastný upravený recept",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": null,
+    "batchWeight": null,
+    "nutritionStatus": "Orientačný odhad z uvedených gramáží a generických nutričných hodnôt; konkrétne značky môžu hodnoty zmeniť.",
+    "photo": "Ilustračná fotografia: čučoriedkové lievance s citrónom; fotografia nezobrazuje presnú proteínovú receptúru. Autor: Denis Liendo · Pexels.",
+    "photoUrl": "https://images.pexels.com/photos/11405144/pexels-photo-11405144.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "photoSourceUrl": "https://www.pexels.com/photo/pancakes-and-blueberries-11405144/",
+    "photoLicense": "Pexels License – free to use subject to license terms",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "illustrative",
+    "nutritionExtras": {
+      "fiber": 2.3,
+      "sugars": 5.7,
+      "saturatedFat": 0.9,
+      "salt": 0.55,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z generických hodnôt vrátane 2 g oleja; výsledok závisí od tvarohu, múky a veľkosti vajec, ak sa použijú namiesto tekutých bielkov.",
+      "reviewFlags": [
+        "Hodnoty nie sú overené podľa konkrétnych značiek.",
+        "Lievance pripravovať na nižšej teplote, aby sa prepiekol stred."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje vajcia, mliečne výrobky a lepok."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Jednoporcové jemné lievance s citrónom a čučoriedkami, pripravené z bielkov a tvarohu.",
+    "difficulty": "ľahká",
+    "prepTime": 5,
+    "cookTime": 10,
+    "tips": "Cesto je prirodzene mäkké a lievance rob menšie; veľké kusy sa budú ťažšie obracať. Použi nízku teplotu a započítaj celý olej.",
+    "variations": "Čučoriedky môžeš nahradiť malinami v rovnakej gramáži. Na výraznejšiu citrónovú chuť pridaj viac kôry, nie viac šťavy.",
+    "storage": "Najlepšie chutia čerstvé. Zvyšky môžeš skladovať v uzavretej nádobe v chladničke do 24 hodín a šetrne zohriať."
+  },
+  {
+    "id": "mini-protein-breakfast-pizza",
+    "name": "Mini Protein Breakfast Pizza",
+    "kcal": 284,
+    "p": 34.2,
+    "c": 27.5,
+    "f": 4.3,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "High Protein",
+      "Savory"
+    ],
+    "course": "raňajky",
+    "img": "https://images.pexels.com/photos/35994509/pexels-photo-35994509.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "desc": "Malá slaná raňajková pizza s pečeným proteínovým základom, paradajkovou omáčkou, morčacou šunkou a roztopenou mozzarellou.",
+    "ingredients": [
+      [
+        "Vaječné bielky",
+        "100 g"
+      ],
+      [
+        "Biely skyr natural",
+        "30 g"
+      ],
+      [
+        "Hladká múka",
+        "30 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "2 g"
+      ],
+      [
+        "Soľ",
+        "0,5 g"
+      ],
+      [
+        "Sušené oregano do cesta",
+        "0,2 g"
+      ],
+      [
+        "Paradajková passata",
+        "30 g"
+      ],
+      [
+        "Light mozzarella",
+        "20 g"
+      ],
+      [
+        "Morčacia šunka",
+        "50 g"
+      ],
+      [
+        "Cherry paradajky",
+        "40 g"
+      ],
+      [
+        "Čerstvý špenát",
+        "10 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ],
+      [
+        "Sušené oregano na omáčku",
+        "0,3 g"
+      ],
+      [
+        "Cesnakový prášok",
+        "štipka"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 190 °C, horný a dolný ohrev. Plech vylož papierom na pečenie.",
+      "Bielky premiešaj so skyrom. Pridaj múku, prášok do pečiva, soľ a oregano. Vymiešaj na husté, rovnomerné cesto bez suchých miest.",
+      "Na papieri vytvaruj kruh s priemerom približne 15–16 cm a rovnomernou hrúbkou asi 5–7 mm.",
+      "Základ predpeč 10–12 minút, kým povrch spevnie a okraje začnú jemne zlatnúť. Ak je stred ešte mokrý, pridaj 2 minúty.",
+      "Passatu premiešaj s oreganom, čiernym korením a štipkou cesnakového prášku.",
+      "Predpečený základ potri tenkou vrstvou ochutenej passaty. Pridaj nakrájanú morčaciu šunku, rozpolené cherry paradajky a špenát.",
+      "Navrch rozlož natrhanú alebo nastrúhanú mozzarellu.",
+      "Peč ďalších 5–7 minút, kým sa syr roztopí a okraje základu sú upečené. Ak chceš viac zapečený povrch, na záver použi krátko gril, ale pizzu sleduj.",
+      "Nechaj 2 minúty odpočinúť, aby sa základ spevnil, potom nakrájaj."
+    ],
+    "source": "SAVOR – vlastný upravený recept",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": null,
+    "batchWeight": null,
+    "nutritionStatus": "Orientačný odhad z generických nutričných hodnôt; pri mozzarelle a šunke závisí od značky.",
+    "photo": "Ilustračná fotografia: klasická margherita pizza s paradajkami, mozzarellou a bazalkou; nezobrazuje proteínový základ ani morčaciu šunku. Autorka: Sofia Andrade · Pexels.",
+    "photoUrl": "https://images.pexels.com/photos/35994509/pexels-photo-35994509.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "photoSourceUrl": "https://www.pexels.com/photo/delicious-margherita-pizza-with-fresh-ingredients-35994509/",
+    "photoLicense": "Pexels License – free to use subject to license terms",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "illustrative",
+    "nutritionExtras": {
+      "fiber": 2.5,
+      "sugars": 4.1,
+      "saturatedFat": 1.8,
+      "salt": 1.6,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z generických hodnôt vrátane všetkých surovín; najväčšia odchýlka závisí od light mozzarelly a morčacej šunky.",
+      "reviewFlags": [
+        "Hodnoty nie sú overené podľa konkrétnych značiek.",
+        "Základ je rýchly proteínový pečený základ, nie kysnuté pizzové cesto; treba ho pred obložením predpiecť."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje vajcia, mliečne výrobky a lepok; šunka je morčacia."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Jednoporcová raňajková pizza s tenkým pečeným proteínovým základom, paradajkovou vrstvou a ľahkou oblohou.",
+    "difficulty": "stredná",
+    "prepTime": 10,
+    "cookTime": 15,
+    "tips": "Cesto rozotri rovnomerne a nevynechaj predpečenie. Ak je stred po 12 minútach stále mäkký a vlhký, pred obložením ho dopeč; paradajky môžeš osušiť papierovou utierkou, aby nepustili priveľa vody.",
+    "variations": "Morčaciu šunku môžeš nahradiť kuracou šunkou s podobnými nutričnými hodnotami. Zmenu vždy prepočítaj podľa etikety.",
+    "storage": "Najlepšia je čerstvá. Zvyšok skladuj v uzavretej nádobe v chladničke do 24 hodín a dôkladne prehrej v rúre alebo na panvici."
   }
 ];
