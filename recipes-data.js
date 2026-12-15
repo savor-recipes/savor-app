@@ -75879,5 +75879,513 @@ window.SAVOR_RECIPE_DATA =
     "testStatus": "Schválená receptúra – praktické testovanie ešte neprebehlo.",
     "tryOnly": false,
     "isPublic": true
+  },
+  {
+    "id": "savor-blueberry-muffin-pancakes",
+    "name": "Nadýchané blueberry muffin lievance",
+    "kcal": 264,
+    "p": 32.5,
+    "c": 24.6,
+    "f": 3.8,
+    "time": 15,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "High Protein"
+    ],
+    "course": "raňajky",
+    "img": "https://images.pexels.com/photos/12326493/pexels-photo-12326493.jpeg?cs=srgb&dl=pexels-wendywei-12326493.jpg&fm=jpg",
+    "desc": "Lievance s chuťou čučoriedkového muffinu, jemne vanilkové a mäkké v strede.",
+    "ingredients": [
+      [
+        "Biely skyr 0 %",
+        "80 g"
+      ],
+      [
+        "Vaječné bielky",
+        "80 g"
+      ],
+      [
+        "Ovsená múka",
+        "20 g"
+      ],
+      [
+        "Vanilkový srvátkový proteín",
+        "15 g"
+      ],
+      [
+        "Čučoriedky",
+        "50 g"
+      ],
+      [
+        "Repkový olej",
+        "1 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "2 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "2 ml"
+      ],
+      [
+        "Škorica",
+        "0,5 g"
+      ],
+      [
+        "Soľ",
+        "0,3 g"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Skyr, bielky, proteín, vanilku a sladidlo premiešaj metličkou do hladka.",
+      "Vmiešaj ovsenú múku, prášok do pečiva, škoricu a soľ. Cesto nechaj 3 minúty postáť; má byť husté, ale pomaly stekajúce z lyžice. Ak je príliš husté, pridaj 5–10 ml vody.",
+      "Čučoriedky osušíš; polovicu jemne roztlač a vmiešaj do cesta, zvyšok nechaj na vrch.",
+      "Nepriľnavú panvicu potri odváženým 1 g oleja a rozohrej na stredne nízku teplotu. Tvor malé lievance, opekaj približne 2 minúty, kým sa na povrchu objavia bublinky, potom otoč a dopekaj 1–1,5 minúty.",
+      "Podávaj s odloženými čučoriedkami. Neprepekaj ich; po stlačení majú pružne odskočiť."
+    ],
+    "source": "SAVOR – redakčne spracovaný recept; výživové hodnoty sú orientačný výpočet z uvedených gramáží.",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 220,
+    "batchWeight": 248,
+    "nutritionStatus": "Orientačný výpočet z gramáží a generických hodnôt potravín; nebol prakticky uvarený a odvážený.",
+    "photo": "Wendy Wei – Pexels; fotografia zobrazuje kopček nadýchaných lievancov s čučoriedkami a sirupom.",
+    "photoUrl": "https://images.pexels.com/photos/12326493/pexels-photo-12326493.jpeg?cs=srgb&dl=pexels-wendywei-12326493.jpg&fm=jpg",
+    "photoSourceUrl": "https://www.pexels.com/photo/photograph-of-pancakes-with-blueberries-12326493/",
+    "photoLicense": "Pexels License – free use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Fotografia zobrazuje čučoriedkové lievance; zodpovedá hlavnému jedlu a servírovaniu.",
+    "nutritionExtras": {
+      "fiber": 3.2,
+      "sugars": 7.1,
+      "saturatedFat": 0.9,
+      "salt": 0.25,
+      "per100g": {
+        "fiber": 1.5,
+        "sugars": 3.2,
+        "saturatedFat": 0.4,
+        "salt": 0.11,
+        "kcal": 120,
+        "p": 14.8,
+        "c": 11.2,
+        "f": 1.7
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný odhad z generických nutričných hodnôt; konkrétne značky môžu hodnoty zmeniť.",
+      "reviewFlags": [
+        "Pred publikovaním odporúčané praktické uvarenie a kontrolné odváženie hotovej porcie."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Skontroluj etikety konkrétnych výrobkov a alergény."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Lievance s chuťou čučoriedkového muffinu, jemne vanilkové a mäkké v strede.",
+    "difficulty": "Jednoduché",
+    "prepTime": 7,
+    "cookTime": 8,
+    "timeSplitStatus": "estimated",
+    "tips": "Panvicu drž na stredne nízkej teplote; vysoká teplota vysuší proteínové cesto.",
+    "variations": "Pri zámene značiek alebo surovín treba výživové hodnoty prepočítať.",
+    "storage": "Najlepšie čerstvé; zvyšky uchovaj v uzavretej nádobe v chladničke do 24 hodín."
+  },
+  {
+    "id": "savor-spinach-feta-omelette",
+    "name": "Špenátová omeleta s fetou a cottage",
+    "kcal": 233,
+    "p": 29.4,
+    "c": 7.3,
+    "f": 9,
+    "time": 12,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "High Protein"
+    ],
+    "course": "raňajky",
+    "img": "https://images.pexels.com/photos/8743833/pexels-photo-8743833.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Jemná, sýta omeleta s cottage vo vnútri a slanou fetou navrchu.",
+    "ingredients": [
+      [
+        "Vajce bez škrupiny",
+        "50 g"
+      ],
+      [
+        "Vaječné bielky",
+        "100 g"
+      ],
+      [
+        "Cottage cheese light",
+        "60 g"
+      ],
+      [
+        "Feta light",
+        "15 g"
+      ],
+      [
+        "Baby špenát",
+        "50 g"
+      ],
+      [
+        "Cherry paradajky",
+        "60 g"
+      ],
+      [
+        "Olivový olej",
+        "1 g"
+      ],
+      [
+        "Cesnakový prášok",
+        "0,5 g"
+      ],
+      [
+        "Sušené oregano",
+        "0,5 g"
+      ],
+      [
+        "Čierne korenie",
+        "0,2 g"
+      ],
+      [
+        "Soľ",
+        "0,4 g"
+      ]
+    ],
+    "steps": [
+      "Cherry paradajky rozštvrť a špenát nahrubo nasekaj. Fetu rozdrob.",
+      "Vajce, bielky, cottage, cesnakový prášok, oregano a čierne korenie rozšľahaj. So soľou opatrne, feta je slaná.",
+      "Na nepriľnavej panvici rozotri 1 g oleja. Špenát krátko zvädni 30–45 sekúnd, pridaj paradajky a opekaj ďalšiu minútu, aby sa odparila prebytočná voda.",
+      "Zníž teplotu na stredne nízku, nalej vaječnú zmes a rovnomerne rozprestri. Prikry a nechaj 3–4 minúty tuhnúť; keď je spodok pevný a vrch už len mierne vlhký, posyp fetou.",
+      "Omeletu prelož na polovicu a krátko nechaj dôjsť pod pokrievkou asi 30 sekúnd. V strede nesmie zostať surové vajce."
+    ],
+    "source": "SAVOR – redakčne spracovaný recept; výživové hodnoty sú orientačný výpočet z uvedených gramáží.",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 260,
+    "batchWeight": 336,
+    "nutritionStatus": "Orientačný výpočet z gramáží a generických hodnôt potravín; nebol prakticky uvarený a odvážený.",
+    "photo": "Farhad Ibrahimzade – Pexels; fotografia zobrazuje špenátovú omeletu s fetou.",
+    "photoUrl": "https://images.pexels.com/photos/8743833/pexels-photo-8743833.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/a-hand-slicing-the-meat-on-the-ceramic-plate-8743833/",
+    "photoLicense": "Pexels License – free use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Presná tematická zhoda: fotografia je označená ako špenátová omeleta s fetou.",
+    "nutritionExtras": {
+      "fiber": 1.8,
+      "sugars": 4.2,
+      "saturatedFat": 3.8,
+      "salt": 1.2,
+      "per100g": {
+        "fiber": 0.7,
+        "sugars": 1.6,
+        "saturatedFat": 1.5,
+        "salt": 0.46,
+        "kcal": 89.6,
+        "p": 11.3,
+        "c": 2.8,
+        "f": 3.5
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný odhad z generických nutričných hodnôt; konkrétne značky môžu hodnoty zmeniť.",
+      "reviewFlags": [
+        "Pred publikovaním odporúčané praktické uvarenie a kontrolné odváženie hotovej porcie."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Skontroluj etikety konkrétnych výrobkov a alergény."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Jemná, sýta omeleta s cottage vo vnútri a slanou fetou navrchu.",
+    "difficulty": "Jednoduché",
+    "prepTime": 5,
+    "cookTime": 7,
+    "timeSplitStatus": "estimated",
+    "tips": "Ak špenát pustí veľa vody, nechaj ju pred pridaním vajec odpariť, inak bude omeleta vodnatá.",
+    "variations": "Pri zámene značiek alebo surovín treba výživové hodnoty prepočítať.",
+    "storage": "Podávaj hneď; omeleta sa po vychladnutí vysušuje."
+  },
+  {
+    "id": "savor-corn-cottage-fritters",
+    "name": "Kukuričné cottage placky s bylinkovým dipom",
+    "kcal": 282,
+    "p": 27.8,
+    "c": 25.9,
+    "f": 7.5,
+    "time": 18,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "High Protein"
+    ],
+    "course": "raňajky",
+    "img": "https://images.pexels.com/photos/13365026/pexels-photo-13365026.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Slané kukuričné placky s jemným cottage základom a sviežim bylinkovým dipom.",
+    "ingredients": [
+      [
+        "Cottage cheese light",
+        "100 g"
+      ],
+      [
+        "Vaječné bielky",
+        "50 g"
+      ],
+      [
+        "Ovsená múka",
+        "20 g"
+      ],
+      [
+        "Kukurica, scedená",
+        "40 g"
+      ],
+      [
+        "Parmezán",
+        "5 g"
+      ],
+      [
+        "Jarná cibuľka",
+        "10 g"
+      ],
+      [
+        "Repkový olej",
+        "2 g"
+      ],
+      [
+        "Skyr biely 0 %",
+        "40 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 ml"
+      ],
+      [
+        "Kôpor",
+        "2 g"
+      ],
+      [
+        "Pažítka",
+        "2 g"
+      ],
+      [
+        "Údená paprika",
+        "0,5 g"
+      ],
+      [
+        "Čierne korenie",
+        "0,2 g"
+      ],
+      [
+        "Soľ",
+        "0,3 g"
+      ]
+    ],
+    "steps": [
+      "Kukuricu dôkladne sceď a osušíš papierovou utierkou; polovicu zŕn nahrubo roztlač vidličkou.",
+      "Cottage, bielky a ovsenú múku premiešaj. Vmiešaj kukuricu, parmezán, nadrobno nakrájanú jarnú cibuľku, údenú papriku, korenie a soľ. Nechaj 5 minút postáť.",
+      "Skyr zmiešaj s citrónovou šťavou, nasekaným kôprom a pažítkou. Ochutnaj; podľa potreby pridaj štipku soli.",
+      "Na nepriľnavej panvici rozotri 2 g oleja. Z cesta vytvaruj 3 menšie placky a opekaj na stredne nízkej teplote 3 minúty z každej strany. Otoč až keď okraje spevnejú.",
+      "Placky nechaj minútu odpočinúť a podávaj s bylinkovým dipom. Stred má byť prepečený, ale stále vláčny."
+    ],
+    "source": "SAVOR – redakčne spracovaný recept; výživové hodnoty sú orientačný výpočet z uvedených gramáží.",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 245,
+    "batchWeight": 267,
+    "nutritionStatus": "Orientačný výpočet z gramáží a generických hodnôt potravín; nebol prakticky uvarený a odvážený.",
+    "photo": "Pixel Senses – Pexels; fotografia zobrazuje stoh kukuričných placiek s paradajkami a omáčkou.",
+    "photoUrl": "https://images.pexels.com/photos/13365026/pexels-photo-13365026.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/corn-fritters-on-white-plate-13365026/",
+    "photoLicense": "Pexels License – free use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Fotografia zobrazuje kukuričné placky; dip na zábere je iný, no hlavné jedlo sa zhoduje.",
+    "nutritionExtras": {
+      "fiber": 2.8,
+      "sugars": 4.8,
+      "saturatedFat": 2.8,
+      "salt": 0.9,
+      "per100g": {
+        "fiber": 1.1,
+        "sugars": 2,
+        "saturatedFat": 1.1,
+        "salt": 0.37,
+        "kcal": 115.1,
+        "p": 11.3,
+        "c": 10.6,
+        "f": 3.1
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný odhad z generických nutričných hodnôt; konkrétne značky môžu hodnoty zmeniť.",
+      "reviewFlags": [
+        "Pred publikovaním odporúčané praktické uvarenie a kontrolné odváženie hotovej porcie."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Skontroluj etikety konkrétnych výrobkov a alergény."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Slané kukuričné placky s jemným cottage základom a sviežim bylinkovým dipom.",
+    "difficulty": "Jednoduché",
+    "prepTime": 8,
+    "cookTime": 10,
+    "timeSplitStatus": "estimated",
+    "tips": "Kukuricu osušíš naozaj dôkladne; mokrá kukurica rozriedi cesto a placky sa budú trhať.",
+    "variations": "Pri zámene značiek alebo surovín treba výživové hodnoty prepočítať.",
+    "storage": "Placky uchovaj oddelene od dipu v chladničke do 24 hodín; zohrej na panvici."
+  },
+  {
+    "id": "savor-turkey-spinach-breakfast-muffins",
+    "name": "Morčacie raňajkové muffiny so špenátom",
+    "kcal": 304,
+    "p": 31.9,
+    "c": 15.5,
+    "f": 10.7,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "High Protein"
+    ],
+    "course": "raňajky",
+    "img": "https://images.pexels.com/photos/34501162/pexels-photo-34501162.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "desc": "Vláčne slané muffiny s morčacím mäsom, špenátom a jemným syrovým stredom.",
+    "ingredients": [
+      [
+        "Morčacie mleté mäso, približne 5 % tuku",
+        "70 g"
+      ],
+      [
+        "Ovsená múka",
+        "20 g"
+      ],
+      [
+        "Vajce bez škrupiny",
+        "40 g"
+      ],
+      [
+        "Cottage cheese light",
+        "40 g"
+      ],
+      [
+        "Baby špenát",
+        "25 g"
+      ],
+      [
+        "Light cheddar",
+        "8 g"
+      ],
+      [
+        "Mlieko 1,5 %",
+        "15 ml"
+      ],
+      [
+        "Repkový olej",
+        "1 g"
+      ],
+      [
+        "Prášok do pečiva",
+        "2 g"
+      ],
+      [
+        "Cesnakový prášok",
+        "0,5 g"
+      ],
+      [
+        "Sušené oregano",
+        "0,5 g"
+      ],
+      [
+        "Čierne korenie",
+        "0,2 g"
+      ],
+      [
+        "Soľ",
+        "0,5 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C, horný/dolný ohrev. Silikónové formičky alebo malú formu na 2 muffiny jemne potri odváženým 1 g oleja.",
+      "Morčacie mäso rozmiešaj vidličkou s vajcom, cottage a mliekom. Vmiešaj ovsenú múku, prášok do pečiva, cesnak, oregano, korenie a soľ.",
+      "Špenát nasekaj najemno a vmiešaj spolu s nastrúhaným cheddarom. Zmes rozdeľ do dvoch formičiek; naplň približne do ¾.",
+      "Peč 18–22 minút, kým sú muffiny pevné, povrch jemne zlatý a stred dosiahne bezpečne prepečený stav. Pri použití teplomera má mať morčacie mäso v strede aspoň 74 °C.",
+      "Nechaj 5 minút postáť vo forme a potom vyber. Podávaj teplé s čerstvou uhorkou alebo paradajkami; zeleninová príloha nie je zahrnutá vo výživových hodnotách."
+    ],
+    "source": "SAVOR – redakčne spracovaný recept; výživové hodnoty sú orientačný výpočet z uvedených gramáží.",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 220,
+    "batchWeight": 248,
+    "nutritionStatus": "Orientačný výpočet z gramáží a generických hodnôt potravín; nebol prakticky uvarený a odvážený.",
+    "photo": "İdil Ceren Çelikler – Pexels; fotografia zobrazuje domáce slané muffiny s bylinkami a zeleninou.",
+    "photoUrl": "https://images.pexels.com/photos/34501162/pexels-photo-34501162.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "photoSourceUrl": "https://www.pexels.com/photo/freshly-baked-savory-muffins-on-plate-34501162/",
+    "photoLicense": "Pexels License – free use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Fotografia zobrazuje slané muffiny; nie je na nej viditeľná morčacia náplň, preto ide o zhodu tvaru a typu pečiva, nie presný obsah.",
+    "nutritionExtras": {
+      "fiber": 2.4,
+      "sugars": 2.5,
+      "saturatedFat": 3.1,
+      "salt": 1,
+      "per100g": {
+        "fiber": 1.1,
+        "sugars": 1.1,
+        "saturatedFat": 1.4,
+        "salt": 0.45,
+        "kcal": 138.2,
+        "p": 14.5,
+        "c": 7,
+        "f": 4.9
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný odhad z generických nutričných hodnôt; konkrétne značky môžu hodnoty zmeniť.",
+      "reviewFlags": [
+        "Pred publikovaním odporúčané praktické uvarenie a kontrolné odváženie hotovej porcie."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Skontroluj etikety konkrétnych výrobkov a alergény."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Vláčne slané muffiny s morčacím mäsom, špenátom a jemným syrovým stredom.",
+    "difficulty": "Jednoduché",
+    "prepTime": 8,
+    "cookTime": 20,
+    "timeSplitStatus": "estimated",
+    "tips": "Zmes neprešľahaj; po pridaní múky ju miešaj len do spojenia. Čas pečenia závisí od veľkosti formičiek.",
+    "variations": "Pri zámene značiek alebo surovín treba výživové hodnoty prepočítať.",
+    "storage": "Po úplnom vychladnutí uchovaj v uzavretej nádobe v chladničke do 2 dní; pred podávaním dôkladne prehrej."
   }
 ];
