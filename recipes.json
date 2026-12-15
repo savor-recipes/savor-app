@@ -76519,7 +76519,7 @@
       "High Protein"
     ],
     "course": "raňajky",
-    "img": "https://images.pexels.com/photos/7839801/pexels-photo-7839801.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "img": "https://images.pexels.com/photos/7994282/pexels-photo-7994282.jpeg?auto=compress&dpr=1&h=750&w=1260",
     "desc": "Jemný skyr-cottage krém s teplými jablkami, škoricou, opečenými vločkami a trochou vlašských orechov.",
     "ingredients": [
       [
@@ -76581,12 +76581,12 @@
     "portionGrams": 341,
     "batchWeight": 341,
     "nutritionStatus": "Orientačný výpočet z gramáží a generických hodnôt potravín; konkrétne značky cottage, skyru a proteínu môžu hodnoty zmeniť. Recept nebol prakticky uvarený a odvážený.",
-    "photo": "Dimitris Chatzoulis – Pexels; fotografia zobrazuje čerstvé jablká posypané škoricou.",
-    "photoUrl": "https://images.pexels.com/photos/7839801/pexels-photo-7839801.jpeg?auto=compress&dpr=1&h=750&w=1260",
-    "photoSourceUrl": "https://www.pexels.com/photo/sliced-apple-on-bowl-7839801/",
+    "photo": "Ecrin – Pexels; fotografia zobrazuje jogurtový parfait s granolou a plátkom jablka v sklenenom pohári.",
+    "photoUrl": "https://images.pexels.com/photos/7994282/pexels-photo-7994282.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/a-dessert-in-a-glass-7994282/",
     "photoLicense": "Pexels License – free use",
     "photoLicenseUrl": "https://www.pexels.com/license/",
-    "photoStatus": "Fotografia zobrazuje škoricové jablká, nie kompletnú hotovú skyr-cottage misku. Je to fotografia hlavnej prílohy, nie presná fotografia hotového receptu.",
+    "photoStatus": "Fotografia zobrazuje jogurtový parfait s jablkom a granolou; zodpovedá krémovému jogurtovému základu a jablkovej chuti, ale neukazuje teplé škoricové jablká ani cottage krém presne podľa receptu.",
     "nutritionExtras": {
       "fiber": 3.5,
       "sugars": 14.1,
@@ -76608,7 +76608,7 @@
       "method": "Odhad z generických hodnôt: skyr 0 %, cottage light, whey, jablko, ovsené vločky a vlašské orechy. Konkrétne etikety môžu výsledok zmeniť.",
       "reviewFlags": [
         "Pred praktickým overením sú makrá orientačné.",
-        "Fotografia zobrazuje iba škoricové jablká, nie hotovú misku; nahradiť presným záberom pred finálnym fotografickým QA."
+        "Fotografia je vizuálne blízka jogurtovej miske s jablkom, ale nie je presnou replikou hotového receptu."
       ]
     },
     "dietaryFlags": {
