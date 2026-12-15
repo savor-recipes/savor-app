@@ -75141,7 +75141,29 @@
     "yieldCount": 1,
     "yieldUnit": "porcia",
     "nutritionStatus": "Orientačný výpočet z generických hodnôt všetkých uvedených surovín; finálne hodnoty sa líšia podľa značiek.",
-    "nutritionExtras": {
+    "source": "SAVOR – vlastná vysokoproteínová adaptácia; nutričné hodnoty orientačne vypočítané zo všetkých uvedených surovín.",
+    "photo": "Valeria Boltneva · Pexels",
+    "photoUrl": "https://images.pexels.com/photos/9266852/pexels-photo-9266852.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/closeup-of-an-apple-crumble-on-a-plate-9266852/",
+    "photoLicense": "Pexels License – free use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Pexels fotografia zobrazuje jablkový crumble s krémovou prílohou; zodpovedá hlavnému jedlu a krémovej vrstve, nejde však o presný záber tejto receptúry.",
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mliečne výrobky a maslo. Skontroluj etikety konkrétneho whey a skyru."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Jablkový crumble s chrumkavou ovsenou posýpkou a vanilkovým proteínovým krémom.",
+    "difficulty": "Ľahké",
+    "prepTime": 10,
+    "cookTime": 20,
+    "tips": "Posýpku pridaj na jablká v nepravidelných hrudkách a krém servíruj oddelene až na konci. Tak zostane vrch chrumkavý.",
+    "variations": "Jablko môžeš nahradiť hruškou, ale pri výmene treba znovu prepočítať výživové hodnoty.",
+    "storage": "Jablkovú časť s posýpkou a krém skladuj oddelene v uzavretých nádobách v chladničke do 24 hodín. Posýpku obnov krátkym ohriatím v rúre alebo air fryeri.",
+    "extras": {
       "fiber": 4.6,
       "sugars": 17.2,
       "saturatedFat": 1.9,
@@ -75164,29 +75186,7 @@
         "Neotestované praktickým upečením a odvážením hotovej porcie.",
         "Hmotnosť porcie je zatiaľ súčet navážených surovín pred pečením; pri pečení sa odparí voda."
       ]
-    },
-    "source": "SAVOR – vlastná vysokoproteínová adaptácia; nutričné hodnoty orientačne vypočítané zo všetkých uvedených surovín.",
-    "photo": "Valeria Boltneva · Pexels",
-    "photoUrl": "https://images.pexels.com/photos/9266852/pexels-photo-9266852.jpeg?auto=compress&dpr=1&h=750&w=1260",
-    "photoSourceUrl": "https://www.pexels.com/photo/closeup-of-an-apple-crumble-on-a-plate-9266852/",
-    "photoLicense": "Pexels License – free use",
-    "photoLicenseUrl": "https://www.pexels.com/license/",
-    "photoStatus": "Pexels fotografia zobrazuje jablkový crumble s krémovou prílohou; zodpovedá hlavnému jedlu a krémovej vrstve, nejde však o presný záber tejto receptúry.",
-    "dietaryFlags": {
-      "vegetarian": true,
-      "vegan": false,
-      "verifiedAgainstIngredients": true,
-      "note": "Obsahuje mliečne výrobky a maslo. Skontroluj etikety konkrétneho whey a skyru."
-    },
-    "isMealPrep": false,
-    "isSingleServe": true,
-    "about": "Jablkový crumble s chrumkavou ovsenou posýpkou a vanilkovým proteínovým krémom.",
-    "difficulty": "Ľahké",
-    "prepTime": 10,
-    "cookTime": 20,
-    "tips": "Posýpku pridaj na jablká v nepravidelných hrudkách a krém servíruj oddelene až na konci. Tak zostane vrch chrumkavý.",
-    "variations": "Jablko môžeš nahradiť hruškou, ale pri výmene treba znovu prepočítať výživové hodnoty.",
-    "storage": "Jablkovú časť s posýpkou a krém skladuj oddelene v uzavretých nádobách v chladničke do 24 hodín. Posýpku obnov krátkym ohriatím v rúre alebo air fryeri."
+    }
   },
   {
     "id": "blueberry-muffin-protein-bowl",
@@ -75267,7 +75267,29 @@
     "yieldCount": 1,
     "yieldUnit": "porcia",
     "nutritionStatus": "Orientačný výpočet z generických hodnôt všetkých uvedených surovín; finálne hodnoty sa líšia podľa značiek.",
-    "nutritionExtras": {
+    "source": "SAVOR – vlastná vysokoproteínová adaptácia; nutričné hodnoty orientačne vypočítané zo všetkých uvedených surovín.",
+    "photo": "Iulian Sandu · Pexels",
+    "photoUrl": "https://images.pexels.com/photos/33103093/pexels-photo-33103093/free-photo-of-delicious-blueberry-oatmeal-with-almonds.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/delicious-blueberry-oatmeal-with-almonds-33103093/",
+    "photoLicense": "Pexels License – free use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Pexels fotografia zobrazuje jednoporcovú ovsenú misku s čučoriedkami a mandľami; zodpovedá hlavným surovinám a servírovaniu, nie je presným záberom upečenej verzie.",
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mliečne výrobky, vajcia a mandle. Skontroluj etiketu whey."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Čučoriedková muffinová miska s vanilkovým proteínovým cestom a mandľami.",
+    "difficulty": "Ľahké",
+    "prepTime": 7,
+    "cookTime": 20,
+    "tips": "Nepremiešavaj cesto dlho a neprepekaj ho; whey po vychladnutí ešte spevní striedku.",
+    "variations": "Čučoriedky môžeš nahradiť malinami; výživové hodnoty sa mierne zmenia.",
+    "storage": "Po vychladnutí skladuj prikryté v chladničke do 48 hodín. Pred podávaním krátko zohrej, aby striedka zmäkla.",
+    "extras": {
       "fiber": 3.2,
       "sugars": 10.2,
       "saturatedFat": 0.9,
@@ -75290,29 +75312,7 @@
         "Neotestované praktickým upečením; čas pečenia závisí od rozmeru nádoby a typu rúry.",
         "Hmotnosť porcie je súčet surovín pred pečením."
       ]
-    },
-    "source": "SAVOR – vlastná vysokoproteínová adaptácia; nutričné hodnoty orientačne vypočítané zo všetkých uvedených surovín.",
-    "photo": "Iulian Sandu · Pexels",
-    "photoUrl": "https://images.pexels.com/photos/33103093/pexels-photo-33103093/free-photo-of-delicious-blueberry-oatmeal-with-almonds.jpeg?auto=compress&dpr=1&h=750&w=1260",
-    "photoSourceUrl": "https://www.pexels.com/photo/delicious-blueberry-oatmeal-with-almonds-33103093/",
-    "photoLicense": "Pexels License – free use",
-    "photoLicenseUrl": "https://www.pexels.com/license/",
-    "photoStatus": "Pexels fotografia zobrazuje jednoporcovú ovsenú misku s čučoriedkami a mandľami; zodpovedá hlavným surovinám a servírovaniu, nie je presným záberom upečenej verzie.",
-    "dietaryFlags": {
-      "vegetarian": true,
-      "vegan": false,
-      "verifiedAgainstIngredients": true,
-      "note": "Obsahuje mliečne výrobky, vajcia a mandle. Skontroluj etiketu whey."
-    },
-    "isMealPrep": false,
-    "isSingleServe": true,
-    "about": "Čučoriedková muffinová miska s vanilkovým proteínovým cestom a mandľami.",
-    "difficulty": "Ľahké",
-    "prepTime": 7,
-    "cookTime": 20,
-    "tips": "Nepremiešavaj cesto dlho a neprepekaj ho; whey po vychladnutí ešte spevní striedku.",
-    "variations": "Čučoriedky môžeš nahradiť malinami; výživové hodnoty sa mierne zmenia.",
-    "storage": "Po vychladnutí skladuj prikryté v chladničke do 48 hodín. Pred podávaním krátko zohrej, aby striedka zmäkla."
+    }
   },
   {
     "id": "cinnamon-roll-protein-baked-oats",
@@ -75397,7 +75397,29 @@
     "yieldCount": 1,
     "yieldUnit": "porcia",
     "nutritionStatus": "Orientačný výpočet z generických hodnôt všetkých uvedených surovín; finálne hodnoty sa líšia podľa značiek.",
-    "nutritionExtras": {
+    "source": "SAVOR – vlastná vysokoproteínová adaptácia; nutričné hodnoty orientačne vypočítané zo všetkých uvedených surovín.",
+    "photo": "Wil Carranza · Pexels",
+    "photoUrl": "https://images.pexels.com/photos/13950819/pexels-photo-13950819.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/oatmeal-beside-fresh-sliced-fruits-13950819/",
+    "photoLicense": "Pexels License – free use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Pexels fotografia zobrazuje škoricovú ovsenú misku s ovocím; zodpovedá ovsenému základu, škorici a banánovej chuti, nie je presným záberom pečenej verzie so škoricovým vírom.",
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mliečne výrobky a vajcia. Skontroluj etiketu whey."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Škoricové baked oats s vanilkovou polevou, inšpirované škoricovou rolkou.",
+    "difficulty": "Ľahké",
+    "prepTime": 7,
+    "cookTime": 18,
+    "tips": "Škoricový vír vytvor až po naliatí prvej vrstvy cesta a neprepekaj stred; whey po vychladnutí spevňuje.",
+    "variations": "Pre výraznejšiu chuť môžeš pridať trochu citrónovej kôry do polevy; makrá sa prakticky nezmenia.",
+    "storage": "Skladuj bez polevy v chladničke do 48 hodín. Polevu uchovaj oddelene a pridaj až pri podávaní.",
+    "extras": {
       "fiber": 3.8,
       "sugars": 9.5,
       "saturatedFat": 0.8,
@@ -75420,29 +75442,7 @@
         "Neotestované praktickým upečením; overiť, či škoricový vír zostane viditeľný.",
         "Hmotnosť porcie je súčet surovín pred pečením."
       ]
-    },
-    "source": "SAVOR – vlastná vysokoproteínová adaptácia; nutričné hodnoty orientačne vypočítané zo všetkých uvedených surovín.",
-    "photo": "Wil Carranza · Pexels",
-    "photoUrl": "https://images.pexels.com/photos/13950819/pexels-photo-13950819.jpeg?auto=compress&dpr=1&h=750&w=1260",
-    "photoSourceUrl": "https://www.pexels.com/photo/oatmeal-beside-fresh-sliced-fruits-13950819/",
-    "photoLicense": "Pexels License – free use",
-    "photoLicenseUrl": "https://www.pexels.com/license/",
-    "photoStatus": "Pexels fotografia zobrazuje škoricovú ovsenú misku s ovocím; zodpovedá ovsenému základu, škorici a banánovej chuti, nie je presným záberom pečenej verzie so škoricovým vírom.",
-    "dietaryFlags": {
-      "vegetarian": true,
-      "vegan": false,
-      "verifiedAgainstIngredients": true,
-      "note": "Obsahuje mliečne výrobky a vajcia. Skontroluj etiketu whey."
-    },
-    "isMealPrep": false,
-    "isSingleServe": true,
-    "about": "Škoricové baked oats s vanilkovou polevou, inšpirované škoricovou rolkou.",
-    "difficulty": "Ľahké",
-    "prepTime": 7,
-    "cookTime": 18,
-    "tips": "Škoricový vír vytvor až po naliatí prvej vrstvy cesta a neprepekaj stred; whey po vychladnutí spevňuje.",
-    "variations": "Pre výraznejšiu chuť môžeš pridať trochu citrónovej kôry do polevy; makrá sa prakticky nezmenia.",
-    "storage": "Skladuj bez polevy v chladničke do 48 hodín. Polevu uchovaj oddelene a pridaj až pri podávaní."
+    }
   },
   {
     "id": "banana-chocolate-protein-baked-oats",
@@ -75526,7 +75526,29 @@
     "yieldCount": 1,
     "yieldUnit": "porcia",
     "nutritionStatus": "Orientačný výpočet z generických hodnôt všetkých uvedených surovín; finálne hodnoty sa líšia podľa značiek.",
-    "nutritionExtras": {
+    "source": "SAVOR – vlastná vysokoproteínová adaptácia; nutričné hodnoty orientačne vypočítané zo všetkých uvedených surovín.",
+    "photo": "Yisenia Soto · Pexels",
+    "photoUrl": "https://images.pexels.com/photos/36654567/pexels-photo-36654567/free-photo-of-healthy-breakfast-with-banana-and-chocolate-oatmeal.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/healthy-breakfast-with-banana-and-chocolate-oatmeal-36654567/",
+    "photoLicense": "Pexels License – free use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Pexels fotografia zobrazuje ovsenú misku s banánom a čokoládou; zodpovedá hlavným surovinám a servírovaniu, nie je presným záberom pečenej verzie.",
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mliečne výrobky, vajcia a čokoládu. Skontroluj etiketu whey a čokolády."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Čokoládovo-banánové baked oats s kúskami horkej čokolády.",
+    "difficulty": "Ľahké",
+    "prepTime": 7,
+    "cookTime": 18,
+    "tips": "Banán musí byť zrelý. Stred nechaj vláčny, ale nie tekutý; po vytiahnutí ešte spevnie.",
+    "variations": "Môžeš pridať štipku instantnej kávy na zvýraznenie čokolády; makrá sa zmenia len minimálne.",
+    "storage": "Najlepšie chutí čerstvé. Zvyšok skladuj prikrytý v chladničke do 24–48 hodín a pred podávaním krátko zohrej.",
+    "extras": {
       "fiber": 4.9,
       "sugars": 10.9,
       "saturatedFat": 2.1,
@@ -75549,29 +75571,7 @@
         "Neotestované praktickým upečením; kontrolovať čas, aby whey nevysušil stred.",
         "Hmotnosť porcie je súčet surovín pred pečením."
       ]
-    },
-    "source": "SAVOR – vlastná vysokoproteínová adaptácia; nutričné hodnoty orientačne vypočítané zo všetkých uvedených surovín.",
-    "photo": "Yisenia Soto · Pexels",
-    "photoUrl": "https://images.pexels.com/photos/36654567/pexels-photo-36654567/free-photo-of-healthy-breakfast-with-banana-and-chocolate-oatmeal.jpeg?auto=compress&dpr=1&h=750&w=1260",
-    "photoSourceUrl": "https://www.pexels.com/photo/healthy-breakfast-with-banana-and-chocolate-oatmeal-36654567/",
-    "photoLicense": "Pexels License – free use",
-    "photoLicenseUrl": "https://www.pexels.com/license/",
-    "photoStatus": "Pexels fotografia zobrazuje ovsenú misku s banánom a čokoládou; zodpovedá hlavným surovinám a servírovaniu, nie je presným záberom pečenej verzie.",
-    "dietaryFlags": {
-      "vegetarian": true,
-      "vegan": false,
-      "verifiedAgainstIngredients": true,
-      "note": "Obsahuje mliečne výrobky, vajcia a čokoládu. Skontroluj etiketu whey a čokolády."
-    },
-    "isMealPrep": false,
-    "isSingleServe": true,
-    "about": "Čokoládovo-banánové baked oats s kúskami horkej čokolády.",
-    "difficulty": "Ľahké",
-    "prepTime": 7,
-    "cookTime": 18,
-    "tips": "Banán musí byť zrelý. Stred nechaj vláčny, ale nie tekutý; po vytiahnutí ešte spevnie.",
-    "variations": "Môžeš pridať štipku instantnej kávy na zvýraznenie čokolády; makrá sa zmenia len minimálne.",
-    "storage": "Najlepšie chutí čerstvé. Zvyšok skladuj prikrytý v chladničke do 24–48 hodín a pred podávaním krátko zohrej."
+    }
   },
   {
     "id": "mini-tiramisu-layered-protein-dessert",
@@ -75643,7 +75643,29 @@
     "yieldCount": 1,
     "yieldUnit": "porcia",
     "nutritionStatus": "Orientačný výpočet z generických hodnôt všetkých uvedených surovín; finálne hodnoty sa líšia podľa značiek.",
-    "nutritionExtras": {
+    "source": "SAVOR – vlastná vysokoproteínová adaptácia klasického vrstveného tiramisu; nutričné hodnoty orientačne vypočítané zo všetkých uvedených surovín.",
+    "photo": "Vladimir Srajber · Pexels",
+    "photoUrl": "https://images.pexels.com/photos/31238979/pexels-photo-31238979/free-photo-of-charming-tiramisu-dessert-in-glass-jars.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/charming-tiramisu-dessert-in-glass-jars-31238979/",
+    "photoLicense": "Pexels License – free use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Pexels fotografia zobrazuje vrstvené tiramisu v sklenených pohároch s kakaom a piškótami; zodpovedá typu dezertu a servírovaniu, nejde o presný záber našej proteínovej verzie.",
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mliečne výrobky a piškóty s vajcami/lepkovou múkou. Skontroluj etiketu Savoiardi, tvarohu a whey."
+    },
+    "isMealPrep": true,
+    "isSingleServe": true,
+    "about": "Klasické vrstvené mini tiramisu s ľahším proteínovým krémom zo skyru a tvarohu.",
+    "difficulty": "Ľahké",
+    "prepTime": 15,
+    "cookTime": 0,
+    "tips": "Piškóty namáčaj iba krátko a kakao preosej až pred servírovaním. Krém musí byť hladký ešte pred vrstvením.",
+    "variations": "Espresso môžeš nahradiť bezkofeínovou kávou; výživové hodnoty zostanú takmer rovnaké.",
+    "storage": "Uchovávaj zakryté v chladničke a spotrebuj do 24 hodín. Kakao pridaj až tesne pred podávaním.",
+    "extras": {
       "fiber": 1.4,
       "sugars": 14.9,
       "saturatedFat": 1.3,
@@ -75666,28 +75688,6 @@
         "Neotestované praktickou prípravou a chladením; overiť, či pomer krému a piškót vytvorí stabilné vrstvy.",
         "Výživové hodnoty Savoiardi a tvarohu sa môžu výrazne líšiť podľa značky."
       ]
-    },
-    "source": "SAVOR – vlastná vysokoproteínová adaptácia klasického vrstveného tiramisu; nutričné hodnoty orientačne vypočítané zo všetkých uvedených surovín.",
-    "photo": "Vladimir Srajber · Pexels",
-    "photoUrl": "https://images.pexels.com/photos/31238979/pexels-photo-31238979/free-photo-of-charming-tiramisu-dessert-in-glass-jars.jpeg?auto=compress&dpr=1&h=750&w=1260",
-    "photoSourceUrl": "https://www.pexels.com/photo/charming-tiramisu-dessert-in-glass-jars-31238979/",
-    "photoLicense": "Pexels License – free use",
-    "photoLicenseUrl": "https://www.pexels.com/license/",
-    "photoStatus": "Pexels fotografia zobrazuje vrstvené tiramisu v sklenených pohároch s kakaom a piškótami; zodpovedá typu dezertu a servírovaniu, nejde o presný záber našej proteínovej verzie.",
-    "dietaryFlags": {
-      "vegetarian": true,
-      "vegan": false,
-      "verifiedAgainstIngredients": true,
-      "note": "Obsahuje mliečne výrobky a piškóty s vajcami/lepkovou múkou. Skontroluj etiketu Savoiardi, tvarohu a whey."
-    },
-    "isMealPrep": true,
-    "isSingleServe": true,
-    "about": "Klasické vrstvené mini tiramisu s ľahším proteínovým krémom zo skyru a tvarohu.",
-    "difficulty": "Ľahké",
-    "prepTime": 15,
-    "cookTime": 0,
-    "tips": "Piškóty namáčaj iba krátko a kakao preosej až pred servírovaním. Krém musí byť hladký ešte pred vrstvením.",
-    "variations": "Espresso môžeš nahradiť bezkofeínovou kávou; výživové hodnoty zostanú takmer rovnaké.",
-    "storage": "Uchovávaj zakryté v chladničke a spotrebuj do 24 hodín. Kakao pridaj až tesne pred podávaním."
+    }
   }
 ]
