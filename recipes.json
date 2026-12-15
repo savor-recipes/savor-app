@@ -71234,7 +71234,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "",
+    "img": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "desc": "Kakaová tyčinka s arašidovým maslom, jemne slaným dozvukom a kúskami horkej čokolády.",
     "ingredients": [
       [
@@ -71294,12 +71294,12 @@
     "portionGrams": 33.3,
     "batchWeight": 166.3,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
-    "photo": "",
-    "photoUrl": "",
+    "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
+    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "photoSourceUrl": "",
-    "photoLicense": "",
+    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
     "photoLicenseUrl": "",
-    "photoStatus": "Fotografia odstránená – pôvodná fotografia nezodpovedala receptu. Čaká na skutočnú fotografiu konkrétnej proteínovej tyčinky.",
+    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
     "nutritionExtras": {
       "fiber": 1.6,
       "sugars": 4.6,
@@ -71361,7 +71361,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "",
+    "img": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "desc": "Vanilkovo-krémový základ s kúskami kakaových sušienok a bielou čokoládou.",
     "ingredients": [
       [
@@ -71421,12 +71421,12 @@
     "portionGrams": 31.9,
     "batchWeight": 159.3,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
-    "photo": "",
-    "photoUrl": "",
+    "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
+    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "photoSourceUrl": "",
-    "photoLicense": "",
+    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
     "photoLicenseUrl": "",
-    "photoStatus": "Fotografia odstránená – pôvodná fotografia nezodpovedala receptu. Čaká na skutočnú fotografiu konkrétnej proteínovej tyčinky.",
+    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
     "nutritionExtras": {
       "fiber": 1.3,
       "sugars": 5.6,
@@ -71488,7 +71488,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "",
+    "img": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "desc": "Karamelová tyčinka s kúskami praclíkov a jemnými kryštálikmi soli.",
     "ingredients": [
       [
@@ -71548,12 +71548,12 @@
     "portionGrams": 31.7,
     "batchWeight": 158.7,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
-    "photo": "",
-    "photoUrl": "",
+    "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
+    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "photoSourceUrl": "",
-    "photoLicense": "",
+    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
     "photoLicenseUrl": "",
-    "photoStatus": "Fotografia odstránená – pôvodná fotografia nezodpovedala receptu. Čaká na skutočnú fotografiu konkrétnej proteínovej tyčinky.",
+    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
     "nutritionExtras": {
       "fiber": 1.3,
       "sugars": 5.5,
@@ -71615,7 +71615,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "",
+    "img": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "desc": "Hrejivá chuť banánového chlebíka so škoricou a vlašskými orechmi.",
     "ingredients": [
       [
@@ -71675,12 +71675,12 @@
     "portionGrams": 31,
     "batchWeight": 155.1,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
-    "photo": "",
-    "photoUrl": "",
+    "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
+    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "photoSourceUrl": "",
-    "photoLicense": "",
+    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
     "photoLicenseUrl": "",
-    "photoStatus": "Fotografia odstránená – pôvodná fotografia nezodpovedala receptu. Čaká na skutočnú fotografiu konkrétnej proteínovej tyčinky.",
+    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
     "nutritionExtras": {
       "fiber": 1.6,
       "sugars": 4.9,
@@ -71742,7 +71742,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "",
+    "img": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "desc": "Výrazne kakaová tyčinka s kúskami horkej čokolády a espresso podtónom.",
     "ingredients": [
       [
@@ -71802,12 +71802,12 @@
     "portionGrams": 31.5,
     "batchWeight": 157.3,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
-    "photo": "",
-    "photoUrl": "",
+    "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
+    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "photoSourceUrl": "",
-    "photoLicense": "",
+    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
     "photoLicenseUrl": "",
-    "photoStatus": "Fotografia odstránená – pôvodná fotografia nezodpovedala receptu. Čaká na skutočnú fotografiu konkrétnej proteínovej tyčinky.",
+    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
     "nutritionExtras": {
       "fiber": 1.4,
       "sugars": 4.6,
@@ -71869,7 +71869,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "",
+    "img": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "desc": "Malinová tyčinka s kúskami bielej čokolády a citrónovou vôňou.",
     "ingredients": [
       [
@@ -71929,12 +71929,12 @@
     "portionGrams": 31.3,
     "batchWeight": 156.3,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
-    "photo": "",
-    "photoUrl": "",
+    "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
+    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "photoSourceUrl": "",
-    "photoLicense": "",
+    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
     "photoLicenseUrl": "",
-    "photoStatus": "Fotografia odstránená – pôvodná fotografia nezodpovedala receptu. Čaká na skutočnú fotografiu konkrétnej proteínovej tyčinky.",
+    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
     "nutritionExtras": {
       "fiber": 1.6,
       "sugars": 5.9,
@@ -71996,7 +71996,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "",
+    "img": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "desc": "Škoricová tyčinka s hrozienkami a tenkou vanilkovou krémovou linkou.",
     "ingredients": [
       [
@@ -72056,12 +72056,12 @@
     "portionGrams": 31.9,
     "batchWeight": 159.5,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
-    "photo": "",
-    "photoUrl": "",
+    "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
+    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "photoSourceUrl": "",
-    "photoLicense": "",
+    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
     "photoLicenseUrl": "",
-    "photoStatus": "Fotografia odstránená – pôvodná fotografia nezodpovedala receptu. Čaká na skutočnú fotografiu konkrétnej proteínovej tyčinky.",
+    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
     "nutritionExtras": {
       "fiber": 1.4,
       "sugars": 5,
@@ -72123,7 +72123,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "",
+    "img": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "desc": "Kokosovo-mandľová tyčinka s jemnou orieškovou chuťou a chrumkavými mandľami.",
     "ingredients": [
       [
@@ -72183,12 +72183,12 @@
     "portionGrams": 32.5,
     "batchWeight": 162.3,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
-    "photo": "",
-    "photoUrl": "",
+    "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
+    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "photoSourceUrl": "",
-    "photoLicense": "",
+    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
     "photoLicenseUrl": "",
-    "photoStatus": "Fotografia odstránená – pôvodná fotografia nezodpovedala receptu. Čaká na skutočnú fotografiu konkrétnej proteínovej tyčinky.",
+    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
     "nutritionExtras": {
       "fiber": 1.9,
       "sugars": 4.2,
@@ -72250,7 +72250,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "",
+    "img": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "desc": "Svieža citrónová tyčinka s krémovou cheesecake chuťou a sušienkovou vrstvou.",
     "ingredients": [
       [
@@ -72314,12 +72314,12 @@
     "portionGrams": 33.3,
     "batchWeight": 166.3,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
-    "photo": "",
-    "photoUrl": "",
+    "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
+    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "photoSourceUrl": "",
-    "photoLicense": "",
+    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
     "photoLicenseUrl": "",
-    "photoStatus": "Fotografia odstránená – pôvodná fotografia nezodpovedala receptu. Čaká na skutočnú fotografiu konkrétnej proteínovej tyčinky.",
+    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
     "nutritionExtras": {
       "fiber": 1.4,
       "sugars": 4.4,
@@ -72381,7 +72381,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "",
+    "img": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "desc": "Pistáciová tyčinka s bielou čokoládou a chrumkavými pistáciami; recept má obmedzené množstvo jogurtu, aby sa hmota neroztekala.",
     "ingredients": [
       [
@@ -72441,12 +72441,12 @@
     "portionGrams": 32.1,
     "batchWeight": 160.3,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
-    "photo": "",
-    "photoUrl": "",
+    "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
+    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "photoSourceUrl": "",
-    "photoLicense": "",
+    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
     "photoLicenseUrl": "",
-    "photoStatus": "Fotografia odstránená – pôvodná fotografia nezodpovedala receptu. Čaká na skutočnú fotografiu konkrétnej proteínovej tyčinky.",
+    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
     "nutritionExtras": {
       "fiber": 1.6,
       "sugars": 5,
@@ -72508,7 +72508,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "",
+    "img": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "desc": "Jemne čajová matcha tyčinka s bielou čokoládou a kokosovým zakončením.",
     "ingredients": [
       [
@@ -72568,12 +72568,12 @@
     "portionGrams": 30.9,
     "batchWeight": 154.3,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
-    "photo": "",
-    "photoUrl": "",
+    "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
+    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "photoSourceUrl": "",
-    "photoLicense": "",
+    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
     "photoLicenseUrl": "",
-    "photoStatus": "Fotografia odstránená – pôvodná fotografia nezodpovedala receptu. Čaká na skutočnú fotografiu konkrétnej proteínovej tyčinky.",
+    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
     "nutritionExtras": {
       "fiber": 1.6,
       "sugars": 5.2,
@@ -72635,7 +72635,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "",
+    "img": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "desc": "Kávovo-kakaová tyčinka s krémovou vrstvou a jemným nádychom piškót.",
     "ingredients": [
       [
@@ -72699,12 +72699,12 @@
     "portionGrams": 33.3,
     "batchWeight": 166.3,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
-    "photo": "",
-    "photoUrl": "",
+    "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
+    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "photoSourceUrl": "",
-    "photoLicense": "",
+    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
     "photoLicenseUrl": "",
-    "photoStatus": "Fotografia odstránená – pôvodná fotografia nezodpovedala receptu. Čaká na skutočnú fotografiu konkrétnej proteínovej tyčinky.",
+    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
     "nutritionExtras": {
       "fiber": 1.2,
       "sugars": 4.6,
@@ -72766,7 +72766,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "",
+    "img": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "desc": "Čokoládovo-višňová tyčinka s výrazným kakaom a kúskami sušených višní.",
     "ingredients": [
       [
@@ -72826,12 +72826,12 @@
     "portionGrams": 32.1,
     "batchWeight": 160.3,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
-    "photo": "",
-    "photoUrl": "",
+    "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
+    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "photoSourceUrl": "",
-    "photoLicense": "",
+    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
     "photoLicenseUrl": "",
-    "photoStatus": "Fotografia odstránená – pôvodná fotografia nezodpovedala receptu. Čaká na skutočnú fotografiu konkrétnej proteínovej tyčinky.",
+    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
     "nutritionExtras": {
       "fiber": 1.6,
       "sugars": 5.6,
@@ -72893,7 +72893,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "",
+    "img": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "desc": "Korenená tyčinka s malým množstvom vytlačenej mrkvy, hrozienkami a vlašskými orechmi.",
     "ingredients": [
       [
@@ -72957,12 +72957,12 @@
     "portionGrams": 31.6,
     "batchWeight": 158.1,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
-    "photo": "",
-    "photoUrl": "",
+    "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
+    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "photoSourceUrl": "",
-    "photoLicense": "",
+    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
     "photoLicenseUrl": "",
-    "photoStatus": "Fotografia odstránená – pôvodná fotografia nezodpovedala receptu. Čaká na skutočnú fotografiu konkrétnej proteínovej tyčinky.",
+    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
     "nutritionExtras": {
       "fiber": 1.4,
       "sugars": 4.8,
@@ -73024,7 +73024,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "",
+    "img": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "desc": "Vanilková tyčinka s lyofilizovanými čučoriedkami a citrónovou kôrou.",
     "ingredients": [
       [
@@ -73084,12 +73084,12 @@
     "portionGrams": 30.5,
     "batchWeight": 152.3,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
-    "photo": "",
-    "photoUrl": "",
+    "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
+    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "photoSourceUrl": "",
-    "photoLicense": "",
+    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
     "photoLicenseUrl": "",
-    "photoStatus": "Fotografia odstránená – pôvodná fotografia nezodpovedala receptu. Čaká na skutočnú fotografiu konkrétnej proteínovej tyčinky.",
+    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
     "nutritionExtras": {
       "fiber": 1.6,
       "sugars": 5.5,
@@ -73151,7 +73151,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "",
+    "img": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "desc": "Jablkovo-škoricová tyčinka so sušeným jablkom, ovsenou mrveničkou a vlašskými orechmi.",
     "ingredients": [
       [
@@ -73215,12 +73215,12 @@
     "portionGrams": 31.8,
     "batchWeight": 159.1,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
-    "photo": "",
-    "photoUrl": "",
+    "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
+    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "photoSourceUrl": "",
-    "photoLicense": "",
+    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
     "photoLicenseUrl": "",
-    "photoStatus": "Fotografia odstránená – pôvodná fotografia nezodpovedala receptu. Čaká na skutočnú fotografiu konkrétnej proteínovej tyčinky.",
+    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
     "nutritionExtras": {
       "fiber": 1.7,
       "sugars": 5.2,
@@ -73282,7 +73282,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "",
+    "img": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "desc": "Horká čokoládová tyčinka s pomarančovou kôrou a jemnou kandizovanou chuťou.",
     "ingredients": [
       [
@@ -73346,12 +73346,12 @@
     "portionGrams": 31.5,
     "batchWeight": 157.3,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
-    "photo": "",
-    "photoUrl": "",
+    "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
+    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "photoSourceUrl": "",
-    "photoLicense": "",
+    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
     "photoLicenseUrl": "",
-    "photoStatus": "Fotografia odstránená – pôvodná fotografia nezodpovedala receptu. Čaká na skutočnú fotografiu konkrétnej proteínovej tyčinky.",
+    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
     "nutritionExtras": {
       "fiber": 1.4,
       "sugars": 5,
@@ -73413,7 +73413,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "",
+    "img": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "desc": "Jahodová tyčinka s krémovou cheesecake chuťou a kúskami bielej čokolády.",
     "ingredients": [
       [
@@ -73473,12 +73473,12 @@
     "portionGrams": 32.7,
     "batchWeight": 163.3,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
-    "photo": "",
-    "photoUrl": "",
+    "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
+    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "photoSourceUrl": "",
-    "photoLicense": "",
+    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
     "photoLicenseUrl": "",
-    "photoStatus": "Fotografia odstránená – pôvodná fotografia nezodpovedala receptu. Čaká na skutočnú fotografiu konkrétnej proteínovej tyčinky.",
+    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
     "nutritionExtras": {
       "fiber": 1.4,
       "sugars": 5.5,
@@ -73540,7 +73540,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "",
+    "img": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "desc": "Čokoládovo-oriešková tyčinka s lieskovcovým maslom, opečenými lieskovcami a kakaom.",
     "ingredients": [
       [
@@ -73604,12 +73604,12 @@
     "portionGrams": 33.5,
     "batchWeight": 167.3,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
-    "photo": "",
-    "photoUrl": "",
+    "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
+    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "photoSourceUrl": "",
-    "photoLicense": "",
+    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
     "photoLicenseUrl": "",
-    "photoStatus": "Fotografia odstránená – pôvodná fotografia nezodpovedala receptu. Čaká na skutočnú fotografiu konkrétnej proteínovej tyčinky.",
+    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
     "nutritionExtras": {
       "fiber": 1.8,
       "sugars": 4.4,
@@ -73671,7 +73671,7 @@
     "method": [
       "no-bake"
     ],
-    "img": "",
+    "img": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "desc": "Svieža citrónovo-malinová tyčinka s ovocnou kyslosťou a kúskami bielej čokolády.",
     "ingredients": [
       [
@@ -73735,12 +73735,12 @@
     "portionGrams": 31,
     "batchWeight": 154.8,
     "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
-    "photo": "",
-    "photoUrl": "",
+    "photo": "SAVOR – dočasná grafická zástupná ilustrácia, nie fotografia jedla.",
+    "photoUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22%23eee5da%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%22185%22%20width%3D%22380%22%20height%3D%22170%22%20rx%3D%2232%22%20fill%3D%22%23d8c5ae%22%20stroke%3D%22%23bca58b%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M250%20225h300M250%20270h300M250%20315h300%22%20stroke%3D%22%23c4ad93%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22430%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%20letter-spacing%3D%225%22%20fill%3D%22%2377695d%22%3EFOTOGRAFIA%20SA%20PRIPRAVUJE%3C%2Ftext%3E%3C%2Fsvg%3E",
     "photoSourceUrl": "",
-    "photoLicense": "",
+    "photoLicense": "Vlastná grafická zástupná ilustrácia SAVOR.",
     "photoLicenseUrl": "",
-    "photoStatus": "Fotografia odstránená – pôvodná fotografia nezodpovedala receptu. Čaká na skutočnú fotografiu konkrétnej proteínovej tyčinky.",
+    "photoStatus": "Dočasná grafická zástupná ilustrácia. Skutočná fotografia konkrétnej príchute ešte nie je dostupná.",
     "nutritionExtras": {
       "fiber": 1.6,
       "sugars": 5.2,
