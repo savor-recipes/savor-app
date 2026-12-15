@@ -73805,5 +73805,630 @@ window.SAVOR_RECIPE_DATA =
     "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
     "isProteinBar": true,
     "photoSource": "sproutliving.com"
+  },
+  {
+    "id": "strawberry-cheesecake-cloud-cup",
+    "name": "Strawberry cheesecake cloud cup",
+    "kcal": 269,
+    "p": 45.5,
+    "c": 17.3,
+    "f": 1.9,
+    "time": 15,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Dessert",
+      "High Protein",
+      "Single Serve"
+    ],
+    "course": "Dessert",
+    "method": [
+      "no-bake"
+    ],
+    "isSingleServe": true,
+    "isMealPrep": false,
+    "img": "https://images.pexels.com/photos/27525473/pexels-photo-27525473/free-photo-of-a-dessert-with-a-red-and-white-striped-top.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Nadýchaný jahodový cheesecake krém s kúskami čerstvých jahôd v pohári.",
+    "ingredients": [
+      [
+        "Skyr biely 0 %",
+        "200 g"
+      ],
+      [
+        "Vanilkový whey proteín",
+        "20 g"
+      ],
+      [
+        "Čerstvé jahody",
+        "100 g"
+      ],
+      [
+        "Pasterizovaný vaječný bielok",
+        "30 g"
+      ],
+      [
+        "Prášková želatína",
+        "5 g"
+      ],
+      [
+        "Studená voda na napučanie želatíny",
+        "25 ml"
+      ],
+      [
+        "Citrónová šťava",
+        "5 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "1 malá štipka"
+      ]
+    ],
+    "steps": [
+      "Želatínu rovnomerne nasyp na 25 ml studenej vody a nechaj 5–10 minút napučať.",
+      "Jahody umy, osuší a odstráň stopky. Polovicu nakrájaj na malé kúsky; druhú polovicu roztlač s citrónovou šťavou a sladidlom na pyré.",
+      "Skyr premiešaj s whey proteínom, vanilkou a sladidlom do hladkého krému.",
+      "Pasterizovaný bielok daj do čistej kovovej misky nad vodný kúpeľ. Za stáleho šľahania ho zohrej na 71 °C; potom ho odstav a vyšľahaj do pevnej lesklej peny. Nepoužívaj surový nepasterizovaný bielok.",
+      "Napučanú želatínu jemne rozpusti; nesmie vrieť. Do nej vmiešaj lyžicu skyr krému a potom ju tenkým prúdom vmiešaj do zvyšku krému.",
+      "Bielkovú penu zapracuj do krému na 2–3 razy jemnými pohybmi stierkou. Nakoniec zľahka vmiešaj kúsky jahôd.",
+      "Do pohára navrstvi jahodové pyré a cheesecake krém. Zakry a nechaj chladiť aspoň 2–3 hodiny."
+    ],
+    "source": "SAVOR – vlastná vysokoproteínová adaptácia; výživové hodnoty orientačne vypočítané zo všetkých uvedených surovín.",
+    "sourceUrl": "",
+    "photo": "Cansu Hangül / Pexels – jahodová mousse v pohári.",
+    "photoUrl": "https://images.pexels.com/photos/27525473/pexels-photo-27525473/free-photo-of-a-dessert-with-a-red-and-white-striped-top.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/a-dessert-with-a-red-and-white-striped-top-27525473/",
+    "photoLicense": "Pexels License – free use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Fotografia Pexels tematicky zodpovedá dezertu; fotografia je vizuálna referencia, nie záber tejto presnej receptúry.",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 360,
+    "batchWeight": 360,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt surovín; konkrétne značky skyru, cottage a proteínu môžu hodnoty zmeniť.",
+    "nutritionExtras": {
+      "fiber": 1.8,
+      "sugars": 13.5,
+      "saturatedFat": 0.6,
+      "salt": 0.25,
+      "per100g": {
+        "kcal": 74.7,
+        "p": 12.6,
+        "c": 4.8,
+        "f": 0.5,
+        "fiber": 0.5,
+        "sugars": 3.8,
+        "saturatedFat": 0.2,
+        "salt": 0.07
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet odhadovaných nutričných hodnôt všetkých surovín; hodnoty sa líšia podľa značiek.",
+      "reviewFlags": [
+        "Pred praktickým testom overiť výslednú konzistenciu a hodnoty podľa konkrétnych etikiet."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; podľa použitého proteínu a čokolády skontroluj alergény na obale."
+    },
+    "about": "Nadýchaný jahodový cheesecake krém s kúskami čerstvých jahôd v pohári.",
+    "difficulty": "Jednoduché",
+    "prepTime": 15,
+    "cookTime": 0,
+    "tips": "Bielok musí byť pasterizovaný a pri príprave zohriaty na 71 °C. Želatínu nevar.",
+    "variations": "Jahody môžeš nahradiť malinami alebo čučoriedkami, ale prepočet treba upraviť.",
+    "storage": "Uchovávaj prikryté v chladničke a spotrebuj do 24 hodín.",
+    "testStatus": "untested",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "raspberry-lemon-cheesecake-cup",
+    "name": "Raspberry lemon cheesecake cup",
+    "kcal": 293,
+    "p": 41.1,
+    "c": 23.1,
+    "f": 4.7,
+    "time": 15,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Dessert",
+      "High Protein",
+      "Single Serve"
+    ],
+    "course": "Dessert",
+    "method": [
+      "no-bake"
+    ],
+    "isSingleServe": true,
+    "isMealPrep": false,
+    "img": "https://images.pexels.com/photos/26341203/pexels-photo-26341203/free-photo-of-fruit-dessert-in-a-glass-jar-on-a-white-tray.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Svieži citrónový cheesecake krém s malinovým rozvarom a jemnou sušienkovou vrstvou.",
+    "ingredients": [
+      [
+        "Skyr biely 0 %",
+        "180 g"
+      ],
+      [
+        "Cottage cheese light",
+        "100 g"
+      ],
+      [
+        "Vanilkový whey proteín",
+        "10 g"
+      ],
+      [
+        "Maliny",
+        "70 g"
+      ],
+      [
+        "Maslová sušienka",
+        "5 g"
+      ],
+      [
+        "Citrónová šťava",
+        "8 g"
+      ],
+      [
+        "Jemne nastrúhaná citrónová kôra",
+        "podľa chuti"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Cottage cheese rozmixuj samostatne do úplne hladkej konzistencie.",
+      "Pridaj skyr, whey proteín, citrónovú šťavu, citrónovú kôru, vanilku a sladidlo. Premiešaj do hladkého krému.",
+      "Maliny daj do malého kastrólika s 1–2 čajovými lyžičkami vody. Zahrievaj 2–3 minúty, kým pustia šťavu. Nechaj vychladnúť.",
+      "Sušienku rozdrv na jemnú posýpku. Daj ju na dno pohára, pridaj polovicu krému, malinovú vrstvu a zvyšok krému.",
+      "Navrch rozlož zvyšné maliny a trochu citrónovej kôry. Chlaď aspoň 60 minút."
+    ],
+    "source": "SAVOR – vlastná vysokoproteínová adaptácia; výživové hodnoty orientačne vypočítané zo všetkých uvedených surovín.",
+    "sourceUrl": "",
+    "photo": "Ali Dashti / Pexels – vrstvený malinový cheesecake dezert v pohári.",
+    "photoUrl": "https://images.pexels.com/photos/26341203/pexels-photo-26341203/free-photo-of-fruit-dessert-in-a-glass-jar-on-a-white-tray.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/fruit-dessert-in-a-glass-jar-on-a-white-tray-26341203/",
+    "photoLicense": "Pexels License – free use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Fotografia Pexels tematicky zodpovedá dezertu; fotografia je vizuálna referencia, nie záber tejto presnej receptúry.",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 378,
+    "batchWeight": 378,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt surovín; konkrétne značky skyru, cottage a proteínu môžu hodnoty zmeniť.",
+    "nutritionExtras": {
+      "fiber": 5,
+      "sugars": 14.5,
+      "saturatedFat": 2.1,
+      "salt": 0.55,
+      "per100g": {
+        "kcal": 77.5,
+        "p": 10.9,
+        "c": 6.1,
+        "f": 1.2,
+        "fiber": 1.3,
+        "sugars": 3.8,
+        "saturatedFat": 0.6,
+        "salt": 0.15
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet odhadovaných nutričných hodnôt všetkých surovín; hodnoty sa líšia podľa značiek.",
+      "reviewFlags": [
+        "Pred praktickým testom overiť výslednú konzistenciu a hodnoty podľa konkrétnych etikiet."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; podľa použitého proteínu a čokolády skontroluj alergény na obale."
+    },
+    "about": "Svieži citrónový cheesecake krém s malinovým rozvarom a jemnou sušienkovou vrstvou.",
+    "difficulty": "Jednoduché",
+    "prepTime": 15,
+    "cookTime": 3,
+    "tips": "Cottage najprv rozmixuj samostatne, inak môžu v kréme zostať zrnká. Malinový rozvar nechaj pred vrstvením vychladnúť.",
+    "variations": "Pre výraznejšiu citrónovú chuť pridaj viac kôry, nie veľa šťavy.",
+    "storage": "V uzavretom pohári v chladničke do 24 hodín.",
+    "testStatus": "untested",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "black-forest-cheesecake-cup",
+    "name": "Black Forest cheesecake cup",
+    "kcal": 288,
+    "p": 37.1,
+    "c": 25.3,
+    "f": 4.8,
+    "time": 15,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Dessert",
+      "High Protein",
+      "Single Serve"
+    ],
+    "course": "Dessert",
+    "method": [
+      "no-bake"
+    ],
+    "isSingleServe": true,
+    "isMealPrep": false,
+    "img": "https://images.pexels.com/photos/29487464/pexels-photo-29487464/free-photo-of-delicious-black-forest-cake-with-cherries.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Čokoládový cheesecake krém s višňami a hoblinkami horkej čokolády v štýle Black Forest.",
+    "ingredients": [
+      [
+        "Skyr biely 0 %",
+        "180 g"
+      ],
+      [
+        "Čokoládový whey proteín",
+        "20 g"
+      ],
+      [
+        "Odkôstkované višne alebo čerešne",
+        "80 g"
+      ],
+      [
+        "Nesladené kakao",
+        "5 g"
+      ],
+      [
+        "Horká čokoláda",
+        "5 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 g"
+      ],
+      [
+        "Voda",
+        "10–20 ml podľa potreby"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "1 malá štipka"
+      ]
+    ],
+    "steps": [
+      "Višne prekroj na polovice. Daj ich do kastrólika s citrónovou šťavou a trochou sladidla.",
+      "Zahrievaj 3–4 minúty, kým ovocie zmäkne a pustí šťavu. Nechaj úplne vychladnúť.",
+      "Skyr zmiešaj s čokoládovým proteínom, kakaom, vanilkou, sladidlom a štipkou soli. Ak je krém príliš hustý, pridaj 10 ml vody.",
+      "Horkú čokoládu nasekaj najemno. Väčšinu vmiešaj do krému, trochu odlož na vrch.",
+      "Do pohára navrstvi polovicu čokoládového krému, višne, zvyšný krém a čokoládové hoblinky. Chlaď aspoň 60 minút."
+    ],
+    "source": "SAVOR – vlastná vysokoproteínová adaptácia; výživové hodnoty orientačne vypočítané zo všetkých uvedených surovín.",
+    "sourceUrl": "",
+    "photo": "Janine Speidel / Pexels – čokoládový Black Forest dezert s višňami a krémom.",
+    "photoUrl": "https://images.pexels.com/photos/29487464/pexels-photo-29487464/free-photo-of-delicious-black-forest-cake-with-cherries.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/delicious-black-forest-cake-with-cherries-29487464/",
+    "photoLicense": "Pexels License – free use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Fotografia Pexels tematicky zodpovedá dezertu; fotografia je vizuálna referencia, nie záber tejto presnej receptúry.",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 290,
+    "batchWeight": 290,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt surovín; konkrétne značky skyru, cottage a proteínu môžu hodnoty zmeniť.",
+    "nutritionExtras": {
+      "fiber": 4.2,
+      "sugars": 18.2,
+      "saturatedFat": 2.6,
+      "salt": 0.25,
+      "per100g": {
+        "kcal": 99.3,
+        "p": 12.8,
+        "c": 8.7,
+        "f": 1.7,
+        "fiber": 1.4,
+        "sugars": 6.3,
+        "saturatedFat": 0.9,
+        "salt": 0.09
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet odhadovaných nutričných hodnôt všetkých surovín; hodnoty sa líšia podľa značiek.",
+      "reviewFlags": [
+        "Pred praktickým testom overiť výslednú konzistenciu a hodnoty podľa konkrétnych etikiet."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; podľa použitého proteínu a čokolády skontroluj alergény na obale."
+    },
+    "about": "Čokoládový cheesecake krém s višňami a hoblinkami horkej čokolády v štýle Black Forest.",
+    "difficulty": "Jednoduché",
+    "prepTime": 12,
+    "cookTime": 3,
+    "tips": "Použi odkôstkované višne bez pridaného cukru; pri konzervovaných ich dôkladne odkvapkaj.",
+    "variations": "Mrazené višne môžeš použiť priamo po krátkom povarení; pred vrstvením ich nechaj vychladnúť.",
+    "storage": "Uchovávaj prikryté v chladničke do 24 hodín.",
+    "testStatus": "untested",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "chocolate-orange-cheesecake-cup",
+    "name": "Chocolate orange cheesecake cup",
+    "kcal": 286,
+    "p": 37.9,
+    "c": 18.3,
+    "f": 6.5,
+    "time": 10,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Dessert",
+      "High Protein",
+      "Single Serve"
+    ],
+    "course": "Dessert",
+    "method": [
+      "no-bake"
+    ],
+    "isSingleServe": true,
+    "isMealPrep": false,
+    "img": "https://images.pexels.com/photos/29849798/pexels-photo-29849798/free-photo-of-delicious-chocolate-orange-mousse-dessert.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Hustý čokoládový cheesecake krém s kúskami čerstvého pomaranča, pomarančovou kôrou a hoblinkami horkej čokolády.",
+    "ingredients": [
+      [
+        "Skyr biely 0 %",
+        "180 g"
+      ],
+      [
+        "Čokoládový whey proteín",
+        "20 g"
+      ],
+      [
+        "Light cream cheese",
+        "20 g"
+      ],
+      [
+        "Nesladené kakao",
+        "5 g"
+      ],
+      [
+        "Pomaranč bez šupiek a bielej časti",
+        "50 g"
+      ],
+      [
+        "Horká čokoláda",
+        "4 g"
+      ],
+      [
+        "Jemne nastrúhaná pomarančová kôra",
+        "podľa chuti"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "1 malá štipka"
+      ]
+    ],
+    "steps": [
+      "Skyr premiešaj s light cream cheese do hladkého základu.",
+      "Pridaj čokoládový proteín, kakao, vanilku, sladidlo a štipku soli. Miešaj, kým nezmiznú hrudky.",
+      "Pomaranč zbav šupky aj bielej časti a nakrájaj na malé kúsky. Ak pustil veľa šťavy, nechaj ho krátko odkvapkať.",
+      "Do krému vmiešaj trochu pomarančovej kôry. Polovicu krému daj do pohára, pridaj pomaranč a zakry zvyšným krémom.",
+      "Horkú čokoládu nastrúhaj navrch. Chlaď 1–2 hodiny."
+    ],
+    "source": "SAVOR – vlastná vysokoproteínová adaptácia; výživové hodnoty orientačne vypočítané zo všetkých uvedených surovín.",
+    "sourceUrl": "",
+    "photo": "Sara Free / Pexels – čokoládovo-pomarančový mousse dezert s citrusom a čokoládou.",
+    "photoUrl": "https://images.pexels.com/photos/29849798/pexels-photo-29849798/free-photo-of-delicious-chocolate-orange-mousse-dessert.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/delicious-chocolate-orange-mousse-dessert-29849798/",
+    "photoLicense": "Pexels License – free use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Fotografia Pexels tematicky zodpovedá dezertu; fotografia je vizuálna referencia, nie záber tejto presnej receptúry.",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 279,
+    "batchWeight": 279,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt surovín; konkrétne značky skyru, cottage a proteínu môžu hodnoty zmeniť.",
+    "nutritionExtras": {
+      "fiber": 3.1,
+      "sugars": 11.2,
+      "saturatedFat": 3.4,
+      "salt": 0.35,
+      "per100g": {
+        "kcal": 102.5,
+        "p": 13.6,
+        "c": 6.6,
+        "f": 2.3,
+        "fiber": 1.1,
+        "sugars": 4,
+        "saturatedFat": 1.2,
+        "salt": 0.13
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet odhadovaných nutričných hodnôt všetkých surovín; hodnoty sa líšia podľa značiek.",
+      "reviewFlags": [
+        "Pred praktickým testom overiť výslednú konzistenciu a hodnoty podľa konkrétnych etikiet."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; podľa použitého proteínu a čokolády skontroluj alergény na obale."
+    },
+    "about": "Hustý čokoládový cheesecake krém s kúskami čerstvého pomaranča, pomarančovou kôrou a hoblinkami horkej čokolády.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "tips": "Použi iba jemnú oranžovú časť kôry; biela časť je horká. Pomarančové kúsky pred vrstvením osušíš papierovou utierkou.",
+    "variations": "Namiesto pomaranča môžeš použiť mandarínku; makrá sa mierne zmenia.",
+    "storage": "Uchovávaj prikryté v chladničke a spotrebuj do 24 hodín.",
+    "testStatus": "untested",
+    "tryOnly": false,
+    "isPublic": true
+  },
+  {
+    "id": "protein-chocolate-lava-cake",
+    "name": "Chocolate lava cake – protein",
+    "kcal": 287,
+    "p": 38.9,
+    "c": 20.2,
+    "f": 5.1,
+    "time": 20,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Dessert",
+      "High Protein",
+      "Single Serve"
+    ],
+    "course": "Dessert",
+    "method": [
+      "oven"
+    ],
+    "isSingleServe": true,
+    "isMealPrep": false,
+    "img": "https://images.pexels.com/photos/36183209/pexels-photo-36183209/free-photo-of-delicious-molten-chocolate-lava-cake-on-plate.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Teplý proteínový čokoládový koláčik s mäkkým tekutým čokoládovým stredom.",
+    "ingredients": [
+      [
+        "Skyr biely 0 %",
+        "100 g"
+      ],
+      [
+        "Čokoládový whey proteín",
+        "25 g"
+      ],
+      [
+        "Pasterizovaný vaječný bielok",
+        "50 g"
+      ],
+      [
+        "Hladká múka",
+        "15 g"
+      ],
+      [
+        "Nesladené kakao",
+        "8 g"
+      ],
+      [
+        "Horká čokoláda",
+        "5 g"
+      ],
+      [
+        "Kypriaci prášok",
+        "2 g"
+      ],
+      [
+        "Voda alebo nesladený mandľový nápoj",
+        "15–25 ml"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "1 malá štipka"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C, horný a dolný ohrev. Priprav malú keramickú formičku s objemom približne 180–200 ml a použi nepriľnavú formičku alebo papier na pečenie; olej sa nepridáva.",
+      "Skyr a pasterizovaný bielok premiešaj metličkou dohladka.",
+      "V druhej miske zmiešaj whey proteín, múku, kakao, kypriaci prášok, sladidlo a soľ.",
+      "Suchú zmes postupne vmiešaj do skyr zmesi. Pridaj 15 ml vody alebo mandľového nápoja; ak je cesto príliš husté, pridaj zvyšok po 5 ml. Má byť husté, ale liate.",
+      "Do formičky nalej polovicu cesta, do stredu vlož 5 g nasekanej horkej čokolády a zakry zvyšným cestom.",
+      "Peč približne 8–11 minút. Okraje majú byť pevné, stred mäkký a pri jemnom pohybe formou sa má ešte mierne chvieť. Začni kontrolovať po 8 minútach.",
+      "Po vytiahnutí nechaj 1–2 minúty postáť a podávaj hneď."
+    ],
+    "source": "SAVOR – vlastná vysokoproteínová adaptácia; výživové hodnoty orientačne vypočítané zo všetkých uvedených surovín.",
+    "sourceUrl": "",
+    "photo": "Valeria Boltneva / Pexels – čokoládový lava cake s tekutým stredom.",
+    "photoUrl": "https://images.pexels.com/photos/36183209/pexels-photo-36183209/free-photo-of-delicious-molten-chocolate-lava-cake-on-plate.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/delicious-molten-chocolate-lava-cake-on-plate-36183209/",
+    "photoLicense": "Pexels License – free use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Fotografia Pexels tematicky zodpovedá dezertu; fotografia je vizuálna referencia, nie záber tejto presnej receptúry.",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 203,
+    "batchWeight": 203,
+    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt surovín; konkrétne značky skyru, cottage a proteínu môžu hodnoty zmeniť.",
+    "nutritionExtras": {
+      "fiber": 3,
+      "sugars": 5.8,
+      "saturatedFat": 2.9,
+      "salt": 0.45,
+      "per100g": {
+        "kcal": 141.4,
+        "p": 19.2,
+        "c": 10,
+        "f": 2.5,
+        "fiber": 1.5,
+        "sugars": 2.9,
+        "saturatedFat": 1.4,
+        "salt": 0.22
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet odhadovaných nutričných hodnôt všetkých surovín; hodnoty sa líšia podľa značiek.",
+      "reviewFlags": [
+        "Pred praktickým testom overiť výslednú konzistenciu a hodnoty podľa konkrétnych etikiet."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; podľa použitého proteínu a čokolády skontroluj alergény na obale."
+    },
+    "about": "Teplý proteínový čokoládový koláčik s mäkkým tekutým čokoládovým stredom.",
+    "difficulty": "Jednoduché",
+    "prepTime": 8,
+    "cookTime": 12,
+    "tips": "Čas závisí od priemeru a materiálu formičky. Pri prvom pečení kontroluj už po 8 minútach; prepečením vznikne skôr brownie než lava cake.",
+    "variations": "Nepoužívaj väčšiu formu bez úpravy času – tenká vrstva sa rýchlo prepečie.",
+    "storage": "Najlepšie je čerstvé. Zvyšok možno schladiť do 24 hodín, ale tekutý stred sa pri skladovaní stratí.",
+    "testStatus": "untested",
+    "tryOnly": false,
+    "isPublic": true
   }
 ];
