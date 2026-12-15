@@ -76831,5 +76831,491 @@
     "tips": "Šampiňóny najprv opeč samostatne, aby nepustili vodu do vajec. Passatu dávaj až na takmer hotovú omeletu, nie do surových vajec.",
     "variations": "Pre pikantnejšiu verziu pridaj štipku chilli. Pri zmene šunky alebo mozzarelly prepočítaj výživové hodnoty.",
     "storage": "Najlepšia čerstvá; zvyšok uchovaj v chladničke do 24 hodín a pred konzumáciou dôkladne prehrej."
+  },
+  {
+    "id": "strawberry-cheesecake-pancakes",
+    "name": "Strawberry Cheesecake Pancakes",
+    "kcal": 295,
+    "p": 39.4,
+    "c": 25.8,
+    "f": 4.4,
+    "time": 15,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "High Protein",
+      "Sweet"
+    ],
+    "course": "raňajky",
+    "img": "https://images.pexels.com/photos/41167451/pexels-photo-41167451.jpeg?cs=srgb&dl=pexels-udatommo-41167451.jpg&fm=jpg",
+    "desc": "Jemné proteínové lievance s krémovou cheesecake vrstvou zo skyru a light cream cheese, doplnené čerstvými jahodami.",
+    "ingredients": [
+      [
+        "Vaječné bielky",
+        "100 g"
+      ],
+      [
+        "Nízkotučný jemný tvaroh",
+        "80 g"
+      ],
+      [
+        "Ovsená múka",
+        "14 g"
+      ],
+      [
+        "Vanilkový srvátkový proteín",
+        "15 g"
+      ],
+      [
+        "Skyr natural",
+        "50 g"
+      ],
+      [
+        "Light cream cheese",
+        "10 g"
+      ],
+      [
+        "Jahody",
+        "60 g"
+      ],
+      [
+        "Olej na panvicu",
+        "1 g"
+      ],
+      [
+        "Kypriaci prášok",
+        "2 g"
+      ],
+      [
+        "Vanilka",
+        "1 ml"
+      ],
+      [
+        "Soľ",
+        "0,2 g"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Jahody umy, odstráň stopky, osuší a nakrájaj na malé kúsky. Odlož bokom.",
+      "V miske premiešaj vaječné bielky, tvaroh, ovsenú múku, proteín, kypriaci prášok, vanilku, sladidlo a soľ. Krátko rozmixuj do hladkého hustejšieho cesta a nechaj 3 minúty postáť.",
+      "Nepriľnavú panvicu rozohrej na nízkom až stredne nízkom ohni. Rozotri po nej presne 1 g oleja, ideálne silikónovým štetcom.",
+      "Z cesta vytvor 3–4 malé lievance. Opekaj približne 2 minúty, kým okraje spevnejú a na povrchu sa objavia malé bublinky. Opatrne obráť a dopekaj ďalších 1–2 minúty. Ak rýchlo tmavnú, zníž teplotu.",
+      "Skyr premiešaj s cream cheese a vanilkou do hladkého cheesecake krému. Ochutnaj; ak treba, pridaj trochu sladidla.",
+      "Na tanier poukladaj lievance, navrstvi cheesecake krém a pridaj jahody. Podávaj ihneď."
+    ],
+    "source": "SAVOR – vlastný upravený recept",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": null,
+    "batchWeight": null,
+    "nutritionStatus": "odhad z uvedených gramáží a generických nutričných hodnôt; overiť podľa konkrétnych značiek",
+    "photo": "Ilustračná fotografia – jahodové palacinky s krémom; cheesecake vrstva na fotografii nie je totožná s receptom. Autor: Tomi Saputra · Pexels",
+    "photoUrl": "https://images.pexels.com/photos/41167451/pexels-photo-41167451.jpeg?cs=srgb&dl=pexels-udatommo-41167451.jpg&fm=jpg",
+    "photoSourceUrl": "https://www.pexels.com/photo/delicious-pancake-stack-with-strawberries-and-cream-41167451/",
+    "photoLicense": "Pexels License – Free to use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "illustrative",
+    "nutritionExtras": {
+      "fiber": 2.1,
+      "sugars": 7.8,
+      "saturatedFat": 1.2,
+      "salt": 0.6,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný odhad z generických nutričných hodnôt; konkrétne značky môžu hodnoty zmeniť.",
+      "reviewFlags": [
+        "Pred označením za finálne overiť podľa etikiet použitých značiek a prakticky pripraviť."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": false,
+      "note": "Alergény a nutričné hodnoty over podľa etikiet konkrétnych výrobkov."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Jednoporcové proteínové lievance s jahodami a ľahkým cheesecake krémom.",
+    "difficulty": "ľahká",
+    "prepTime": 8,
+    "cookTime": 7,
+    "tips": "Cesto rob radšej na menšie lievance, ktoré sa ľahšie obracajú. Olej je započítaný v nutričných hodnotách.",
+    "variations": "Jahody môžeš vymeniť za maliny; množstvo udrž na 60 g.",
+    "storage": "Najlepšie čerstvé; krém a jahody skladuj oddelene v chladničke do 24 hodín."
+  },
+  {
+    "id": "carrot-cake-protein-overnight-oats",
+    "name": "Carrot Cake Protein Overnight Oats",
+    "kcal": 278,
+    "p": 34.5,
+    "c": 27.5,
+    "f": 4.1,
+    "time": 5,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "High Protein",
+      "Sweet",
+      "Meal Prep"
+    ],
+    "course": "raňajky",
+    "img": "https://images.pexels.com/photos/7752366/pexels-photo-7752366.jpeg?cs=srgb&dl=pexels-aboud17-7752366.jpg&fm=jpg",
+    "desc": "Krémové overnight oats s mrkvou, škoricou, zázvorom a jemným orechovým posypom v štýle carrot cake.",
+    "ingredients": [
+      [
+        "Ovsené vločky",
+        "15 g"
+      ],
+      [
+        "Skyr natural",
+        "170 g"
+      ],
+      [
+        "Vanilkový srvátkový proteín",
+        "15 g"
+      ],
+      [
+        "Mrkva, najemno nastrúhaná",
+        "40 g"
+      ],
+      [
+        "Polotučné mlieko",
+        "30 ml"
+      ],
+      [
+        "Vlašské orechy",
+        "2 g"
+      ],
+      [
+        "Hrozienka",
+        "3 g"
+      ],
+      [
+        "Mletá škorica",
+        "1 g"
+      ],
+      [
+        "Mletý zázvor",
+        "0,2 g"
+      ],
+      [
+        "Mletý muškátový oriešok",
+        "0,1 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "1 ml"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "0,1 g"
+      ]
+    ],
+    "steps": [
+      "Mrkvu ošúp a nastrúhaj najemno. Vlašské orechy nasekaj na drobné kúsky.",
+      "V nádobe najprv rozmiešaj skyr, mlieko a proteín, aby v zmesi nezostali suché hrudky.",
+      "Pridaj vločky, mrkvu, hrozienka, škoricu, zázvor, muškátový oriešok, vanilku, štipku soli a sladidlo. Dôkladne premiešaj až ku dnu.",
+      "Skontroluj konzistenciu: zmes má byť hustá, ale všetky vločky musia byť zvlhčené. Ak je príliš tuhá, pridaj 5–10 ml vody alebo mlieka navyše; túto dodatočnú tekutinu treba započítať, ak má byť výpočet presný.",
+      "Nádobu uzavri a odlož do chladničky najmenej na 4 hodiny, ideálne cez noc.",
+      "Ráno premiešaj, ochutnaj a podľa potreby dolaď škoricu alebo sladkosť. Posyp nasekanými orechmi tesne pred podávaním."
+    ],
+    "source": "SAVOR – vlastný upravený recept",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": null,
+    "batchWeight": null,
+    "nutritionStatus": "odhad z uvedených gramáží a generických nutričných hodnôt; overiť podľa konkrétnych značiek",
+    "photo": "Ilustračná fotografia – ovsený pohár s ovocím; neobsahuje mrkvu ani carrot-cake posýpku. Autor: Abdullah · Pexels",
+    "photoUrl": "https://images.pexels.com/photos/7752366/pexels-photo-7752366.jpeg?cs=srgb&dl=pexels-aboud17-7752366.jpg&fm=jpg",
+    "photoSourceUrl": "https://www.pexels.com/photo/selective-focus-photo-of-a-glass-jar-with-oats-and-fruits-7752366/",
+    "photoLicense": "Pexels License – Free to use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "illustrative",
+    "nutritionExtras": {
+      "fiber": 3.7,
+      "sugars": 7.1,
+      "saturatedFat": 0.8,
+      "salt": 0.3,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný odhad z generických nutričných hodnôt; konkrétne značky môžu hodnoty zmeniť.",
+      "reviewFlags": [
+        "Pred označením za finálne overiť podľa etikiet použitých značiek a prakticky pripraviť."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": false,
+      "note": "Alergény a nutričné hodnoty over podľa etikiet konkrétnych výrobkov."
+    },
+    "isMealPrep": true,
+    "isSingleServe": true,
+    "about": "Jednoporcové overnight oats inšpirované chuťou mrkvového koláča.",
+    "difficulty": "veľmi ľahká",
+    "prepTime": 5,
+    "cookTime": 0,
+    "tips": "Orechy pridaj až ráno, aby si zachovali chrumkavosť. Ak použiješ sladený proteín, množstvo sladidla uprav podľa chuti.",
+    "variations": "Pre výraznejšiu chuť môžeš pridať 0,2 g kardamómu.",
+    "storage": "V uzavretej nádobe v chladničke do 24 hodín."
+  },
+  {
+    "id": "pumpkin-spice-protein-pancakes",
+    "name": "Pumpkin Spice Protein Pancakes",
+    "kcal": 293,
+    "p": 41,
+    "c": 24.5,
+    "f": 3.2,
+    "time": 15,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "High Protein",
+      "Sweet"
+    ],
+    "course": "raňajky",
+    "img": "https://images.pexels.com/photos/5377576/pexels-photo-5377576.jpeg?cs=srgb&dl=pexels-n-voitkevich-5377576.jpg&fm=jpg",
+    "desc": "Nadýchané tekvicové proteínové lievance s hrejivou zmesou škorice, zázvoru a muškátového orieška.",
+    "ingredients": [
+      [
+        "Vaječné bielky",
+        "120 g"
+      ],
+      [
+        "Skyr natural",
+        "120 g"
+      ],
+      [
+        "Ovsená múka",
+        "17 g"
+      ],
+      [
+        "Vanilkový srvátkový proteín",
+        "15 g"
+      ],
+      [
+        "Tekvicové pyré bez cukru",
+        "50 g"
+      ],
+      [
+        "Kypriaci prášok",
+        "2 g"
+      ],
+      [
+        "Mletá škorica",
+        "1 g"
+      ],
+      [
+        "Mletý zázvor",
+        "0,3 g"
+      ],
+      [
+        "Mletý muškátový oriešok",
+        "0,1 g"
+      ],
+      [
+        "Olej na panvicu",
+        "1 g"
+      ],
+      [
+        "Vanilka",
+        "1 ml"
+      ],
+      [
+        "Soľ",
+        "0,2 g"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "V miske premiešaj skyr, bielky, tekvicové pyré, proteín a vanilku.",
+      "V druhej miske spoj ovsenú múku, kypriaci prášok, škoricu, zázvor, muškátový oriešok a soľ. Suchú zmes vmiešaj do tekutej.",
+      "Cesto nechaj 3–4 minúty postáť. Má byť husté, ale stále pomaly stekavé z lyžice. Ak je príliš husté, pridaj 5 ml vody.",
+      "Nepriľnavú panvicu rozohrej na nízkom až stredne nízkom ohni a rozotri na nej 1 g oleja.",
+      "Vytvor 3–4 malé lievance. Opekaj 2–3 minúty, kým sa okraje spevnia a povrch začne bublať; obráť a dopekaj ďalšie 1–2 minúty. Tekvicové cesto sa ľahko pripaľuje, preto udržuj miernu teplotu.",
+      "Jeden lievanec rozlom na kontrolu: stred musí byť úplne prepečený, nie mokrý. Podávaj teplé."
+    ],
+    "source": "SAVOR – vlastný upravený recept",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": null,
+    "batchWeight": null,
+    "nutritionStatus": "odhad z uvedených gramáží a generických nutričných hodnôt; overiť podľa konkrétnych značiek",
+    "photo": "Ilustračná fotografia – jesenné palacinky a tekvicový nápoj; fotografia nezobrazuje presnú receptúru. Autor: Nataliya Vaitkevich · Pexels",
+    "photoUrl": "https://images.pexels.com/photos/5377576/pexels-photo-5377576.jpeg?cs=srgb&dl=pexels-n-voitkevich-5377576.jpg&fm=jpg",
+    "photoSourceUrl": "https://www.pexels.com/photo/ceramic-mug-beside-pancakes-5377576/",
+    "photoLicense": "Pexels License – Free to use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "illustrative",
+    "nutritionExtras": {
+      "fiber": 2.8,
+      "sugars": 4.5,
+      "saturatedFat": 0.9,
+      "salt": 0.6,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný odhad z generických nutričných hodnôt; konkrétne značky môžu hodnoty zmeniť.",
+      "reviewFlags": [
+        "Pred označením za finálne overiť podľa etikiet použitých značiek a prakticky pripraviť."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": false,
+      "note": "Alergény a nutričné hodnoty over podľa etikiet konkrétnych výrobkov."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Jednoporcové tekvicové proteínové lievance s domácim pumpkin spice korením.",
+    "difficulty": "ľahká",
+    "prepTime": 8,
+    "cookTime": 7,
+    "tips": "Použi čisté tekvicové pyré, nie sladenú tekvicovú náplň do koláča. Olej na opekanie je zahrnutý vo výpočte.",
+    "variations": "Na vrch sa hodí 20 g skyru navyše, ale jeho výživové hodnoty treba pripočítať.",
+    "storage": "V chladničke v uzavretej nádobe do 24 hodín; pred podávaním krátko zohrej."
+  },
+  {
+    "id": "spinach-chicken-crepes",
+    "name": "Spinach Chicken Crepes",
+    "kcal": 292,
+    "p": 40.5,
+    "c": 18.5,
+    "f": 5.1,
+    "time": 20,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "High Protein",
+      "Savory"
+    ],
+    "course": "raňajky",
+    "img": "https://images.pexels.com/photos/6824791/pexels-photo-6824791.jpeg?cs=srgb&dl=pexels-eva-bronzini-6824791.jpg&fm=jpg",
+    "desc": "Jemné zelené špenátové crêpes plnené kuracím mäsom, šampiňónmi a ľahkým cesnakovým krémom.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surová hmotnosť",
+        "80 g"
+      ],
+      [
+        "Vaječné bielky",
+        "100 g"
+      ],
+      [
+        "Ovsená múka",
+        "15 g"
+      ],
+      [
+        "Polotučné mlieko",
+        "30 ml"
+      ],
+      [
+        "Skyr natural",
+        "40 g"
+      ],
+      [
+        "Light cream cheese",
+        "10 g"
+      ],
+      [
+        "Čerstvý špenát",
+        "40 g"
+      ],
+      [
+        "Šampiňóny",
+        "50 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Olivový olej",
+        "1 g"
+      ],
+      [
+        "Soľ",
+        "0,5 g"
+      ],
+      [
+        "Čierne korenie",
+        "0,2 g"
+      ],
+      [
+        "Muškátový oriešok",
+        "0,1 g"
+      ],
+      [
+        "Sušený tymian",
+        "0,2 g"
+      ]
+    ],
+    "steps": [
+      "Kuracie prsia nakrájaj na malé kúsky. Osoľ ich približne polovicou soli a okoreň čiernym korením.",
+      "V mixéri rozmixuj bielky, ovsenú múku, mlieko, polovicu špenátu a štipku muškátového orieška na hladké zelené cesto. Nechaj 3 minúty odpočívať.",
+      "Šampiňóny nakrájaj na tenké plátky a cesnak nadrobno. Na nepriľnavej panvici rozohrej olej, pridaj kuracie mäso a opekaj 3–4 minúty za občasného premiešania.",
+      "Pridaj šampiňóny a restuj ďalšie 3–4 minúty. Vmiešaj cesnak, tymian a zvyšný špenát; zahrievaj, kým špenát zvädne a kuracie mäso je úplne prepečené. V strede najväčšieho kúsku má dosiahnuť aspoň 74 °C.",
+      "Stíš plameň. Skyr premiešaj s cream cheese, zvyšnou soľou a štipkou korenia. Vmiešaj do panvice až po odstavení z prudkého ohňa, aby sa krém nezrazil. Ochutnaj a podľa potreby dolaď korenie.",
+      "Čistú nepriľnavú panvicu rozohrej na stredne nízkej teplote. Nalej polovicu cesta a krúživým pohybom vytvor tenkú crêpe. Opekaj približne 1–2 minúty, kým povrch zaschne, potom obráť a dopekaj 30–45 sekúnd. Zopakuj so zvyškom cesta.",
+      "Crêpes naplň kuracou špenátovou zmesou a prelož alebo zroluj. Podávaj teplé."
+    ],
+    "source": "SAVOR – vlastný upravený recept",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": null,
+    "batchWeight": null,
+    "nutritionStatus": "odhad z uvedených gramáží a generických nutričných hodnôt; overiť podľa konkrétnych značiek",
+    "photo": "Fotografia zobrazuje zelené špenátové crêpe s kuracou náplňou a mandľami; mandle nie sú súčasťou receptu. Autorka: Eva Bronzini · Pexels",
+    "photoUrl": "https://images.pexels.com/photos/6824791/pexels-photo-6824791.jpeg?cs=srgb&dl=pexels-eva-bronzini-6824791.jpg&fm=jpg",
+    "photoSourceUrl": "https://www.pexels.com/photo/green-crepe-with-filling-on-a-black-plate-6824791/",
+    "photoLicense": "Pexels License – Free to use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "illustrative",
+    "nutritionExtras": {
+      "fiber": 2.9,
+      "sugars": 3.2,
+      "saturatedFat": 1.5,
+      "salt": 1.2,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný odhad z generických nutričných hodnôt; konkrétne značky môžu hodnoty zmeniť.",
+      "reviewFlags": [
+        "Pred označením za finálne overiť podľa etikiet použitých značiek a prakticky pripraviť."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": false,
+      "note": "Alergény a nutričné hodnoty over podľa etikiet konkrétnych výrobkov."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Jednoporcové slané špenátové crêpes s kuracím mäsom a krémovou hubovo-špenátovou náplňou.",
+    "difficulty": "stredná",
+    "prepTime": 10,
+    "cookTime": 10,
+    "tips": "Cesto musí byť hladké a skôr tekutejšie, aby sa dalo rozliať do tenkej vrstvy. Kuracie mäso váž v surovom stave; výživové hodnoty sú počítané zo surovej gramáže. Olej aj krémová náplň sú započítané.",
+    "variations": "Šampiňóny môžeš nahradiť rovnakým množstvom hlivy.",
+    "storage": "Náplň a crêpes skladuj oddelene v chladničke do 24 hodín; pred konzumáciou dôkladne prehrej."
   }
 ]
