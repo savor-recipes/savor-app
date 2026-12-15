@@ -71215,5 +71215,2553 @@
     "tips": "Matchu vždy preosej a dôkladne vmiešaj do celého tvarohového krému. Ryžový papier namáčaj len krátko a dezert podávaj čerstvý; pri dlhom skladovaní stráca ideálnu pružnosť.",
     "variations": "Pre výraznejšiu matcha chuť môžeš zvýšiť matchu na 2,5 g, no najprv ochutnaj, aby krém nezhorkol. Biela čokoláda je zámerne použitá len v malom množstve.",
     "storage": "Najlepšie čerstvé do 15–20 minút od prípravy. Neodporúča sa dlhé skladovanie ani mrazenie, pretože ryžový papier mení textúru."
+  },
+  {
+    "id": "protein-bar-chocolate-peanut-butter",
+    "name": "Chocolate Peanut Butter – domáce proteínové tyčinky",
+    "kcal": 108.1,
+    "p": 10,
+    "c": 10,
+    "f": 3.2,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "High Protein",
+      "Snack"
+    ],
+    "course": "snack",
+    "method": [
+      "no-bake"
+    ],
+    "img": "https://images.pexels.com/photos/4113293/pexels-photo-4113293.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "desc": "Kakaová tyčinka s arašidovým maslom, jemne slaným dozvukom a kúskami horkej čokolády.",
+    "ingredients": [
+      [
+        "GymBeam BeastPink Yum Yum Whey vanilková zmrzlina",
+        "45 g"
+      ],
+      [
+        "jemná ovsená múka",
+        "30 g"
+      ],
+      [
+        "sušené odtučnené mlieko",
+        "15 g"
+      ],
+      [
+        "Milko grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "med",
+        "10 g"
+      ],
+      [
+        "voda",
+        "3 g"
+      ],
+      [
+        "soľ",
+        "0.3 g"
+      ],
+      [
+        "nesladené kakao",
+        "5 g"
+      ],
+      [
+        "100 % arašidové maslo",
+        "15 g"
+      ],
+      [
+        "horká čokoláda 70 %",
+        "8 g"
+      ]
+    ],
+    "steps": [
+      "V miske dôkladne premiešaj whey, ovsenú múku a sušené odtučnené mlieko, aby nezostali hrudky.",
+      "V druhej miske vymiešaj Milko grécky jogurt 0 %, med, vodu a soľ na hustú hladkú zmes. Vlej ju k suchým surovinám.",
+      "Zapracuj nesladené kakao, 100 % arašidové maslo, horká čokoláda 70 %. Miešaj pevnou stierkou, kým vznikne hustá kompaktná hmota. Má držať tvar po stlačení; nesmie tiecť ani sa lepiť ako krém.",
+      "Nechaj zmes 8–10 minút zakrytú odpočívať, aby ovsená múka a vláknina vo whey naviazali vlhkosť. Potom ju krátko premies.",
+      "Hmotu vlož medzi dva papiere na pečenie a vytvaruj obdĺžnik s hrúbkou 1,5–2 cm. Okraje pevne pritlač a povrch uhlaď.",
+      "Zabaľ a chlaď najmenej 2 hodiny, ideálne 4 hodiny. Ostrým nožom nakrájaj na 5 rovnakých tyčiniek a každú odváž.",
+      "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
+    ],
+    "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
+    "sourceUrl": "https://www.pexels.com/photo/chocolate-bars-on-a-white-surface-4113293/",
+    "yieldCount": 5,
+    "yieldUnit": "tyčiniek",
+    "portionGrams": 33.3,
+    "batchWeight": 166.3,
+    "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
+    "photo": "alleksana · Pexels – ilustračná chuťová fotografia, nie fotografia hotovej SAVOR tyčinky.",
+    "photoUrl": "https://images.pexels.com/photos/4113293/pexels-photo-4113293.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "photoSourceUrl": "https://www.pexels.com/photo/chocolate-bars-on-a-white-surface-4113293/",
+    "photoLicense": "Pexels License – free use; photographer credited.",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Ilustračná fotografia chuťového profilu; hotová SAVOR tyčinka zatiaľ nebola odfotená.",
+    "nutritionExtras": {
+      "fiber": 1.6,
+      "sugars": 4.6,
+      "saturatedFat": 1.1,
+      "salt": 0.12,
+      "per100g": {
+        "fiber": 4.8,
+        "sugars": 13.8,
+        "saturatedFat": 3.4,
+        "salt": 0.5,
+        "kcal": 324.9,
+        "p": 30,
+        "c": 30,
+        "f": 9.7
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Whey podľa deklarácie GymBeam BeastPink Yum Yum Whey Vanilla Ice Cream (382 kcal, P 68 g, C 12 g, F 5 g/100 g); Milko grécky jogurt 0 % (57 kcal, P 10 g, C 3,5 g, F 0,3 g/100 g); ostatné suroviny podľa generických databázových hodnôt. Výsledok je orientačný.",
+      "reviewFlags": [
+        "NEOTESTOVANÉ: overiť tuhosť, lepivosť a krájateľnosť v praxi.",
+        "Ilustračná fotografia nie je fotografiou hotového receptu.",
+        "Pri dodatočnej vode sa mení hmotnosť a hodnoty na 100 g; energia dávky ostáva prakticky rovnaká."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; alergény sa môžu líšiť podľa použitých sušienok, čokolády a orechových masiel."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Kakaová tyčinka s arašidovým maslom, jemne slaným dozvukom a kúskami horkej čokolády.",
+    "difficulty": "Jednoduché",
+    "prepTime": 20,
+    "cookTime": 0,
+    "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
+    "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
+    "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
+    "isProteinBar": true
+  },
+  {
+    "id": "protein-bar-cookies-cream",
+    "name": "Cookies & Cream – domáce proteínové tyčinky",
+    "kcal": 98.8,
+    "p": 9.1,
+    "c": 11,
+    "f": 1.9,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "High Protein",
+      "Snack"
+    ],
+    "course": "snack",
+    "method": [
+      "no-bake"
+    ],
+    "img": "https://images.pexels.com/photos/5060291/pexels-photo-5060291.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "desc": "Vanilkovo-krémový základ s kúskami kakaových sušienok a bielou čokoládou.",
+    "ingredients": [
+      [
+        "GymBeam BeastPink Yum Yum Whey vanilková zmrzlina",
+        "45 g"
+      ],
+      [
+        "jemná ovsená múka",
+        "30 g"
+      ],
+      [
+        "sušené odtučnené mlieko",
+        "15 g"
+      ],
+      [
+        "Milko grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "med",
+        "10 g"
+      ],
+      [
+        "voda",
+        "3 g"
+      ],
+      [
+        "soľ",
+        "0.3 g"
+      ],
+      [
+        "kakaové sendvičové sušienky, rozdrvené",
+        "14 g"
+      ],
+      [
+        "biela čokoláda",
+        "6 g"
+      ],
+      [
+        "vanilkový extrakt",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "V miske dôkladne premiešaj whey, ovsenú múku a sušené odtučnené mlieko, aby nezostali hrudky.",
+      "V druhej miske vymiešaj Milko grécky jogurt 0 %, med, vodu a soľ na hustú hladkú zmes. Vlej ju k suchým surovinám.",
+      "Zapracuj kakaové sendvičové sušienky, rozdrvené, biela čokoláda, vanilkový extrakt. Miešaj pevnou stierkou, kým vznikne hustá kompaktná hmota. Má držať tvar po stlačení; nesmie tiecť ani sa lepiť ako krém.",
+      "Nechaj zmes 8–10 minút zakrytú odpočívať, aby ovsená múka a vláknina vo whey naviazali vlhkosť. Potom ju krátko premies.",
+      "Hmotu vlož medzi dva papiere na pečenie a vytvaruj obdĺžnik s hrúbkou 1,5–2 cm. Okraje pevne pritlač a povrch uhlaď.",
+      "Zabaľ a chlaď najmenej 2 hodiny, ideálne 4 hodiny. Ostrým nožom nakrájaj na 5 rovnakých tyčiniek a každú odváž.",
+      "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
+    ],
+    "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
+    "sourceUrl": "https://www.pexels.com/photo/close-up-of-a-dessert-and-a-glass-of-milk-5060291/",
+    "yieldCount": 5,
+    "yieldUnit": "tyčiniek",
+    "portionGrams": 31.9,
+    "batchWeight": 159.3,
+    "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
+    "photo": "ROMAN ODINTSOV · Pexels – ilustračná chuťová fotografia, nie fotografia hotovej SAVOR tyčinky.",
+    "photoUrl": "https://images.pexels.com/photos/5060291/pexels-photo-5060291.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "photoSourceUrl": "https://www.pexels.com/photo/close-up-of-a-dessert-and-a-glass-of-milk-5060291/",
+    "photoLicense": "Pexels License – free use; photographer credited.",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Ilustračná fotografia chuťového profilu; hotová SAVOR tyčinka zatiaľ nebola odfotená.",
+    "nutritionExtras": {
+      "fiber": 1.3,
+      "sugars": 5.6,
+      "saturatedFat": 0.8,
+      "salt": 0.24,
+      "per100g": {
+        "fiber": 4.1,
+        "sugars": 17.8,
+        "saturatedFat": 2.8,
+        "salt": 0.6,
+        "kcal": 310,
+        "p": 28.6,
+        "c": 34.8,
+        "f": 6.1
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Whey podľa deklarácie GymBeam BeastPink Yum Yum Whey Vanilla Ice Cream (382 kcal, P 68 g, C 12 g, F 5 g/100 g); Milko grécky jogurt 0 % (57 kcal, P 10 g, C 3,5 g, F 0,3 g/100 g); ostatné suroviny podľa generických databázových hodnôt. Výsledok je orientačný.",
+      "reviewFlags": [
+        "NEOTESTOVANÉ: overiť tuhosť, lepivosť a krájateľnosť v praxi.",
+        "Ilustračná fotografia nie je fotografiou hotového receptu.",
+        "Pri dodatočnej vode sa mení hmotnosť a hodnoty na 100 g; energia dávky ostáva prakticky rovnaká."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; alergény sa môžu líšiť podľa použitých sušienok, čokolády a orechových masiel."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Vanilkovo-krémový základ s kúskami kakaových sušienok a bielou čokoládou.",
+    "difficulty": "Jednoduché",
+    "prepTime": 20,
+    "cookTime": 0,
+    "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
+    "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
+    "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
+    "isProteinBar": true
+  },
+  {
+    "id": "protein-bar-salted-caramel",
+    "name": "Salted Caramel – domáce proteínové tyčinky",
+    "kcal": 92.2,
+    "p": 9.1,
+    "c": 11.5,
+    "f": 1,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "High Protein",
+      "Snack"
+    ],
+    "course": "snack",
+    "method": [
+      "no-bake"
+    ],
+    "img": "https://images.pexels.com/photos/4913389/pexels-photo-4913389.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "desc": "Karamelová tyčinka s kúskami praclíkov a jemnými kryštálikmi soli.",
+    "ingredients": [
+      [
+        "GymBeam BeastPink Yum Yum Whey vanilková zmrzlina",
+        "45 g"
+      ],
+      [
+        "jemná ovsená múka",
+        "30 g"
+      ],
+      [
+        "sušené odtučnené mlieko",
+        "15 g"
+      ],
+      [
+        "Milko grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "med",
+        "10 g"
+      ],
+      [
+        "voda",
+        "3 g"
+      ],
+      [
+        "soľ",
+        "0.3 g"
+      ],
+      [
+        "karamelová omáčka",
+        "12 g"
+      ],
+      [
+        "mini praclíky, rozdrvené",
+        "8 g"
+      ],
+      [
+        "vločková morská soľ",
+        "0.4 g"
+      ]
+    ],
+    "steps": [
+      "V miske dôkladne premiešaj whey, ovsenú múku a sušené odtučnené mlieko, aby nezostali hrudky.",
+      "V druhej miske vymiešaj Milko grécky jogurt 0 %, med, vodu a soľ na hustú hladkú zmes. Vlej ju k suchým surovinám.",
+      "Zapracuj karamelová omáčka, mini praclíky, rozdrvené, vločková morská soľ. Miešaj pevnou stierkou, kým vznikne hustá kompaktná hmota. Má držať tvar po stlačení; nesmie tiecť ani sa lepiť ako krém.",
+      "Nechaj zmes 8–10 minút zakrytú odpočívať, aby ovsená múka a vláknina vo whey naviazali vlhkosť. Potom ju krátko premies.",
+      "Hmotu vlož medzi dva papiere na pečenie a vytvaruj obdĺžnik s hrúbkou 1,5–2 cm. Okraje pevne pritlač a povrch uhlaď.",
+      "Zabaľ a chlaď najmenej 2 hodiny, ideálne 4 hodiny. Ostrým nožom nakrájaj na 5 rovnakých tyčiniek a každú odváž.",
+      "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
+    ],
+    "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
+    "sourceUrl": "https://www.pexels.com/photo/delicious-desserts-in-confectionery-shop-4913389/",
+    "yieldCount": 5,
+    "yieldUnit": "tyčiniek",
+    "portionGrams": 31.7,
+    "batchWeight": 158.7,
+    "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
+    "photo": "Maria Orlova · Pexels – ilustračná chuťová fotografia, nie fotografia hotovej SAVOR tyčinky.",
+    "photoUrl": "https://images.pexels.com/photos/4913389/pexels-photo-4913389.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "photoSourceUrl": "https://www.pexels.com/photo/delicious-desserts-in-confectionery-shop-4913389/",
+    "photoLicense": "Pexels License – free use; photographer credited.",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Ilustračná fotografia chuťového profilu; hotová SAVOR tyčinka zatiaľ nebola odfotená.",
+    "nutritionExtras": {
+      "fiber": 1.3,
+      "sugars": 5.5,
+      "saturatedFat": 0.4,
+      "salt": 0.24,
+      "per100g": {
+        "fiber": 4,
+        "sugars": 17.4,
+        "saturatedFat": 1.2,
+        "salt": 0.76,
+        "kcal": 290.4,
+        "p": 28.8,
+        "c": 36.5,
+        "f": 3.1
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Whey podľa deklarácie GymBeam BeastPink Yum Yum Whey Vanilla Ice Cream (382 kcal, P 68 g, C 12 g, F 5 g/100 g); Milko grécky jogurt 0 % (57 kcal, P 10 g, C 3,5 g, F 0,3 g/100 g); ostatné suroviny podľa generických databázových hodnôt. Výsledok je orientačný.",
+      "reviewFlags": [
+        "NEOTESTOVANÉ: overiť tuhosť, lepivosť a krájateľnosť v praxi.",
+        "Ilustračná fotografia nie je fotografiou hotového receptu.",
+        "Pri dodatočnej vode sa mení hmotnosť a hodnoty na 100 g; energia dávky ostáva prakticky rovnaká."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; alergény sa môžu líšiť podľa použitých sušienok, čokolády a orechových masiel."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Karamelová tyčinka s kúskami praclíkov a jemnými kryštálikmi soli.",
+    "difficulty": "Jednoduché",
+    "prepTime": 20,
+    "cookTime": 0,
+    "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
+    "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
+    "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
+    "isProteinBar": true
+  },
+  {
+    "id": "protein-bar-banana-bread",
+    "name": "Banana Bread – domáce proteínové tyčinky",
+    "kcal": 93.8,
+    "p": 9.2,
+    "c": 10.4,
+    "f": 1.7,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "High Protein",
+      "Snack"
+    ],
+    "course": "snack",
+    "method": [
+      "no-bake"
+    ],
+    "img": "https://images.pexels.com/photos/6803031/pexels-photo-6803031.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "desc": "Hrejivá chuť banánového chlebíka so škoricou a vlašskými orechmi.",
+    "ingredients": [
+      [
+        "GymBeam BeastPink Yum Yum Whey vanilková zmrzlina",
+        "45 g"
+      ],
+      [
+        "jemná ovsená múka",
+        "30 g"
+      ],
+      [
+        "sušené odtučnené mlieko",
+        "15 g"
+      ],
+      [
+        "Milko grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "med",
+        "10 g"
+      ],
+      [
+        "voda",
+        "3 g"
+      ],
+      [
+        "soľ",
+        "0.3 g"
+      ],
+      [
+        "sušené banánové plátky",
+        "10 g"
+      ],
+      [
+        "vlašské orechy",
+        "6 g"
+      ],
+      [
+        "mletá škorica",
+        "0.8 g"
+      ]
+    ],
+    "steps": [
+      "V miske dôkladne premiešaj whey, ovsenú múku a sušené odtučnené mlieko, aby nezostali hrudky.",
+      "V druhej miske vymiešaj Milko grécky jogurt 0 %, med, vodu a soľ na hustú hladkú zmes. Vlej ju k suchým surovinám.",
+      "Zapracuj sušené banánové plátky, vlašské orechy, mletá škorica. Miešaj pevnou stierkou, kým vznikne hustá kompaktná hmota. Má držať tvar po stlačení; nesmie tiecť ani sa lepiť ako krém.",
+      "Nechaj zmes 8–10 minút zakrytú odpočívať, aby ovsená múka a vláknina vo whey naviazali vlhkosť. Potom ju krátko premies.",
+      "Hmotu vlož medzi dva papiere na pečenie a vytvaruj obdĺžnik s hrúbkou 1,5–2 cm. Okraje pevne pritlač a povrch uhlaď.",
+      "Zabaľ a chlaď najmenej 2 hodiny, ideálne 4 hodiny. Ostrým nožom nakrájaj na 5 rovnakých tyčiniek a každú odváž.",
+      "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
+    ],
+    "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
+    "sourceUrl": "https://www.pexels.com/photo/close-up-of-a-simple-loaf-cake-6803031/",
+    "yieldCount": 5,
+    "yieldUnit": "tyčiniek",
+    "portionGrams": 31,
+    "batchWeight": 155.1,
+    "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
+    "photo": "David Payne · Pexels – ilustračná chuťová fotografia, nie fotografia hotovej SAVOR tyčinky.",
+    "photoUrl": "https://images.pexels.com/photos/6803031/pexels-photo-6803031.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "photoSourceUrl": "https://www.pexels.com/photo/close-up-of-a-simple-loaf-cake-6803031/",
+    "photoLicense": "Pexels License – free use; photographer credited.",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Ilustračná fotografia chuťového profilu; hotová SAVOR tyčinka zatiaľ nebola odfotená.",
+    "nutritionExtras": {
+      "fiber": 1.6,
+      "sugars": 4.9,
+      "saturatedFat": 0.5,
+      "salt": 0.12,
+      "per100g": {
+        "fiber": 4.9,
+        "sugars": 15.8,
+        "saturatedFat": 1.4,
+        "salt": 0.5,
+        "kcal": 302.5,
+        "p": 29.6,
+        "c": 33.5,
+        "f": 5.6
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Whey podľa deklarácie GymBeam BeastPink Yum Yum Whey Vanilla Ice Cream (382 kcal, P 68 g, C 12 g, F 5 g/100 g); Milko grécky jogurt 0 % (57 kcal, P 10 g, C 3,5 g, F 0,3 g/100 g); ostatné suroviny podľa generických databázových hodnôt. Výsledok je orientačný.",
+      "reviewFlags": [
+        "NEOTESTOVANÉ: overiť tuhosť, lepivosť a krájateľnosť v praxi.",
+        "Ilustračná fotografia nie je fotografiou hotového receptu.",
+        "Pri dodatočnej vode sa mení hmotnosť a hodnoty na 100 g; energia dávky ostáva prakticky rovnaká."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; alergény sa môžu líšiť podľa použitých sušienok, čokolády a orechových masiel."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Hrejivá chuť banánového chlebíka so škoricou a vlašskými orechmi.",
+    "difficulty": "Jednoduché",
+    "prepTime": 20,
+    "cookTime": 0,
+    "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
+    "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
+    "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
+    "isProteinBar": true
+  },
+  {
+    "id": "protein-bar-brownie-fudge",
+    "name": "Brownie Fudge – domáce proteínové tyčinky",
+    "kcal": 95.6,
+    "p": 9.4,
+    "c": 9.8,
+    "f": 2.2,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "High Protein",
+      "Snack"
+    ],
+    "course": "snack",
+    "method": [
+      "no-bake"
+    ],
+    "img": "https://images.pexels.com/photos/5371405/pexels-photo-5371405.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "desc": "Výrazne kakaová tyčinka s kúskami horkej čokolády a espresso podtónom.",
+    "ingredients": [
+      [
+        "GymBeam BeastPink Yum Yum Whey vanilková zmrzlina",
+        "45 g"
+      ],
+      [
+        "jemná ovsená múka",
+        "30 g"
+      ],
+      [
+        "sušené odtučnené mlieko",
+        "15 g"
+      ],
+      [
+        "Milko grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "med",
+        "10 g"
+      ],
+      [
+        "voda",
+        "3 g"
+      ],
+      [
+        "soľ",
+        "0.3 g"
+      ],
+      [
+        "nesladené kakao",
+        "6 g"
+      ],
+      [
+        "horká čokoláda 70 %",
+        "12 g"
+      ],
+      [
+        "instantná káva",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "V miske dôkladne premiešaj whey, ovsenú múku a sušené odtučnené mlieko, aby nezostali hrudky.",
+      "V druhej miske vymiešaj Milko grécky jogurt 0 %, med, vodu a soľ na hustú hladkú zmes. Vlej ju k suchým surovinám.",
+      "Zapracuj nesladené kakao, horká čokoláda 70 %, instantná káva. Miešaj pevnou stierkou, kým vznikne hustá kompaktná hmota. Má držať tvar po stlačení; nesmie tiecť ani sa lepiť ako krém.",
+      "Nechaj zmes 8–10 minút zakrytú odpočívať, aby ovsená múka a vláknina vo whey naviazali vlhkosť. Potom ju krátko premies.",
+      "Hmotu vlož medzi dva papiere na pečenie a vytvaruj obdĺžnik s hrúbkou 1,5–2 cm. Okraje pevne pritlač a povrch uhlaď.",
+      "Zabaľ a chlaď najmenej 2 hodiny, ideálne 4 hodiny. Ostrým nožom nakrájaj na 5 rovnakých tyčiniek a každú odváž.",
+      "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
+    ],
+    "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
+    "sourceUrl": "https://www.pexels.com/photo/dessert-in-close-up-photography-5371405/",
+    "yieldCount": 5,
+    "yieldUnit": "tyčiniek",
+    "portionGrams": 31.5,
+    "batchWeight": 157.3,
+    "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
+    "photo": "Brett Jordan · Pexels – ilustračná chuťová fotografia, nie fotografia hotovej SAVOR tyčinky.",
+    "photoUrl": "https://images.pexels.com/photos/5371405/pexels-photo-5371405.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "photoSourceUrl": "https://www.pexels.com/photo/dessert-in-close-up-photography-5371405/",
+    "photoLicense": "Pexels License – free use; photographer credited.",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Ilustračná fotografia chuťového profilu; hotová SAVOR tyčinka zatiaľ nebola odfotená.",
+    "nutritionExtras": {
+      "fiber": 1.4,
+      "sugars": 4.6,
+      "saturatedFat": 1.1,
+      "salt": 0.12,
+      "per100g": {
+        "fiber": 4.7,
+        "sugars": 14.4,
+        "saturatedFat": 3.3,
+        "salt": 0.5,
+        "kcal": 304.2,
+        "p": 29.7,
+        "c": 31.1,
+        "f": 6.7
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Whey podľa deklarácie GymBeam BeastPink Yum Yum Whey Vanilla Ice Cream (382 kcal, P 68 g, C 12 g, F 5 g/100 g); Milko grécky jogurt 0 % (57 kcal, P 10 g, C 3,5 g, F 0,3 g/100 g); ostatné suroviny podľa generických databázových hodnôt. Výsledok je orientačný.",
+      "reviewFlags": [
+        "NEOTESTOVANÉ: overiť tuhosť, lepivosť a krájateľnosť v praxi.",
+        "Ilustračná fotografia nie je fotografiou hotového receptu.",
+        "Pri dodatočnej vode sa mení hmotnosť a hodnoty na 100 g; energia dávky ostáva prakticky rovnaká."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; alergény sa môžu líšiť podľa použitých sušienok, čokolády a orechových masiel."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Výrazne kakaová tyčinka s kúskami horkej čokolády a espresso podtónom.",
+    "difficulty": "Jednoduché",
+    "prepTime": 20,
+    "cookTime": 0,
+    "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
+    "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
+    "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
+    "isProteinBar": true
+  },
+  {
+    "id": "protein-bar-raspberry-white-chocolate",
+    "name": "Raspberry White Chocolate – domáce proteínové tyčinky",
+    "kcal": 94.8,
+    "p": 9.1,
+    "c": 10.7,
+    "f": 1.7,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "High Protein",
+      "Snack"
+    ],
+    "course": "snack",
+    "method": [
+      "no-bake"
+    ],
+    "img": "https://images.pexels.com/photos/10187177/pexels-photo-10187177.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "desc": "Malinová tyčinka s kúskami bielej čokolády a citrónovou vôňou.",
+    "ingredients": [
+      [
+        "GymBeam BeastPink Yum Yum Whey vanilková zmrzlina",
+        "45 g"
+      ],
+      [
+        "jemná ovsená múka",
+        "30 g"
+      ],
+      [
+        "sušené odtučnené mlieko",
+        "15 g"
+      ],
+      [
+        "Milko grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "med",
+        "10 g"
+      ],
+      [
+        "voda",
+        "3 g"
+      ],
+      [
+        "soľ",
+        "0.3 g"
+      ],
+      [
+        "lyofilizované maliny",
+        "7 g"
+      ],
+      [
+        "biela čokoláda",
+        "10 g"
+      ],
+      [
+        "citrónová kôra",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "V miske dôkladne premiešaj whey, ovsenú múku a sušené odtučnené mlieko, aby nezostali hrudky.",
+      "V druhej miske vymiešaj Milko grécky jogurt 0 %, med, vodu a soľ na hustú hladkú zmes. Vlej ju k suchým surovinám.",
+      "Zapracuj lyofilizované maliny, biela čokoláda, citrónová kôra. Miešaj pevnou stierkou, kým vznikne hustá kompaktná hmota. Má držať tvar po stlačení; nesmie tiecť ani sa lepiť ako krém.",
+      "Nechaj zmes 8–10 minút zakrytú odpočívať, aby ovsená múka a vláknina vo whey naviazali vlhkosť. Potom ju krátko premies.",
+      "Hmotu vlož medzi dva papiere na pečenie a vytvaruj obdĺžnik s hrúbkou 1,5–2 cm. Okraje pevne pritlač a povrch uhlaď.",
+      "Zabaľ a chlaď najmenej 2 hodiny, ideálne 4 hodiny. Ostrým nožom nakrájaj na 5 rovnakých tyčiniek a každú odváž.",
+      "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
+    ],
+    "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
+    "sourceUrl": "https://www.pexels.com/photo/close-up-of-a-dessert-made-with-white-chocolate-10187177/",
+    "yieldCount": 5,
+    "yieldUnit": "tyčiniek",
+    "portionGrams": 31.3,
+    "batchWeight": 156.3,
+    "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
+    "photo": "Bianca Jelezniac · Pexels – ilustračná chuťová fotografia, nie fotografia hotovej SAVOR tyčinky.",
+    "photoUrl": "https://images.pexels.com/photos/10187177/pexels-photo-10187177.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "photoSourceUrl": "https://www.pexels.com/photo/close-up-of-a-dessert-made-with-white-chocolate-10187177/",
+    "photoLicense": "Pexels License – free use; photographer credited.",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Ilustračná fotografia chuťového profilu; hotová SAVOR tyčinka zatiaľ nebola odfotená.",
+    "nutritionExtras": {
+      "fiber": 1.6,
+      "sugars": 5.9,
+      "saturatedFat": 0.7,
+      "salt": 0.12,
+      "per100g": {
+        "fiber": 4.9,
+        "sugars": 18.7,
+        "saturatedFat": 2.5,
+        "salt": 0.5,
+        "kcal": 303.2,
+        "p": 29.3,
+        "c": 34,
+        "f": 5.3
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Whey podľa deklarácie GymBeam BeastPink Yum Yum Whey Vanilla Ice Cream (382 kcal, P 68 g, C 12 g, F 5 g/100 g); Milko grécky jogurt 0 % (57 kcal, P 10 g, C 3,5 g, F 0,3 g/100 g); ostatné suroviny podľa generických databázových hodnôt. Výsledok je orientačný.",
+      "reviewFlags": [
+        "NEOTESTOVANÉ: overiť tuhosť, lepivosť a krájateľnosť v praxi.",
+        "Ilustračná fotografia nie je fotografiou hotového receptu.",
+        "Pri dodatočnej vode sa mení hmotnosť a hodnoty na 100 g; energia dávky ostáva prakticky rovnaká."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; alergény sa môžu líšiť podľa použitých sušienok, čokolády a orechových masiel."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Malinová tyčinka s kúskami bielej čokolády a citrónovou vôňou.",
+    "difficulty": "Jednoduché",
+    "prepTime": 20,
+    "cookTime": 0,
+    "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
+    "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
+    "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
+    "isProteinBar": true
+  },
+  {
+    "id": "protein-bar-cinnamon-roll",
+    "name": "Cinnamon Roll – domáce proteínové tyčinky",
+    "kcal": 87.6,
+    "p": 9.1,
+    "c": 10.1,
+    "f": 1.2,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "High Protein",
+      "Snack"
+    ],
+    "course": "snack",
+    "method": [
+      "no-bake"
+    ],
+    "img": "https://images.pexels.com/photos/5507698/pexels-photo-5507698.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "desc": "Škoricová tyčinka s hrozienkami a tenkou vanilkovou krémovou linkou.",
+    "ingredients": [
+      [
+        "GymBeam BeastPink Yum Yum Whey vanilková zmrzlina",
+        "45 g"
+      ],
+      [
+        "jemná ovsená múka",
+        "30 g"
+      ],
+      [
+        "sušené odtučnené mlieko",
+        "15 g"
+      ],
+      [
+        "Milko grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "med",
+        "10 g"
+      ],
+      [
+        "voda",
+        "3 g"
+      ],
+      [
+        "soľ",
+        "0.3 g"
+      ],
+      [
+        "hrozienka",
+        "8 g"
+      ],
+      [
+        "mletá škorica",
+        "1.2 g"
+      ],
+      [
+        "light cream cheese",
+        "12 g"
+      ]
+    ],
+    "steps": [
+      "V miske dôkladne premiešaj whey, ovsenú múku a sušené odtučnené mlieko, aby nezostali hrudky.",
+      "V druhej miske vymiešaj Milko grécky jogurt 0 %, med, vodu a soľ na hustú hladkú zmes. Vlej ju k suchým surovinám.",
+      "Zapracuj hrozienka, mletá škorica, light cream cheese. Miešaj pevnou stierkou, kým vznikne hustá kompaktná hmota. Má držať tvar po stlačení; nesmie tiecť ani sa lepiť ako krém.",
+      "Nechaj zmes 8–10 minút zakrytú odpočívať, aby ovsená múka a vláknina vo whey naviazali vlhkosť. Potom ju krátko premies.",
+      "Hmotu vlož medzi dva papiere na pečenie a vytvaruj obdĺžnik s hrúbkou 1,5–2 cm. Okraje pevne pritlač a povrch uhlaď.",
+      "Zabaľ a chlaď najmenej 2 hodiny, ideálne 4 hodiny. Ostrým nožom nakrájaj na 5 rovnakých tyčiniek a každú odváž.",
+      "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
+    ],
+    "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
+    "sourceUrl": "https://www.pexels.com/photo/cinnamon-rolls-with-icing-5507698/",
+    "yieldCount": 5,
+    "yieldUnit": "tyčiniek",
+    "portionGrams": 31.9,
+    "batchWeight": 159.5,
+    "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
+    "photo": "Jess Loiterton · Pexels – ilustračná chuťová fotografia, nie fotografia hotovej SAVOR tyčinky.",
+    "photoUrl": "https://images.pexels.com/photos/5507698/pexels-photo-5507698.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "photoSourceUrl": "https://www.pexels.com/photo/cinnamon-rolls-with-icing-5507698/",
+    "photoLicense": "Pexels License – free use; photographer credited.",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Ilustračná fotografia chuťového profilu; hotová SAVOR tyčinka zatiaľ nebola odfotená.",
+    "nutritionExtras": {
+      "fiber": 1.4,
+      "sugars": 5,
+      "saturatedFat": 0.5,
+      "salt": 0.24,
+      "per100g": {
+        "fiber": 4.4,
+        "sugars": 15.6,
+        "saturatedFat": 1.6,
+        "salt": 0.6,
+        "kcal": 274.5,
+        "p": 28.7,
+        "c": 31.6,
+        "f": 3.7
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Whey podľa deklarácie GymBeam BeastPink Yum Yum Whey Vanilla Ice Cream (382 kcal, P 68 g, C 12 g, F 5 g/100 g); Milko grécky jogurt 0 % (57 kcal, P 10 g, C 3,5 g, F 0,3 g/100 g); ostatné suroviny podľa generických databázových hodnôt. Výsledok je orientačný.",
+      "reviewFlags": [
+        "NEOTESTOVANÉ: overiť tuhosť, lepivosť a krájateľnosť v praxi.",
+        "Ilustračná fotografia nie je fotografiou hotového receptu.",
+        "Pri dodatočnej vode sa mení hmotnosť a hodnoty na 100 g; energia dávky ostáva prakticky rovnaká."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; alergény sa môžu líšiť podľa použitých sušienok, čokolády a orechových masiel."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Škoricová tyčinka s hrozienkami a tenkou vanilkovou krémovou linkou.",
+    "difficulty": "Jednoduché",
+    "prepTime": 20,
+    "cookTime": 0,
+    "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
+    "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
+    "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
+    "isProteinBar": true
+  },
+  {
+    "id": "protein-bar-coconut-almond",
+    "name": "Coconut Almond – domáce proteínové tyčinky",
+    "kcal": 107.6,
+    "p": 9.7,
+    "c": 9.6,
+    "f": 3.6,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "High Protein",
+      "Snack"
+    ],
+    "course": "snack",
+    "method": [
+      "no-bake"
+    ],
+    "img": "https://images.pexels.com/photos/32402906/pexels-photo-32402906.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "desc": "Kokosovo-mandľová tyčinka s jemnou orieškovou chuťou a chrumkavými mandľami.",
+    "ingredients": [
+      [
+        "GymBeam BeastPink Yum Yum Whey vanilková zmrzlina",
+        "45 g"
+      ],
+      [
+        "jemná ovsená múka",
+        "30 g"
+      ],
+      [
+        "sušené odtučnené mlieko",
+        "15 g"
+      ],
+      [
+        "Milko grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "med",
+        "10 g"
+      ],
+      [
+        "voda",
+        "3 g"
+      ],
+      [
+        "soľ",
+        "0.3 g"
+      ],
+      [
+        "strúhaný kokos",
+        "8 g"
+      ],
+      [
+        "mandľové maslo",
+        "10 g"
+      ],
+      [
+        "mandle, nasekané",
+        "6 g"
+      ]
+    ],
+    "steps": [
+      "V miske dôkladne premiešaj whey, ovsenú múku a sušené odtučnené mlieko, aby nezostali hrudky.",
+      "V druhej miske vymiešaj Milko grécky jogurt 0 %, med, vodu a soľ na hustú hladkú zmes. Vlej ju k suchým surovinám.",
+      "Zapracuj strúhaný kokos, mandľové maslo, mandle, nasekané. Miešaj pevnou stierkou, kým vznikne hustá kompaktná hmota. Má držať tvar po stlačení; nesmie tiecť ani sa lepiť ako krém.",
+      "Nechaj zmes 8–10 minút zakrytú odpočívať, aby ovsená múka a vláknina vo whey naviazali vlhkosť. Potom ju krátko premies.",
+      "Hmotu vlož medzi dva papiere na pečenie a vytvaruj obdĺžnik s hrúbkou 1,5–2 cm. Okraje pevne pritlač a povrch uhlaď.",
+      "Zabaľ a chlaď najmenej 2 hodiny, ideálne 4 hodiny. Ostrým nožom nakrájaj na 5 rovnakých tyčiniek a každú odváž.",
+      "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
+    ],
+    "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
+    "sourceUrl": "https://www.pexels.com/photo/assorted-chocolate-bars-with-almonds-and-coconut-32402906/",
+    "yieldCount": 5,
+    "yieldUnit": "tyčiniek",
+    "portionGrams": 32.5,
+    "batchWeight": 162.3,
+    "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
+    "photo": "Miff Ibra · Pexels – ilustračná chuťová fotografia, nie fotografia hotovej SAVOR tyčinky.",
+    "photoUrl": "https://images.pexels.com/photos/32402906/pexels-photo-32402906.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "photoSourceUrl": "https://www.pexels.com/photo/assorted-chocolate-bars-with-almonds-and-coconut-32402906/",
+    "photoLicense": "Pexels License – free use; photographer credited.",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Ilustračná fotografia chuťového profilu; hotová SAVOR tyčinka zatiaľ nebola odfotená.",
+    "nutritionExtras": {
+      "fiber": 1.9,
+      "sugars": 4.2,
+      "saturatedFat": 1.4,
+      "salt": 0.12,
+      "per100g": {
+        "fiber": 5.8,
+        "sugars": 12.9,
+        "saturatedFat": 4.3,
+        "salt": 0.5,
+        "kcal": 331.7,
+        "p": 29.9,
+        "c": 29.5,
+        "f": 10.9
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Whey podľa deklarácie GymBeam BeastPink Yum Yum Whey Vanilla Ice Cream (382 kcal, P 68 g, C 12 g, F 5 g/100 g); Milko grécky jogurt 0 % (57 kcal, P 10 g, C 3,5 g, F 0,3 g/100 g); ostatné suroviny podľa generických databázových hodnôt. Výsledok je orientačný.",
+      "reviewFlags": [
+        "NEOTESTOVANÉ: overiť tuhosť, lepivosť a krájateľnosť v praxi.",
+        "Ilustračná fotografia nie je fotografiou hotového receptu.",
+        "Pri dodatočnej vode sa mení hmotnosť a hodnoty na 100 g; energia dávky ostáva prakticky rovnaká."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; alergény sa môžu líšiť podľa použitých sušienok, čokolády a orechových masiel."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Kokosovo-mandľová tyčinka s jemnou orieškovou chuťou a chrumkavými mandľami.",
+    "difficulty": "Jednoduché",
+    "prepTime": 20,
+    "cookTime": 0,
+    "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
+    "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
+    "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
+    "isProteinBar": true
+  },
+  {
+    "id": "protein-bar-lemon-cheesecake",
+    "name": "Lemon Cheesecake – domáce proteínové tyčinky",
+    "kcal": 90.7,
+    "p": 9.2,
+    "c": 10,
+    "f": 1.4,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "High Protein",
+      "Snack"
+    ],
+    "course": "snack",
+    "method": [
+      "no-bake"
+    ],
+    "img": "https://images.pexels.com/photos/1860203/pexels-photo-1860203.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "desc": "Svieža citrónová tyčinka s krémovou cheesecake chuťou a sušienkovou vrstvou.",
+    "ingredients": [
+      [
+        "GymBeam BeastPink Yum Yum Whey vanilková zmrzlina",
+        "45 g"
+      ],
+      [
+        "jemná ovsená múka",
+        "30 g"
+      ],
+      [
+        "sušené odtučnené mlieko",
+        "15 g"
+      ],
+      [
+        "Milko grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "med",
+        "10 g"
+      ],
+      [
+        "voda",
+        "3 g"
+      ],
+      [
+        "soľ",
+        "0.3 g"
+      ],
+      [
+        "light cream cheese",
+        "15 g"
+      ],
+      [
+        "celozrnné sušienky, rozdrvené",
+        "8 g"
+      ],
+      [
+        "citrónová šťava",
+        "4 g"
+      ],
+      [
+        "citrónová kôra",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "V miske dôkladne premiešaj whey, ovsenú múku a sušené odtučnené mlieko, aby nezostali hrudky.",
+      "V druhej miske vymiešaj Milko grécky jogurt 0 %, med, vodu a soľ na hustú hladkú zmes. Vlej ju k suchým surovinám.",
+      "Zapracuj light cream cheese, celozrnné sušienky, rozdrvené, citrónová šťava, citrónová kôra. Miešaj pevnou stierkou, kým vznikne hustá kompaktná hmota. Má držať tvar po stlačení; nesmie tiecť ani sa lepiť ako krém.",
+      "Nechaj zmes 8–10 minút zakrytú odpočívať, aby ovsená múka a vláknina vo whey naviazali vlhkosť. Potom ju krátko premies.",
+      "Hmotu vlož medzi dva papiere na pečenie a vytvaruj obdĺžnik s hrúbkou 1,5–2 cm. Okraje pevne pritlač a povrch uhlaď.",
+      "Zabaľ a chlaď najmenej 2 hodiny, ideálne 4 hodiny. Ostrým nožom nakrájaj na 5 rovnakých tyčiniek a každú odváž.",
+      "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
+    ],
+    "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
+    "sourceUrl": "https://www.pexels.com/photo/shallow-focus-photo-of-sliced-cake-on-black-ceramic-tray-1860203/",
+    "yieldCount": 5,
+    "yieldUnit": "tyčiniek",
+    "portionGrams": 33.3,
+    "batchWeight": 166.3,
+    "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
+    "photo": "Valeria Boltneva · Pexels – ilustračná chuťová fotografia, nie fotografia hotovej SAVOR tyčinky.",
+    "photoUrl": "https://images.pexels.com/photos/1860203/pexels-photo-1860203.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "photoSourceUrl": "https://www.pexels.com/photo/shallow-focus-photo-of-sliced-cake-on-black-ceramic-tray-1860203/",
+    "photoLicense": "Pexels License – free use; photographer credited.",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Ilustračná fotografia chuťového profilu; hotová SAVOR tyčinka zatiaľ nebola odfotená.",
+    "nutritionExtras": {
+      "fiber": 1.4,
+      "sugars": 4.4,
+      "saturatedFat": 0.7,
+      "salt": 0.24,
+      "per100g": {
+        "fiber": 4.2,
+        "sugars": 13.3,
+        "saturatedFat": 2,
+        "salt": 0.6,
+        "kcal": 272.9,
+        "p": 27.9,
+        "c": 29.9,
+        "f": 4.5
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Whey podľa deklarácie GymBeam BeastPink Yum Yum Whey Vanilla Ice Cream (382 kcal, P 68 g, C 12 g, F 5 g/100 g); Milko grécky jogurt 0 % (57 kcal, P 10 g, C 3,5 g, F 0,3 g/100 g); ostatné suroviny podľa generických databázových hodnôt. Výsledok je orientačný.",
+      "reviewFlags": [
+        "NEOTESTOVANÉ: overiť tuhosť, lepivosť a krájateľnosť v praxi.",
+        "Ilustračná fotografia nie je fotografiou hotového receptu.",
+        "Pri dodatočnej vode sa mení hmotnosť a hodnoty na 100 g; energia dávky ostáva prakticky rovnaká."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; alergény sa môžu líšiť podľa použitých sušienok, čokolády a orechových masiel."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Svieža citrónová tyčinka s krémovou cheesecake chuťou a sušienkovou vrstvou.",
+    "difficulty": "Jednoduché",
+    "prepTime": 20,
+    "cookTime": 0,
+    "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
+    "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
+    "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
+    "isProteinBar": true
+  },
+  {
+    "id": "protein-bar-pistachio-white-chocolate",
+    "name": "Pistachio White Chocolate – domáce proteínové tyčinky",
+    "kcal": 103.3,
+    "p": 9.6,
+    "c": 10.2,
+    "f": 2.8,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "High Protein",
+      "Snack"
+    ],
+    "course": "snack",
+    "method": [
+      "no-bake"
+    ],
+    "img": "https://images.pexels.com/photos/31306673/pexels-photo-31306673.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "desc": "Pistáciová tyčinka s bielou čokoládou a chrumkavými pistáciami; recept má obmedzené množstvo jogurtu, aby sa hmota neroztekala.",
+    "ingredients": [
+      [
+        "GymBeam BeastPink Yum Yum Whey vanilková zmrzlina",
+        "45 g"
+      ],
+      [
+        "jemná ovsená múka",
+        "30 g"
+      ],
+      [
+        "sušené odtučnené mlieko",
+        "15 g"
+      ],
+      [
+        "Milko grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "med",
+        "10 g"
+      ],
+      [
+        "voda",
+        "3 g"
+      ],
+      [
+        "soľ",
+        "0.3 g"
+      ],
+      [
+        "pistáciová pasta 100 %",
+        "8 g"
+      ],
+      [
+        "pistácie, nasekané",
+        "6 g"
+      ],
+      [
+        "biela čokoláda",
+        "8 g"
+      ]
+    ],
+    "steps": [
+      "V miske dôkladne premiešaj whey, ovsenú múku a sušené odtučnené mlieko, aby nezostali hrudky.",
+      "V druhej miske vymiešaj Milko grécky jogurt 0 %, med, vodu a soľ na hustú hladkú zmes. Vlej ju k suchým surovinám.",
+      "Zapracuj pistáciová pasta 100 %, pistácie, nasekané, biela čokoláda. Miešaj pevnou stierkou, kým vznikne hustá kompaktná hmota. Má držať tvar po stlačení; nesmie tiecť ani sa lepiť ako krém.",
+      "Nechaj zmes 8–10 minút zakrytú odpočívať, aby ovsená múka a vláknina vo whey naviazali vlhkosť. Potom ju krátko premies.",
+      "Hmotu vlož medzi dva papiere na pečenie a vytvaruj obdĺžnik s hrúbkou 1,5–2 cm. Okraje pevne pritlač a povrch uhlaď.",
+      "Zabaľ a chlaď najmenej 2 hodiny, ideálne 4 hodiny. Ostrým nožom nakrájaj na 5 rovnakých tyčiniek a každú odváž.",
+      "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
+    ],
+    "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
+    "sourceUrl": "https://www.pexels.com/photo/handcrafted-pistachio-chocolate-bars-on-wooden-surface-31306673/",
+    "yieldCount": 5,
+    "yieldUnit": "tyčiniek",
+    "portionGrams": 32.1,
+    "batchWeight": 160.3,
+    "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
+    "photo": "Filipa Moreira · Pexels – ilustračná chuťová fotografia, nie fotografia hotovej SAVOR tyčinky.",
+    "photoUrl": "https://images.pexels.com/photos/31306673/pexels-photo-31306673.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "photoSourceUrl": "https://www.pexels.com/photo/handcrafted-pistachio-chocolate-bars-on-wooden-surface-31306673/",
+    "photoLicense": "Pexels License – free use; photographer credited.",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Ilustračná fotografia chuťového profilu; hotová SAVOR tyčinka zatiaľ nebola odfotená.",
+    "nutritionExtras": {
+      "fiber": 1.6,
+      "sugars": 5,
+      "saturatedFat": 0.8,
+      "salt": 0.12,
+      "per100g": {
+        "fiber": 4.7,
+        "sugars": 15.8,
+        "saturatedFat": 2.6,
+        "salt": 0.5,
+        "kcal": 322.2,
+        "p": 29.9,
+        "c": 31.7,
+        "f": 8.6
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Whey podľa deklarácie GymBeam BeastPink Yum Yum Whey Vanilla Ice Cream (382 kcal, P 68 g, C 12 g, F 5 g/100 g); Milko grécky jogurt 0 % (57 kcal, P 10 g, C 3,5 g, F 0,3 g/100 g); ostatné suroviny podľa generických databázových hodnôt. Výsledok je orientačný.",
+      "reviewFlags": [
+        "NEOTESTOVANÉ: overiť tuhosť, lepivosť a krájateľnosť v praxi.",
+        "Ilustračná fotografia nie je fotografiou hotového receptu.",
+        "Pri dodatočnej vode sa mení hmotnosť a hodnoty na 100 g; energia dávky ostáva prakticky rovnaká."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; alergény sa môžu líšiť podľa použitých sušienok, čokolády a orechových masiel."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Pistáciová tyčinka s bielou čokoládou a chrumkavými pistáciami; recept má obmedzené množstvo jogurtu, aby sa hmota neroztekala.",
+    "difficulty": "Jednoduché",
+    "prepTime": 20,
+    "cookTime": 0,
+    "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
+    "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
+    "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
+    "isProteinBar": true
+  },
+  {
+    "id": "protein-bar-matcha-white-chocolate",
+    "name": "Matcha White Chocolate – domáce proteínové tyčinky",
+    "kcal": 96.4,
+    "p": 9.2,
+    "c": 10,
+    "f": 2.2,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "High Protein",
+      "Snack"
+    ],
+    "course": "snack",
+    "method": [
+      "no-bake"
+    ],
+    "img": "https://images.pexels.com/photos/35393824/pexels-photo-35393824.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "desc": "Jemne čajová matcha tyčinka s bielou čokoládou a kokosovým zakončením.",
+    "ingredients": [
+      [
+        "GymBeam BeastPink Yum Yum Whey vanilková zmrzlina",
+        "45 g"
+      ],
+      [
+        "jemná ovsená múka",
+        "30 g"
+      ],
+      [
+        "sušené odtučnené mlieko",
+        "15 g"
+      ],
+      [
+        "Milko grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "med",
+        "10 g"
+      ],
+      [
+        "voda",
+        "3 g"
+      ],
+      [
+        "soľ",
+        "0.3 g"
+      ],
+      [
+        "matcha prášok",
+        "2 g"
+      ],
+      [
+        "biela čokoláda",
+        "10 g"
+      ],
+      [
+        "strúhaný kokos",
+        "4 g"
+      ]
+    ],
+    "steps": [
+      "V miske dôkladne premiešaj whey, ovsenú múku a sušené odtučnené mlieko, aby nezostali hrudky.",
+      "V druhej miske vymiešaj Milko grécky jogurt 0 %, med, vodu a soľ na hustú hladkú zmes. Vlej ju k suchým surovinám.",
+      "Zapracuj matcha prášok, biela čokoláda, strúhaný kokos. Miešaj pevnou stierkou, kým vznikne hustá kompaktná hmota. Má držať tvar po stlačení; nesmie tiecť ani sa lepiť ako krém.",
+      "Nechaj zmes 8–10 minút zakrytú odpočívať, aby ovsená múka a vláknina vo whey naviazali vlhkosť. Potom ju krátko premies.",
+      "Hmotu vlož medzi dva papiere na pečenie a vytvaruj obdĺžnik s hrúbkou 1,5–2 cm. Okraje pevne pritlač a povrch uhlaď.",
+      "Zabaľ a chlaď najmenej 2 hodiny, ideálne 4 hodiny. Ostrým nožom nakrájaj na 5 rovnakých tyčiniek a každú odváž.",
+      "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
+    ],
+    "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
+    "sourceUrl": "https://www.pexels.com/photo/close-up-of-matcha-green-tea-chocolate-bars-35393824/",
+    "yieldCount": 5,
+    "yieldUnit": "tyčiniek",
+    "portionGrams": 30.9,
+    "batchWeight": 154.3,
+    "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
+    "photo": "Gia · Pexels – ilustračná chuťová fotografia, nie fotografia hotovej SAVOR tyčinky.",
+    "photoUrl": "https://images.pexels.com/photos/35393824/pexels-photo-35393824.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "photoSourceUrl": "https://www.pexels.com/photo/close-up-of-matcha-green-tea-chocolate-bars-35393824/",
+    "photoLicense": "Pexels License – free use; photographer credited.",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Ilustračná fotografia chuťového profilu; hotová SAVOR tyčinka zatiaľ nebola odfotená.",
+    "nutritionExtras": {
+      "fiber": 1.6,
+      "sugars": 5.2,
+      "saturatedFat": 1.2,
+      "salt": 0.12,
+      "per100g": {
+        "fiber": 4.9,
+        "sugars": 16.6,
+        "saturatedFat": 4,
+        "salt": 0.5,
+        "kcal": 312.3,
+        "p": 29.8,
+        "c": 32.3,
+        "f": 7
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Whey podľa deklarácie GymBeam BeastPink Yum Yum Whey Vanilla Ice Cream (382 kcal, P 68 g, C 12 g, F 5 g/100 g); Milko grécky jogurt 0 % (57 kcal, P 10 g, C 3,5 g, F 0,3 g/100 g); ostatné suroviny podľa generických databázových hodnôt. Výsledok je orientačný.",
+      "reviewFlags": [
+        "NEOTESTOVANÉ: overiť tuhosť, lepivosť a krájateľnosť v praxi.",
+        "Ilustračná fotografia nie je fotografiou hotového receptu.",
+        "Pri dodatočnej vode sa mení hmotnosť a hodnoty na 100 g; energia dávky ostáva prakticky rovnaká."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; alergény sa môžu líšiť podľa použitých sušienok, čokolády a orechových masiel."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Jemne čajová matcha tyčinka s bielou čokoládou a kokosovým zakončením.",
+    "difficulty": "Jednoduché",
+    "prepTime": 20,
+    "cookTime": 0,
+    "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
+    "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
+    "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
+    "isProteinBar": true
+  },
+  {
+    "id": "protein-bar-tiramisu",
+    "name": "Tiramisu – domáce proteínové tyčinky",
+    "kcal": 88.9,
+    "p": 9.2,
+    "c": 10,
+    "f": 1.2,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "High Protein",
+      "Snack"
+    ],
+    "course": "snack",
+    "method": [
+      "no-bake"
+    ],
+    "img": "https://images.pexels.com/photos/34063078/pexels-photo-34063078.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "desc": "Kávovo-kakaová tyčinka s krémovou vrstvou a jemným nádychom piškót.",
+    "ingredients": [
+      [
+        "GymBeam BeastPink Yum Yum Whey vanilková zmrzlina",
+        "45 g"
+      ],
+      [
+        "jemná ovsená múka",
+        "30 g"
+      ],
+      [
+        "sušené odtučnené mlieko",
+        "15 g"
+      ],
+      [
+        "Milko grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "med",
+        "10 g"
+      ],
+      [
+        "voda",
+        "3 g"
+      ],
+      [
+        "soľ",
+        "0.3 g"
+      ],
+      [
+        "espresso, vychladené",
+        "8 g"
+      ],
+      [
+        "light cream cheese",
+        "10 g"
+      ],
+      [
+        "detské piškóty, rozdrvené",
+        "8 g"
+      ],
+      [
+        "nesladené kakao",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "V miske dôkladne premiešaj whey, ovsenú múku a sušené odtučnené mlieko, aby nezostali hrudky.",
+      "V druhej miske vymiešaj Milko grécky jogurt 0 %, med, vodu a soľ na hustú hladkú zmes. Vlej ju k suchým surovinám.",
+      "Zapracuj espresso, vychladené, light cream cheese, detské piškóty, rozdrvené, nesladené kakao. Miešaj pevnou stierkou, kým vznikne hustá kompaktná hmota. Má držať tvar po stlačení; nesmie tiecť ani sa lepiť ako krém.",
+      "Nechaj zmes 8–10 minút zakrytú odpočívať, aby ovsená múka a vláknina vo whey naviazali vlhkosť. Potom ju krátko premies.",
+      "Hmotu vlož medzi dva papiere na pečenie a vytvaruj obdĺžnik s hrúbkou 1,5–2 cm. Okraje pevne pritlač a povrch uhlaď.",
+      "Zabaľ a chlaď najmenej 2 hodiny, ideálne 4 hodiny. Ostrým nožom nakrájaj na 5 rovnakých tyčiniek a každú odváž.",
+      "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
+    ],
+    "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
+    "sourceUrl": "https://www.pexels.com/photo/delicious-tiramisu-dessert-on-a-plate-34063078/",
+    "yieldCount": 5,
+    "yieldUnit": "tyčiniek",
+    "portionGrams": 33.3,
+    "batchWeight": 166.3,
+    "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
+    "photo": "Paulina Kłys · Pexels – ilustračná chuťová fotografia, nie fotografia hotovej SAVOR tyčinky.",
+    "photoUrl": "https://images.pexels.com/photos/34063078/pexels-photo-34063078.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "photoSourceUrl": "https://www.pexels.com/photo/delicious-tiramisu-dessert-on-a-plate-34063078/",
+    "photoLicense": "Pexels License – free use; photographer credited.",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Ilustračná fotografia chuťového profilu; hotová SAVOR tyčinka zatiaľ nebola odfotená.",
+    "nutritionExtras": {
+      "fiber": 1.2,
+      "sugars": 4.6,
+      "saturatedFat": 0.5,
+      "salt": 0.24,
+      "per100g": {
+        "fiber": 3.8,
+        "sugars": 13.8,
+        "saturatedFat": 1.6,
+        "salt": 0.6,
+        "kcal": 267.2,
+        "p": 27.9,
+        "c": 29.9,
+        "f": 3.8
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Whey podľa deklarácie GymBeam BeastPink Yum Yum Whey Vanilla Ice Cream (382 kcal, P 68 g, C 12 g, F 5 g/100 g); Milko grécky jogurt 0 % (57 kcal, P 10 g, C 3,5 g, F 0,3 g/100 g); ostatné suroviny podľa generických databázových hodnôt. Výsledok je orientačný.",
+      "reviewFlags": [
+        "NEOTESTOVANÉ: overiť tuhosť, lepivosť a krájateľnosť v praxi.",
+        "Ilustračná fotografia nie je fotografiou hotového receptu.",
+        "Pri dodatočnej vode sa mení hmotnosť a hodnoty na 100 g; energia dávky ostáva prakticky rovnaká."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; alergény sa môžu líšiť podľa použitých sušienok, čokolády a orechových masiel."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Kávovo-kakaová tyčinka s krémovou vrstvou a jemným nádychom piškót.",
+    "difficulty": "Jednoduché",
+    "prepTime": 20,
+    "cookTime": 0,
+    "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
+    "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
+    "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
+    "isProteinBar": true
+  },
+  {
+    "id": "protein-bar-black-forest",
+    "name": "Black Forest – domáce proteínové tyčinky",
+    "kcal": 97.8,
+    "p": 9.2,
+    "c": 10.9,
+    "f": 1.9,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "High Protein",
+      "Snack"
+    ],
+    "course": "snack",
+    "method": [
+      "no-bake"
+    ],
+    "img": "https://images.pexels.com/photos/29190540/pexels-photo-29190540.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "desc": "Čokoládovo-višňová tyčinka s výrazným kakaom a kúskami sušených višní.",
+    "ingredients": [
+      [
+        "GymBeam BeastPink Yum Yum Whey vanilková zmrzlina",
+        "45 g"
+      ],
+      [
+        "jemná ovsená múka",
+        "30 g"
+      ],
+      [
+        "sušené odtučnené mlieko",
+        "15 g"
+      ],
+      [
+        "Milko grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "med",
+        "10 g"
+      ],
+      [
+        "voda",
+        "3 g"
+      ],
+      [
+        "soľ",
+        "0.3 g"
+      ],
+      [
+        "sušené višne",
+        "9 g"
+      ],
+      [
+        "horká čokoláda 70 %",
+        "10 g"
+      ],
+      [
+        "nesladené kakao",
+        "3 g"
+      ]
+    ],
+    "steps": [
+      "V miske dôkladne premiešaj whey, ovsenú múku a sušené odtučnené mlieko, aby nezostali hrudky.",
+      "V druhej miske vymiešaj Milko grécky jogurt 0 %, med, vodu a soľ na hustú hladkú zmes. Vlej ju k suchým surovinám.",
+      "Zapracuj sušené višne, horká čokoláda 70 %, nesladené kakao. Miešaj pevnou stierkou, kým vznikne hustá kompaktná hmota. Má držať tvar po stlačení; nesmie tiecť ani sa lepiť ako krém.",
+      "Nechaj zmes 8–10 minút zakrytú odpočívať, aby ovsená múka a vláknina vo whey naviazali vlhkosť. Potom ju krátko premies.",
+      "Hmotu vlož medzi dva papiere na pečenie a vytvaruj obdĺžnik s hrúbkou 1,5–2 cm. Okraje pevne pritlač a povrch uhlaď.",
+      "Zabaľ a chlaď najmenej 2 hodiny, ideálne 4 hodiny. Ostrým nožom nakrájaj na 5 rovnakých tyčiniek a každú odváž.",
+      "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
+    ],
+    "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
+    "sourceUrl": "https://www.pexels.com/photo/decadent-chocolate-dessert-with-raspberries-29190540/",
+    "yieldCount": 5,
+    "yieldUnit": "tyčiniek",
+    "portionGrams": 32.1,
+    "batchWeight": 160.3,
+    "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
+    "photo": "Katie Barget · Pexels – ilustračná chuťová fotografia, nie fotografia hotovej SAVOR tyčinky.",
+    "photoUrl": "https://images.pexels.com/photos/29190540/pexels-photo-29190540.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "photoSourceUrl": "https://www.pexels.com/photo/decadent-chocolate-dessert-with-raspberries-29190540/",
+    "photoLicense": "Pexels License – free use; photographer credited.",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Ilustračná fotografia chuťového profilu; hotová SAVOR tyčinka zatiaľ nebola odfotená.",
+    "nutritionExtras": {
+      "fiber": 1.6,
+      "sugars": 5.6,
+      "saturatedFat": 1,
+      "salt": 0.12,
+      "per100g": {
+        "fiber": 4.8,
+        "sugars": 17.4,
+        "saturatedFat": 2.8,
+        "salt": 0.5,
+        "kcal": 305,
+        "p": 28.9,
+        "c": 34,
+        "f": 5.8
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Whey podľa deklarácie GymBeam BeastPink Yum Yum Whey Vanilla Ice Cream (382 kcal, P 68 g, C 12 g, F 5 g/100 g); Milko grécky jogurt 0 % (57 kcal, P 10 g, C 3,5 g, F 0,3 g/100 g); ostatné suroviny podľa generických databázových hodnôt. Výsledok je orientačný.",
+      "reviewFlags": [
+        "NEOTESTOVANÉ: overiť tuhosť, lepivosť a krájateľnosť v praxi.",
+        "Ilustračná fotografia nie je fotografiou hotového receptu.",
+        "Pri dodatočnej vode sa mení hmotnosť a hodnoty na 100 g; energia dávky ostáva prakticky rovnaká."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; alergény sa môžu líšiť podľa použitých sušienok, čokolády a orechových masiel."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Čokoládovo-višňová tyčinka s výrazným kakaom a kúskami sušených višní.",
+    "difficulty": "Jednoduché",
+    "prepTime": 20,
+    "cookTime": 0,
+    "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
+    "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
+    "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
+    "isProteinBar": true
+  },
+  {
+    "id": "protein-bar-carrot-cake",
+    "name": "Carrot Cake – domáce proteínové tyčinky",
+    "kcal": 89.8,
+    "p": 9.1,
+    "c": 9.8,
+    "f": 1.6,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "High Protein",
+      "Snack"
+    ],
+    "course": "snack",
+    "method": [
+      "no-bake"
+    ],
+    "img": "https://images.pexels.com/photos/5742606/pexels-photo-5742606.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "desc": "Korenená tyčinka s malým množstvom vytlačenej mrkvy, hrozienkami a vlašskými orechmi.",
+    "ingredients": [
+      [
+        "GymBeam BeastPink Yum Yum Whey vanilková zmrzlina",
+        "45 g"
+      ],
+      [
+        "jemná ovsená múka",
+        "30 g"
+      ],
+      [
+        "sušené odtučnené mlieko",
+        "15 g"
+      ],
+      [
+        "Milko grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "med",
+        "10 g"
+      ],
+      [
+        "voda",
+        "3 g"
+      ],
+      [
+        "soľ",
+        "0.3 g"
+      ],
+      [
+        "mrkva najemno nastrúhaná a dôkladne vytlačená",
+        "8 g"
+      ],
+      [
+        "hrozienka",
+        "6 g"
+      ],
+      [
+        "vlašské orechy",
+        "5 g"
+      ],
+      [
+        "mletá škorica",
+        "0.8 g"
+      ]
+    ],
+    "steps": [
+      "V miske dôkladne premiešaj whey, ovsenú múku a sušené odtučnené mlieko, aby nezostali hrudky.",
+      "V druhej miske vymiešaj Milko grécky jogurt 0 %, med, vodu a soľ na hustú hladkú zmes. Vlej ju k suchým surovinám.",
+      "Zapracuj mrkva najemno nastrúhaná a dôkladne vytlačená, hrozienka, vlašské orechy, mletá škorica. Miešaj pevnou stierkou, kým vznikne hustá kompaktná hmota. Má držať tvar po stlačení; nesmie tiecť ani sa lepiť ako krém.",
+      "Nechaj zmes 8–10 minút zakrytú odpočívať, aby ovsená múka a vláknina vo whey naviazali vlhkosť. Potom ju krátko premies.",
+      "Hmotu vlož medzi dva papiere na pečenie a vytvaruj obdĺžnik s hrúbkou 1,5–2 cm. Okraje pevne pritlač a povrch uhlaď.",
+      "Zabaľ a chlaď najmenej 2 hodiny, ideálne 4 hodiny. Ostrým nožom nakrájaj na 5 rovnakých tyčiniek a každú odváž.",
+      "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
+    ],
+    "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
+    "sourceUrl": "https://www.pexels.com/photo/a-slice-of-carrot-cake-5742606/",
+    "yieldCount": 5,
+    "yieldUnit": "tyčiniek",
+    "portionGrams": 31.6,
+    "batchWeight": 158.1,
+    "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
+    "photo": "Eva Bronzini · Pexels – ilustračná chuťová fotografia, nie fotografia hotovej SAVOR tyčinky.",
+    "photoUrl": "https://images.pexels.com/photos/5742606/pexels-photo-5742606.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "photoSourceUrl": "https://www.pexels.com/photo/a-slice-of-carrot-cake-5742606/",
+    "photoLicense": "Pexels License – free use; photographer credited.",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Ilustračná fotografia chuťového profilu; hotová SAVOR tyčinka zatiaľ nebola odfotená.",
+    "nutritionExtras": {
+      "fiber": 1.4,
+      "sugars": 4.8,
+      "saturatedFat": 0.4,
+      "salt": 0.12,
+      "per100g": {
+        "fiber": 4.7,
+        "sugars": 15,
+        "saturatedFat": 1.3,
+        "salt": 0.5,
+        "kcal": 283.9,
+        "p": 28.9,
+        "c": 31.3,
+        "f": 5
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Whey podľa deklarácie GymBeam BeastPink Yum Yum Whey Vanilla Ice Cream (382 kcal, P 68 g, C 12 g, F 5 g/100 g); Milko grécky jogurt 0 % (57 kcal, P 10 g, C 3,5 g, F 0,3 g/100 g); ostatné suroviny podľa generických databázových hodnôt. Výsledok je orientačný.",
+      "reviewFlags": [
+        "NEOTESTOVANÉ: overiť tuhosť, lepivosť a krájateľnosť v praxi.",
+        "Ilustračná fotografia nie je fotografiou hotového receptu.",
+        "Pri dodatočnej vode sa mení hmotnosť a hodnoty na 100 g; energia dávky ostáva prakticky rovnaká."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; alergény sa môžu líšiť podľa použitých sušienok, čokolády a orechových masiel."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Korenená tyčinka s malým množstvom vytlačenej mrkvy, hrozienkami a vlašskými orechmi.",
+    "difficulty": "Jednoduché",
+    "prepTime": 20,
+    "cookTime": 0,
+    "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
+    "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
+    "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
+    "isProteinBar": true
+  },
+  {
+    "id": "protein-bar-blueberry-muffin",
+    "name": "Blueberry Muffin – domáce proteínové tyčinky",
+    "kcal": 89.9,
+    "p": 9,
+    "c": 10.4,
+    "f": 1.3,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "High Protein",
+      "Snack"
+    ],
+    "course": "snack",
+    "method": [
+      "no-bake"
+    ],
+    "img": "https://images.pexels.com/photos/13600668/pexels-photo-13600668.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "desc": "Vanilková tyčinka s lyofilizovanými čučoriedkami a citrónovou kôrou.",
+    "ingredients": [
+      [
+        "GymBeam BeastPink Yum Yum Whey vanilková zmrzlina",
+        "45 g"
+      ],
+      [
+        "jemná ovsená múka",
+        "30 g"
+      ],
+      [
+        "sušené odtučnené mlieko",
+        "15 g"
+      ],
+      [
+        "Milko grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "med",
+        "10 g"
+      ],
+      [
+        "voda",
+        "3 g"
+      ],
+      [
+        "soľ",
+        "0.3 g"
+      ],
+      [
+        "lyofilizované čučoriedky",
+        "8 g"
+      ],
+      [
+        "biela čokoláda",
+        "5 g"
+      ],
+      [
+        "citrónová kôra",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "V miske dôkladne premiešaj whey, ovsenú múku a sušené odtučnené mlieko, aby nezostali hrudky.",
+      "V druhej miske vymiešaj Milko grécky jogurt 0 %, med, vodu a soľ na hustú hladkú zmes. Vlej ju k suchým surovinám.",
+      "Zapracuj lyofilizované čučoriedky, biela čokoláda, citrónová kôra. Miešaj pevnou stierkou, kým vznikne hustá kompaktná hmota. Má držať tvar po stlačení; nesmie tiecť ani sa lepiť ako krém.",
+      "Nechaj zmes 8–10 minút zakrytú odpočívať, aby ovsená múka a vláknina vo whey naviazali vlhkosť. Potom ju krátko premies.",
+      "Hmotu vlož medzi dva papiere na pečenie a vytvaruj obdĺžnik s hrúbkou 1,5–2 cm. Okraje pevne pritlač a povrch uhlaď.",
+      "Zabaľ a chlaď najmenej 2 hodiny, ideálne 4 hodiny. Ostrým nožom nakrájaj na 5 rovnakých tyčiniek a každú odváž.",
+      "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
+    ],
+    "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
+    "sourceUrl": "https://www.pexels.com/photo/muffins-with-fresh-blueberries-13600668/",
+    "yieldCount": 5,
+    "yieldUnit": "tyčiniek",
+    "portionGrams": 30.5,
+    "batchWeight": 152.3,
+    "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
+    "photo": "Inga Kosh · Pexels – ilustračná chuťová fotografia, nie fotografia hotovej SAVOR tyčinky.",
+    "photoUrl": "https://images.pexels.com/photos/13600668/pexels-photo-13600668.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "photoSourceUrl": "https://www.pexels.com/photo/muffins-with-fresh-blueberries-13600668/",
+    "photoLicense": "Pexels License – free use; photographer credited.",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Ilustračná fotografia chuťového profilu; hotová SAVOR tyčinka zatiaľ nebola odfotená.",
+    "nutritionExtras": {
+      "fiber": 1.6,
+      "sugars": 5.5,
+      "saturatedFat": 0.6,
+      "salt": 0.12,
+      "per100g": {
+        "fiber": 5.2,
+        "sugars": 17.9,
+        "saturatedFat": 1.8,
+        "salt": 0.5,
+        "kcal": 295.1,
+        "p": 29.7,
+        "c": 34.1,
+        "f": 4.3
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Whey podľa deklarácie GymBeam BeastPink Yum Yum Whey Vanilla Ice Cream (382 kcal, P 68 g, C 12 g, F 5 g/100 g); Milko grécky jogurt 0 % (57 kcal, P 10 g, C 3,5 g, F 0,3 g/100 g); ostatné suroviny podľa generických databázových hodnôt. Výsledok je orientačný.",
+      "reviewFlags": [
+        "NEOTESTOVANÉ: overiť tuhosť, lepivosť a krájateľnosť v praxi.",
+        "Ilustračná fotografia nie je fotografiou hotového receptu.",
+        "Pri dodatočnej vode sa mení hmotnosť a hodnoty na 100 g; energia dávky ostáva prakticky rovnaká."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; alergény sa môžu líšiť podľa použitých sušienok, čokolády a orechových masiel."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Vanilková tyčinka s lyofilizovanými čučoriedkami a citrónovou kôrou.",
+    "difficulty": "Jednoduché",
+    "prepTime": 20,
+    "cookTime": 0,
+    "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
+    "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
+    "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
+    "isProteinBar": true
+  },
+  {
+    "id": "protein-bar-apple-crumble",
+    "name": "Apple Crumble – domáce proteínové tyčinky",
+    "kcal": 94.3,
+    "p": 9.2,
+    "c": 10.8,
+    "f": 1.7,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "High Protein",
+      "Snack"
+    ],
+    "course": "snack",
+    "method": [
+      "no-bake"
+    ],
+    "img": "https://images.pexels.com/photos/5897503/pexels-photo-5897503.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "desc": "Jablkovo-škoricová tyčinka so sušeným jablkom, ovsenou mrveničkou a vlašskými orechmi.",
+    "ingredients": [
+      [
+        "GymBeam BeastPink Yum Yum Whey vanilková zmrzlina",
+        "45 g"
+      ],
+      [
+        "jemná ovsená múka",
+        "30 g"
+      ],
+      [
+        "sušené odtučnené mlieko",
+        "15 g"
+      ],
+      [
+        "Milko grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "med",
+        "10 g"
+      ],
+      [
+        "voda",
+        "3 g"
+      ],
+      [
+        "soľ",
+        "0.3 g"
+      ],
+      [
+        "sušené jablká",
+        "10 g"
+      ],
+      [
+        "mletá škorica",
+        "0.8 g"
+      ],
+      [
+        "vlašské orechy",
+        "5 g"
+      ],
+      [
+        "jemné ovsené vločky",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "V miske dôkladne premiešaj whey, ovsenú múku a sušené odtučnené mlieko, aby nezostali hrudky.",
+      "V druhej miske vymiešaj Milko grécky jogurt 0 %, med, vodu a soľ na hustú hladkú zmes. Vlej ju k suchým surovinám.",
+      "Zapracuj sušené jablká, mletá škorica, vlašské orechy, jemné ovsené vločky. Miešaj pevnou stierkou, kým vznikne hustá kompaktná hmota. Má držať tvar po stlačení; nesmie tiecť ani sa lepiť ako krém.",
+      "Nechaj zmes 8–10 minút zakrytú odpočívať, aby ovsená múka a vláknina vo whey naviazali vlhkosť. Potom ju krátko premies.",
+      "Hmotu vlož medzi dva papiere na pečenie a vytvaruj obdĺžnik s hrúbkou 1,5–2 cm. Okraje pevne pritlač a povrch uhlaď.",
+      "Zabaľ a chlaď najmenej 2 hodiny, ideálne 4 hodiny. Ostrým nožom nakrájaj na 5 rovnakých tyčiniek a každú odváž.",
+      "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
+    ],
+    "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
+    "sourceUrl": "https://www.pexels.com/photo/sliced-cakes-with-raspberries-on-top-5897503/",
+    "yieldCount": 5,
+    "yieldUnit": "tyčiniek",
+    "portionGrams": 31.8,
+    "batchWeight": 159.1,
+    "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
+    "photo": "ROMAN ODINTSOV · Pexels – ilustračná chuťová fotografia, nie fotografia hotovej SAVOR tyčinky.",
+    "photoUrl": "https://images.pexels.com/photos/5897503/pexels-photo-5897503.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "photoSourceUrl": "https://www.pexels.com/photo/sliced-cakes-with-raspberries-on-top-5897503/",
+    "photoLicense": "Pexels License – free use; photographer credited.",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Ilustračná fotografia chuťového profilu; hotová SAVOR tyčinka zatiaľ nebola odfotená.",
+    "nutritionExtras": {
+      "fiber": 1.7,
+      "sugars": 5.2,
+      "saturatedFat": 0.5,
+      "salt": 0.12,
+      "per100g": {
+        "fiber": 5.2,
+        "sugars": 16.1,
+        "saturatedFat": 1.3,
+        "salt": 0.5,
+        "kcal": 296.3,
+        "p": 29.1,
+        "c": 33.8,
+        "f": 5.2
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Whey podľa deklarácie GymBeam BeastPink Yum Yum Whey Vanilla Ice Cream (382 kcal, P 68 g, C 12 g, F 5 g/100 g); Milko grécky jogurt 0 % (57 kcal, P 10 g, C 3,5 g, F 0,3 g/100 g); ostatné suroviny podľa generických databázových hodnôt. Výsledok je orientačný.",
+      "reviewFlags": [
+        "NEOTESTOVANÉ: overiť tuhosť, lepivosť a krájateľnosť v praxi.",
+        "Ilustračná fotografia nie je fotografiou hotového receptu.",
+        "Pri dodatočnej vode sa mení hmotnosť a hodnoty na 100 g; energia dávky ostáva prakticky rovnaká."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; alergény sa môžu líšiť podľa použitých sušienok, čokolády a orechových masiel."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Jablkovo-škoricová tyčinka so sušeným jablkom, ovsenou mrveničkou a vlašskými orechmi.",
+    "difficulty": "Jednoduché",
+    "prepTime": 20,
+    "cookTime": 0,
+    "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
+    "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
+    "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
+    "isProteinBar": true
+  },
+  {
+    "id": "protein-bar-chocolate-orange",
+    "name": "Chocolate Orange – domáce proteínové tyčinky",
+    "kcal": 95,
+    "p": 9.2,
+    "c": 10.3,
+    "f": 1.8,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "High Protein",
+      "Snack"
+    ],
+    "course": "snack",
+    "method": [
+      "no-bake"
+    ],
+    "img": "https://images.pexels.com/photos/4113292/pexels-photo-4113292.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "desc": "Horká čokoládová tyčinka s pomarančovou kôrou a jemnou kandizovanou chuťou.",
+    "ingredients": [
+      [
+        "GymBeam BeastPink Yum Yum Whey vanilková zmrzlina",
+        "45 g"
+      ],
+      [
+        "jemná ovsená múka",
+        "30 g"
+      ],
+      [
+        "sušené odtučnené mlieko",
+        "15 g"
+      ],
+      [
+        "Milko grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "med",
+        "10 g"
+      ],
+      [
+        "voda",
+        "3 g"
+      ],
+      [
+        "soľ",
+        "0.3 g"
+      ],
+      [
+        "horká čokoláda 70 %",
+        "10 g"
+      ],
+      [
+        "nesladené kakao",
+        "3 g"
+      ],
+      [
+        "kandizovaná pomarančová kôra",
+        "5 g"
+      ],
+      [
+        "pomarančová kôra",
+        "1 g"
+      ]
+    ],
+    "steps": [
+      "V miske dôkladne premiešaj whey, ovsenú múku a sušené odtučnené mlieko, aby nezostali hrudky.",
+      "V druhej miske vymiešaj Milko grécky jogurt 0 %, med, vodu a soľ na hustú hladkú zmes. Vlej ju k suchým surovinám.",
+      "Zapracuj horká čokoláda 70 %, nesladené kakao, kandizovaná pomarančová kôra, pomarančová kôra. Miešaj pevnou stierkou, kým vznikne hustá kompaktná hmota. Má držať tvar po stlačení; nesmie tiecť ani sa lepiť ako krém.",
+      "Nechaj zmes 8–10 minút zakrytú odpočívať, aby ovsená múka a vláknina vo whey naviazali vlhkosť. Potom ju krátko premies.",
+      "Hmotu vlož medzi dva papiere na pečenie a vytvaruj obdĺžnik s hrúbkou 1,5–2 cm. Okraje pevne pritlač a povrch uhlaď.",
+      "Zabaľ a chlaď najmenej 2 hodiny, ideálne 4 hodiny. Ostrým nožom nakrájaj na 5 rovnakých tyčiniek a každú odváž.",
+      "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
+    ],
+    "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
+    "sourceUrl": "https://www.pexels.com/photo/close-up-shot-of-dark-chocolate-bars-4113292/",
+    "yieldCount": 5,
+    "yieldUnit": "tyčiniek",
+    "portionGrams": 31.5,
+    "batchWeight": 157.3,
+    "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
+    "photo": "alleksana · Pexels – ilustračná chuťová fotografia, nie fotografia hotovej SAVOR tyčinky.",
+    "photoUrl": "https://images.pexels.com/photos/4113292/pexels-photo-4113292.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "photoSourceUrl": "https://www.pexels.com/photo/close-up-shot-of-dark-chocolate-bars-4113292/",
+    "photoLicense": "Pexels License – free use; photographer credited.",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Ilustračná fotografia chuťového profilu; hotová SAVOR tyčinka zatiaľ nebola odfotená.",
+    "nutritionExtras": {
+      "fiber": 1.4,
+      "sugars": 5,
+      "saturatedFat": 0.8,
+      "salt": 0.12,
+      "per100g": {
+        "fiber": 4.7,
+        "sugars": 16.1,
+        "saturatedFat": 2.9,
+        "salt": 0.5,
+        "kcal": 302,
+        "p": 29.2,
+        "c": 32.7,
+        "f": 5.9
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Whey podľa deklarácie GymBeam BeastPink Yum Yum Whey Vanilla Ice Cream (382 kcal, P 68 g, C 12 g, F 5 g/100 g); Milko grécky jogurt 0 % (57 kcal, P 10 g, C 3,5 g, F 0,3 g/100 g); ostatné suroviny podľa generických databázových hodnôt. Výsledok je orientačný.",
+      "reviewFlags": [
+        "NEOTESTOVANÉ: overiť tuhosť, lepivosť a krájateľnosť v praxi.",
+        "Ilustračná fotografia nie je fotografiou hotového receptu.",
+        "Pri dodatočnej vode sa mení hmotnosť a hodnoty na 100 g; energia dávky ostáva prakticky rovnaká."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; alergény sa môžu líšiť podľa použitých sušienok, čokolády a orechových masiel."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Horká čokoládová tyčinka s pomarančovou kôrou a jemnou kandizovanou chuťou.",
+    "difficulty": "Jednoduché",
+    "prepTime": 20,
+    "cookTime": 0,
+    "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
+    "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
+    "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
+    "isProteinBar": true
+  },
+  {
+    "id": "protein-bar-strawberry-cheesecake",
+    "name": "Strawberry Cheesecake – domáce proteínové tyčinky",
+    "kcal": 93.4,
+    "p": 9.2,
+    "c": 10.4,
+    "f": 1.6,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "High Protein",
+      "Snack"
+    ],
+    "course": "snack",
+    "method": [
+      "no-bake"
+    ],
+    "img": "https://images.pexels.com/photos/17498808/pexels-photo-17498808.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "desc": "Jahodová tyčinka s krémovou cheesecake chuťou a kúskami bielej čokolády.",
+    "ingredients": [
+      [
+        "GymBeam BeastPink Yum Yum Whey vanilková zmrzlina",
+        "45 g"
+      ],
+      [
+        "jemná ovsená múka",
+        "30 g"
+      ],
+      [
+        "sušené odtučnené mlieko",
+        "15 g"
+      ],
+      [
+        "Milko grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "med",
+        "10 g"
+      ],
+      [
+        "voda",
+        "3 g"
+      ],
+      [
+        "soľ",
+        "0.3 g"
+      ],
+      [
+        "lyofilizované jahody",
+        "8 g"
+      ],
+      [
+        "light cream cheese",
+        "12 g"
+      ],
+      [
+        "biela čokoláda",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "V miske dôkladne premiešaj whey, ovsenú múku a sušené odtučnené mlieko, aby nezostali hrudky.",
+      "V druhej miske vymiešaj Milko grécky jogurt 0 %, med, vodu a soľ na hustú hladkú zmes. Vlej ju k suchým surovinám.",
+      "Zapracuj lyofilizované jahody, light cream cheese, biela čokoláda. Miešaj pevnou stierkou, kým vznikne hustá kompaktná hmota. Má držať tvar po stlačení; nesmie tiecť ani sa lepiť ako krém.",
+      "Nechaj zmes 8–10 minút zakrytú odpočívať, aby ovsená múka a vláknina vo whey naviazali vlhkosť. Potom ju krátko premies.",
+      "Hmotu vlož medzi dva papiere na pečenie a vytvaruj obdĺžnik s hrúbkou 1,5–2 cm. Okraje pevne pritlač a povrch uhlaď.",
+      "Zabaľ a chlaď najmenej 2 hodiny, ideálne 4 hodiny. Ostrým nožom nakrájaj na 5 rovnakých tyčiniek a každú odváž.",
+      "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
+    ],
+    "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
+    "sourceUrl": "https://www.pexels.com/photo/pieces-of-white-chocolate-with-strawberries-and-pistachios-17498808/",
+    "yieldCount": 5,
+    "yieldUnit": "tyčiniek",
+    "portionGrams": 32.7,
+    "batchWeight": 163.3,
+    "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
+    "photo": "Efnan Yılmaz · Pexels – ilustračná chuťová fotografia, nie fotografia hotovej SAVOR tyčinky.",
+    "photoUrl": "https://images.pexels.com/photos/17498808/pexels-photo-17498808.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "photoSourceUrl": "https://www.pexels.com/photo/pieces-of-white-chocolate-with-strawberries-and-pistachios-17498808/",
+    "photoLicense": "Pexels License – free use; photographer credited.",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Ilustračná fotografia chuťového profilu; hotová SAVOR tyčinka zatiaľ nebola odfotená.",
+    "nutritionExtras": {
+      "fiber": 1.4,
+      "sugars": 5.5,
+      "saturatedFat": 0.7,
+      "salt": 0.24,
+      "per100g": {
+        "fiber": 4.5,
+        "sugars": 17,
+        "saturatedFat": 2.2,
+        "salt": 0.6,
+        "kcal": 285.9,
+        "p": 28.4,
+        "c": 32.1,
+        "f": 4.8
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Whey podľa deklarácie GymBeam BeastPink Yum Yum Whey Vanilla Ice Cream (382 kcal, P 68 g, C 12 g, F 5 g/100 g); Milko grécky jogurt 0 % (57 kcal, P 10 g, C 3,5 g, F 0,3 g/100 g); ostatné suroviny podľa generických databázových hodnôt. Výsledok je orientačný.",
+      "reviewFlags": [
+        "NEOTESTOVANÉ: overiť tuhosť, lepivosť a krájateľnosť v praxi.",
+        "Ilustračná fotografia nie je fotografiou hotového receptu.",
+        "Pri dodatočnej vode sa mení hmotnosť a hodnoty na 100 g; energia dávky ostáva prakticky rovnaká."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; alergény sa môžu líšiť podľa použitých sušienok, čokolády a orechových masiel."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Jahodová tyčinka s krémovou cheesecake chuťou a kúskami bielej čokolády.",
+    "difficulty": "Jednoduché",
+    "prepTime": 20,
+    "cookTime": 0,
+    "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
+    "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
+    "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
+    "isProteinBar": true
+  },
+  {
+    "id": "protein-bar-chocolate-hazelnut",
+    "name": "Chocolate Hazelnut – domáce proteínové tyčinky",
+    "kcal": 112.1,
+    "p": 9.7,
+    "c": 10,
+    "f": 3.8,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "High Protein",
+      "Snack"
+    ],
+    "course": "snack",
+    "method": [
+      "no-bake"
+    ],
+    "img": "https://images.pexels.com/photos/35159780/pexels-photo-35159780.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "desc": "Čokoládovo-oriešková tyčinka s lieskovcovým maslom, opečenými lieskovcami a kakaom.",
+    "ingredients": [
+      [
+        "GymBeam BeastPink Yum Yum Whey vanilková zmrzlina",
+        "45 g"
+      ],
+      [
+        "jemná ovsená múka",
+        "30 g"
+      ],
+      [
+        "sušené odtučnené mlieko",
+        "15 g"
+      ],
+      [
+        "Milko grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "med",
+        "10 g"
+      ],
+      [
+        "voda",
+        "3 g"
+      ],
+      [
+        "soľ",
+        "0.3 g"
+      ],
+      [
+        "lieskovcové maslo 100 %",
+        "12 g"
+      ],
+      [
+        "lieskovce, nasekané",
+        "6 g"
+      ],
+      [
+        "horká čokoláda 70 %",
+        "8 g"
+      ],
+      [
+        "nesladené kakao",
+        "3 g"
+      ]
+    ],
+    "steps": [
+      "V miske dôkladne premiešaj whey, ovsenú múku a sušené odtučnené mlieko, aby nezostali hrudky.",
+      "V druhej miske vymiešaj Milko grécky jogurt 0 %, med, vodu a soľ na hustú hladkú zmes. Vlej ju k suchým surovinám.",
+      "Zapracuj lieskovcové maslo 100 %, lieskovce, nasekané, horká čokoláda 70 %, nesladené kakao. Miešaj pevnou stierkou, kým vznikne hustá kompaktná hmota. Má držať tvar po stlačení; nesmie tiecť ani sa lepiť ako krém.",
+      "Nechaj zmes 8–10 minút zakrytú odpočívať, aby ovsená múka a vláknina vo whey naviazali vlhkosť. Potom ju krátko premies.",
+      "Hmotu vlož medzi dva papiere na pečenie a vytvaruj obdĺžnik s hrúbkou 1,5–2 cm. Okraje pevne pritlač a povrch uhlaď.",
+      "Zabaľ a chlaď najmenej 2 hodiny, ideálne 4 hodiny. Ostrým nožom nakrájaj na 5 rovnakých tyčiniek a každú odváž.",
+      "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
+    ],
+    "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
+    "sourceUrl": "https://www.pexels.com/photo/delicious-pistachio-chocolate-bar-snack-35159780/",
+    "yieldCount": 5,
+    "yieldUnit": "tyčiniek",
+    "portionGrams": 33.5,
+    "batchWeight": 167.3,
+    "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
+    "photo": "SiljeAO · Pexels – ilustračná chuťová fotografia, nie fotografia hotovej SAVOR tyčinky.",
+    "photoUrl": "https://images.pexels.com/photos/35159780/pexels-photo-35159780.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "photoSourceUrl": "https://www.pexels.com/photo/delicious-pistachio-chocolate-bar-snack-35159780/",
+    "photoLicense": "Pexels License – free use; photographer credited.",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Ilustračná fotografia chuťového profilu; hotová SAVOR tyčinka zatiaľ nebola odfotená.",
+    "nutritionExtras": {
+      "fiber": 1.8,
+      "sugars": 4.4,
+      "saturatedFat": 1,
+      "salt": 0.12,
+      "per100g": {
+        "fiber": 5.2,
+        "sugars": 13.4,
+        "saturatedFat": 2.9,
+        "salt": 0.5,
+        "kcal": 335.1,
+        "p": 29,
+        "c": 29.7,
+        "f": 11.6
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Whey podľa deklarácie GymBeam BeastPink Yum Yum Whey Vanilla Ice Cream (382 kcal, P 68 g, C 12 g, F 5 g/100 g); Milko grécky jogurt 0 % (57 kcal, P 10 g, C 3,5 g, F 0,3 g/100 g); ostatné suroviny podľa generických databázových hodnôt. Výsledok je orientačný.",
+      "reviewFlags": [
+        "NEOTESTOVANÉ: overiť tuhosť, lepivosť a krájateľnosť v praxi.",
+        "Ilustračná fotografia nie je fotografiou hotového receptu.",
+        "Pri dodatočnej vode sa mení hmotnosť a hodnoty na 100 g; energia dávky ostáva prakticky rovnaká."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; alergény sa môžu líšiť podľa použitých sušienok, čokolády a orechových masiel."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Čokoládovo-oriešková tyčinka s lieskovcovým maslom, opečenými lieskovcami a kakaom.",
+    "difficulty": "Jednoduché",
+    "prepTime": 20,
+    "cookTime": 0,
+    "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
+    "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
+    "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
+    "isProteinBar": true
+  },
+  {
+    "id": "protein-bar-lemon-raspberry",
+    "name": "Lemon Raspberry – domáce proteínové tyčinky",
+    "kcal": 88.9,
+    "p": 9.1,
+    "c": 10.1,
+    "f": 1.3,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "High Protein",
+      "Snack"
+    ],
+    "course": "snack",
+    "method": [
+      "no-bake"
+    ],
+    "img": "https://images.pexels.com/photos/41063184/pexels-photo-41063184.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "desc": "Svieža citrónovo-malinová tyčinka s ovocnou kyslosťou a kúskami bielej čokolády.",
+    "ingredients": [
+      [
+        "GymBeam BeastPink Yum Yum Whey vanilková zmrzlina",
+        "45 g"
+      ],
+      [
+        "jemná ovsená múka",
+        "30 g"
+      ],
+      [
+        "sušené odtučnené mlieko",
+        "15 g"
+      ],
+      [
+        "Milko grécky jogurt 0 %",
+        "35 g"
+      ],
+      [
+        "med",
+        "10 g"
+      ],
+      [
+        "voda",
+        "3 g"
+      ],
+      [
+        "soľ",
+        "0.3 g"
+      ],
+      [
+        "lyofilizované maliny",
+        "6 g"
+      ],
+      [
+        "citrónová šťava",
+        "4 g"
+      ],
+      [
+        "citrónová kôra",
+        "1.5 g"
+      ],
+      [
+        "biela čokoláda",
+        "5 g"
+      ]
+    ],
+    "steps": [
+      "V miske dôkladne premiešaj whey, ovsenú múku a sušené odtučnené mlieko, aby nezostali hrudky.",
+      "V druhej miske vymiešaj Milko grécky jogurt 0 %, med, vodu a soľ na hustú hladkú zmes. Vlej ju k suchým surovinám.",
+      "Zapracuj lyofilizované maliny, citrónová šťava, citrónová kôra, biela čokoláda. Miešaj pevnou stierkou, kým vznikne hustá kompaktná hmota. Má držať tvar po stlačení; nesmie tiecť ani sa lepiť ako krém.",
+      "Nechaj zmes 8–10 minút zakrytú odpočívať, aby ovsená múka a vláknina vo whey naviazali vlhkosť. Potom ju krátko premies.",
+      "Hmotu vlož medzi dva papiere na pečenie a vytvaruj obdĺžnik s hrúbkou 1,5–2 cm. Okraje pevne pritlač a povrch uhlaď.",
+      "Zabaľ a chlaď najmenej 2 hodiny, ideálne 4 hodiny. Ostrým nožom nakrájaj na 5 rovnakých tyčiniek a každú odváž.",
+      "Ak sa hmota po odpočinku drobí, zapracuj najviac 1–2 g vody; ak je lepkavá, nechaj ju dlhšie chladiť. Nepridávaj ďalší jogurt a nespoliehaj sa na mrazenie ako na opravu riedkej hmoty."
+    ],
+    "source": "SAVOR – redakčne spracovaný neotestovaný recept; výživové hodnoty vypočítané z gramáží a databázových hodnôt surovín.",
+    "sourceUrl": "https://www.pexels.com/photo/chocolate-raspberry-tarts-with-white-chocolate-drizzle-41063184/",
+    "yieldCount": 5,
+    "yieldUnit": "tyčiniek",
+    "portionGrams": 31,
+    "batchWeight": 154.8,
+    "nutritionStatus": "Orientačný výpočet. Recept nebol prakticky otestovaný; skutočná hmotnosť sa môže mierne líšiť podľa úpravy konzistencie.",
+    "photo": "Maroš Markovič · Pexels – ilustračná chuťová fotografia, nie fotografia hotovej SAVOR tyčinky.",
+    "photoUrl": "https://images.pexels.com/photos/41063184/pexels-photo-41063184.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "photoSourceUrl": "https://www.pexels.com/photo/chocolate-raspberry-tarts-with-white-chocolate-drizzle-41063184/",
+    "photoLicense": "Pexels License – free use; photographer credited.",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Ilustračná fotografia chuťového profilu; hotová SAVOR tyčinka zatiaľ nebola odfotená.",
+    "nutritionExtras": {
+      "fiber": 1.6,
+      "sugars": 5.2,
+      "saturatedFat": 0.6,
+      "salt": 0.12,
+      "per100g": {
+        "fiber": 5.1,
+        "sugars": 16.8,
+        "saturatedFat": 1.8,
+        "salt": 0.5,
+        "kcal": 287.2,
+        "p": 29.3,
+        "c": 32.6,
+        "f": 4.2
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Whey podľa deklarácie GymBeam BeastPink Yum Yum Whey Vanilla Ice Cream (382 kcal, P 68 g, C 12 g, F 5 g/100 g); Milko grécky jogurt 0 % (57 kcal, P 10 g, C 3,5 g, F 0,3 g/100 g); ostatné suroviny podľa generických databázových hodnôt. Výsledok je orientačný.",
+      "reviewFlags": [
+        "NEOTESTOVANÉ: overiť tuhosť, lepivosť a krájateľnosť v praxi.",
+        "Ilustračná fotografia nie je fotografiou hotového receptu.",
+        "Pri dodatočnej vode sa mení hmotnosť a hodnoty na 100 g; energia dávky ostáva prakticky rovnaká."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; alergény sa môžu líšiť podľa použitých sušienok, čokolády a orechových masiel."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Svieža citrónovo-malinová tyčinka s ovocnou kyslosťou a kúskami bielej čokolády.",
+    "difficulty": "Jednoduché",
+    "prepTime": 20,
+    "cookTime": 0,
+    "tips": "Po odpočinku má hmota pripomínať pevné mäkké modelovacie cesto, nie jogurtový krém. Dodrž množstvo jogurtu; viac tekutiny môže spôsobiť riedku konzistenciu.",
+    "variations": "Nemeň pomer whey, ovseného základu a jogurtu bez nového prepočtu; každá zámena mení hydratáciu aj výživové hodnoty.",
+    "storage": "Uchovávaj v uzavretej nádobe v chladničke pri 2–5 °C najviac 4 dni. Tyčinky oddeľ papierom na pečenie.",
+    "isProteinBar": true
   }
 ]
