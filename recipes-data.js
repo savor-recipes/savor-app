@@ -76926,24 +76926,29 @@ window.SAVOR_RECIPE_DATA =
       "fiber": 2.1,
       "sugars": 7.8,
       "saturatedFat": 1.2,
-      "salt": 0.6
+      "salt": 0.6,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný odhad z generických nutričných hodnôt; konkrétne značky môžu hodnoty zmeniť.",
+      "reviewFlags": [
+        "Pred označením za finálne overiť podľa etikiet použitých značiek a prakticky pripraviť."
+      ]
     },
-    "dietaryFlags": [
-      "high-protein"
-    ],
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": false,
+      "note": "Alergény a nutričné hodnoty over podľa etikiet konkrétnych výrobkov."
+    },
     "isMealPrep": false,
     "isSingleServe": true,
     "about": "Jednoporcové proteínové lievance s jahodami a ľahkým cheesecake krémom.",
     "difficulty": "ľahká",
     "prepTime": 8,
     "cookTime": 7,
-    "tips": [
-      "Cesto rob radšej na menšie lievance, ktoré sa ľahšie obracajú.",
-      "Olej je započítaný v nutričných hodnotách."
-    ],
-    "variations": [
-      "Jahody môžeš vymeniť za maliny; množstvo udrž na 60 g."
-    ],
+    "tips": "Cesto rob radšej na menšie lievance, ktoré sa ľahšie obracajú. Olej je započítaný v nutričných hodnotách.",
+    "variations": "Jahody môžeš vymeniť za maliny; množstvo udrž na 60 g.",
     "storage": "Najlepšie čerstvé; krém a jahody skladuj oddelene v chladničke do 24 hodín."
   },
   {
@@ -77043,24 +77048,29 @@ window.SAVOR_RECIPE_DATA =
       "fiber": 3.7,
       "sugars": 7.1,
       "saturatedFat": 0.8,
-      "salt": 0.3
+      "salt": 0.3,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný odhad z generických nutričných hodnôt; konkrétne značky môžu hodnoty zmeniť.",
+      "reviewFlags": [
+        "Pred označením za finálne overiť podľa etikiet použitých značiek a prakticky pripraviť."
+      ]
     },
-    "dietaryFlags": [
-      "high-protein"
-    ],
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": false,
+      "note": "Alergény a nutričné hodnoty over podľa etikiet konkrétnych výrobkov."
+    },
     "isMealPrep": true,
     "isSingleServe": true,
     "about": "Jednoporcové overnight oats inšpirované chuťou mrkvového koláča.",
     "difficulty": "veľmi ľahká",
     "prepTime": 5,
     "cookTime": 0,
-    "tips": [
-      "Orechy pridaj až ráno, aby si zachovali chrumkavosť.",
-      "Ak použiješ sladený proteín, množstvo sladidla uprav podľa chuti."
-    ],
-    "variations": [
-      "Pre výraznejšiu chuť môžeš pridať 0,2 g kardamómu."
-    ],
+    "tips": "Orechy pridaj až ráno, aby si zachovali chrumkavosť. Ak použiješ sladený proteín, množstvo sladidla uprav podľa chuti.",
+    "variations": "Pre výraznejšiu chuť môžeš pridať 0,2 g kardamómu.",
     "storage": "V uzavretej nádobe v chladničke do 24 hodín."
   },
   {
@@ -77159,24 +77169,29 @@ window.SAVOR_RECIPE_DATA =
       "fiber": 2.8,
       "sugars": 4.5,
       "saturatedFat": 0.9,
-      "salt": 0.6
+      "salt": 0.6,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný odhad z generických nutričných hodnôt; konkrétne značky môžu hodnoty zmeniť.",
+      "reviewFlags": [
+        "Pred označením za finálne overiť podľa etikiet použitých značiek a prakticky pripraviť."
+      ]
     },
-    "dietaryFlags": [
-      "high-protein"
-    ],
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": false,
+      "note": "Alergény a nutričné hodnoty over podľa etikiet konkrétnych výrobkov."
+    },
     "isMealPrep": false,
     "isSingleServe": true,
     "about": "Jednoporcové tekvicové proteínové lievance s domácim pumpkin spice korením.",
     "difficulty": "ľahká",
     "prepTime": 8,
     "cookTime": 7,
-    "tips": [
-      "Použi čisté tekvicové pyré, nie sladenú tekvicovú náplň do koláča.",
-      "Olej na opekanie je zahrnutý vo výpočte."
-    ],
-    "variations": [
-      "Na vrch sa hodí 20 g skyru navyše, ale jeho výživové hodnoty treba pripočítať."
-    ],
+    "tips": "Použi čisté tekvicové pyré, nie sladenú tekvicovú náplň do koláča. Olej na opekanie je zahrnutý vo výpočte.",
+    "variations": "Na vrch sa hodí 20 g skyru navyše, ale jeho výživové hodnoty treba pripočítať.",
     "storage": "V chladničke v uzavretej nádobe do 24 hodín; pred podávaním krátko zohrej."
   },
   {
@@ -77280,25 +77295,29 @@ window.SAVOR_RECIPE_DATA =
       "fiber": 2.9,
       "sugars": 3.2,
       "saturatedFat": 1.5,
-      "salt": 1.2
+      "salt": 1.2,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný odhad z generických nutričných hodnôt; konkrétne značky môžu hodnoty zmeniť.",
+      "reviewFlags": [
+        "Pred označením za finálne overiť podľa etikiet použitých značiek a prakticky pripraviť."
+      ]
     },
-    "dietaryFlags": [
-      "high-protein"
-    ],
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": false,
+      "note": "Alergény a nutričné hodnoty over podľa etikiet konkrétnych výrobkov."
+    },
     "isMealPrep": false,
     "isSingleServe": true,
     "about": "Jednoporcové slané špenátové crêpes s kuracím mäsom a krémovou hubovo-špenátovou náplňou.",
     "difficulty": "stredná",
     "prepTime": 10,
     "cookTime": 10,
-    "tips": [
-      "Cesto musí byť hladké a skôr tekutejšie, aby sa dalo rozliať do tenkej vrstvy.",
-      "Kuracie mäso váž v surovom stave; výživové hodnoty sú počítané zo surovej gramáže.",
-      "Olej aj krémová náplň sú započítané."
-    ],
-    "variations": [
-      "Šampiňóny môžeš nahradiť rovnakým množstvom hlivy."
-    ],
+    "tips": "Cesto musí byť hladké a skôr tekutejšie, aby sa dalo rozliať do tenkej vrstvy. Kuracie mäso váž v surovom stave; výživové hodnoty sú počítané zo surovej gramáže. Olej aj krémová náplň sú započítané.",
+    "variations": "Šampiňóny môžeš nahradiť rovnakým množstvom hlivy.",
     "storage": "Náplň a crêpes skladuj oddelene v chladničke do 24 hodín; pred konzumáciou dôkladne prehrej."
   }
 ];
