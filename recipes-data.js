@@ -75060,5 +75060,636 @@ window.SAVOR_RECIPE_DATA =
     "testStatus": "untested",
     "tryOnly": false,
     "isPublic": true
+  },
+  {
+    "id": "apple-cinnamon-protein-crumble",
+    "name": "Apple cinnamon protein crumble",
+    "kcal": 289,
+    "p": 31.7,
+    "c": 34.2,
+    "f": 4.1,
+    "time": 30,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Dessert",
+      "High Protein",
+      "Single Serve"
+    ],
+    "course": "Dessert",
+    "img": "https://images.pexels.com/photos/9266852/pexels-photo-9266852.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Teplé škoricové jablká s chrumkavou ovsenou posýpkou a hustým vanilkovým skyr krémom.",
+    "ingredients": [
+      [
+        "Jablko, očistené a bez jadrovníka",
+        "100 g"
+      ],
+      [
+        "Skyr biely 0 %",
+        "150 g"
+      ],
+      [
+        "Vanilkový whey proteín",
+        "15 g"
+      ],
+      [
+        "Ovsené vločky",
+        "15 g"
+      ],
+      [
+        "Hladká múka",
+        "3 g"
+      ],
+      [
+        "Maslo",
+        "2 g"
+      ],
+      [
+        "Citrónová šťava",
+        "2 g"
+      ],
+      [
+        "Mletá škorica",
+        "1 g"
+      ],
+      [
+        "Voda na spojenie posýpky",
+        "4 ml"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "1 malá štipka"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C, horný a dolný ohrev. Priprav malú zapekaciu misku s objemom približne 250 ml; nevymazávaj ju olejom.",
+      "Jablko nakrájaj na 1–1,5 cm kocky. Premiešaj ho s citrónovou šťavou, polovicou škorice a trochou sladidla. Rozlož ho do misky.",
+      "Ovsené vločky krátko podrv v mixéri, aby časť zostala hrubšia. Zmiešaj ich s múkou, zvyšnou škoricou a štipkou soli.",
+      "Pridaj 2 g studeného masla a končekmi prstov ho rozotri do vločiek. Po kvapkách pridaj približne 4 ml vody, len kým vzniknú malé hrudky. Zmes nesmie byť mokrá ani kašovitá.",
+      "Posýpku rovnomerne rozlož na jablká. Peč 18–22 minút, kým jablká zmäknú a vrch bude zlatistý. Ak vrch hnedne príliš rýchlo, voľne ho prikry papierom na pečenie.",
+      "Skyr premiešaj s vanilkovým whey, vanilkou a sladidlom. Miešaj najprv pomaly, potom do hladkého hustého krému; ak je príliš tuhý, pridaj po 1 čajovej lyžičke studenej vody.",
+      "Crumble nechaj 5 minút postáť. Krém podávaj vedľa alebo na jednej strane až tesne pred jedením, aby posýpka nezvlhla."
+    ],
+    "portionGrams": 293,
+    "batchWeight": 293,
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "nutritionStatus": "Orientačný výpočet z generických hodnôt všetkých uvedených surovín; finálne hodnoty sa líšia podľa značiek.",
+    "nutritionExtras": {
+      "fiber": 4.6,
+      "sugars": 17.2,
+      "saturatedFat": 1.9,
+      "salt": 0.23,
+      "per100g": {
+        "kcal": 98.5,
+        "p": 10.8,
+        "c": 11.7,
+        "f": 1.4,
+        "fiber": 1.57,
+        "sugars": 5.88,
+        "saturatedFat": 0.66,
+        "salt": 0.08
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet generických nutričných hodnôt všetkých surovín; voda a nekalorické sladidlo majú zanedbateľný energetický príspevok. Hodnoty na 100 g sú prepočítané z odhadovanej hmotnosti surovín pred pečením.",
+      "reviewFlags": [
+        "Neotestované praktickým upečením a odvážením hotovej porcie.",
+        "Hmotnosť porcie je zatiaľ súčet navážených surovín pred pečením; pri pečení sa odparí voda."
+      ]
+    },
+    "source": "SAVOR – vlastná vysokoproteínová adaptácia; nutričné hodnoty orientačne vypočítané zo všetkých uvedených surovín.",
+    "photo": "Valeria Boltneva · Pexels",
+    "photoUrl": "https://images.pexels.com/photos/9266852/pexels-photo-9266852.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/closeup-of-an-apple-crumble-on-a-plate-9266852/",
+    "photoLicense": "Pexels License – free use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Pexels fotografia zobrazuje jablkový crumble s krémovou prílohou; zodpovedá hlavnému jedlu a krémovej vrstve, nejde však o presný záber tejto receptúry.",
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mliečne výrobky a maslo. Skontroluj etikety konkrétneho whey a skyru."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Jablkový crumble s chrumkavou ovsenou posýpkou a vanilkovým proteínovým krémom.",
+    "difficulty": "Ľahké",
+    "prepTime": 10,
+    "cookTime": 20,
+    "tips": "Posýpku pridaj na jablká v nepravidelných hrudkách a krém servíruj oddelene až na konci. Tak zostane vrch chrumkavý.",
+    "variations": "Jablko môžeš nahradiť hruškou, ale pri výmene treba znovu prepočítať výživové hodnoty.",
+    "storage": "Jablkovú časť s posýpkou a krém skladuj oddelene v uzavretých nádobách v chladničke do 24 hodín. Posýpku obnov krátkym ohriatím v rúre alebo air fryeri."
+  },
+  {
+    "id": "blueberry-muffin-protein-bowl",
+    "name": "Blueberry muffin protein bowl",
+    "kcal": 251,
+    "p": 32,
+    "c": 23.9,
+    "f": 3.9,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Dessert",
+      "High Protein",
+      "Single Serve"
+    ],
+    "course": "Dessert",
+    "img": "https://images.pexels.com/photos/33103093/pexels-photo-33103093/free-photo-of-delicious-blueberry-oatmeal-with-almonds.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Jednoporcový pečený ovsený koláč s čučoriedkami, vanilkou a jemnou mandľovou posýpkou.",
+    "ingredients": [
+      [
+        "Skyr biely 0 %",
+        "100 g"
+      ],
+      [
+        "Vanilkový whey proteín",
+        "15 g"
+      ],
+      [
+        "Ovsené vločky, jemne pomleté",
+        "15 g"
+      ],
+      [
+        "Pasterizované vaječné bielky",
+        "50 g"
+      ],
+      [
+        "Čučoriedky",
+        "50 g"
+      ],
+      [
+        "Mandľové lupienky",
+        "3 g"
+      ],
+      [
+        "Kypriaci prášok",
+        "2 g"
+      ],
+      [
+        "Citrónová kôra",
+        "podľa chuti"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "1 malá štipka"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 175 °C, horný a dolný ohrev. Priprav malú zapekaciu misku s objemom 200–250 ml.",
+      "Ovsené vločky rozmixuj na jemnú múku. Zmiešaj ich s whey, kypriacim práškom a štipkou soli.",
+      "V druhej miske metličkou premiešaj skyr, bielky, vanilku, sladidlo a trochu najemno nastrúhanej citrónovej kôry.",
+      "Suchú zmes vmiešaj do mokrej. Miešaj len dovtedy, kým nezmiznú suché miesta; cesto má byť husté, ale pomaly stekavé z lyžice.",
+      "Čučoriedky osušíš papierovou utierkou. Približne 40 g jemne vmiešaj do cesta, zvyšok nechaj na povrch. Ak používaš mrazené, nerozmrazuj ich.",
+      "Cesto prelož do misky, navrch rozlož zvyšné čučoriedky a mandľové lupienky.",
+      "Peč 18–22 minút. Okraje majú byť pevné a stred po jemnom dotyku pružný; špajdľa môže mať vlhké omrvinky, ale nie surové cesto.",
+      "Nechaj 5–8 minút odpočívať. Podávaj v miske, aby sa zachovala mäkká muffinová striedka."
+    ],
+    "portionGrams": 237,
+    "batchWeight": 237,
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "nutritionStatus": "Orientačný výpočet z generických hodnôt všetkých uvedených surovín; finálne hodnoty sa líšia podľa značiek.",
+    "nutritionExtras": {
+      "fiber": 3.2,
+      "sugars": 10.2,
+      "saturatedFat": 0.9,
+      "salt": 0.46,
+      "per100g": {
+        "kcal": 106,
+        "p": 13.5,
+        "c": 10.1,
+        "f": 1.6,
+        "fiber": 1.34,
+        "sugars": 4.32,
+        "saturatedFat": 0.39,
+        "salt": 0.19
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet generických nutričných hodnôt všetkých surovín; nekalorické sladidlo a vanilka podľa chuti nie sú započítané.",
+      "reviewFlags": [
+        "Neotestované praktickým upečením; čas pečenia závisí od rozmeru nádoby a typu rúry.",
+        "Hmotnosť porcie je súčet surovín pred pečením."
+      ]
+    },
+    "source": "SAVOR – vlastná vysokoproteínová adaptácia; nutričné hodnoty orientačne vypočítané zo všetkých uvedených surovín.",
+    "photo": "Iulian Sandu · Pexels",
+    "photoUrl": "https://images.pexels.com/photos/33103093/pexels-photo-33103093/free-photo-of-delicious-blueberry-oatmeal-with-almonds.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/delicious-blueberry-oatmeal-with-almonds-33103093/",
+    "photoLicense": "Pexels License – free use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Pexels fotografia zobrazuje jednoporcovú ovsenú misku s čučoriedkami a mandľami; zodpovedá hlavným surovinám a servírovaniu, nie je presným záberom upečenej verzie.",
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mliečne výrobky, vajcia a mandle. Skontroluj etiketu whey."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Čučoriedková muffinová miska s vanilkovým proteínovým cestom a mandľami.",
+    "difficulty": "Ľahké",
+    "prepTime": 7,
+    "cookTime": 20,
+    "tips": "Nepremiešavaj cesto dlho a neprepekaj ho; whey po vychladnutí ešte spevní striedku.",
+    "variations": "Čučoriedky môžeš nahradiť malinami; výživové hodnoty sa mierne zmenia.",
+    "storage": "Po vychladnutí skladuj prikryté v chladničke do 48 hodín. Pred podávaním krátko zohrej, aby striedka zmäkla."
+  },
+  {
+    "id": "cinnamon-roll-protein-baked-oats",
+    "name": "Cinnamon roll protein baked oats",
+    "kcal": 268,
+    "p": 35.3,
+    "c": 27.8,
+    "f": 2.6,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Dessert",
+      "High Protein",
+      "Single Serve"
+    ],
+    "course": "Dessert",
+    "img": "https://images.pexels.com/photos/13950819/pexels-photo-13950819.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Mäkké pečené ovsené cesto s banánom, škoricovým vírom a studenou vanilkovou skyr polevou.",
+    "ingredients": [
+      [
+        "Ovsené vločky, jemne pomleté",
+        "20 g"
+      ],
+      [
+        "Pasterizované vaječné bielky",
+        "70 g"
+      ],
+      [
+        "Skyr biely 0 % do cesta",
+        "100 g"
+      ],
+      [
+        "Skyr biely 0 % na polevu",
+        "30 g"
+      ],
+      [
+        "Vanilkový whey proteín",
+        "12 g"
+      ],
+      [
+        "Banán, očistený",
+        "25 g"
+      ],
+      [
+        "Mletá škorica",
+        "2 g"
+      ],
+      [
+        "Kypriaci prášok",
+        "2 g"
+      ],
+      [
+        "Voda na škoricový vír",
+        "3 ml"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "1 malá štipka"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 175 °C, horný a dolný ohrev. Priprav malú zapekaciu misku s objemom približne 200 ml.",
+      "Ovsené vločky rozmixuj na jemnú múku. Banán roztlač na hladké pyré.",
+      "Zmiešaj 100 g skyru, bielky a banán. Vmiešaj whey, ovsenú múku, kypriaci prášok, vanilku, štipku soli a polovicu škorice.",
+      "Zvyšnú škoricu zmiešaj s trochou sladidla a 3 ml vody na hustú pastu. Ak je príliš suchá, pridaj vodu po kvapkách.",
+      "Približne dve tretiny cesta daj do misky. Škoricovú pastu rozotri v tenkej špirále a prikry zvyšným cestom; špajdľou vytiahni na povrchu jeden-dva špirálové ťahy.",
+      "Peč 18–22 minút. Okraje musia byť pevné a stred pružný, nie tekutý. Nepeč dlhšie, než je potrebné.",
+      "Zvyšných 30 g skyru premiešaj s vanilkou a sladidlom. Ak chceš polevu redšiu, pridaj 1–2 ml vody.",
+      "Nechaj baked oats 5 minút odpočívať a polevu nanes až tesne pred podávaním."
+    ],
+    "portionGrams": 265,
+    "batchWeight": 265,
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "nutritionStatus": "Orientačný výpočet z generických hodnôt všetkých uvedených surovín; finálne hodnoty sa líšia podľa značiek.",
+    "nutritionExtras": {
+      "fiber": 3.8,
+      "sugars": 9.5,
+      "saturatedFat": 0.8,
+      "salt": 0.5,
+      "per100g": {
+        "kcal": 101.3,
+        "p": 13.3,
+        "c": 10.5,
+        "f": 1,
+        "fiber": 1.45,
+        "sugars": 3.57,
+        "saturatedFat": 0.31,
+        "salt": 0.19
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet generických nutričných hodnôt všetkých surovín; voda, vanilka a nekalorické sladidlo majú zanedbateľný energetický príspevok.",
+      "reviewFlags": [
+        "Neotestované praktickým upečením; overiť, či škoricový vír zostane viditeľný.",
+        "Hmotnosť porcie je súčet surovín pred pečením."
+      ]
+    },
+    "source": "SAVOR – vlastná vysokoproteínová adaptácia; nutričné hodnoty orientačne vypočítané zo všetkých uvedených surovín.",
+    "photo": "Wil Carranza · Pexels",
+    "photoUrl": "https://images.pexels.com/photos/13950819/pexels-photo-13950819.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/oatmeal-beside-fresh-sliced-fruits-13950819/",
+    "photoLicense": "Pexels License – free use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Pexels fotografia zobrazuje škoricovú ovsenú misku s ovocím; zodpovedá ovsenému základu, škorici a banánovej chuti, nie je presným záberom pečenej verzie so škoricovým vírom.",
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mliečne výrobky a vajcia. Skontroluj etiketu whey."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Škoricové baked oats s vanilkovou polevou, inšpirované škoricovou rolkou.",
+    "difficulty": "Ľahké",
+    "prepTime": 7,
+    "cookTime": 18,
+    "tips": "Škoricový vír vytvor až po naliatí prvej vrstvy cesta a neprepekaj stred; whey po vychladnutí spevňuje.",
+    "variations": "Pre výraznejšiu chuť môžeš pridať trochu citrónovej kôry do polevy; makrá sa prakticky nezmenia.",
+    "storage": "Skladuj bez polevy v chladničke do 48 hodín. Polevu uchovaj oddelene a pridaj až pri podávaní."
+  },
+  {
+    "id": "banana-chocolate-protein-baked-oats",
+    "name": "Banana chocolate protein baked oats",
+    "kcal": 287,
+    "p": 34.2,
+    "c": 31.5,
+    "f": 4.6,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Dessert",
+      "High Protein",
+      "Single Serve"
+    ],
+    "course": "Dessert",
+    "img": "https://images.pexels.com/photos/36654567/pexels-photo-36654567/free-photo-of-healthy-breakfast-with-banana-and-chocolate-oatmeal.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Vláčne čokoládové baked oats s banánom, kakaom a drobnými kúskami horkej čokolády.",
+    "ingredients": [
+      [
+        "Ovsené vločky, jemne pomleté",
+        "18 g"
+      ],
+      [
+        "Pasterizované vaječné bielky",
+        "60 g"
+      ],
+      [
+        "Skyr biely 0 %",
+        "100 g"
+      ],
+      [
+        "Čokoládový whey proteín",
+        "15 g"
+      ],
+      [
+        "Banán, očistený",
+        "40 g"
+      ],
+      [
+        "Nesladené kakao",
+        "5 g"
+      ],
+      [
+        "Horká čokoláda",
+        "3 g"
+      ],
+      [
+        "Kypriaci prášok",
+        "2 g"
+      ],
+      [
+        "Voda podľa hustoty cesta",
+        "5 ml"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "1 malá štipka"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 175 °C, horný a dolný ohrev. Priprav malú zapekaciu misku s objemom približne 200 ml.",
+      "Ovsené vločky rozmixuj na jemnú múku. Banán roztlač vidličkou na pyré.",
+      "Skyr premiešaj s bielkami a banánom. V druhej miske zmiešaj ovsenú múku, čokoládový whey, kakao, kypriaci prášok a soľ.",
+      "Suchú zmes vmiešaj do mokrej. Pridaj vanilku a sladidlo. Ak je cesto veľmi husté, pridaj 5 ml vody; má byť husté, ale roztierateľné.",
+      "Horkú čokoládu nasekaj najemno. Väčšinu vmiešaj do cesta a zvyšok rozlož navrch.",
+      "Cesto prelož do misky a povrch zarovnaj. Peč 17–21 minút; okraje majú byť pevné a stred vláčny, nie surový.",
+      "Nechaj 5–8 minút odpočívať. Podávaj teplé, keď je čokoláda ešte mierne mäkká."
+    ],
+    "portionGrams": 248,
+    "batchWeight": 248,
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "nutritionStatus": "Orientačný výpočet z generických hodnôt všetkých uvedených surovín; finálne hodnoty sa líšia podľa značiek.",
+    "nutritionExtras": {
+      "fiber": 4.9,
+      "sugars": 10.9,
+      "saturatedFat": 2.1,
+      "salt": 0.48,
+      "per100g": {
+        "kcal": 115.8,
+        "p": 13.8,
+        "c": 12.7,
+        "f": 1.8,
+        "fiber": 1.99,
+        "sugars": 4.39,
+        "saturatedFat": 0.83,
+        "salt": 0.19
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet generických nutričných hodnôt všetkých surovín; voda, vanilka a nekalorické sladidlo majú zanedbateľný energetický príspevok.",
+      "reviewFlags": [
+        "Neotestované praktickým upečením; kontrolovať čas, aby whey nevysušil stred.",
+        "Hmotnosť porcie je súčet surovín pred pečením."
+      ]
+    },
+    "source": "SAVOR – vlastná vysokoproteínová adaptácia; nutričné hodnoty orientačne vypočítané zo všetkých uvedených surovín.",
+    "photo": "Yisenia Soto · Pexels",
+    "photoUrl": "https://images.pexels.com/photos/36654567/pexels-photo-36654567/free-photo-of-healthy-breakfast-with-banana-and-chocolate-oatmeal.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/healthy-breakfast-with-banana-and-chocolate-oatmeal-36654567/",
+    "photoLicense": "Pexels License – free use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Pexels fotografia zobrazuje ovsenú misku s banánom a čokoládou; zodpovedá hlavným surovinám a servírovaniu, nie je presným záberom pečenej verzie.",
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mliečne výrobky, vajcia a čokoládu. Skontroluj etiketu whey a čokolády."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Čokoládovo-banánové baked oats s kúskami horkej čokolády.",
+    "difficulty": "Ľahké",
+    "prepTime": 7,
+    "cookTime": 18,
+    "tips": "Banán musí byť zrelý. Stred nechaj vláčny, ale nie tekutý; po vytiahnutí ešte spevnie.",
+    "variations": "Môžeš pridať štipku instantnej kávy na zvýraznenie čokolády; makrá sa zmenia len minimálne.",
+    "storage": "Najlepšie chutí čerstvé. Zvyšok skladuj prikrytý v chladničke do 24–48 hodín a pred podávaním krátko zohrej."
+  },
+  {
+    "id": "mini-tiramisu-layered-protein-dessert",
+    "name": "Mini tiramisu – layered protein dessert",
+    "kcal": 251,
+    "p": 34.6,
+    "c": 24.4,
+    "f": 2.6,
+    "time": 15,
+    "tag": "High Protein",
+    "cats": [
+      "Sweet Treats",
+      "Dessert",
+      "High Protein",
+      "Single Serve"
+    ],
+    "course": "Dessert",
+    "img": "https://images.pexels.com/photos/31238979/pexels-photo-31238979/free-photo-of-charming-tiramisu-dessert-in-glass-jars.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Nepečené jednoporcové tiramisu s kávou namočenými piškótami, jemným vanilkovo-tvarohovým krémom a kakaom.",
+    "ingredients": [
+      [
+        "Skyr biely 0 %",
+        "120 g"
+      ],
+      [
+        "Jemný nízkotučný tvaroh",
+        "80 g"
+      ],
+      [
+        "Vanilkový whey proteín",
+        "12 g"
+      ],
+      [
+        "Piškóty Savoiardi",
+        "18 g"
+      ],
+      [
+        "Vychladnuté espresso",
+        "30 ml"
+      ],
+      [
+        "Nesladené kakao",
+        "3 g"
+      ],
+      [
+        "Vanilka",
+        "podľa chuti"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "1 malá štipka"
+      ]
+    ],
+    "steps": [
+      "Priprav 30 ml espressa a nechaj ho úplne vychladnúť. Priprav jeden nízky pohár s objemom približne 250–300 ml.",
+      "Skyr a nízkotučný tvaroh premiešaj metličkou dohladka. Ak je tvaroh hrudkovitý, krátko ho prepasíruj alebo rozmixuj.",
+      "Postupne vmiešaj vanilkový whey, vanilku, sladidlo a malú štipku soli. Miešaj pomaly, aby krém zostal hladký. Ak je príliš tuhý, pridaj 1–2 čajové lyžičky studenej vody; vodu navyše treba započítať do hmotnosti.",
+      "Savoiardi nalám na kúsky vhodné do pohára. Každý kúsok krátko namoč do vychladnutého espressa; stačí rýchle ponorenie, aby sa nerozpadol.",
+      "Na dno pohára rozlož polovicu piškót. Pridaj polovicu krému, potom druhú vrstvu piškót a zvyšný krém.",
+      "Povrch zarovnaj, pohár zakry a nechaj v chladničke aspoň 3–4 hodiny, ideálne cez noc, aby piškóty zmäkli.",
+      "Tesne pred podávaním preosej na povrch 3 g kakaa. Kakao nepridávaj pred chladením, aby nenavlhlo."
+    ],
+    "portionGrams": 263,
+    "batchWeight": 263,
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "nutritionStatus": "Orientačný výpočet z generických hodnôt všetkých uvedených surovín; finálne hodnoty sa líšia podľa značiek.",
+    "nutritionExtras": {
+      "fiber": 1.4,
+      "sugars": 14.9,
+      "saturatedFat": 1.3,
+      "salt": 0.33,
+      "per100g": {
+        "kcal": 95.6,
+        "p": 13.1,
+        "c": 9.3,
+        "f": 1,
+        "fiber": 0.52,
+        "sugars": 5.68,
+        "saturatedFat": 0.49,
+        "salt": 0.13
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet generických nutričných hodnôt všetkých surovín vrátane 30 ml espressa; nekalorické sladidlo a vanilka podľa chuti nie sú započítané.",
+      "reviewFlags": [
+        "Neotestované praktickou prípravou a chladením; overiť, či pomer krému a piškót vytvorí stabilné vrstvy.",
+        "Výživové hodnoty Savoiardi a tvarohu sa môžu výrazne líšiť podľa značky."
+      ]
+    },
+    "source": "SAVOR – vlastná vysokoproteínová adaptácia klasického vrstveného tiramisu; nutričné hodnoty orientačne vypočítané zo všetkých uvedených surovín.",
+    "photo": "Vladimir Srajber · Pexels",
+    "photoUrl": "https://images.pexels.com/photos/31238979/pexels-photo-31238979/free-photo-of-charming-tiramisu-dessert-in-glass-jars.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/charming-tiramisu-dessert-in-glass-jars-31238979/",
+    "photoLicense": "Pexels License – free use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Pexels fotografia zobrazuje vrstvené tiramisu v sklenených pohároch s kakaom a piškótami; zodpovedá typu dezertu a servírovaniu, nejde o presný záber našej proteínovej verzie.",
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mliečne výrobky a piškóty s vajcami/lepkovou múkou. Skontroluj etiketu Savoiardi, tvarohu a whey."
+    },
+    "isMealPrep": true,
+    "isSingleServe": true,
+    "about": "Klasické vrstvené mini tiramisu s ľahším proteínovým krémom zo skyru a tvarohu.",
+    "difficulty": "Ľahké",
+    "prepTime": 15,
+    "cookTime": 0,
+    "tips": "Piškóty namáčaj iba krátko a kakao preosej až pred servírovaním. Krém musí byť hladký ešte pred vrstvením.",
+    "variations": "Espresso môžeš nahradiť bezkofeínovou kávou; výživové hodnoty zostanú takmer rovnaké.",
+    "storage": "Uchovávaj zakryté v chladničke a spotrebuj do 24 hodín. Kakao pridaj až tesne pred podávaním."
   }
 ];
