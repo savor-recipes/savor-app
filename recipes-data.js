@@ -75738,10 +75738,10 @@ window.SAVOR_RECIPE_DATA =
   {
     "id": "savor-chocolate-orange-protein-pudding",
     "name": "Čokoládovo-pomarančový proteinový puding",
-    "kcal": 277,
-    "p": 40.3,
-    "c": 22,
-    "f": 3.8,
+    "kcal": 280,
+    "p": 40.5,
+    "c": 22.4,
+    "f": 3.9,
     "time": 15,
     "tag": "High Protein",
     "cats": [
@@ -75793,7 +75793,7 @@ window.SAVOR_RECIPE_DATA =
         "18 g"
       ],
       [
-        "Sladidlo",
+        "Tekuté sladidlo bez cukru (napr. na báze sukralózy)",
         "8 g alebo podľa chuti"
       ],
       [
@@ -75831,26 +75831,26 @@ window.SAVOR_RECIPE_DATA =
     "yieldUnit": "veľká porcia",
     "portionGrams": 373,
     "batchWeight": 373,
-    "nutritionStatus": "Orientačný výpočet z generických hodnôt; výsledok závisí najmä od konkrétneho tvarohu, skyru, whey a horkej čokolády.",
+    "nutritionStatus": "Orientačný výpočet z generických hodnôt; výsledok závisí najmä od konkrétneho tvarohu, skyru, whey a horkej čokolády. Použi tekuté sladidlo, aby v studenom kréme nezostali kryštáliky.",
     "nutritionExtras": {
-      "fiber": 3.7,
-      "sugars": 15.9,
+      "fiber": 3.9,
+      "sugars": 16,
       "saturatedFat": 1.9,
       "salt": 0.27,
       "per100g": {
-        "fiber": 0.99,
-        "sugars": 4.26,
+        "fiber": 1.05,
+        "sugars": 4.29,
         "saturatedFat": 0.51,
         "salt": 0.07,
-        "kcal": 74.4,
-        "p": 10.8,
-        "c": 5.9,
+        "kcal": 75.1,
+        "p": 10.9,
+        "c": 6,
         "f": 1
       },
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Odhad z generických hodnôt potravín. Celá porcia približne 277 kcal, 40,3 g bielkovín, 22,0 g sacharidov a 3,8 g tuku.",
+      "method": "Odhad z generických hodnôt potravín vrátane vanilkového extraktu; celá porcia približne 280 kcal, 40,5 g bielkovín, 22,4 g sacharidov a 3,9 g tuku.",
       "reviewFlags": [
         "Neoverené praktickým vychladením a kontrolou konzistencie.",
         "Výživové hodnoty sa líšia podľa etikiet konkrétnych značiek."
