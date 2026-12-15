@@ -77765,5 +77765,752 @@ window.SAVOR_RECIPE_DATA = [
     "tips": "Cesto rozotri rovnomerne a nevynechaj predpečenie. Ak je stred po 12 minútach stále mäkký a vlhký, pred obložením ho dopeč; paradajky môžeš osušiť papierovou utierkou, aby nepustili priveľa vody.",
     "variations": "Morčaciu šunku môžeš nahradiť kuracou šunkou s podobnými nutričnými hodnotami. Zmenu vždy prepočítaj podľa etikety.",
     "storage": "Najlepšia je čerstvá. Zvyšok skladuj v uzavretej nádobe v chladničke do 24 hodín a dôkladne prehrej v rúre alebo na panvici."
+  },
+  {
+    "id": "creamy-tuscan-chicken-light",
+    "name": "Creamy Tuscan Chicken – ľahká krémová verzia",
+    "kcal": 274,
+    "p": 41.3,
+    "c": 11.4,
+    "f": 7.2,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Single Serve",
+      "Italian"
+    ],
+    "course": "Main",
+    "img": "https://images.pexels.com/photos/33481695/pexels-photo-33481695/free-photo-of-baked-chicken-with-creamy-spinach-dip.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "desc": "Šťavnaté kuracie prsia v jemnej krémovej omáčke z cottage syra a skyru so špenátom, sušenými paradajkami, cesnakom a parmezánom.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "120 g"
+      ],
+      [
+        "Cottage cheese light",
+        "40 g"
+      ],
+      [
+        "Skyr natural",
+        "40 g"
+      ],
+      [
+        "Sušené paradajky, nie v oleji",
+        "8 g"
+      ],
+      [
+        "Baby špenát",
+        "60 g"
+      ],
+      [
+        "Parmezán",
+        "5 g"
+      ],
+      [
+        "Cesnak",
+        "5 g"
+      ],
+      [
+        "Olivový olej",
+        "1 g"
+      ],
+      [
+        "Kurací vývar",
+        "30 ml"
+      ],
+      [
+        "Sušené oregano",
+        "0,5 g"
+      ],
+      [
+        "Sušená bazalka",
+        "0,5 g"
+      ],
+      [
+        "Čierne korenie",
+        "0,3 g"
+      ],
+      [
+        "Soľ",
+        "0,8 g"
+      ],
+      [
+        "Chilli vločky",
+        "malá štipka"
+      ]
+    ],
+    "steps": [
+      "Kuracie prsia osušíš a pozdĺžne prekrojíš na dva tenšie plátky. Obe strany ochutíš soľou, čiernym korením, oreganom a bazalkou.",
+      "Na nepriľnavej panvici rozotrieš 1 g olivového oleja. Mäso opekáš na stredne vyššej teplote približne 3–4 minúty z každej strany podľa hrúbky. Odložíš ho bokom; pred podávaním musí najhrubšia časť dosiahnuť 74 °C.",
+      "Do tej istej panvice pridáš nasekaný cesnak a nadrobno nakrájané sušené paradajky. Opekáš len 20–30 sekúnd, aby cesnak nezhnedol.",
+      "Prileješ vývar, vareškou uvoľníš prípečky a pridáš špenát. Miešaš, kým špenát zvädne a prebytočná tekutina sa mierne odparí.",
+      "Cottage rozmixuješ so skyrom do hladkého krému. Panvicu stiahneš na nízku teplotu a krém vmiešaš do špenátovej zmesi. Nevaríš prudko, aby sa omáčka nezrazila.",
+      "Pridáš parmezán a štipku chilli. Ochutnáš a podľa potreby upravíš soľ a korenie. Ak je omáčka príliš hustá, pridaj 5–10 ml horúcej vody; ďalší vývar už nie je potrebný.",
+      "Kurča vrátiš do panvice aj so šťavou, obalíš omáčkou a krátko prehreješ. Podávaš ihneď."
+    ],
+    "source": "SAVOR – vlastná odľahčená adaptácia klasického Creamy Tuscan Chicken.",
+    "sourceUrl": "",
+    "photo": "Ilustračná fotografia kuracieho mäsa na krémovom špenátovom základe; nezobrazuje presne našu cottage omáčku ani sušené paradajky. Fotografka: Golboo Maghooli · Pexels.",
+    "photoUrl": "https://images.pexels.com/photos/33481695/pexels-photo-33481695/free-photo-of-baked-chicken-with-creamy-spinach-dip.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "photoSourceUrl": "https://www.pexels.com/photo/baked-chicken-with-creamy-spinach-dip-33481695/",
+    "photoLicense": "Pexels License – free to use subject to license terms",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "illustrative",
+    "portionGrams": 270,
+    "batchWeight": 270,
+    "nutritionStatus": "Odhad z generických nutričných hodnôt; započítané všetky ingrediencie vrátane 1 g oleja. Hodnoty sa môžu líšiť podľa cottage, skyru a vývaru.",
+    "nutritionExtras": {
+      "fiber": 2.1,
+      "sugars": 4.5,
+      "saturatedFat": 2.5,
+      "salt": 1.2,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet odhadovaných nutričných hodnôt všetkých ingrediencií na jednu porciu.",
+      "reviewFlags": [
+        "Pri sušených paradajkách použitých v oleji treba hodnoty prepočítať."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "isPublic": true,
+    "tryOnly": false,
+    "about": "Ľahšia krémová toskánska klasika s cottage syrom a skyrom namiesto smotany.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 15,
+    "tips": "Cottage so skyrom rozmixuj dohladka a pridávaj až po stiahnutí panvice z vysokej teploty; omáčka zostane hladšia.",
+    "variations": "Kto chce výraznejšiu chuť, môže pridať 1 g extra parmezánu, ale treba prepočítať makrá.",
+    "storage": "Skladuj v uzavretej nádobe v chladničke do 2 dní. Ohrievaj pomaly na nízkej teplote s lyžicou vody."
+  },
+  {
+    "id": "lemon-pepper-chicken-light",
+    "name": "Lemon Pepper Chicken s brokolicou a citrónovým dipom",
+    "kcal": 268,
+    "p": 40.8,
+    "c": 12.5,
+    "f": 6.3,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Single Serve"
+    ],
+    "course": "Main",
+    "img": "https://images.pexels.com/photos/6896080/pexels-photo-6896080.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "desc": "Šťavnaté citrónovo-korenisté kuracie prsia s brokolicou a sviežim skyr dipom s citrónovou kôrou a petržlenom.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "140 g"
+      ],
+      [
+        "Skyr natural",
+        "50 g"
+      ],
+      [
+        "Brokolica",
+        "120 g"
+      ],
+      [
+        "Olivový olej",
+        "2 g"
+      ],
+      [
+        "Citrónová šťava",
+        "12 g"
+      ],
+      [
+        "Citrónová kôra",
+        "0,5 g"
+      ],
+      [
+        "Cesnak",
+        "4 g"
+      ],
+      [
+        "Čierne korenie, čerstvo mleté",
+        "0,7 g"
+      ],
+      [
+        "Sušená cibuľa",
+        "0,5 g"
+      ],
+      [
+        "Soľ",
+        "0,8 g"
+      ],
+      [
+        "Petržlenová vňať",
+        "2 g"
+      ],
+      [
+        "Voda",
+        "10 ml"
+      ]
+    ],
+    "steps": [
+      "Kuracie mäso osušíš. Ak je hrubé, pozdĺžne ho prekrojíš na rovnomerné plátky. Zmiešaš 8 g citrónovej šťavy, polovicu citrónovej kôry, čierne korenie, sušenú cibuľu, soľ a pretlačený cesnak.",
+      "Mäso obalíš v marináde a necháš 10–15 minút odležať. Nemarinuj ho dlhšie, aby citrón nezačal meniť povrch mäsa.",
+      "Brokolicu rozdelíš na malé ružičky a uvaríš v pare približne 5–6 minút, aby bola mäkká, ale stále mierne pevná. Jemne osolíš.",
+      "Na panvici rozohreješ 2 g oleja. Kurča opečieš z oboch strán do zlata, približne 4–5 minút na stranu podľa hrúbky. V najhrubšej časti musí dosiahnuť 74 °C. Necháš 3 minúty odpočívať.",
+      "Skyr zmiešaš so zvyšnými 4 g citrónovej šťavy, zvyškom kôry, petržlenovou vňaťou a 10 ml vody. Dochutíš štipkou soli a čierneho korenia.",
+      "Kurča nakrájaš naprieč vláknami a podávaš s brokolicou a citrónovým dipom. Všetok olej aj dip sú zahrnuté v nutričných hodnotách."
+    ],
+    "source": "SAVOR – vlastná adaptácia citrónovo-korenistého kurčaťa.",
+    "sourceUrl": "",
+    "photo": "Ilustračná fotografia pečených kuracích pŕs s citrónom; naše jedlo sa podáva s brokolicou a skyr dipom. Fotograf: Eiliv Aceron · Pexels.",
+    "photoUrl": "https://images.pexels.com/photos/6896080/pexels-photo-6896080.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "photoSourceUrl": "https://www.pexels.com/photo/a-delicious-roasted-chicken-with-lemon-slices-6896080/",
+    "photoLicense": "Pexels License – free to use subject to license terms",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "illustrative",
+    "portionGrams": 290,
+    "batchWeight": 290,
+    "nutritionStatus": "Odhad z generických nutričných hodnôt; započítaný celý dip, brokolica a 2 g oleja.",
+    "nutritionExtras": {
+      "fiber": 3.1,
+      "sugars": 3,
+      "saturatedFat": 1.1,
+      "salt": 0.9,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet odhadovaných nutričných hodnôt všetkých ingrediencií na jednu porciu.",
+      "reviewFlags": [
+        "Hodnoty závisia najmä od konkrétneho skyru a veľkosti kuracích pŕs."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "isPublic": true,
+    "tryOnly": false,
+    "about": "Citrónovo-korenisté kurča s brokolicou a ľahkým skyr dipom.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 15,
+    "tips": "Mäso nechaj po opečení odpočívať a krájaj ho naprieč vláknami. Citrónovú kôru strúhaj iba zo žltej časti.",
+    "variations": "Brokolicu možno vymeniť za zelené fazuľky s podobnou hmotnosťou; makrá sa mierne zmenia.",
+    "storage": "Kurča s brokolicou skladuj v chladničke do 2 dní. Dip skladuj oddelene."
+  },
+  {
+    "id": "chicken-caesar-crunch-salad-light",
+    "name": "Chicken Caesar Crunch Salad – chrumkavý šalát",
+    "kcal": 280,
+    "p": 38.9,
+    "c": 13.4,
+    "f": 7.6,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Salad",
+      "Single Serve"
+    ],
+    "course": "Main",
+    "img": "https://images.pexels.com/photos/8251537/pexels-photo-8251537.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "desc": "Rímsky šalát s chrumkavým panko kurčaťom, ľahkým skyr Caesar dressingom, ančovičkou a parmezánom.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "110 g"
+      ],
+      [
+        "Vaječný bielok",
+        "20 g"
+      ],
+      [
+        "Panko strúhanka",
+        "8 g"
+      ],
+      [
+        "Parmezán do obalu a na posyp",
+        "9 g"
+      ],
+      [
+        "Rímsky šalát",
+        "100 g"
+      ],
+      [
+        "Skyr natural",
+        "50 g"
+      ],
+      [
+        "Dijonská horčica",
+        "4 g"
+      ],
+      [
+        "Citrónová šťava",
+        "6 g"
+      ],
+      [
+        "Ančovička",
+        "3 g"
+      ],
+      [
+        "Cesnak",
+        "2 g"
+      ],
+      [
+        "Worcestershire omáčka",
+        "2 g"
+      ],
+      [
+        "Olivový olej",
+        "1 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "0,5 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhreješ na 210 °C, teplovzdušnú na 190 °C. Kuracie prsia pozdĺžne rozrežeš na tenký rovnomerný plátok a jemne naklepeš.",
+      "Mäso z oboch strán dochutíš soľou a čiernym korením. Bielok rozšľaháš. Panko zmiešaš so 4 g z celkového množstva parmezánu.",
+      "Kurča namočíš do bielka a obalíš v panko-parmezánovej zmesi. Jemne pritlačíš, aby obal držal. Povrch potrieš odváženým 1 g oleja.",
+      "Pečieš na mriežke alebo papieri na pečenie približne 12–16 minút podľa hrúbky; v polovici opatrne obrátiš. Krusta má byť zlatistá a mäso musí dosiahnuť 74 °C. Necháš 3 minúty odpočívať.",
+      "Ančovičku roztlačíš na pastu a zmiešaš so skyrom, horčicou, citrónovou šťavou, pretlačeným cesnakom a Worcestershire omáčkou. Pridáš čierne korenie a soľ až po ochutnaní, pretože ančovička aj parmezán sú slané.",
+      "Rímsky šalát umyješ a veľmi dôkladne osušíš. Natrháš ho na väčšie kúsky a premiešaš s väčšinou dressingu.",
+      "Kurča nakrájaš až tesne pred podávaním. Položíš ho na šalát, pridáš zvyšný dressing a zvyšných 5 g parmezánu. Podávaj okamžite, aby krusta nezvlhla."
+    ],
+    "source": "SAVOR – ľahká vlastná adaptácia Chicken Caesar Salad.",
+    "sourceUrl": "",
+    "photo": "Ilustračná fotografia Caesar šalátu s kuracím mäsom a parmezánom; krusta a dressing sa môžu od našej verzie líšiť. Fotografka: Julia Filirovska · Pexels.",
+    "photoUrl": "https://images.pexels.com/photos/8251537/pexels-photo-8251537.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "photoSourceUrl": "https://www.pexels.com/photo/close-up-of-caesar-salad-8251537/",
+    "photoLicense": "Pexels License – free to use subject to license terms",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "illustrative",
+    "portionGrams": 290,
+    "batchWeight": 290,
+    "nutritionStatus": "Odhad z generických nutričných hodnôt; zahŕňa celý dressing, panko, oba diely parmezánu aj 1 g oleja.",
+    "nutritionExtras": {
+      "fiber": 2.1,
+      "sugars": 2.8,
+      "saturatedFat": 2.1,
+      "salt": 1.4,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet odhadovaných nutričných hodnôt všetkých ingrediencií na jednu porciu.",
+      "reviewFlags": [
+        "Ančovička a Worcestershire omáčka sa líšia obsahom soli podľa značky."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko, vajce, ryby a lepok."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "isPublic": true,
+    "tryOnly": false,
+    "about": "Chrumkavý kurací Caesar šalát s ľahkým ančovičkovým skyr dressingom.",
+    "difficulty": "Stredné",
+    "prepTime": 12,
+    "cookTime": 13,
+    "tips": "Šalát musí byť úplne suchý a kurča pridaj až tesne pred jedlom. Vďaka mriežke zostane spodok obalu suchší.",
+    "variations": "Pre bezrybiu verziu vynechaj ančovičku a Worcestershire omáčku a dochuť trochou kapár; makrá a chuť sa zmenia.",
+    "storage": "Dressing a šalát skladuj oddelene do 2 dní. Obalené kurča skladuj oddelene a ohrievaj v rúre alebo air fryeri."
+  },
+  {
+    "id": "creamy-tuna-cottage-bowl",
+    "name": "Creamy Tuna Cottage Bowl – tuniaková cottage miska",
+    "kcal": 262,
+    "p": 42.1,
+    "c": 13,
+    "f": 5.2,
+    "time": 10,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "High Protein",
+      "No Cook",
+      "Single Serve"
+    ],
+    "course": "Main",
+    "img": "https://images.pexels.com/photos/20778523/pexels-photo-20778523/free-photo-of-salad-in-bowl.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "desc": "Krémová miska z tuniaka, cottage syra a skyru s uhorkou, paradajkami, červenou cibuľou, olivami a citrónovým kôprom.",
+    "ingredients": [
+      [
+        "Tuniak vo vlastnej šťave, odkvapkaný",
+        "100 g"
+      ],
+      [
+        "Cottage cheese light",
+        "100 g"
+      ],
+      [
+        "Uhorka",
+        "80 g"
+      ],
+      [
+        "Cherry paradajky",
+        "80 g"
+      ],
+      [
+        "Červená cibuľa",
+        "20 g"
+      ],
+      [
+        "Čierne olivy",
+        "8 g"
+      ],
+      [
+        "Skyr natural",
+        "20 g"
+      ],
+      [
+        "Citrónová šťava",
+        "8 g"
+      ],
+      [
+        "Čerstvý kôpor",
+        "2 g"
+      ],
+      [
+        "Dijonská horčica",
+        "3 g"
+      ],
+      [
+        "Cesnakový prášok",
+        "0,3 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "podľa potreby"
+      ]
+    ],
+    "steps": [
+      "Tuniaka dôkladne odkvapkáš a rozdelíš vidličkou na väčšie kúsky. Zeleninu umyješ a osušíš.",
+      "Približne polovicu cottage syra rozmixuješ so skyrom, citrónovou šťavou a horčicou na hladký krém.",
+      "Uhorku nakrájaš na malé kocky, paradajky na štvrtiny a červenú cibuľu na veľmi tenké pásiky. Olivy nasekáš.",
+      "Krém premiešaš so zvyšným cottage syrom, cesnakovým práškom, korením a nasekaným kôprom.",
+      "Jemne vmiešaš tuniaka, aby zostali aj väčšie kúsky. Nakoniec pridáš zeleninu a olivy.",
+      "Necháš 2 minúty odležať a ochutnáš. Soľ pridávaj až na konci, pretože tuniak aj olivy môžu byť slané. Podávaj vychladené."
+    ],
+    "source": "SAVOR – vlastná vysokoproteínová tuniaková miska.",
+    "sourceUrl": "",
+    "photo": "Ilustračná fotografia misky s tuniakom a zeleninou; nezobrazuje cottage krém ani presnú zeleninovú kombináciu. Fotografka: Nadin Sh · Pexels.",
+    "photoUrl": "https://images.pexels.com/photos/20778523/pexels-photo-20778523/free-photo-of-salad-in-bowl.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "photoSourceUrl": "https://www.pexels.com/photo/salad-in-bowl-20778523/",
+    "photoLicense": "Pexels License – free to use subject to license terms",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "illustrative",
+    "portionGrams": 461,
+    "batchWeight": 461,
+    "nutritionStatus": "Odhad z generických nutričných hodnôt; tuniak je vážený po odkvapkaní a všetka zelenina, olivy aj dressing sú zahrnuté.",
+    "nutritionExtras": {
+      "fiber": 2.2,
+      "sugars": 5,
+      "saturatedFat": 1,
+      "salt": 1.6,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet odhadovaných nutričných hodnôt všetkých ingrediencií na jednu porciu.",
+      "reviewFlags": [
+        "Výsledok závisí od obsahu soli v tuniaku, cottage syre a olivách."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a ryby."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "isPublic": true,
+    "tryOnly": false,
+    "about": "Rýchla studená vysokoproteínová miska s hladkým cottage dressingom a tuniakom.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "tips": "Tuniaka naozaj dobre odkvapkaj a zeleninu osušíš, aby sa krém nezriedil. Časť cottage rozmixuj, zvyšok nechaj pre textúru.",
+    "variations": "Olivy možno vynechať a nahradiť ich 8 g uhorky navyše; chuť aj makrá sa mierne zmenia.",
+    "storage": "Skladuj v uzavretej nádobe v chladničke a spotrebuj do 24 hodín."
+  },
+  {
+    "id": "crispy-tuna-potato-cakes",
+    "name": "Crispy Tuna Potato Cakes – chrumkavé tuniakovo-zemiakové placky",
+    "kcal": 298,
+    "p": 37.9,
+    "c": 26,
+    "f": 4.5,
+    "time": 30,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Single Serve"
+    ],
+    "course": "Main",
+    "img": "https://images.pexels.com/photos/8732583/pexels-photo-8732583.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "desc": "Tri malé zlatisté placky z tuniaka a zemiakov s jarnou cibuľkou a chladivým kôprovým cottage dipom.",
+    "ingredients": [
+      [
+        "Tuniak vo vlastnej šťave, odkvapkaný",
+        "100 g"
+      ],
+      [
+        "Zemiaky, surové",
+        "100 g"
+      ],
+      [
+        "Vaječný bielok",
+        "35 g"
+      ],
+      [
+        "Panko strúhanka",
+        "8 g"
+      ],
+      [
+        "Jarná cibuľka",
+        "15 g"
+      ],
+      [
+        "Cottage cheese light na dip",
+        "40 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 g"
+      ],
+      [
+        "Olivový olej",
+        "2 g"
+      ],
+      [
+        "Čerstvý kôpor",
+        "2 g"
+      ],
+      [
+        "Cesnakový prášok",
+        "0,5 g"
+      ],
+      [
+        "Údená paprika",
+        "0,5 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "0,7 g"
+      ]
+    ],
+    "steps": [
+      "Zemiaky ošúpeš, nakrájaš na malé kocky a uvaríš v mierne osolenej vode približne 12–15 minút, kým sú úplne mäkké.",
+      "Zemiaky dôkladne scedíš a necháš 1–2 minúty odpariť. Roztlačíš ich na hladké pyré a necháš mierne vychladnúť.",
+      "Tuniaka dôkladne odkvapkáš a vidličkou rozdelíš na menšie kúsky. Pridáš ho k zemiakom.",
+      "Vmiešaš bielok, nasekanú jarnú cibuľku, panko, cesnakový prášok, údenú papriku, čierne korenie a soľ. Zmes necháš 5 minút postáť.",
+      "Vytvaruješ tri rovnaké placky. Ak sa zmes lepí a nedrží tvar, daj ju na 10 minút do chladničky; nepridávaj ďalšiu strúhanku, aby sa nezmenili makrá.",
+      "Nepriľnavú panvicu potrieš 2 g oleja. Placky opekáš na strednej teplote približne 3–4 minúty z každej strany. Otoč ich až vtedy, keď sa spodná strana spevní a zhnedne.",
+      "Cottage rozmixuješ s citrónovou šťavou, kôprom a štipkou korenia. Ochutnáš a podľa potreby dosolíš.",
+      "Placky necháš minútu odpočívať a podávaš s celým cottage dipom. Olej aj dip sú zahrnuté vo výživových hodnotách."
+    ],
+    "source": "SAVOR – vlastná vysokoproteínová adaptácia tuniakovo-zemiakových placiek.",
+    "sourceUrl": "",
+    "photo": "Ilustračná fotografia zlatistých rybích placiek s prílohou; nezobrazuje presne našu tuniakovo-zemiakovú zmes ani cottage dip. Fotograf: Andi Farruku · Pexels.",
+    "photoUrl": "https://images.pexels.com/photos/8732583/pexels-photo-8732583.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "photoSourceUrl": "https://www.pexels.com/photo/a-close-up-shot-of-fried-fish-cakes-on-a-wooden-board-8732583/",
+    "photoLicense": "Pexels License – free to use subject to license terms",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "illustrative",
+    "portionGrams": 270,
+    "batchWeight": 270,
+    "nutritionStatus": "Odhad z generických nutričných hodnôt; započítaný tuniak po odkvapkaní, zemiaky, panko, celý cottage dip aj 2 g oleja.",
+    "nutritionExtras": {
+      "fiber": 2.8,
+      "sugars": 2.2,
+      "saturatedFat": 0.9,
+      "salt": 1.2,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet odhadovaných nutričných hodnôt všetkých ingrediencií na jednu porciu.",
+      "reviewFlags": [
+        "Placky sú blízko hranice 300 kcal; pri inom cottage alebo tuniaku treba prepočítať podľa etikety.",
+        "Olej je odvážený na 2 g a nesmie sa pridávať voľne."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko, vajce, ryby a lepok."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "isPublic": true,
+    "tryOnly": false,
+    "about": "Tri chrumkavé tuniakovo-zemiakové placky s ľahkým kôprovým cottage dipom.",
+    "difficulty": "Stredné",
+    "prepTime": 15,
+    "cookTime": 15,
+    "tips": "Zemiaky po scedení nechaj odpariť a tuniaka dobre vyžmýkaj. Vlhká zmes sa rozpadá; chladenie pomôže bez pridávania ďalšej strúhanky.",
+    "variations": "Na výraznejšiu chuť môžeš pridať trochu citrónovej kôry; jej množstvo je nutrične zanedbateľné.",
+    "storage": "Upečené placky skladuj oddelene od dipu v chladničke do 2 dní. Ohrievaj na panvici alebo v air fryeri, nie v mikrovlnke, ak chceš zachovať kôrku."
+  },
+  {
+    "id": "mediterranean-protein-egg-muffins",
+    "name": "Mediterranean Protein Egg Muffins – stredomorské vaječné muffiny",
+    "kcal": 261,
+    "p": 31.4,
+    "c": 8.3,
+    "f": 11,
+    "time": 30,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "High Protein",
+      "Savory",
+      "Meal Prep",
+      "Single Serve",
+      "Mediterranean"
+    ],
+    "course": "Breakfast",
+    "img": "https://cdn.pixabay.com/photo/2015/03/20/18/03/egg-682645_1280.jpg",
+    "desc": "Šesť nadýchaných vaječných muffinov s cottage syrom, špenátom, pečenou paprikou, cherry paradajkami a fetou.",
+    "ingredients": [
+      [
+        "Vaječné bielky",
+        "130 g"
+      ],
+      [
+        "Celé vajce",
+        "50 g"
+      ],
+      [
+        "Cottage cheese light",
+        "60 g"
+      ],
+      [
+        "Feta light",
+        "15 g"
+      ],
+      [
+        "Baby špenát",
+        "35 g"
+      ],
+      [
+        "Cherry paradajky",
+        "40 g"
+      ],
+      [
+        "Pečená červená paprika",
+        "30 g"
+      ],
+      [
+        "Olivový olej na formu",
+        "1 g"
+      ],
+      [
+        "Sušené oregano",
+        "0,5 g"
+      ],
+      [
+        "Sušená bazalka",
+        "0,3 g"
+      ],
+      [
+        "Cesnakový prášok",
+        "0,3 g"
+      ],
+      [
+        "Čierne korenie",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "0,5 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhreješ na 180 °C, teplovzdušnú na 160 °C. Formu na šesť muffinov veľmi jemne potrieš 1 g oleja; silikónovú formu môžeš použiť tiež.",
+      "Špenát nasekáš. Ak je mokrý, krátko ho necháš zvädnúť na suchej panvici a odparíš prebytočnú vodu. Necháš ho vychladnúť.",
+      "Cherry paradajky nakrájaš na malé kúsky. Pečenú papriku dôkladne osušíš a nasekáš, aby do vaječnej zmesi nepridala priveľa tekutiny.",
+      "Cottage rozmixuješ s celým vajcom a bielkami do hladkej zmesi. Vmiešaš oregano, bazalku, cesnakový prášok, čierne korenie a soľ.",
+      "Do zmesi vmiešaš špenát a papriku. Rozdelíš ju do šiestich priehlbín približne do troch štvrtín výšky.",
+      "Navrch rozdelíš paradajky a rozdrobenú fetu. Jemne ich zatlačíš do zmesi, aby pri pečení neostali iba na povrchu.",
+      "Pečieš približne 18–22 minút, kým je stred pevný a povrch pružný. Nepeč dlhšie, než je potrebné, aby muffiny neboli gumové.",
+      "Po upečení necháš muffiny 5 minút odpočívať vo forme a až potom ich opatrne vyberieš. Jedna porcia je všetkých šesť muffinov."
+    ],
+    "source": "SAVOR – vlastná vysokoproteínová stredomorská adaptácia vaječných muffinov.",
+    "sourceUrl": "",
+    "photo": "Ilustračná fotografia vaječných muffinov s paradajkami a bazalkou; zobrazená verzia obsahuje inú náplň než naša špenátovo-fetová receptúra. Fotografka: RitaE · Pixabay.",
+    "photoUrl": "https://cdn.pixabay.com/photo/2015/03/20/18/03/egg-682645_1280.jpg",
+    "photoSourceUrl": "https://pixabay.com/photos/eggs-egg-muffin-egg-breakfast-food-682645/",
+    "photoLicense": "Pixabay Content License – free to use subject to license terms",
+    "photoLicenseUrl": "https://pixabay.com/service/license-summary/",
+    "photoStatus": "illustrative",
+    "portionGrams": 300,
+    "batchWeight": 300,
+    "nutritionStatus": "Odhad z generických nutričných hodnôt; zahŕňa všetkých šesť muffinov a 1 g oleja na formu.",
+    "nutritionExtras": {
+      "fiber": 1.6,
+      "sugars": 2.5,
+      "saturatedFat": 3.1,
+      "salt": 1.5,
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet odhadovaných nutričných hodnôt všetkých ingrediencií na jednu porciu (6 kusov).",
+      "reviewFlags": [
+        "Hodnoty závisia od light cottage syra a fety; pri klasickej fete budú vyššie."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje vajcia a mlieko."
+    },
+    "isMealPrep": true,
+    "isSingleServe": true,
+    "isPublic": true,
+    "tryOnly": false,
+    "about": "Stredomorské vaječné muffiny s vysokým obsahom bielkovín; porcia predstavuje šesť menších kusov.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 20,
+    "tips": "Špenát aj papriku zbav prebytočnej vody a muffiny neprepekaj. Po vytiahnutí ešte spevnejú počas 5-minútového odpočinku.",
+    "variations": "Fetu možno nahradiť rovnakým množstvom light balkánskeho syra po prepočítaní etikety.",
+    "storage": "Po vychladnutí skladuj v uzavretej nádobe v chladničke do 3 dní. Ohrievaj krátko, aby nevyschli."
   }
 ];
