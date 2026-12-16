@@ -67996,7 +67996,7 @@ window.SAVOR_RECIPE_DATA = [
     "img": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Simple_salad%2C_honey_mustard_vinaigrette_%284322931349%29.jpg",
     "photo": "JeffreyW – Simple salad with honey mustard vinaigrette",
     "portionGrams": 28.1,
-    "batchWeight": 168.5,
+    "batchWeight": 168.6,
     "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek. Hmotnosť dávky je súčet odvážených surovín pred tepelnou úpravou; pri varení alebo pasírovaní sa výsledná hmotnosť môže mierne zmeniť.",
     "nutritionExtras": {
       "batchKcal": 87,
@@ -68487,7 +68487,7 @@ window.SAVOR_RECIPE_DATA = [
     "img": "https://www.sidechef.com/recipe/0c63a5a9-9b01-4d02-bdea-194460debf6d.jpeg?d=1408x1120",
     "photo": "A Hint of Rosemary via SideChef · smoked red pepper and chipotle sauce",
     "portionGrams": 28.9,
-    "batchWeight": 173.5,
+    "batchWeight": 173.4,
     "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek. Hmotnosť dávky je súčet odvážených surovín pred tepelnou úpravou; pri varení alebo pasírovaní sa výsledná hmotnosť môže mierne zmeniť.",
     "nutritionExtras": {
       "batchKcal": 77,
@@ -68949,7 +68949,7 @@ window.SAVOR_RECIPE_DATA = [
     "img": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Applesauce.jpg",
     "photo": "David Benbennick – Applesauce",
     "portionGrams": 31.8,
-    "batchWeight": 222.5,
+    "batchWeight": 222.6,
     "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek. Hmotnosť dávky je súčet odvážených surovín pred tepelnou úpravou; pri varení alebo pasírovaní sa výsledná hmotnosť môže mierne zmeniť.",
     "nutritionExtras": {
       "batchKcal": 100,
@@ -69305,7 +69305,7 @@ window.SAVOR_RECIPE_DATA = [
     "img": "https://i0.wp.com/aflavorjournal.com/wp-content/uploads/2026/06/Jalapeno-Ranch-Dressing-14.jpg?resize=1024%2C819&ssl=1",
     "photo": "A Flavor Journal · real creamy jalapeño ranch dressing",
     "portionGrams": 27.6,
-    "batchWeight": 165.5,
+    "batchWeight": 165.6,
     "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek. Hmotnosť dávky je súčet odvážených surovín pred tepelnou úpravou; pri varení alebo pasírovaní sa výsledná hmotnosť môže mierne zmeniť.",
     "nutritionExtras": {
       "batchKcal": 87,
@@ -80282,7 +80282,7 @@ window.SAVOR_RECIPE_DATA = [
     "yieldCount": 4,
     "yieldUnit": "porcií po 51,9 g",
     "portionGrams": 51.9,
-    "batchWeight": 207.7,
+    "batchWeight": 207.6,
     "nutritionStatus": "Orientačný výpočet z generických nutričných hodnôt pre malú dávku; presné hodnoty závisia od značky gréckeho jogurtu, cottage cheese a slanosti jalapeños. Recept nebol prakticky uvarený a odvážený. Hmotnosť dávky je súčet odvážených surovín pred tepelnou úpravou; pri varení alebo pasírovaní sa výsledná hmotnosť môže mierne zmeniť.",
     "photo": "Afonso Oliveira – Pexels",
     "photoUrl": "https://images.pexels.com/photos/9831574/pexels-photo-9831574.jpeg?auto=compress&cs=tinysrgb&w=1200",
