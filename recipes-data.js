@@ -80333,5 +80333,693 @@ window.SAVOR_RECIPE_DATA = [
     "tips": "Najprv rozmixuj mliečny základ dohladka a až potom pridaj bylinky. Soľ dolaď až po pridaní jalapeño nálevu. Na väčšiu dávku zvýš všetky ingrediencie rovnakým násobkom.",
     "variations": "Pre jemnejšiu chuť použi 25 g jalapeños a viac koriandra; pre ostrejšiu chuť pridaj ďalších 5–10 g jalapeños. Pri každej zmene surovín sa zmenia výživové hodnoty.",
     "storage": "Uchovávaj v čistej uzatvorenej nádobe pri 0–4 °C a spotrebuj do 2–3 dní. Používaj čistú lyžičku; nenechávaj omáčku dlho pri izbovej teplote. Pri zmene vône, farby, slizkosti alebo pri plesni ju vyhoď."
+  },
+  {
+    "id": "savor-edible-dough-linecke",
+    "name": "SAVOR Edible Dough – Linecké cesto s malinovým srdcom",
+    "ingredients": [
+      [
+        "Hustý skyr 0 %",
+        "45 g"
+      ],
+      [
+        "Vanilkový srvátkový proteín",
+        "12 g"
+      ],
+      [
+        "Jemne mleté pražené mandle",
+        "10 g"
+      ],
+      [
+        "Kešu maslo 100 %",
+        "4 g"
+      ],
+      [
+        "Práškový cukor",
+        "4 g"
+      ],
+      [
+        "Hustý malinový džem",
+        "10 g"
+      ],
+      [
+        "Jemne nastrúhaná citrónová kôra",
+        "0,3 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "0,5 g"
+      ],
+      [
+        "Soľ",
+        "0,1 g"
+      ]
+    ],
+    "steps": [
+      "Všetky ingrediencie odváž samostatne. Použi skyr a džem priamo z chladničky; mandle musia byť pražené a určené na priamu konzumáciu.",
+      "V malej miske premiešaj proteín, mleté mandle, práškový cukor a soľ, aby sa proteín rovnomerne rozptýlil.",
+      "Pridaj skyr, kešu maslo, vanilku a citrónovú kôru. Stierkou miešaj, kým nevznikne kompaktné cesto bez suchých miest.",
+      "Ak je cesto po premiešaní príliš tuhé, pridaj 2 g studeného mlieka; ďalšie množstvo pridávaj po 1 g. Ak je mäkké, nechaj ho najprv 10 minút hydratovať v chladničke.",
+      "Džem daj do stredu ako náplň alebo ho dvoma ťahmi stierky jemne mramoruj do cesta. Nemiešaj ho úplne, aby sa zachovala ovocná chuť.",
+      "Zakry a nechaj 15–20 minút chladiť pri 0–4 °C. Pred podávaním ochutnaj; citrón má iba zvýrazniť maliny a mandle, nie dominovať."
+    ],
+    "desc": "Mandľovo-vanilkové jedlé cesto inšpirované lineckými koláčikmi s malinovým džemovým stredom.",
+    "about": "Malá porcia hustého lineckého cookie dough bez surového vajca a neupravenej múky; s malinovým srdcom a citrónovou kôrou.",
+    "tips": "Džem vmiešaj až na konci, aby zostali ovocné prúžky. Pri hustejšom proteíne uprav konzistenciu po 1–2 g mlieka.",
+    "variations": "Malinový džem môžeš vymeniť za jahodový alebo ríbezľový; výživové hodnoty sa podľa džemu zmenia.",
+    "kcal": 188,
+    "p": 17.4,
+    "c": 13.6,
+    "f": 7.8,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Desserts",
+      "Edible Dough",
+      "High Protein",
+      "Single Serve"
+    ],
+    "course": "Dessert",
+    "img": "",
+    "source": "SAVOR – redakčný návrh na kuchynské testovanie; výživové hodnoty sú orientačný výpočet z generických údajov.",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 85,
+    "batchWeight": 85,
+    "nutritionStatus": "Predbežný výpočet z generických nutričných hodnôt; recept nebol prakticky pripravený, ochutnaný ani odvážený. Hodnoty treba prepočítať podľa etikiet konkrétnych výrobkov.",
+    "photo": "",
+    "photoUrl": "",
+    "photoSourceUrl": "",
+    "photoLicense": "",
+    "photoLicenseUrl": "",
+    "photoStatus": "Fotografia presne zodpovedajúca tomuto jedlému cestu čaká na výber; zatiaľ zámerne bez ilustračnej fotografie, aby sa nepoužila nesprávna fotka.",
+    "nutritionExtras": {
+      "fiber": null,
+      "sugars": null,
+      "saturatedFat": null,
+      "salt": null,
+      "per100g": {
+        "kcal": 220.6,
+        "p": 20.5,
+        "c": 16,
+        "f": 9.2
+      },
+      "status": "estimated",
+      "coverage": 0,
+      "missingIngredients": [
+        "Presné etikety konkrétneho skyru, proteínu, orechových masiel, džemu a čokolády"
+      ],
+      "method": "Predbežný odhad z generických údajov; nie sú započítané zanedbateľné množstvá aróm a korenia. Pred publikovaním prepočítať podľa etikiet."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; podľa príchute aj orechy a prípadne sóju v čokoláde. Skontroluj alergény na obaloch."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "isPublic": false,
+    "tryOnly": true,
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "timeSplitStatus": "estimated",
+    "storage": "Uchovávaj v čistej uzatvorenej nádobe pri 0–4 °C a spotrebuj do 24 hodín. Obsahuje skyr; nenechávaj dlho pri izbovej teplote. Pred podávaním skontroluj vôňu a vzhľad."
+  },
+  {
+    "id": "savor-edible-dough-vanilkove-rozky",
+    "name": "SAVOR Edible Dough – Vanilkové rožky",
+    "ingredients": [
+      [
+        "Hustý skyr 0 %",
+        "40 g"
+      ],
+      [
+        "Vanilkový srvátkový proteín",
+        "12 g"
+      ],
+      [
+        "Jemne mleté pražené mandle",
+        "14 g"
+      ],
+      [
+        "Maslo, zmäknuté",
+        "3 g"
+      ],
+      [
+        "Práškový cukor",
+        "4 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "0,8 g"
+      ],
+      [
+        "Mandľový extrakt",
+        "1 kvapka"
+      ],
+      [
+        "Soľ",
+        "0,1 g"
+      ]
+    ],
+    "steps": [
+      "Maslo nechaj zmäknúť pri izbovej teplote; nerozpúšťaj ho. Mandle musia byť pražené a pripravené na priamu konzumáciu.",
+      "V miske premiešaj proteín, mleté mandle, práškový cukor a soľ.",
+      "Pridaj skyr, zmäknuté maslo a vanilkový extrakt. Miešaj stierkou, kým sa tuk rovnomerne rozptýli a cesto sa spojí.",
+      "Mandľový extrakt pridaj najprv jednu malú kvapku. Dôkladne premiešaj a až potom posúď intenzitu; nadbytok môže pôsobiť parfumovo.",
+      "Ak je zmes príliš mäkká, nechaj ju 20 minút chladiť. Ak je po vychladení drobivá, zapracuj 1–2 g mlieka.",
+      "Podávaj ako cesto na lyžičku alebo z neho čistými rukami vytvaruj malé rožteky. Uchovávaj zakryté v chladničke."
+    ],
+    "desc": "Mandľovo-vanilkové jedlé cesto s jemným maslovým tónom, inšpirované vanilkovými rožkami.",
+    "about": "Jemné mandľové cookie dough s vanilkou a malým množstvom masla pre autentickejší rožkový charakter.",
+    "tips": "Maslo nevynechávaj pri prvom teste – jeho malé množstvo pomáha typickej vôni. Mandľový extrakt dávkuj veľmi opatrne.",
+    "variations": "Na servírovanie môžeš použiť tenkú vrstvu práškového cukru; ak ju pridáš, započítaj ju do výživových hodnôt.",
+    "kcal": 191,
+    "p": 17,
+    "c": 9.5,
+    "f": 10.2,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Desserts",
+      "Edible Dough",
+      "High Protein",
+      "Single Serve"
+    ],
+    "course": "Dessert",
+    "img": "",
+    "source": "SAVOR – redakčný návrh na kuchynské testovanie; výživové hodnoty sú orientačný výpočet z generických údajov.",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 73,
+    "batchWeight": 73,
+    "nutritionStatus": "Predbežný výpočet z generických nutričných hodnôt; recept nebol prakticky pripravený, ochutnaný ani odvážený. Hodnoty treba prepočítať podľa etikiet konkrétnych výrobkov.",
+    "photo": "",
+    "photoUrl": "",
+    "photoSourceUrl": "",
+    "photoLicense": "",
+    "photoLicenseUrl": "",
+    "photoStatus": "Fotografia presne zodpovedajúca tomuto jedlému cestu čaká na výber; zatiaľ zámerne bez ilustračnej fotografie, aby sa nepoužila nesprávna fotka.",
+    "nutritionExtras": {
+      "fiber": null,
+      "sugars": null,
+      "saturatedFat": null,
+      "salt": null,
+      "per100g": {
+        "kcal": 261.1,
+        "p": 23.3,
+        "c": 13,
+        "f": 14
+      },
+      "status": "estimated",
+      "coverage": 0,
+      "missingIngredients": [
+        "Presné etikety konkrétneho skyru, proteínu, orechových masiel, džemu a čokolády"
+      ],
+      "method": "Predbežný odhad z generických údajov; nie sú započítané zanedbateľné množstvá aróm a korenia. Pred publikovaním prepočítať podľa etikiet."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; podľa príchute aj orechy a prípadne sóju v čokoláde. Skontroluj alergény na obaloch."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "isPublic": false,
+    "tryOnly": true,
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "timeSplitStatus": "estimated",
+    "storage": "Uchovávaj v čistej uzatvorenej nádobe pri 0–4 °C a spotrebuj do 24 hodín. Obsahuje skyr; nenechávaj dlho pri izbovej teplote. Pred podávaním skontroluj vôňu a vzhľad."
+  },
+  {
+    "id": "savor-edible-dough-medovnikove",
+    "name": "SAVOR Edible Dough – Medovníkové cesto",
+    "ingredients": [
+      [
+        "Hustý skyr 0 %",
+        "45 g"
+      ],
+      [
+        "Vanilkový srvátkový proteín",
+        "12 g"
+      ],
+      [
+        "Jemne mleté pražené mandle",
+        "10 g"
+      ],
+      [
+        "Kešu maslo 100 %",
+        "4 g"
+      ],
+      [
+        "Med",
+        "5 g"
+      ],
+      [
+        "Kakao",
+        "2 g"
+      ],
+      [
+        "Mletá škorica",
+        "1 g"
+      ],
+      [
+        "Sušený mletý zázvor",
+        "0,3 g"
+      ],
+      [
+        "Mletý klinček",
+        "0,1 g"
+      ],
+      [
+        "Muškátový oriešok",
+        "0,05 g"
+      ],
+      [
+        "Citrónová kôra",
+        "0,3 g"
+      ],
+      [
+        "Soľ",
+        "0,1 g"
+      ]
+    ],
+    "steps": [
+      "Odváž všetko korenie presne; klinček a muškátový oriešok sú intenzívne a ich množstvo nezvyšuj od oka.",
+      "V miske premiešaj proteín, mleté mandle, kakao, škoricu, zázvor, klinček, muškátový oriešok a soľ.",
+      "Pridaj skyr, med, kešu maslo a citrónovú kôru.",
+      "Stierkou miešaj, kým nevznikne rovnomerné husté cesto. Zoškrabuj steny misky, aby v ňom nezostali suché vrecká korenia alebo proteínu.",
+      "Zakry a nechaj 20 minút chladiť pri 0–4 °C, aby sa korenie rozvinulo a suché zložky hydratovali.",
+      "Po vychladení ochutnaj. Ak chceš výraznejší medovníkový tón, pridaj najviac ďalších 0,2 g škorice; klinček nepridávaj bez ochutnania."
+    ],
+    "desc": "Husté korenisté jedlé cesto s medom, mandľami a kakaom, inšpirované mäkkým medovníkovým cestom.",
+    "about": "Medovníkové cookie dough so škoricou, zázvorom a veľmi malým množstvom klinčeka; bez surového vajca a klasickej múky.",
+    "tips": "Korenie najprv premiešaj so suchými ingredienciami. Po vychladení sa jeho chuť zvýrazní, preto ho neprekorieňuj hneď.",
+    "variations": "Pre čokoládovejšiu verziu pridaj 2 g nasekanej horkej čokolády a prepočítaj živiny.",
+    "kcal": 176,
+    "p": 17.8,
+    "c": 11.2,
+    "f": 8.1,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Desserts",
+      "Edible Dough",
+      "High Protein",
+      "Single Serve"
+    ],
+    "course": "Dessert",
+    "img": "",
+    "source": "SAVOR – redakčný návrh na kuchynské testovanie; výživové hodnoty sú orientačný výpočet z generických údajov.",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 78,
+    "batchWeight": 78,
+    "nutritionStatus": "Predbežný výpočet z generických nutričných hodnôt; recept nebol prakticky pripravený, ochutnaný ani odvážený. Hodnoty treba prepočítať podľa etikiet konkrétnych výrobkov.",
+    "photo": "",
+    "photoUrl": "",
+    "photoSourceUrl": "",
+    "photoLicense": "",
+    "photoLicenseUrl": "",
+    "photoStatus": "Fotografia presne zodpovedajúca tomuto jedlému cestu čaká na výber; zatiaľ zámerne bez ilustračnej fotografie, aby sa nepoužila nesprávna fotka.",
+    "nutritionExtras": {
+      "fiber": null,
+      "sugars": null,
+      "saturatedFat": null,
+      "salt": null,
+      "per100g": {
+        "kcal": 226,
+        "p": 22.8,
+        "c": 14.3,
+        "f": 10.3
+      },
+      "status": "estimated",
+      "coverage": 0,
+      "missingIngredients": [
+        "Presné etikety konkrétneho skyru, proteínu, orechových masiel, džemu a čokolády"
+      ],
+      "method": "Predbežný odhad z generických údajov; nie sú započítané zanedbateľné množstvá aróm a korenia. Pred publikovaním prepočítať podľa etikiet."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; podľa príchute aj orechy a prípadne sóju v čokoláde. Skontroluj alergény na obaloch."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "isPublic": false,
+    "tryOnly": true,
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "timeSplitStatus": "estimated",
+    "storage": "Uchovávaj v čistej uzatvorenej nádobe pri 0–4 °C a spotrebuj do 24 hodín. Obsahuje skyr; nenechávaj dlho pri izbovej teplote. Pred podávaním skontroluj vôňu a vzhľad."
+  },
+  {
+    "id": "savor-edible-dough-raffaello",
+    "name": "SAVOR Edible Dough – Raffaello Coconut",
+    "ingredients": [
+      [
+        "Hustý skyr 0 %",
+        "40 g"
+      ],
+      [
+        "Vanilkový srvátkový proteín",
+        "12 g"
+      ],
+      [
+        "Jemný strúhaný kokos",
+        "5 g"
+      ],
+      [
+        "Jemne mleté pražené mandle",
+        "5 g"
+      ],
+      [
+        "Kešu maslo 100 %",
+        "5 g"
+      ],
+      [
+        "Biela čokoláda",
+        "3 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "0,5 g"
+      ],
+      [
+        "Mandľový extrakt",
+        "1 kvapka"
+      ],
+      [
+        "Soľ",
+        "0,1 g"
+      ]
+    ],
+    "steps": [
+      "Odváž kokos, mandle, proteín a ostatné suroviny. Použi kokos a pražené mandle určené na priamu konzumáciu.",
+      "V miske premiešaj proteín, kokos, mleté mandle a soľ.",
+      "Pridaj skyr, kešu maslo a vanilkový extrakt. Miešaj, kým sa kokos rovnomerne zvlhčí a cesto zhustne.",
+      "Pridaj jednu malú kvapku mandľového extraktu a premiešaj. Je výrazný, preto nepridávaj ďalšiu bez ochutnania.",
+      "Bielu čokoládu nasekaj na drobné kúsky a vmiešaj ju do cesta.",
+      "Zakry a nechaj 20 minút chladiť. Kokos počas odležania nasaje vlhkosť; ak je výsledok príliš tuhý, zapracuj 1–2 g mlieka."
+    ],
+    "desc": "Kokosovo-mandľové jedlé cesto s kúskami bielej čokolády inšpirované cukrovinkou Raffaello.",
+    "about": "Krémové kokosové cookie dough s mandľovým tónom, vanilkou a malými kúskami bielej čokolády.",
+    "tips": "Po 20 minútach chladu skontroluj konzistenciu – kokos ďalej viaže vlhkosť. Čokoládu pridávaj až na konci.",
+    "variations": "Na guľôčky vytvaruj cesto a obaľ ich v 1–2 g kokosu; obalovanie nie je zahrnuté v základných makrách.",
+    "kcal": 179,
+    "p": 16.5,
+    "c": 7.9,
+    "f": 9.9,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Desserts",
+      "Edible Dough",
+      "High Protein",
+      "Single Serve"
+    ],
+    "course": "Dessert",
+    "img": "",
+    "source": "SAVOR – redakčný návrh na kuchynské testovanie; výživové hodnoty sú orientačný výpočet z generických údajov.",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 70,
+    "batchWeight": 70,
+    "nutritionStatus": "Predbežný výpočet z generických nutričných hodnôt; recept nebol prakticky pripravený, ochutnaný ani odvážený. Hodnoty treba prepočítať podľa etikiet konkrétnych výrobkov.",
+    "photo": "",
+    "photoUrl": "",
+    "photoSourceUrl": "",
+    "photoLicense": "",
+    "photoLicenseUrl": "",
+    "photoStatus": "Fotografia presne zodpovedajúca tomuto jedlému cestu čaká na výber; zatiaľ zámerne bez ilustračnej fotografie, aby sa nepoužila nesprávna fotka.",
+    "nutritionExtras": {
+      "fiber": null,
+      "sugars": null,
+      "saturatedFat": null,
+      "salt": null,
+      "per100g": {
+        "kcal": 256.4,
+        "p": 23.6,
+        "c": 11.2,
+        "f": 14.2
+      },
+      "status": "estimated",
+      "coverage": 0,
+      "missingIngredients": [
+        "Presné etikety konkrétneho skyru, proteínu, orechových masiel, džemu a čokolády"
+      ],
+      "method": "Predbežný odhad z generických údajov; nie sú započítané zanedbateľné množstvá aróm a korenia. Pred publikovaním prepočítať podľa etikiet."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; podľa príchute aj orechy a prípadne sóju v čokoláde. Skontroluj alergény na obaloch."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "isPublic": false,
+    "tryOnly": true,
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "timeSplitStatus": "estimated",
+    "storage": "Uchovávaj v čistej uzatvorenej nádobe pri 0–4 °C a spotrebuj do 24 hodín. Obsahuje skyr; nenechávaj dlho pri izbovej teplote. Pred podávaním skontroluj vôňu a vzhľad."
+  },
+  {
+    "id": "savor-edible-dough-pistaciovy-marcipan",
+    "name": "SAVOR Edible Dough – Pistáciový marcipán",
+    "ingredients": [
+      [
+        "Hustý skyr 0 %",
+        "40 g"
+      ],
+      [
+        "Vanilkový srvátkový proteín",
+        "12 g"
+      ],
+      [
+        "Jemne mleté pražené mandle",
+        "8 g"
+      ],
+      [
+        "Pistáciové maslo 100 %",
+        "8 g"
+      ],
+      [
+        "Med",
+        "4 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "0,5 g"
+      ],
+      [
+        "Mandľový extrakt",
+        "1 kvapka"
+      ],
+      [
+        "Soľ",
+        "0,1 g"
+      ]
+    ],
+    "steps": [
+      "Použi 100 % pistáciové maslo bez pridaného cukru a oleja; mandle musia byť pražené a pripravené na priamu konzumáciu.",
+      "Premiešaj proteín a mleté mandle, aby sa proteín rovnomerne rozptýlil.",
+      "Pridaj pistáciové maslo, med, skyr a vanilkový extrakt. Stierkou miešaj, kým vznikne hladké husté cesto.",
+      "Pridaj jednu malú kvapku mandľového extraktu a štipku soli. Extrakt dávkuj opatrne, aby neprebil pistácie.",
+      "Zakry a nechaj 15–20 minút chladiť pri 0–4 °C.",
+      "Po vychladení ochutnaj. Ak je cesto príliš husté, pridaj 1–2 g mlieka; nasekané pistácie na povrch sú voliteľné a nie sú zahrnuté v makrách."
+    ],
+    "desc": "Pistáciovo-mandľové jedlé cesto s marcipánovým tónom, vanilkou a skutočným pistáciovým maslom.",
+    "about": "Pistáciový cookie dough, v ktorom chuť zabezpečuje 100 % pistáciové maslo a mandle, nie iba aróma.",
+    "tips": "Pri nákupe skontroluj zloženie pistáciového masla. Sladené pistáciové krémy majú iné výživové hodnoty aj chuť.",
+    "variations": "Pre výraznejší pistáciový finiš pridaj 3 g nasekaných pražených pistácií a započítaj ich do živín.",
+    "kcal": 175,
+    "p": 17.3,
+    "c": 9.7,
+    "f": 8.4,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Desserts",
+      "Edible Dough",
+      "High Protein",
+      "Single Serve"
+    ],
+    "course": "Dessert",
+    "img": "",
+    "source": "SAVOR – redakčný návrh na kuchynské testovanie; výživové hodnoty sú orientačný výpočet z generických údajov.",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 72,
+    "batchWeight": 72,
+    "nutritionStatus": "Predbežný výpočet z generických nutričných hodnôt; recept nebol prakticky pripravený, ochutnaný ani odvážený. Hodnoty treba prepočítať podľa etikiet konkrétnych výrobkov.",
+    "photo": "",
+    "photoUrl": "",
+    "photoSourceUrl": "",
+    "photoLicense": "",
+    "photoLicenseUrl": "",
+    "photoStatus": "Fotografia presne zodpovedajúca tomuto jedlému cestu čaká na výber; zatiaľ zámerne bez ilustračnej fotografie, aby sa nepoužila nesprávna fotka.",
+    "nutritionExtras": {
+      "fiber": null,
+      "sugars": null,
+      "saturatedFat": null,
+      "salt": null,
+      "per100g": {
+        "kcal": 243.7,
+        "p": 24,
+        "c": 13.5,
+        "f": 11.7
+      },
+      "status": "estimated",
+      "coverage": 0,
+      "missingIngredients": [
+        "Presné etikety konkrétneho skyru, proteínu, orechových masiel, džemu a čokolády"
+      ],
+      "method": "Predbežný odhad z generických údajov; nie sú započítané zanedbateľné množstvá aróm a korenia. Pred publikovaním prepočítať podľa etikiet."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; podľa príchute aj orechy a prípadne sóju v čokoláde. Skontroluj alergény na obaloch."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "isPublic": false,
+    "tryOnly": true,
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "timeSplitStatus": "estimated",
+    "storage": "Uchovávaj v čistej uzatvorenej nádobe pri 0–4 °C a spotrebuj do 24 hodín. Obsahuje skyr; nenechávaj dlho pri izbovej teplote. Pred podávaním skontroluj vôňu a vzhľad."
+  },
+  {
+    "id": "savor-edible-dough-cokoladovo-orieskove",
+    "name": "SAVOR Edible Dough – Čokoládovo-orieškové",
+    "ingredients": [
+      [
+        "Hustý skyr 0 %",
+        "40 g"
+      ],
+      [
+        "Čokoládový srvátkový proteín",
+        "12 g"
+      ],
+      [
+        "Jemne mleté pražené lieskovce",
+        "8 g"
+      ],
+      [
+        "Kešu maslo 100 %",
+        "6 g"
+      ],
+      [
+        "Kakao",
+        "3 g"
+      ],
+      [
+        "Horká čokoláda",
+        "3 g"
+      ],
+      [
+        "Med",
+        "3 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "0,5 g"
+      ],
+      [
+        "Soľ",
+        "0,1 g"
+      ]
+    ],
+    "steps": [
+      "Všetky suché suroviny odváž. Použi pražené lieskovce a kakao vhodné na priamu konzumáciu.",
+      "Premiešaj čokoládový proteín, mleté lieskovce, kakao a soľ.",
+      "Pridaj skyr, kešu maslo, med a vanilkový extrakt. Miešaj stierkou, kým nevznikne rovnomerné tmavé cesto.",
+      "Horkú čokoládu nasekaj na malé kúsky a vmiešaj ju až na konci, aby zostali kúsky čokolády rozpoznateľné.",
+      "Zakry a nechaj 15–20 minút chladiť pri 0–4 °C. Kakao a proteín počas odležania ešte naviažu vlhkosť.",
+      "Po vychladení skontroluj konzistenciu. Ak je príliš hustá, pridaj 1–2 g mlieka; ak je mäkká, nechaj ju ďalších 5 minút chladiť."
+    ],
+    "desc": "Čokoládové jedlé cesto s praženými lieskovcami, kakaom a kúskami horkej čokolády.",
+    "about": "Husté čokoládovo-orieškové cookie dough inšpirované lieskovoorieškovou nátierkou a čokoládovými kúskami.",
+    "tips": "Použi kvalitné kakao a pražené lieskovce. Čokoládu nasekaj na malé kúsky, aby sa rozložila v každom súste.",
+    "variations": "Pre výraznejšiu lieskovcovú chuť môžeš vymeniť časť kešu masla za 100 % lieskovoorieškové maslo; živiny sa zmenia.",
+    "kcal": 191,
+    "p": 17.1,
+    "c": 11,
+    "f": 10.4,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Desserts",
+      "Edible Dough",
+      "High Protein",
+      "Single Serve"
+    ],
+    "course": "Dessert",
+    "img": "",
+    "source": "SAVOR – redakčný návrh na kuchynské testovanie; výživové hodnoty sú orientačný výpočet z generických údajov.",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 75,
+    "batchWeight": 75,
+    "nutritionStatus": "Predbežný výpočet z generických nutričných hodnôt; recept nebol prakticky pripravený, ochutnaný ani odvážený. Hodnoty treba prepočítať podľa etikiet konkrétnych výrobkov.",
+    "photo": "",
+    "photoUrl": "",
+    "photoSourceUrl": "",
+    "photoLicense": "",
+    "photoLicenseUrl": "",
+    "photoStatus": "Fotografia presne zodpovedajúca tomuto jedlému cestu čaká na výber; zatiaľ zámerne bez ilustračnej fotografie, aby sa nepoužila nesprávna fotka.",
+    "nutritionExtras": {
+      "fiber": null,
+      "sugars": null,
+      "saturatedFat": null,
+      "salt": null,
+      "per100g": {
+        "kcal": 255.2,
+        "p": 22.8,
+        "c": 14.7,
+        "f": 13.8
+      },
+      "status": "estimated",
+      "coverage": 0,
+      "missingIngredients": [
+        "Presné etikety konkrétneho skyru, proteínu, orechových masiel, džemu a čokolády"
+      ],
+      "method": "Predbežný odhad z generických údajov; nie sú započítané zanedbateľné množstvá aróm a korenia. Pred publikovaním prepočítať podľa etikiet."
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; podľa príchute aj orechy a prípadne sóju v čokoláde. Skontroluj alergény na obaloch."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "isPublic": false,
+    "tryOnly": true,
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "timeSplitStatus": "estimated",
+    "storage": "Uchovávaj v čistej uzatvorenej nádobe pri 0–4 °C a spotrebuj do 24 hodín. Obsahuje skyr; nenechávaj dlho pri izbovej teplote. Pred podávaním skontroluj vôňu a vzhľad."
   }
 ];
