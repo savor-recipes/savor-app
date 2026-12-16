@@ -79542,5 +79542,658 @@
     "tips": "Kuracie mäso je v ingredienciách vážené surové; tepelne ho vždy priprav úplne.",
     "variations": "Pri zmene značky omáčky alebo mliečneho výrobku prepočítaj výživové hodnoty.",
     "storage": "Najlepšie čerstvé; zvyšok rýchlo schlaď a uchovaj v chladničke najviac 1 deň."
+  },
+  {
+    "id": "lemon-vanilla-cheesecake-souffle",
+    "name": "Lemon Vanilla Cheesecake Soufflé",
+    "kcal": 206,
+    "p": 31.8,
+    "c": 18.1,
+    "f": 0.8,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "High Protein",
+      "Sweet",
+      "Single Serve"
+    ],
+    "course": "Breakfast",
+    "img": "https://images.pexels.com/photos/6732303/pexels-photo-6732303.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "desc": "Ľahké nadýchané tvarohovo-skyr soufflé s citrónovou kôrou a malinami; jemné v strede, nie suché.",
+    "ingredients": [
+      [
+        "Pasterizované vaječné bielky",
+        "120 g"
+      ],
+      [
+        "Skyr biely 0 %",
+        "100 g"
+      ],
+      [
+        "Jemný nízkotučný tvaroh",
+        "60 g"
+      ],
+      [
+        "Kukuričný škrob",
+        "6 g"
+      ],
+      [
+        "Maliny",
+        "35 g"
+      ],
+      [
+        "Jemne nastrúhaná citrónová kôra",
+        "1 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "1 ml"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "0,2 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 170 °C, horný/dolný ohrev. Jednu menšiu zapekaciu formičku s objemom približne 450–500 ml jemne vytri nepriľnavým sprejom alebo použi kvalitnú silikónovú formu.",
+      "Skyr, tvaroh, kukuričný škrob, citrónovú kôru, vanilku a sladidlo vymiešaj do úplne hladkého krému. Škrob nesmie zostať v hrudkách.",
+      "Bielky so soľou vyšľahaj v čistej suchej miske na stredne pevný lesklý sneh. Nešľahaj ich do suchých hrudiek; špička má po vytiahnutí metličky mierne držať tvar.",
+      "Do krému najprv vmiešaj približne tretinu snehu, aby sa odľahčil. Zvyšok zapracuj stierkou v dvoch dávkach jemnými pohybmi zdola nahor.",
+      "Zmes nalej do formy a povrch uhlaď. Maliny osušíš, polovicu jemne zatlač do cesta a zvyšok rozlož navrch.",
+      "Peč 18–22 minút. Okraje majú byť pevné a stred sa môže pri jemnom zatrasení ešte mierne chvieť. Rúru počas prvých 15 minút neotváraj.",
+      "Vypni rúru, pootvor dvierka a nechaj soufflé 3 minúty vnútri. Potom ho vyber a nechaj 5 minút postáť. Po vychladnutí prirodzene trochu klesne; podávaj vlažné."
+    ],
+    "source": "SAVOR – redakčne spracovaný recept; výživové hodnoty sú orientačný výpočet z uvedených gramáží.",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 330,
+    "batchWeight": 330,
+    "nutritionStatus": "Orientačný výpočet z generických nutričných hodnôt; konkrétne značky skyr/tvarohu môžu hodnoty zmeniť. Recept nebol prakticky uvarený a odvážený.",
+    "photo": "Asya Vlasova – Pexels; fotografia zobrazuje tvarohové soufflé v miske, nie presne citrónovo-malinovú verziu.",
+    "photoUrl": "https://images.pexels.com/photos/6732303/pexels-photo-6732303.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "photoSourceUrl": "https://www.pexels.com/photo/curd-souffle-in-white-ramekin-6732303/",
+    "photoLicense": "Pexels License – free use subject to license terms",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Tematická ilustračná zhoda: tvarohové soufflé; dekorácia na fotografii sa líši od receptu.",
+    "nutritionExtras": {
+      "fiber": 2.6,
+      "sugars": 8.1,
+      "saturatedFat": 0.2,
+      "salt": 0.35,
+      "per100g": {
+        "fiber": 0.8,
+        "sugars": 2.5,
+        "saturatedFat": 0.1,
+        "salt": 0.11,
+        "kcal": 62.4,
+        "p": 9.6,
+        "c": 5.5,
+        "f": 0.2
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný odhad generických hodnôt; pred presným logovaním skontroluj etikety konkrétneho skyru a tvarohu.",
+      "reviewFlags": [
+        "Nadýchanie a finálna hmotnosť závisia od formy a rúry; pred označením za prakticky overený treba recept upiecť."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje vajcia a mlieko."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "isPublic": true,
+    "tryOnly": false,
+    "about": "Jemné citrónovo-vanilkové soufflé s tvarohovým základom a malinami.",
+    "difficulty": "Stredne jednoduché",
+    "prepTime": 10,
+    "cookTime": 20,
+    "timeSplitStatus": "estimated",
+    "tips": "Použi pasterizované bielky a formu nepreplň; soufflé po vytiahnutí prirodzene klesne.",
+    "variations": "Maliny môžeš zameniť za čučoriedky v rovnakej gramáži a prepočítať živiny.",
+    "storage": "Najlepšie čerstvé; zvyšok možno schladiť a zjesť do 24 hodín, už však nebude nadýchaný."
+  },
+  {
+    "id": "cinnamon-apple-quark-bites",
+    "name": "Cinnamon Apple Quark Bites",
+    "kcal": 214,
+    "p": 28.4,
+    "c": 21.3,
+    "f": 1.1,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "High Protein",
+      "Sweet",
+      "Single Serve"
+    ],
+    "course": "Breakfast",
+    "img": "https://images.pexels.com/photos/1321882/pexels-photo-1321882.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "desc": "Malé mäkké jablkovo-tvarohové kúsky so škoricou a vanilkovým skyr dipom.",
+    "ingredients": [
+      [
+        "Jemný nízkotučný tvaroh",
+        "100 g"
+      ],
+      [
+        "Pasterizované vaječné bielky",
+        "80 g"
+      ],
+      [
+        "Ovsená múka",
+        "12 g"
+      ],
+      [
+        "Jablko, nahrubo nastrúhané a vyžmýkané",
+        "50 g"
+      ],
+      [
+        "Skyr biely 0 % na dip",
+        "50 g"
+      ],
+      [
+        "Psyllium",
+        "2 g"
+      ],
+      [
+        "Kypriaci prášok",
+        "2 g"
+      ],
+      [
+        "Mletá škorica",
+        "1 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "1 ml"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "0,2 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C, horný/dolný ohrev. Plech vylož papierom na pečenie.",
+      "Jablko nahrubo nastrúhaj a jemne, ale dôkladne vyžmýkaj. Odváž 50 g až po vyžmýkaní; príliš mokré jablko by cesto rozriedilo.",
+      "Tvaroh premiešaj s bielkami, sladidlom, vanilkou a soľou. Vmiešaj ovsenú múku, psyllium, kypriaci prášok a škoricu. Nakoniec zapracuj jablko.",
+      "Cesto nechaj 5 minút stáť, aby psyllium a ovsená múka naviazali vlhkosť. Má byť husté a držať na lyžici; ak je stále tekuté, pridaj 2 g ovseného prášku a nechaj ďalšie 2 minúty postáť.",
+      "Navlhčenou lyžičkou vytvor na plechu 5 malých kopčekov a jemne ich splošti na približne 1,5 cm. Neformuj vysoké guľôčky, v strede by sa pomaly prepiekli.",
+      "Peč 14–17 minút, kým sú okraje pevné a spodok jemne zlatistý. Stred má byť pružný, nie mokrý. Nepeč do tmava, tvaroh by vyschol.",
+      "Skyr na dip premiešaj s trochou vanilky a sladidla. Podávaj kúsky ešte teplé alebo vlažné s dipom."
+    ],
+    "source": "SAVOR – redakčne spracovaný recept; výživové hodnoty sú orientačný výpočet z uvedených gramáží.",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 270,
+    "batchWeight": 294,
+    "nutritionStatus": "Orientačný výpočet z generických nutričných hodnôt; konkrétne značky tvarohu a skyru môžu hodnoty zmeniť. Recept nebol prakticky upečený a odvážený.",
+    "photo": "Valeria Boltneva – Pexels; fotografia zobrazuje tvarohové lievance/syrniki, nie presne malé jablkové kúsky.",
+    "photoUrl": "https://images.pexels.com/photos/1321882/pexels-photo-1321882.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "photoSourceUrl": "https://www.pexels.com/photo/tasty-cottage-cheese-pancakes-with-strawberries-and-sour-cream-sauce-1321882/",
+    "photoLicense": "Pexels License – free use subject to license terms",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Tematická ilustračná zhoda: tvarohové kúsky; fotografia neobsahuje jablko ani škoricu.",
+    "nutritionExtras": {
+      "fiber": 2.7,
+      "sugars": 9.4,
+      "saturatedFat": 0.3,
+      "salt": 0.45,
+      "per100g": {
+        "fiber": 0.9,
+        "sugars": 3.2,
+        "saturatedFat": 0.1,
+        "salt": 0.15,
+        "kcal": 72.8,
+        "p": 9.7,
+        "c": 7.2,
+        "f": 0.4
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný odhad generických hodnôt; presnosť závisí od tvarohu a skyru.",
+      "reviewFlags": [
+        "Konzistencia sa musí potvrdiť praktickým pečením; množstvo vyžmýkanej jablkovej šťavy ovplyvňuje výsledok."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a vajcia."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "isPublic": true,
+    "tryOnly": false,
+    "about": "Mäkké škoricové tvarohové kúsky s jablkom a sviežim vanilkovým dipom.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 15,
+    "timeSplitStatus": "estimated",
+    "tips": "Jablko odváž až po vyžmýkaní. Kúsky sú mäkké, nie chrumkavé sušienky.",
+    "variations": "Pre výraznejšiu chuť pridaj 0,2 g mletého zázvoru; živiny sa zmenia len minimálne.",
+    "storage": "Uchovaj oddelene od dipu v chladničke do 24 hodín; krátko zohrej v rúre."
+  },
+  {
+    "id": "chocolate-raspberry-breakfast-souffle",
+    "name": "Chocolate Raspberry Breakfast Soufflé",
+    "kcal": 202,
+    "p": 31.7,
+    "c": 17.2,
+    "f": 1.8,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "High Protein",
+      "Sweet",
+      "Single Serve"
+    ],
+    "course": "Breakfast",
+    "img": "https://images.pexels.com/photos/3599974/pexels-photo-3599974.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "desc": "Nadýchané kakaové soufflé s malinami a jemným skyr-tvarohovým základom.",
+    "ingredients": [
+      [
+        "Pasterizované vaječné bielky",
+        "120 g"
+      ],
+      [
+        "Skyr biely 0 %",
+        "100 g"
+      ],
+      [
+        "Jemný nízkotučný tvaroh",
+        "60 g"
+      ],
+      [
+        "Nesladené kakao",
+        "5 g"
+      ],
+      [
+        "Kukuričný škrob",
+        "6 g"
+      ],
+      [
+        "Maliny",
+        "30 g"
+      ],
+      [
+        "Vanilkový extrakt",
+        "1 ml"
+      ],
+      [
+        "Sladidlo",
+        "podľa chuti"
+      ],
+      [
+        "Soľ",
+        "0,2 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 170 °C, horný/dolný ohrev. Priprav jednu menšiu 450–500 ml zapekaciu formu.",
+      "Skyr, tvaroh, kakao, škrob, vanilku a sladidlo vymiešaj do hladkého krému. Kakao a škrob najprv preosej, aby v zmesi nezostali hrudky.",
+      "Bielky so soľou vyšľahaj na stredne pevný lesklý sneh. Miska aj metličky musia byť čisté a bez mastnoty.",
+      "Do kakaového základu vmiešaj tretinu snehu, potom zvyšok jemne zapracuj stierkou zdola nahor. Zmes neprešľahávaj, aby nestratila vzduch.",
+      "Maliny osušíš a polovicu jemne vmiešaj do cesta. Zmes prelej do formy a zvyšné maliny rozlož navrch.",
+      "Peč 18–22 minút bez otvárania rúry počas prvých 15 minút. Okraje majú byť nastavené a stred sa môže mierne triasť.",
+      "Nechaj 3 minúty v pootvorenej vypnutej rúre, potom 5 minút na linke. Podávaj vlažné; po vychladnutí soufflé klesne."
+    ],
+    "source": "SAVOR – redakčne spracovaný recept; výživové hodnoty sú orientačný výpočet z uvedených gramáží.",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 325,
+    "batchWeight": 325,
+    "nutritionStatus": "Orientačný výpočet z generických nutričných hodnôt; konkrétne značky mliečnych výrobkov môžu hodnoty zmeniť. Recept nebol prakticky upečený a odvážený.",
+    "photo": "Sebastian Coman Photography – Pexels; fotografia zobrazuje čokoládové soufflé v miskách, zodpovedá typu dezertu, nie presnej malinovej verzii.",
+    "photoUrl": "https://images.pexels.com/photos/3599974/pexels-photo-3599974.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "photoSourceUrl": "https://www.pexels.com/photo/souffles-in-the-oven-3599974/",
+    "photoLicense": "Pexels License – free use subject to license terms",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Tematická ilustračná zhoda: čokoládové soufflé; fotografia neobsahuje maliny.",
+    "nutritionExtras": {
+      "fiber": 3.2,
+      "sugars": 7.2,
+      "saturatedFat": 0.7,
+      "salt": 0.4,
+      "per100g": {
+        "fiber": 1,
+        "sugars": 2.2,
+        "saturatedFat": 0.2,
+        "salt": 0.12,
+        "kcal": 62.2,
+        "p": 9.8,
+        "c": 5.3,
+        "f": 0.6
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný odhad generických nutričných hodnôt; konkrétne značky sa môžu líšiť.",
+      "reviewFlags": [
+        "Pred praktickým upečením nemožno garantovať výšku a textúru soufflé."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje vajcia a mlieko."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "isPublic": true,
+    "tryOnly": false,
+    "about": "Kakaové soufflé s malinami, ktoré sa podáva vlažné a má jemný stred.",
+    "difficulty": "Stredne jednoduché",
+    "prepTime": 10,
+    "cookTime": 20,
+    "timeSplitStatus": "estimated",
+    "tips": "Použi kvalitné nesladené kakao a neprepeč stred; soufflé po vytiahnutí prirodzene klesá.",
+    "variations": "Maliny môžeš zameniť za višne v rovnakej gramáži.",
+    "storage": "Najlepšie čerstvé; po skladovaní stratí nadýchanú štruktúru."
+  },
+  {
+    "id": "creamy-cottage-shakshuka",
+    "name": "Creamy Cottage Shakshuka",
+    "kcal": 226,
+    "p": 31.2,
+    "c": 14.5,
+    "f": 4.2,
+    "time": 18,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "High Protein",
+      "Savory",
+      "Single Serve"
+    ],
+    "course": "Breakfast",
+    "img": "https://images.pexels.com/photos/17198846/pexels-photo-17198846.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "desc": "Paradajkovo-papriková shakshuka s jemnými vaječnými bielkami a cottage syrom, výrazne ochutená rímskou rascou a údenou paprikou.",
+    "ingredients": [
+      [
+        "Pasterizované vaječné bielky",
+        "160 g"
+      ],
+      [
+        "Cottage cheese light",
+        "100 g"
+      ],
+      [
+        "Paradajka",
+        "120 g"
+      ],
+      [
+        "Červená paprika",
+        "50 g"
+      ],
+      [
+        "Červená cibuľa",
+        "20 g"
+      ],
+      [
+        "Olivový olej",
+        "2 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Paradajkový pretlak",
+        "8 g"
+      ],
+      [
+        "Mletá sladká paprika",
+        "1 g"
+      ],
+      [
+        "Údená paprika",
+        "0,5 g"
+      ],
+      [
+        "Mletá rímska rasca",
+        "0,5 g"
+      ],
+      [
+        "Mleté chilli",
+        "0,2 g"
+      ],
+      [
+        "Soľ",
+        "0,6 g"
+      ],
+      [
+        "Čierne korenie",
+        "0,2 g"
+      ],
+      [
+        "Petržlenová vňať",
+        "3 g"
+      ]
+    ],
+    "steps": [
+      "Paradajku nakrájaj na malé kocky, papriku na tenké pásiky a cibuľu nadrobno. Cesnak nasekaj.",
+      "Na malej nepriľnavej panvici zohrej 2 g olivového oleja. Pridaj cibuľu a papriku a na strednom ohni restuj 3–4 minúty, kým zmäknú.",
+      "Pridaj cesnak, sladkú a údenú papriku, rímsku rascu a chilli. Miešaj 20 sekúnd, aby sa koreniny rozvoňali, ale cesnak nezhnedol.",
+      "Vmiešaj paradajkový pretlak, paradajku, soľ a čierne korenie. Podlej 20 ml vody, prikry a var 5–6 minút, kým paradajky pustia šťavu a omáčka mierne zhustne.",
+      "Vaječné bielky rozmiešaj vidličkou len do spojenia. V omáčke urob 2–3 malé jamky, nalej do nich bielky a zvyšok pomaly rozlej po panvici.",
+      "Prikry a na nízkom ohni var 3–5 minút, kým bielky úplne stuhnú. Ak sa omáčka príliš zahusťuje, pridaj 1–2 lyžice vody. Bielky nesmú zostať surové.",
+      "Panvicu odstav. Cottage rozlož na vrch po lyžiciach, posyp petržlenovou vňaťou a podávaj priamo z panvice."
+    ],
+    "source": "SAVOR – redakčne spracovaný recept; výživové hodnoty sú orientačný výpočet z uvedených gramáží.",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 390,
+    "batchWeight": 390,
+    "nutritionStatus": "Orientačný výpočet z generických nutričných hodnôt; cottage cheese light sa medzi značkami výrazne líši. Recept nebol prakticky uvarený a odvážený.",
+    "photo": "Павел Хлыстунов – Pexels; fotografia zobrazuje shakshuku v panvici s paradajkovou omáčkou.",
+    "photoUrl": "https://images.pexels.com/photos/17198846/pexels-photo-17198846.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "photoSourceUrl": "https://www.pexels.com/photo/delicious-homemade-casserole-17198846/",
+    "photoLicense": "Pexels License – free use subject to license terms",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Tematická zhoda: shakshuka; fotografia zobrazuje klasickú verziu s celými vajcami, nie našu cottage verziu.",
+    "nutritionExtras": {
+      "fiber": 3.6,
+      "sugars": 8.2,
+      "saturatedFat": 1.1,
+      "salt": 1.2,
+      "per100g": {
+        "fiber": 0.9,
+        "sugars": 2.1,
+        "saturatedFat": 0.3,
+        "salt": 0.31,
+        "kcal": 58,
+        "p": 8,
+        "c": 3.7,
+        "f": 1.1
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný odhad generických hodnôt; cottage a paradajkový pretlak treba prepočítať podľa etikety.",
+      "reviewFlags": [
+        "Porcia je bez pečiva; ak chceš plnohodnotnejšie raňajky, doplň chlieb a pripočítaj jeho živiny."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; používajú sa pasterizované bielky."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "isPublic": true,
+    "tryOnly": false,
+    "about": "Pikantná paradajkovo-papriková shakshuka zjemnená cottage syrom.",
+    "difficulty": "Jednoduché",
+    "prepTime": 7,
+    "cookTime": 11,
+    "timeSplitStatus": "estimated",
+    "tips": "Cottage pridaj až po odstavení z ohňa, aby zostal krémový. Bielky musia byť úplne tepelne upravené.",
+    "variations": "Pre jemnejšiu chuť vynechaj chilli a pridaj viac petržlenu.",
+    "storage": "Najlepšia čerstvá; zvyšok skladuj v chladničke do 24 hodín a dôkladne prehrej."
+  },
+  {
+    "id": "herby-turkey-breakfast-patties",
+    "name": "Herby Turkey Breakfast Patties",
+    "kcal": 209,
+    "p": 33.1,
+    "c": 7.8,
+    "f": 5.2,
+    "time": 20,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "High Protein",
+      "Savory",
+      "Single Serve"
+    ],
+    "course": "Breakfast",
+    "img": "https://images.pexels.com/photos/7776548/pexels-photo-7776548.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "desc": "Šťavnaté malé morčacie placky s cuketou, cesnakom a bylinkami, podávané s citrónovo-horčicovým skyr dipom a uhorkou.",
+    "ingredients": [
+      [
+        "Mleté morčacie mäso, približne 5 % tuku",
+        "100 g"
+      ],
+      [
+        "Pasterizované vaječné bielky",
+        "40 g"
+      ],
+      [
+        "Cuketa, najemno nastrúhaná a vyžmýkaná",
+        "60 g"
+      ],
+      [
+        "Skyr biely 0 % na dip",
+        "50 g"
+      ],
+      [
+        "Uhorka",
+        "80 g"
+      ],
+      [
+        "Dijonská horčica",
+        "5 g"
+      ],
+      [
+        "Olivový olej",
+        "2 g"
+      ],
+      [
+        "Cesnak",
+        "2 g"
+      ],
+      [
+        "Sušený tymian",
+        "0,3 g"
+      ],
+      [
+        "Sušené oregano",
+        "0,3 g"
+      ],
+      [
+        "Petržlenová vňať",
+        "3 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 g"
+      ],
+      [
+        "Čierne korenie",
+        "0,2 g"
+      ],
+      [
+        "Soľ",
+        "0,6 g"
+      ]
+    ],
+    "steps": [
+      "Cuketu najemno nastrúhaj, osoľ len veľmi mierne, nechaj 5 minút postáť a dôkladne vyžmýkaj. Odváž 60 g až po vyžmýkaní.",
+      "Morčacie mäso premiešaj s bielkami, cuketou, pretlačeným cesnakom, tymianom, oreganom, petržlenom, čiernym korením a soľou. Miešaj len do spojenia, aby placky neboli tuhé.",
+      "Zmes rozdeľ na tri rovnaké placky. Ruky si navlhči, placky vytvaruj približne na 1,5 cm hrúbky a stred jemne splošti.",
+      "Na nepriľnavej panvici rozotri 2 g oleja a rozohrej ju na stredne nízku teplotu. Placky opekaj 3–4 minúty z každej strany; ak rýchlo tmavnú, zníž teplotu.",
+      "Pridaj 1 lyžicu vody, prikry a dopeč ďalšie 2–3 minúty. Najhrubšia placka musí v strede dosiahnuť aspoň 74 °C. Bez teplomera jednu rozkroj a skontroluj, že stred nie je surový.",
+      "Skyr premiešaj s dijonskou horčicou, citrónovou šťavou a štipkou petržlenu. Uhorku nakrájaj na kolieska.",
+      "Podávaj tri teplé placky s dipom a uhorkou. Dip aj uhorka sú zahrnuté vo výživových hodnotách."
+    ],
+    "source": "SAVOR – redakčne spracovaný recept; výživové hodnoty sú orientačný výpočet z uvedených gramáží.",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 330,
+    "batchWeight": 350,
+    "nutritionStatus": "Orientačný výpočet z generických nutričných hodnôt; závisí najmä od skutočného obsahu tuku v morčacom mäse a konkrétneho skyru. Recept nebol prakticky uvarený a odvážený.",
+    "photo": "Engin Akyurt – Pexels; fotografia zobrazuje mäsové placky so zeleninovou prílohou, nie je potvrdené, že ide o morčacie mäso.",
+    "photoUrl": "https://images.pexels.com/photos/7776548/pexels-photo-7776548.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "photoSourceUrl": "https://www.pexels.com/photo/pork-patties-with-vegetables-and-vegetable-salad-on-wooden-board-7776548/",
+    "photoLicense": "Pexels License – free use subject to license terms",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Tematická ilustračná zhoda: mäsové placky; zdrojová fotografia ich označuje ako bravčové, preto nie je presnou zhodou suroviny.",
+    "nutritionExtras": {
+      "fiber": 1.4,
+      "sugars": 3.4,
+      "saturatedFat": 1.4,
+      "salt": 0.95,
+      "per100g": {
+        "fiber": 0.4,
+        "sugars": 1,
+        "saturatedFat": 0.4,
+        "salt": 0.27,
+        "kcal": 59.7,
+        "p": 9.5,
+        "c": 2.2,
+        "f": 1.5
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný odhad generických hodnôt; prepočítať podľa etikety mletého morčacieho mäsa a skyru.",
+      "reviewFlags": [
+        "Použi mleté morčacie mäso s približne 5 % tuku; pri tučnejšom mäse budú kcal aj tuk vyššie.",
+        "Pred označením za overený treba prakticky uvariť a odvážiť hotovú porciu."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje morčacie mäso, vajcia a mlieko."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "isPublic": true,
+    "tryOnly": false,
+    "about": "Bylinkové morčacie placky s jemným skyr dipom a chrumkavou uhorkou.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 10,
+    "timeSplitStatus": "estimated",
+    "tips": "Nemiešaj mäso príliš dlho a cuketu dôkladne vyžmýkaj. Bezpečná vnútorná teplota morčacieho mäsa je 74 °C.",
+    "variations": "Tymián môžeš vymeniť za čerstvý kôpor; pri zmene mäsa treba prepočítať živiny.",
+    "storage": "Placky skladuj oddelene od dipu v chladničke do 2 dní; pri ohrievaní ich prehrej až do stredu."
   }
 ]
