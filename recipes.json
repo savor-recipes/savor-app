@@ -77915,7 +77915,9 @@
     "cookTime": 15,
     "tips": "Cottage so skyrom rozmixuj dohladka a pridávaj až po stiahnutí panvice z vysokej teploty; omáčka zostane hladšia.",
     "variations": "Kto chce výraznejšiu chuť, môže pridať 1 g extra parmezánu, ale treba prepočítať makrá.",
-    "storage": "Skladuj v uzavretej nádobe v chladničke do 2 dní. Ohrievaj pomaly na nízkej teplote s lyžicou vody."
+    "storage": "Skladuj v uzavretej nádobe v chladničke do 2 dní. Ohrievaj pomaly na nízkej teplote s lyžicou vody.",
+    "yieldCount": 1,
+    "yieldUnit": "porcia"
   },
   {
     "id": "lemon-pepper-chicken-light",
@@ -78033,7 +78035,9 @@
     "cookTime": 15,
     "tips": "Mäso nechaj po opečení odpočívať a krájaj ho naprieč vláknami. Citrónovú kôru strúhaj iba zo žltej časti.",
     "variations": "Brokolicu možno vymeniť za zelené fazuľky s podobnou hmotnosťou; makrá sa mierne zmenia.",
-    "storage": "Kurča s brokolicou skladuj v chladničke do 2 dní. Dip skladuj oddelene."
+    "storage": "Kurča s brokolicou skladuj v chladničke do 2 dní. Dip skladuj oddelene.",
+    "yieldCount": 1,
+    "yieldUnit": "porcia"
   },
   {
     "id": "chicken-caesar-crunch-salad-light",
@@ -78161,7 +78165,9 @@
     "cookTime": 13,
     "tips": "Šalát musí byť úplne suchý a kurča pridaj až tesne pred jedlom. Vďaka mriežke zostane spodok obalu suchší.",
     "variations": "Pre bezrybiu verziu vynechaj ančovičku a Worcestershire omáčku a dochuť trochou kapár; makrá a chuť sa zmenia.",
-    "storage": "Dressing a šalát skladuj oddelene do 2 dní. Obalené kurča skladuj oddelene a ohrievaj v rúre alebo air fryeri."
+    "storage": "Dressing a šalát skladuj oddelene do 2 dní. Obalené kurča skladuj oddelene a ohrievaj v rúre alebo air fryeri.",
+    "yieldCount": 1,
+    "yieldUnit": "porcia"
   },
   {
     "id": "creamy-tuna-cottage-bowl",
@@ -78283,7 +78289,9 @@
     "cookTime": 0,
     "tips": "Tuniaka naozaj dobre odkvapkaj a zeleninu osušíš, aby sa krém nezriedil. Časť cottage rozmixuj, zvyšok nechaj pre textúru.",
     "variations": "Olivy možno vynechať a nahradiť ich 8 g uhorky navyše; chuť aj makrá sa mierne zmenia.",
-    "storage": "Skladuj v uzavretej nádobe v chladničke a spotrebuj do 24 hodín."
+    "storage": "Skladuj v uzavretej nádobe v chladničke a spotrebuj do 24 hodín.",
+    "yieldCount": 1,
+    "yieldUnit": "porcia"
   },
   {
     "id": "crispy-tuna-potato-cakes",
@@ -78408,7 +78416,9 @@
     "cookTime": 15,
     "tips": "Zemiaky po scedení nechaj odpariť a tuniaka dobre vyžmýkaj. Vlhká zmes sa rozpadá; chladenie pomôže bez pridávania ďalšej strúhanky.",
     "variations": "Na výraznejšiu chuť môžeš pridať trochu citrónovej kôry; jej množstvo je nutrične zanedbateľné.",
-    "storage": "Upečené placky skladuj oddelene od dipu v chladničke do 2 dní. Ohrievaj na panvici alebo v air fryeri, nie v mikrovlnke, ak chceš zachovať kôrku."
+    "storage": "Upečené placky skladuj oddelene od dipu v chladničke do 2 dní. Ohrievaj na panvici alebo v air fryeri, nie v mikrovlnke, ak chceš zachovať kôrku.",
+    "yieldCount": 1,
+    "yieldUnit": "porcia"
   },
   {
     "id": "mediterranean-protein-egg-muffins",
@@ -78534,7 +78544,9 @@
     "cookTime": 20,
     "tips": "Špenát aj papriku zbav prebytočnej vody a muffiny neprepekaj. Po vytiahnutí ešte spevnejú počas 5-minútového odpočinku.",
     "variations": "Fetu možno nahradiť rovnakým množstvom light balkánskeho syra po prepočítaní etikety.",
-    "storage": "Po vychladnutí skladuj v uzavretej nádobe v chladničke do 3 dní. Ohrievaj krátko, aby nevyschli."
+    "storage": "Po vychladnutí skladuj v uzavretej nádobe v chladničke do 3 dní. Ohrievaj krátko, aby nevyschli.",
+    "yieldCount": 1,
+    "yieldUnit": "porcia"
   },
   {
     "id": "lemon-garlic-chicken-skillet",
