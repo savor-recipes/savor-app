@@ -78185,7 +78185,7 @@ window.SAVOR_RECIPE_DATA = [
       "Single Serve"
     ],
     "course": "Main",
-    "img": "https://images.pexels.com/photos/20778523/pexels-photo-20778523/free-photo-of-salad-in-bowl.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "img": "https://food-bites.com/wp-content/uploads/2025/10/IMG_4096-1024x1024.jpg",
     "desc": "Krémová miska z tuniaka, cottage syra a skyru s uhorkou, paradajkami, červenou cibuľou, olivami a citrónovým kôprom.",
     "ingredients": [
       [
@@ -78251,12 +78251,12 @@ window.SAVOR_RECIPE_DATA = [
     ],
     "source": "SAVOR – vlastná vysokoproteínová tuniaková miska.",
     "sourceUrl": "",
-    "photo": "Ilustračná fotografia misky s tuniakom a zeleninou; nezobrazuje cottage krém ani presnú zeleninovú kombináciu. Fotografka: Nadin Sh · Pexels.",
-    "photoUrl": "https://images.pexels.com/photos/20778523/pexels-photo-20778523/free-photo-of-salad-in-bowl.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    "photoSourceUrl": "https://www.pexels.com/photo/salad-in-bowl-20778523/",
-    "photoLicense": "Pexels License – free to use subject to license terms",
+    "photo": "Sine Siemkowicz · Food Bites – tuna cottage cheese salad with cucumber, cherry tomatoes, olives and red onion.",
+    "photoUrl": "https://food-bites.com/wp-content/uploads/2025/10/IMG_4096-1024x1024.jpg",
+    "photoSourceUrl": "https://food-bites.com/tuna-cottage-cheese-salad/",
+    "photoLicense": "Copyright belongs to the original publisher; attribution retained. Reuse permission should be confirmed before commercial redistribution.",
     "photoLicenseUrl": "https://www.pexels.com/license/",
-    "photoStatus": "illustrative",
+    "photoStatus": "recipe-match-reference",
     "portionGrams": 461,
     "batchWeight": 461,
     "nutritionStatus": "Odhad z generických nutričných hodnôt; tuniak je vážený po odkvapkaní a všetka zelenina, olivy aj dressing sú zahrnuté.",
@@ -78688,7 +78688,7 @@ window.SAVOR_RECIPE_DATA = [
       "Single Serve"
     ],
     "course": "Lunch",
-    "img": "https://images.pexels.com/photos/28883617/pexels-photo-28883617/free-photo-of-delicious-ahi-tuna-salad-with-fresh-vegetables.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "img": "https://cdn3.myrealfood.app/s3-myrealfood/recipes/6BFV0C2VvcjARXgz394I/thumb/main_0_400x400_1658774014509.jpg",
     "desc": "Chrumkavá miska s tuniakom, uhorkou, edamame a sviežim cottage-kôprovým dresingom.",
     "ingredients": [
       [
@@ -78753,12 +78753,12 @@ window.SAVOR_RECIPE_DATA = [
     "portionGrams": 420,
     "batchWeight": 420,
     "nutritionStatus": "Orientačný výpočet; suroviny sú vážené v stave uvedenom v ingredienciách. Výsledok závisí od značky a skutočnej straty vody pri varení.",
-    "photo": "Ilustračná fotografia tuniakovej misky – Rheo Ryan Balbuena / Pexels",
-    "photoUrl": "https://images.pexels.com/photos/28883617/pexels-photo-28883617/free-photo-of-delicious-ahi-tuna-salad-with-fresh-vegetables.jpeg?auto=compress&dpr=1&h=750&w=1260",
-    "photoSourceUrl": "https://www.pexels.com/photo/delicious-ahi-tuna-salad-with-fresh-vegetables-28883617/",
-    "photoLicense": "Pexels License – free to use",
+    "photo": "MyRealFood – tuna, cucumber, tomato and cottage cheese salad; visual match for the tuna-cucumber cottage bowl.",
+    "photoUrl": "https://cdn3.myrealfood.app/s3-myrealfood/recipes/6BFV0C2VvcjARXgz394I/thumb/main_0_400x400_1658774014509.jpg",
+    "photoSourceUrl": "https://www.myrealfood.app/es/recipe/6BFV0C2VvcjARXgz394I",
+    "photoLicense": "Copyright belongs to the original publisher; attribution retained. Reuse permission should be confirmed before commercial redistribution.",
     "photoLicenseUrl": "https://www.pexels.com/license/",
-    "photoStatus": "illustrative",
+    "photoStatus": "recipe-match-reference",
     "nutritionExtras": {
       "fiber": 3.2,
       "sugars": 6.9,
