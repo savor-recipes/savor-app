@@ -80195,5 +80195,143 @@
     "tips": "Nemiešaj mäso príliš dlho a cuketu dôkladne vyžmýkaj. Bezpečná vnútorná teplota morčacieho mäsa je 74 °C.",
     "variations": "Tymián môžeš vymeniť za čerstvý kôpor; pri zmene mäsa treba prepočítať živiny.",
     "storage": "Placky skladuj oddelene od dipu v chladničke do 2 dní; pri ohrievaní ich prehrej až do stredu."
+  },
+  {
+    "id": "savor-green-sauce-jalapeno-cilantro",
+    "name": "SAVOR Green Sauce – koriandrovo-jalapeñová ranch omáčka",
+    "kcal": 29,
+    "p": 4.2,
+    "c": 2.5,
+    "f": 0.3,
+    "time": 10,
+    "tag": "High Protein",
+    "cats": [
+      "Sauces & Dressings",
+      "High Protein",
+      "Everyday Food",
+      "Vegetarian"
+    ],
+    "course": "omáčka / dip",
+    "img": "https://images.pexels.com/photos/9831574/pexels-photo-9831574.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "desc": "Hladká, svieža zelená omáčka z gréckeho jogurtu, koriandra a nakladaných jalapeños s domácim ranch dochutením.",
+    "ingredients": [
+      [
+        "Grécky jogurt 0 %",
+        "125 g"
+      ],
+      [
+        "Cottage cheese 2 %",
+        "25 g"
+      ],
+      [
+        "Nakladané jalapeños, odkvapkané",
+        "32,5 g"
+      ],
+      [
+        "Čerstvý koriander, listy a jemné stonky",
+        "10 g"
+      ],
+      [
+        "Nálev z nakladaných jalapeños",
+        "7,5 g"
+      ],
+      [
+        "Cesnak, pretlačený",
+        "2,5 g"
+      ],
+      [
+        "Sušený kôpor",
+        "0,5 g"
+      ],
+      [
+        "Sušená pažítka",
+        "0,5 g"
+      ],
+      [
+        "Cibuľový prášok",
+        "1 g"
+      ],
+      [
+        "Cesnakový prášok",
+        "0,5 g"
+      ],
+      [
+        "Limetková šťava",
+        "2,5 g"
+      ],
+      [
+        "Čerstvo mleté čierne korenie",
+        "0,2 g"
+      ],
+      [
+        "Soľ",
+        "podľa chuti, až po ochutnaní"
+      ]
+    ],
+    "steps": [
+      "Jalapeños dôkladne odkvapkaj a odváž až po odkvapkaní. Nálev si odlož. Koriander opláchni a dôkladne osuší; použi listy aj jemné horné stonky, hrubé spodné stonky odstráň.",
+      "Do úzkej nádoby daj grécky jogurt a cottage cheese. Ponorným mixérom mixuj 30–45 sekúnd, kým nebude základ úplne hladký bez viditeľných zrniečok.",
+      "Pridaj jalapeños, koriander, cesnak, kôpor, pažítku, cibuľový a cesnakový prášok a čierne korenie. Mixuj ďalších 20–30 sekúnd, kým omáčka získa rovnomernú zelenú farbu. Nenechávaj mixér bežať zbytočne dlho, aby sa bylinky nezahriali.",
+      "Pridaj limetkovú šťavu a 7,5 g jalapeño nálevu. Krátko premixuj. Ochutnaj až teraz; soľ pridaj len vtedy, ak je potrebná, pretože jalapeños aj nálev bývajú slané.",
+      "Ak chceš výraznejšiu pikantnosť, pridaj ďalších 5 g jalapeños a znovu premixuj. Ak je omáčka príliš hustá, pridávaj nálev po 2–3 g; nepridávaj vodu naraz.",
+      "Prelož do čistej uzatvárateľnej nádoby, zarovnaj povrch a nechaj 30 minút vychladiť pri 0–4 °C. Po vychladení ešte raz ochutnaj; cesnak, kôpor a ranch korenie sa počas odležania zvýraznia.",
+      "Podávaj ako dip, dressing do wrapov a bowls alebo k pečeným zemiakom a kuraciemu mäsu. Pred každým použitím premiešaj čistou lyžičkou."
+    ],
+    "source": "SAVOR – redakčne spracovaná odľahčená verzia, chuťovo inšpirovaná koriandrovo-jalapeño ranch omáčkou Eating With Baddie; nejde o doslovný prepis pôvodného receptu.",
+    "sourceUrl": "",
+    "yieldCount": 4,
+    "yieldUnit": "porcie",
+    "portionGrams": 52,
+    "batchWeight": 208,
+    "nutritionStatus": "Orientačný výpočet z generických nutričných hodnôt pre malú dávku; presné hodnoty závisia od značky gréckeho jogurtu, cottage cheese a slanosti jalapeños. Recept nebol prakticky uvarený a odvážený.",
+    "photo": "Afonso Oliveira – Pexels",
+    "photoUrl": "https://images.pexels.com/photos/9831574/pexels-photo-9831574.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "photoSourceUrl": "https://www.pexels.com/photo/a-dipping-sauce-in-a-ramekin-9831574/",
+    "photoLicense": "Pexels License – free use subject to license terms",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "Vizuálne zodpovedajúca fotografia krémového koriandrového dipu; fotografia nie je konkrétne tento SAVOR recept ani nepreukazuje použitie jalapeños.",
+    "nutritionExtras": {
+      "fiber": 0.7,
+      "sugars": 3.1,
+      "saturatedFat": 0.2,
+      "salt": 0.65,
+      "per100g": {
+        "fiber": 0.34,
+        "sugars": 1.49,
+        "saturatedFat": 0.1,
+        "salt": 0.31,
+        "kcal": 56.4,
+        "p": 8.1,
+        "c": 4.8,
+        "f": 0.6
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z generických údajov pre malé množstvo; soľ je najviac závislá od konkrétneho cottage cheese a nakladaných jalapeños.",
+      "reviewFlags": [
+        "Recept je redakčný návrh a nebol prakticky testovaný.",
+        "Výživové hodnoty prepočítaj podľa etikiet konkrétnych mliečnych výrobkov a jalapeños.",
+        "Fotografia je vizuálna referencia krémového koriandrového dipu, nie fotografia presne tejto omáčky."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko; skontroluj alergény a zloženie nakladaných jalapeños."
+    },
+    "isMealPrep": false,
+    "isSingleServe": false,
+    "isPublic": true,
+    "tryOnly": false,
+    "about": "Malá dávka krémovej zelenej omáčky s gréckym jogurtom, koriandrom, jalapeños a domácim ranch korením.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 0,
+    "timeSplitStatus": "odhad",
+    "tips": "Najprv rozmixuj mliečny základ dohladka a až potom pridaj bylinky. Soľ dolaď až po pridaní jalapeño nálevu. Na väčšiu dávku zvýš všetky ingrediencie rovnakým násobkom.",
+    "variations": "Pre jemnejšiu chuť použi 25 g jalapeños a viac koriandra; pre ostrejšiu chuť pridaj ďalších 5–10 g jalapeños. Pri každej zmene surovín sa zmenia výživové hodnoty.",
+    "storage": "Uchovávaj v čistej uzatvorenej nádobe pri 0–4 °C a spotrebuj do 2–3 dní. Používaj čistú lyžičku; nenechávaj omáčku dlho pri izbovej teplote. Pri zmene vône, farby, slizkosti alebo pri plesni ju vyhoď."
   }
 ]
