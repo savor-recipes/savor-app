@@ -68060,9 +68060,9 @@
   {
     "id": "savor-sauce-korean-sweet-spicy",
     "name": "Korean Sweet-Spicy – kórejská sladko-pikantná omáčka",
-    "kcal": 17,
-    "p": 0.5,
-    "c": 3.3,
+    "kcal": 20,
+    "p": 0.6,
+    "c": 3.9,
     "f": 0.1,
     "time": 10,
     "tag": "Low Calorie",
@@ -68118,7 +68118,7 @@
     "sourceUrl": "https://www.thedailymeal.com/1325050/gochujang-packed-sauce-add-spicy-tang-any-meal/",
     "img": "https://seoulkoreaasia.com/wp-content/uploads/2024/06/gochujang-sauce-a.jpg",
     "photo": "Seoul Korea Asia · real homemade gochujang sauce",
-    "portionGrams": 28.3,
+    "portionGrams": 34,
     "batchWeight": 170,
     "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek. Hmotnosť dávky je súčet odvážených surovín pred tepelnou úpravou; pri varení alebo pasírovaní sa výsledná hmotnosť môže mierne zmeniť.",
     "nutritionExtras": {
@@ -68143,10 +68143,10 @@
       "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania. Počet porcií a gramáž jednej porcie sú odvodené z celej dávky; pri varených alebo pasírovaných omáčkach sa skutočná výsledná hmotnosť môže mierne líšiť.",
       "reviewFlags": [],
       "perServing": {
-        "grams": 28.3,
-        "kcal": 17,
-        "p": 0.5,
-        "c": 3.3,
+        "grams": 34,
+        "kcal": 20,
+        "p": 0.6,
+        "c": 3.9,
         "f": 0.1
       },
       "per20g": {
@@ -68169,8 +68169,8 @@
     "storage": "Pri ≤4 °C spotrebuj do 4 dní. Na dlhšie skladovanie rozdeľ do malých porcií a zamraz; rozmrazuj v chladničke.",
     "tips": "Používaj čistú lyžičku a skladuj v uzavretej nádobe pri teplote najviac 4 °C. Pri zmene vône, farby alebo tvorbe plynu omáčku vyhoď. Po príprave odváž hotovú omáčku; pri varených alebo pasírovaných verziách sa riaď skutočnou výslednou hmotnosťou.",
     "variations": "Hustotu uprav malým množstvom vody; dochucuj postupne, aby omáčka nebola presolená.",
-    "yieldCount": 6,
-    "yieldUnit": "porcií po 28,3 g",
+    "yieldCount": 5,
+    "yieldUnit": "porcií po 34 g",
     "testStatus": "untested",
     "tryOnly": false,
     "isPublic": true,
@@ -68305,10 +68305,10 @@
   {
     "id": "savor-sauce-ginger-sesame-light",
     "name": "Ginger Sesame – zázvorovo-sezamový dressing",
-    "kcal": 32,
-    "p": 0.9,
-    "c": 2.2,
-    "f": 2.1,
+    "kcal": 25,
+    "p": 0.7,
+    "c": 1.7,
+    "f": 1.7,
     "time": 10,
     "tag": "Low Calorie",
     "cats": [
@@ -68363,7 +68363,7 @@
     "sourceUrl": "https://www.thekitchn.com/sesame-ginger-dressing-recipe-23765535",
     "img": "https://upload.wikimedia.org/wikipedia/commons/0/00/Sesame_sauce_%2811052534453%29.jpg",
     "photo": "Nikolaj Potanin – Sesame sauce",
-    "portionGrams": 32.8,
+    "portionGrams": 26.2,
     "batchWeight": 131,
     "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek. Hmotnosť dávky je súčet odvážených surovín pred tepelnou úpravou; pri varení alebo pasírovaní sa výsledná hmotnosť môže mierne zmeniť.",
     "nutritionExtras": {
@@ -68388,11 +68388,11 @@
       "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania. Počet porcií a gramáž jednej porcie sú odvodené z celej dávky; pri varených alebo pasírovaných omáčkach sa skutočná výsledná hmotnosť môže mierne líšiť.",
       "reviewFlags": [],
       "perServing": {
-        "grams": 32.8,
-        "kcal": 32,
-        "p": 0.9,
-        "c": 2.2,
-        "f": 2.1
+        "grams": 26.2,
+        "kcal": 25,
+        "p": 0.7,
+        "c": 1.7,
+        "f": 1.7
       },
       "per20g": {
         "kcal": 19,
@@ -68414,8 +68414,8 @@
     "storage": "Pri ≤4 °C spotrebuj do 4 dní, keďže obsahuje čerstvý zázvor a vodu. Nemraz kvôli možnej zmene emulzie.",
     "tips": "Používaj čistú lyžičku a skladuj v uzavretej nádobe pri teplote najviac 4 °C. Pri zmene vône, farby alebo tvorbe plynu omáčku vyhoď. Po príprave odváž hotovú omáčku; pri varených alebo pasírovaných verziách sa riaď skutočnou výslednou hmotnosťou.",
     "variations": "Hustotu uprav malým množstvom vody; dochucuj postupne, aby omáčka nebola presolená.",
-    "yieldCount": 4,
-    "yieldUnit": "porcií po 32,8 g",
+    "yieldCount": 5,
+    "yieldUnit": "porcií po 26,2 g",
     "testStatus": "untested",
     "tryOnly": false,
     "isPublic": true,
@@ -68792,9 +68792,9 @@
   {
     "id": "savor-sauce-berry-coulis-light",
     "name": "Berry Coulis – malinovo-lesná ovocná omáčka",
-    "kcal": 12,
-    "p": 0.2,
-    "c": 2.8,
+    "kcal": 7,
+    "p": 0.1,
+    "c": 1.7,
     "f": 0.1,
     "time": 10,
     "tag": "Low Calorie",
@@ -68834,7 +68834,7 @@
     "sourceUrl": "https://www.tesco.com/recipes/en-GB/recipe/best-ever-berry-coulis",
     "img": "https://images.production.immediate.co.uk/volatile/sites/30/2020/08/raspberry-coulis-f215e08.jpg?quality=90&resize=440%2C400",
     "photo": "BBC Good Food · real raspberry coulis in jars",
-    "portionGrams": 30.8,
+    "portionGrams": 18.5,
     "batchWeight": 185,
     "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek. Hmotnosť dávky je súčet odvážených surovín pred tepelnou úpravou; pri varení alebo pasírovaní sa výsledná hmotnosť môže mierne zmeniť.",
     "nutritionExtras": {
@@ -68859,10 +68859,10 @@
       "method": "Súčet generických nutričných hodnôt surovín podľa zadanej gramáže; výsledok sa mení podľa značiek a odkvapkania. Počet porcií a gramáž jednej porcie sú odvodené z celej dávky; pri varených alebo pasírovaných omáčkach sa skutočná výsledná hmotnosť môže mierne líšiť.",
       "reviewFlags": [],
       "perServing": {
-        "grams": 30.8,
-        "kcal": 12,
-        "p": 0.2,
-        "c": 2.8,
+        "grams": 18.5,
+        "kcal": 7,
+        "p": 0.1,
+        "c": 1.7,
         "f": 0.1
       },
       "per20g": {
@@ -68885,8 +68885,8 @@
     "storage": "Pri ≤4 °C spotrebuj do 3 dní. Na dlhšie skladovanie rozdeľ do formičiek a zamraz; po rozmrazení premiešaj.",
     "tips": "Používaj čistú lyžičku a skladuj v uzavretej nádobe pri teplote najviac 4 °C. Pri zmene vône, farby alebo tvorbe plynu omáčku vyhoď. Po príprave odváž hotovú omáčku; pri varených alebo pasírovaných verziách sa riaď skutočnou výslednou hmotnosťou.",
     "variations": "Hustotu uprav malým množstvom vody; dochucuj postupne, aby omáčka nebola presolená.",
-    "yieldCount": 6,
-    "yieldUnit": "porcií po 30,8 g",
+    "yieldCount": 10,
+    "yieldUnit": "porcií po 18,5 g",
     "testStatus": "untested",
     "tryOnly": false,
     "isPublic": true,
@@ -69060,7 +69060,7 @@
     "img": "https://upload.wikimedia.org/wikipedia/commons/3/30/Vanilla_sauce_dip.jpg",
     "photo": "CNEcija12345 – Vanilla sauce",
     "portionGrams": 27.6,
-    "batchWeight": 138.2,
+    "batchWeight": 138,
     "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek. Hmotnosť dávky je súčet odvážených surovín pred tepelnou úpravou; pri varení alebo pasírovaní sa výsledná hmotnosť môže mierne zmeniť.",
     "nutritionExtras": {
       "batchKcal": 81,
