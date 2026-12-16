@@ -11322,7 +11322,7 @@ window.SAVOR_RECIPE_DATA = [
     "yieldUnit": "veľkej misky",
     "portionGrams": 365,
     "batchWeight": 365,
-    "nutritionStatus": "Orientačný prepočet upravenej porcie; kuracie mäso je vážené po tepelnej úprave. Značky salsy, fety a taco korenia menia výsledok.",
+    "nutritionStatus": "Orientačný prepočet upravenej porcie; kuracie mäso je vážené po tepelnej úprave. Značky salsy, fety a taco korenia menia výsledok. Výsledná hmotnosť hotovej porcie zatiaľ nebola prakticky odvážená; gramáž je orientačná a treba ju overiť po príprave. Kcal a makrá potvrdiť podľa etikiet konkrétnych značiek.",
     "photo": "Ilustračná fotografia kuracej misky so zeleninou – Sergio Arreola / Pexels",
     "nutritionExtras": {
       "fiber": 4.4,
@@ -11363,7 +11363,9 @@ window.SAVOR_RECIPE_DATA = [
     "photoSourceUrl": "https://www.pexels.com/photo/meat-with-salad-17942485/",
     "photoLicense": "Pexels License – free to use",
     "photoLicenseUrl": "https://www.pexels.com/license/",
-    "photoStatus": "illustrative"
+    "photoStatus": "illustrative",
+    "testStatus": "untested",
+    "yieldStatus": "estimated-after-preparation"
   },
   {
     "id": "mango-protein-smoothie-bowl",
@@ -68606,8 +68608,8 @@ window.SAVOR_RECIPE_DATA = [
     ],
     "source": "SAVOR – vlastný odľahčený recept; fotografia: HarshLight – Baby Gem lettuce with Green Goddess dressing; licencia CC BY 2.0.",
     "sourceUrl": "https://tastygusto.com/recipes/green-goddess-dressing",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/0/00/Classic_Tea_at_the_Disneyland_Hotel_-_28239297131.jpg",
-    "photo": "HarshLight – Baby Gem lettuce with Green Goddess dressing",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/8/82/Green_goddess_dressing.jpg",
+    "photo": "Foodista / Wikimedia Commons",
     "portionGrams": 28.5,
     "batchWeight": 171,
     "nutritionStatus": "Orientačný výpočet podľa gramáží a generických nutričných hodnôt; skontrolovať podľa konkrétnych značiek. Hmotnosť dávky je súčet odvážených surovín pred tepelnou úpravou; pri varení alebo pasírovaní sa výsledná hmotnosť môže mierne zmeniť.",
@@ -68664,11 +68666,11 @@ window.SAVOR_RECIPE_DATA = [
     "testStatus": "untested",
     "tryOnly": false,
     "isPublic": true,
-    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Classic_Tea_at_the_Disneyland_Hotel_-_28239297131.jpg",
-    "photoLicense": "CC BY 2.0",
+    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Green_goddess_dressing.jpg",
+    "photoLicense": "Creative Commons Attribution 2.0 Generic (CC BY 2.0)",
     "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "photoStatus": "photo-licensed",
-    "photoUrl": "https://commons.wikimedia.org/wiki/File:Classic_Tea_at_the_Disneyland_Hotel_-_28239297131.jpg"
+    "photoStatus": "Fotografia zobrazuje Green Goddess dressing podávaný ako dip so zeleninou; ide o ilustračnú fotografiu, nie presne tento SAVOR recept.",
+    "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Green_goddess_dressing.jpg"
   },
   {
     "id": "savor-sauce-dark-chocolate-light",
@@ -74561,7 +74563,7 @@ window.SAVOR_RECIPE_DATA = [
       ],
       [
         "Soľ",
-        "1 malá štipka"
+        "0,2 g"
       ]
     ],
     "steps": [
@@ -74585,7 +74587,7 @@ window.SAVOR_RECIPE_DATA = [
     "yieldUnit": "porcia",
     "portionGrams": 285,
     "batchWeight": 285,
-    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt surovín; konkrétne značky skyru, cottage a proteínu môžu hodnoty zmeniť.",
+    "nutritionStatus": "Orientačný výpočet podľa generických hodnôt; 285 g je iba odhadovaná hmotnosť po pečení, nie odvážený výťažok. Pri teste odváž celý vychladnutý brownie a prepočítaj kcal aj makrá podľa etikiet.",
     "nutritionExtras": {
       "fiber": 4.1,
       "sugars": 7.8,
@@ -74606,7 +74608,8 @@ window.SAVOR_RECIPE_DATA = [
       "missingIngredients": [],
       "method": "Súčet odhadovaných nutričných hodnôt všetkých surovín; hodnoty sa líšia podľa značiek.",
       "reviewFlags": [
-        "Pred praktickým testom overiť výslednú konzistenciu a hodnoty podľa konkrétnych etikiet."
+        "Pred praktickým testom overiť výslednú konzistenciu a hodnoty podľa konkrétnych etikiet.",
+        "Výťažok po pečení 285 g zatiaľ nebol odvážený; treba ho overiť."
       ]
     },
     "dietaryFlags": {
@@ -74624,7 +74627,8 @@ window.SAVOR_RECIPE_DATA = [
     "storage": "V uzavretej nádobe v chladničke do 2 dní.",
     "testStatus": "untested",
     "tryOnly": false,
-    "isPublic": true
+    "isPublic": true,
+    "yieldStatus": "estimated-after-baking"
   },
   {
     "id": "double-chocolate-velvet-protein-mousse",
@@ -74688,7 +74692,7 @@ window.SAVOR_RECIPE_DATA = [
       ],
       [
         "Soľ",
-        "1 malá štipka"
+        "0,2 g"
       ]
     ],
     "steps": [
@@ -74709,19 +74713,19 @@ window.SAVOR_RECIPE_DATA = [
     "photoStatus": "Fotografia zobrazuje čokoládovú mousse v miske; orechová ozdoba sa v tomto recepte nepoužíva.",
     "yieldCount": 1,
     "yieldUnit": "porcia",
-    "portionGrams": 243,
-    "batchWeight": 243,
-    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt surovín; konkrétne značky skyru, cottage a proteínu môžu hodnoty zmeniť.",
+    "portionGrams": 259.2,
+    "batchWeight": 259.2,
+    "nutritionStatus": "Orientačný výpočet podľa generických hodnôt; presné hodnoty závisia od etikiet skyru, proteínu, cream cheese a čokolády. Recept nebol prakticky testovaný. Hmotnosť porcie je súčet uvedených surovín, nie odvážený hotový výrobok.",
     "nutritionExtras": {
       "fiber": 2.8,
       "sugars": 10.2,
       "saturatedFat": 2.4,
       "salt": 0.3,
       "per100g": {
-        "kcal": 114,
-        "p": 17.7,
-        "c": 7,
-        "f": 1.8,
+        "kcal": 106.9,
+        "p": 16.6,
+        "c": 6.6,
+        "f": 1.7,
         "fiber": 1.2,
         "sugars": 4.2,
         "saturatedFat": 1,
@@ -74732,7 +74736,9 @@ window.SAVOR_RECIPE_DATA = [
       "missingIngredients": [],
       "method": "Súčet odhadovaných nutričných hodnôt všetkých surovín; hodnoty sa líšia podľa značiek.",
       "reviewFlags": [
-        "Pred praktickým testom overiť výslednú konzistenciu a hodnoty podľa konkrétnych etikiet."
+        "Pred praktickým testom overiť výslednú konzistenciu a hodnoty podľa konkrétnych etikiet.",
+        "Kcal a makrá sú orientačné; pred označením za overené prepočítať podľa etikiet.",
+        "Výživové hodnoty sú odhadované a závisia od značiek surovín; nejde o laboratórne ani prakticky overené údaje."
       ]
     },
     "dietaryFlags": {
@@ -74750,7 +74756,8 @@ window.SAVOR_RECIPE_DATA = [
     "storage": "V uzavretom pohári v chladničke do 24 hodín.",
     "testStatus": "untested",
     "tryOnly": false,
-    "isPublic": true
+    "isPublic": true,
+    "yieldStatus": "estimated-from-listed-ingredients"
   },
   {
     "id": "chocolate-peanut-butter-banana-protein-cup",
@@ -74802,7 +74809,7 @@ window.SAVOR_RECIPE_DATA = [
       ],
       [
         "Voda",
-        "10–20 ml podľa hustoty"
+        "15 g (10 g do krému + 5 g na arašidové maslo)"
       ],
       [
         "Sladidlo",
@@ -74815,9 +74822,9 @@ window.SAVOR_RECIPE_DATA = [
     ],
     "steps": [
       "Skyr premiešaj s čokoládovým proteínom, kakaom, sladidlom a štipkou soli.",
-      "Po lyžičkách pridaj vodu, len kým vznikne hladký hustý krém.",
+      "Po lyžičkách zapracuj presne 10 g vody, len kým vznikne hladký hustý krém.",
       "Banán nakrájaj na kolieska.",
-      "Arašidové maslo premiešaj s 1 čajovou lyžičkou teplej vody, aby sa dalo tenko rozotrieť.",
+      "Arašidové maslo premiešaj so zvyšnými 5 g teplej vody, aby vznikla tenká poleva.",
       "Do pohára navrstvi polovicu krému, banán, zvyšný krém a arašidovú polevu.",
       "Navrch nastrúhaj horkú čokoládu. Chlaď 30–60 minút."
     ],
@@ -74831,19 +74838,19 @@ window.SAVOR_RECIPE_DATA = [
     "photoStatus": "Fotografia zobrazuje čokoládovo-banánovú misku; arašidové maslo nie je na zábere výrazne viditeľné.",
     "yieldCount": 1,
     "yieldUnit": "porcia",
-    "portionGrams": 235,
-    "batchWeight": 235,
-    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt surovín; konkrétne značky skyru, cottage a proteínu môžu hodnoty zmeniť.",
+    "portionGrams": 250,
+    "batchWeight": 250,
+    "nutritionStatus": "Orientačný výpočet podľa generických hodnôt. Voda je rozpísaná na celých 15 g (10 g do krému + 5 g na arašidové maslo); hmotnosť porcie je súčet ingrediencií, nie odvážený hotový výrobok. Makrá treba potvrdiť podľa etikiet.",
     "nutritionExtras": {
       "fiber": 4.1,
       "sugars": 15.5,
       "saturatedFat": 1.9,
       "salt": 0.25,
       "per100g": {
-        "kcal": 123.4,
-        "p": 14.9,
-        "c": 11.5,
-        "f": 2.5,
+        "kcal": 116,
+        "p": 14,
+        "c": 10.8,
+        "f": 2.3,
         "fiber": 1.7,
         "sugars": 6.6,
         "saturatedFat": 0.8,
@@ -74854,7 +74861,10 @@ window.SAVOR_RECIPE_DATA = [
       "missingIngredients": [],
       "method": "Súčet odhadovaných nutričných hodnôt všetkých surovín; hodnoty sa líšia podľa značiek.",
       "reviewFlags": [
-        "Pred praktickým testom overiť výslednú konzistenciu a hodnoty podľa konkrétnych etikiet."
+        "Pred praktickým testom overiť výslednú konzistenciu a hodnoty podľa konkrétnych etikiet.",
+        "Voda bola zjednotená na presných 15 g a započítaná do hmotnosti porcie.",
+        "Kcal a makrá sú orientačné; pred označením za overené prepočítať podľa etikiet.",
+        "Výživové hodnoty sú odhadované a závisia od značiek surovín; nejde o laboratórne ani prakticky overené údaje."
       ]
     },
     "dietaryFlags": {
@@ -74872,7 +74882,8 @@ window.SAVOR_RECIPE_DATA = [
     "storage": "Najlepšie čerstvé, v chladničke najviac 12 hodín.",
     "testStatus": "untested",
     "tryOnly": false,
-    "isPublic": true
+    "isPublic": true,
+    "yieldStatus": "estimated-from-listed-ingredients"
   },
   {
     "id": "coconut-bounty-protein-cream",
@@ -74932,14 +74943,14 @@ window.SAVOR_RECIPE_DATA = [
       ],
       [
         "Soľ",
-        "1 malá štipka"
+        "0,2 g"
       ]
     ],
     "steps": [
       "Skyr premiešaj s vanilkovým proteínom, vanilkou a sladidlom.",
       "Pridaj kokos a mandľový nápoj. Premiešaj a nechaj 5 minút postáť, aby kokos mierne zmäkol.",
       "Krém navrstvi do pohára.",
-      "Bielu čokoládu nasekaj najemno a nasyp navrch spolu s preosiatym kakaom a štipkou soli.",
+      "Bielu čokoládu nasekaj najemno a nasyp navrch spolu s preosiatym kakaom. Štipku odváženej soli rozmiešaj v kréme ešte pred navrstvením.",
       "Chlaď aspoň 30 minút."
     ],
     "source": "SAVOR – vlastná vysokoproteínová adaptácia; výživové hodnoty orientačne vypočítané zo všetkých uvedených surovín.",
@@ -74952,19 +74963,19 @@ window.SAVOR_RECIPE_DATA = [
     "photoStatus": "Fotografia zobrazuje kokosovo-čokoládový dezert v pohári; ide o vizuálnu referenciu.",
     "yieldCount": 1,
     "yieldUnit": "porcia",
-    "portionGrams": 220,
-    "batchWeight": 220,
-    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt surovín; konkrétne značky skyru, cottage a proteínu môžu hodnoty zmeniť.",
+    "portionGrams": 223.2,
+    "batchWeight": 223.2,
+    "nutritionStatus": "Orientačný výpočet podľa generických hodnôt; hmotnosť porcie je súčet uvedených surovín. Presné hodnoty závisia od etikiet skyru, proteínu, kokosu, čokolády a mandľového nápoja. Recept nebol prakticky testovaný.",
     "nutritionExtras": {
       "fiber": 2.2,
       "sugars": 9.1,
       "saturatedFat": 3.2,
       "salt": 0.25,
       "per100g": {
-        "kcal": 117.7,
-        "p": 16.8,
-        "c": 6.8,
-        "f": 2.5,
+        "kcal": 116,
+        "p": 16.6,
+        "c": 6.7,
+        "f": 2.4,
         "fiber": 1,
         "sugars": 4.1,
         "saturatedFat": 1.5,
@@ -74975,7 +74986,10 @@ window.SAVOR_RECIPE_DATA = [
       "missingIngredients": [],
       "method": "Súčet odhadovaných nutričných hodnôt všetkých surovín; hodnoty sa líšia podľa značiek.",
       "reviewFlags": [
-        "Pred praktickým testom overiť výslednú konzistenciu a hodnoty podľa konkrétnych etikiet."
+        "Pred praktickým testom overiť výslednú konzistenciu a hodnoty podľa konkrétnych etikiet.",
+        "Hmotnosť porcie bola zosúladená so súčtom ingrediencií vrátane soli.",
+        "Kcal a makrá sú orientačné; pred označením za overené prepočítať podľa etikiet.",
+        "Výživové hodnoty sú odhadované a závisia od značiek surovín; nejde o laboratórne ani prakticky overené údaje."
       ]
     },
     "dietaryFlags": {
@@ -74993,7 +75007,8 @@ window.SAVOR_RECIPE_DATA = [
     "storage": "V uzavretom pohári v chladničke do 24 hodín.",
     "testStatus": "untested",
     "tryOnly": false,
-    "isPublic": true
+    "isPublic": true,
+    "yieldStatus": "estimated-from-listed-ingredients"
   },
   {
     "id": "banana-bread-cheesecake-bowl",
@@ -75061,7 +75076,7 @@ window.SAVOR_RECIPE_DATA = [
       ],
       [
         "Soľ",
-        "1 malá štipka"
+        "0,2 g"
       ]
     ],
     "steps": [
@@ -75082,9 +75097,9 @@ window.SAVOR_RECIPE_DATA = [
     "photoStatus": "Fotografia zobrazuje malý banánový koláč s cream-cheese vrstvou a banánom; zodpovedá chuťovému profilu banana bread + cheesecake, no nie je presným záberom jednoporcovej misky.",
     "yieldCount": 1,
     "yieldUnit": "porcia",
-    "portionGrams": 293,
-    "batchWeight": 293,
-    "nutritionStatus": "Orientačný výpočet podľa gramáží a generických hodnôt surovín; konkrétne značky skyru, cottage a proteínu môžu hodnoty zmeniť.",
+    "portionGrams": 293.2,
+    "batchWeight": 293.2,
+    "nutritionStatus": "Orientačný výpočet podľa generických hodnôt. Hmotnosť porcie zodpovedá súčtu uvedených surovín pred pečením; hotová hmotnosť bude nižšia podľa odparu a musí sa odvážiť pri praktickom teste. Makrá treba potvrdiť podľa etikiet.",
     "nutritionExtras": {
       "fiber": 3.5,
       "sugars": 12.8,
@@ -75105,7 +75120,10 @@ window.SAVOR_RECIPE_DATA = [
       "missingIngredients": [],
       "method": "Súčet odhadovaných nutričných hodnôt všetkých surovín; hodnoty sa líšia podľa značiek.",
       "reviewFlags": [
-        "Pred praktickým testom overiť výslednú konzistenciu a hodnoty podľa konkrétnych etikiet."
+        "Pred praktickým testom overiť výslednú konzistenciu a hodnoty podľa konkrétnych etikiet.",
+        "Hmotnosť bola zosúladená so súčtom ingrediencií pred pečením; hotovú porciu treba odvážiť.",
+        "Kcal a makrá sú orientačné; pred označením za overené prepočítať podľa etikiet.",
+        "Výživové hodnoty sú odhadované a závisia od značiek surovín; nejde o laboratórne ani prakticky overené údaje."
       ]
     },
     "dietaryFlags": {
@@ -75123,7 +75141,8 @@ window.SAVOR_RECIPE_DATA = [
     "storage": "V chladničke v uzavretej nádobe do 24 hodín.",
     "testStatus": "untested",
     "tryOnly": false,
-    "isPublic": true
+    "isPublic": true,
+    "yieldStatus": "estimated-before-baking"
   },
   {
     "id": "apple-cinnamon-protein-crumble",
@@ -78629,7 +78648,7 @@ window.SAVOR_RECIPE_DATA = [
     "yieldUnit": "porcia",
     "portionGrams": 360,
     "batchWeight": 360,
-    "nutritionStatus": "Orientačný výpočet; suroviny sú vážené v stave uvedenom v ingredienciách. Výsledok závisí od značky a skutočnej straty vody pri varení.",
+    "nutritionStatus": "Orientačný výpočet; suroviny sú vážené v stave uvedenom v ingredienciách. Výsledok závisí od značky a skutočnej straty vody pri varení. Výsledná hmotnosť hotovej porcie zatiaľ nebola prakticky odvážená; gramáž je orientačná a treba ju overiť po príprave. Kcal a makrá potvrdiť podľa etikiet konkrétnych značiek.",
     "photo": "Ilustračná fotografia kuracieho jedla – Aida Shukuhi / Pexels",
     "photoUrl": "https://images.pexels.com/photos/20272479/pexels-photo-20272479/free-photo-of-chicken-salad.jpeg?auto=compress&dpr=1&h=750&w=1260",
     "photoSourceUrl": "https://www.pexels.com/photo/chicken-salad-20272479/",
@@ -78670,7 +78689,9 @@ window.SAVOR_RECIPE_DATA = [
     "timeSplitStatus": "Celkový orientačný čas uvedený v time.",
     "tips": "Kuracie mäso je v ingredienciách vážené surové; tepelne ho vždy priprav úplne.",
     "variations": "Pri zmene značky omáčky alebo mliečneho výrobku prepočítaj výživové hodnoty.",
-    "storage": "Najlepšie čerstvé; zvyšok rýchlo schlaď a uchovaj v chladničke najviac 1 deň."
+    "storage": "Najlepšie čerstvé; zvyšok rýchlo schlaď a uchovaj v chladničke najviac 1 deň.",
+    "testStatus": "untested",
+    "yieldStatus": "estimated-after-preparation"
   },
   {
     "id": "tuna-cucumber-crunch-bowl",
@@ -78752,7 +78773,7 @@ window.SAVOR_RECIPE_DATA = [
     "yieldUnit": "porcia",
     "portionGrams": 420,
     "batchWeight": 420,
-    "nutritionStatus": "Orientačný výpočet; suroviny sú vážené v stave uvedenom v ingredienciách. Výsledok závisí od značky a skutočnej straty vody pri varení.",
+    "nutritionStatus": "Orientačný výpočet; suroviny sú vážené v stave uvedenom v ingredienciách. Výsledok závisí od značky a skutočnej straty vody pri varení. Výsledná hmotnosť hotovej porcie zatiaľ nebola prakticky odvážená; gramáž je orientačná a treba ju overiť po príprave. Kcal a makrá potvrdiť podľa etikiet konkrétnych značiek.",
     "photo": "MyRealFood – tuna, cucumber, tomato and cottage cheese salad; visual match for the tuna-cucumber cottage bowl.",
     "photoUrl": "https://cdn3.myrealfood.app/s3-myrealfood/recipes/6BFV0C2VvcjARXgz394I/thumb/main_0_400x400_1658774014509.jpg",
     "photoSourceUrl": "https://www.myrealfood.app/es/recipe/6BFV0C2VvcjARXgz394I",
@@ -78793,7 +78814,9 @@ window.SAVOR_RECIPE_DATA = [
     "timeSplitStatus": "Celkový orientačný čas uvedený v time.",
     "tips": "Kuracie mäso je v ingredienciách vážené surové; tepelne ho vždy priprav úplne.",
     "variations": "Pri zmene značky omáčky alebo mliečneho výrobku prepočítaj výživové hodnoty.",
-    "storage": "Najlepšie čerstvé; zvyšok rýchlo schlaď a uchovaj v chladničke najviac 1 deň."
+    "storage": "Najlepšie čerstvé; zvyšok rýchlo schlaď a uchovaj v chladničke najviac 1 deň.",
+    "testStatus": "untested",
+    "yieldStatus": "estimated-after-preparation"
   },
   {
     "id": "chicken-teriyaki-lettuce-bowl",
@@ -78873,9 +78896,9 @@ window.SAVOR_RECIPE_DATA = [
     "sourceUrl": "",
     "yieldCount": 1,
     "yieldUnit": "porcia",
-    "portionGrams": 390,
-    "batchWeight": 390,
-    "nutritionStatus": "Orientačný výpočet; suroviny sú vážené v stave uvedenom v ingredienciách. Výsledok závisí od značky a skutočnej straty vody pri varení.",
+    "portionGrams": 290,
+    "batchWeight": 290,
+    "nutritionStatus": "Orientačný výpočet podľa generických hodnôt. Pôvodných 390 g bolo v rozpore so súčtom ingrediencií (322,2 g) a s úbytkom vody pri tepelnej úprave kuracieho mäsa; 290 g je pracovný odhad hotovej porcie, nie odvážený výťažok. Pred publikovaním odvážiť hotovú misku a potvrdiť živiny podľa etikiet.",
     "photo": "Ilustračná fotografia teriyaki šalátových wrapov – Chelles Recipes",
     "photoUrl": "https://cdn.chellesrecipes.com/images/featured_image_row_4_b60856eb-78.jpg",
     "photoSourceUrl": "https://chellesrecipes.com/teriyaki-chicken-lettuce-wraps-flavorful-and-fresh-dish/",
@@ -78916,7 +78939,9 @@ window.SAVOR_RECIPE_DATA = [
     "timeSplitStatus": "Celkový orientačný čas uvedený v time.",
     "tips": "Kuracie mäso je v ingredienciách vážené surové; tepelne ho vždy priprav úplne.",
     "variations": "Pri zmene značky omáčky alebo mliečneho výrobku prepočítaj výživové hodnoty.",
-    "storage": "Najlepšie čerstvé; zvyšok rýchlo schlaď a uchovaj v chladničke najviac 1 deň."
+    "storage": "Najlepšie čerstvé; zvyšok rýchlo schlaď a uchovaj v chladničke najviac 1 deň.",
+    "testStatus": "untested",
+    "yieldStatus": "estimated-after-cooking"
   },
   {
     "id": "creamy-chicken-broccoli-skillet",
@@ -78995,7 +79020,7 @@ window.SAVOR_RECIPE_DATA = [
     "yieldUnit": "porcia",
     "portionGrams": 330,
     "batchWeight": 330,
-    "nutritionStatus": "Orientačný výpočet; suroviny sú vážené v stave uvedenom v ingredienciách. Výsledok závisí od značky a skutočnej straty vody pri varení.",
+    "nutritionStatus": "Orientačný výpočet; suroviny sú vážené v stave uvedenom v ingredienciách. Výsledok závisí od značky a skutočnej straty vody pri varení. Výsledná hmotnosť hotovej porcie zatiaľ nebola prakticky odvážená; gramáž je orientačná a treba ju overiť po príprave. Kcal a makrá potvrdiť podľa etikiet konkrétnych značiek.",
     "photo": "Ilustračná fotografia kuracieho mäsa s brokolicou – Roman Odintsov / Pexels",
     "photoUrl": "https://images.pexels.com/photos/5836775/pexels-photo-5836775.jpeg?auto=compress&dpr=1&h=750&w=1260",
     "photoSourceUrl": "https://www.pexels.com/photo/chicken-and-vegetables-in-bowl-5836775/",
@@ -79036,7 +79061,9 @@ window.SAVOR_RECIPE_DATA = [
     "timeSplitStatus": "Celkový orientačný čas uvedený v time.",
     "tips": "Kuracie mäso je v ingredienciách vážené surové; tepelne ho vždy priprav úplne.",
     "variations": "Pri zmene značky omáčky alebo mliečneho výrobku prepočítaj výživové hodnoty.",
-    "storage": "Najlepšie čerstvé; zvyšok rýchlo schlaď a uchovaj v chladničke najviac 1 deň."
+    "storage": "Najlepšie čerstvé; zvyšok rýchlo schlaď a uchovaj v chladničke najviac 1 deň.",
+    "testStatus": "untested",
+    "yieldStatus": "estimated-after-preparation"
   },
   {
     "id": "buffalo-chicken-salad",
@@ -79122,7 +79149,7 @@ window.SAVOR_RECIPE_DATA = [
     "yieldUnit": "porcia",
     "portionGrams": 430,
     "batchWeight": 430,
-    "nutritionStatus": "Orientačný výpočet; suroviny sú vážené v stave uvedenom v ingredienciách. Výsledok závisí od značky a skutočnej straty vody pri varení.",
+    "nutritionStatus": "Orientačný výpočet; suroviny sú vážené v stave uvedenom v ingredienciách. Výsledok závisí od značky a skutočnej straty vody pri varení. Výsledná hmotnosť hotovej porcie zatiaľ nebola prakticky odvážená; gramáž je orientačná a treba ju overiť po príprave. Kcal a makrá potvrdiť podľa etikiet konkrétnych značiek.",
     "photo": "Ilustračná fotografia kuracieho šalátu – Sergio Arreola / Pexels",
     "photoUrl": "https://images.pexels.com/photos/17942485/pexels-photo-17942485.jpeg?auto=compress&dpr=1&h=750&w=1260",
     "photoSourceUrl": "https://www.pexels.com/photo/meat-with-salad-17942485/",
@@ -79163,7 +79190,9 @@ window.SAVOR_RECIPE_DATA = [
     "timeSplitStatus": "Celkový orientačný čas uvedený v time.",
     "tips": "Kuracie mäso je v ingredienciách vážené surové; tepelne ho vždy priprav úplne.",
     "variations": "Pri zmene značky omáčky alebo mliečneho výrobku prepočítaj výživové hodnoty.",
-    "storage": "Najlepšie čerstvé; zvyšok rýchlo schlaď a uchovaj v chladničke najviac 1 deň."
+    "storage": "Najlepšie čerstvé; zvyšok rýchlo schlaď a uchovaj v chladničke najviac 1 deň.",
+    "testStatus": "untested",
+    "yieldStatus": "estimated-after-preparation"
   },
   {
     "id": "sesame-chicken-crunch-bowl",
@@ -79253,7 +79282,7 @@ window.SAVOR_RECIPE_DATA = [
     "yieldUnit": "porcia",
     "portionGrams": 390,
     "batchWeight": 390,
-    "nutritionStatus": "Orientačný výpočet; suroviny sú vážené v stave uvedenom v ingredienciách. Výsledok závisí od značky a skutočnej straty vody pri varení.",
+    "nutritionStatus": "Orientačný výpočet; suroviny sú vážené v stave uvedenom v ingredienciách. Výsledok závisí od značky a skutočnej straty vody pri varení. Výsledná hmotnosť hotovej porcie zatiaľ nebola prakticky odvážená; gramáž je orientačná a treba ju overiť po príprave. Kcal a makrá potvrdiť podľa etikiet konkrétnych značiek.",
     "photo": "Ilustračná fotografia sezamového/teriyaki kuracieho jedla – Valeria Boltneva / Pexels",
     "photoUrl": "https://images.pexels.com/photos/1860207/pexels-photo-1860207.jpeg?auto=compress&dpr=1&h=750&w=1260",
     "photoSourceUrl": "https://www.pexels.com/photo/japanese-food-1860207/",
@@ -79294,7 +79323,9 @@ window.SAVOR_RECIPE_DATA = [
     "timeSplitStatus": "Celkový orientačný čas uvedený v time.",
     "tips": "Kuracie mäso je v ingredienciách vážené surové; tepelne ho vždy priprav úplne.",
     "variations": "Pri zmene značky omáčky alebo mliečneho výrobku prepočítaj výživové hodnoty.",
-    "storage": "Najlepšie čerstvé; zvyšok rýchlo schlaď a uchovaj v chladničke najviac 1 deň."
+    "storage": "Najlepšie čerstvé; zvyšok rýchlo schlaď a uchovaj v chladničke najviac 1 deň.",
+    "testStatus": "untested",
+    "yieldStatus": "estimated-after-preparation"
   },
   {
     "id": "chicken-okonomiyaki",
@@ -79377,7 +79408,7 @@ window.SAVOR_RECIPE_DATA = [
     "yieldUnit": "porcia",
     "portionGrams": 390,
     "batchWeight": 390,
-    "nutritionStatus": "Orientačný výpočet; suroviny sú vážené v stave uvedenom v ingredienciách. Výsledok závisí od značky a skutočnej straty vody pri varení.",
+    "nutritionStatus": "Orientačný výpočet; suroviny sú vážené v stave uvedenom v ingredienciách. Výsledok závisí od značky a skutočnej straty vody pri varení. Výsledná hmotnosť hotovej porcie zatiaľ nebola prakticky odvážená; gramáž je orientačná a treba ju overiť po príprave. Kcal a makrá potvrdiť podľa etikiet konkrétnych značiek.",
     "photo": "Ilustračná fotografia kuracieho okonomiyaki – En Mi Cocina",
     "photoUrl": "https://enmicocina.com/api/media/file/okonomiyaki-con-pollo-y-col-china.jpg",
     "photoSourceUrl": "https://enmicocina.com/recetas/okonomiyaki-con-pollo-y-col-china",
@@ -79418,7 +79449,9 @@ window.SAVOR_RECIPE_DATA = [
     "timeSplitStatus": "Celkový orientačný čas uvedený v time.",
     "tips": "Kuracie mäso je v ingredienciách vážené surové; tepelne ho vždy priprav úplne.",
     "variations": "Pri zmene značky omáčky alebo mliečneho výrobku prepočítaj výživové hodnoty.",
-    "storage": "Najlepšie čerstvé; zvyšok rýchlo schlaď a uchovaj v chladničke najviac 1 deň."
+    "storage": "Najlepšie čerstvé; zvyšok rýchlo schlaď a uchovaj v chladničke najviac 1 deň.",
+    "testStatus": "untested",
+    "yieldStatus": "estimated-after-preparation"
   },
   {
     "id": "roasted-red-pepper-chicken",
@@ -79500,7 +79533,7 @@ window.SAVOR_RECIPE_DATA = [
     "yieldUnit": "porcia",
     "portionGrams": 350,
     "batchWeight": 350,
-    "nutritionStatus": "Orientačný výpočet; suroviny sú vážené v stave uvedenom v ingredienciách. Výsledok závisí od značky a skutočnej straty vody pri varení.",
+    "nutritionStatus": "Orientačný výpočet; suroviny sú vážené v stave uvedenom v ingredienciách. Výsledok závisí od značky a skutočnej straty vody pri varení. Výsledná hmotnosť hotovej porcie zatiaľ nebola prakticky odvážená; gramáž je orientačná a treba ju overiť po príprave. Kcal a makrá potvrdiť podľa etikiet konkrétnych značiek.",
     "photo": "Ilustračná fotografia krémového kurčaťa s paprikou a špenátom – Relish Kitchen Store",
     "photoUrl": "https://images.squarespace-cdn.com/content/v1/58bf4a79579fb3647093f08e/1641854177688-CD0DXGN23QHOS6VEIBEC/2RB_Creamy_Skillet_Chicken.jpg?format=1500w",
     "photoSourceUrl": "https://www.relishkitchenstore.com/recipe-archive-v/2022/1/20/creamy-skillet-chicken-with-peppers-and-spinach",
@@ -79541,7 +79574,9 @@ window.SAVOR_RECIPE_DATA = [
     "timeSplitStatus": "Celkový orientačný čas uvedený v time.",
     "tips": "Kuracie mäso je v ingredienciách vážené surové; tepelne ho vždy priprav úplne.",
     "variations": "Pri zmene značky omáčky alebo mliečneho výrobku prepočítaj výživové hodnoty.",
-    "storage": "Najlepšie čerstvé; zvyšok rýchlo schlaď a uchovaj v chladničke najviac 1 deň."
+    "storage": "Najlepšie čerstvé; zvyšok rýchlo schlaď a uchovaj v chladničke najviac 1 deň.",
+    "testStatus": "untested",
+    "yieldStatus": "estimated-after-preparation"
   },
   {
     "id": "lemon-vanilla-cheesecake-souffle",
@@ -80265,7 +80300,7 @@ window.SAVOR_RECIPE_DATA = [
       ],
       [
         "Soľ",
-        "podľa chuti. až po ochutnaní"
+        "0 g – podľa chuti až po ochutnaní; ak sa pridá, odváž a zahrň do výslednej hmotnosti"
       ]
     ],
     "steps": [
@@ -80280,10 +80315,10 @@ window.SAVOR_RECIPE_DATA = [
     "source": "SAVOR – redakčne spracovaná odľahčená verzia, chuťovo inšpirovaná koriandrovo-jalapeño ranch omáčkou Eating With Baddie; nejde o doslovný prepis pôvodného receptu.",
     "sourceUrl": "",
     "yieldCount": 4,
-    "yieldUnit": "porcií po 51,9 g",
-    "portionGrams": 51.9,
-    "batchWeight": 207.6,
-    "nutritionStatus": "Orientačný výpočet z generických nutričných hodnôt pre malú dávku; presné hodnoty závisia od značky gréckeho jogurtu, cottage cheese a slanosti jalapeños. Recept nebol prakticky uvarený a odvážený. Hmotnosť dávky je súčet odvážených surovín pred tepelnou úpravou; pri varení alebo pasírovaní sa výsledná hmotnosť môže mierne zmeniť.",
+    "yieldUnit": "4 porcie po približne 51,9 g",
+    "portionGrams": 51.925,
+    "batchWeight": 207.7,
+    "nutritionStatus": "Orientačný výpočet z generických hodnôt. Základná dávka 207,7 g nezahŕňa dodatočnú soľ; soľ sa pridáva až po ochutnaní a jej prípadné množstvo treba odvážiť. Recept nebol prakticky pripravený a odvážený.",
     "photo": "Afonso Oliveira – Pexels",
     "photoUrl": "https://images.pexels.com/photos/9831574/pexels-photo-9831574.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "photoSourceUrl": "https://www.pexels.com/photo/a-dipping-sauce-in-a-ramekin-9831574/",
@@ -80308,7 +80343,7 @@ window.SAVOR_RECIPE_DATA = [
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Odhad z generických údajov pre malé množstvo; soľ je najviac závislá od konkrétneho cottage cheese a nakladaných jalapeños. Počet porcií a gramáž jednej porcie sú odvodené z celej dávky; pri varených alebo pasírovaných omáčkach sa skutočná výsledná hmotnosť môže mierne líšiť.",
+      "method": "Odhad z generických údajov. Základná dávka bez dodatočnej soli má 207,7 g; 4 porcie sú približne 51,9 g. Ak sa pridá soľ, odváž ju a uprav hmotnosť aj sodík.",
       "reviewFlags": [
         "Recept je redakčný návrh a nebol prakticky testovaný.",
         "Výživové hodnoty prepočítaj podľa etikiet konkrétnych mliečnych výrobkov a jalapeños.",
@@ -80430,9 +80465,9 @@ window.SAVOR_RECIPE_DATA = [
     "sourceUrl": "",
     "yieldCount": 1,
     "yieldUnit": "porcia",
-    "portionGrams": 85,
-    "batchWeight": 85,
-    "nutritionStatus": "Predbežný výpočet z generických nutričných hodnôt; recept nebol prakticky pripravený, ochutnaný ani odvážený. Hodnoty treba prepočítať podľa etikiet konkrétnych výrobkov.",
+    "portionGrams": 85.9,
+    "batchWeight": 85.9,
+    "nutritionStatus": "Predbežný výpočet z generických údajov, nie overený podľa etikiet konkrétnych výrobkov. Recept nebol prakticky pripravený ani odvážený. Energia vypočítaná z uvedených makier sa od uvedených kcal odlišuje; pred publikovaním treba nanovo prepočítať všetky suroviny podľa etikiet a overiť výslednú porciu.",
     "photo": "Eva Bronzini – Pexels",
     "photoUrl": "https://images.pexels.com/photos/5735114/pexels-photo-5735114.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "photoSourceUrl": "https://www.pexels.com/photo/close-up-shot-of-a-cookie-dough-5735114/",
@@ -80445,17 +80480,20 @@ window.SAVOR_RECIPE_DATA = [
       "saturatedFat": null,
       "salt": null,
       "per100g": {
-        "kcal": 220.6,
-        "p": 20.5,
-        "c": 16,
-        "f": 9.2
+        "kcal": 218.9,
+        "p": 20.3,
+        "c": 15.8,
+        "f": 9.1
       },
       "status": "estimated",
       "coverage": 0,
       "missingIngredients": [
         "Presné etikety konkrétneho skyru, proteínu, orechových masiel, džemu a čokolády"
       ],
-      "method": "Predbežný odhad z generických údajov; nie sú započítané zanedbateľné množstvá aróm a korenia. Pred publikovaním prepočítať podľa etikiet."
+      "method": "Predbežný odhad z generických údajov. Per-100-g hodnoty sú prepočítané podľa aktualizovanej hmotnosti dávky; samotné kcal a makrá ešte nie sú potvrdené etiketami.",
+      "reviewFlags": [
+        "Kcal sa nezhodujú s energiou vypočítanou z makier; pred publikovaním prepočítať podľa etikiet."
+      ]
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -80471,7 +80509,9 @@ window.SAVOR_RECIPE_DATA = [
     "prepTime": 10,
     "cookTime": 0,
     "timeSplitStatus": "estimated",
-    "storage": "Uchovávaj v čistej uzatvorenej nádobe pri 0–4 °C a spotrebuj do 24 hodín. Obsahuje skyr; nenechávaj dlho pri izbovej teplote. Pred podávaním skontroluj vôňu a vzhľad."
+    "storage": "Uchovávaj v čistej uzatvorenej nádobe pri 0–4 °C a spotrebuj do 24 hodín. Obsahuje skyr; nenechávaj dlho pri izbovej teplote. Pred podávaním skontroluj vôňu a vzhľad.",
+    "yieldStatus": "estimated-from-listed-ingredients",
+    "testStatus": "untested"
   },
   {
     "id": "savor-edible-dough-vanilkove-rozky",
@@ -80503,7 +80543,7 @@ window.SAVOR_RECIPE_DATA = [
       ],
       [
         "Mandľový extrakt",
-        "1 kvapka"
+        "0,05 g (približne 1 kvapka)"
       ],
       [
         "Soľ",
@@ -80540,9 +80580,9 @@ window.SAVOR_RECIPE_DATA = [
     "sourceUrl": "",
     "yieldCount": 1,
     "yieldUnit": "porcia",
-    "portionGrams": 73,
-    "batchWeight": 73,
-    "nutritionStatus": "Predbežný výpočet z generických nutričných hodnôt; recept nebol prakticky pripravený, ochutnaný ani odvážený. Hodnoty treba prepočítať podľa etikiet konkrétnych výrobkov.",
+    "portionGrams": 73.95,
+    "batchWeight": 73.95,
+    "nutritionStatus": "Predbežný výpočet z generických údajov, nie overený podľa etikiet konkrétnych výrobkov. Recept nebol prakticky pripravený ani odvážený. Energia vypočítaná z uvedených makier sa od uvedených kcal odlišuje; pred publikovaním treba nanovo prepočítať všetky suroviny podľa etikiet a overiť výslednú porciu.",
     "photo": "Eva Bronzini – Pexels",
     "photoUrl": "https://images.pexels.com/photos/5735114/pexels-photo-5735114.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "photoSourceUrl": "https://www.pexels.com/photo/close-up-shot-of-a-cookie-dough-5735114/",
@@ -80555,17 +80595,20 @@ window.SAVOR_RECIPE_DATA = [
       "saturatedFat": null,
       "salt": null,
       "per100g": {
-        "kcal": 261.1,
-        "p": 23.3,
-        "c": 13,
-        "f": 14
+        "kcal": 258.3,
+        "p": 23,
+        "c": 12.8,
+        "f": 13.8
       },
       "status": "estimated",
       "coverage": 0,
       "missingIngredients": [
         "Presné etikety konkrétneho skyru, proteínu, orechových masiel, džemu a čokolády"
       ],
-      "method": "Predbežný odhad z generických údajov; nie sú započítané zanedbateľné množstvá aróm a korenia. Pred publikovaním prepočítať podľa etikiet."
+      "method": "Predbežný odhad z generických údajov. Per-100-g hodnoty sú prepočítané podľa aktualizovanej hmotnosti dávky; samotné kcal a makrá ešte nie sú potvrdené etiketami.",
+      "reviewFlags": [
+        "Kcal sa nezhodujú s energiou vypočítanou z makier; pred publikovaním prepočítať podľa etikiet."
+      ]
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -80581,7 +80624,9 @@ window.SAVOR_RECIPE_DATA = [
     "prepTime": 10,
     "cookTime": 0,
     "timeSplitStatus": "estimated",
-    "storage": "Uchovávaj v čistej uzatvorenej nádobe pri 0–4 °C a spotrebuj do 24 hodín. Obsahuje skyr; nenechávaj dlho pri izbovej teplote. Pred podávaním skontroluj vôňu a vzhľad."
+    "storage": "Uchovávaj v čistej uzatvorenej nádobe pri 0–4 °C a spotrebuj do 24 hodín. Obsahuje skyr; nenechávaj dlho pri izbovej teplote. Pred podávaním skontroluj vôňu a vzhľad.",
+    "yieldStatus": "estimated-from-listed-ingredients",
+    "testStatus": "untested"
   },
   {
     "id": "savor-edible-dough-medovnikove",
@@ -80666,9 +80711,9 @@ window.SAVOR_RECIPE_DATA = [
     "sourceUrl": "",
     "yieldCount": 1,
     "yieldUnit": "porcia",
-    "portionGrams": 78,
-    "batchWeight": 78,
-    "nutritionStatus": "Predbežný výpočet z generických nutričných hodnôt; recept nebol prakticky pripravený, ochutnaný ani odvážený. Hodnoty treba prepočítať podľa etikiet konkrétnych výrobkov.",
+    "portionGrams": 79.85,
+    "batchWeight": 79.85,
+    "nutritionStatus": "Predbežný výpočet z generických údajov, nie overený podľa etikiet konkrétnych výrobkov. Recept nebol prakticky pripravený ani odvážený. Energia vypočítaná z uvedených makier sa od uvedených kcal odlišuje; pred publikovaním treba nanovo prepočítať všetky suroviny podľa etikiet a overiť výslednú porciu.",
     "photo": "Eva Bronzini – Pexels",
     "photoUrl": "https://images.pexels.com/photos/5735114/pexels-photo-5735114.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "photoSourceUrl": "https://www.pexels.com/photo/close-up-shot-of-a-cookie-dough-5735114/",
@@ -80681,17 +80726,20 @@ window.SAVOR_RECIPE_DATA = [
       "saturatedFat": null,
       "salt": null,
       "per100g": {
-        "kcal": 226,
-        "p": 22.8,
-        "c": 14.3,
-        "f": 10.3
+        "kcal": 220.4,
+        "p": 22.3,
+        "c": 14,
+        "f": 10.1
       },
       "status": "estimated",
       "coverage": 0,
       "missingIngredients": [
         "Presné etikety konkrétneho skyru, proteínu, orechových masiel, džemu a čokolády"
       ],
-      "method": "Predbežný odhad z generických údajov; nie sú započítané zanedbateľné množstvá aróm a korenia. Pred publikovaním prepočítať podľa etikiet."
+      "method": "Predbežný odhad z generických údajov. Per-100-g hodnoty sú prepočítané podľa aktualizovanej hmotnosti dávky; samotné kcal a makrá ešte nie sú potvrdené etiketami.",
+      "reviewFlags": [
+        "Kcal sa nezhodujú s energiou vypočítanou z makier; pred publikovaním prepočítať podľa etikiet."
+      ]
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -80707,7 +80755,9 @@ window.SAVOR_RECIPE_DATA = [
     "prepTime": 10,
     "cookTime": 0,
     "timeSplitStatus": "estimated",
-    "storage": "Uchovávaj v čistej uzatvorenej nádobe pri 0–4 °C a spotrebuj do 24 hodín. Obsahuje skyr; nenechávaj dlho pri izbovej teplote. Pred podávaním skontroluj vôňu a vzhľad."
+    "storage": "Uchovávaj v čistej uzatvorenej nádobe pri 0–4 °C a spotrebuj do 24 hodín. Obsahuje skyr; nenechávaj dlho pri izbovej teplote. Pred podávaním skontroluj vôňu a vzhľad.",
+    "yieldStatus": "estimated-from-listed-ingredients",
+    "testStatus": "untested"
   },
   {
     "id": "savor-edible-dough-raffaello",
@@ -80743,7 +80793,7 @@ window.SAVOR_RECIPE_DATA = [
       ],
       [
         "Mandľový extrakt",
-        "1 kvapka"
+        "0,05 g (približne 1 kvapka)"
       ],
       [
         "Soľ",
@@ -80780,9 +80830,9 @@ window.SAVOR_RECIPE_DATA = [
     "sourceUrl": "",
     "yieldCount": 1,
     "yieldUnit": "porcia",
-    "portionGrams": 70,
-    "batchWeight": 70,
-    "nutritionStatus": "Predbežný výpočet z generických nutričných hodnôt; recept nebol prakticky pripravený, ochutnaný ani odvážený. Hodnoty treba prepočítať podľa etikiet konkrétnych výrobkov.",
+    "portionGrams": 70.65,
+    "batchWeight": 70.65,
+    "nutritionStatus": "Predbežný výpočet z generických údajov, nie overený podľa etikiet konkrétnych výrobkov. Recept nebol prakticky pripravený ani odvážený. Energia vypočítaná z uvedených makier sa od uvedených kcal odlišuje; pred publikovaním treba nanovo prepočítať všetky suroviny podľa etikiet a overiť výslednú porciu.",
     "photo": "Eva Bronzini – Pexels",
     "photoUrl": "https://images.pexels.com/photos/5735114/pexels-photo-5735114.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "photoSourceUrl": "https://www.pexels.com/photo/close-up-shot-of-a-cookie-dough-5735114/",
@@ -80795,17 +80845,20 @@ window.SAVOR_RECIPE_DATA = [
       "saturatedFat": null,
       "salt": null,
       "per100g": {
-        "kcal": 256.4,
-        "p": 23.6,
+        "kcal": 253.4,
+        "p": 23.4,
         "c": 11.2,
-        "f": 14.2
+        "f": 14
       },
       "status": "estimated",
       "coverage": 0,
       "missingIngredients": [
         "Presné etikety konkrétneho skyru, proteínu, orechových masiel, džemu a čokolády"
       ],
-      "method": "Predbežný odhad z generických údajov; nie sú započítané zanedbateľné množstvá aróm a korenia. Pred publikovaním prepočítať podľa etikiet."
+      "method": "Predbežný odhad z generických údajov. Per-100-g hodnoty sú prepočítané podľa aktualizovanej hmotnosti dávky; samotné kcal a makrá ešte nie sú potvrdené etiketami.",
+      "reviewFlags": [
+        "Kcal sa nezhodujú s energiou vypočítanou z makier; pred publikovaním prepočítať podľa etikiet."
+      ]
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -80821,7 +80874,9 @@ window.SAVOR_RECIPE_DATA = [
     "prepTime": 10,
     "cookTime": 0,
     "timeSplitStatus": "estimated",
-    "storage": "Uchovávaj v čistej uzatvorenej nádobe pri 0–4 °C a spotrebuj do 24 hodín. Obsahuje skyr; nenechávaj dlho pri izbovej teplote. Pred podávaním skontroluj vôňu a vzhľad."
+    "storage": "Uchovávaj v čistej uzatvorenej nádobe pri 0–4 °C a spotrebuj do 24 hodín. Obsahuje skyr; nenechávaj dlho pri izbovej teplote. Pred podávaním skontroluj vôňu a vzhľad.",
+    "yieldStatus": "estimated-from-listed-ingredients",
+    "testStatus": "untested"
   },
   {
     "id": "savor-edible-dough-pistaciovy-marcipan",
@@ -80853,7 +80908,7 @@ window.SAVOR_RECIPE_DATA = [
       ],
       [
         "Mandľový extrakt",
-        "1 kvapka"
+        "0,05 g (približne 1 kvapka)"
       ],
       [
         "Soľ",
@@ -80890,9 +80945,9 @@ window.SAVOR_RECIPE_DATA = [
     "sourceUrl": "",
     "yieldCount": 1,
     "yieldUnit": "porcia",
-    "portionGrams": 72,
-    "batchWeight": 72,
-    "nutritionStatus": "Predbežný výpočet z generických nutričných hodnôt; recept nebol prakticky pripravený, ochutnaný ani odvážený. Hodnoty treba prepočítať podľa etikiet konkrétnych výrobkov.",
+    "portionGrams": 72.65,
+    "batchWeight": 72.65,
+    "nutritionStatus": "Predbežný výpočet z generických údajov, nie overený podľa etikiet konkrétnych výrobkov. Recept nebol prakticky pripravený ani odvážený. Energia vypočítaná z uvedených makier sa od uvedených kcal odlišuje; pred publikovaním treba nanovo prepočítať všetky suroviny podľa etikiet a overiť výslednú porciu.",
     "photo": "Eva Bronzini – Pexels",
     "photoUrl": "https://images.pexels.com/photos/5735114/pexels-photo-5735114.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "photoSourceUrl": "https://www.pexels.com/photo/close-up-shot-of-a-cookie-dough-5735114/",
@@ -80905,17 +80960,20 @@ window.SAVOR_RECIPE_DATA = [
       "saturatedFat": null,
       "salt": null,
       "per100g": {
-        "kcal": 243.7,
-        "p": 24,
-        "c": 13.5,
-        "f": 11.7
+        "kcal": 240.9,
+        "p": 23.8,
+        "c": 13.4,
+        "f": 11.6
       },
       "status": "estimated",
       "coverage": 0,
       "missingIngredients": [
         "Presné etikety konkrétneho skyru, proteínu, orechových masiel, džemu a čokolády"
       ],
-      "method": "Predbežný odhad z generických údajov; nie sú započítané zanedbateľné množstvá aróm a korenia. Pred publikovaním prepočítať podľa etikiet."
+      "method": "Predbežný odhad z generických údajov. Per-100-g hodnoty sú prepočítané podľa aktualizovanej hmotnosti dávky; samotné kcal a makrá ešte nie sú potvrdené etiketami.",
+      "reviewFlags": [
+        "Kcal sa nezhodujú s energiou vypočítanou z makier; pred publikovaním prepočítať podľa etikiet."
+      ]
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -80931,7 +80989,9 @@ window.SAVOR_RECIPE_DATA = [
     "prepTime": 10,
     "cookTime": 0,
     "timeSplitStatus": "estimated",
-    "storage": "Uchovávaj v čistej uzatvorenej nádobe pri 0–4 °C a spotrebuj do 24 hodín. Obsahuje skyr; nenechávaj dlho pri izbovej teplote. Pred podávaním skontroluj vôňu a vzhľad."
+    "storage": "Uchovávaj v čistej uzatvorenej nádobe pri 0–4 °C a spotrebuj do 24 hodín. Obsahuje skyr; nenechávaj dlho pri izbovej teplote. Pred podávaním skontroluj vôňu a vzhľad.",
+    "yieldStatus": "estimated-from-listed-ingredients",
+    "testStatus": "untested"
   },
   {
     "id": "savor-edible-dough-cokoladovo-orieskove",
@@ -81004,9 +81064,9 @@ window.SAVOR_RECIPE_DATA = [
     "sourceUrl": "",
     "yieldCount": 1,
     "yieldUnit": "porcia",
-    "portionGrams": 75,
-    "batchWeight": 75,
-    "nutritionStatus": "Predbežný výpočet z generických nutričných hodnôt; recept nebol prakticky pripravený, ochutnaný ani odvážený. Hodnoty treba prepočítať podľa etikiet konkrétnych výrobkov.",
+    "portionGrams": 75.6,
+    "batchWeight": 75.6,
+    "nutritionStatus": "Predbežný výpočet z generických údajov, nie overený podľa etikiet konkrétnych výrobkov. Recept nebol prakticky pripravený ani odvážený. Energia vypočítaná z uvedených makier sa od uvedených kcal odlišuje; pred publikovaním treba nanovo prepočítať všetky suroviny podľa etikiet a overiť výslednú porciu.",
     "photo": "Eva Bronzini – Pexels",
     "photoUrl": "https://images.pexels.com/photos/5735114/pexels-photo-5735114.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "photoSourceUrl": "https://www.pexels.com/photo/close-up-shot-of-a-cookie-dough-5735114/",
@@ -81019,9 +81079,9 @@ window.SAVOR_RECIPE_DATA = [
       "saturatedFat": null,
       "salt": null,
       "per100g": {
-        "kcal": 255.2,
-        "p": 22.8,
-        "c": 14.7,
+        "kcal": 252.6,
+        "p": 22.6,
+        "c": 14.6,
         "f": 13.8
       },
       "status": "estimated",
@@ -81029,7 +81089,10 @@ window.SAVOR_RECIPE_DATA = [
       "missingIngredients": [
         "Presné etikety konkrétneho skyru, proteínu, orechových masiel, džemu a čokolády"
       ],
-      "method": "Predbežný odhad z generických údajov; nie sú započítané zanedbateľné množstvá aróm a korenia. Pred publikovaním prepočítať podľa etikiet."
+      "method": "Predbežný odhad z generických údajov. Per-100-g hodnoty sú prepočítané podľa aktualizovanej hmotnosti dávky; samotné kcal a makrá ešte nie sú potvrdené etiketami.",
+      "reviewFlags": [
+        "Kcal sa nezhodujú s energiou vypočítanou z makier; pred publikovaním prepočítať podľa etikiet."
+      ]
     },
     "dietaryFlags": {
       "vegetarian": true,
@@ -81045,6 +81108,8 @@ window.SAVOR_RECIPE_DATA = [
     "prepTime": 10,
     "cookTime": 0,
     "timeSplitStatus": "estimated",
-    "storage": "Uchovávaj v čistej uzatvorenej nádobe pri 0–4 °C a spotrebuj do 24 hodín. Obsahuje skyr; nenechávaj dlho pri izbovej teplote. Pred podávaním skontroluj vôňu a vzhľad."
+    "storage": "Uchovávaj v čistej uzatvorenej nádobe pri 0–4 °C a spotrebuj do 24 hodín. Obsahuje skyr; nenechávaj dlho pri izbovej teplote. Pred podávaním skontroluj vôňu a vzhľad.",
+    "yieldStatus": "estimated-from-listed-ingredients",
+    "testStatus": "untested"
   }
 ];
