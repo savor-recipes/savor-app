@@ -11242,10 +11242,10 @@ window.SAVOR_RECIPE_DATA = [
   {
     "id": "mexican-street-corn-chicken-bowl",
     "name": "Mexican street-corn chicken bowl",
-    "kcal": 321,
-    "p": 41.5,
-    "c": 22.4,
-    "f": 7.9,
+    "kcal": 294,
+    "p": 40.7,
+    "c": 17.6,
+    "f": 7.2,
     "time": 15,
     "tag": "High Protein",
     "cats": [
@@ -11254,8 +11254,8 @@ window.SAVOR_RECIPE_DATA = [
       "Single Serve",
       "Light & Fresh"
     ],
-    "img": "https://healthyfitnessmeals.com/wp-content/uploads/2023/06/Chipotle-chicken-rice-bowl-7-768x983.jpg",
-    "desc": "Mexická miska s kuracím mäsom, karfiolovou ryžou, kukuricou, salsou a sviežim jogurtovým toppingom. Všetko pripravené ako jedna porcia.",
+    "img": "https://images.pexels.com/photos/17942485/pexels-photo-17942485.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Mexická miska s kuracím mäsom, karfiolovou ryžou, opečenou kukuricou a sviežim jogurtovo-salsovým toppingom.",
     "ingredients": [
       [
         "Kuracie prsia, tepelne upravené",
@@ -11267,22 +11267,26 @@ window.SAVOR_RECIPE_DATA = [
       ],
       [
         "Kukurica",
-        "60 g"
+        "35 g"
       ],
       [
         "Grécky jogurt 0 %",
-        "30 g"
+        "40 g"
       ],
       [
         "Feta",
-        "15 g"
+        "8 g"
       ],
       [
         "Salsa",
-        "30 g"
+        "20 g"
       ],
       [
-        "Limeta",
+        "Olivový olej",
+        "1 g"
+      ],
+      [
+        "Limeta, šťava",
         "5 ml"
       ],
       [
@@ -11290,40 +11294,54 @@ window.SAVOR_RECIPE_DATA = [
         "2 g"
       ],
       [
-        "Koriander",
+        "Údená paprika",
+        "1 g"
+      ],
+      [
+        "Cesnakový prášok",
+        "0,5 g"
+      ],
+      [
+        "Čerstvý koriander",
         "3 g"
+      ],
+      [
+        "Soľ",
+        "0,3 g"
       ]
     ],
     "steps": [
-      "Karfiolovú ryžu opeč na nepriľnavej panvici 4–5 minút s taco korením a trochou vody.",
-      "Uvarené kuracie mäso nakrájaj alebo natrhaj a premiešaj s trochou limetkovej šťavy a taco korenia.",
-      "Do misky daj karfiolovú ryžu, kuracie mäso, kukuricu a salsu.",
-      "Jogurt premiešaj s limetkou, navrstvi na misku a dokonči fetou a koriandrom."
+      "Karfiolovú ryžu osušíš papierovou utierkou, aby sa na panvici skôr opiekla než dusila. Rozohrej nepriľnavú panvicu s 1 g oleja, pridaj karfiolovú ryžu, taco korenie, údenú papriku a cesnakový prášok. Opekaj 4–5 minút, podľa potreby pridaj lyžicu vody.",
+      "Kukuricu opeč nasucho na druhej časti panvice 2–3 minúty, kým sa objavia zlaté miesta. Kuracie mäso nakrájaj a premiešaj s limetkovou šťavou a štipkou taco korenia; mäso musí byť už úplne uvarené.",
+      "Jogurt premiešaj so salsou a polovicou nasekaného koriandra. Fetu rozdrob.",
+      "Do misky daj karfiolovú ryžu, kuracie mäso a kukuricu. Navrch rozlož jogurtovo-salsový dresing, fetu a zvyšný koriander. Ochutnaj a podľa potreby dosoľ."
     ],
     "source": "Adaptované podľa Slender Kitchen · Chicken and Cauliflower Rice Bowls; postup upravený na 1 porciu",
     "sourceUrl": "https://healthyfitnessmeals.com/chipotle-chicken-rice-bowl/",
     "yieldCount": 1,
     "yieldUnit": "veľkej misky",
-    "portionGrams": 393,
-    "batchWeight": 393,
-    "nutritionStatus": "Orientačný prepočet upravenej jednej porcie; kuracie mäso je vážené po tepelnej úprave.",
-    "photo": "Healthy Fitness Meals · chipotle chicken with corn and cauliflower rice",
+    "portionGrams": 365,
+    "batchWeight": 365,
+    "nutritionStatus": "Orientačný prepočet upravenej porcie; kuracie mäso je vážené po tepelnej úprave. Značky salsy, fety a taco korenia menia výsledok.",
+    "photo": "Ilustračná fotografia kuracej misky so zeleninou – Sergio Arreola / Pexels",
     "nutritionExtras": {
-      "fiber": 5.76,
-      "sugars": 5.44,
-      "saturatedFat": 2.71,
-      "salt": 1.65,
+      "fiber": 4.4,
+      "sugars": 7.9,
+      "saturatedFat": 2.5,
+      "salt": 0.6,
       "per100g": {
-        "fiber": 1.47,
-        "sugars": 1.38,
-        "saturatedFat": 0.69,
-        "salt": 0.42
+        "fiber": 1.21,
+        "sugars": 2.16,
+        "saturatedFat": 0.68,
+        "salt": 0.16
       },
       "status": "estimated",
       "coverage": 100,
       "missingIngredients": [],
-      "method": "Orientačný výpočet z gramáží a generických hodnôt surovín. Vývar, omáčky, značky a nepresné množstvá môžu výsledok ovplyvniť.",
-      "reviewFlags": []
+      "method": "Odhad podľa gramáží a generických nutričných hodnôt; over podľa etikiet konkrétnych výrobkov.",
+      "reviewFlags": [
+        "Fotografia je ilustračná, nie presná fotografia upravenej porcie."
+      ]
     },
     "dietaryFlags": {
       "vegetarian": false,
@@ -11333,14 +11351,19 @@ window.SAVOR_RECIPE_DATA = [
     },
     "isMealPrep": false,
     "isSingleServe": true,
-    "about": "Mexická miska s kuracím mäsom, karfiolovou ryžou, kukuricou, salsou a sviežim jogurtovým toppingom. Všetko pripravené ako jedna porcia.",
+    "about": "Mexická miska s kuracím mäsom, karfiolovou ryžou, opečenou kukuricou a sviežim jogurtovo-salsovým toppingom.",
     "difficulty": "Stredné",
     "cookTime": null,
     "prepTime": null,
     "timeSplitStatus": "rozdelenie času nie je v postupe uvedené",
     "tips": "",
     "variations": "Podľa chuti môžeš použiť inú chudú bielkovinovú surovinu; pri zámene mäsa za tofu alebo strukoviny uprav čas tepelnej úpravy.",
-    "storage": ""
+    "storage": "",
+    "photoUrl": "https://images.pexels.com/photos/17942485/pexels-photo-17942485.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/meat-with-salad-17942485/",
+    "photoLicense": "Pexels License – free to use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "illustrative"
   },
   {
     "id": "mango-protein-smoothie-bowl",
@@ -78512,5 +78535,1000 @@ window.SAVOR_RECIPE_DATA = [
     "tips": "Špenát aj papriku zbav prebytočnej vody a muffiny neprepekaj. Po vytiahnutí ešte spevnejú počas 5-minútového odpočinku.",
     "variations": "Fetu možno nahradiť rovnakým množstvom light balkánskeho syra po prepočítaní etikety.",
     "storage": "Po vychladnutí skladuj v uzavretej nádobe v chladničke do 3 dní. Ohrievaj krátko, aby nevyschli."
+  },
+  {
+    "id": "lemon-garlic-chicken-skillet",
+    "name": "Lemon Garlic Chicken Skillet",
+    "kcal": 267,
+    "p": 38.1,
+    "c": 12,
+    "f": 7.5,
+    "time": 20,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "High Protein",
+      "Quick Meals",
+      "Single Serve"
+    ],
+    "course": "Lunch",
+    "img": "https://images.pexels.com/photos/20272479/pexels-photo-20272479/free-photo-of-chicken-salad.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Šťavnaté kúsky citrónovo-cesnakového kurčaťa s cuketou a zelenými fazuľkami v jemnej jogurtovo-parmezánovej omáčke.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "130 g"
+      ],
+      [
+        "Cuketa",
+        "100 g"
+      ],
+      [
+        "Zelené fazuľky",
+        "80 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "40 g"
+      ],
+      [
+        "Parmezán",
+        "5 g"
+      ],
+      [
+        "Olivový olej",
+        "2 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 g"
+      ],
+      [
+        "Citrónová kôra",
+        "1 g"
+      ],
+      [
+        "Cesnak",
+        "4 g"
+      ],
+      [
+        "Sušené oregano",
+        "1 g"
+      ],
+      [
+        "Soľ",
+        "1 g"
+      ],
+      [
+        "Čierne korenie",
+        "0,3 g"
+      ]
+    ],
+    "steps": [
+      "Fazuľky nakrájaj na 3–4 cm kúsky. Cuketu rozštvrť pozdĺžne a nakrájaj na plátky hrubé asi 5 mm. Kuracie mäso osušíš a nakrájaj na 2 cm kúsky.",
+      "Mäso osoľ, okoreň a premiešaj s oreganom. Na nepriľnavej panvici zohrej olej na stredne vyššom ohni a mäso opekaj 5–7 minút, občas obráť. V najhrubšom kúsku musí dosiahnuť 74 °C.",
+      "Mäso odlož na tanier. Do tej istej panvice daj fazuľky a 20 ml vody, prikry a duste 3 minúty. Pridaj cuketu a opekaj ďalšie 3 minúty, aby zelenina zmäkla, ale ostala pevná.",
+      "V miske zmiešaj jogurt, najemno nastrúhaný parmezán, pretlačený cesnak, citrónovú šťavu a kôru. Panvicu stiahni z ohňa, vráť mäso a vmiešaj jogurtovú zmes. Ak je príliš hustá, pridaj 1–2 lyžice teplej vody. Už nevar, aby sa jogurt nezrazil.",
+      "Ochutnaj, podľa potreby pridaj štipku soli a korenia. Podávaj ihneď."
+    ],
+    "source": "SAVOR – vlastný upravený recept; nutričný výpočet z uvedených gramáží a generických hodnôt surovín.",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 360,
+    "batchWeight": 360,
+    "nutritionStatus": "Orientačný výpočet; suroviny sú vážené v stave uvedenom v ingredienciách. Výsledok závisí od značky a skutočnej straty vody pri varení.",
+    "photo": "Ilustračná fotografia kuracieho jedla – Aida Shukuhi / Pexels",
+    "photoUrl": "https://images.pexels.com/photos/20272479/pexels-photo-20272479/free-photo-of-chicken-salad.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/chicken-salad-20272479/",
+    "photoLicense": "Pexels License – free to use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "illustrative",
+    "nutritionExtras": {
+      "fiber": 4,
+      "sugars": 6.8,
+      "saturatedFat": 2.3,
+      "salt": 0.7,
+      "per100g": {
+        "fiber": 1.11,
+        "sugars": 1.89,
+        "saturatedFat": 0.64,
+        "salt": 0.19
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z gramáží a generických nutričných hodnôt; pri omáčkach a mliečnych výrobkoch sa môžu hodnoty líšiť podľa etikety.",
+      "reviewFlags": [
+        "Fotografia je ilustračná, nie fotografia presne tejto upravenej porcie."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Kontrola podľa uvedených ingrediencií; pri spracovaných výrobkoch over etiketu."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Šťavnaté kúsky citrónovo-cesnakového kurčaťa s cuketou a zelenými fazuľkami v jemnej jogurtovo-parmezánovej omáčke.",
+    "difficulty": "Jednoduché",
+    "cookTime": null,
+    "prepTime": null,
+    "timeSplitStatus": "Celkový orientačný čas uvedený v time.",
+    "tips": "Kuracie mäso je v ingredienciách vážené surové; tepelne ho vždy priprav úplne.",
+    "variations": "Pri zmene značky omáčky alebo mliečneho výrobku prepočítaj výživové hodnoty.",
+    "storage": "Najlepšie čerstvé; zvyšok rýchlo schlaď a uchovaj v chladničke najviac 1 deň."
+  },
+  {
+    "id": "tuna-cucumber-crunch-bowl",
+    "name": "Tuna Cucumber Crunch Bowl",
+    "kcal": 288,
+    "p": 45.3,
+    "c": 16.2,
+    "f": 5.2,
+    "time": 10,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "High Protein",
+      "Quick Meals",
+      "Single Serve"
+    ],
+    "course": "Lunch",
+    "img": "https://images.pexels.com/photos/28883617/pexels-photo-28883617/free-photo-of-delicious-ahi-tuna-salad-with-fresh-vegetables.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Chrumkavá miska s tuniakom, uhorkou, edamame a sviežim cottage-kôprovým dresingom.",
+    "ingredients": [
+      [
+        "Tuniak vo vlastnej šťave, odkvapkaný",
+        "100 g"
+      ],
+      [
+        "Cottage cheese light",
+        "100 g"
+      ],
+      [
+        "Uhorka",
+        "150 g"
+      ],
+      [
+        "Edamame, uvarené",
+        "30 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "20 g"
+      ],
+      [
+        "Knäckebrot",
+        "5 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 g"
+      ],
+      [
+        "Kôpor",
+        "3 g"
+      ],
+      [
+        "Jarná cibuľka",
+        "5 g"
+      ],
+      [
+        "Cesnakový prášok",
+        "0,5 g"
+      ],
+      [
+        "Soľ",
+        "0,5 g"
+      ],
+      [
+        "Čierne korenie",
+        "0,2 g"
+      ]
+    ],
+    "steps": [
+      "Edamame uvar podľa návodu, zvyčajne 3–4 minúty, sceď a nechaj vychladnúť. Uhorku nakrájaj na malé kocky.",
+      "Cottage cheese premiešaj s jogurtom, citrónovou šťavou, nasekaným kôprom, cesnakovým práškom a korením. Ochutnaj; soľ pridaj až po ochutnaní, pretože tuniak môže byť slaný.",
+      "Tuniaka dôkladne odkvapkaj a vidličkou rozdeľ na kúsky. V miske spoj uhorku, edamame a tuniaka s cottage dresingom.",
+      "Knäckebrot rozdrob na malé kúsky a nasyp navrch tesne pred jedením, aby zostal chrumkavý. Dokonči jarnou cibuľkou."
+    ],
+    "source": "SAVOR – vlastný upravený recept; nutričný výpočet z uvedených gramáží a generických hodnôt surovín.",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 420,
+    "batchWeight": 420,
+    "nutritionStatus": "Orientačný výpočet; suroviny sú vážené v stave uvedenom v ingredienciách. Výsledok závisí od značky a skutočnej straty vody pri varení.",
+    "photo": "Ilustračná fotografia tuniakovej misky – Rheo Ryan Balbuena / Pexels",
+    "photoUrl": "https://images.pexels.com/photos/28883617/pexels-photo-28883617/free-photo-of-delicious-ahi-tuna-salad-with-fresh-vegetables.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/delicious-ahi-tuna-salad-with-fresh-vegetables-28883617/",
+    "photoLicense": "Pexels License – free to use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "illustrative",
+    "nutritionExtras": {
+      "fiber": 3.2,
+      "sugars": 6.9,
+      "saturatedFat": 2.1,
+      "salt": 1.1,
+      "per100g": {
+        "fiber": 0.76,
+        "sugars": 1.64,
+        "saturatedFat": 0.5,
+        "salt": 0.26
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z gramáží a generických nutričných hodnôt; pri omáčkach a mliečnych výrobkoch sa môžu hodnoty líšiť podľa etikety.",
+      "reviewFlags": [
+        "Fotografia je ilustračná, nie fotografia presne tejto upravenej porcie."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Kontrola podľa uvedených ingrediencií; pri spracovaných výrobkoch over etiketu."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Chrumkavá miska s tuniakom, uhorkou, edamame a sviežim cottage-kôprovým dresingom.",
+    "difficulty": "Jednoduché",
+    "cookTime": null,
+    "prepTime": null,
+    "timeSplitStatus": "Celkový orientačný čas uvedený v time.",
+    "tips": "Kuracie mäso je v ingredienciách vážené surové; tepelne ho vždy priprav úplne.",
+    "variations": "Pri zmene značky omáčky alebo mliečneho výrobku prepočítaj výživové hodnoty.",
+    "storage": "Najlepšie čerstvé; zvyšok rýchlo schlaď a uchovaj v chladničke najviac 1 deň."
+  },
+  {
+    "id": "chicken-teriyaki-lettuce-bowl",
+    "name": "Chicken Teriyaki Lettuce Bowl",
+    "kcal": 273,
+    "p": 36.7,
+    "c": 13.9,
+    "f": 7.8,
+    "time": 20,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "High Protein",
+      "Quick Meals",
+      "Single Serve"
+    ],
+    "course": "Lunch",
+    "img": "https://cdn.chellesrecipes.com/images/featured_image_row_4_b60856eb-78.jpg",
+    "desc": "Kuracie teriyaki kúsky v šalátových listoch s edamame, mrkvou a sezamom.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "130 g"
+      ],
+      [
+        "Edamame, uvarené",
+        "40 g"
+      ],
+      [
+        "Ľadový šalát – veľké listy",
+        "80 g"
+      ],
+      [
+        "Mrkva",
+        "40 g"
+      ],
+      [
+        "Teriyaki omáčka",
+        "10 g"
+      ],
+      [
+        "Sójová omáčka so zníženým obsahom soli",
+        "3 ml"
+      ],
+      [
+        "Ryžový ocot",
+        "10 ml"
+      ],
+      [
+        "Sezamové semienka",
+        "2 g"
+      ],
+      [
+        "Sezamový olej",
+        "1 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Čerstvý zázvor",
+        "3 g"
+      ],
+      [
+        "Čierne korenie",
+        "0,2 g"
+      ]
+    ],
+    "steps": [
+      "Edamame uvar 3–4 minúty a sceď. Listy šalátu umy a dôkladne osušíš; mrkvu nakrájaj na tenké prúžky.",
+      "Kuracie mäso nakrájaj na malé kúsky. Na panvici rozohrej sezamový olej, mäso opeč 5–7 minút a pravidelne obracaj. Skontroluj, že stred dosiahol 74 °C.",
+      "Pridaj pretlačený cesnak a najemno nastrúhaný zázvor, miešaj 20 sekúnd. Vmiešaj teriyaki omáčku, sójovú omáčku a ryžový ocot. Nechaj 1–2 minúty prebublať, kým mäso obalí lesklá glazúra.",
+      "Do šalátových listov rozdeľ edamame, mrkvu a kuracie mäso s omáčkou. Posyp sezamom a jedz ako malé šalátové wrapy."
+    ],
+    "source": "SAVOR – vlastný upravený recept; nutričný výpočet z uvedených gramáží a generických hodnôt surovín.",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 390,
+    "batchWeight": 390,
+    "nutritionStatus": "Orientačný výpočet; suroviny sú vážené v stave uvedenom v ingredienciách. Výsledok závisí od značky a skutočnej straty vody pri varení.",
+    "photo": "Ilustračná fotografia teriyaki šalátových wrapov – Chelles Recipes",
+    "photoUrl": "https://cdn.chellesrecipes.com/images/featured_image_row_4_b60856eb-78.jpg",
+    "photoSourceUrl": "https://chellesrecipes.com/teriyaki-chicken-lettuce-wraps-flavorful-and-fresh-dish/",
+    "photoLicense": "Pexels License – free to use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "illustrative",
+    "nutritionExtras": {
+      "fiber": 4.6,
+      "sugars": 5.1,
+      "saturatedFat": 1.5,
+      "salt": 1,
+      "per100g": {
+        "fiber": 1.18,
+        "sugars": 1.31,
+        "saturatedFat": 0.38,
+        "salt": 0.26
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z gramáží a generických nutričných hodnôt; pri omáčkach a mliečnych výrobkoch sa môžu hodnoty líšiť podľa etikety.",
+      "reviewFlags": [
+        "Fotografia je ilustračná, nie fotografia presne tejto upravenej porcie."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Kontrola podľa uvedených ingrediencií; pri spracovaných výrobkoch over etiketu."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Kuracie teriyaki kúsky v šalátových listoch s edamame, mrkvou a sezamom.",
+    "difficulty": "Jednoduché",
+    "cookTime": null,
+    "prepTime": null,
+    "timeSplitStatus": "Celkový orientačný čas uvedený v time.",
+    "tips": "Kuracie mäso je v ingredienciách vážené surové; tepelne ho vždy priprav úplne.",
+    "variations": "Pri zmene značky omáčky alebo mliečneho výrobku prepočítaj výživové hodnoty.",
+    "storage": "Najlepšie čerstvé; zvyšok rýchlo schlaď a uchovaj v chladničke najviac 1 deň."
+  },
+  {
+    "id": "creamy-chicken-broccoli-skillet",
+    "name": "Creamy Chicken Broccoli Skillet",
+    "kcal": 257,
+    "p": 37.9,
+    "c": 12.2,
+    "f": 6.4,
+    "time": 20,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "High Protein",
+      "Quick Meals",
+      "Single Serve"
+    ],
+    "course": "Lunch",
+    "img": "https://images.pexels.com/photos/5836775/pexels-photo-5836775.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Jemné kuracie kúsky a brokolica v krémovej skyr-parmezánovej omáčke.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "110 g"
+      ],
+      [
+        "Brokolica",
+        "120 g"
+      ],
+      [
+        "Skyr biely",
+        "70 g"
+      ],
+      [
+        "Light cream cheese",
+        "10 g"
+      ],
+      [
+        "Parmezán",
+        "3 g"
+      ],
+      [
+        "Olivový olej",
+        "1 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Cibuľový prášok",
+        "1 g"
+      ],
+      [
+        "Muškátový oriešok",
+        "0,1 g"
+      ],
+      [
+        "Soľ",
+        "0,8 g"
+      ],
+      [
+        "Čierne korenie",
+        "0,2 g"
+      ]
+    ],
+    "steps": [
+      "Brokolicu rozdeľ na malé ružičky. Vlož ju do sitka nad vriacu vodu, prikry a naparuj 3–4 minúty; má byť jasne zelená a takmer mäkká.",
+      "Kuracie mäso nakrájaj na kúsky, osoľ a okoreň. Na panvici rozohrej olej a mäso opekaj 5–7 minút do zlatista; vnútorná teplota musí byť 74 °C. Odlož bokom.",
+      "Do panvice daj cesnak a cibuľový prášok, miešaj 20 sekúnd. Pridaj 30 ml vody, brokolicu a mäso. Krátko prehrej.",
+      "Skyr zmiešaj s cream cheese, parmezánom a muškátovým orieškom. Panvicu stiahni z ohňa a vmiešaj omáčku. Ak je hustá, pridaj po lyžici teplej vody. Nevar prudko, aby sa skyr nezrazil.",
+      "Ochutnaj a dolaď soľou a korením. Podávaj hneď."
+    ],
+    "source": "SAVOR – vlastný upravený recept; nutričný výpočet z uvedených gramáží a generických hodnôt surovín.",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 330,
+    "batchWeight": 330,
+    "nutritionStatus": "Orientačný výpočet; suroviny sú vážené v stave uvedenom v ingredienciách. Výsledok závisí od značky a skutočnej straty vody pri varení.",
+    "photo": "Ilustračná fotografia kuracieho mäsa s brokolicou – Roman Odintsov / Pexels",
+    "photoUrl": "https://images.pexels.com/photos/5836775/pexels-photo-5836775.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/chicken-and-vegetables-in-bowl-5836775/",
+    "photoLicense": "Pexels License – free to use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "illustrative",
+    "nutritionExtras": {
+      "fiber": 3.2,
+      "sugars": 5.2,
+      "saturatedFat": 2.3,
+      "salt": 0.6,
+      "per100g": {
+        "fiber": 0.97,
+        "sugars": 1.58,
+        "saturatedFat": 0.7,
+        "salt": 0.18
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z gramáží a generických nutričných hodnôt; pri omáčkach a mliečnych výrobkoch sa môžu hodnoty líšiť podľa etikety.",
+      "reviewFlags": [
+        "Fotografia je ilustračná, nie fotografia presne tejto upravenej porcie."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Kontrola podľa uvedených ingrediencií; pri spracovaných výrobkoch over etiketu."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Jemné kuracie kúsky a brokolica v krémovej skyr-parmezánovej omáčke.",
+    "difficulty": "Jednoduché",
+    "cookTime": null,
+    "prepTime": null,
+    "timeSplitStatus": "Celkový orientačný čas uvedený v time.",
+    "tips": "Kuracie mäso je v ingredienciách vážené surové; tepelne ho vždy priprav úplne.",
+    "variations": "Pri zmene značky omáčky alebo mliečneho výrobku prepočítaj výživové hodnoty.",
+    "storage": "Najlepšie čerstvé; zvyšok rýchlo schlaď a uchovaj v chladničke najviac 1 deň."
+  },
+  {
+    "id": "buffalo-chicken-salad",
+    "name": "Buffalo Chicken Salad",
+    "kcal": 279,
+    "p": 39.7,
+    "c": 14,
+    "f": 7.3,
+    "time": 20,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "High Protein",
+      "Quick Meals",
+      "Single Serve"
+    ],
+    "course": "Lunch",
+    "img": "https://images.pexels.com/photos/17942485/pexels-photo-17942485.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Pikantný buffalo chicken šalát s chrumkavou zeleninou, jogurtovým dresingom a trochou modrého syra.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "130 g"
+      ],
+      [
+        "Rímsky šalát",
+        "100 g"
+      ],
+      [
+        "Paradajka",
+        "80 g"
+      ],
+      [
+        "Stopkový zeler",
+        "50 g"
+      ],
+      [
+        "Grécky jogurt 0 %",
+        "60 g"
+      ],
+      [
+        "Buffalo omáčka",
+        "10 g"
+      ],
+      [
+        "Modrý syr",
+        "5 g"
+      ],
+      [
+        "Krutóny",
+        "5 g"
+      ],
+      [
+        "Olivový olej",
+        "1 g"
+      ],
+      [
+        "Citrónová šťava",
+        "5 g"
+      ],
+      [
+        "Cesnakový prášok",
+        "1 g"
+      ],
+      [
+        "Údená paprika",
+        "1 g"
+      ],
+      [
+        "Čierne korenie",
+        "0,2 g"
+      ]
+    ],
+    "steps": [
+      "Kuracie mäso nakrájaj na pásiky, premiešaj s údenou paprikou, cesnakovým práškom a korením. Soľ pridávaj opatrne, buffalo omáčka aj syr bývajú slané.",
+      "Na panvici rozohrej olej a kuracie mäso opekaj 5–7 minút. V najhrubšom kúsku musí dosiahnuť 74 °C. Stiahni plameň, pridaj buffalo omáčku a 1 lyžicu vody, premiešaj a odstav.",
+      "Jogurt premiešaj s citrónovou šťavou a lyžičkou vody na tekutejší dresing. Šalát natrhaj, paradajku nakrájaj na mesiačiky a zeler na tenké plátky.",
+      "Zeleninu daj do misky, pridaj kuracie mäso. Polej jogurtovým dresingom a dokonči rozdrobeným modrým syrom a krutónmi."
+    ],
+    "source": "SAVOR – vlastný upravený recept; nutričný výpočet z uvedených gramáží a generických hodnôt surovín.",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 430,
+    "batchWeight": 430,
+    "nutritionStatus": "Orientačný výpočet; suroviny sú vážené v stave uvedenom v ingredienciách. Výsledok závisí od značky a skutočnej straty vody pri varení.",
+    "photo": "Ilustračná fotografia kuracieho šalátu – Sergio Arreola / Pexels",
+    "photoUrl": "https://images.pexels.com/photos/17942485/pexels-photo-17942485.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/meat-with-salad-17942485/",
+    "photoLicense": "Pexels License – free to use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "illustrative",
+    "nutritionExtras": {
+      "fiber": 3.4,
+      "sugars": 6.1,
+      "saturatedFat": 2.3,
+      "salt": 0.8,
+      "per100g": {
+        "fiber": 0.79,
+        "sugars": 1.42,
+        "saturatedFat": 0.53,
+        "salt": 0.19
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z gramáží a generických nutričných hodnôt; pri omáčkach a mliečnych výrobkoch sa môžu hodnoty líšiť podľa etikety.",
+      "reviewFlags": [
+        "Fotografia je ilustračná, nie fotografia presne tejto upravenej porcie."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Kontrola podľa uvedených ingrediencií; pri spracovaných výrobkoch over etiketu."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Pikantný buffalo chicken šalát s chrumkavou zeleninou, jogurtovým dresingom a trochou modrého syra.",
+    "difficulty": "Jednoduché",
+    "cookTime": null,
+    "prepTime": null,
+    "timeSplitStatus": "Celkový orientačný čas uvedený v time.",
+    "tips": "Kuracie mäso je v ingredienciách vážené surové; tepelne ho vždy priprav úplne.",
+    "variations": "Pri zmene značky omáčky alebo mliečneho výrobku prepočítaj výživové hodnoty.",
+    "storage": "Najlepšie čerstvé; zvyšok rýchlo schlaď a uchovaj v chladničke najviac 1 deň."
+  },
+  {
+    "id": "sesame-chicken-crunch-bowl",
+    "name": "Sesame Chicken Crunch Bowl",
+    "kcal": 267,
+    "p": 32.7,
+    "c": 21.3,
+    "f": 6,
+    "time": 20,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "High Protein",
+      "Quick Meals",
+      "Single Serve"
+    ],
+    "course": "Lunch",
+    "img": "https://images.pexels.com/photos/1860207/pexels-photo-1860207.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "desc": "Chrumkavá miska zo surovej kapusty, uhorky a mrkvy s lesklým sezamovo-zázvorovým kurčaťom.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "120 g"
+      ],
+      [
+        "Biela kapusta",
+        "100 g"
+      ],
+      [
+        "Uhorka",
+        "80 g"
+      ],
+      [
+        "Mrkva",
+        "40 g"
+      ],
+      [
+        "Edamame, uvarené",
+        "20 g"
+      ],
+      [
+        "Sójová omáčka so zníženým obsahom soli",
+        "5 ml"
+      ],
+      [
+        "Ryžový ocot",
+        "5 ml"
+      ],
+      [
+        "Med",
+        "3 g"
+      ],
+      [
+        "Sezamový olej",
+        "1 g"
+      ],
+      [
+        "Sezamové semienka",
+        "1 g"
+      ],
+      [
+        "Ryžové chrumky",
+        "3 g"
+      ],
+      [
+        "Zázvor",
+        "3 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Čili vločky",
+        "0,2 g"
+      ]
+    ],
+    "steps": [
+      "Kapustu nakrájaj na veľmi tenké pásiky, uhorku na polkolieska a mrkvu na tenké prúžky. Edamame uvar 3–4 minúty a sceď.",
+      "Kuracie mäso nakrájaj na malé kúsky. Na nepriľnavej panvici opeč na stredne vyššom ohni 5–7 minút, kým je prepečené a dosiahne 74 °C.",
+      "V malej miske zmiešaj sójovú omáčku, ryžový ocot, med, sezamový olej, pretlačený cesnak, zázvor a čili. Nalej na mäso a 30–60 sekúnd premiešaj, kým sa obalí tenkou glazúrou.",
+      "V miske spoj kapustu, uhorku, mrkvu a edamame. Navrch daj teplé kurča aj glazúru. Posyp sezamom a ryžovými chrumkami až tesne pred podávaním."
+    ],
+    "source": "SAVOR – vlastný upravený recept; nutričný výpočet z uvedených gramáží a generických hodnôt surovín.",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 390,
+    "batchWeight": 390,
+    "nutritionStatus": "Orientačný výpočet; suroviny sú vážené v stave uvedenom v ingredienciách. Výsledok závisí od značky a skutočnej straty vody pri varení.",
+    "photo": "Ilustračná fotografia sezamového/teriyaki kuracieho jedla – Valeria Boltneva / Pexels",
+    "photoUrl": "https://images.pexels.com/photos/1860207/pexels-photo-1860207.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    "photoSourceUrl": "https://www.pexels.com/photo/japanese-food-1860207/",
+    "photoLicense": "Pexels License – free to use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "illustrative",
+    "nutritionExtras": {
+      "fiber": 5.4,
+      "sugars": 9.5,
+      "saturatedFat": 1.3,
+      "salt": 0.9,
+      "per100g": {
+        "fiber": 1.38,
+        "sugars": 2.44,
+        "saturatedFat": 0.33,
+        "salt": 0.23
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z gramáží a generických nutričných hodnôt; pri omáčkach a mliečnych výrobkoch sa môžu hodnoty líšiť podľa etikety.",
+      "reviewFlags": [
+        "Fotografia je ilustračná, nie fotografia presne tejto upravenej porcie."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Kontrola podľa uvedených ingrediencií; pri spracovaných výrobkoch over etiketu."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Chrumkavá miska zo surovej kapusty, uhorky a mrkvy s lesklým sezamovo-zázvorovým kurčaťom.",
+    "difficulty": "Jednoduché",
+    "cookTime": null,
+    "prepTime": null,
+    "timeSplitStatus": "Celkový orientačný čas uvedený v time.",
+    "tips": "Kuracie mäso je v ingredienciách vážené surové; tepelne ho vždy priprav úplne.",
+    "variations": "Pri zmene značky omáčky alebo mliečneho výrobku prepočítaj výživové hodnoty.",
+    "storage": "Najlepšie čerstvé; zvyšok rýchlo schlaď a uchovaj v chladničke najviac 1 deň."
+  },
+  {
+    "id": "chicken-okonomiyaki",
+    "name": "Chicken Okonomiyaki",
+    "kcal": 288,
+    "p": 33.7,
+    "c": 20.3,
+    "f": 7.8,
+    "time": 25,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "High Protein",
+      "Quick Meals",
+      "Single Serve"
+    ],
+    "course": "Lunch",
+    "img": "https://enmicocina.com/api/media/file/okonomiyaki-con-pollo-y-col-china.jpg",
+    "desc": "Odľahčená japonská kapustová placka s kuracím mäsom, okonomiyaki omáčkou a jemnou majonézovou linkou.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové, najemno nasekané",
+        "100 g"
+      ],
+      [
+        "Bielky",
+        "70 g"
+      ],
+      [
+        "Biela kapusta",
+        "180 g"
+      ],
+      [
+        "Pšeničná múka",
+        "8 g"
+      ],
+      [
+        "Jarná cibuľka",
+        "15 g"
+      ],
+      [
+        "Okonomiyaki omáčka",
+        "8 g"
+      ],
+      [
+        "Light majonéza",
+        "5 g"
+      ],
+      [
+        "Olivový olej",
+        "1 g"
+      ],
+      [
+        "Sójová omáčka",
+        "2 ml"
+      ],
+      [
+        "Cesnakový prášok",
+        "0,5 g"
+      ],
+      [
+        "Soľ",
+        "0,5 g"
+      ],
+      [
+        "Čierne korenie",
+        "0,2 g"
+      ]
+    ],
+    "steps": [
+      "Kapustu nakrájaj na veľmi tenké prúžky. Kuracie mäso nasekaj na drobné kúsky približne 5 mm; väčšie kúsky by sa v placke nemuseli rovnomerne prepiecť.",
+      "Bielky vyšľahaj vidličkou s múkou, sójovou omáčkou, cesnakovým práškom, soľou a korením. Vmiešaj kapustu, jarnú cibuľku a surové kuracie kúsky. Zmes má byť hustá a držať pokope.",
+      "Na nepriľnavej panvici rozotri olej. Zmes vytvaruj na jednu placku s hrúbkou asi 2 cm. Prikry a opekaj na miernom ohni 7–8 minút. Obráť pomocou dvoch obracačiek a prikry opeč ďalších 7–8 minút.",
+      "Skontroluj stred vpichovým teplomerom – kurča musí dosiahnuť 74 °C. Ak je stred ešte surový, zníž teplotu a pokračuj po 2 minútach.",
+      "Hotovú placku potri odváženou okonomiyaki omáčkou a tenkou vrstvou light majonézy. Podávaj horúcu."
+    ],
+    "source": "SAVOR – vlastný upravený recept; nutričný výpočet z uvedených gramáží a generických hodnôt surovín.",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 390,
+    "batchWeight": 390,
+    "nutritionStatus": "Orientačný výpočet; suroviny sú vážené v stave uvedenom v ingredienciách. Výsledok závisí od značky a skutočnej straty vody pri varení.",
+    "photo": "Ilustračná fotografia kuracieho okonomiyaki – En Mi Cocina",
+    "photoUrl": "https://enmicocina.com/api/media/file/okonomiyaki-con-pollo-y-col-china.jpg",
+    "photoSourceUrl": "https://enmicocina.com/recetas/okonomiyaki-con-pollo-y-col-china",
+    "photoLicense": "Pexels License – free to use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "illustrative",
+    "nutritionExtras": {
+      "fiber": 5.2,
+      "sugars": 8.3,
+      "saturatedFat": 1.5,
+      "salt": 0.6,
+      "per100g": {
+        "fiber": 1.33,
+        "sugars": 2.13,
+        "saturatedFat": 0.38,
+        "salt": 0.15
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z gramáží a generických nutričných hodnôt; pri omáčkach a mliečnych výrobkoch sa môžu hodnoty líšiť podľa etikety.",
+      "reviewFlags": [
+        "Fotografia je ilustračná, nie fotografia presne tejto upravenej porcie."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Kontrola podľa uvedených ingrediencií; pri spracovaných výrobkoch over etiketu."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Odľahčená japonská kapustová placka s kuracím mäsom, okonomiyaki omáčkou a jemnou majonézovou linkou.",
+    "difficulty": "Jednoduché",
+    "cookTime": null,
+    "prepTime": null,
+    "timeSplitStatus": "Celkový orientačný čas uvedený v time.",
+    "tips": "Kuracie mäso je v ingredienciách vážené surové; tepelne ho vždy priprav úplne.",
+    "variations": "Pri zmene značky omáčky alebo mliečneho výrobku prepočítaj výživové hodnoty.",
+    "storage": "Najlepšie čerstvé; zvyšok rýchlo schlaď a uchovaj v chladničke najviac 1 deň."
+  },
+  {
+    "id": "roasted-red-pepper-chicken",
+    "name": "Roasted Red Pepper Chicken",
+    "kcal": 299,
+    "p": 45.9,
+    "c": 10.7,
+    "f": 7.6,
+    "time": 20,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "High Protein",
+      "Quick Meals",
+      "Single Serve"
+    ],
+    "course": "Lunch",
+    "img": "https://images.squarespace-cdn.com/content/v1/58bf4a79579fb3647093f08e/1641854177688-CD0DXGN23QHOS6VEIBEC/2RB_Creamy_Skillet_Chicken.jpg?format=1500w",
+    "desc": "Kuracie kúsky v krémovej omáčke z pečenej červenej papriky, cottage cheese a skyru so špenátom.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "130 g"
+      ],
+      [
+        "Pečená červená paprika, odkvapkaná",
+        "70 g"
+      ],
+      [
+        "Skyr biely",
+        "60 g"
+      ],
+      [
+        "Cottage cheese light",
+        "50 g"
+      ],
+      [
+        "Parmezán",
+        "5 g"
+      ],
+      [
+        "Baby špenát",
+        "40 g"
+      ],
+      [
+        "Olivový olej",
+        "1 g"
+      ],
+      [
+        "Cesnak",
+        "3 g"
+      ],
+      [
+        "Údená paprika",
+        "1 g"
+      ],
+      [
+        "Sušená bazalka",
+        "1 g"
+      ],
+      [
+        "Soľ",
+        "0,8 g"
+      ],
+      [
+        "Čierne korenie",
+        "0,2 g"
+      ]
+    ],
+    "steps": [
+      "Kuracie mäso nakrájaj na 2 cm kúsky, osoľ, okoreň a premiešaj s údenou paprikou. Na panvici rozohrej olej a mäso opekaj 5–7 minút, kým dosiahne v strede 74 °C. Odlož bokom.",
+      "Pečenú papriku rozmixuj dohladka s cottage cheese, skyrom, cesnakom a bazalkou. Ak je zmes príliš hustá, pridaj 10–20 ml vody.",
+      "Omáčku nalej do panvice na mierny oheň a za stáleho miešania ju pomaly prehrej. Nevar prudko. Vráť kurča a premiešaj, aby sa obalilo omáčkou.",
+      "Pridaj špenát a miešaj 30–60 sekúnd, kým zvädne. Odstav a vmiešaj najemno nastrúhaný parmezán. Ochutnaj a dolaď soľou a korením."
+    ],
+    "source": "SAVOR – vlastný upravený recept; nutričný výpočet z uvedených gramáží a generických hodnôt surovín.",
+    "sourceUrl": "",
+    "yieldCount": 1,
+    "yieldUnit": "porcia",
+    "portionGrams": 350,
+    "batchWeight": 350,
+    "nutritionStatus": "Orientačný výpočet; suroviny sú vážené v stave uvedenom v ingredienciách. Výsledok závisí od značky a skutočnej straty vody pri varení.",
+    "photo": "Ilustračná fotografia krémového kurčaťa s paprikou a špenátom – Relish Kitchen Store",
+    "photoUrl": "https://images.squarespace-cdn.com/content/v1/58bf4a79579fb3647093f08e/1641854177688-CD0DXGN23QHOS6VEIBEC/2RB_Creamy_Skillet_Chicken.jpg?format=1500w",
+    "photoSourceUrl": "https://www.relishkitchenstore.com/recipe-archive-v/2022/1/20/creamy-skillet-chicken-with-peppers-and-spinach",
+    "photoLicense": "Pexels License – free to use",
+    "photoLicenseUrl": "https://www.pexels.com/license/",
+    "photoStatus": "illustrative",
+    "nutritionExtras": {
+      "fiber": 2.4,
+      "sugars": 6.9,
+      "saturatedFat": 2.9,
+      "salt": 0.7,
+      "per100g": {
+        "fiber": 0.69,
+        "sugars": 1.97,
+        "saturatedFat": 0.83,
+        "salt": 0.2
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z gramáží a generických nutričných hodnôt; pri omáčkach a mliečnych výrobkoch sa môžu hodnoty líšiť podľa etikety.",
+      "reviewFlags": [
+        "Fotografia je ilustračná, nie fotografia presne tejto upravenej porcie."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Kontrola podľa uvedených ingrediencií; pri spracovaných výrobkoch over etiketu."
+    },
+    "isMealPrep": false,
+    "isSingleServe": true,
+    "about": "Kuracie kúsky v krémovej omáčke z pečenej červenej papriky, cottage cheese a skyru so špenátom.",
+    "difficulty": "Jednoduché",
+    "cookTime": null,
+    "prepTime": null,
+    "timeSplitStatus": "Celkový orientačný čas uvedený v time.",
+    "tips": "Kuracie mäso je v ingredienciách vážené surové; tepelne ho vždy priprav úplne.",
+    "variations": "Pri zmene značky omáčky alebo mliečneho výrobku prepočítaj výživové hodnoty.",
+    "storage": "Najlepšie čerstvé; zvyšok rýchlo schlaď a uchovaj v chladničke najviac 1 deň."
   }
 ];
