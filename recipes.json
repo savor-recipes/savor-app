@@ -81111,5 +81111,273 @@
     "storage": "Uchovávaj v čistej uzatvorenej nádobe pri 0–4 °C a spotrebuj do 24 hodín. Obsahuje skyr; nenechávaj dlho pri izbovej teplote. Pred podávaním skontroluj vôňu a vzhľad.",
     "yieldStatus": "estimated-from-listed-ingredients",
     "testStatus": "untested"
+  },
+  {
+    "id": "savor-harissa-chicken-broccoli-chickpea-couscous",
+    "name": "Harissa kuracie s brokolicovo-cícerovým kuskusom",
+    "kcal": 522,
+    "p": 45.6,
+    "c": 65.3,
+    "f": 8.8,
+    "time": 40,
+    "tag": "High Protein",
+    "cats": [
+      "Lunch",
+      "Dinner",
+      "High Protein",
+      "Creative Meals"
+    ],
+    "course": "hlavné jedlo",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Chicken_Couscous.jpg",
+    "desc": "Pikantno-sladké harissa kuracie s citrónovým kuskusom, brokolicou a cícerom; krémový jogurt vyváži chilli a dodá sviežosť.",
+    "ingredients": [
+      [
+        "Kuracie prsia, surové",
+        "500 g"
+      ],
+      [
+        "Kuskus, suchý",
+        "180 g"
+      ],
+      [
+        "Cícer, uvarený a scedený",
+        "240 g"
+      ],
+      [
+        "Brokolica",
+        "300 g"
+      ],
+      [
+        "Červená cibuľa",
+        "150 g"
+      ],
+      [
+        "Olivový olej",
+        "10 g"
+      ],
+      [
+        "Harissa pasta",
+        "30 g"
+      ],
+      [
+        "Med",
+        "15 g"
+      ],
+      [
+        "Grécky jogurt",
+        "120 g"
+      ],
+      [
+        "Kurací vývar alebo voda",
+        "400 ml"
+      ],
+      [
+        "Citrónová šťava a kôra",
+        "z 1 citróna"
+      ],
+      [
+        "Cesnak",
+        "2 strúčiky (10 g)"
+      ],
+      [
+        "Údená paprika",
+        "2 g"
+      ],
+      [
+        "Petržlenová vňať",
+        "10 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 200 °C (teplovzdušnú na 180 °C). Brokolicu rozdeľ na malé ružičky, cibuľu nakrájaj na mesiačiky a cesnak nasekaj.",
+      "Kuracie prsia osušíš. Zmiešaj harissu, med, polovicu citrónovej kôry, cesnak, údenú papriku a polovicu oleja. Mäso dôkladne obaľ marinádou.",
+      "Brokolicu a cibuľu premiešaj so zvyšným olejom, osoľ a rozlož na plech. Pridaj kuracie prsia a peč približne 18–22 minút podľa hrúbky mäsa; v najhrubšej časti musí dosiahnuť aspoň 74 °C. Ak zelenina potrebuje viac farby, dopeč ju ešte 3–5 minút.",
+      "Kuskus daj do žiaruvzdornej misy, zalej vriacim vývarom, prikry a nechaj 5–7 minút napučať podľa návodu. Prehrab vidličkou.",
+      "Vmiešaj cícer, zvyšnú citrónovú šťavu a kôru, nasekaný petržlen a upečenú brokolicu s cibuľou. Dochuti čiernym korením.",
+      "Jogurt premiešaj s trochou citrónovej šťavy a podávaj ku kuskusu. Kuracie mäso nakrájaj na plátky a rozdeľ do štyroch porcií."
+    ],
+    "source": "Vlastná SAVOR adaptácia inšpirovaná Harissa chicken and couscous · Sainsbury’s Magazine; postup a pomery upravené pre kuracie prsia, brokolicovo-cícerový kuskus a jogurtový dip.",
+    "sourceUrl": "https://www.sainsburysmagazine.co.uk/recipes/mains/harissa-chicken-and-couscous",
+    "yieldCount": 4,
+    "yieldUnit": "porcie",
+    "portionGrams": 438,
+    "batchWeight": 1750,
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických nutričných hodnôt; hmotnosť hotového jedla je odhad po hydratácii kuskusu a tepelnej úprave.",
+    "photo": "Meriemou – Chicken Couscous.jpg, Wikimedia Commons; fotografia podobného kuracieho kuskusu s cícerom a zeleninou.",
+    "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Chicken_Couscous.jpg",
+    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Chicken_Couscous.jpg",
+    "photoLicense": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0); autor: Meriemou. Fotografia je ilustračná, zobrazuje tuniský kurací kuskus s cícerom a zeleninou.",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "photoStatus": "URL originálneho súboru overená otvorením; licencia a autorstvo potvrdené na Wikimedia Commons. Fotografia tematicky zodpovedá kuraciemu kuskusu s cícerom.",
+    "nutritionExtras": {
+      "fiber": 9.7,
+      "sugars": 10.7,
+      "saturatedFat": 1.95,
+      "salt": 0.63,
+      "per100g": {
+        "fiber": 2.22,
+        "sugars": 2.45,
+        "saturatedFat": 0.45,
+        "salt": 0.14,
+        "kcal": 119,
+        "p": 10.4,
+        "c": 14.9,
+        "f": 2
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Súčet generických hodnôt pre všetky gramážované suroviny; voda/vývar bez energie, výsledná hmotnosť hotového kuskusu odhadnutá na 1 750 g.",
+      "reviewFlags": [
+        "Hmotnosť hotového jedla je odhad; po prvom uvarení ju treba odvážiť."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje hydinu a mliečny výrobok; harissa a vývar môžu mať odlišný obsah soli podľa značky."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Kompletný obed s hydinou, kuskusom, cícerom a brokolicou. Harissa a med vytvoria pikantno-sladkú glazúru, citrón a jogurt chuť odľahčia.",
+    "difficulty": "Jednoduché",
+    "prepTime": 15,
+    "cookTime": 25,
+    "timeSplitStatus": "Kuskus sa pripravuje súbežne s pečením mäsa a zeleniny.",
+    "tips": "Ak je harissa veľmi štipľavá, začni s 20 g a zvyšok pridaj do jogurtu podľa chuti. Mäso nechaj po upečení 5 minút odpočívať.",
+    "variations": "Časť brokolice môžeš nahradiť karfiolom alebo cuketou. Pri zámene surovín treba výživové hodnoty prepočítať.",
+    "storage": "Kuskus, zeleninu a kuracie mäso rýchlo schlaď a ulož oddelene alebo v porciovaných nádobách do chladničky; spotrebuj do 2 dní."
+  },
+  {
+    "id": "savor-mixed-berry-apple-oat-crumble-skyr",
+    "name": "Jahodovo-čučoriedkový crumble s ovsenou posýpkou a vanilkovým skyrom",
+    "kcal": 312,
+    "p": 11.2,
+    "c": 43.3,
+    "f": 11.2,
+    "time": 35,
+    "tag": "Sweet Treats",
+    "cats": [
+      "Sweet Treats",
+      "Dessert",
+      "Vegetarian"
+    ],
+    "course": "dezert",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Mixed_berry_%26_apple_crumble%2C_vanilla_ice_cream_-_One_Kitchen.jpg",
+    "desc": "Teplé lesné ovocie a jablko pod chrumkavou ovsenou a mandľovou posýpkou; podáva sa s chladným vanilkovým skyrom.",
+    "ingredients": [
+      [
+        "Mrazené alebo čerstvé lesné ovocie",
+        "300 g"
+      ],
+      [
+        "Jablko",
+        "150 g"
+      ],
+      [
+        "Ovsené vločky",
+        "60 g"
+      ],
+      [
+        "Hladká múka",
+        "45 g"
+      ],
+      [
+        "Maslo",
+        "35 g"
+      ],
+      [
+        "Mandľová múka",
+        "20 g"
+      ],
+      [
+        "Cukor",
+        "25 g"
+      ],
+      [
+        "Vanilkový skyr",
+        "200 g"
+      ],
+      [
+        "Med",
+        "10 g"
+      ],
+      [
+        "Kukuričný škrob",
+        "6 g"
+      ],
+      [
+        "Škorica",
+        "2 g"
+      ],
+      [
+        "Citrónová šťava",
+        "10 g"
+      ]
+    ],
+    "steps": [
+      "Rúru predhrej na 180 °C. Menšiu zapekaciu nádobu zľahka vytri alebo použi papier na pečenie.",
+      "Jablko nakrájaj na malé kocky. V miske ho premiešaj s lesným ovocím, kukuričným škrobom, citrónovou šťavou a polovicou cukru. Rozlož do nádoby.",
+      "Ovsené vločky, múku, mandľovú múku, zvyšný cukor a škoricu premiešaj. Pridaj studené maslo nakrájané na kocky a prstami vytvor hrubšiu drobenku.",
+      "Posýpku rovnomerne rozlož na ovocie. Peč 25–30 minút pri 180 °C, kým ovocie prebubláva a povrch je zlatistý. Ak vrch hnedne príliš rýchlo, voľne ho prikry.",
+      "Nechaj 10 minút postáť, aby ovocná šťava mierne zhustla. Skyr premiešaj s medom a podávaj ku crumble."
+    ],
+    "source": "Vlastná SAVOR adaptácia inšpirovaná Very-berry oat crumble · BBC Good Food (Cassie Best); upravené množstvo masla a cukru, pridaný vanilkový skyr a jablko.",
+    "sourceUrl": "https://www.bbcgoodfood.com/recipes/very-berry-oat-crumble",
+    "yieldCount": 4,
+    "yieldUnit": "porcie",
+    "portionGrams": 205,
+    "batchWeight": 820,
+    "nutritionStatus": "Orientačný výpočet z gramáží a generických nutričných hodnôt; výsledná hmotnosť po pečení je odhad.",
+    "photo": "Andy Li / Onthewings – Mixed berry & apple crumble, vanilla ice cream – One Kitchen.jpg, Wikimedia Commons; CC0 1.0.",
+    "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Mixed_berry_%26_apple_crumble%2C_vanilla_ice_cream_-_One_Kitchen.jpg",
+    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Mixed_berry_%26_apple_crumble,_vanilla_ice_cream_-_One_Kitchen.jpg",
+    "photoLicense": "CC0 1.0 Universal Public Domain Dedication; autor: Andy Li (Onthewings).",
+    "photoLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "photoStatus": "URL originálneho súboru overená otvorením; CC0 licencia potvrdená na Wikimedia Commons. Fotografia zobrazuje zmiešaný ovocný crumble s kopčekom zmrzliny.",
+    "nutritionExtras": {
+      "fiber": 13.4,
+      "sugars": 39.8,
+      "saturatedFat": 9.9,
+      "salt": 0.15,
+      "per100g": {
+        "fiber": 3.27,
+        "sugars": 9.7,
+        "saturatedFat": 2.4,
+        "salt": 0.04,
+        "kcal": 152,
+        "p": 5.45,
+        "c": 21.1,
+        "f": 5.48
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Orientačný súčet generických hodnôt pre uvedené suroviny vrátane skyru; výsledná hmotnosť po pečení odhadnutá na 820 g.",
+      "reviewFlags": [
+        "Hmotnosť hotového dezertu a nutričné hodnoty treba potvrdiť kontrolným vážením po prvom upečení."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a lepok; mandľová múka obsahuje orechy. Skontroluj etikety konkrétnych výrobkov."
+    },
+    "isMealPrep": false,
+    "isSingleServe": false,
+    "about": "Ovocný dezert s výraznou kyselkavou chuťou lesného ovocia, jemnou jablkovou sladkosťou a chrumkavou ovsenou posýpkou. Vanilkový skyr pridáva krémovosť a bielkoviny.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 25,
+    "timeSplitStatus": "Ovocie a posýpka sa pripravujú súbežne; po upečení nechaj 10 minút postáť.",
+    "tips": "Použi ovocie priamo z mrazničky, ale ak pustí veľa vody, pridaj ešte 2 g škrobu. Posýpku nestláčaj do súvislej vrstvy, aby zostala chrumkavá.",
+    "variations": "Jablko môžeš nahradiť hruškou alebo použiť iba lesné ovocie; pri zámene treba prepočítať výživové hodnoty.",
+    "storage": "Crumble uchovávaj prikrytý v chladničke do 2 dní. Skyr pridávaj až pri servírovaní."
   }
 ]
