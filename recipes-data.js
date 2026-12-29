@@ -81379,5 +81379,155 @@ window.SAVOR_RECIPE_DATA = [
     "tips": "Použi ovocie priamo z mrazničky, ale ak pustí veľa vody, pridaj ešte 2 g škrobu. Posýpku nestláčaj do súvislej vrstvy, aby zostala chrumkavá.",
     "variations": "Jablko môžeš nahradiť hruškou alebo použiť iba lesné ovocie; pri zámene treba prepočítať výživové hodnoty.",
     "storage": "Crumble uchovávaj prikrytý v chladničke do 2 dní. Skyr pridávaj až pri servírovaní."
+  },
+  {
+    "id": "savor-turkish-manti-garlic-yogurt-paprika",
+    "name": "Turecké manti s morčacím mäsom, cesnakovým jogurtom a paprikovým maslom",
+    "kcal": 411,
+    "p": 29.7,
+    "c": 43.2,
+    "f": 12.2,
+    "time": 55,
+    "tag": "Creative Meals",
+    "cats": [
+      "Dinner",
+      "Lunch",
+      "High Protein",
+      "Creative Meals"
+    ],
+    "course": "hlavné jedlo",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/0/0f/MANTI.jpg",
+    "desc": "Malé turecké taštičky plnené morčacím mäsom, podávané s cesnakovým jogurtom, teplým paprikovým maslom a sviežim uhorkovo-paradajkovým šalátom.",
+    "ingredients": [
+      [
+        "Wonton wrappers",
+        "250 g"
+      ],
+      [
+        "Mleté morčacie mäso, približne 7 % tuku",
+        "350 g"
+      ],
+      [
+        "Cibuľa, najemno nastrúhaná",
+        "60 g"
+      ],
+      [
+        "Grécky jogurt 2 %",
+        "220 g"
+      ],
+      [
+        "Cesnak",
+        "8 g"
+      ],
+      [
+        "Maslo",
+        "12 g"
+      ],
+      [
+        "Olivový olej",
+        "5 g"
+      ],
+      [
+        "Dvojitý paradajkový koncentrát",
+        "15 g"
+      ],
+      [
+        "Uhorka",
+        "300 g"
+      ],
+      [
+        "Cherry paradajky",
+        "150 g"
+      ],
+      [
+        "Červená cibuľa do šalátu",
+        "30 g"
+      ],
+      [
+        "Citrónová šťava",
+        "15 g"
+      ],
+      [
+        "Čerstvá petržlenová vňať",
+        "10 g"
+      ],
+      [
+        "Mäta sušená",
+        "1 g"
+      ],
+      [
+        "Sladká paprika",
+        "2 g"
+      ],
+      [
+        "Mleté rímske korenie",
+        "1 g"
+      ],
+      [
+        "Soľ a čierne korenie",
+        "podľa chuti"
+      ]
+    ],
+    "steps": [
+      "Zmiešaj morčacie mäso, nastrúhanú cibuľu, rímsku rascu, polovicu cesnaku, soľ a čierne korenie. Plnku nechaj 10 minút odležať v chladničke.",
+      "Na stred každého wonton štvorčeka daj malú lyžičku plnky. Okraje navlhči vodou a spoj do malých taštičiek; vytlač vzduch a dôkladne uzavri.",
+      "Taštičky var po dávkach v mierne vriacej osolenej vode približne 5–7 minút, podľa hrúbky obalu, až kým je plnka úplne prepečená. V najhrubšej taštičke skontroluj aspoň 74 °C.",
+      "Jogurt premiešaj so zvyšným pretlačeným cesnakom, štipkou soli a trochou citrónovej šťavy.",
+      "V malej panvici rozpusti maslo s olivovým olejom. Pridaj papriku a sušenú mätu, krátko zohrej na miernom ohni; paprika nesmie stmavnúť ani zhorknúť.",
+      "Uhorku, paradajky a červenú cibuľu nakrájaj, premiešaj s citrónovou šťavou a nasekanou petržlenovou vňaťou.",
+      "Rozdeľ manti do štyroch misiek, pridaj cesnakový jogurt a pokvapkaj paprikovým maslom. Podávaj s čerstvým šalátom."
+    ],
+    "source": "Vlastná SAVOR adaptácia tradičných tureckých manti; inšpirácia: The Mediterranean Dish – Manti Turkish Dumplings with Garlicky Yogurt and Spiced Oil; zjednodušené použitím wonton obalov a morčacieho mäsa.",
+    "sourceUrl": "https://www.themediterraneandish.com/manti-turkish-dumplings/",
+    "yieldCount": 4,
+    "yieldUnit": "porcie",
+    "portionGrams": 350,
+    "batchWeight": 1400,
+    "nutritionStatus": "Orientačný výpočet z generických nutričných hodnôt uvedených surovín; výsledná hmotnosť po uvarení je odhad a má sa potvrdiť kontrolným vážením.",
+    "photo": "Nérostrateur – MANTI.jpg, Wikimedia Commons; fotografia tureckých manti s jogurtom a paprikovým maslom.",
+    "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/MANTI.jpg",
+    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:MANTI.jpg",
+    "photoLicense": "CC BY-SA 3.0 Unported (alternatívne GFDL 1.2+ alebo CC BY 2.5); autor Nérostrateur.",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "photoStatus": "Originálny obrazový súbor otvorený a vizuálne skontrolovaný; Commons uvádza zhodu fotografie s tureckými manti s cesnakovým jogurtom a paprikovým maslom. Licencia a autorstvo sú uvedené.",
+    "nutritionExtras": {
+      "fiber": 3.2,
+      "sugars": 5.1,
+      "saturatedFat": 4.2,
+      "salt": 0.9,
+      "per100g": {
+        "kcal": 117.3,
+        "p": 8.5,
+        "c": 12.3,
+        "f": 3.5,
+        "fiber": 0.8,
+        "sugars": 1.3,
+        "saturatedFat": 1.1,
+        "salt": 0.23
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Generické hodnoty na 100 g pre každú gramážovanú surovinu; soľ podľa skutočného množstva a hmotnosť hotového jedla odhadnutá na 1 400 g. Výsledok sa môže meniť podľa wonton obalov, morčacieho mäsa a jogurtu.",
+      "reviewFlags": [
+        "Hmotnosť hotového jedla je odhad; po prvom uvarení odvážiť. Nutričné hodnoty overiť podľa etikiet použitých wonton obalov a morčacieho mäsa."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": false,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje lepok, vajce (podľa zloženia wonton obalov) a mlieko. Skontroluj alergény na obaloch."
+    },
+    "isMealPrep": false,
+    "isSingleServe": false,
+    "about": "Turecké manti v praktickej domácej verzii: namiesto ručne vaľkaného cesta sa používajú wonton obaly. Cesnakový jogurt ochladí korenistú plnku a horúce paprikové maslo dodá typickú vôňu; uhorkovo-paradajkový šalát doplní zeleninu.",
+    "difficulty": "Stredné",
+    "prepTime": 35,
+    "cookTime": 20,
+    "timeSplitStatus": "Počas varenia taštičiek priprav jogurtovú omáčku a šalát.",
+    "tips": "Naplň taštičky menším množstvom plnky, aby sa pri varení neotvorili. Ak sa wonton obaly lepia, prikry ich mierne navlhčenou utierkou.",
+    "variations": "Tradičnejšia chuť vznikne použitím mletého hovädzieho mäsa; pri zámene treba prepočítať výživové hodnoty. Na pikantnejšiu verziu pridaj pul biber.",
+    "storage": "Manti a šalát skladuj oddelene v uzavretých nádobách v chladničke a spotrebuj do 2 dní. Pri ohrievaní dôkladne prehrej taštičky; jogurt pridaj až pri podávaní."
   }
 ];
