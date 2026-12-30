@@ -81529,5 +81529,132 @@
     "tips": "Naplň taštičky menším množstvom plnky, aby sa pri varení neotvorili. Ak sa wonton obaly lepia, prikry ich mierne navlhčenou utierkou.",
     "variations": "Tradičnejšia chuť vznikne použitím mletého hovädzieho mäsa; pri zámene treba prepočítať výživové hodnoty. Na pikantnejšiu verziu pridaj pul biber.",
     "storage": "Manti a šalát skladuj oddelene v uzavretých nádobách v chladničke a spotrebuj do 2 dní. Pri ohrievaní dôkladne prehrej taštičky; jogurt pridaj až pri podávaní."
+  },
+  {
+    "id": "savor-airfryer-baklava-granola-skyr-bowl",
+    "name": "Baklava granola bowl so skyrom, pomarančom a granátovým jablkom",
+    "kcal": 442,
+    "p": 26.8,
+    "c": 52,
+    "f": 15.8,
+    "time": 40,
+    "tag": "High Protein",
+    "cats": [
+      "Breakfast",
+      "High Protein",
+      "Air Fryer"
+    ],
+    "course": "raňajky",
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Vegan_granola_bowl_%2844302860265%29.jpg/960px-Vegan_granola_bowl_%2844302860265%29.jpg",
+    "desc": "Chrumkavá medovo-škoricová granola s pistáciami a vlašskými orechmi podávaná s vanilkovým skyrom, pomarančom a granátovým jablkom.",
+    "ingredients": [
+      [
+        "ovsené vločky",
+        "150 g"
+      ],
+      [
+        "vlašské orechy",
+        "45 g"
+      ],
+      [
+        "med",
+        "55 g"
+      ],
+      [
+        "kokosový olej",
+        "20 g"
+      ],
+      [
+        "mletá škorica",
+        "2 g"
+      ],
+      [
+        "soľ",
+        "1 g"
+      ],
+      [
+        "pražené pistácie nesolené",
+        "70 g"
+      ],
+      [
+        "biely skyr",
+        "1 020 g"
+      ],
+      [
+        "pomaranč, očistená dužina",
+        "600 g"
+      ],
+      [
+        "zrnká granátového jablka",
+        "150 g"
+      ],
+      [
+        "vanilkový extrakt",
+        "5 g"
+      ],
+      [
+        "jemne nastrúhaná pomarančová kôra",
+        "6 g"
+      ]
+    ],
+    "steps": [
+      "V miske premiešaj ovsené vločky, nasekané vlašské orechy, škoricu a soľ. Med jemne zohrej s kokosovým olejom, aby sa spojili, a vmiešaj do suchej zmesi.",
+      "Zmes rozprestri v tenkej vrstve na papier na pečenie vhodný do teplovzdušnej fritézy. Peč pri 160 °C približne 15–18 minút; v polovici premiešaj. Sleduj farbu, pretože fritézy pečú rozdielne.",
+      "Po upečení vmiešaj nasekané pistácie a pomarančovú kôru. Granolu nechaj úplne vychladnúť, aby stuhla a vytvorila chrumkavé kúsky.",
+      "Skyr premiešaj s vanilkou. Pomaranč nakrájaj na kúsky a priprav zrnká granátového jablka.",
+      "Rozdeľ granolu na šesť rovnakých častí. Každú podávaj so 170 g skyru, 100 g pomaranča a 25 g granátového jablka."
+    ],
+    "source": "Vlastná adaptácia inšpirovaná receptom Air Fryer Baklava Granola od Brooke Caison, Delish (2026); pomer a dochutenie upravené pre raňajkovú misku so skyrom.",
+    "sourceUrl": "https://www.delish.com/cooking/recipe-ideas/a63515504/best-air-fryer-baklava-granola-recipe/",
+    "yieldCount": 6,
+    "yieldUnit": "porcií",
+    "portionGrams": 351,
+    "batchWeight": 2106,
+    "nutritionStatus": "Orientačný výpočet z uvedených gramáží a generických nutričných hodnôt; skutočné hodnoty sa líšia podľa značiek a výslednej hmotnosti po upečení.",
+    "photo": "Ella Olsson · Wikimedia Commons – Vegan granola bowl (fotografia granolovej misky s jogurtom; ovocné toppingy sa od adaptácie líšia).",
+    "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Vegan_granola_bowl_%2844302860265%29.jpg/960px-Vegan_granola_bowl_%2844302860265%29.jpg",
+    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Vegan_granola_bowl_(44302860265).jpg",
+    "photoLicense": "Creative Commons Attribution 2.0 Generic (CC BY 2.0); autor: Ella Olsson. Vyžaduje sa uvedenie autora a licencie.",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "photoStatus": "Overený priamy obrazový súbor; fotografia zobrazuje granolovú misku s jogurtom, ale konkrétne ovocné toppingy a orechy sa líšia.",
+    "nutritionExtras": {
+      "fiber": 5.4,
+      "sugars": 24,
+      "saturatedFat": 4.7,
+      "salt": 0.35,
+      "per100g": {
+        "fiber": 1.54,
+        "sugars": 6.84,
+        "saturatedFat": 1.34,
+        "salt": 0.1,
+        "kcal": 126,
+        "p": 7.6,
+        "c": 14.8,
+        "f": 4.5
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Odhad z generických hodnôt: 1/6 granolovej dávky (ovos, orechy, med, kokosový olej, pistácie) + 170 g bieleho skyru + 100 g pomaranča + 25 g granátového jablka.",
+      "reviewFlags": [
+        "Hmotnosť porcie je vypočítaná z gramáží pred tepelnou úpravou a odhadovaného úbytku vody; pri reálnom pečení treba zvážiť hotovú dávku.",
+        "Výživové hodnoty závisia najmä od konkrétneho skyru, orechov a množstva medu."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko, orechy a ovos; skontroluj etikety a možné stopy alergénov."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Chrumkavá baklava granola s krémovým skyrom a sviežim ovocím.",
+    "difficulty": "Jednoduché",
+    "prepTime": 10,
+    "cookTime": 18,
+    "tips": "Granolu nechaj pred uzavretím nádoby úplne vychladnúť. Skyr a ovocie pridávaj až pri podávaní, aby granola zostala chrumkavá.",
+    "variations": "Pomaranč môžeš vymeniť za mandarínky; zmena ovocia upraví výživové hodnoty. Med nevynechávaj bez úpravy spojiva, pretože pomáha vytvoriť chrumkavé zhluky.",
+    "storage": "Suchú vychladnutú granolu skladuj v uzavretej nádobe pri izbovej teplote do 2 týždňov. Skyr a ovocie skladuj oddelene v chladničke."
   }
 ]
