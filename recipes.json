@@ -81656,5 +81656,142 @@
     "tips": "Granolu nechaj pred uzavretím nádoby úplne vychladnúť. Skyr a ovocie pridávaj až pri podávaní, aby granola zostala chrumkavá.",
     "variations": "Pomaranč môžeš vymeniť za mandarínky; zmena ovocia upraví výživové hodnoty. Med nevynechávaj bez úpravy spojiva, pretože pomáha vytvoriť chrumkavé zhluky.",
     "storage": "Suchú vychladnutú granolu skladuj v uzavretej nádobe pri izbovej teplote do 2 týždňov. Skyr a ovocie skladuj oddelene v chladničke."
+  },
+  {
+    "id": "savor-air-fryer-apple-fritters-cardamom",
+    "name": "Jablkové air-fryer lievance s kardamómom a jogurtovým cestom",
+    "kcal": 111,
+    "p": 5,
+    "c": 18.5,
+    "f": 2.5,
+    "time": 25,
+    "tag": "Air Fryer",
+    "cats": [
+      "Breakfast",
+      "Dessert",
+      "Sweet Treats",
+      "Air Fryer",
+      "Vegetarian"
+    ],
+    "course": "sladké raňajky / dezert",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Apple_beignets_%285492114879%29.jpg",
+    "desc": "Mäkké jablkové lievance z gréckeho jogurtu a celozrnnej múky, s kardamómom, škoricou a tenkou cukrovou glazúrou. Pripravené v air fryeri bez hlbokého vyprážania.",
+    "ingredients": [
+      [
+        "grécky jogurt",
+        "245 g"
+      ],
+      [
+        "celozrnná pšeničná múka",
+        "120 g"
+      ],
+      [
+        "jablká, malé kocky",
+        "300 g"
+      ],
+      [
+        "javorový sirup",
+        "60 g"
+      ],
+      [
+        "prášok do pečiva",
+        "6 g"
+      ],
+      [
+        "vanilkový extrakt",
+        "2 g"
+      ],
+      [
+        "mletá škorica",
+        "4 g"
+      ],
+      [
+        "mletý kardamóm",
+        "1 g"
+      ],
+      [
+        "soľ",
+        "1,5 g"
+      ],
+      [
+        "práškový cukor na glazúru",
+        "60 g"
+      ],
+      [
+        "mlieko na glazúru",
+        "15 g"
+      ],
+      [
+        "olej v spreji",
+        "2 g"
+      ]
+    ],
+    "steps": [
+      "V miske premiešaj celozrnnú múku, prášok do pečiva, škoricu, kardamóm a soľ.",
+      "Pridaj grécky jogurt, javorový sirup a vanilku. Krátko premiešaj na husté cesto a zľahka doň vmiešaj malé kocky jabĺk.",
+      "Air fryer predhrej na 175 °C. Košík vylož vhodnou perforovanou vložkou alebo použi silikónovú formu a zľahka potri olejom. Papier nikdy nevkladaj voľne do prázdneho alebo bežiaceho košíka.",
+      "Lyžicou vytvaruj 10 menších kopčekov; nechaj medzi nimi priestor a peč po dávkach. Peč približne 8 minút pri 175 °C, potom zvýš na 200 °C a dopekaj 1–2 minúty, kým povrch zozlátne a stred je prepečený.",
+      "Práškový cukor rozmiešaj s mliekom na hladkú hustejšiu glazúru. Po krátkom vychladnutí ňou frittery jemne pokvapkaj.",
+      "Nechaj 5 minút ustáliť. Podávaj teplé; pri skladovaní odlož glazúru zvlášť a frittery schlaď."
+    ],
+    "source": "Vlastná gramážová adaptácia podľa Thrive Nutrition RDN – Air Fryer Apple Fritters (Amy MS, RD, LDN).",
+    "sourceUrl": "https://thrivenutritionrdn.com/air-fryer-apple-fritters/",
+    "yieldCount": 10,
+    "yieldUnit": "kusov",
+    "portionGrams": 74,
+    "batchWeight": 740,
+    "nutritionStatus": "Orientačný odhad pre 1 kus; kalórie a bielkoviny vychádzajú z údajov pôvodného zdroja, sacharidy a tuky sú odhadnuté z generických hodnôt použitých surovín. Hotová hmotnosť je odhad a má sa overiť vážením.",
+    "photo": "Fotografia jablkových beignetov od Jeremy Keith; zobrazuje tradičné vyprážané jablkové frittery, nie presne air-fryer verziu.",
+    "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Apple_beignets_%285492114879%29.jpg",
+    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Apple_beignets_(5492114879).jpg",
+    "photoLicense": "CC BY 2.0 – Jeremy Keith (adactio); pri použití uviesť autora, odkaz na licenciu a informáciu, že ide o referenčnú fotografiu tradičných fritterov.",
+    "photoLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "photoStatus": "Priamy obrazový súbor sa otvoril a zobrazuje hotové jablkové frittery. Fotografia je referenčná; zobrazuje klasickú vyprážanú verziu, nie air-fryer adaptáciu.",
+    "nutritionExtras": {
+      "fiber": 2,
+      "sugars": 8,
+      "saturatedFat": 0.8,
+      "salt": 0.3,
+      "per100g": {
+        "fiber": 2.7,
+        "sugars": 10.8,
+        "saturatedFat": 1.1,
+        "salt": 0.41,
+        "kcal": 150,
+        "p": 6.8,
+        "c": 25,
+        "f": 3.4
+      },
+      "status": "estimated",
+      "coverage": 100,
+      "missingIngredients": [],
+      "method": "Na kus: približne 111 kcal a 5 g bielkovín podľa zdroja; sacharidy a tuky odhadnuté z generických hodnôt surovín. Na 100 g prepočítané z odhadovanej porcie 74 g.",
+      "reviewFlags": [
+        "Hotová hmotnosť 740 g je odhad; pred presným nutričným prepočtom treba dávku odvážiť.",
+        "Fotografia zobrazuje klasické vyprážané jablkové frittery, nie air-fryer verziu."
+      ]
+    },
+    "dietaryFlags": {
+      "vegetarian": true,
+      "vegan": false,
+      "verifiedAgainstIngredients": true,
+      "note": "Obsahuje mlieko a lepok; over etikety konkrétnych výrobkov."
+    },
+    "isMealPrep": true,
+    "isSingleServe": false,
+    "about": "Jablkové air-fryer lievance s kardamómom a škoricou.",
+    "difficulty": "ľahká",
+    "prepTime": 10,
+    "cookTime": 15,
+    "tips": [
+      "Cesto má byť husté; ak jablká pustia veľa šťavy, vmiešaj ešte 5–10 g múky.",
+      "Nepreplň košík a peč v jednej vrstve.",
+      "Na jemnejšiu glazúru pridávaj mlieko po kvapkách."
+    ],
+    "variations": [
+      "Časť jabĺk nahraď hruškou a pridaj štipku zázvoru.",
+      "Glazúru vynechaj a podávaj s gréckym jogurtom a nasekanými orechmi."
+    ],
+    "storage": "V chladničke v uzavretej nádobe do 3 dní. Glazúru skladuj oddelene. Zohrej v air fryeri pri 175 °C 2–3 minúty."
   }
 ]
